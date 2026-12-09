@@ -44,17 +44,19 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [ ] **2. Foundations** (Sol xhigh)
   - [ ] 2.1 canvas · [ ] 2.2 grid · [ ] 2.3 type roles and scales · [ ] 2.4 color roles · [ ] 2.5 schemas · [ ] 2.6 decision records · [ ] 2.7 starter palettes and pairs · [ ] 2.8 schema critique answered
 - [ ] **3. Sample projects** (Sol xhigh)
-  - [ ] short · [ ] feature · [ ] series · [ ] documentary · [ ] lean and expansive story pages
+  - [ ] short · [ ] feature · [ ] series · [ ] documentary · [ ] limited series · [ ] animated · [ ] lean and expansive story pages
 - [ ] **4. Tooling** (Sol xhigh)
   - [ ] 4.1 engine · [ ] 4.1b own text measurer · [ ] 4.2 HTML renderer · [ ] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
-- [ ] **5. Layout library v1** (Sol xhigh)
-  - [ ] LAYOUT_GUIDE v1
-  - [ ] batch 1 (12) · [ ] batch 2 (12) · [ ] batch 3 (12) · [ ] batch 4 (12) · [ ] batch 5 (12); each clears the gauntlet (rounds: _ _ _ _ _)
-  - [ ] whole-library gauntlet · [ ] LAYOUT_GUIDE final
+- [ ] **5. The layout bank** (Sol xhigh + designers)
+  - [ ] 5.1 families and LAYOUT_GUIDE v1
+  - [ ] 5.2 masters: covers _/20 · openers _/10 · story _/16 · people _/16 · world _/16 · sound _/4 · facts _/14 · documentary _/8 · festival _/8 · spares _/8 · wildcards _/10 (total _/120)
+  - [ ] 5.3 variant generator · sameness hash · quality score · cull log · kept _/600
+  - [ ] family gauntlets cleared (rounds per family: ...)
+  - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
-  - [ ] 12 palettes · [ ] 10 pairs · [ ] fonts-to-verify.md · [ ] S/M/L tuned · [ ] specimen and palette sheets
+  - [ ] 24 palettes · [ ] 20 pairs · [ ] fonts-to-verify.md · [ ] S/M/L tuned · [ ] specimen and palette sheets
 - [ ] **7. Planner, recipes, share code** (Sol xhigh)
-  - [ ] recipes (6 + one-sheet) · [ ] planner · [ ] share code + round-trip tests
+  - [ ] recipes (7 + one-sheet) · [ ] genre logic (_/12) · [ ] planner rules (_/60) · [ ] share code + round-trip tests
 - [ ] **8. Scrim and backgrounds** (Sol xhigh)
   - [ ] Scrim engine · [ ] overlay pack · [ ] background maker (12 looks) · [ ] stand-in stills + manifest
 - [ ] **9. PPTX writer** (Sol xhigh)

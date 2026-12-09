@@ -73,16 +73,29 @@ Everything tonight serves that sentence. Three tests turn it into a bar you can 
 2. **The filmmaker test.** Could someone who has never made a deck fill every slot from the teaching placeholders alone, without guessing what goes where or how much to write? Every slot must say what, how many words, an example, and the honest caveat.
 3. **The break test.** Replace every piece of copy with the lean and the expansive versions, swap every palette, both modes and all three sizes: does every page still hold, with nothing overflowing, colliding or falling under the type floor? The checks answer this, not opinion.
 
-**The ambition, in numbers** (floors, not targets; beat them where quality holds):
+**The ambition: an overwhelming bank that is also strong.** Kay, 9 Dec: "I want an overwhelming bank that is also fucking strong. I want both. 12 hours is more than enough to get it." Both, not a trade between them. The way to get both:
 
-- **60 core layouts** tonight, each with a written reason to exist, plus up to 36 more from the Deep queue;
-- 7 deck recipes, 12 palettes, 10 font pairs, 3 sizes, light and dark;
-- four complete sample films with real copy;
-- one engine, three renderers (HTML, PPTX, Canva payloads), all agreeing;
-- a site where a stranger builds and downloads a full deck without help;
-- a written `docs/LAYOUT_GUIDE.md` that explains the whole system: why each family exists, why each layout exists, and how to choose.
+- **Masters are designed; variants are made by rule.** A *master* is one designed answer to one story beat, with a written reason to exist. Each master then makes disciplined *variants* by rule (Phase 5): different picture counts and crops, text density, mirror, emphasis, film aspect ratios. Every variant passes the automated checks and a sameness check, or it's culled. So the count can grow without the quality falling.
+- **Families are gauntleted hard,** so the bar is set by the best master in each family, and every variant is held to it.
 
-Quantity never buys quality. A layout that can't clear the gauntlet is cut, not shipped, and the count is honest about it.
+**Floors** (beat them where quality holds; never pad):
+
+| | Floor | Stretch |
+|---|---|---|
+| Layout families | 10 | 12 |
+| Master layouts, each with a full rationale | **120** | 160 |
+| Kept variants (after the cull) | **600** | 1,000 |
+| Cover masters alone (the page that matters most) | 20 | 30 |
+| Palettes (each light and dark) | 24 | 32 |
+| Font pairs | 20 | 24 |
+| Genres with their own recipe logic | 12 | 16 |
+| Deck types | 7 | 9 |
+| Sample films with complete copy | 6 | 8 |
+| Planner rules, each with its reason | 60 | 100 |
+
+Plus: one engine, three renderers (HTML, PPTX, Canva payloads), all agreeing; a site where a stranger builds and downloads a full deck without help; and `docs/LAYOUT_GUIDE.md`, which explains the whole system: why each family exists, why each master exists, how variants are made, and how to choose.
+
+A layout that can't clear the gauntlet is cut, not shipped, and the count is honest about it. Better 110 masters that all sing than 120 with ten weak ones, but 12 hours is enough for both: plan for the floors.
 
 **Not tonight:** logging in to Canva, running anything inside Canva, the Canva Developer Portal, uploading anything anywhere, submitting anything for review, or touching any account.
 
@@ -116,15 +129,15 @@ Quantity never buys quality. A layout that can't clear the gauntlet is cut, not 
 
 ### The schedule: two tracks at once
 
-The phases add up to far more than 12 hours if done one after another, so run them as tracks. You (the main agent) hold the design track and review everything; subagents build the separable pieces, each owning its own folders.
+The phases add up to far more than 12 hours if done one after another, so run them as tracks. You (the main agent) are the editor: you hold the design track, set the bar and review everything; subagents design families and build the separable pieces, each owning its own folders. Run at most 3 subagents at once unless Phase 0 shows the machine has room for more (then up to 5).
 
 | Hours from RUN_START | You (design track) | Subagents in parallel (at most 3 at once) |
 |---|---|---|
 | 0 to 0.5 | Phase 0 | |
 | 0.5 to 2 | Phase 2 (foundations) | Phase 1 `scout`s, two topics at a time; Phase 3 sample copy (one subagent, writing to the budget ranges in this brief) |
 | 2 to 3.5 | Phase 4 (engine, renderer, checks); read `references/SYNTHESIS.md` when it lands | scouts finish; synthesis |
-| 3.5 to 8 | Phase 5 (layouts, batch by batch, with `critic` gauntlets) and Phase 6 | Phase 7 (planner, code), Phase 8 (Scrim, backgrounds), Phase 9 (PPTX), Phase 10 (Canva adapter): two builders at a time, leaving a slot for the critic |
-| 8 to 10 | Whole-library gauntlet; review and integrate builders' work | Phase 11 (site) |
+| 3.5 to 9 | Phase 5 (the bank: you edit and run the gauntlets) and Phase 6 | `designer`s on families (two at a time) and `critic`s; between families, builders: Phase 7 (planner, genre logic, code), Phase 8 (Scrim, backgrounds), Phase 9 (PPTX), Phase 10 (Canva adapter) |
+| 9 to 10 | Whole-bank gauntlet; review and integrate builders' work | Phase 11 (site), started at hour 8 |
 | 10 to 11.25 | Phase 12 with `polisher`s | |
 | 11.25 to 12 | Phases 13 and 14 | `critic` blind audit |
 
@@ -141,16 +154,17 @@ The repo defines three custom subagents in `.codex/agents/`:
 | `critic` | `gpt-6.2-astra`, xhigh | The fresh, read-only eye after every layout batch, the site, and the blind audit (Phase 13). Read-only |
 | `polisher` | `gpt-6.2-astra`, xhigh | Each polish task in Phase 12, one task per spawn, with the files it owns |
 | `scout` | `gpt-6.2-sol`, high | One reference topic each in Phase 1, in parallel |
+| `designer` | `gpt-6.2-sol`, xhigh | One layout family per spawn in Phase 5: masters and their variant axes, owning that family's folder |
 
 How to call them, in order of preference:
-1. Spawn the custom agent by name (`critic`, `polisher`, `scout`).
+1. Spawn the custom agent by name (`critic`, `polisher`, `scout`, `designer`).
 2. If custom agents aren't picked up here, spawn a subagent and ask for the model and effort in the request ("model gpt-6.2-astra, reasoning effort xhigh"), and paste the agent's `developer_instructions` from its `.toml` into the task.
 3. If subagents can't choose their model here, spawn them on your own model and write "critic/polish ran on Sol" in `STATE.md`.
 4. If subagents don't work at all, do the work yourself: for critiques, first write the critique prompt into a file, then review as if you'd never seen the work, from the images only.
 
 Record in `STATE.md` (Phase 0, task 0.7) which of these works, so you don't re-test it every time.
 
-Rules: never let two agents write the same file; review every subagent's diff yourself before you commit it; only you write `codex/STATE.md` and `notes/`; run at most 3 subagents at once, so builds and renders keep enough memory.
+Rules: never let two agents write the same file; review every subagent's diff yourself before you commit it; only you write `codex/STATE.md` and `notes/`; run at most 3 subagents at once (5 if Phase 0 shows room), so builds and renders keep enough memory.
 
 ### Commits
 
@@ -351,6 +365,7 @@ Tasks:
 - 2.5 **The schemas**, as JSON Schema files in `library/schema/`, with an example for each:
   - `layout`: id, family, name, purpose (one line), **rationale** (below), deck types it suits, slots (each with role, color role, box in grid units, word budget min and max, placeholder text, teaching note, example), picture frames (aspect ratio, focal point, fit), layers in order, background (color role, plate or picture), variants (light and dark), tags.
   - `palette`, `fontpair` (each face with its Google Fonts name, its Canva library name, `canva_verified: false`, license, preview file, genre tags, why it works), `scale`, `deck-recipe` (deck type, page list with a reason per page, optional pages, the spares section), `sample-copy`.
+  - The layout schema also carries **variant axes** (below, Phase 5): which axes a master allows, their ranges, and the rules that keep each variant true to the master's beat.
   - The layout **rationale** block is required and checked: `beat` (the story job this page does in a pitch: what the reader must feel or know after it), `why_this_composition` (why this grid, this hierarchy, this picture ratio serve that beat, in two or three sentences), `use_when` and `avoid_when` (concrete: "use when you have one great still; avoid when the still has faces where the title falls"), `pairs_with` (layouts that sit well before or after it), `teaches` (what the placeholder teaches a first-time filmmaker), and `precedent` (reference ids from Phase 1 it learns from, or "original").
 - 2.6 **Decision record:** `docs/decisions/0001-canvas-and-grid.md`, `0002-type-roles.md`, `0003-color-roles.md`, `0004-layout-schema.md`. Each: the choice, the reason, what we looked at (link to references), what it costs if wrong.
 - 2.7 **Starter set:** two palettes (one light-led, one dark-led) and two font pairs, so layouts can render from Phase 4 on; Phase 6 grows the full set.
@@ -362,12 +377,14 @@ Done when: the schemas validate their examples, a specimen page renders each typ
 
 ### Phase 3. Sample projects with real copy · Sol xhigh · ~60 min
 
-No layout is judged on lorem ipsum. Write four fictional film projects with complete, original copy (ours, CC0), each in the studio's voice and written to the word budgets the layouts will carry:
+No layout is judged on lorem ipsum. Write six fictional film projects with complete, original copy (ours, CC0), each in the studio's voice and written to the word budgets the layouts will carry:
 
 1. A **short film** (drama, 12 minutes).
 2. A **feature** (a genre film: thriller or horror).
 3. A **series** (a half-hour comedy, with a series engine and future seasons).
 4. A **documentary** (feature doc, with access and ethics pages).
+5. A **limited series** (a period drama, six episodes).
+6. An **animated** feature or short (family, with a style-frame page).
 
 Each gets: title, logline, creator's note, synopsis (short and long), facts row (format, runtime, genre, stage, budget band, locations), story or episode pages, one page per main character (4 to 6), relationships, tone, world, themes, sound, visual references described in words, why now, comps (invented titles, never real ones), the ask, team bios (invented people), contact (an obviously fake address like `hello@example.com`), and festival or grant fields for one of them.
 
@@ -375,7 +392,7 @@ Rules: invented names only, no real people, no real productions. US spelling. Wr
 
 Also write a **lean** and an **expansive** version of the story pages for one project (about 65 and 100 words a page), to test both ends of every word budget.
 
-Done when: all four validate, every block has a word count, a read-through finds no lorem, no cliché loglines ("In a world where..."), and the copy would make you want to see the film.
+Done when: all six validate, every block has a word count, a read-through finds no lorem, no cliché loglines ("In a world where..."), and the copy would make you want to see the film.
 
 ---
 
@@ -403,39 +420,61 @@ Done when: one hand-made test layout renders with each sample project at S, M an
 
 ---
 
-### Phase 5. The layout library v1 · Sol xhigh · ~4 h (the heart of the night)
+### Phase 5. The layout bank · Sol xhigh, with `designer` subagents · ~5 h (the heart of the night)
 
-This is the heart of the night. Design at least **60 layouts** in **5 batches of 12**. Each batch clears the gauntlet (Section 4) before the next starts. Before batch 1, write `docs/LAYOUT_GUIDE.md` version 1: the families, what job each does in a pitch, and the composition rules the families share (where the title lives, how pictures meet the grid, how quiet pages and dense pages alternate). Rewrite it after every batch as the system teaches you.
+This is the heart of the night: an overwhelming bank that is also strong. It is built in three layers.
 
-Families (aim for this spread; adjust with reason):
-- **Openers (8):** cover with full-bleed still; cover as title card on color; cover with letterbox frame; title-sequence style; logline card; creator's note; epigraph or quote opener; a cold-open page (one image and one line before the title, the product's own name acted out).
-- **Story (10):** synopsis short; synopsis long (two columns); story in three acts; story as a timeline; episode list; series engine; future seasons; pull quote; "why now"; themes.
-- **People (10):** one character with a portrait frame; character with a line of dialogue; two characters in relation; ensemble of 4; ensemble of 6; relationships map built from shapes; dream cast (with the caveat); director or creator bio; director's statement; team of 3 to 5.
-- **World and look (10):** world with one big still; mood board at 3, 5 and 7 frames at film ratios; tone in words; visual references in words; color story; sound and music; locations; production design.
-- **Facts and the ask (10):** facts row; comps of 3 and 4; budget band built from shapes and text (no tables: Canva's `addPage` can't place them); schedule; the ask; festival and grant fields; distribution and audience; impact (for documentaries); contact and close.
-- **Spares and dividers (8):** section divider; blank grid (two); single image; quote; the "start here" page that teaches how to use the deck, with the hand-edit gradient recipe; an appendix page; a press or awards page.
-- **Plus 4 wildcards:** your boldest ideas from the references synthesis, each one a risk worth taking.
+**5.1 Families and the guide (first, ~30 min).** Write `docs/LAYOUT_GUIDE.md` version 1: at least 10 families, what job each does in a pitch, the beats inside each family, and the composition rules all families share (where the title lives, how pictures meet the grid, how quiet pages and dense pages alternate, how a deck breathes). Rewrite it after every batch as the system teaches you.
 
-Each layout:
-- a JSON file against the schema, with its **rationale** block filled in properly: a reader of the JSON alone should understand why the layout exists and when to choose it;
+Families (beats to cover inside each; add more with reason):
+- **Covers (20 masters):** full-bleed still; title card on color; letterbox frame at each film ratio; title-sequence style; type-only; split image; poster-led; cold-open page (one image and one line before the title, the product's own name acted out); and more.
+- **Openers (10):** logline card; creator's note; epigraph; director's statement; "what this is" in one line; contents (optional).
+- **Story (16):** synopsis short and long; three acts; timeline; episode list; episode spread; series engine; future seasons; pull quote; why now; themes; the turn; the ending (or why we won't spoil it).
+- **People (16):** one character with portrait; character with dialogue; two in relation; ensembles of 3, 4, 6 and 8; relationships map from shapes; dream cast (with the caveat); creator or director bio; team of 3 to 6; key crew.
+- **World and look (16):** world with one big still; mood boards at 3, 5, 7 and 9 frames at film ratios; tone in words; visual references in words; color story; light and lensing; production design; costume; locations.
+- **Sound (4):** sound world; music references in words; a score note; silence.
+- **Facts and the ask (14):** facts row; comps of 3, 4 and 6; budget band from shapes and text (no tables: Canva's `addPage` can't place them); schedule; financing; the ask; distribution and audience; festival strategy.
+- **Documentary (8):** access; ethics and consent; the subject's voice; archive; impact; outreach.
+- **Festival and grant (8):** the application fields set as pages; artist statement; previous work; support material.
+- **Spares and dividers (8):** section divider; blank grids; single image; quote; the "start here" page that teaches how to use the deck, with the hand-edit gradient recipe; appendix; press and awards.
+- **Wildcards (10):** the boldest ideas from the references synthesis, each one a risk worth taking.
+
+**5.2 Masters (most of the time).** At least **120 masters**, built in batches of 12, by family. Each master:
+- a JSON file against the schema, with its **rationale** filled in properly: a reader of the JSON alone understands why it exists and when to choose it;
 - slots with word budgets measured on the real copy, with a line of slack, or flagged loudly as zero slack;
 - teaching placeholders: what goes here, the word budget, an example, the honest caveat;
-- light and dark variants;
-- renders cleanly with all four sample projects at S, M and L (copy fit green), or declares which deck types it's for;
-- a soul line: the one choice only this layout makes.
+- light and dark; renders cleanly with all six sample films at S, M and L, or declares which deck types it's for;
+- a soul line: the one choice only this master makes;
+- its **variant axes** (5.3).
 
-Per batch: render all × 3 sizes × 2 palettes × light and dark; contact sheets; full-size look; detail pass; critic; fix; **gauntlet until it clears**. A layout that is the same idea as another in a different size is merged or cut. Commit the batch with its review in `codex/reviews/phase-5-batch-N/`.
+Every batch clears the gauntlet (Section 4) before it counts. Two `designer` subagents can design different families at once, each owning its family's folder, while you edit: you choose what stays, you run the critic, you hold the bar. A master that is the same idea as another in a different size is merged or cut.
 
-After batch 5, a **whole-library gauntlet:** every layout on one sheet, grouped by family. Does each family offer real choice (different answers to the same beat, not the same answer five times)? Does every deck recipe have a strong layout for every page? Fix the gaps.
+**5.3 Variants, made by rule (`src/variants/`).** A deterministic generator turns each master into variants along the axes the master allows:
+- picture count (for multi-image layouts), picture ratio (2.39, 1.85, 1.66, 1.33, 1:1, portrait) and focal crop;
+- text density (lean, standard, expansive copy, refitting boxes, never shrinking type below the role's size);
+- mirror (left and right), and top or bottom anchor;
+- emphasis: picture-led or type-led;
+- background: color, plate or full-bleed picture with a scrim.
 
-Done when: 60 or more layouts pass `npm run check` and their batch's gauntlet; every rationale is specific (the critic reads 10 at random and finds none generic); `docs/LAYOUT_GUIDE.md` explains the whole system with a rendered example per family; no two layouts are the same idea.
+Then the **cull**, all automatic, all logged:
+- every variant passes `npm run check` (fit, grid, type floor, contrast, lone words) with every sample film it claims;
+- **sameness:** render each variant small and compare (a perceptual hash we write ourselves); a variant too close to one already kept is dropped;
+- **a quality score** from measurable things (slack, balance of visual weight across the grid, ratio of quiet to dense, how many grid lines the edges share); the bottom 20 % of each master's variants are dropped.
+
+Kept variants get ids (`<master>.<axis-code>`), so the share code can name them. Target: **600 kept variants or more**, at least 3 per master.
+
+**Gauntlet for the bank:** after each family's masters and variants exist, the `critic` sees the family's contact sheet plus 24 variants drawn at random and the 12 with the lowest scores. If any of those fails the bar, the rule that made it is fixed (not only the one variant), the family re-generates, and the gauntlet runs again.
+
+**5.4 Whole-bank gauntlet.** Every master on one sheet, by family, and a random 100 variants on another. Does each family offer real choice (different answers to the same beat, not the same answer five times)? Does every deck recipe have strong options for every page, in every genre? Fix the gaps, then rewrite `docs/LAYOUT_GUIDE.md` in full, with a rendered example per family and a "how to choose" page.
+
+Done when: 120 or more masters and 600 or more kept variants pass `npm run check` and their family's gauntlet; every rationale is specific (the critic reads 15 at random and finds none generic); the cull log shows what was dropped and why; `docs/LAYOUT_GUIDE.md` explains the whole system.
 
 ---
 
-### Phase 6. Palettes, font pairs and sizes · Sol xhigh · ~60 min
+### Phase 6. Palettes, font pairs and sizes · Sol xhigh · ~90 min
 
-- 6.1 **12 palettes** or more, by genre and mood (drama, thriller, horror, comedy, romance, documentary, sci-fi, period, family, festival-arthouse, plus your own). OKLCH values; each role's job written beside it; contrast checked by the tool; a light and a dark version of each; a name that isn't a cliché.
-- 6.2 **10 font pairs** or more, chosen by genre and tested on the sample projects' real titles and body copy, not on pangrams. Only fonts free on Google Fonts under OFL that you have reason to believe are in Canva's library; each with `canva_verified: false` and a note on why you believe it's there. One job per face. Write `docs/fonts-to-verify.md`: the exact list a person checks in Canva, on a free account, in one sitting.
+- 6.1 **24 palettes** or more, two or more per genre (drama, thriller, horror, comedy, romance, documentary, sci-fi, period, family, animation, crime, festival-arthouse, plus your own), each pair within a genre a genuinely different answer. OKLCH values; each role's job written beside it; contrast checked by the tool; a light and a dark version of each; a name that isn't a cliché.
+- 6.2 **20 font pairs** or more, at least one strong pair for every genre, chosen and tested on the sample projects' real titles and body copy, not on pangrams. Only fonts free on Google Fonts under OFL that you have reason to believe are in Canva's library; each with `canva_verified: false` and a note on why you believe it's there. One job per face. Write `docs/fonts-to-verify.md`: the exact list a person checks in Canva, on a free account, in one sitting.
 - 6.3 **Size scales S, M and L** tuned against the layouts: S for dense documents read on screens, M for presenting, L for big-room projection and phones.
 - 6.4 A specimen page per pair (render, review), and a palette sheet with every palette on three layouts each.
 
@@ -443,13 +482,14 @@ Done when: every palette passes contrast in both versions, every pair has a spec
 
 ---
 
-### Phase 7. Structure planner, deck recipes and the share code · Sol xhigh · ~60 min
+### Phase 7. Structure planner, deck recipes, genre logic and the share code · Sol xhigh · ~90 min
 
-- 7.1 **Deck recipes** for six deck types (short, feature, series, documentary, lookbook, festival or grant application) plus the one-sheet: the pages in order, a reason per page, optional pages, and the spares section at the end (divider, two blank grids, an image, a quote).
-- 7.2 **The planner** (`src/planner/`): a few questions (deck type, length lean or expansive, has stills or not, has cast attached or not, the room: pitch meeting, email, festival portal) → a page list with reasons, each page mapped to layouts. Deterministic, explainable: every page says why it's there.
+- 7.1 **Deck recipes** for seven deck types (short, feature, series, limited series, documentary, lookbook, festival or grant application) plus the one-sheet: the pages in order, a reason per page, optional pages, and the spares section at the end (divider, two blank grids, an image, a quote).
+- 7.1b **Genre logic** for 12 genres or more: how each genre changes the deck (a horror deck holds back its monster and leans on tone and sound; a comedy deck shows its voice on page two; a documentary earns trust with access and ethics before story). Each genre: page additions and removals, which families and masters it prefers, palette and font pair defaults, pacing (where the quiet pages go), each with its reason.
+- 7.2 **The planner** (`src/planner/`): six questions (deck type, genre, length lean or expansive, has stills or not, has cast attached or not, the room: pitch meeting, email, festival portal) → a page list with reasons, each page mapped to its best master and variant for the answers. At least 60 rules, each written as data with its reason, so the planner explains every page ("why this page is here, why this layout"). Deterministic. Test that every combination of answers produces a complete, renderable deck.
 - 7.3 **The share code** (`src/code/`): encodes library version, deck type, palette, font pair, scale, light or dark, and the chosen layout per page. Short, readable, versioned (starts `CO1-`), checksummed, case-insensitive, no confusable characters. Round-trip tests on thousands of seeded combinations; a decode of a bad code says what's wrong in plain words.
 
-Done when: each deck type plans a full deck that renders end to end with its sample project, and the share code round-trips every planned deck.
+Done when: every deck type × genre plans a full deck that renders end to end with a sample film, every page in every plan carries its reason, and the share code round-trips every planned deck.
 
 ---
 
@@ -514,12 +554,12 @@ Done when: every page renders with no console errors at all four widths, the pic
 
 Each task below goes to the `polisher` subagent (Astra, xhigh; Section 3 has the fallbacks), one task per spawn, with the files it owns. You review each diff and run the gauntlet on the result. This is a taste pass, not a feature pass: make what exists better, add nothing new.
 
-- 12.1 **Layouts:** the weakest 15 layouts by their review scores: rework them until each scores 4 or more on every line of the detail pass. Re-render every batch's contact sheet.
+- 12.1 **Layouts:** the weakest 20 masters by their review scores, one family per `polisher`: rework them until each scores 4 or more on every line of the detail pass, then regenerate and re-cull their variants. Re-render every family's contact sheet.
 - 12.2 **Type:** every display and title setting looked at on real words: breaks, rag, lone words, optical alignment of big type to the grid, real quotes and apostrophes, one size per role.
 - 12.3 **Palettes and plates:** the whole set on one sheet: are any two palettes the same idea? Is every plate's grade one family?
 - 12.4 **Copy:** every word we wrote (placeholders, teaching notes, site, guides, sample projects) read once, aloud in your head, in the studio's voice: plain, compact, warm, US spelling, no em dashes, no hype.
 - 12.5 **Site:** the home's first screen, the picker's flow, motion (purposeful, short, reduced-motion respected), phone widths.
-- 12.6 **The whole:** one master contact sheet of the best 24 pages across deck types. Look for flow and balance. Fix what breaks the set.
+- 12.6 **The whole:** one contact sheet of the best 40 pages across deck types and genres. Look for flow and balance. Fix what breaks the set.
 
 Done when: no line of the detail pass scores under 4 on any reviewed page, the master contact sheet is committed, and the critic's last report is answered.
 
@@ -547,7 +587,7 @@ Write `codex/MORNING.md`, for Kay, short, plain, led by the result. Bullets led 
 - **Not verified:** everything that only a person or a run inside Canva can prove (fonts in Canva's library on a free account, the adapter at run time, PPTX import into Canva, phones in hand).
 - **Decisions made overnight:** the big ones, with a link to `notes/decisions.md`.
 - **I'd still improve:** the three weakest things, honestly.
-- **Numbers:** layouts, palettes, pairs, tests, site page weight, run start and end times (UTC and IST).
+- **Numbers:** families, masters, kept and culled variants, palettes, pairs, genres, planner rules, tests, site page weight, run start and end times (UTC and IST).
 
 Update `notes/handover.md` so it's true. Commit (and push, if pushing works). Then go to the Deep queue if time remains. **Only when the 12 hours are up**, write your final answer in the task: the contents of `codex/MORNING.md`, so Kay reads it first.
 
@@ -557,17 +597,17 @@ Update `notes/handover.md` so it's true. Commit (and push, if pushing works). Th
 
 Take these in order. Each goes through the same loop and review. None is padding: each makes the library more useful to a real filmmaker. Stop adding at 12 hours.
 
-1. **Layout batch 6:** 12 more layouts for gaps the critic named (documentary access and ethics; animation; music video treatment; commercial director's treatment).
-2. **One-sheet and poster formats:** A4 and US Letter portrait one-sheets, each with its own grid derived the same way; print-to-PDF editions.
-3. **Phone reading view** for a built deck (stacked, not shrunk), from the same engine.
-4. **Palette from a still:** in the browser, pick a palette from the user's own film still, assigning roles by rule (darkest legible as ink, etc.), contrast-checked.
-5. **Slide check:** a tool that takes a built deck and reports copy fit, contrast, lone words, picture repeats, folio match and PDF size targets (small about 5 MB, email under 20 MB).
-6. **Layout batches 7 and 8:** 12 each, from the wildcards that scored best and the gaps the whole-library gauntlet found.
-7. **Contributor kit:** `CONTRIBUTING.md`, a layout authoring guide with a worked example, a check that runs on one layout file, and issue templates.
-8. **Translation-ready site strings** (one strings file, English only for now).
-9. **Golden-image tests:** pixel snapshots of 20 key pages so a later change can't silently move anything.
-10. **More palettes and pairs**, up to 20 and 16, each earning its place by a genre the set doesn't serve yet.
-11. **When the queue is empty:** take the 10 weakest pages by their last scores and run them through the gauntlet again, from a fresh idea where polishing has stalled. Repeat until the 12 hours are up. There is always a weakest page.
+1. **Grow the bank, family by family:** more masters for the beats the whole-bank gauntlet found thin, then their variants, each family re-gauntleted. Toward the stretch numbers: 160 masters, 1,000 kept variants.
+2. **New families:** animation (style frames, character turnarounds), music video treatment, commercial director's treatment, podcast or audio drama, game narrative pitch. Each with its guide entry, masters, variants and gauntlet.
+3. **One-sheet and poster formats:** A4 and US Letter portrait one-sheets, each with its own grid derived the same way; print-to-PDF editions; their own masters.
+4. **Phone reading view** for a built deck (stacked, not shrunk), from the same engine.
+5. **Palette from a still:** in the browser, pick a palette from the user's own film still, assigning roles by rule, contrast-checked.
+6. **Slide check:** a tool that takes a built deck and reports copy fit, contrast, lone words, picture repeats, folio match and PDF size targets (small about 5 MB, email under 20 MB).
+7. **More palettes and pairs,** toward 32 and 24, each earning its place by a genre or mood the set doesn't serve yet.
+8. **More genres in the planner,** toward 16, each with its logic and reasons.
+9. **Contributor kit:** `CONTRIBUTING.md`, a master authoring guide with a worked example, a check that runs on one layout file.
+10. **Golden-image tests:** pixel snapshots of 40 key pages so a later change can't silently move anything.
+11. **When the queue is empty:** take the 10 weakest masters by their last scores and run them through the gauntlet again, from a fresh idea where polishing has stalled, then regenerate their variants. Repeat until the 12 hours are up. There is always a weakest page.
 
 ---
 

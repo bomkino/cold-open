@@ -39,3 +39,11 @@
 > I want the final output to be extremely considered, well thought out. And very robust. Many layouts and reason for layouts and what not.
 >
 > So, do well. Give it ambition. Give it a real task. Give it a robust plan and a north star goal. And ask it to gauntlet loop till it gets there.
+
+## 2026-12-09 17:51
+
+> It will build a super duper overwhelming template bank and logic choices and such and many many options? All beautiful?
+
+## 2026-12-09 17:53
+
+> No. I want an overwhelming bank that is also fucking strong. I want both. 12 hours is more than enough to get it.
