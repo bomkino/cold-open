@@ -2,6 +2,10 @@
 
 *One line per decision, newest first: the date, the decision, why, and who made it. Write it the moment it's made. A decision without its reason gets re-argued. For a decision that's hard to undo, add what it costs if it's wrong.*
 
+- 2026-12-09 Cold Open is the builder from the 5 Dec study (deck type, palette, font pair and size give a whole deck, in Canva or as PPTX), built on one open JSON layout library; the overnight run starts it. Why: Kay asked for "all the layout and so much more", which matches the study, not hand-made templates alone. (Claudie Intern, for Kay to confirm)
+- 2026-12-09 The overnight run works on `codex/overnight-1` with a draft PR, never on `main`. Why: pushes to `main` deploy the site, and twelve unattended hours deserve a review before they land. (Claudie Intern)
+- 2026-12-09 Canvas 1920 × 1080 for the library. Why: Canva's presentation size and PowerPoint's default; the studio's wider house canvas suits its own decks, not a public template. (Claudie Intern)
+- 2026-12-09 Everything Cold Open makes is CC0 1.0, code included (the 5 Dec study had proposed MIT for code). Why: Kay, 9 Dec: "This will be open source. CC0." (Kay)
 - 2026-12-09 The repo is public and keeps no studio setup files and no copy of the Drive map; its history was rewritten to drop the ones the template copied in. Why: it's public, and those files are the studio's. (The coordinator)
 - 2026-12-09 The site is `cold-open-templates.pages.dev`. Why: `cold-open.pages.dev` and `coldopen.pages.dev` belong to other Cloudflare users. (The coordinator)
 - 2026-12-09 The licence is CC0 1.0 (`LICENSE`). Why: "This will be open source. CC0." Hard to undo: anything released under CC0 stays free for anyone. (Kay)

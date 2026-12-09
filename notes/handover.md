@@ -13,8 +13,8 @@
 
 ## Where things stand
 
-- Last landed: this notes fill, 9 Dec 2026. Before it, the starter, the placeholder page and the CC0 `LICENSE`.
-- No templates yet, and the brief is thin.
+- Last landed: `CODEX_BRIEF.md` and `codex/`, the brief for a 12-hour unattended Codex run (9 Dec 2026). Codex works on `codex/overnight-1`, tracks itself in `codex/STATE.md` and reports in `codex/MORNING.md`. Before it: this notes fill, 9 Dec 2026. Before it, the starter, the placeholder page and the CC0 `LICENSE`.
+- No templates yet. Working scope (for Kay to confirm): the builder from the 5 Dec study, one open layout library with HTML, PPTX and Canva renderers.
 - Now, next and blocked: in `tasks.md`, so they live in one place.
 
 ## Rules that must survive

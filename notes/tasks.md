@@ -4,6 +4,7 @@
 
 ## Now
 
+- [ ] Overnight Codex run from `CODEX_BRIEF.md`: layout system, library, tools, PPTX, site, references, QA; everything except hands-on Canva work. Codex works on `codex/overnight-1` and reports in `codex/MORNING.md` (Kay, 2026-12-09)
 - [ ] Get Kay's full description of Cold Open and save it word for word in `kay-words.md` (leave out anything private: this repo is public)
 
 ## Next
@@ -23,4 +24,5 @@
 
 ## Log
 
+- 2026-12-09 17:50 `CODEX_BRIEF.md` and `codex/` (state, precedents, review sheet) written for a 12-hour unattended Codex run.
 - 2026-12-09 16:05 Notes filled. No templates yet; waiting on Kay's brief.

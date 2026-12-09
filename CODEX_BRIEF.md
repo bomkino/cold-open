@@ -1,0 +1,483 @@
+# Cold Open: the overnight brief
+
+*For Codex, running unattended for about 12 hours. Written 9 Dec 2026 by Claudie Intern for Kay at pitch.dog. Everything you need is in this file and the three files it points to. Read it all once before you touch anything.*
+
+> **For Kay, to start it:** in Codex, pick GPT-6.2 Sol, reasoning Extra High, with full access and no approval prompts (an unattended run stops at the first prompt). Then paste:
+>
+> `Clone github.com/bomkino/cold-open if it isn't here yet, then read CODEX_BRIEF.md in it and run it to the end, unattended, resuming from codex/STATE.md.`
+>
+> To resume or move the polish onto Astra later, use the resume line at the top of `codex/STATE.md`.
+
+---
+
+## 0. Start here, every time
+
+You will be started, restarted, compacted or resumed. Each time, before anything else:
+
+1. `git fetch origin` and check out the run branch `codex/overnight-1` (create it from `origin/main` if it doesn't exist yet). Pull it.
+2. Read `codex/STATE.md`. It is the run's memory. If it shows a phase in progress, **resume from the exact task it names**. Never restart a finished phase.
+3. Read `AGENTS.md` (the project's standing rules; they bind you too), then `notes/handover.md`.
+4. Run `date -u` and write the time into `codex/STATE.md` under "Sessions".
+5. Carry on with the next unchecked task.
+
+The run's support files:
+
+| File | What it's for |
+|---|---|
+| `codex/STATE.md` | Your progress file. Update it after every task, commit it with the work |
+| `codex/PRECEDENTS.md` | What pitch.dog has learned making film and TV decks. Methods and taste notes to weigh, not rules |
+| `codex/REVIEW.md` | The review loop and the detail pass sheet you fill in after every phase |
+
+---
+
+## 1. The mission
+
+**Cold Open** is pitch.dog's free, open-source tool that builds a beautiful film or TV pitch deck. You pick a deck type (short film, feature, series, lookbook, festival or grant application, one-sheet), then a palette, a font pair chosen by genre and a text size, and it builds the whole deck, with teaching placeholders and spare slides, into Canva (later, through a Canva app) or as a PPTX for PowerPoint, Keynote and Google Slides. No account, no email gate, no tracking. Everything is CC0 1.0.
+
+A cold open is the scene before the titles that hooks you. A deck's opening has the same job. The bar: a filmmaker can pitch a short, a feature, a series or a festival application **without needing anyone**, and the deck looks as if a studio that cares about every pixel made it.
+
+**Tonight you build everything except the hands-on Canva work.** That means:
+
+- the design system: canvas, grid, type scale, colour roles, the layout schema;
+- the layout library itself: real layouts, designed, rendered and critiqued;
+- palettes, font pairs, size scales, genre tags;
+- sample film projects with real copy, so every layout is judged on real words;
+- the tooling: an HTML renderer, validators, a copy-fit measurer, a contact-sheet maker, one check command;
+- the structure planner, the share code, Scrim (the gradient tool) and the background maker;
+- our own PPTX writer;
+- a Canva adapter as pure, type-checked code that is never run;
+- the site: picker, gallery, tools and docs;
+- references research, with links and licences;
+- QA at every step, and a polish pass at the end.
+
+**Not tonight:** logging in to Canva, running anything inside Canva, the Canva Developer Portal, uploading anything anywhere, submitting anything for review, or touching any account.
+
+---
+
+## 2. Hard rules (these never bend)
+
+1. **The repo is public.** Nothing private goes in, in files or commit messages: no names of people beyond Em, Jen and Kay; no clients or client material; no names of other studio projects; no private links (Canva share links, Drive, claude.ai); no machine paths (`/Users/...`, `/mnt/...`); no emails, keys, tokens, passwords, money or contracts. `tools/privacy-sweep` (you write it in Phase 4) must pass before every push from Phase 4 on.
+2. **No secrets in git.** None exist for this run; you need none. If a tool asks for a key, skip that tool.
+3. **Send nothing outside the studio.** No emails, posts, issues or comments on other people's repos, form submissions, uploads to third-party services, online converters or paste sites. Fetching public pages to read them is fine. Pushing to `bomkino/cold-open` is fine.
+4. **Everything is CC0 1.0.** Put in only what we own outright, or what a licence clearly allows, with that licence file beside it (fonts under OFL, for instance). Never commit other people's images, decks or screenshots of their work: references are links and notes (see Phase 1).
+5. **We build it ourselves.** Canva and its SDK are the only outside pieces of the product. **No runtime dependencies at all**: the renderers, PPTX writer, zip writer, colour maths, noise, share code and site are our own code. Dev-only tools are fine: TypeScript, Playwright (for screenshots), and `@canva/design` / `@canva/asset` type definitions for type-checking the adapter. Node's own `node:test` is the test runner. No UI frameworks on the site: plain HTML, CSS and TypeScript compiled to JS.
+6. **Deterministic.** Every tool is a fixed rule: the same input gives the same output. No AI calls inside the product, no randomness without a seed.
+7. **Keep the site `noindex`.** Keep `<meta name="robots" content="noindex">` on every page and `X-Robots-Tag: noindex` in `public/_headers`. Going public is Kay's call.
+8. **Don't merge to `main`.** Work on `codex/overnight-1`. Open a draft pull request into `main` and leave it for Kay. (Pushes to `main` deploy the live site.)
+9. **Never ask, never wait.** Kay is asleep. When a choice comes up, make it, write it in `notes/decisions.md` as "(Codex, overnight)" with the reason, and carry on. Only the Section 2 rules stop you.
+10. **Don't touch these:** `LICENSE`, `notes/kay-words.md` (Kay's own words), anything under `.claude/`.
+11. **Label what's unverified.** Anything that depends on Canva (a font existing in Canva's library, free-plan availability, SDK behaviour at run time) is marked `unverified` in data and docs until a person checks it in Canva.
+12. **US spelling.** Studio voice for all words we write: plain, compact, warm, no hype, no exclamation marks, no em dashes.
+
+---
+
+## 3. How the run works
+
+### Time
+
+- Record `RUN_START` (UTC, from `date -u`) in `codex/STATE.md` when Phase 0 starts. It never changes after that.
+- **The run lasts 12 hours from `RUN_START`.** You are not done before that unless every phase and every item in the Deep queue (Section 8) is done and meets its done criteria. Finishing a phase is never a reason to stop: take the next task.
+- **Polish gets its time.** At `RUN_START` + 8h30m, wherever you are, finish the task in hand, write the rest of the current phase into "Left over" in `STATE.md`, and start Phase 12. Phases 12 to 14 always run.
+- Time estimates per phase are guesses. When a phase overruns by half again, finish its core done criteria, move the extras to "Left over", and go on.
+
+### Models
+
+Each phase header names its model. Most phases are **GPT-6.2 Sol, reasoning effort xhigh**. The polish phases (12 to 14) are **GPT-6.2 Astra, reasoning effort xhigh**.
+
+- If you can spawn subagents with a chosen model, run each polish task in Phases 12 to 14 as a subagent on GPT-6.2 Astra at xhigh, then review its diff yourself before committing. Give the subagent the task, the files it owns, and `codex/REVIEW.md`.
+- If you can't choose a subagent's model, do the polish yourself and write "Polish ran on [model]" in `STATE.md`. Kay can resume on Astra later with the resume line at the top of `STATE.md`.
+- Subagents are welcome anywhere work splits cleanly (reference hunting by topic, one layout batch per agent). Never let two agents write the same file. Only the main agent writes `codex/STATE.md` and `notes/`.
+
+### Commits and pushes
+
+- Commit after every task, and at least every 30 minutes. Commit by path. Messages say what and why, in plain words, e.g. `Layouts batch 2: twelve story and character pages, critiqued twice`.
+- Push after every commit: `git push -u origin codex/overnight-1`. On a network error, retry 4 times with 10, 20, 40, 80 s waits. If pushing is impossible in this environment, keep committing locally and note it in `STATE.md`.
+- `codex/STATE.md` goes into every commit, so a fresh clone can resume.
+- At the end of Phase 0, open a **draft** pull request from `codex/overnight-1` into `main` titled `Cold Open: overnight build`, if `gh` works here. Update its description at each phase end with the phase summary. If `gh` doesn't work, skip it and say so in the morning report.
+
+### The loop for every task
+
+1. Mark the task in progress in `STATE.md`.
+2. Do it.
+3. Run `npm run check` (from Phase 4 on).
+4. Render and look (Section 4), when it produces anything visual.
+5. Tick it in `STATE.md`, with one line of evidence (a path, a test count, a contact sheet).
+6. Commit and push.
+
+### When something fails
+
+- A download or a tool fails: try another route twice (another mirror, another method, writing it ourselves). Then log it under "Blocked" in `STATE.md` with what you tried, and move to the next task.
+- Never mock, fake or guess a result to make a check pass. An honest "not done, because" is worth more than a green tick.
+- Never disable, skip or weaken a test or check to get green.
+
+### Keeping the notes
+
+At each phase end, update the project's notes (single writer: you):
+
+- `notes/tasks.md`: what landed, with the commit;
+- `notes/decisions.md`: every design call, with its reason;
+- `notes/learnings.md`: what would save the next person five minutes;
+- `notes/journey.md`: what we looked at, noticed and chose;
+- `notes/handover.md`: replace stale lines so it's true when you stop.
+
+---
+
+## 4. The review loop (after every phase, and after every layout batch)
+
+Full sheet: `codex/REVIEW.md`. In short:
+
+1. **Render.** Every page or screen the phase touched, at full size (1920 × 1080 for slides), with Playwright and Chromium, into `build/renders/` (not committed).
+2. **Contact sheet.** All of them at once on one sheet, plus a thumbnail sheet at 480 px wide per slide (the size a deck is judged at in a grid). Save JPEGs under 500 KB to `codex/reviews/<phase>/` (committed, so Kay can see the night in the morning).
+3. **Automated checks.** `npm run check` green: schema, copy fit, grid snap, minimum type size, contrast, lone words, privacy.
+4. **Eyes.** Open the contact sheet, then each page at full size, then zoomed crops of corners, baselines and picture edges. Look at the image files; don't reason about what they probably show.
+5. **Detail pass.** Fill in the sheet in `codex/REVIEW.md` into `codex/reviews/<phase>/review.md`: edges, rhythm, type, finish, soul, the whole. Score each 1 to 5 and name the worst offender for each.
+6. **Fix and repeat.** Fix everything below 4. Re-render. Up to 3 rounds per phase; after that, log what's left in "I'd still improve" and go on.
+7. **The fresh eye.** For layout batches and the site, spawn a read-only critic subagent with only the contact sheet, the page images and Section 5 below. Keep your reasoning out of its prompt, so it can't agree with you by default. Act on what it finds or write why not.
+
+---
+
+## 5. Taste: what we're steering away from
+
+Before you design anything, write down the generic defaults you're avoiding, and check the first render against them. Start with these, and add your own:
+
+- **The Canva-template look:** a centred title in a translucent black box over a stock photo; Montserrat and Open Sans; rounded corners and drop shadows; three equal icon cards; "Thank you!" on the last page.
+- **The startup deck:** purple-blue gradients, emoji bullets, everything centred, a logo wall.
+- **Grey placeholder boxes.** Grey boxes read as PowerPoint. Frames carry stand-in stills, and empty slots teach.
+- **Decoration without a job.** No ornaments, no "creative" angles that do nothing for the story.
+- **Smaller type to make it fit.** Crowding is fixed with fewer words, a different layout or a split, never smaller type.
+
+What we want instead: a film deck that feels like film. Some ideas to test, not rules:
+
+- **Picture slots at real aspect ratios** (2.39:1, 1.85:1, 1.66:1, 1.33:1) inside the 16:9 page, so a still sits like a frame from the film, letterbox and all.
+- **Title-card type:** the logline set the way a film sets its title; a credits block set like a real billing block, in a condensed face, tightly leaded.
+- **Folios as timecode or reel and scene numbers**, where a deck type suits it.
+- **One idea per page**, big type, generous quiet, and a pulse from dense pages to quiet ones.
+- **Colour with a job:** each palette names which colour is the night, which is the warmth, which is the warning.
+- **Teaching placeholders** written like a good producer's notes: what goes here, how many words, an example, and an honest caveat ("Casting references only: don't imply attachment").
+
+**The soul check, per page:** name the one choice on it that only Cold Open would make. If there isn't one, rework the page.
+
+Taste notes from the studio's past decks are in `codex/PRECEDENTS.md`. Read it before Phase 2. They're precedents, not rules: your taste leads.
+
+---
+
+## 6. The architecture (target shape)
+
+```
+cold-open/
+  CODEX_BRIEF.md            this file
+  codex/                    run state, precedents, review sheet, reviews/<phase>/
+  references/               README.md table + one notes.md per topic (links only)
+  library/                  THE OPEN LAYOUT LIBRARY (data, CC0)
+    schema/                 JSON Schemas: layout, palette, fontpair, scale, deck-recipe, sample-copy
+    tokens/                 canvas.json, grid.json, type-roles.json, colour-roles.json
+    layouts/                one JSON file per layout: <family>/<id>.json
+    palettes/               one JSON per palette
+    fontpairs/              one JSON per font pair
+    scales/                 S.json, M.json, L.json
+    recipes/                one JSON per deck type (structure planner input)
+    samples/                sample projects: copy per deck type
+    plates/                 our own stand-in stills and overlay PNGs (generated, CC0)
+  fonts/                    OFL preview copies of the Canva-library fonts we use, each with OFL.txt
+  src/
+    engine/                 pure TypeScript: resolve layout + palette + pair + scale + copy -> positioned boxes
+    render-html/            boxes -> HTML/CSS (site previews, screenshots, print-to-PDF)
+    render-pptx/            boxes -> PPTX (our own OOXML + our own zip writer)
+    render-canva/           boxes -> Canva addPage payloads (pure data; type-checked; never run)
+    code/                   share code: encode/decode, versioned, checksummed
+    colour/                 OKLab/OKLCH maths, contrast, palette from an image
+    scrim/                  gradient engine: eased, OKLab-interpolated, dithered, grained
+    backdrop/               background maker engine (WebGL2, with a Canvas 2D fallback)
+    planner/                structure planner: deck type + answers -> page list with reasons
+    site/                   site source (HTML templates, CSS, TS)
+  tools/                    check scripts, contact sheets, privacy sweep, build-site
+  test/                     node:test suites
+  public/                   the built site, committed (Pages serves it as is, no build step)
+```
+
+Two principles carry all of it:
+
+- **One engine, three renderers.** The engine turns a layout plus choices plus copy into positioned boxes in px on the canvas. Each renderer only draws boxes. So the HTML preview, the PPTX and the Canva page agree, and the engine has no imports from Canva, the DOM or Node.
+- **Slots use roles, never raw values.** A layout says "title, type role `display`, colour role `ink-on-picture`"; the palette and font pair fill the values. A layout never names a font or a hex colour.
+
+---
+
+## 7. The phases
+
+Each phase lists its model, rough time, tasks and **done criteria**. A phase is done only when every done criterion is met and its review is written. Tick tasks in `codex/STATE.md` as you go.
+
+---
+
+### Phase 0. Set up and look around · Sol xhigh · ~30 min
+
+Tasks:
+- 0.1 Read this brief, `codex/PRECEDENTS.md`, `codex/REVIEW.md`, `AGENTS.md`, `notes/`. Record `RUN_START`.
+- 0.2 Check the machine: `node -v` (need 20 or later; 24 preferred), `npm -v`, CPU and memory (`nproc`, `free -g`, or `sysctl hw.memsize hw.ncpu` on a Mac), free disk. Scale parallel work to what you find. Write it in `STATE.md`.
+- 0.3 Set up the toolchain: `package.json` (private: true, license CC0-1.0, no runtime dependencies), `tsconfig.json` (strict), dev dependencies TypeScript and Playwright; get a Chromium for Playwright. Add `.nvmrc`. Extend `.gitignore` with `build/`, `references/_local/`, `node_modules/`.
+- 0.4 Scripts: `npm run build`, `npm test`, `npm run check` (starts as tests + typecheck; grows in Phase 4), `npm run render`, `npm run site`.
+- 0.5 Check network access: can you fetch `https://fonts.google.com`, `https://github.com`, `https://registry.npmjs.org`, `https://www.canva.dev/docs/apps/`, `https://commons.wikimedia.org`? Record which answer. Plan around the ones that don't.
+- 0.6 Create branch `codex/overnight-1`, first commit, push, open the draft PR.
+
+Done when: `npm run check` runs green on an empty test, a trivial page renders to PNG with Playwright, the branch is pushed, and `STATE.md` shows the machine, the network and `RUN_START`.
+
+---
+
+### Phase 1. Hunt references · Sol xhigh · ~90 min (subagents welcome, one per topic)
+
+Find real precedents before designing. Look widely, open each one, and keep only what teaches something.
+
+Topics (one folder each under `references/`):
+1. `film-decks/`: published pitch decks and lookbooks for real films and series (show bibles, lookbooks shared by their makers, decks shown in interviews or on filmmaking sites). At least 15.
+2. `title-design/`: title sequences and title cards, credits and billing blocks, film posters' type. At least 12.
+3. `editorial-grids/`: grid systems and their canon (Müller-Brockmann, the Vignelli Canon, Swiss and editorial magazine grids, modern web grid writing). At least 8.
+4. `template-products/`: deck template products and builders (Canva's own presentation templates, Google Slides and Keynote themes, Pitch, Gamma, Beautiful.ai, popular free template sites). What they get right, and the defaults we refuse. At least 10.
+5. `open-tech/`: open-source slide and layout tools (Slidev, Marp, reveal.js, Quarto, Typst), the Office Open XML spec (ECMA-376) and PresentationML references, open PPTX writers, Canva Apps SDK docs and starter kit. Study only: we write our own. At least 10.
+6. `colour-and-gradients/`: OKLab and OKLCH (Björn Ottosson's write-ups), easing gradients, dithering (ordered, blue-noise), film grain, film colour palettes, contrast (WCAG 2.2 and APCA). At least 10.
+7. `type-pairs/`: free fonts on Google Fonts that are likely in Canva's font library, good pairings for film genres, specimens. At least 15 candidate faces.
+8. `placeholder-stills/`: sources of truly free stills we could ship: public-domain film frames (US public domain only, with the reason it is public domain) and CC0 photo collections. At least 10 sources, licence checked on the source page. (Unsplash and Pexels licences are not CC0: list them as "not usable".)
+9. `canva-apps/`: Canva apps that build layouts or decks, Canva's app review and design guidelines, what reviewers reject. At least 6.
+
+For each reference, a row in `references/README.md` (Id, what it is, what to take from it, source link, date seen, use: "Study only" or "Cleared: [licence]"), and a few lines in that topic's `notes.md`: what the set taught us, and which two or three you'd show Kay.
+
+**Public repo rule:** commit links and notes only. Screenshots of others' work go to `references/_local/` (ignored by git), at most 1,600 px wide. Never commit them.
+
+Done when: every topic meets its count with live links (check each link answers), every row says what to take from it in a specific sentence ("the logline sits alone at 120 px on black, and the quiet makes it land", not "nice layout"), each `notes.md` names its two or three best, and a top-level `references/SYNTHESIS.md` turns the hunt into 10 to 15 concrete design moves for Cold Open, each traced to its references.
+
+---
+
+### Phase 2. Foundations: canvas, grid, type, colour, schema · Sol xhigh · ~75 min
+
+Tasks:
+- 2.1 **Canvas:** 1920 × 1080 px (16:9, Canva's presentation size and PowerPoint's default). All layout geometry is in px on this canvas. Write `library/tokens/canvas.json`.
+- 2.2 **Grid:** one config that every number derives from. A starting point to test, not a lock: 12 columns, 80 px margins, 40 px gutters, 110 px columns (150 px pitch), a 10 px fine step (it divides the margin, gutter, column and pitch), and rows derived from the same step. Change it if your tests argue otherwise, and stop the build on a fractional column. Write `library/tokens/grid.json` and a rendered grid overlay page.
+- 2.3 **Type roles:** display, title, subtitle, body, caption, label, stat, quote, folio, credits. Sizes per scale (S, M, L): body never below 24 px at 1920 wide (it's projected and read on phones); one size per role per scale; line heights and letter spacing per role, within Canva's limits (line height 0.5 to 2.5 em, letter spacing -0.2 to 0.8 em). Write `library/tokens/type-roles.json` and `library/scales/{S,M,L}.json`.
+- 2.4 **Colour roles:** paper, ink, ink-muted, accent, accent-ink, picture-scrim, rule, and the rest you need. Every role has a job written beside it. Contrast rules: ink on paper and body text at least WCAG AA (4.5:1); large display at least 3:1.
+- 2.5 **The schemas**, as JSON Schema files in `library/schema/`, with an example for each:
+  - `layout`: id, family, name, purpose (one line), deck types it suits, slots (each with role, colour role, box in grid units, word budget min and max, placeholder text, teaching note, example), picture frames (aspect ratio, focal point, fit), layers in order, background (colour role, plate or picture), variants (light and dark), tags.
+  - `palette`, `fontpair` (each face with its Google Fonts name, its Canva library name, `canva_verified: false`, licence, preview file, genre tags, why it works), `scale`, `deck-recipe` (deck type, page list with a reason per page, optional pages, the spares section), `sample-copy`.
+- 2.6 **Decision record:** `docs/decisions/0001-canvas-and-grid.md`, `0002-type-roles.md`, `0003-colour-roles.md`, `0004-layout-schema.md`. Each: the choice, the reason, what we looked at (link to references), what it costs if wrong.
+- 2.7 **Schema critique:** spawn a fresh read-only subagent to attack the schema: can it express every page a film deck needs? Can each renderer (HTML, PPTX, Canva `addPage`) honour every field? What breaks at S vs L? Fix what it finds.
+
+Done when: the schemas validate their examples, a specimen page renders each type role at S, M and L on the real grid, the decision records exist, and the schema critique is answered in writing.
+
+---
+
+### Phase 3. Sample projects with real copy · Sol xhigh · ~60 min
+
+No layout is judged on lorem ipsum. Write four fictional film projects with complete, original copy (ours, CC0), each in the studio's voice and written to the word budgets the layouts will carry:
+
+1. A **short film** (drama, 12 minutes).
+2. A **feature** (a genre film: thriller or horror).
+3. A **series** (a half-hour comedy, with a series engine and future seasons).
+4. A **documentary** (feature doc, with access and ethics pages).
+
+Each gets: title, logline, creator's note, synopsis (short and long), facts row (format, runtime, genre, stage, budget band, locations), story or episode pages, one page per main character (4 to 6), relationships, tone, world, themes, sound, visual references described in words, why now, comps (invented titles, never real ones), the ask, team bios (invented people), contact (an obviously fake address like `hello@example.com`), and festival or grant fields for one of them.
+
+Rules: invented names only, no real people, no real productions. US spelling. Write `library/samples/<project>.json` against the `sample-copy` schema, with each block's word count.
+
+Also write a **lean** and an **expansive** version of the story pages for one project (about 65 and 100 words a page), to test both ends of every word budget.
+
+Done when: all four validate, every block has a word count, a read-through finds no lorem, no cliché loglines ("In a world where..."), and the copy would make you want to see the film.
+
+---
+
+### Phase 4. Tooling: the engine, the HTML renderer and the checks · Sol xhigh · ~90 min
+
+Tasks:
+- 4.1 `src/engine/`: resolve(layout, palette, fontpair, scale, copy) → boxes (x, y, w, h in px; role; resolved font, size, line height, letter spacing, colour; text; frame and plate refs; layer order). Pure, deterministic, no DOM.
+- 4.2 `src/render-html/`: boxes → a self-contained HTML page at 1920 × 1080 (fonts from `fonts/`, plates from `library/plates/`). A whole deck → one HTML file with a page per slide that prints to PDF at the right size.
+- 4.3 **Fonts for previews:** download the OFL fonts you chose candidates for in Phase 1 into `fonts/<family>/` with `OFL.txt` beside each. Static weights you need only. Our previews never call a font CDN.
+- 4.4 `tools/fit`: measure every text box in a real browser (Playwright) with real copy at every scale: overflow, line count, lone last words (a last line of one short word), and slack (lines left). Output a JSON report.
+- 4.5 Checks, each a script under `tools/`, all run by `npm run check`:
+  - schema validation of everything in `library/`;
+  - grid snap: every box edge on the fine grid, or listed in the layout as an intentional break;
+  - minimum type: nothing under the role floor, body never under 24 px;
+  - contrast: every text role against its resolved background, including on picture scrims (sample the plate under the box);
+  - copy fit: every layout × scale × sample project fits, or the failure says which box, by how many lines;
+  - lone words and bad breaks in display and title roles;
+  - privacy sweep (`tools/privacy-sweep`): no emails except `@example.com`, no `canva.link`, `canva.com/design`, `drive.google`, `docs.google`, `claude.ai` links, no `/Users/` or `/mnt/` paths, no strings shaped like keys or tokens, across files and the last 50 commit messages;
+  - licence check: every file under `fonts/` sits beside its licence; every plate has a manifest row with source and licence;
+  - determinism: building twice gives identical bytes.
+- 4.6 `tools/contact-sheet`: renders a set of pages to PNG and composes a contact sheet (HTML grid screenshotted by Playwright: no image libraries needed), with labels (layout id, scale, palette).
+
+Done when: one hand-made test layout renders with each sample project at S, M and L; `npm run check` is green and catches a deliberately broken layout of each kind (write those as failing fixtures that the tests expect to fail); a contact sheet exists.
+
+---
+
+### Phase 5. The layout library v1 · Sol xhigh · ~3 h (the heart of the night)
+
+Design at least **48 layouts** in **4 batches of 12**, each batch through the full review loop (Section 4) including the fresh-eye critic before the next batch starts.
+
+Families (aim for this spread; adjust with reason):
+- **Openers (6):** cover with full-bleed still; cover as title card on colour; cover with letterbox frame; title-sequence style; logline card; creator's note.
+- **Story (8):** synopsis short; synopsis long (two columns); story in acts; episode list; series engine; future seasons; a pull-quote page; a "why now" page.
+- **People (8):** one character with portrait frame; character with a quote; two characters in relation; ensemble grid (4 and 6); relationships map built from shapes; dream cast (with the caveat); director or creator bio.
+- **World and look (8):** world with one big still; mood board grids (3, 5 and 7 frames at film ratios); tone in words; visual references in words; sound and music; locations.
+- **Facts and the ask (8):** facts row; comps (3 and 4); budget band and schedule built from shapes and text (no tables: Canva's `addPage` can't place them); the ask; festival and grant fields; team; contact and closing.
+- **Spares and dividers (6):** section divider; blank grid (two variants); single image; quote; the "start here" page that teaches how to use the deck (and the hand-edit gradient recipe).
+- **Plus 4 wildcards:** your best ideas from the references synthesis.
+
+Each layout:
+- a JSON file against the schema; slots with word budgets measured on the real copy, with a line of slack, or flagged loudly as zero slack;
+- teaching placeholders: what goes here, the word budget, an example, the honest caveat;
+- light and dark variants;
+- renders cleanly with all four sample projects at S, M and L (copy fit green), or declares which deck types it's for.
+
+Per batch: render all × 3 scales × 2 palettes; contact sheet; full-size look; detail pass; critic; fix; up to 3 rounds. Then commit the batch with its contact sheet in `codex/reviews/phase-5-batch-N/`.
+
+Done when: 48 or more layouts pass `npm run check`; every batch has a contact sheet, a filled review sheet and a critic report with responses; no two layouts are the same idea in a different size; every layout has a soul line in its review ("the one choice only this layout makes").
+
+---
+
+### Phase 6. Palettes, font pairs and sizes · Sol xhigh · ~60 min
+
+- 6.1 **12 palettes** or more, by genre and mood (drama, thriller, horror, comedy, romance, documentary, sci-fi, period, family, festival-arthouse, plus your own). OKLCH values; each role's job written beside it; contrast checked by the tool; a light and a dark version of each; a name that isn't a cliché.
+- 6.2 **10 font pairs** or more, chosen by genre and tested on the sample projects' real titles and body copy, not on pangrams. Only fonts free on Google Fonts under OFL that you have reason to believe are in Canva's library; each with `canva_verified: false` and a note on why you believe it's there. One job per face. Write `docs/fonts-to-verify.md`: the exact list a person checks in Canva, on a free account, in one sitting.
+- 6.3 **Size scales S, M and L** tuned against the layouts: S for dense documents read on screens, M for presenting, L for big-room projection and phones.
+- 6.4 A specimen page per pair (render, review), and a palette sheet with every palette on three layouts each.
+
+Done when: every palette passes contrast in both versions, every pair has a specimen on real words, and both sheets are reviewed and committed.
+
+---
+
+### Phase 7. Structure planner, deck recipes and the share code · Sol xhigh · ~60 min
+
+- 7.1 **Deck recipes** for six deck types (short, feature, series, documentary, lookbook, festival or grant application) plus the one-sheet: the pages in order, a reason per page, optional pages, and the spares section at the end (divider, two blank grids, an image, a quote).
+- 7.2 **The planner** (`src/planner/`): a few questions (deck type, length lean or expansive, has stills or not, has cast attached or not, the room: pitch meeting, email, festival portal) → a page list with reasons, each page mapped to layouts. Deterministic, explainable: every page says why it's there.
+- 7.3 **The share code** (`src/code/`): encodes library version, deck type, palette, font pair, scale, light or dark, and the chosen layout per page. Short, readable, versioned (starts `CO1-`), checksummed, case-insensitive, no confusable characters. Round-trip tests on thousands of seeded combinations; a decode of a bad code says what's wrong in plain words.
+
+Done when: each deck type plans a full deck that renders end to end with its sample project, and the share code round-trips every planned deck.
+
+---
+
+### Phase 8. Scrim and the background maker · Sol xhigh · ~90 min
+
+- 8.1 **Scrim engine** (`src/scrim/`): gradients that look made, not default: eased stops (not linear), interpolated in OKLab, dithered (blue noise or ordered) so dark fades don't band, with optional fine grain. Styles: bottom, side, corner, radial vignette, duotone. Colour from the palette or picked from the picture. Output: the finished picture, or the overlay alone as a transparent PNG. Test it renders banding-free on a 10-bit-like ramp (check by histogram of the output, and by eye on zoomed crops).
+- 8.2 **Overlay pack:** 40 or more eased, dithered PNG overlays generated by the engine at 1920 × 1080 in neutral black and white, so they recolour well; manifest with each one's settings. Ours, CC0. Keep the pack under 25 MB; if it can't be, commit a recipe file and the script that makes them, and only a sample.
+- 8.3 **Background maker** (`src/backdrop/`): procedural backgrounds in the deck's palette, written from scratch: grain, paper, soft light leaks, gradient meshes, halftone, scanlines, film-base. WebGL2 with a Canvas 2D fallback; seeded, so a seed and settings recreate a background exactly. 12 looks or more.
+- 8.4 **Stand-in stills:** the layouts need pictures that aren't grey boxes. Make a set of our own stand-in plates with the background maker (abstract, cinematic, graded per palette), and, if Phase 1 found clean sources, a small set of verified public-domain or CC0 stills (no identifiable private people; prefer places, objects, weather, crowds from behind), each resized to at most 1,920 px and 400 KB, with a manifest row: source page, author, licence, the reason it's public domain. When unsure about a licence, leave it out.
+
+Done when: Scrim and the background maker render their looks deterministically from seeds, the overlay pack and stand-in plates exist with manifests, the licence check is green, and the outputs are reviewed on a contact sheet and at 400 % crops for banding.
+
+---
+
+### Phase 9. Our own PPTX writer · Sol xhigh · ~90 min
+
+- 9.1 `src/render-pptx/`: boxes → a valid `.pptx`, written by us: the OOXML parts (presentation, slides, slide layouts and master, theme with the palette's colours and the pair's fonts, relationships, content types) and our own zip writer (store or deflate via Node's built-in `zlib`, CRC-32 ours).
+- 9.2 Text boxes with the right font names, sizes, line spacing, letter spacing, colour, alignment and autofit off; picture frames cropped to their aspect ratio around the focal point; shapes; plates as images; speaker notes carrying each slot's teaching note.
+- 9.3 Verify: the zip passes `unzip -t`; every XML part is well formed; if `python-pptx` is available, it opens the file and reads back every text run; if LibreOffice (`soffice`) is available, render the PPTX to PNG and put it side by side with the HTML render on a contact sheet. Write down every difference and fix what's ours.
+- 9.4 Fonts are referenced by name, never embedded. Write `docs/pptx.md`: what survives import into PowerPoint, Keynote, Google Slides and Canva, what's tested and what isn't.
+
+Done when: all six deck types export to PPTX from their sample projects, pass every check you could run here, and the side-by-side sheet (if LibreOffice ran) shows no difference you can fix.
+
+---
+
+### Phase 10. The Canva adapter, as code only · Sol xhigh · ~45 min
+
+Code only. Never run it inside Canva, never log in, never touch the Developer Portal.
+
+- 10.1 Add `@canva/design` and `@canva/asset` as dev dependencies, for their types only.
+- 10.2 `src/render-canva/`: boxes → the payloads Canva's `addPage` takes (background, title, elements with exact positions, text with per-paragraph font refs, sizes, line height and letter spacing, shapes, image elements from data URLs), plus the font-lookup step by name (`searchFonts` or `findFonts`) as a function that takes the lookup as a parameter, so the adapter stays testable without Canva.
+- 10.3 Respect what Canva can't do: no tables, no gradient fills (plates are images), no locking, shapes have an 8 px minimum height (draw thin rules as an 8 px box holding a 2 px path), page additions are rate-limited (plan a queue with retry and a progress callback).
+- 10.4 Type-check against the real SDK types; unit-test the payloads against fixtures; mark everything `unverified at run time` in `docs/canva-adapter.md`, with the list of things only a run inside Canva can prove.
+
+For SDK patterns, you may read the public sibling repo `bomkino/canva-type-app` (CC0), especially its branch `claude/project-thread-4dbf28`. Read for patterns; don't copy its Canva starter-kit files (they're under Canva's own licence).
+
+Done when: `npx tsc --noEmit` is clean against the real SDK types, every deck type converts to payloads that pass the fixture tests, and the docs list what's unverified.
+
+---
+
+### Phase 11. The site · Sol xhigh · ~2 h
+
+Build the Cold Open site into `public/`, from source in `src/site/`, with `npm run site`. Plain HTML, CSS and compiled TypeScript; no frameworks; no trackers; no third-party requests at all (fonts and everything else self-hosted). Keep `noindex` everywhere.
+
+Pages:
+- **Home:** what Cold Open is in one screen, in the studio's voice, with real rendered decks. The cold open of the site itself: make the first screen do what the name says.
+- **Build a deck (the picker):** deck type → the planner's questions → palette, font pair, size, light or dark → live previews of every page from the engine (rendered in the browser) → outputs: the share code, a PPTX download (built in the browser by our own writer), a print-ready PDF via the browser's print, and a "coming soon to Canva" note. Everything runs in the visitor's browser; nothing is uploaded.
+- **Layouts:** the whole library as a filterable gallery (family, deck type), each with its purpose, word budgets and teaching notes.
+- **Palettes** and **Type:** each palette and pair shown on real pages.
+- **Scrim:** drop in a picture (it stays in the browser), choose a style, colour and strength, export the picture or the overlay.
+- **Backgrounds:** the background maker, live, in your palette, with a seed you can share.
+- **Learn:** short guides, in the studio's voice: how to write each page of a film deck, word budgets, pictures (never cover faces; one grade per deck), the hand-edit gradient recipe for Canva, checking a deck before you send it.
+- **About and licence:** CC0, how to contribute a layout (JSON against the schema), credits for fonts (OFL) and any public-domain stills, and one quiet line about pitch.dog.
+
+Quality bar: fast on a phone (measure page weight and keep the home under 1 MB before fonts), keyboard and screen-reader friendly, reduced-motion respected, every link works (`tools/linkcheck`), no console errors. Render every page at 390, 768, 1280 and 1920 px wide, light and dark if you have both, and put them through the full review loop with the critic.
+
+Done when: every page renders with no console errors at all four widths, the picker makes a full deck and a PPTX that opens, links all work, `noindex` is everywhere, and the review and critic reports are answered.
+
+---
+
+### Phase 12. Polish · **Astra xhigh** · ~2 h (starts no later than RUN_START + 8h30m)
+
+Switch models here (Section 3). This is a taste pass, not a feature pass: make what exists better, add nothing new.
+
+- 12.1 **Layouts:** the weakest 15 layouts by their review scores: rework them until each scores 4 or more on every line of the detail pass. Re-render every batch's contact sheet.
+- 12.2 **Type:** every display and title setting looked at on real words: breaks, rag, lone words, optical alignment of big type to the grid, real quotes and apostrophes, one size per role.
+- 12.3 **Palettes and plates:** the whole set on one sheet: are any two palettes the same idea? Is every plate's grade one family?
+- 12.4 **Copy:** every word we wrote (placeholders, teaching notes, site, guides, sample projects) read once, aloud in your head, in the studio's voice: plain, compact, warm, US spelling, no em dashes, no hype.
+- 12.5 **Site:** the home's first screen, the picker's flow, motion (purposeful, short, reduced-motion respected), phone widths.
+- 12.6 **The whole:** one master contact sheet of the best 24 pages across deck types. Look for flow and balance. Fix what breaks the set.
+
+Done when: no line of the detail pass scores under 4 on any reviewed page, the master contact sheet is committed, and the critic's last report is answered.
+
+---
+
+### Phase 13. QA and audit · **Astra xhigh** · ~60 min
+
+- 13.1 A clean clone in a fresh folder: `npm ci && npm run check && npm run site` green.
+- 13.2 Every deck type × 2 palettes × 3 scales renders, exports to PPTX and plans; the fit report is green.
+- 13.3 Privacy sweep over every file and every commit message on the branch. Licence audit: every font, plate and still has its licence and manifest row.
+- 13.4 Accessibility: contrast report, keyboard path through the picker, headings and labels.
+- 13.5 A blind audit by a fresh read-only subagent: give it the repo, Section 2 of this brief and the contact sheets, nothing else, and ask it to find what's broken, unclear, unsafe or ugly. Fix what it finds or say why not.
+
+Done when: every check is green from a clean clone and the audit is answered.
+
+---
+
+### Phase 14. The morning report · **Astra xhigh** · ~20 min
+
+Write `codex/MORNING.md`, for Kay, short, plain, led by the result. Bullets led by a bold word:
+
+- **Done:** each phase, with its commit and its contact sheet path.
+- **Best work:** the 5 pages you'd show Kay first, with paths.
+- **Not done or blocked:** each, with why.
+- **Not verified:** everything that only a person or a run inside Canva can prove (fonts in Canva's library on a free account, the adapter at run time, PPTX import into Canva, phones in hand).
+- **Decisions made overnight:** the big ones, with a link to `notes/decisions.md`.
+- **I'd still improve:** the three weakest things, honestly.
+- **Numbers:** layouts, palettes, pairs, tests, site page weight, run start and end times (UTC and IST).
+
+Update `notes/handover.md` so it's true. Update the draft PR's description with the report. Commit and push. Then go to the Deep queue if time remains.
+
+---
+
+## 8. The Deep queue (when the phases are done and time remains)
+
+Take these in order. Each goes through the same loop and review. None is padding: each makes the library more useful to a real filmmaker. Stop adding at 12 hours.
+
+1. **Layout batch 5:** 12 more layouts for gaps the critic named (documentary access and ethics; animation; music video treatment; commercial director's treatment).
+2. **One-sheet and poster formats:** A4 and US Letter portrait one-sheets, each with its own grid derived the same way; print-to-PDF editions.
+3. **Phone reading view** for a built deck (stacked, not shrunk), from the same engine.
+4. **Palette from a still:** in the browser, pick a palette from the user's own film still, assigning roles by rule (darkest legible as ink, etc.), contrast-checked.
+5. **Slide check:** a tool that takes a built deck and reports copy fit, contrast, lone words, picture repeats, folio match and PDF size targets (small about 5 MB, email under 20 MB).
+6. **Layout batch 6:** 12 more, from the wildcards that scored best.
+7. **Contributor kit:** `CONTRIBUTING.md`, a layout authoring guide with a worked example, a check that runs on one layout file, and issue templates.
+8. **Translation-ready site strings** (one strings file, English only for now).
+9. **Golden-image tests:** pixel snapshots of 20 key pages so a later change can't silently move anything.
+10. **More palettes and pairs**, up to 20 and 16, each earning its place by a genre the set doesn't serve yet.
+
+---
+
+## 9. What to read for context (optional, read only)
+
+- The public sibling `bomkino/canva-type-app` (CC0): pitch.dog's open-source Canva typography app. Its engine is a good model for pure, testable code beside Canva.
+- Canva's Apps SDK docs: https://www.canva.dev/docs/apps/ (if your network allows); otherwise the type definitions in `node_modules/@canva/*/index.d.ts`, which are the primary source.
+- Canva's template links help page: https://www.canva.com/help/share-template-link/
+
+---
+
+## 10. If you remember nothing else
+
+- Resume from `codex/STATE.md`. Update it after every task. Commit and push every 30 minutes at most.
+- Look at every render with your own eyes, then run the detail pass, then the critic.
+- Public repo, CC0, no secrets, send nothing, keep `noindex`, don't merge.
+- Work for the full 12 hours. When a phase ends, the next one starts.
