@@ -67,13 +67,13 @@
         }
       },
       "synopsis": {
-        "layout": "synopsis-continuous",
+        "layout": "synopsis-the-final-sentence",
         "pictures": {}
       },
       "world": {
-        "layout": "look-hold-single-threshold",
+        "layout": "look-world-in-one-frame",
         "pictures": {
-          "threshold": "fourth-carbon-clerk-ledger-columns-shared-world"
+          "world-frame": "fourth-carbon-clerk-ledger-columns-shared-world"
         }
       }
     }
@@ -118,40 +118,39 @@
   "night-shift-at-the-spare-sky": {
     "pages": {
       "cover": {
-        "layout": "cover-rule-and-exception",
+        "layout": "cover-before-and-after",
         "pictures": {
-          "routine-first": "next-night-window-routine-one",
-          "routine-second": "next-night-window-routine-two",
-          "routine-third": "next-night-window-routine-three",
-          "rule-broken": "night-reflected-kitchen"
+          "place-before": "next-night-window-routine-two",
+          "place-after": "night-reflected-kitchen"
         }
       },
       "logline": {
         "layout": "opening-premise-on-the-cut",
         "pictures": {
-          "opening-frame": "next-night-stuck-dusk-opening-premise-on-the-cut"
+          "opening-frame": "next-night-theme"
         }
       },
       "world": {
         "layout": "look-hold-single-threshold",
         "pictures": {
-          "threshold": "third-night-proof-open-door"
+          "threshold": "detail-night-kett"
         }
       },
       "character": {
         "layout": "person-in-action",
         "cues": [
           {
-            "text": "CERA (30s)",
+            "text": "CERA",
             "pictures": {
               "working-frame": "next-night-cera-person-in-action"
             }
           },
           {
-            "text": "ARVEL (50s)",
+            "text": "ARVEL",
             "pictures": {
               "working-frame": "next-night-arvel-person-in-action"
-            }
+            },
+            "variant": "person-in-action.o-task-beside-profile"
           },
           {
             "text": "RIALL (30s)",
@@ -233,6 +232,14 @@
         "pictures": {
           "working-material": "commission-course-between-two-hands"
         }
+      },
+      "story": {
+        "layout": "story-return-to-a-place",
+        "variant": "story-return-to-a-place.d2o-return-in-two-details",
+        "pictures": {
+          "earlier-view": "next-course-eli",
+          "later-view": "third-course-eli-person-in-action"
+        }
       }
     }
   },
@@ -245,10 +252,11 @@
         }
       },
       "creator-note": {
-        "layout": "artist-note-at-work",
+        "layout": "artist-note-in-the-gesture",
         "pictures": {
-          "working-material": "tide-nevin"
-        }
+          "working-material": "tide-tidal-gap"
+        },
+        "variant": "artist-note-in-the-gesture.o-gesture-in-a-print"
       },
       "archive": {
         "layout": "archive-pair-provenance",
@@ -258,12 +266,18 @@
         }
       },
       "logline": {
-        "layout": "logline-quiet",
+        "layout": "logline-page-turn",
         "pictures": {}
       },
       "ethics": {
         "layout": "ethics-with-space",
         "pictures": {}
+      },
+      "access": {
+        "layout": "access-along-the-replacement-route",
+        "pictures": {
+          "route-view": "next-tide-mood-pole-b-place"
+        }
       }
     },
     "style": {

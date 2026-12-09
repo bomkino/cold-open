@@ -1,0 +1,303 @@
+{
+  "id": "artist-note-in-the-gesture",
+  "family": "festival-grant",
+  "name": "The observation in the maker’s words",
+  "beat": "creator-note",
+  "purpose": "Let a short first-person observation and a related physical gesture carry the page.",
+  "rationale": {
+    "beat": "Show one moment the maker wants the audience to notice.",
+    "why_this_composition": "The larger words belong to the filmmaker. The picture gives those words a traceable subject, with the source set beside its edge.",
+    "use_when": "One brief observation conveys a specific way of looking and one picture gives the reader something concrete to study.",
+    "avoid_when": "Use the complete artist statement when an application requires longer language, a field heading, or biography.",
+    "pairs_with": [
+      "artist-note-at-work",
+      "place-before-people"
+    ],
+    "teaches": "Write the observation as you would say it out loud. Attach the exact credit for the picture when you know it.",
+    "precedent": [
+      "FD-04",
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "picture-led",
+    "copy-gated"
+  ],
+  "soul": "See the hand at work and hear the person who would put it in the film.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "working-material",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 95
+      },
+      "aspect": 1.08,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.53,
+        0.46
+      ],
+      "artDirection": "Show a gesture, tool, material, or scouting view that makes the artist’s stated method visible."
+    },
+    {
+      "type": "text",
+      "id": "working-material-source",
+      "beat": "working-material-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "align": "left",
+      "anchor": "top",
+      "box": {
+        "x": 8,
+        "y": 98,
+        "w": 95,
+        "h": 8
+      },
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Image source",
+        "example": "Illustrative work study",
+        "caveat": "Use the precise source and say whether the picture is an illustration."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "creator-note",
+      "role": "title",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "box": {
+        "x": 111,
+        "y": 27,
+        "w": 58,
+        "h": 77
+      },
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 24,
+        "placeholder": "Give one concrete observation in your own words.",
+        "example": "I'd like to start by letting the ferry show up before we go inside.",
+        "caveat": "Use the actual words of the filmmaker, and connect the picture to the choice described."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Give the observation and image independent space. Keep the source next to the picture and preserve the gesture in the crop.",
+    "arrangements": [
+      {
+        "id": "gesture-in-a-print",
+        "name": "A complete view beside the observation",
+        "why": "Keep both edges of the location visible when its distance and what lies between are the point.",
+        "layers": [
+          {
+            "id": "working-material",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 110,
+              "h": 60
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 110,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 126,
+              "y": 21,
+              "w": 58,
+              "h": 81
+            }
+          }
+        ]
+      },
+      {
+        "id": "maker-at-the-entry",
+        "name": "Read the maker before the image",
+        "why": "Read the words first when the object in the still only becomes meaningful after the maker has named the decision.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 85,
+              "h": 84
+            }
+          },
+          {
+            "id": "working-material",
+            "box": {
+              "x": 103,
+              "y": 0,
+              "w": 89,
+              "h": 95
+            },
+            "align": "right",
+            "aspect": 0.94
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 103,
+              "y": 98,
+              "w": 81,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "observation-over-the-print",
+        "name": "The observation above the print",
+        "why": "Use a wide visual detail when the full gesture lies in a horizontal plane.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 40
+            }
+          },
+          {
+            "id": "working-material",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 176,
+              "h": 43
+            },
+            "aspect": 4.09,
+            "focal": [
+              0.53,
+              0.45
+            ]
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 8,
+              "y": 96,
+              "w": 176,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "observation-under-the-work",
+        "name": "Read the picture before the note",
+        "why": "Start with a close gesture and let the observation arrive in a wider line beneath it.",
+        "layers": [
+          {
+            "id": "working-material",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 52
+            },
+            "aspect": 3.69,
+            "focal": [
+              0.54,
+              0.44
+            ]
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 176,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 66,
+              "w": 176,
+              "h": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "work-hangs-low",
+        "name": "The work lower in the field",
+        "why": "Set a contained close detail below the maker’s first line so the work enters on a second beat.",
+        "layers": [
+          {
+            "id": "working-material",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 88,
+              "h": 64
+            },
+            "aspect": 1.38
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 8,
+              "y": 95,
+              "w": 88,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 109,
+              "y": 9,
+              "w": 75,
+              "h": 94
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

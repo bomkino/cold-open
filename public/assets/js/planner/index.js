@@ -116,16 +116,16 @@ function pictureScore(layout, hasStills) {
     const pictures = layout.layers.filter(layer => layer.type === 'image').length;
     return hasStills ? (pictures > 0 ? 0 : 1) : pictures;
 }
-function sortChoices(a, b, beat, genre, answers, preferred) {
+function sortChoices(a, b, beat, genre, answers, preferred, preferredVariant) {
     const completed = !a.result.rest.length && !b.result.rest.length;
-    const explicit = (candidate) => candidate.master.id === preferred
-        ? (candidate.layout.id === preferred ? 0 : 1) : 2;
+    const explicit = (candidate) => candidate.layout.id === preferredVariant ? 0
+        : candidate.layout.id === preferred ? 1 : candidate.master.id === preferred ? 2 : 3;
     const coverPictures = completed && beat === 'cover' && !answers.hasStills
         ? pictureScore(a.layout, false) - pictureScore(b.layout, false) : 0;
     return b.result.words - a.result.words ||
         Number(a.result.rest.length > 0) - Number(b.result.rest.length > 0) ||
         (completed ? a.unfilled - b.unfilled : 0) ||
-        (completed && preferred ? explicit(a) - explicit(b) : 0) || coverPictures ||
+        (completed && (preferred || preferredVariant) ? explicit(a) - explicit(b) : 0) || coverPictures ||
         (completed ? b.specializedCopy - a.specializedCopy : 0) ||
         a.result.distance - b.result.distance ||
         Number(a.layout.beat !== beat) - Number(b.layout.beat !== beat) ||
@@ -137,6 +137,7 @@ function sortChoices(a, b, beat, genre, answers, preferred) {
 function sortCandidates(beat, pieces, candidates, genre, answers, options) {
     const density = answersRules.length[answers.length].density;
     const preferred = options.preferredMasters?.[beat];
+    const preferredVariant = options.preferredVariant?.(beat, pieces);
     return candidates.map(candidate => {
         const result = allocate(candidate.layout, pieces, beat, density, options.fits);
         const specializedCopy = candidate.layout.layers.filter((layer) => layer.type === 'text' &&
@@ -145,7 +146,7 @@ function sortCandidates(beat, pieces, candidates, genre, answers, options) {
             layer.beat !== 'title' && layer.beat !== 'page-heading' && layer.role !== 'folio' && !Object.hasOwn(result.copy, layer.id)).length;
         return { ...candidate, result, specializedCopy, unfilled };
     }).filter(({ master, result, unfilled }) => result.valid && (!master.tags.includes('copy-gated') || unfilled === 0))
-        .sort((a, b) => sortChoices(a, b, beat, genre, answers, preferred));
+        .sort((a, b) => sortChoices(a, b, beat, genre, answers, preferred, preferredVariant));
 }
 function choicesFor(choices, genre, answers) {
     const masters = new Map();

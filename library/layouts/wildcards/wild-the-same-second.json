@@ -239,16 +239,16 @@
       },
       {
         "id": "side-by-side-at-the-foot",
-        "name": "Two views follow the shared moment",
-        "why": "Let the reader learn the action before looking for its two simultaneous expressions in the lower field.",
+        "name": "Read the setting before the gesture",
+        "why": "Read the shared action first. Follow it with the wider view and a close vertical angle that catches a gesture the first frame could hide.",
         "layers": [
           {
             "id": "first-view",
             "box": {
               "x": 8,
-              "y": 50,
-              "w": 87,
-              "h": 49
+              "y": 56,
+              "w": 115,
+              "h": 45
             },
             "focal": [
               0.5,
@@ -260,23 +260,24 @@
           {
             "id": "other-view",
             "box": {
-              "x": 101,
-              "y": 50,
-              "w": 83,
-              "h": 49
+              "x": 133,
+              "y": 51,
+              "w": 51,
+              "h": 51
             },
             "focal": [
               0.5,
               0.61
-            ]
+            ],
+            "aspect": 0.9
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 9,
+              "y": 5,
               "w": 164,
-              "h": 36
+              "h": 43
             }
           }
         ]
@@ -378,18 +379,18 @@
             "id": "first-view",
             "box": {
               "x": 8,
-              "y": 46,
+              "y": 54,
               "w": 82,
-              "h": 56
+              "h": 48
             }
           },
           {
             "id": "other-view",
             "box": {
               "x": 102,
-              "y": 46,
+              "y": 54,
               "w": 82,
-              "h": 56
+              "h": 48
             }
           },
           {
@@ -398,7 +399,7 @@
               "x": 8,
               "y": 5,
               "w": 176,
-              "h": 36
+              "h": 44
             }
           }
         ]

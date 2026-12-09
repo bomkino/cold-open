@@ -1,0 +1,330 @@
+{
+  "cover-a-deadline": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "deadline": {
+        "block": "logline",
+        "text": "twelve minutes"
+      },
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "person-on-the-clock": "detail-pool-ludo"
+    }
+  },
+  "cover-action-already-under-way": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "decisive-still": "juniper-caught-sheet"
+    }
+  },
+  "cover-at-the-waterline": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "opening-waterline": "pool-empty"
+    }
+  },
+  "cover-before-and-after": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "place-before": "next-night-window-routine-two",
+      "place-after": "night-reflected-kitchen"
+    }
+  },
+  "cover-cast-shares-a-wall": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "ensemble-first": "third-window-nell",
+      "ensemble-second": "detail-window-ivo",
+      "ensemble-third": "detail-window-tessa"
+    }
+  },
+  "cover-change-of-material": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "material-study": "third-juniper-caught-fold",
+      "material-resolved": "support-juniper-03-sail-rises"
+    }
+  },
+  "cover-empty-place-at-the-table": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "group-with-gap": "next-course-open-seat"
+    }
+  },
+  "cover-entrance-in-vertical-format": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "vertical-entry": "third-pool-proof-at-the-plant-door",
+      "vertical-destination": "detail-pool-plant-room"
+    }
+  },
+  "cover-face-and-reply": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "waiting-face": "next-course-eli"
+    }
+  },
+  "cover-first-thing-the-audience-knows": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "first-fact": {
+        "block": "raw-cover-premise"
+      },
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "fact-in-the-world": "fourth-juniper-laundry-fact"
+    }
+  },
+  "cover-hand-drawn-route": {
+    "sample": "carbon-season",
+    "copy": {
+      "departure-place": {
+        "block": "raw-two",
+        "text": "the omitted lane"
+      },
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "route-drawing": "commission-carbon-hand-drawn-route"
+    }
+  },
+  "cover-horizon": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "scope-horizon": "tide-public-bank"
+    }
+  },
+  "cover-main-titles-in-three-shots": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "setup-shot": "fourth-course-steel-pass-first-location",
+      "movement-shot": "commission-course-between-two-hands",
+      "consequence-shot": "fourth-course-steel-pass-last-location"
+    }
+  },
+  "cover-page-from-the-script": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "scene-slug": {
+        "block": "raw-story",
+        "text": "INT. BROOKSTEP POOL - BEFORE DAWN"
+      },
+      "script-moment": {
+        "block": "raw-story",
+        "text": "Mara counts four towels on the bench. Ludo sits on the starting block.\n\nLUDO\nI can wait.\n\nMara takes the padlock off the ladder."
+      },
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {}
+  },
+  "cover-piece-of-the-record": {
+    "sample": "carbon-season",
+    "copy": {
+      "item-source": {
+        "block": "raw-cover-record"
+      },
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "archival-object": "commission-carbon-disputed-copy-alt"
+    }
+  },
+  "cover-poster-on-paper": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "unlettered-poster": "third-pool-key-at-the-waterline"
+    }
+  },
+  "cover-room-and-threshold": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "room-threshold": "third-window-mood-pole-a-place"
+    }
+  },
+  "cover-rule-and-exception": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "routine-first": "next-night-window-routine-one",
+      "routine-second": "next-night-window-routine-two",
+      "routine-third": "next-night-window-routine-three",
+      "rule-broken": "night-reflected-kitchen"
+    }
+  },
+  "cover-sound-arrives-first": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "heard-cue": {
+        "block": "raw-cover-sound"
+      },
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "listening-still": "next-toll-slack-cord"
+    }
+  },
+  "cover-the-cold-open": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "opening-line": {
+        "block": "raw-cold-open"
+      },
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {
+      "opening-scene-still": "commission-window-drawer-and-piano"
+    }
+  },
+  "cover-the-service-changes": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      },
+      "departure-time": {
+        "block": "raw-cover-time"
+      }
+    },
+    "pictures": {
+      "journey-frame": "tide-overland-wait"
+    }
+  },
+  "cover-title-on-color": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {}
+  },
+  "cover-title-spoken-aloud": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {}
+  },
+  "cover-two-names-for-one-film": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      },
+      "alternate-title": {
+        "text": "La piscine à six heures"
+      }
+    },
+    "pictures": {
+      "shared-still": "next-pool-broken-reflection-color-before"
+    }
+  },
+  "cover-two-people-speaking": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "first-voice": {
+        "block": "raw-cold-open"
+      },
+      "second-voice": {
+        "text": "How deep is the drawer?"
+      },
+      "film-title": {
+        "block": "cover"
+      }
+    },
+    "pictures": {}
+  },
+  "cover-what-was-left-behind": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "film-title": {
+        "block": "raw-title"
+      }
+    },
+    "pictures": {
+      "left-object": "third-juniper-waiting-scarf"
+    }
+  }
+}

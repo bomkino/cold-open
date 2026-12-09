@@ -106,37 +106,29 @@
     }
   ],
   "axes": {
-    "ratios": [
-      1.2,
-      1.33,
-      1.66
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "emphasis": [
-      "type-led",
-      "picture-led"
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the note and the chosen point of view together in separate reading fields.",
+    "rule": "Protect what the camera sees. Change the reading order or the aperture only when it changes what the reader can discover.",
     "arrangements": [
       {
         "id": "wide-water",
-        "name": "Large camera field",
-        "why": "A wider original still can establish the chosen point of view without a caption.",
+        "name": "Read into the wider frame",
+        "why": "Put the written observation beside a wider view when the camera needs to register the distance under water.",
         "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 168,
+              "h": 15
+            }
+          },
           {
             "id": "camera-point-of-view",
             "box": {
-              "x": 95,
-              "y": 31,
-              "w": 89,
-              "h": 58
+              "x": 87,
+              "y": 27,
+              "w": 105,
+              "h": 66
             },
             "aspect": 1.85
           },
@@ -144,36 +136,212 @@
             "id": "main-copy",
             "box": {
               "x": 8,
+              "y": 31,
+              "w": 73,
+              "h": 72
+            }
+          }
+        ]
+      },
+      {
+        "id": "see-the-water-first",
+        "name": "See the view before the note",
+        "why": "Open on the horizontal viewpoint before the writer says why that vantage matters.",
+        "layers": [
+          {
+            "id": "camera-point-of-view",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 54
+            },
+            "aspect": 3.56,
+            "focal": [
+              0.47,
+              0.53
+            ],
+            "align": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 176,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 176,
+              "h": 34
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "dive-after-the-note",
+        "name": "The written line precedes the view",
+        "why": "Let the audience read the change in approach before the low view spreads from the bottom edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 176,
+              "h": 32
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "camera-point-of-view",
+            "box": {
+              "x": 0,
+              "y": 58,
+              "w": 192,
+              "h": 50
+            },
+            "aspect": 3.84,
+            "focal": [
+              0.46,
+              0.54
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "view-from-the-entry",
+        "name": "The frame to the left of the thought",
+        "why": "Lead with the subject’s view and give the filmmaker’s account a nearly equal measure on the other side.",
+        "layers": [
+          {
+            "id": "camera-point-of-view",
+            "box": {
+              "x": 0,
+              "y": 16,
+              "w": 82,
+              "h": 84
+            },
+            "aspect": 0.98,
+            "focal": [
+              0.46,
+              0.5
+            ],
+            "align": "left"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 92,
+              "y": 12,
+              "w": 92,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 92,
               "y": 34,
-              "w": 76,
+              "w": 92,
+              "h": 67
+            }
+          }
+        ]
+      },
+      {
+        "id": "depth-beyond-the-note",
+        "name": "A tall slice beside the note",
+        "why": "Use a deep slice when a surface and what is below it both have to stay within view.",
+        "layers": [
+          {
+            "id": "camera-point-of-view",
+            "box": {
+              "x": 99,
+              "y": 0,
+              "w": 93,
+              "h": 108
+            },
+            "aspect": 0.86,
+            "focal": [
+              0.42,
+              0.51
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 83,
+              "h": 21
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 82,
               "h": 63
             }
           }
         ]
       },
       {
-        "id": "edge-study",
-        "name": "Small camera study",
-        "why": "A close crop can act like an observation rather than a second cover.",
+        "id": "picture-with-a-margin",
+        "name": "An inset view beside the heading",
+        "why": "Keep the edges of the still visible beside its heading, then let the author’s note read across a separate lower field.",
         "layers": [
           {
             "id": "camera-point-of-view",
             "box": {
-              "x": 133,
-              "y": 35,
-              "w": 51,
-              "h": 52
+              "x": 64,
+              "y": 8,
+              "w": 120,
+              "h": 60
             },
-            "aspect": 1
+            "aspect": 2,
+            "focal": [
+              0.46,
+              0.5
+            ],
+            "align": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 48,
+              "h": 42
+            }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 36,
-              "w": 113,
-              "h": 60
-            }
+              "y": 74,
+              "w": 176,
+              "h": 32
+            },
+            "anchor": "top"
           }
         ]
       }

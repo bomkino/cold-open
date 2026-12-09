@@ -169,7 +169,7 @@
       false,
       true
     ],
-    "rule": "The episode rows retain their sequence, reading measure and title position.",
+    "rule": "Give the entries successive reading starts so episode order is clear when the page is mirrored.",
     "arrangements": [
       {
         "id": "episodes-across",
@@ -207,7 +207,7 @@
             "id": "entry-two-edge",
             "box": {
               "x": 69,
-              "y": 34,
+              "y": 42,
               "w": 54,
               "h": 1
             }
@@ -216,16 +216,16 @@
             "id": "next-episode",
             "box": {
               "x": 69,
-              "y": 40,
+              "y": 48,
               "w": 54,
-              "h": 59
+              "h": 51
             }
           },
           {
             "id": "entry-three-edge",
             "box": {
               "x": 130,
-              "y": 34,
+              "y": 50,
               "w": 54,
               "h": 1
             }
@@ -234,9 +234,9 @@
             "id": "last-episode",
             "box": {
               "x": 130,
-              "y": 40,
+              "y": 56,
               "w": 54,
-              "h": 59
+              "h": 43
             }
           }
         ]
@@ -307,6 +307,76 @@
               "y": 78,
               "w": 154,
               "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "third-episode-opens-the-measure",
+        "name": "Two entries above a wider third",
+        "why": "Keep the first two episodes short and give their third episode room to extend the sequence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 140,
+              "h": 16
+            }
+          },
+          {
+            "id": "entry-one-edge",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 79,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 79,
+              "h": 31
+            }
+          },
+          {
+            "id": "entry-two-edge",
+            "box": {
+              "x": 105,
+              "y": 40,
+              "w": 79,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-episode",
+            "box": {
+              "x": 105,
+              "y": 44,
+              "w": 79,
+              "h": 27
+            }
+          },
+          {
+            "id": "entry-three-edge",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "last-episode",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 176,
+              "h": 23
             }
           }
         ]

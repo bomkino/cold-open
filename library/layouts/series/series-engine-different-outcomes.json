@@ -6,14 +6,14 @@
   "purpose": "Test the engine against concrete examples of how episodes can differ.",
   "rationale": {
     "beat": "The same on-screen rule can produce sharply different incidents.",
-    "why_this_composition": "The recurring premise spans the upper half. Two narrower passages sit below at the same height so the reader can compare different applications of that exact rule.",
+    "why_this_composition": "The recurring premise has a color field of its own. Two cases share one reading edge on the paper beside it, so a reader can compare what changes from one episode to the next.",
     "use_when": "Use with a written engine and at least two concrete story examples that use it.",
     "avoid_when": "For a single demonstration, use the pilot and leave the series claim on its own page.",
     "pairs_with": [
       "series-engine-turn",
       "series-episode-ledger"
     ],
-    "teaches": "Write the recurring rule once and show two ways it changes a person’s task.",
+    "teaches": "Name the conditions that recur, then give two cases with visibly different problems.",
     "precedent": [
       "FD-05",
       "FD-11"
@@ -30,23 +30,35 @@
     "series",
     "series-engine"
   ],
-  "soul": "One line of reading branches into two outcomes without redrawing the rule.",
+  "soul": "The recurring rule stays on one side of the page. Two very different requests come through on the other.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "rule-field",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 82,
+        "h": 108
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
     {
       "type": "text",
       "id": "shared-rule",
       "beat": "series-engine",
       "role": "subtitle",
-      "color": "ink",
+      "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 12,
-        "w": 165,
-        "h": 41
+        "y": 8,
+        "w": 66,
+        "h": 92
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 85,
@@ -56,31 +68,19 @@
       }
     },
     {
-      "type": "shape",
-      "id": "branch-origin",
-      "box": {
-        "x": 8,
-        "y": 55,
-        "w": 176,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "rule"
-    },
-    {
       "type": "text",
       "id": "example-one",
       "beat": "engine-example-one",
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 64,
-        "w": 83,
-        "h": 34
+        "x": 88,
+        "y": 8,
+        "w": 96,
+        "h": 40
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 0,
         "maxWords": 60,
@@ -96,10 +96,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 102,
-        "y": 64,
-        "w": 82,
-        "h": 34
+        "x": 88,
+        "y": 60,
+        "w": 96,
+        "h": 40
       },
       "align": "left",
       "anchor": "top",
@@ -118,48 +118,48 @@
       "standard",
       "expansive"
     ],
-    "rule": "Retain the premise across the full width. Use the same reading measure for the supplied examples.",
+    "rule": "Keep the recurring premise inside its own color field. Give the two cases the same reading measure.",
     "arrangements": [
       {
         "id": "examples-as-entries",
-        "name": "One rule alongside two examples",
-        "why": "Set the two applications in a stacked comparison beside the premise when each example needs a whole paragraph.",
+        "name": "Two case paragraphs beside an inset rule",
+        "why": "Bring the cases to the start of their fields when each example needs a whole paragraph.",
         "layers": [
+          {
+            "id": "rule-field",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 78,
+              "h": 92
+            }
+          },
           {
             "id": "shared-rule",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 87,
-              "h": 88
-            },
-            "anchor": "center"
-          },
-          {
-            "id": "branch-origin",
-            "box": {
-              "x": 96,
-              "y": 10,
-              "w": 1,
-              "h": 90
+              "x": 14,
+              "y": 14,
+              "w": 66,
+              "h": 80
             }
           },
           {
             "id": "example-one",
             "box": {
-              "x": 105,
-              "y": 13,
-              "w": 79,
+              "x": 94,
+              "y": 10,
+              "w": 90,
               "h": 41
-            }
+            },
+            "anchor": "top"
           },
           {
             "id": "example-two",
             "box": {
-              "x": 105,
-              "y": 58,
-              "w": 79,
-              "h": 41
+              "x": 94,
+              "y": 57,
+              "w": 90,
+              "h": 42
             }
           }
         ]
@@ -188,21 +188,21 @@
             }
           },
           {
-            "id": "branch-origin",
+            "id": "rule-field",
             "box": {
-              "x": 8,
-              "y": 52,
-              "w": 176,
-              "h": 1
+              "x": 0,
+              "y": 54,
+              "w": 192,
+              "h": 54
             }
           },
           {
             "id": "shared-rule",
             "box": {
               "x": 8,
-              "y": 58,
-              "w": 166,
-              "h": 44
+              "y": 61,
+              "w": 176,
+              "h": 40
             }
           }
         ]
@@ -215,19 +215,19 @@
           {
             "id": "shared-rule",
             "box": {
-              "x": 25,
-              "y": 36,
-              "w": 157,
-              "h": 36
+              "x": 8,
+              "y": 35,
+              "w": 176,
+              "h": 38
             }
           },
           {
-            "id": "branch-origin",
+            "id": "rule-field",
             "box": {
               "x": 0,
-              "y": 74,
+              "y": 31,
               "w": 192,
-              "h": 4
+              "h": 46
             }
           },
           {
@@ -242,9 +242,9 @@
           {
             "id": "example-two",
             "box": {
-              "x": 42,
+              "x": 8,
               "y": 81,
-              "w": 142,
+              "w": 162,
               "h": 23
             }
           }
@@ -258,20 +258,19 @@
           {
             "id": "shared-rule",
             "box": {
-              "x": 106,
-              "y": 10,
-              "w": 78,
-              "h": 94
-            },
-            "anchor": "center"
+              "x": 114,
+              "y": 14,
+              "w": 64,
+              "h": 80
+            }
           },
           {
-            "id": "branch-origin",
+            "id": "rule-field",
             "box": {
-              "x": 96,
-              "y": 5,
-              "w": 4,
-              "h": 100
+              "x": 108,
+              "y": 8,
+              "w": 76,
+              "h": 92
             }
           },
           {
@@ -279,17 +278,18 @@
             "box": {
               "x": 8,
               "y": 10,
-              "w": 81,
+              "w": 94,
               "h": 42
-            }
+            },
+            "anchor": "top"
           },
           {
             "id": "example-two",
             "box": {
               "x": 8,
               "y": 56,
-              "w": 81,
-              "h": 47
+              "w": 94,
+              "h": 43
             }
           }
         ]
@@ -303,18 +303,18 @@
             "id": "shared-rule",
             "box": {
               "x": 8,
-              "y": 9,
+              "y": 8,
               "w": 176,
               "h": 41
             }
           },
           {
-            "id": "branch-origin",
+            "id": "rule-field",
             "box": {
               "x": 0,
-              "y": 53,
+              "y": 0,
               "w": 192,
-              "h": 4
+              "h": 55
             }
           },
           {
@@ -324,7 +324,8 @@
               "y": 62,
               "w": 84,
               "h": 42
-            }
+            },
+            "anchor": "top"
           },
           {
             "id": "example-two",
@@ -334,6 +335,51 @@
               "w": 83,
               "h": 42
             }
+          }
+        ]
+      },
+      {
+        "id": "cases-flank-the-premise",
+        "name": "Cases on either side of the premise",
+        "why": "Put short cases on either side of the shared rule so their different outcomes can be read against the same premise.",
+        "layers": [
+          {
+            "id": "rule-field",
+            "box": {
+              "x": 59,
+              "y": 0,
+              "w": 74,
+              "h": 108
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 66,
+              "y": 9,
+              "w": 60,
+              "h": 90
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 43,
+              "h": 90
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 141,
+              "y": 9,
+              "w": 43,
+              "h": 90
+            },
+            "anchor": "center"
           }
         ]
       }

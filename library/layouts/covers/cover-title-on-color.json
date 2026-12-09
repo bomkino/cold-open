@@ -76,10 +76,11 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 9,
-        "placeholder": "Add a supplied credit if useful",
-        "example": "Written and directed by the filmmaker",
-        "caveat": "Leave blank if a credit has not been confirmed."
-      }
+        "placeholder": "Optional supplied credit",
+        "example": "[Example credit]",
+        "caveat": "Use a credit already approved for this cover. Leave the field empty when there is no supplied credit."
+      },
+      "hideWhenEmpty": true
     },
     {
       "type": "text",
@@ -239,7 +240,7 @@
       {
         "id": "floating-impression",
         "name": "The title on a separate impression",
-        "why": "Hold the reversed pigment inside a single inset field with all four sides visible. Give the credit its own margin so the impression can be read as a complete card.",
+        "why": "Hold the reversed pigment inside a single inset field with all four sides visible. Keep the margin clear when there is no supplied credit.",
         "layers": [
           {
             "id": "reversed-field",

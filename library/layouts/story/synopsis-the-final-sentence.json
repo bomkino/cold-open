@@ -1,0 +1,258 @@
+{
+  "id": "synopsis-the-final-sentence",
+  "family": "story",
+  "name": "The last sentence",
+  "beat": "synopsis",
+  "purpose": "Read the synopsis at a steady pace and give a complete, supplied ending sentence room to land.",
+  "rationale": {
+    "beat": "Several details accumulate before one final action puts them together.",
+    "why_this_composition": "The account has a short reading measure. The last sentence starts on the same edge and runs wider, in a larger voice on the same paper.",
+    "use_when": "Use when a short synopsis ends on a full sentence with its own subject and action.",
+    "avoid_when": "Keep the synopsis continuous if the final sentence was supplied as part of an inseparable paragraph.",
+    "pairs_with": [
+      "synopsis-continuous",
+      "synopsis-direct-sequence"
+    ],
+    "teaches": "Copy the actual synopsis, then put the complete closing sentence after a Final action label.",
+    "precedent": [
+      "FD-02",
+      "TD-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story",
+    "short-synopsis",
+    "copy-gated"
+  ],
+  "soul": "The left edge stays fixed while the last sentence finds the scale that lets it be heard.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 18,
+        "y": 9,
+        "w": 120,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Synopsis",
+        "example": "Synopsis",
+        "caveat": "Use the section name the reader needs."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "synopsis",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 18,
+        "y": 22,
+        "w": 101,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 56,
+        "placeholder": "Paste the whole short setup in the author’s order.",
+        "example": "Mera, the clerk, starts with two versions of the housing list. Sella's truck list names a kitchen beyond the last official address. Ula can still deliver mail there.",
+        "caveat": "The reader should know who is acting before the closing sentence starts."
+      }
+    },
+    {
+      "type": "text",
+      "id": "last-action",
+      "beat": "synopsis-coda",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 18,
+        "y": 59,
+        "w": 156,
+        "h": 43
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 25,
+        "placeholder": "Paste the complete final sentence as a Final action field.",
+        "example": "Mera puts the residents’ copy beside the official list and asks them to count the household out loud.",
+        "caveat": "Keep the sentence and its punctuation. Use a different page when the ending is withheld."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Give the account the shorter measure and the supplied closing sentence its own space. Preserve the order and words.",
+    "mirrors": [
+      false,
+      true
+    ],
+    "arrangements": [
+      {
+        "id": "through-an-inner-margin",
+        "name": "A shared inward edge",
+        "why": "Bring a compact account in from the margin before the full final sentence opens out.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 33,
+              "y": 9,
+              "w": 119,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 33,
+              "y": 23,
+              "w": 89,
+              "h": 40
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 33,
+              "y": 65,
+              "w": 143,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "sentence-across-the-room",
+        "name": "The conclusion across the page",
+        "why": "Read the setup down a left column, cross a clear gutter, and find the full closing sentence in a larger field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 75,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 59,
+              "h": 77
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 74,
+              "y": 22,
+              "w": 110,
+              "h": 80
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "title-in-the-margin",
+        "name": "Enter beside the heading",
+        "why": "Keep the page name in the margin so the account can begin high. Let the closing sentence return earlier on the page edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 33,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 47,
+              "y": 9,
+              "w": 106,
+              "h": 40
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 151,
+              "h": 48
+            }
+          }
+        ]
+      },
+      {
+        "id": "space-after-the-account",
+        "name": "A pause before the last sentence",
+        "why": "Let a brief early account give way to a late full sentence at the far edge when the distance between the two matters.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 89,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 106,
+              "h": 36
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 44,
+              "y": 63,
+              "w": 139,
+              "h": 42
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

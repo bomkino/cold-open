@@ -1,0 +1,337 @@
+{
+  "access-along-the-replacement-route": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Access" },
+      "access-limit": { "block": "raw-access-limits" },
+      "access-image-source": { "block": "raw-route-image-source" },
+      "main-copy": { "block": "raw-access" }
+    },
+    "pictures": {
+      "route-view": "next-tide-mood-pole-b-place"
+    }
+  },
+  "access-and-limit": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Access" },
+      "main-copy": { "block": "raw-access" },
+      "access-limit": { "block": "raw-access-limits" }
+    }
+  },
+  "access-at-the-next-stop": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Access" },
+      "main-copy": { "block": "raw-access" },
+      "access-limit": { "block": "raw-access-limits", "text": "Still need to walk both stops." }
+    }
+  },
+  "access-at-the-threshold": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Access from shore" },
+      "main-copy": { "block": "access", "text": "Public landings stay available for independent observation. Verify operator permission, safety windows, and local filming requirements before scheduling." }
+    },
+    "pictures": {
+      "threshold": "next-tide-public-bank-working-frame"
+    }
+  },
+  "archive-pair-provenance": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "record-a-source": { "block": "raw-record-a-source" },
+      "record-a-date": { "block": "raw-record-a-date" },
+      "record-b-source": { "block": "raw-record-b-source" },
+      "record-b-date": { "block": "raw-record-b-date" },
+      "main-copy": { "block": "raw-archive" }
+    },
+    "pictures": {
+      "record-a": "next-master-archive-pair-provenance-record-a",
+      "record-b": "next-master-archive-pair-provenance-record-b"
+    }
+  },
+  "archive-with-caption": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Archive" },
+      "main-copy": { "text": "Illustrative timetable card. The film would compare Sunday departures using dated records from the ferry operator." }
+    },
+    "pictures": {
+      "archive-item": "next-master-archive-pair-provenance-record-a"
+    }
+  },
+  "artist-note-at-work": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": { "text": "Artist statement" },
+      "working-material-source": { "block": "raw-course-photo-source" },
+      "main-copy": { "block": "creator-note" }
+    },
+    "pictures": {
+      "working-material": "commission-course-between-two-hands"
+    }
+  },
+  "artist-note-in-the-gesture": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "working-material-source": { "block": "raw-tide-photo-source" },
+      "main-copy": { "block": "raw-note" }
+    },
+    "pictures": {
+      "working-material": "tide-tidal-gap"
+    }
+  },
+  "ask-with-room": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "The next step" },
+      "main-copy": { "block": "ask" }
+    }
+  },
+  "asks-two-decisions": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "page-heading": { "text": "The ask" },
+      "main-copy": { "block": "ask", "text": "We are seeking a producer who can secure a controlled tunnel location and support a practical sound-led proof scene." },
+      "next-step": { "block": "ask", "text": "The next step is to record the first call with two performers in separate rooms." }
+    }
+  },
+  "audience-first-room": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "First screening" },
+      "main-copy": { "text": "Proposed first screening for people who use the two landings. Invite a Slipwater community venue to host a discussion of the replacement route. The room shown is illustrative." }
+    },
+    "pictures": {
+      "audience-place": "third-tide-first-screening-room"
+    }
+  },
+  "audience-next-to-story": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Audience" },
+      "main-copy": { "text": "For people who learned to swim in a public pool and the people who kept it open for them. Local swimming clubs and public pool staff are the first groups we would invite." }
+    }
+  },
+  "budget-bands-readable": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "block": "facts", "text": "Budget band" },
+      "working-band": { "block": "raw-facts", "text": "microbudget" },
+      "scope-label": { "text": "What it covers" },
+      "main-copy": { "text": "Working scope includes the municipal pool, its plant room, and the bus stop outside. Allow for supervised water work and captioning in the estimate." }
+    }
+  },
+  "budget-decision-threshold": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Budget assumption" },
+      "budget-driver": { "block": "ask", "text": "uninterrupted morning" },
+      "main-copy": { "text": "Test the microbudget estimate against one uninterrupted morning at the pool. If a supervised rehearsal or water work needs a second session, revisit the working band before quoting it." }
+    }
+  },
+  "comparison-one-axis": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Comparisons" },
+      "first-reference": { "block": "comps", "text": "The Empty Changing Room" },
+      "second-reference": { "block": "comps", "text": "Morning Rota" },
+      "main-copy": { "block": "comps" }
+    }
+  },
+  "consent-steps-on-paper": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Consent" },
+      "main-copy": { "block": "ethics" }
+    }
+  },
+  "contact-last-line": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "page-heading": { "text": "Contact" },
+      "main-copy": { "block": "raw-contact" }
+    }
+  },
+  "ethics-with-space": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Ethics" },
+      "consent-action": { "block": "raw-consent-action" },
+      "main-copy": { "block": "raw-consent" }
+    }
+  },
+  "facts-readable": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "page-heading": { "text": "The facts" },
+      "main-copy": { "block": "raw-facts" }
+    }
+  },
+  "festival-premiere-and-version": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Premiere and screening version" },
+      "status-label": { "block": "festival", "text": "Premiere status" },
+      "screening-status": { "block": "festival", "text": "available" },
+      "main-copy": { "block": "festival", "text": "Screening version: 12 minutes, English, with open-caption and audio-described versions planned." }
+    }
+  },
+  "festival-with-field": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Festival submission" },
+      "official-field": { "block": "festival", "text": "Screening version" },
+      "main-copy": { "block": "festival", "text": "12 minutes, English, with open-caption and audio-described versions planned." }
+    }
+  },
+  "financing-with-status": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Financing" },
+      "state-headline": { "block": "grant", "text": "application" },
+      "main-copy": { "block": "grant" }
+    }
+  },
+  "grant-purpose-field": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Grant purpose" },
+      "funded-action": { "block": "grant", "text": "timed location rehearsal" },
+      "main-copy": { "block": "grant" }
+    },
+    "pictures": {
+      "work-example": "next-pool-lane-to-door-working-frame"
+    }
+  },
+  "grant-what-changes": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "What support changes" },
+      "baseline-label": { "text": "Work in hand" },
+      "work-in-hand": { "block": "raw-facts", "text": "revised script" },
+      "grant-result-label": { "text": "With support" },
+      "main-copy": { "block": "grant", "text": "The funded rehearsal would give the crew a locked camera plan and a practical run of the twelve-minute sequence." }
+    }
+  },
+  "impact-next-person": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Impact" },
+      "main-copy": { "text": "A screening near a landing could give passengers a place to compare how long they wait, which parts of the route they have to walk, and where they can find shelter." }
+    }
+  },
+  "one-deliverable-in-frame": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "main-copy": { "text": "Illustrative cloth movement frame for the proposed short movement test. The seam gives the animator one lift to follow before the rest of the fold moves." }
+    },
+    "pictures": {
+      "supporting-media": "third-juniper-caught-fold"
+    }
+  },
+  "one-sheet-image-top": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": { "block": "raw-title" },
+      "premise": { "block": "logline" },
+      "facts": { "block": "facts", "text": "Format: narrative short. Runtime: 12 minutes." },
+      "ask": { "block": "ask", "text": "a short film producer and one pool with an uninterrupted morning of access." },
+      "contact": { "block": "raw-contact" }
+    },
+    "pictures": {
+      "sheet-still": "pool-empty"
+    }
+  },
+  "one-sheet-letter": {
+    "sample": "carbon-season",
+    "copy": {
+      "film-title": { "block": "cover" },
+      "premise": { "block": "raw-logline" },
+      "facts": { "block": "raw-facts", "text": "Limited / 6 x 52 minutes / period / pilot draft" },
+      "ask": { "block": "raw-ask" },
+      "contact": { "block": "raw-contact" }
+    }
+  },
+  "one-sheet-spine": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "film-title": { "block": "cover" },
+      "premise": { "block": "raw-logline" },
+      "facts": { "block": "raw-facts", "text": "Rom-com feature / 101 min / completed first draft" },
+      "ask": { "block": "raw-ask" },
+      "contact": { "block": "raw-contact" }
+    }
+  },
+  "outreach-first-room": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Outreach" },
+      "main-copy": { "text": "Start by inviting a community venue near a landing. Ask ferry users and local access groups what would make the discussion easy to attend. The room shown is illustrative. Confirm a venue before announcing a date." }
+    },
+    "pictures": {
+      "screening-room": "third-tide-first-screening-room"
+    }
+  },
+  "previous-work-evidence": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Illustrative work sample" },
+      "prior-title": { "text": "Pool edge camera study" },
+      "work-source": { "text": "Illustrative camera study for The Pool at Six" },
+      "main-copy": { "text": "The water-level angle keeps the swimmer’s reach and watch in the same frame. This is a study for the proposed film." }
+    },
+    "pictures": {
+      "credited-frame": "third-pool-lens-over-the-edge"
+    }
+  },
+  "proof-of-scope": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Scope" },
+      "main-copy": { "block": "facts", "text": "Locations: a municipal pool, its plant room, and the bus stop outside." }
+    },
+    "pictures": {
+      "scope-place": "detail-pool-plant-room"
+    }
+  },
+  "schedule-sequence": {
+    "sample": "carbon-season",
+    "copy": {
+      "page-heading": { "text": "Schedule" },
+      "main-copy": { "text": "Prepare the six episode outlines for the reading room. Read the pilot with the outlines ready for reference. Production dates still need to be set." }
+    }
+  },
+  "submission-in-order": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Application" },
+      "main-copy": { "block": "festival" }
+    }
+  },
+  "team-credit-column": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": { "text": "Team" },
+      "main-copy": { "block": "team" }
+    }
+  },
+  "why-now-line": {
+    "sample": "carbon-season",
+    "copy": {
+      "page-heading": { "text": "Why now" },
+      "main-copy": { "block": "raw-why-now" }
+    }
+  },
+  "witness-voice-in-frame": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "main-copy": { "text": "“I can see the bend from the shelter. That’s where I look for the bus.”" },
+      "speaker": { "text": "Illustrative dialogue, fictional passenger" }
+    },
+    "pictures": {
+      "context": "next-tide-mood-pole-b-place"
+    }
+  }
+}

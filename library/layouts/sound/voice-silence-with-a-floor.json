@@ -6,14 +6,14 @@
   "purpose": "Show what the audience notices after a sound stops.",
   "rationale": {
     "beat": "Show what the audience notices after a sound stops.",
-    "why_this_composition": "One line of editorial scale occupies the top edge; the actual note begins far below, where a sound would be left to start again.",
+    "why_this_composition": "The large cue ends with the edge of its color field. The room note begins only after a stretch of untouched paper.",
     "use_when": "There is one clear cutoff followed by an audible detail that was already present.",
     "avoid_when": "A blanket promise of silence cannot reveal what remains in the scene.",
     "pairs_with": [
       "sound-after-picture",
       "look-hold-wide"
     ],
-    "teaches": "Describe what is removed from the mix and what remains in the room.",
+    "teaches": "Name the cutoff in the heading. Describe the change and the sound that stays audible in the note.",
     "precedent": [
       "codex/ideas/families.md#fourteen-families"
     ]
@@ -36,20 +36,32 @@
     "sound",
     "silence"
   ],
-  "soul": "The distance between the two lines leaves a silence the reader can feel.",
+  "soul": "The color stops before the words begin again. The space between them belongs to the room.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "last-cue-field",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 38
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
       "role": "display",
-      "color": "ink",
+      "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 11,
-        "w": 158,
-        "h": 25
+        "y": 8,
+        "w": 110,
+        "h": 26
       },
       "align": "left",
       "anchor": "top",
@@ -58,7 +70,7 @@
         "maxWords": 5,
         "placeholder": "After the cutoff",
         "example": "After the cutoff",
-        "caveat": "Use a heading that names the decision the reader can see on this page."
+        "caveat": "Use a short heading that locates the moment a sound stops."
       }
     },
     {
@@ -69,9 +81,9 @@
       "color": "ink",
       "box": {
         "x": 42,
-        "y": 63,
+        "y": 66,
         "w": 142,
-        "h": 38
+        "h": 36
       },
       "align": "left",
       "anchor": "top",
@@ -85,71 +97,256 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the center empty. The later note stays separated from the earlier cue.",
+    "rule": "Leave an empty horizontal or vertical interval between the cutoff field and the next audible detail. Keep the supplied note whole.",
     "arrangements": [
       {
         "id": "silence-across",
-        "name": "Silence across the center",
-        "why": "Let a cut at the left leave a lateral gap before sound resumes in the right side of the room.",
+        "name": "What crosses the room",
+        "why": "A contained cue ends in the left half. A narrow room note comes in across an empty column.",
         "layers": [
+          {
+            "id": "last-cue-field",
+            "box": {
+              "x": 0,
+              "y": 18,
+              "w": 80,
+              "h": 56
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 30,
-              "w": 83,
-              "h": 40
+              "y": 27,
+              "w": 64,
+              "h": 44
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 96,
-              "y": 45,
-              "w": 88,
-              "h": 56
+              "x": 109,
+              "y": 35,
+              "w": 71,
+              "h": 65
             }
           }
         ]
       },
       {
         "id": "silence-to-the-edge",
-        "name": "Silence down to the lower edge",
-        "why": "Start the cutoff at the upper margin and let the remaining sound nearly reach the floor of the canvas.",
+        "name": "A cue above the lower edge",
+        "why": "Hear the cutoff across the top, then make the reader wait until the foot of the page for the room sound.",
         "layers": [
+          {
+            "id": "last-cue-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 38
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 26
+              "x": 10,
+              "y": 7,
+              "w": 172,
+              "h": 27
             },
             "align": "center"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 20,
-              "y": 63,
-              "w": 152,
-              "h": 37
+              "x": 24,
+              "y": 65,
+              "w": 144,
+              "h": 34
             },
             "anchor": "bottom",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "a-quiet-exit",
+        "name": "An edge the sound cannot cross",
+        "why": "A full-height left field stops at a vertical edge. The next sound appears much farther into the open side.",
+        "layers": [
+          {
+            "id": "last-cue-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 61,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 48,
+              "h": 64
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 102,
+              "y": 44,
+              "w": 82,
+              "h": 57
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "remainder-comes-forward",
+        "name": "The remainder comes forward",
+        "why": "The last cue ends at the far top corner. The remaining sound gets a long near-edge line much later.",
+        "layers": [
+          {
+            "id": "last-cue-field",
+            "box": {
+              "x": 68,
+              "y": 0,
+              "w": 124,
+              "h": 42
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 79,
+              "y": 9,
+              "w": 105,
+              "h": 27
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 116,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "late-cut-brief-room",
+        "name": "A late cut and a short hold",
+        "why": "Sound occupies most of the first half and cuts off at once. The paper starts breathing below it before the room note.",
+        "layers": [
+          {
+            "id": "last-cue-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 57
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 176,
+              "h": 29
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 174,
+              "h": 28
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "small-source-large-room",
+        "name": "One source in a larger room",
+        "why": "A small inward area locates the stopped sound. The blank around it opens into a more expansive room note.",
+        "layers": [
+          {
+            "id": "last-cue-field",
+            "box": {
+              "x": 48,
+              "y": 10,
+              "w": 96,
+              "h": 41
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 54,
+              "y": 17,
+              "w": 84,
+              "h": 29
+            },
             "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 27,
+              "y": 71,
+              "w": 138,
+              "h": 31
+            },
+            "anchor": "top",
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "still-audible-at-left",
+        "name": "A last cue from the far end",
+        "why": "Give the sound source a tall right edge. The audible room sits across a real gutter at the near side.",
+        "layers": [
+          {
+            "id": "last-cue-field",
+            "box": {
+              "x": 104,
+              "y": 13,
+              "w": 88,
+              "h": 78
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 112,
+              "y": 23,
+              "w": 72,
+              "h": 50
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 70,
+              "h": 58
+            },
+            "anchor": "bottom"
           }
         ]
       }

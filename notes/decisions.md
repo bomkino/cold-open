@@ -19,3 +19,7 @@
 - 2026-12-09 The site is `cold-open-templates.pages.dev`. Why: `cold-open.pages.dev` and `coldopen.pages.dev` belong to other Cloudflare users. (The coordinator)
 - 2026-12-09 The licence is CC0 1.0 (`LICENSE`). Why: "This will be open source. CC0." Hard to undo: anything released under CC0 stays free for anyone. (Kay)
 - 2026-12-09 The name is Cold Open. It's a common film and TV term, and we already use it in some of our own work; a quick web search found no Canva template product called Cold Open. (Kay)
+
+## Example pages use one film
+
+2026-12-09. The opening review found parts of different sample films on individual library slides. The bank and site now compile the same fixture fields from named sample passages and choose authored pictures from that film. Separately written demonstration copy is marked as illustrative in the gallery. The original paste still drives a real user deck, and the source-specific arrangement can win only when the writing fits.

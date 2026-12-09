@@ -161,7 +161,7 @@
       {
         "id": "title-over-double-frame",
         "name": "The title above the two tall frames",
-        "why": "Lead with the film name and give the lower half of the page to the approach and destination in their native format.",
+        "why": "Center the name directly over the shared gutter. Give the pair the same scale and let the two ground lines reach the lower trim.",
         "layers": [
           {
             "id": "film-title",
@@ -169,32 +169,34 @@
               "x": 8,
               "y": 8,
               "w": 176,
-              "h": 27
+              "h": 25
             },
             "align": "center",
-            "anchor": "top"
+            "anchor": "bottom"
           },
           {
             "id": "vertical-entry",
             "box": {
-              "x": 58,
-              "y": 38,
-              "w": 38,
-              "h": 62
+              "x": 45,
+              "y": 35,
+              "w": 49,
+              "h": 73
             },
             "align": "right",
-            "anchor": "bottom"
+            "anchor": "bottom",
+            "aspect": 0.6666666666666666
           },
           {
             "id": "vertical-destination",
             "box": {
-              "x": 96,
-              "y": 38,
-              "w": 38,
-              "h": 62
+              "x": 98,
+              "y": 35,
+              "w": 49,
+              "h": 73
             },
             "align": "left",
-            "anchor": "bottom"
+            "anchor": "bottom",
+            "aspect": 0.6666666666666666
           }
         ]
       },

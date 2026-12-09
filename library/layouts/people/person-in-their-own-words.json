@@ -178,6 +178,33 @@
             }
           }
         ]
+      },
+      {
+        "id": "voice-before-the-turn",
+        "name": "Voice across the break",
+        "why": "Set the brief utterance at the far edge and let the eye return to the full profile after the break.",
+        "layers": [
+          {
+            "id": "character-line",
+            "box": {
+              "x": 66,
+              "y": 8,
+              "w": 118,
+              "h": 44
+            },
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "speaker-profile",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 132,
+              "h": 39
+            }
+          }
+        ]
       }
     ]
   }

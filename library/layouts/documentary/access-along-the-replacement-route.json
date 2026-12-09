@@ -1,0 +1,576 @@
+{
+  "id": "access-along-the-replacement-route",
+  "family": "documentary",
+  "name": "The next place to check",
+  "beat": "access",
+  "purpose": "Put a real access condition and the work still to be done beside a view of the place where that work happens.",
+  "rationale": {
+    "beat": "Let the reader see what needs to be checked on the ground and who still decides what can be shown.",
+    "why_this_composition": "A practical question faces the place in a wide frame. The terms below keep participants’ choices in the foreground of the production decision.",
+    "use_when": "A location, route, or means of arrival changes how a participant can take part, and there is a view of the specific place under discussion.",
+    "avoid_when": "When there is no relevant view, use the permissions boundary or the plain field check. A location illustration cannot establish permission or clearance.",
+    "pairs_with": [
+      "access-at-the-next-stop",
+      "ethics-with-space"
+    ],
+    "teaches": "Put the provisos and participants’ choices in Access. Put the next practical check in Access limits. Credit the view and say when it is an illustration.",
+    "precedent": [
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary",
+    "copy-gated",
+    "location-led"
+  ],
+  "soul": "The reader can see where someone could wait while the filmmaker checks how they can participate.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 63,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 6,
+        "placeholder": "Access",
+        "example": "Access",
+        "caveat": "Keep the heading specific to the terms this page contains."
+      }
+    },
+    {
+      "type": "text",
+      "id": "access-limit",
+      "beat": "access-limits",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 27,
+        "w": 56,
+        "h": 42
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 24,
+        "placeholder": "Name the practical condition you still need to check.",
+        "example": "Where can someone wait out of the rain? Still need to walk both stops.",
+        "caveat": "Keep a pending check or request clearly in the future."
+      }
+    },
+    {
+      "type": "image",
+      "id": "route-view",
+      "box": {
+        "x": 82,
+        "y": 9,
+        "w": 110,
+        "h": 46
+      },
+      "aspect": 2.39,
+      "align": "right",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.56,
+        0.51
+      ],
+      "artDirection": "A wide view of the particular place or part of a route this pending check concerns. Keep the approach and the place someone could wait visible together."
+    },
+    {
+      "type": "text",
+      "id": "access-image-source",
+      "beat": "access-image-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 82,
+        "y": 58,
+        "w": 102,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 9,
+        "placeholder": "Source for this view.",
+        "example": "Illustrative replacement bus stop.",
+        "caveat": "Say when a view is illustrative. Credit an actual site photograph or record by its real source."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "access",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 73,
+        "w": 134,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 67,
+        "placeholder": "State any provisional terms and who still decides what the film may show.",
+        "example": "The operator is provisionally open to filming the crossing, pending cabin layout. Ote, Vela, Ari and Nevin each choose which parts we can see.",
+        "caveat": "Keep the qualifiers with the permission. Name people only where the project can identify them."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the view wide enough to read its approach, the source next to it, and the pending check distinct from the actual terms.",
+    "arrangements": [
+      {
+        "id": "question-before-the-view",
+        "name": "Read the question before the picture",
+        "why": "Lead with the practical question. Keep the longer terms beside the place under discussion.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 68,
+              "h": 64
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 176,
+              "h": 22
+            }
+          },
+          {
+            "id": "route-view",
+            "box": {
+              "x": 80,
+              "y": 43,
+              "w": 104,
+              "h": 44
+            }
+          },
+          {
+            "id": "access-image-source",
+            "box": {
+              "x": 80,
+              "y": 90,
+              "w": 104,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "first-look-from-the-road",
+        "name": "See the stop before reading the terms",
+        "why": "Hold a wide view high on the page and set the terms and pending check in the two reading fields underneath.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 140,
+              "y": 8,
+              "w": 44,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 94,
+              "h": 43
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 105,
+              "y": 64,
+              "w": 79,
+              "h": 42
+            }
+          },
+          {
+            "id": "route-view",
+            "box": {
+              "x": 8,
+              "y": 4,
+              "w": 122,
+              "h": 51
+            }
+          },
+          {
+            "id": "access-image-source",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 94,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-view-after-the-terms",
+        "name": "Enter through the access terms",
+        "why": "Read the conditions first. Set the smaller practical check by the picture in the lower part of the page.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 176,
+              "h": 26
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 59,
+              "h": 47
+            }
+          },
+          {
+            "id": "route-view",
+            "box": {
+              "x": 76,
+              "y": 49,
+              "w": 116,
+              "h": 49
+            }
+          },
+          {
+            "id": "access-image-source",
+            "box": {
+              "x": 76,
+              "y": 100,
+              "w": 108,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "across-the-route",
+        "name": "A route view across the center",
+        "why": "Give the surrounding place a wide central frame. The question stays at the entry, and the precise terms are available at the foot.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 31,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 176,
+              "h": 23
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 21
+            }
+          },
+          {
+            "id": "route-view",
+            "box": {
+              "x": 43,
+              "y": 30,
+              "w": 106,
+              "h": 44
+            }
+          },
+          {
+            "id": "access-image-source",
+            "box": {
+              "x": 43,
+              "y": 75,
+              "w": 106,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "shelter-at-the-left",
+        "name": "A wide still and two reading points",
+        "why": "Let the view on the left tell the reader where the work happens. Keep the check and permission in separately placed lines on the right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 93,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 106,
+              "y": 56,
+              "w": 78,
+              "h": 50
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 109,
+              "y": 10,
+              "w": 75,
+              "h": 42
+            }
+          },
+          {
+            "id": "route-view",
+            "box": {
+              "x": 0,
+              "y": 17,
+              "w": 101,
+              "h": 42
+            }
+          },
+          {
+            "id": "access-image-source",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 93,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-terms-face-the-route",
+        "name": "The terms face the route",
+        "why": "Hold the terms in one continuous field across from the question and the view that explains it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 69,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 69,
+              "h": 77
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 85,
+              "y": 9,
+              "w": 99,
+              "h": 32
+            }
+          },
+          {
+            "id": "route-view",
+            "box": {
+              "x": 85,
+              "y": 44,
+              "w": 107,
+              "h": 45
+            }
+          },
+          {
+            "id": "access-image-source",
+            "box": {
+              "x": 85,
+              "y": 92,
+              "w": 99,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-view-leads-at-the-edge",
+        "name": "The picture at the outer edge",
+        "why": "Give the conditions a narrower measure, with the stop and the next check together on the outside edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 57,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 57,
+              "h": 77
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 73,
+              "y": 66,
+              "w": 111,
+              "h": 39
+            }
+          },
+          {
+            "id": "route-view",
+            "box": {
+              "x": 73,
+              "y": 5,
+              "w": 119,
+              "h": 50
+            }
+          },
+          {
+            "id": "access-image-source",
+            "box": {
+              "x": 73,
+              "y": 58,
+              "w": 111,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "location-and-check-travel-together",
+        "name": "Track the view into the next check",
+        "why": "Place the view and the check along one reading register. Keep the participants’ terms on a lower line across both.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 176,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 115,
+              "y": 29,
+              "w": 69,
+              "h": 43
+            }
+          },
+          {
+            "id": "route-view",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 99,
+              "h": 41
+            }
+          },
+          {
+            "id": "access-image-source",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 99,
+              "h": 8
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -76,10 +76,6 @@
     }
   ],
   "axes": {
-    "anchors": [
-      "top",
-      "bottom"
-    ],
     "rule": "Hold the complete sentence together. Keep a full open band on one side of it.",
     "arrangements": [
       {
@@ -141,21 +137,21 @@
             "id": "short-rule",
             "box": {
               "x": 79,
-              "y": 21,
+              "y": 23,
               "w": 34,
-              "h": 2
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 18,
-              "y": 28,
+              "y": 29,
               "w": 156,
-              "h": 65
+              "h": 66
             },
             "align": "center",
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },
@@ -167,21 +163,21 @@
           {
             "id": "short-rule",
             "box": {
-              "x": 0,
-              "y": 14,
-              "w": 4,
-              "h": 80
+              "x": 8,
+              "y": 27,
+              "w": 1,
+              "h": 30
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 19,
-              "y": 17,
-              "w": 164,
-              "h": 85
+              "x": 15,
+              "y": 26,
+              "w": 165,
+              "h": 78
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },
@@ -194,20 +190,20 @@
             "id": "short-rule",
             "box": {
               "x": 8,
-              "y": 78,
-              "w": 38,
-              "h": 2
+              "y": 73,
+              "w": 22,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 12,
+              "y": 8,
               "w": 176,
-              "h": 57
+              "h": 60
             },
-            "anchor": "top"
+            "anchor": "bottom"
           }
         ]
       },
@@ -219,21 +215,97 @@
           {
             "id": "short-rule",
             "box": {
-              "x": 48,
-              "y": 15,
-              "w": 5,
-              "h": 78
+              "x": 62,
+              "y": 29,
+              "w": 20,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 62,
-              "y": 13,
+              "y": 34,
               "w": 122,
-              "h": 85
+              "h": 69
             },
-            "anchor": "center"
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "along-the-board",
+        "name": "Premise below a shared reading line",
+        "why": "Continue the cover’s printed reading edge and carry the sentence below one hairline across the page.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 0,
+              "y": 27,
+              "w": 192,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 150,
+              "h": 72
+            }
+          }
+        ]
+      },
+      {
+        "id": "premise-at-the-exit",
+        "name": "The premise at the lower edge",
+        "why": "Give an image-led cover time to settle before the complete premise arrives low on the next page.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 18,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 176,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "premise-at-the-outer-edge",
+        "name": "Read from the outer edge",
+        "why": "Set the single sentence against the outer edge when the preceding picture asks the reader to look that way.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 156,
+              "y": 40,
+              "w": 28,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 27,
+              "y": 45,
+              "w": 157,
+              "h": 59
+            },
+            "align": "right"
           }
         ]
       }

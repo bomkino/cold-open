@@ -1,9 +1,9 @@
 import { readFile } from 'node:fs/promises';
 import { jsonFiles, readJson } from './schema.mjs';
 import { resolve } from '../src/engine/resolve.ts';
+import { layoutExampleCopy } from '../src/engine/layout-example.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { readFontMetrics } from '../src/engine/text-metrics.ts';
-import { supplementalPages } from '../src/copyin/rules.ts';
 import { copyIn, countWords } from '../src/copyin/index.ts';
 
 export async function collection(directory) {
@@ -27,6 +27,11 @@ export async function loadFaces(pairs) {
 const fallbacks = { title: 'cover', 'page-heading': null };
 const pastedCopy = new WeakMap();
 
+function acceptsCopy(layer, block) {
+  return (block.beat === layer.beat || block.beat === fallbacks[layer.beat]) &&
+    block.words >= layer.teaching.minWords && block.words <= layer.teaching.maxWords;
+}
+
 export function copyCandidates(layer, project) {
   if (!pastedCopy.has(project)) {
     pastedCopy.set(project, copyIn(project.raw).blocks.map((block) => {
@@ -35,20 +40,12 @@ export function copyCandidates(layer, project) {
     }));
   }
   const variants = project.stories ? [...project.stories.lean, ...project.stories.expansive] : [];
-  const possible = [...project.blocks, ...variants, ...pastedCopy.get(project)].filter((block) =>
-    (block.beat === layer.beat || block.beat === fallbacks[layer.beat]) &&
-    block.words >= layer.teaching.minWords && block.words <= layer.teaching.maxWords);
+  const possible = [...project.blocks, ...variants, ...pastedCopy.get(project)].filter((block) => acceptsCopy(layer, block));
   return possible.length ? [...new Set(possible.map(({ text }) => text))] : [layer.beat === 'page-heading' ? layer.teaching.placeholder : layer.teaching.example];
 }
 
-export function sampleCopy(layout, sample) {
-  const usesRawFields = layout.layers.some((layer) => layer.type === 'text' && supplementalPages.get(layer.beat) === layout.beat &&
-    sample.rawExpected.some((block) => block.beat === layer.beat));
-  return Object.fromEntries(layout.layers.filter((layer) => layer.type === 'text').map((slot) => {
-    const field = usesRawFields ? sample.rawExpected.find((block) =>
-      (block.beat === slot.beat || block.beat === fallbacks[slot.beat]) && block.words <= slot.teaching.maxWords) : undefined;
-    return [slot.id, field?.text ?? copyCandidates(slot, sample).sort((a, b) => b.length - a.length)[0]];
-  }));
+export function sampleCopy(layout, sample, example) {
+  return layoutExampleCopy(layout, sample, example).copy;
 }
 
 export function fitSlide(slide, metrics) {

@@ -79,7 +79,7 @@
     {
       "type": "text",
       "id": "page-heading",
-      "beat": "page-heading",
+      "beat": "story-observation",
       "role": "title",
       "color": "ink",
       "box": {
@@ -92,11 +92,12 @@
       "anchor": "top",
       "teaching": {
         "minWords": 0,
-        "maxWords": 5,
+        "maxWords": 8,
         "placeholder": "The same place again",
-        "example": "The same place again",
-        "caveat": "Use this title only when it describes the page."
-      }
+        "example": "From the sink to the last table",
+        "caveat": "Name one meaning of the return when the images need a short headline."
+      },
+      "hideWhenEmpty": true
     },
     {
       "type": "text",
@@ -169,16 +170,16 @@
               "x": 97,
               "y": 12,
               "w": 87,
-              "h": 19
+              "h": 22
             }
           },
           {
             "id": "change-in-place",
             "box": {
               "x": 97,
-              "y": 37,
+              "y": 39,
               "w": 87,
-              "h": 62
+              "h": 61
             }
           }
         ]
@@ -194,16 +195,16 @@
               "x": 8,
               "y": 13,
               "w": 72,
-              "h": 22
+              "h": 26
             }
           },
           {
             "id": "change-in-place",
             "box": {
               "x": 8,
-              "y": 39,
+              "y": 44,
               "w": 73,
-              "h": 61
+              "h": 58
             }
           },
           {

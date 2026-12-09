@@ -154,27 +154,26 @@
       },
       {
         "id": "one-paragraph-at-the-foot",
-        "name": "A synopsis placed at the foot",
-        "why": "Keep the title up and the synopsis down when one intact paragraph should land after a long pause.",
+        "name": "A synopsis held low together",
+        "why": "Keep the heading and complete paragraph on a common edge in the lower part of the page.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 168,
-              "h": 15
+              "x": 18,
+              "y": 41,
+              "w": 153,
+              "h": 13
             }
           },
           {
             "id": "brief-overview",
             "box": {
-              "x": 8,
-              "y": 39,
-              "w": 174,
-              "h": 65
-            },
-            "anchor": "bottom"
+              "x": 18,
+              "y": 58,
+              "w": 153,
+              "h": 46
+            }
           }
         ]
       },
@@ -186,7 +185,7 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 56,
+              "x": 38,
               "y": 8,
               "w": 116,
               "h": 16

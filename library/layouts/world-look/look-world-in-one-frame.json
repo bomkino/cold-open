@@ -1,0 +1,195 @@
+{
+  "id": "look-world-in-one-frame",
+  "family": "world-look",
+  "name": "A world in one frame",
+  "beat": "world",
+  "purpose": "Show the two ends of a place in the same scope frame and give a short location account beneath it.",
+  "rationale": {
+    "beat": "The setting has an identifiable boundary between two places or conditions.",
+    "why_this_composition": "A complete scope still holds both sides of the boundary. The prose uses the same reading edge and measure, close enough to be heard as part of the picture.",
+    "use_when": "Use for a complete scope frame whose visible details show the geography the writing names.",
+    "avoid_when": "Use separate location frames when the viewer cannot see the two sides together.",
+    "pairs_with": [
+      "look-hold-wide",
+      "place-before-people"
+    ],
+    "teaches": "Keep the native frame whole. Start the text with a place or condition that the reader can locate in the picture.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "world",
+    "hold"
+  ],
+  "soul": "The frame holds both worlds at once, and the first word starts directly under the edge where they meet the page.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "world-frame",
+      "box": {
+        "x": 18,
+        "y": 7,
+        "w": 156,
+        "h": 66
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0,
+        0
+      ],
+      "artDirection": "Choose a complete 2.39 frame with visible geography at both sides. Keep the post, near edge, or comparable boundary in the frame."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "world",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 18,
+        "y": 77,
+        "w": 156,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 54,
+        "placeholder": "Describe the place and the visible condition that makes it change.",
+        "example": "Larkreach, 1977. Six weeks to clear the old valley.\nOne still unpaved street to build.",
+        "caveat": "Use the actual period and place for the project. If the still is a reference, identify it in the source record."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the full scope picture and give the copy an edge it shares with the frame.",
+    "mirrors": [
+      false,
+      true
+    ],
+    "arrangements": [
+      {
+        "id": "read-before-the-place",
+        "name": "Read before the frame opens",
+        "why": "Name the setting and its pressure before the complete scope frame shows them.",
+        "layers": [
+          {
+            "id": "world-frame",
+            "box": {
+              "x": 18,
+              "y": 30,
+              "w": 156,
+              "h": 66
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 6,
+              "w": 156,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "frame-deep-in-the-page",
+        "name": "A frame and caption held inward",
+        "why": "Stack the two fields at the far edge, with the approach left as bare paper.",
+        "layers": [
+          {
+            "id": "world-frame",
+            "box": {
+              "x": 45,
+              "y": 9,
+              "w": 139,
+              "h": 59
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 45,
+              "y": 72,
+              "w": 139,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "near-edge-scope",
+        "name": "A broader scope frame at the near edge",
+        "why": "Use more of the page for the surrounding landscape while leaving a clear line of space before the caption.",
+        "layers": [
+          {
+            "id": "world-frame",
+            "box": {
+              "x": 8,
+              "y": 4,
+              "w": 174,
+              "h": 73
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 174,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "read-beside-the-frame",
+        "name": "A location account beside the frame",
+        "why": "Read the details next to the whole picture when they explain what is visible at its far edge.",
+        "layers": [
+          {
+            "id": "world-frame",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 121,
+              "h": 51
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 137,
+              "y": 24,
+              "w": 47,
+              "h": 76
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

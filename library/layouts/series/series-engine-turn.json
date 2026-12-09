@@ -3,10 +3,10 @@
   "family": "series",
   "name": "What resets each week",
   "beat": "series-engine",
-  "purpose": "A thin line continues after the main paragraph, making room for the recurring setup without drawing a circular diagram.",
+  "purpose": "Give the returning setup and its disruption a single place on the page.",
   "rationale": {
-    "beat": "Use when you can explain both a stable routine and the disruption that returns.",
-    "why_this_composition": "A thin line continues after the main paragraph, making room for the recurring setup without drawing a circular diagram.",
+    "beat": "Describe a familiar routine that can produce a new incident each time it returns.",
+    "why_this_composition": "The premise rests in a solid field that reaches an edge of the page. The section title stays outside the field so the words about the returning action are easy to find.",
     "use_when": "Use when you can explain both a stable routine and the disruption that returns.",
     "avoid_when": "Avoid mistaking the one-time pilot event for a continuing engine.",
     "pairs_with": [
@@ -37,9 +37,21 @@
   "tags": [
     "series"
   ],
-  "soul": "The end of the page points back to its beginning without repeating the premise.",
+  "soul": "The repeatable action sets the whole lower field of the page.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "engine-rule",
+      "box": {
+        "x": 0,
+        "y": 35,
+        "w": 192,
+        "h": 73
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
     {
       "type": "text",
       "id": "page-heading",
@@ -49,8 +61,8 @@
       "box": {
         "x": 8,
         "y": 10,
-        "w": 160,
-        "h": 12
+        "w": 176,
+        "h": 16
       },
       "align": "left",
       "anchor": "top",
@@ -66,16 +78,16 @@
       "type": "text",
       "id": "main-copy",
       "beat": "series-engine",
-      "role": "body",
-      "color": "ink",
+      "role": "subtitle",
+      "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 36,
-        "w": 151,
-        "h": 57
+        "y": 42,
+        "w": 176,
+        "h": 58
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 145,
@@ -83,18 +95,6 @@
         "example": "Each applicant needs a rule changed. Each clerk has a reason to leave the rule alone.",
         "caveat": "Separate recurring action from what happens only in the pilot."
       }
-    },
-    {
-      "type": "shape",
-      "id": "engine-rule",
-      "box": {
-        "x": 8,
-        "y": 96,
-        "w": 176,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "accent"
     }
   ],
   "axes": {
@@ -102,106 +102,176 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the repeatable situation within its color field and the heading on the paper beyond it.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Use the existing deck edge for the description of the weekly setup and disruption.",
+        "name": "A premise below the shared edge",
+        "why": "Follow the deck’s reading edge into the color field when the engine needs a longer passage.",
         "layers": [
+          {
+            "id": "engine-rule",
+            "box": {
+              "x": 0,
+              "y": 36,
+              "w": 192,
+              "h": 72
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 14,
+              "w": 176,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
-            }
-          },
-          {
-            "id": "engine-rule",
-            "box": {
-              "x": 8,
-              "y": 100,
-              "w": 34,
-              "h": 1
-            }
+              "y": 43,
+              "w": 166,
+              "h": 57
+            },
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Use a narrower field when the recurrence and its change work best on a few deliberate lines.",
+        "name": "The recurring action on an inset field",
+        "why": "Use a shorter reading measure when the mechanism has several distinct steps.",
         "layers": [
+          {
+            "id": "engine-rule",
+            "box": {
+              "x": 20,
+              "y": 30,
+              "w": 152,
+              "h": 70
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 20,
+              "y": 8,
+              "w": 152,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
+              "x": 28,
               "y": 38,
-              "w": 132,
-              "h": 59
-            }
-          },
-          {
-            "id": "engine-rule",
-            "box": {
-              "x": 26,
-              "y": 101,
-              "w": 48,
-              "h": 1
+              "w": 136,
+              "h": 54
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "A margin title beside the returning action",
+        "why": "Keep the section title visible beside a narrow, tall account of the recurring action.",
         "layers": [
+          {
+            "id": "engine-rule",
+            "box": {
+              "x": 62,
+              "y": 0,
+              "w": 130,
+              "h": 108
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "y": 14,
+              "w": 46,
+              "h": 34
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 70,
+              "y": 12,
+              "w": 114,
+              "h": 84
+            }
+          }
+        ]
+      },
+      {
+        "id": "rule-opens-the-page",
+        "name": "The returning action opens the page",
+        "why": "Start with the premise when those sentences can establish the series on their own.",
+        "layers": [
+          {
+            "id": "engine-rule",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 73
             }
           },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 176,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 57
+            }
+          }
+        ]
+      },
+      {
+        "id": "routine-at-the-threshold",
+        "name": "The premise in a tall inset",
+        "why": "Use a tall reading measure when the recurring action needs details the reader should encounter before the section title.",
+        "layers": [
           {
             "id": "engine-rule",
             "box": {
               "x": 8,
-              "y": 54,
-              "w": 25,
-              "h": 1
+              "y": 12,
+              "w": 105,
+              "h": 84
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 122,
+              "y": 68,
+              "w": 62,
+              "h": 28
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 16,
+              "y": 18,
+              "w": 89,
+              "h": 72
             }
           }
         ]

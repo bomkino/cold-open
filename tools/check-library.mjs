@@ -5,6 +5,7 @@ import { contrast, toHex } from '../src/color/index.ts';
 import { readJson } from './schema.mjs';
 import { loadLibrary } from './library.mjs';
 import { imageSize } from './image-size.mjs';
+import { compileLayoutExamples } from './layout-examples.mjs';
 
 export const contrastPairs = [
   ['ink', 'paper', 4.5], ['ink-muted', 'paper', 4.5], ['accent', 'paper', 3],
@@ -122,6 +123,11 @@ export async function checkLibrary() {
     issues.push(...auditLayout(layout, library.canvas, library.grid).map((issue) => `${layout.id}: ${issue}`));
   }
   issues.push(...auditTypeScales(library.scales, library.typeRoles));
+  try {
+    await compileLayoutExamples(library.layouts, library.samples, await readJson('library/images/manifest.json'));
+  } catch (error) {
+    issues.push(error.message);
+  }
   if (issues.length) console.error(issues.join('\n'));
   console.log(`${library.layouts.length} masters, ${library.palettes.length} palettes, ${library.pairs.length} font pairs. Minimum palette contrast ${minimum.toFixed(2)}:1.`);
   return issues;

@@ -1,0 +1,378 @@
+{
+  "animated-depth-for-a-reason": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "text": "The folds and the hill" },
+      "main-copy": { "block": "raw-frame" }
+    },
+    "pictures": {
+      "style-frame": "third-juniper-hand-in-fold-animated-depth-for-a-reason",
+      "depth-key": "next-juniper-depth"
+    }
+  },
+  "animated-matter-after-force": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "text": "Material under force" },
+      "main-copy": { "block": "style-frame", "text": "Paint the wind's path in lifting, translucent layers of tissue so its edge exists only where the cloth it moved has caught more light." }
+    },
+    "pictures": {
+      "raw-sample": "third-juniper-dawn-planes-pole-b-object",
+      "movement-test": "third-juniper-caught-fold"
+    }
+  },
+  "animated-motion-contact": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "text": "When the sail lifts" },
+      "main-copy": { "block": "raw-story-line", "text": "Juniper lets go properly this time. Show first sail from below." }
+    },
+    "pictures": {
+      "anticipation": "support-juniper-01-line-still",
+      "contact": "support-juniper-02-line-tug",
+      "release": "support-juniper-03-sail-rises"
+    }
+  },
+  "animated-size-at-a-glance": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "text": "A hand inside the fold" },
+      "main-copy": { "block": "style-frame", "text": "Juniper has one hand inside the fold of a white sheet in a yellow doorway." }
+    },
+    "pictures": {
+      "full-body-scale": "fourth-juniper-laundry-fact",
+      "reach-detail": "third-juniper-hand-in-fold-native"
+    }
+  },
+  "animation-method-material": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "text": "Charcoal and tissue" },
+      "main-copy": { "block": "style-frame", "text": "Begin with a charcoal drawing. Paint the wind's path in lifting, translucent layers of tissue so its edge exists only where the cloth it moved has caught more light." }
+    },
+    "pictures": {
+      "material": "fourth-juniper-window-planes-pole-b-surface",
+      "finished-style-frame": "third-juniper-hand-in-fold-animated-depth-for-a-reason"
+    }
+  },
+  "a-testable-scene": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Proposed test" },
+      "test-scene-name": { "text": "Timed pool rehearsal" },
+      "main-copy": { "block": "raw-ask", "text": "Start with rehearsal before putting a camera in the water." },
+      "proof-frame-source": { "text": "Illustrative location study" }
+    },
+    "pictures": {
+      "proof-frame": "detail-pool-plant-room"
+    }
+  },
+  "divider-with-still": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "main-copy": { "text": "Look and sound" }
+    },
+    "pictures": {
+      "divider-view": "detail-course-one-bell"
+    }
+  },
+  "look-color-permission": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "text": "When color enters" },
+      "main-copy": { "block": "raw-visual" }
+    },
+    "pictures": {
+      "color-before": "next-juniper-depth",
+      "color-enters": "juniper-seed-sail-town"
+    }
+  },
+  "look-contact-pair": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "main-copy": { "block": "raw-visual" }
+    },
+    "pictures": {
+      "visual-a": "detail-tide-bench-low",
+      "visual-b": "tide-bench-high"
+    }
+  },
+  "look-costume-through-use": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "text": "The mended cuff" },
+      "main-copy": { "text": "The blue repair interrupts the ochre cuff. When the sleeve bends, the patch bends with it." }
+    },
+    "pictures": {
+      "whole-garment": "next-juniper-garment-whole-garment",
+      "garment-is-changed": "third-juniper-garment-garment-is-changed"
+    }
+  },
+  "look-design-at-arm-length": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": { "text": "One working bell" },
+      "main-copy": { "block": "raw-world" }
+    },
+    "pictures": {
+      "room-of-the-object": "third-course-one-pass-opening-premise-on-the-cut",
+      "material-from-set": "detail-course-one-bell"
+    }
+  },
+  "look-five-frame-moodboard": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Where the waiting moves" },
+      "main-copy": { "block": "creator-note", "text": "The first cut starts at the ferry bench because that is where people tell each other what is happening." }
+    },
+    "pictures": {
+      "first-location": "detail-tide-bench-low",
+      "inside-location": "detail-tide-vacant-place",
+      "next-location": "third-tide-mood-pole-a-person",
+      "open-location": "next-tide-mood-pole-b-place",
+      "last-location": "tide-overland-wait"
+    }
+  },
+  "look-hold-open-gate": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": { "text": "At the rail" },
+      "main-copy": { "block": "world" }
+    },
+    "pictures": {
+      "working-frame": "next-window-papers-waist-level"
+    }
+  },
+  "look-hold-single-threshold": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "main-copy": { "block": "raw-world" }
+    },
+    "pictures": {
+      "threshold": "third-night-proof-open-door"
+    }
+  },
+  "look-hold-upright-room": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": { "text": "Above the brass rail" },
+      "main-copy": { "block": "raw-world" }
+    },
+    "pictures": {
+      "upright-room": "fourth-window-upright"
+    }
+  },
+  "look-hold-wide": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "main-copy": { "block": "world" }
+    },
+    "pictures": {
+      "crossing": "tide-public-bank"
+    }
+  },
+  "look-lens-blocking": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "page-heading": { "text": "Around the station glass" },
+      "main-copy": { "block": "raw-visual" }
+    },
+    "pictures": {
+      "position-one": "third-night-lens-outside-the-glass",
+      "position-two": "third-night-lens-beside-the-glass"
+    }
+  },
+  "look-light-practical": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Where the light falls" },
+      "main-copy": { "block": "visual", "text": "At floor level, a strip of failing fluorescent tubes reflects in the water as a road with a gap in it." }
+    },
+    "pictures": {
+      "room-with-source": "next-pool-broken-reflection-look-light-practical",
+      "practical-detail": "next-pool-light"
+    }
+  },
+  "look-location-on-the-way": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": { "text": "Down to the ferry" },
+      "main-copy": { "block": "raw-world" }
+    },
+    "pictures": {
+      "approach": "next-tide-public-bank-working-frame",
+      "destination": "third-tide-short-threshold"
+    }
+  },
+  "look-nine-frame-moodboard": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "text": "Paper outside, reflections in" },
+      "main-copy": { "block": "visual" }
+    },
+    "pictures": {
+      "pole-a-place": "juniper-seed-sail-town",
+      "pole-a-person": "fourth-juniper-window-planes-pole-b-person",
+      "pole-a-object": "third-juniper-dawn-planes-pole-b-object",
+      "pole-a-surface": "third-juniper-dawn-planes-pole-a-surface",
+      "shared-world": "third-juniper-hand-in-fold-animated-depth-for-a-reason",
+      "pole-b-place": "detail-juniper-washer-latch",
+      "pole-b-person": "juniper-hand-in-fold",
+      "pole-b-object": "third-juniper-waiting-scarf",
+      "pole-b-surface": "third-juniper-window-planes"
+    }
+  },
+  "look-reference-in-words": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Camera reference" },
+      "main-copy": { "block": "visual" },
+      "departure-heading": { "text": "Our change" },
+      "departure": { "block": "raw-note", "text": "I want the first underwater shot to be someone else’s idea." }
+    },
+    "pictures": {}
+  },
+  "look-seven-frame-moodboard": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "page-heading": { "text": "When dusk stays" },
+      "main-copy": { "block": "visual" }
+    },
+    "pictures": {
+      "approach-1": "detail-night-working-day",
+      "approach-2": "next-night-window-routine-one",
+      "approach-3": "next-night-window-routine-two",
+      "turning-light": "next-night-stuck-dusk-opening-premise-on-the-cut",
+      "after-1": "night-stuck-dusk",
+      "after-2": "night-reflected-kitchen",
+      "after-3": "night-first-room"
+    }
+  },
+  "look-three-frame-moodboard": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "From lane to wrist" },
+      "main-copy": { "block": "visual" }
+    },
+    "pictures": {
+      "working-distance": "third-pool-lens-from-deck",
+      "touch-distance": "third-pool-lens-over-the-edge",
+      "establishing-distance": "next-pool-lane-to-door"
+    }
+  },
+  "look-world-in-one-frame": {
+    "sample": "carbon-season",
+    "copy": {
+      "main-copy": { "block": "raw-world" }
+    },
+    "pictures": {
+      "world-frame": "fourth-carbon-clerk-ledger-columns-shared-world"
+    }
+  },
+  "place-before-people": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "main-copy": { "block": "world", "text": "The hotel has three generations of china and backs up to a delivery yard that's exactly wide enough for a car and a folding chair." }
+    },
+    "pictures": {
+      "place": "detail-course-hotel-service-yard"
+    }
+  },
+  "sound-after-picture": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Sound after the cut" },
+      "main-copy": { "block": "raw-sound" }
+    },
+    "pictures": {
+      "sound-place": "pool-pump-valve"
+    }
+  },
+  "sound-in-three-frames": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "main-copy": { "block": "raw-sound" }
+    },
+    "pictures": {
+      "before-sound": "support-juniper-01-line-still",
+      "sound-begins": "support-juniper-02-line-tug",
+      "sound-carries": "support-juniper-03-sail-rises"
+    }
+  },
+  "spare-single-frame": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {},
+    "pictures": {
+      "spare-frame": "third-toll-orange-window"
+    }
+  },
+  "style-frame-action": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": { "block": "raw-frame-observation" },
+      "main-copy": { "block": "raw-frame" }
+    },
+    "pictures": {
+      "style-frame": "third-juniper-hand-in-fold-native"
+    }
+  },
+  "tone-beside-the-still": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": { "text": "Tone" },
+      "main-copy": { "block": "raw-tone" }
+    },
+    "pictures": {
+      "tone-still": "third-window-ticket-pause-native"
+    }
+  },
+  "tone-in-close-up": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Tone" },
+      "main-copy": { "block": "raw-tone" }
+    },
+    "pictures": {
+      "tone-detail": "detail-pool-sock-and-block"
+    }
+  },
+  "turnaround-state": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "main-copy": { "block": "raw-story-line" }
+    },
+    "pictures": {
+      "view-a": "support-juniper-01-line-still",
+      "view-b": "support-juniper-03-sail-rises"
+    }
+  },
+  "voice-hear-how-it-works": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "page-heading": { "text": "Tape and the voice" },
+      "main-copy": { "block": "raw-sound" },
+      "rhythm": { "block": "sound", "text": "Give every return of the voice the same distance apart." },
+      "texture": { "block": "sound", "text": "Let the last tape run with its lead-out hiss under ordinary traffic so the noise becomes part of the rescue record." }
+    },
+    "pictures": {
+      "listening-detail": "support-toll-01-seventh-tape"
+    }
+  },
+  "voice-score-enters": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": { "text": "Score entrance" },
+      "main-copy": { "block": "sound", "text": "A lull after a roomful of overlapping phones has the force of a spoken line. Save the fluorescent hum for the staff's lunch." },
+      "entry-cue": { "block": "sound", "text": "The opening theme waits until the ticket printer has cleared its throat." }
+    },
+    "pictures": {}
+  },
+  "voice-silence-with-a-floor": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "After the pump" },
+      "main-copy": { "block": "sound", "text": "Save the quiet after the pump for the instant when the room has its full number of people." }
+    },
+    "pictures": {}
+  }
+}

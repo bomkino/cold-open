@@ -6,7 +6,7 @@
   "purpose": "Show the point where a source image permits a new color to enter.",
   "rationale": {
     "beat": "Give a single story event permission to introduce a color.",
-    "why_this_composition": "Two matching frames share a reading height so the change belongs to the picture. A fine division keeps the two exposures distinct. The note reads below both.",
+    "why_this_composition": "Two matching frames share a reading height so the change belongs to the picture. A short editable swatch meets their shared margin. The note reads below both.",
     "use_when": "A color is more useful if it appears once the characters know, see or do something new.",
     "avoid_when": "Fixed values would imply a locked grade when the relationship between colors is the idea.",
     "pairs_with": [
@@ -106,13 +106,13 @@
       "type": "shape",
       "id": "color-sample",
       "box": {
-        "x": 95,
-        "y": 9,
-        "w": 1,
-        "h": 50
+        "x": 8,
+        "y": 60,
+        "w": 7,
+        "h": 2
       },
       "shape": "rect",
-      "color": "rule",
+      "color": "accent",
       "opacity": 1
     },
     {

@@ -3,17 +3,17 @@
   "family": "people",
   "name": "Casting status",
   "beat": "casting",
-  "purpose": "A full-width heading precedes two deliberate degrees of text scale.",
+  "purpose": "Give the reader the supplied casting status and any limits on public billing.",
   "rationale": {
-    "beat": "Use when the casting status affects how a reader can participate.",
-    "why_this_composition": "A full-width heading precedes two deliberate degrees of text scale. The statement area stays entirely on paper so no unconfirmed person appears in the deck.",
-    "use_when": "Use when the casting status affects how a reader can participate.",
-    "avoid_when": "Avoid photographs or details that imply a confirmed role without consent.",
+    "beat": "A reader needs to know a role’s casting status before they can discuss the project.",
+    "why_this_composition": "One text field keeps the role, its status and credit permission together. The heading identifies the decision without drawing attention to an individual performer.",
+    "use_when": "Use for one casting decision or a connected account of several roles.",
+    "avoid_when": "Use the performance reference page for qualities the filmmaker is still exploring.",
     "pairs_with": [
       "team-credit-column",
       "character-in-relation"
     ],
-    "teaches": "Label dream casting as a reference and report only confirmed attachment as an attachment.",
+    "teaches": "Use the filmmaker’s status wording and keep permission for public credit beside the role.",
     "precedent": [
       "original"
     ]
@@ -92,8 +92,8 @@
         "minWords": 1,
         "maxWords": 133,
         "placeholder": "Give the casting status and whether you can name anyone.",
-        "example": "The lead is attached. Supporting roles remain open.",
-        "caveat": "Label dream casting as a reference and report only confirmed attachment as an attachment."
+        "example": "Lead casting remains open. Actors need to be available for both rehearsals.",
+        "caveat": "State availability and billing permission only when the maker supplies them."
       }
     }
   ],

@@ -1,0 +1,157 @@
+{
+  "casting-confirmed": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": { "text": "Casting status" },
+      "main-copy": { "text": "Casting information is unavailable for this sample." }
+    }
+  },
+  "character-in-relation": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "main-copy": { "block": "character-eli" }
+    },
+    "pictures": {
+      "character-picture": "fourth-course-eli"
+    }
+  },
+  "person-at-the-center": {
+    "sample": "carbon-season",
+    "copy": {
+      "page-heading": { "text": "Mera and the register" },
+      "shared-connection": { "block": "episode-five", "text": "The makers of the new street agreed to build for the families on the autumn count and ignored the ones who returned under the winter arrangements. Mera asks for a hearing on the new street, while the houses still have numbers anyone can change." },
+      "first-connection": { "text": "Sella’s freight list holds an address that cannot go in Mera’s register." },
+      "second-connection": { "text": "Ula asks the recipient of a disputed letter to collect it in front of the two registers." }
+    },
+    "pictures": {
+      "central-person-portrait": "carbon-mera"
+    }
+  },
+  "person-casting-attachments": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": { "text": "Casting and billing" },
+      "confirmed-label": { "text": "Attachment" },
+      "confirmed-status": { "text": "Attachment details unavailable for this sample." },
+      "open-label": { "text": "Open roles" },
+      "remaining-status": { "text": "Open-role details unavailable for this sample." }
+    }
+  },
+  "person-casting-reference": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "page-heading": { "text": "Performance reference" },
+      "attachment-status": { "text": "Character reference only" },
+      "performance-brief": { "text": "Keir needs to keep her voice level when the words on the line become familiar. Look for a performance that can register the recognition before she speaks again." }
+    }
+  },
+  "person-crew-responsibilities": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "page-heading": { "text": "Who builds the call" },
+      "first-responsibility": { "block": "team", "text": "Writer and director: developing the first call as a practical two-actor test." },
+      "next-responsibility": { "block": "team", "text": "Producer: scouting a disused crossing and a stand-in booth." },
+      "last-responsibility": { "block": "team", "text": "Sound lead: preparing a repeatable session for two voices recorded at separate distances." }
+    },
+    "pictures": {
+      "working-evidence": "toll-booth-handset"
+    }
+  },
+  "person-ensemble-overlap": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": { "text": "The staff sit together" },
+      "ensemble-in-motion": { "block": "story-pass" }
+    },
+    "pictures": {
+      "shared-situation": "next-course-group"
+    }
+  },
+  "person-four-around-an-action": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "The pool closes" },
+      "ensemble-one": { "block": "story-close", "text": "Mara climbs out, goes downstairs, and closes the valve until the handle seats." },
+      "ensemble-two": { "text": "Ludo calls Mara into the pool." },
+      "ensemble-three": { "text": "Rory counts four heads." },
+      "ensemble-four": { "block": "story-close", "text": "Penn sets the new lock on a towel." }
+    },
+    "pictures": {
+      "shared-scene": "detail-pool-pool-door-after"
+    }
+  },
+  "person-in-action": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "character-name": { "block": "character-ari", "text": "Ari Trillen" },
+      "character-profile": { "block": "character-ari", "text": "They travel while it is still dark and use the first crossing to practice lifting a finished tart without breaking the shell. They would rather time the new journey themselves than hear an estimate." }
+    },
+    "pictures": {
+      "working-frame": "next-tide-ari-person-in-action"
+    }
+  },
+  "person-in-their-own-words": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "character-line": { "text": "“Can somebody turn the light down?”\nIlven, illustrative dialogue" },
+      "speaker-profile": { "block": "character-ilven", "text": "Ilven Marric, 27, the last inspector inside, makes elaborate lunches he almost never finishes. His training taught him to keep his speech regular in an emergency." }
+    }
+  },
+  "person-line-and-reaction": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Mara opens the lane" },
+      "attributed-line": { "block": "raw-story", "text": "LUDO\nI can wait." },
+      "exchange-in-context": { "block": "raw-story", "text": "Mara takes the padlock off the ladder." }
+    },
+    "pictures": {
+      "reaction-image": "pool-ladder"
+    }
+  },
+  "person-maker-biography": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "Twelve minutes with Mara" },
+      "credited-bio": { "block": "creator-note" }
+    },
+    "pictures": {
+      "prior-work": "third-pool-rehearsal-at-deck-level"
+    }
+  },
+  "person-opposed-wants": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": { "text": "One length before closing" },
+      "first-want": { "text": "Mara wants to finish the handover without letting the last shift turn into a goodbye." },
+      "second-want": { "text": "Ludo wants her to stay long enough to give him the swim she promised." }
+    }
+  },
+  "person-production-handoff": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "page-heading": { "text": "From map to glass" },
+      "originating-work": { "block": "team", "text": "Creator and pilot writer: developing the first-season map from neighborhood shifts. Producer: building around a repeatable corridor and observation room." },
+      "receiving-role": { "block": "team", "text": "Visual effects lead: testing in-camera glass reflections before committing to a full station view." }
+    },
+    "pictures": {
+      "practical-evidence": "third-night-one-sheet-pantry-reflection"
+    }
+  },
+  "person-without-a-face": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "page-heading": { "text": "Sorel on tape" },
+      "offscreen-profile": { "block": "character-sorel" }
+    },
+    "pictures": {
+      "left-behind": "support-toll-01-seventh-tape"
+    }
+  },
+  "relationships-two-wants": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": { "text": "Who asks first?" },
+      "main-copy": { "block": "relationships", "text": "Vesa taught Ren to predict every plate and Eli to change course while one is still warm. They have each been waiting for the other to ask a question at the end of service." }
+    }
+  }
+}

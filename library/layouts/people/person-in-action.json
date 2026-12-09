@@ -6,7 +6,7 @@
   "purpose": "Meet the character through the work they know how to do.",
   "rationale": {
     "beat": "A practiced action reveals the lead’s competence and a problem it cannot solve.",
-    "why_this_composition": "A full-height working frame keeps hands and tools in view. The profile starts near the lower edge beside it, after the reader has seen the action.",
+    "why_this_composition": "A working frame has the weight of a poster. The name and profile meet beside it, where the reader can connect the person to the action at a glance.",
     "use_when": "Use when one physical task says more about the person than a neutral headshot.",
     "avoid_when": "For an unseen character, use a supplied trace of them instead of a substitute likeness.",
     "pairs_with": [
@@ -36,7 +36,7 @@
     "people",
     "character"
   ],
-  "soul": "The hands get the first look. The biography arrives where their work ends.",
+  "soul": "A look, gesture, or tool does the work a posed portrait leaves to the biography.",
   "background": "paper",
   "layers": [
     {
@@ -45,39 +45,40 @@
       "box": {
         "x": 0,
         "y": 0,
-        "w": 77,
+        "w": 81,
         "h": 108
       },
-      "aspect": 0.71,
+      "aspect": 0.75,
       "align": "left",
       "anchor": "top",
       "fit": "cover",
       "focal": [
-        0.78,
-        0.52
+        0.65,
+        0.49
       ],
-      "artDirection": "A cleared frame of the character working, with the performer near the right third. Keep the face, working hand and relevant tool in view."
+      "artDirection": "Use a cleared frame of the character at work. Keep the action legible by showing the person with the detail they are watching, listening to, or handling."
     },
     {
       "type": "text",
-      "id": "page-heading",
-      "beat": "page-heading",
-      "role": "title",
+      "id": "character-name",
+      "beat": "character-name",
+      "role": "display",
       "color": "ink",
+      "hideWhenEmpty": true,
       "box": {
-        "x": 98,
-        "y": 15,
-        "w": 86,
-        "h": 19
+        "x": 91,
+        "y": 6,
+        "w": 93,
+        "h": 29
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 0,
-        "maxWords": 5,
-        "placeholder": "A character at work",
-        "example": "A character at work",
-        "caveat": "Use this title only when it describes the page."
+        "maxWords": 3,
+        "placeholder": "Character name",
+        "example": "Ari Trillen",
+        "caveat": "Use the name given in the pitch. Put age and role in the profile."
       }
     },
     {
@@ -87,33 +88,33 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 98,
-        "y": 41,
-        "w": 78,
-        "h": 52
+        "x": 91,
+        "y": 39,
+        "w": 82,
+        "h": 59
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 73,
         "placeholder": "Introduce the person through a task and a decision it cannot solve.",
-        "example": "Nell Serrit, 39, handles permits as if the exact right checkbox can make two strangers agree. She remembers the issue date of every local ordinance and nearly all her neighbors' birthdays. One of those skills has always been permitted at work.",
-        "caveat": "Keep the supplied name and details. The image shows the character or a labeled visual reference."
+        "example": "The apprentice pastry cook takes the first ferry to class and practices lifting a finished tart without breaking the shell. They would rather time the new journey themselves than hear an estimate.",
+        "caveat": "Keep the facts the writer supplies. The image shows the character or a labeled visual reference."
       }
     }
   ],
   "axes": {
     "ratios": [
-      0.67,
-      0.71,
-      0.74
+      0.94,
+      1.12,
+      1.36
     ],
     "mirrors": [
       false,
       true
     ],
-    "rule": "Retain the person’s hands and tool. Keep the profile in its own field.",
+    "rule": "Keep the action readable in the chosen crop. Keep the name and profile on the same reading field.",
     "arrangements": [
       {
         "id": "wider-gesture",
@@ -129,7 +130,6 @@
               "h": 46
             },
             "aspect": 2.39,
-            "align": "center",
             "anchor": "center",
             "focal": [
               0.68,
@@ -137,65 +137,64 @@
             ]
           },
           {
-            "id": "page-heading",
+            "id": "character-name",
             "box": {
               "x": 8,
-              "y": 63,
-              "w": 51,
-              "h": 27
-            }
+              "y": 61,
+              "w": 56,
+              "h": 29
+            },
+            "anchor": "top"
           },
           {
             "id": "character-profile",
             "box": {
-              "x": 66,
-              "y": 62,
-              "w": 118,
-              "h": 39
-            },
-            "anchor": "top"
+              "x": 72,
+              "y": 61,
+              "w": 112,
+              "h": 41
+            }
           }
         ]
       },
       {
         "id": "task-beside-profile",
         "name": "The task beside the profile",
-        "why": "Let the reader meet the character in words while a wider aperture shows the workspace around the action.",
+        "why": "Let the reader meet the character in words while a frame to the right holds the detail they attend to at work.",
         "layers": [
           {
             "id": "working-frame",
             "box": {
-              "x": 110,
-              "y": 8,
-              "w": 74,
-              "h": 91
+              "x": 92,
+              "y": 15,
+              "w": 100,
+              "h": 75
             },
-            "aspect": 1.33,
+            "aspect": 1.3333333333333333,
             "align": "right",
-            "anchor": "bottom",
+            "anchor": "top",
             "focal": [
-              0.7,
-              0.56
+              0.55,
+              0.35
             ]
           },
           {
-            "id": "page-heading",
+            "id": "character-name",
             "box": {
               "x": 8,
-              "y": 11,
-              "w": 94,
-              "h": 18
+              "y": 6,
+              "w": 75,
+              "h": 29
             }
           },
           {
             "id": "character-profile",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 94,
-              "h": 64
-            },
-            "anchor": "center"
+              "y": 39,
+              "w": 75,
+              "h": 59
+            }
           }
         ]
       }

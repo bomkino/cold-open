@@ -1,0 +1,111 @@
+{
+  "episode-open-and-turn": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "main-copy": { "block": "raw-three" },
+      "episode-turn": { "block": "raw-episode-turn" }
+    }
+  },
+  "future-seasons-space": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "page-heading": { "text": "Future seasons" },
+      "main-copy": { "block": "raw-seasons" },
+      "next-reach": { "block": "raw-next-season" },
+      "further-reach": { "block": "raw-later-season" }
+    }
+  },
+  "pilot-decision": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "page-heading": { "text": "Pilot" },
+      "main-copy": { "block": "pilot" }
+    }
+  },
+  "series-engine-different-outcomes": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "shared-rule": { "block": "series-engine" },
+      "example-one": { "block": "raw-first-case" },
+      "example-two": { "block": "raw-second-case" }
+    }
+  },
+  "series-engine-pressure": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "page-heading": { "text": "What keeps happening" },
+      "repeatable-premise": { "block": "series-engine" }
+    },
+    "pictures": {
+      "returning-place": "detail-night-episode-routine"
+    }
+  },
+  "series-engine-turn": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": { "text": "What happens every week" },
+      "main-copy": { "block": "series-engine" }
+    }
+  },
+  "series-episode-closed-case": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": { "text": "One complete episode" },
+      "case-and-outcome": { "block": "episode-one" }
+    },
+    "pictures": {
+      "case-detail": "support-window-01-plum-curb"
+    }
+  },
+  "series-episode-ledger": {
+    "sample": "carbon-season",
+    "copy": {
+      "page-heading": { "text": "Episode guide" },
+      "first-episode": {
+        "block": "episode-one",
+        "text": "In June 1977, Mera puts a carbon sheet under the first relocation form. A man signs for his sister, who is waiting in the next room."
+      },
+      "next-episode": {
+        "block": "episode-two",
+        "text": "Surveyor Noll drives Mera out to a lane omitted from the relocation map. They arrive at a row of kitchens still warm from lunch."
+      },
+      "last-episode": {
+        "block": "episode-three",
+        "text": "A broken axle stops Sella's moving truck against a bank of willow trees. Her passengers unpack the kitchen they just loaded and make lunch on the roadside."
+      }
+    }
+  },
+  "series-episode-two-tracks": {
+    "sample": "carbon-season",
+    "copy": {
+      "page-heading": { "text": "Two episode threads" },
+      "first-thread": {
+        "block": "episode-five",
+        "text": "Mera asks for a hearing on the new street, while the houses still have numbers anyone can change."
+      },
+      "second-thread": {
+        "block": "episode-six",
+        "text": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree. When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it."
+      }
+    }
+  },
+  "series-future-season-handoff": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": { "text": "After the first season" },
+      "point-of-origin": {
+        "block": "series-engine",
+        "text": "An applicant walks in with one plain request. Nell follows it to the shelf where two departments left each other contradictory instructions."
+      },
+      "future-progression": { "block": "future-seasons" }
+    }
+  },
+  "series-season-endpoint": {
+    "sample": "carbon-season",
+    "copy": {
+      "page-heading": { "text": "The season’s endpoint" },
+      "accumulation": { "block": "episode-five" },
+      "irreversible-outcome": { "block": "episode-six" }
+    }
+  }
+}

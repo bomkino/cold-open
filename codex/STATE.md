@@ -33,7 +33,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: Refresh the full cull after the scoped raw-copy fixes. Render and review all 15 families using the current masters plus the random and lowest-scoring variants. Review the revised eight five-page openings independently.
+- 5.4 and 12.1: Re-render the bank using shared, film-specific copy and picture fixtures. Review the corrected random/weak samples by family and record the artwork and copy rationale. The Night and Tide opening revisions have new native browser proofs awaiting a fresh critic.
 
 ## Phases
 
@@ -57,8 +57,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
-  - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 17/16 · people 16/16 · world 19/16 · sound 5/4 · facts 14/14 · documentary 9/8 · festival 8/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 170 authored masters need their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,938 kept in the eleventh cull
+  - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 16/16 · world 20/16 · sound 5/4 · facts 14/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 175 authored masters need their final family gauntlets.
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,858 kept in the fourteenth cull, at least five per master
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -68,7 +68,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [ ] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [ ] prompts for slots in the growing bank · [x] pictures 345/240 · [ ] finished sample deck picture review
+  - [x] look bibles (8) · [ ] prompts for slots in the growing bank · [x] pictures 346/240 · [ ] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -100,7 +100,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Browser editor handed back nine routes and editable files for all eight samples.
 - Two designers delivered further family sets; reviewed evidence and fixes are landing.
 - Variant builder is improving actual composition changes after the first cull.
-- 345 generated stills in the manifest. Engine art selection respects the film, authored frame, aperture, and previous use. The checked library cap is 80 MB.
+- 346 generated stills in the manifest. Engine art selection respects the film, authored frame, aperture, and previous use. The checked library cap is 80 MB.
 - Covers, story and people, facts and application pages are being revised against the new print standard. A fresh critic is ranking the weakest across the bank.
 
 ## Evidence log
@@ -184,11 +184,22 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 20:49 UTC · 8b · Approved manifest now has 345 individually checked stills at 77,769,430 bytes. Newly used pictures include Carbon’s original and disputed copy and the Course service-door and shared plate views.
 - 2026-12-09 20:49 UTC · 11 and 12.1 · The browser verified the first five complete authored pages of all eight sample decks, 36 route/viewports and keyboard-to-PPTX. Native sequence sheets capture what the app actually selected. Independent visual review is next.
 
+- 2026-12-09 21:02 UTC · 4.4 and 5.4 · The eleventh bank passed 2,635,386 text measurements and 202,722 Chromium measurements using both sample writing and raw pastes. All 340 master renders and 632 sampled variant renders had zero text-fit and sampled photo-contrast findings. Visual critique found issues these measures cannot detect.
+- 2026-12-09 21:02 UTC · 12.1 · Fresh independent review passes Carbon and Window after the synopsis, contiguous caption, actual direction and paired case changes. Night Shift now has named profiles at work. Tide has an observed ferry portrait and a split access note. Both sequences need another visual pass.
+- 2026-12-09 21:02 UTC · 7 and 11 · 229 exact paste blocks preserve 3,169 words in eight samples, with an authored character name and directing lead as separate editable fields. Sample variants can follow literal source cues. The real phone-width browser flow confirmed the Arvel, Tide and Course variants in the native opening.
+
+- 2026-12-09 21:17 UTC · 5.4 · Shared examples now resolve exact sample passages, optional excerpts, and licensed art from one fictional production in the site gallery and Chromium bank. Story, People and Series received specific example repairs after independent reviews found conflicting character, place and dialogue details. Scoped counts and native receipts are available. Full refresh underway.
+- 2026-12-09 21:17 UTC · 4.4 · The latest raw-copy master audit measured 229,476 boxes and 17,652 Chromium boxes, with zero oversets, short endings, or differences above one. This predates the second master/variant roll-up now running.
+- 2026-12-09 21:17 UTC · 7 and 8b · 230 exact paste blocks preserve 3,180 words. A new original Carbon route prop has a verified native 2.70:1 aperture and visible hand-drawn endpoints. The image manifest contains 346 files and 78,010,285 bytes.
+- 2026-12-09 21:17 UTC · 11 and 12.1 · The app rendered all nine routes at four sizes, the keyboard-to-PowerPoint journey, and all forty opening pages. Gallery proof shows the Window bus-stop episode with its same-film street still. Night and Tide revised picture-led sequences are ready for new visual review.
+
+- 2026-12-09 21:19 UTC · 5.3 · Fourteenth bank cull retained 1,858 from 13,360 proposals across 175 masters, at least five per master. It made 2,271,796 fit measurements. The next cull includes the last craft and practical example bindings and the complete Tide approach crop. The branch check passed all 125 tests.
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The final raw-copy cull and family visual reviews are in progress. There is no verified in-account Canva result.
+- The full bank cull and family visual reviews are in progress. The hosted recovery schedule is active, with no execution history observed at 21:14 UTC. The local checkpoint monitor recorded through 21:16 UTC. There is no verified in-account Canva result.
 
 ## Left over
 

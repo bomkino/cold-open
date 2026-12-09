@@ -200,33 +200,33 @@
       {
         "id": "two-reading-speeds",
         "name": "The name opposite the reading start",
-        "why": "Separate the script from the title with a broad gutter. Let a reader leave a paced excerpt and find the name beside the last line.",
+        "why": "Read the slug and scene in the upper-right field. Then cross the empty row to the wider title below and to the left.",
         "layers": [
           {
             "id": "scene-slug",
             "box": {
-              "x": 104,
+              "x": 77,
               "y": 8,
-              "w": 80,
+              "w": 107,
               "h": 9
             }
           },
           {
             "id": "script-moment",
             "box": {
-              "x": 104,
+              "x": 77,
               "y": 19,
-              "w": 80,
-              "h": 72
+              "w": 107,
+              "h": 45
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 35,
-              "w": 90,
-              "h": 61
+              "y": 67,
+              "w": 126,
+              "h": 33
             },
             "align": "right",
             "anchor": "bottom"

@@ -47,9 +47,9 @@
       "id": "closing-field",
       "box": {
         "x": 0,
-        "y": 63,
+        "y": 81,
         "w": 192,
-        "h": 45
+        "h": 27
       },
       "shape": "rect",
       "color": "accent"
@@ -106,9 +106,9 @@
       "color": "accent-ink",
       "box": {
         "x": 10,
-        "y": 75,
+        "y": 86,
         "w": 174,
-        "h": 24
+        "h": 20
       },
       "align": "left",
       "anchor": "top",

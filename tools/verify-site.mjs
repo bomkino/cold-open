@@ -114,6 +114,16 @@ try {
   await context.close();
 
   const sampleContext = await browser.newContext({viewport:{width:1280,height:950},reducedMotion:'reduce'});
+  const gallery = await newProof(sampleContext,'series gallery example');
+  await gallery.goto(`${origin}/layouts/`,{waitUntil:'networkidle'});
+  await gallery.locator('#family-filter').selectOption('series');
+  const caseExample = gallery.locator('.co-slide[data-layout="series-episode-closed-case"]');
+  await caseExample.waitFor({state:'visible'});
+  assert.match(await caseExample.innerText(), /bus stop/i);
+  assert.ok((await caseExample.locator('img').first().getAttribute('src'))?.includes('/the-window-for-exceptions/'));
+  observations.push({journey:'The gallery displays the episode source and an image from the same sample'});
+  await gallery.close();
+
   const sample = await newProof(sampleContext,'featured sample');
   await sample.goto(`${origin}/build/?sample=the-pool-at-six&view=deck`,{waitUntil:'networkidle'});
   await sample.locator('#preview').waitFor({state:'visible'});
@@ -141,6 +151,17 @@ try {
       assert.ok((await cover.getAttribute('data-layout'))?.split('.')[0] === design.pages.cover.layout,`${id} should open with its designed cover.`);
       const pictured = await cover.locator('img').evaluateAll((images) => images.map(({ src }) => new URL(src).pathname.split('/').at(-1)));
       assert.deepEqual(pictured, Object.values(design.pages.cover.pictures).map((asset) => `${asset}.jpg`), `${id} needs its own cover artwork.`);
+      const pages = await display.locator('#pages .co-slide').evaluateAll((slides) => slides.slice(0,5).map((slide) => ({
+        layout:slide.getAttribute('data-layout'),
+        pictures:[...slide.querySelectorAll('img')].map(({src}) => new URL(src).pathname.split('/').at(-1)),
+        copy:[...slide.querySelectorAll('.co-copy')].map((slot) => slot.textContent),
+      })));
+      for (const page of pages) {
+        const designPage = Object.values(design.pages).find(({layout}) => layout === page.layout?.split('.')[0]);
+        const cue = designPage?.cues?.find(({text}) => page.copy.some((value) => value?.includes(text)));
+        const variant = cue?.variant ?? designPage?.variant;
+        if (variant) assert.equal(page.layout, variant, `${id} should use the opening arrangement ${variant}.`);
+      }
       const unfilled = await display.locator('#pages .co-slide').evaluateAll((slides) => slides.slice(0,5).flatMap((slide, index) =>
         [...slide.querySelectorAll('[data-empty-beat]')].filter((slot) => slot.dataset.emptyBeat !== 'page-heading' && slot.dataset.role !== 'folio')
           .map((slot) => ({ page:index+1, layout:slide.getAttribute('data-layout'), slot:slot.dataset.layer, text:slot.textContent }))));
@@ -169,12 +190,12 @@ try {
         await display.addStyleTag({content:'body{display:grid;grid-template-columns:repeat(3,480px);gap:12px;padding:16px;background:#e9e4d7}.slide-frame{inline-size:480px!important}'});
         await display.screenshot({path:`${artifact}/sample-sequence-${id}.jpg`,type:'jpeg',quality:85,animations:'disabled',fullPage:true});
       }
-      inspectedSamples.push({id,layout:design.pages.cover.layout,pictured});
+      inspectedSamples.push({id,pages:pages.map(({layout,pictures})=>({layout,pictures}))});
     } finally {
       await display.close();
     }
   }
-  observations.push({journey:'Every fictional sample has its own designed cover and artwork',samples:inspectedSamples});
+observations.push({journey:'Every fictional sample has its own designed opening and artwork',samples:inspectedSamples});
   await sampleContext.close();
 } finally {
   await browser.close();

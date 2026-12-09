@@ -1,0 +1,240 @@
+{
+  "story-act-escalation": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "act-one": {
+        "block": "story-fold",
+        "text": "Juniper races the storm across the courtyard with one clear corner of the laundry line left to save. She folds a wet sheet in half, feels something kick, and folds again."
+      },
+      "act-two": {
+        "block": "story-rack",
+        "text": "The sheet stands up in a washer and swims along the row of machines. By the time Juniper reaches the wardrobe where Orra puts unclaimed clothes, the wind has a scarf, a sleeve, and affection for seven sleeping people."
+      },
+      "act-three": {
+        "block": "story-line",
+        "text": "The factory windsocks stored in Orra's cupboard have all dried stiff. Juniper asks the people who came for a lost garment to lend one edge of it instead."
+      }
+    }
+  },
+  "story-before-dawn": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "story-shift"
+      }
+    }
+  },
+  "story-brief-synopsis": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "brief-overview": {
+        "block": "synopsis-short"
+      }
+    }
+  },
+  "story-choice-transfer": {
+    "sample": "carbon-season",
+    "copy": {
+      "first-actor": {
+        "block": "episode-one",
+        "text": "Mera makes herself a second copy of the page before she asks if the sister can sign for herself."
+      },
+      "second-actor": {
+        "block": "raw-four"
+      },
+      "third-actor": {
+        "block": "episode-six",
+        "text": "When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it."
+      }
+    },
+    "pictures": {
+      "first-choice-frame": "carbon-clerk-ledger-columns",
+      "second-choice-frame": "detail-carbon-episode-four",
+      "third-choice-frame": "support-carbon-03-new-street-hearing"
+    }
+  },
+  "story-decision-gap": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "choice": {
+        "block": "story-shift"
+      },
+      "consequence": {
+        "block": "story-length"
+      }
+    }
+  },
+  "story-ending-revealed": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "outcome": {
+        "block": "story-record"
+      }
+    },
+    "pictures": {
+      "what-remains": "third-toll-orange-window-last-location"
+    }
+  },
+  "story-ending-withheld": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "last-shared-action": {
+        "block": "story-window"
+      },
+      "authored-limit": {
+        "text": "This deck stops before the incident record is read aloud. The full treatment gives its wording."
+      }
+    },
+    "pictures": {
+      "last-public-image": "detail-toll-waiting-chair"
+    }
+  },
+  "story-incident-ledger": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "first-time": {
+        "block": "story-first-run",
+        "text": "At first light"
+      },
+      "first-event": {
+        "block": "story-first-run",
+        "text": "Start with a complete crossing and its ordinary interruptions."
+      },
+      "second-time": {
+        "block": "story-rehearsal",
+        "text": "a school morning"
+      },
+      "second-event": {
+        "block": "story-rehearsal",
+        "text": "Time the intervals where the timetables leave a blank, especially the stretch between two stops on a school morning."
+      },
+      "third-time": {
+        "block": "story-last-run",
+        "text": "last posted departure"
+      },
+      "third-event": {
+        "block": "story-last-run",
+        "text": "Stay on the last posted departure and any later run the scheduler actually adds. On the following weekday, return to the bench at the usual time with whoever chooses to come."
+      }
+    }
+  },
+  "story-information-gap": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "viewer-label": {
+        "text": "What the viewer knows"
+      },
+      "viewer-knowledge": {
+        "block": "story-sunrise",
+        "text": "Cera writes the date down as the girl gives it. The audience reads it in the interval before any of the crew does."
+      },
+      "character-label": {
+        "text": "What the characters know"
+      },
+      "character-knowledge": {
+        "text": "The crew sees a girl step out of the reflection. The date she gives Cera is still out of their sight."
+      }
+    }
+  },
+  "story-return-to-a-place": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": {
+        "text": "The pool door before and after the swim"
+      },
+      "change-in-place": {
+        "block": "story-close",
+        "text": "In the last wide shot all four sit on the wrong side of the locked doors. Ludo's watch has stopped. The bus comes when the bus comes."
+      }
+    },
+    "pictures": {
+      "earlier-view": "next-pool-pool-door-before",
+      "later-view": "detail-pool-pool-door-after"
+    }
+  },
+  "story-theme-cost": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "action-and-meaning": {
+        "block": "themes"
+      }
+    },
+    "pictures": {
+      "observed-action": "detail-tide-vacant-place"
+    }
+  },
+  "story-why-this-moment": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "timely-condition": {
+        "block": "why-now"
+      }
+    },
+    "pictures": {
+      "present-detail": "detail-tide-now"
+    }
+  },
+  "synopsis-at-the-door": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "synopsis-long"
+      }
+    },
+    "pictures": {
+      "threshold": "next-pool-threshold"
+    }
+  },
+  "synopsis-at-the-service-door": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "main-copy": {
+        "block": "raw-synopsis"
+      },
+      "last-action": {
+        "block": "raw-course-turn"
+      }
+    },
+    "pictures": {
+      "service-door": "next-course-dining-door"
+    }
+  },
+  "synopsis-continuous": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "main-copy": {
+        "block": "synopsis-long"
+      }
+    }
+  },
+  "synopsis-direct-sequence": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "raw-summary"
+      },
+      "last-action": {
+        "block": "raw-synopsis-coda"
+      }
+    }
+  },
+  "synopsis-the-final-sentence": {
+    "sample": "carbon-season",
+    "copy": {
+      "main-copy": {
+        "block": "raw-summary"
+      },
+      "last-action": {
+        "block": "raw-last-action"
+      }
+    }
+  },
+  "theme-through-action": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "themes"
+      }
+    }
+  }
+}

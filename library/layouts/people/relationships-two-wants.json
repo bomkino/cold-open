@@ -1,19 +1,19 @@
 {
   "id": "relationships-two-wants",
   "family": "people",
-  "name": "What each person wants",
+  "name": "The relationship in prose",
   "beat": "relationships",
-  "purpose": "Two short rules at the margins leave the center available for a single relational paragraph.",
+  "purpose": "Follow one continuous account of how a relationship shapes a decision.",
   "rationale": {
-    "beat": "Use when the relationship is a real engine of decisions and conflict.",
-    "why_this_composition": "Two short rules at the margins leave the center available for a single relational paragraph. The opposing marks hint at a disagreement without drawing imaginary connections.",
-    "use_when": "Use when the relationship is a real engine of decisions and conflict.",
-    "avoid_when": "Avoid if a long cast list would obscure one central relationship.",
+    "beat": "Each person’s aim changes what the other can do next.",
+    "why_this_composition": "A standing heading gives way to a single prose measure. The choices and their consequences stay together in one reading.",
+    "use_when": "Use when the writer describes a relationship as a continuous account.",
+    "avoid_when": "Use paired fields when the writer gives the two people independent positions.",
     "pairs_with": [
       "character-in-relation",
       "story-before-dawn"
     ],
-    "teaches": "Name collaborators only with their actual role and status.",
+    "teaches": "Name what each person wants and show how one choice changes the other person’s options.",
     "precedent": [
       "original"
     ]
@@ -37,33 +37,9 @@
   "tags": [
     "people"
   ],
-  "soul": "Two equal marks leave the power and the imbalance to the words.",
+  "soul": "One paragraph holds both sides of a decision so the reader can see what changes between them.",
   "background": "paper",
   "layers": [
-    {
-      "type": "shape",
-      "id": "left-rule",
-      "box": {
-        "x": 8,
-        "y": 40,
-        "w": 12,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "accent"
-    },
-    {
-      "type": "shape",
-      "id": "right-rule",
-      "box": {
-        "x": 172,
-        "y": 40,
-        "w": 12,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "accent"
-    },
     {
       "type": "text",
       "id": "page-heading",
@@ -71,10 +47,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 22,
-        "y": 12,
-        "w": 148,
-        "h": 12
+        "x": 24,
+        "y": 21,
+        "w": 144,
+        "h": 17
       },
       "align": "left",
       "anchor": "top",
@@ -94,18 +70,18 @@
       "color": "ink",
       "box": {
         "x": 24,
-        "y": 33,
+        "y": 42,
         "w": 144,
         "h": 60
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 130,
         "placeholder": "Name the two people and the difference in what each wants.",
-        "example": "He wants the lesson he missed. She wants to finish a job without asking for help.",
-        "caveat": "Name collaborators only with their actual role and status."
+        "example": "Mara wants to finish the handover. Ludo wants the swim she promised him. When he says he can wait, she takes the padlock off the ladder.",
+        "caveat": "Use the relationship the treatment supplies and describe what changes between the people."
       }
     }
   ],
@@ -114,115 +90,70 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the account in one field at a readable measure.",
     "arrangements": [
       {
         "id": "two-edges",
-        "name": "Two positions on an edge",
-        "why": "Hold the prose between two oppositely placed marks when both people keep returning to one conflict.",
+        "name": "A narrow reading measure",
+        "why": "Set a short passage in a narrower measure with a shared left edge.",
         "layers": [
           {
-            "id": "left-rule",
+            "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 18,
-              "h": 1
-            }
-          },
-          {
-            "id": "right-rule",
-            "box": {
-              "x": 166,
-              "y": 78,
-              "w": 18,
-              "h": 1
+              "x": 33,
+              "y": 25,
+              "w": 126,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 33,
-              "y": 31,
+              "y": 46,
               "w": 126,
-              "h": 64
+              "h": 56
             }
           }
         ]
       },
       {
         "id": "room-for-an-answer",
-        "name": "The relationship in one field",
-        "why": "A short relationship description can read on a broad opening edge without pretending an unsupplied split into quotes.",
+        "name": "A broad reading measure",
+        "why": "Give a longer account enough width to hold each decision and its effect in a few lines.",
         "layers": [
-          {
-            "id": "left-rule",
-            "box": {
-              "x": 8,
-              "y": 29,
-              "w": 20,
-              "h": 1
-            }
-          },
-          {
-            "id": "right-rule",
-            "box": {
-              "x": 164,
-              "y": 97,
-              "w": 20,
-              "h": 1
-            }
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 168,
-              "h": 12
+              "y": 11,
+              "w": 174,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 39,
+              "y": 35,
               "w": 174,
-              "h": 54
+              "h": 65
             }
           }
         ]
       },
       {
         "id": "held-between-the-edges",
-        "name": "Held between two edges",
-        "why": "Use equal opposing edges to hold one continuous relational account together when two aims pull at the same scene.",
+        "name": "A centered account",
+        "why": "Center a short standalone passage when it can carry the whole page.",
         "layers": [
-          {
-            "id": "left-rule",
-            "box": {
-              "x": 0,
-              "y": 23,
-              "w": 5,
-              "h": 79
-            }
-          },
-          {
-            "id": "right-rule",
-            "box": {
-              "x": 187,
-              "y": 23,
-              "w": 5,
-              "h": 79
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 16
+              "x": 31,
+              "y": 24,
+              "w": 130,
+              "h": 17
             },
             "align": "center",
             "anchor": "center"
@@ -230,38 +161,21 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 14,
-              "y": 27,
-              "w": 164,
-              "h": 73
+              "x": 31,
+              "y": 48,
+              "w": 130,
+              "h": 52
             },
-            "anchor": "center"
+            "anchor": "top",
+            "align": "center"
           }
         ]
       },
       {
         "id": "read-the-entire-encounter",
         "name": "Read the encounter in one pass",
-        "why": "Set the whole paragraph beside its standing heading. The opposing marks hold the top and the end of its long continuous measure.",
+        "why": "Put the label beside the passage when a sustained account needs the full height of the page.",
         "layers": [
-          {
-            "id": "left-rule",
-            "box": {
-              "x": 59,
-              "y": 13,
-              "w": 36,
-              "h": 2
-            }
-          },
-          {
-            "id": "right-rule",
-            "box": {
-              "x": 151,
-              "y": 97,
-              "w": 33,
-              "h": 2
-            }
-          },
           {
             "id": "page-heading",
             "box": {
@@ -279,33 +193,15 @@
               "w": 124,
               "h": 75
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "the-first-pause-before-answer",
-        "name": "Pause before the answer",
-        "why": "Place the entire account beneath the heading and hold the far edge open while the two marks indicate where the reader can pause.",
+        "name": "Late prose beneath the heading",
+        "why": "Leave a deliberate pause after the heading when the previous page ends at the encounter.",
         "layers": [
-          {
-            "id": "left-rule",
-            "box": {
-              "x": 164,
-              "y": 23,
-              "w": 20,
-              "h": 4
-            }
-          },
-          {
-            "id": "right-rule",
-            "box": {
-              "x": 164,
-              "y": 91,
-              "w": 20,
-              "h": 4
-            }
-          },
           {
             "id": "page-heading",
             "box": {
@@ -329,47 +225,26 @@
       },
       {
         "id": "two-poles-of-the-same-scene",
-        "name": "Two poles of the same scene",
-        "why": "Keep a broad prose center as the marks pull from opposite edges on the same line.",
+        "name": "A later reading start",
+        "why": "Place the heading and prose lower together when the page follows a densely written scene.",
         "layers": [
-          {
-            "id": "left-rule",
-            "box": {
-              "x": 0,
-              "y": 54,
-              "w": 22,
-              "h": 3
-            }
-          },
-          {
-            "id": "right-rule",
-            "box": {
-              "x": 170,
-              "y": 54,
-              "w": 22,
-              "h": 3
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 25,
-              "y": 7,
-              "w": 142,
+              "x": 48,
+              "y": 33,
+              "w": 134,
               "h": 17
-            },
-            "align": "center",
-            "anchor": "center"
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 28,
-              "y": 27,
-              "w": 136,
-              "h": 76
-            },
-            "anchor": "center"
+              "x": 48,
+              "y": 54,
+              "w": 134,
+              "h": 49
+            }
           }
         ]
       }

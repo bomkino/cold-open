@@ -2,7 +2,7 @@ import { createShareCodec } from '../code/index.js';
 import { toHex } from '../color/index.js';
 import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.js';
 import { resolve } from '../engine/index.js';
-import { assignSampleArt, samplePictureSlots } from '../engine/sample-art.js';
+import { assignSampleArt, preferredSampleVariant, samplePictureSlots } from '../engine/sample-art.js';
 import { fitPositionedText } from '../engine/text-fit.js';
 import { readFontMetrics } from '../engine/text-metrics.js';
 import { planDeck } from '../planner/index.js';
@@ -293,6 +293,7 @@ async function buildDeck(focus = true, shared) {
             ? Object.fromEntries(Object.entries(design.pages).map(([beat, proof]) => [beat, proof.layout])) : undefined;
         const available = preferredMasters?.cover === 'cover-at-the-waterline' ? layouts : layouts.filter(({ id }) => id !== 'cover-at-the-waterline');
         const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, variants, preferredMasters,
+            preferredVariant: preferredMasters ? (beat, pieces) => preferredSampleVariant(design?.pages[beat], pieces) : undefined,
             opening: design?.opening,
             paletteIds: catalog.palettes.map(({ id }) => id), pairIds: catalog.pairs.map(({ id }) => id),
             fits: (layout, copy) => getSlide(layout, copy, style).boxes.every((box) => {

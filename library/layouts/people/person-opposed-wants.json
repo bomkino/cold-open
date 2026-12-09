@@ -154,19 +154,19 @@
           {
             "id": "first-start",
             "box": {
-              "x": 94,
-              "y": 30,
+              "x": 91,
+              "y": 34,
               "w": 1,
-              "h": 29
+              "h": 62
             }
           },
           {
             "id": "second-start",
             "box": {
-              "x": 94,
-              "y": 66,
+              "x": 100,
+              "y": 34,
               "w": 1,
-              "h": 35
+              "h": 62
             }
           },
           {
@@ -174,7 +174,7 @@
             "box": {
               "x": 8,
               "y": 32,
-              "w": 79,
+              "w": 80,
               "h": 66
             },
             "align": "right",
@@ -264,17 +264,17 @@
             "box": {
               "x": 8,
               "y": 28,
-              "w": 76,
-              "h": 3
+              "w": 80,
+              "h": 1
             }
           },
           {
             "id": "second-start",
             "box": {
-              "x": 108,
+              "x": 104,
               "y": 46,
-              "w": 76,
-              "h": 3
+              "w": 80,
+              "h": 1
             }
           },
           {
@@ -282,7 +282,7 @@
             "box": {
               "x": 8,
               "y": 33,
-              "w": 79,
+              "w": 80,
               "h": 66
             }
           },
@@ -342,9 +342,113 @@
             "id": "second-want",
             "box": {
               "x": 8,
-              "y": 73,
+              "y": 72,
               "w": 175,
               "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "wants-beside-the-heading",
+        "name": "Two wants beside the heading",
+        "why": "Hold the scene heading at the left while the two longer positions take turns in the same reading column.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 46,
+              "h": 34
+            }
+          },
+          {
+            "id": "first-start",
+            "box": {
+              "x": 61,
+              "y": 16,
+              "w": 123,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-start",
+            "box": {
+              "x": 61,
+              "y": 59,
+              "w": 123,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-want",
+            "box": {
+              "x": 61,
+              "y": 21,
+              "w": 123,
+              "h": 34
+            }
+          },
+          {
+            "id": "second-want",
+            "box": {
+              "x": 61,
+              "y": 64,
+              "w": 123,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "wants-across-the-room",
+        "name": "A reply across the room",
+        "why": "Put the answer on the opposite side and lower on the page so each position gets its own moment.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 83,
+              "h": 22
+            }
+          },
+          {
+            "id": "first-start",
+            "box": {
+              "x": 95,
+              "y": 21,
+              "w": 89,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-start",
+            "box": {
+              "x": 8,
+              "y": 53,
+              "w": 89,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-want",
+            "box": {
+              "x": 95,
+              "y": 26,
+              "w": 89,
+              "h": 68
+            }
+          },
+          {
+            "id": "second-want",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 87,
+              "h": 46
             }
           }
         ]

@@ -5,10 +5,18 @@ function frameBeat(frame, layout) {
         return 'style-frame';
     return layout.beat;
 }
+function matchingCue(design, copy) {
+    return design.cues?.find((cue) => copy.some((slot) => slot.text.includes(cue.text)));
+}
+export function preferredSampleVariant(design, copy) {
+    if (!design)
+        return undefined;
+    return matchingCue(design, copy)?.variant ?? design.variant;
+}
 export function samplePictureSlots(layout, design, copy) {
     if (design?.layout !== layout.id.split('.')[0])
         return undefined;
-    const cue = design.cues?.find(({ text }) => Object.values(copy).some((slot) => slot.text.includes(text)));
+    const cue = matchingCue(design, Object.values(copy));
     return cue ? { ...design.pictures, ...cue.pictures } : design.pictures;
 }
 /** Choose fictional sample art. Uploaded pictures keep the filmmaker's file order. */

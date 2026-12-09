@@ -9,6 +9,7 @@ import { genres } from '../build/compiled/planner/index.js';
 import { about, catalog, editor, home, learn, tool } from '../src/site/pages.mjs';
 import { sampleArtSources } from './sample-art.mjs';
 import { imageSize } from './image-size.mjs';
+import { compileLayoutExamples } from './layout-examples.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const output = join(root, 'public');
@@ -79,6 +80,11 @@ const [layouts, palettes, pairs, scales, recipes, samples, canvas, grid, typeRol
 ]);
 const project = samples.find((entry) => entry.id === 'the-pool-at-six');
 if (!project || !layouts.length || !palettes.length || !pairs.length || !scales.length) throw new Error('The site needs its sample and layout library.');
+const variants = await readJson('library/variant-index.json').catch((error) => {
+  if (error.code !== 'ENOENT') throw error;
+  return {};
+});
+const layoutExamples = await compileLayoutExamples(layouts, samples, await readJson('library/images/manifest.json'));
 
 await Promise.all(['assets', 'data', 'fonts', 'licenses'].map((directory) => rm(join(output, directory), { recursive: true, force: true })));
 const imageData = await collectAssets('library/images', 'assets/stills', samples);
@@ -96,6 +102,12 @@ for (const [id, design] of Object.entries(designSource)) {
   for (const [beat, page] of Object.entries(design.pages)) {
     const layout = layouts.find((layout) => layout.id === page.layout && layout.beat === beat && layout.deckTypes.includes(film.deckType));
     if (!layout) throw new Error(`The sample ${id} cannot use ${page.layout} for ${beat}.`);
+    const keptVariant = (variant) => {
+      if (variant && !variants[layout.id]?.some(({ id }) => id === variant)) {
+        throw new Error(`The sample ${id} uses a variant that was not kept: ${variant}.`);
+      }
+      return variant;
+    };
     const mapPictures = (pictures = {}) => Object.fromEntries(Object.entries(pictures).map(([slot, assetId]) => {
       const picture = imageData[id]?.find(({ src }) => src.endsWith(`/${assetId}.jpg`));
       if (!picture || !layout.layers.some((layer) => layer.type === 'image' && layer.id === slot)) {
@@ -103,8 +115,8 @@ for (const [id, design] of Object.entries(designSource)) {
       }
       return [slot, picture.src];
     }));
-    const cues = page.cues?.map(({ text, pictures }) => ({ text, pictures: mapPictures(pictures) }));
-    pages[beat] = { layout: layout.id, pictures: mapPictures(page.pictures), cues };
+    const cues = page.cues?.map(({ text, pictures, variant }) => ({ text, pictures: mapPictures(pictures), variant: keptVariant(variant) }));
+    pages[beat] = { layout: layout.id, pictures: mapPictures(page.pictures), cues, variant: keptVariant(page.variant) };
   }
   sampleDesigns[id] = { opening: design.opening, style: design.style, pages };
 }
@@ -164,13 +176,6 @@ const imageCredits = Object.keys(imageData).length
 
 const modules = ['engine', 'color', 'copyin', 'planner', 'code', 'variants', 'render-html', 'render-pptx', 'scrim', 'backdrop', 'site'];
 const compiled = (await files('build/compiled')).filter((name) => name.endsWith('.js') && modules.includes(name.split('/')[2]));
-let variants = {};
-try {
-  variants = await readJson('library/variant-index.json');
-} catch (error) {
-  if (error.code !== 'ENOENT') throw error;
-}
-
 
 await Promise.all([
   ...compiled.map((path) => copy(path, path.replace('build/compiled/', 'assets/js/'))),
@@ -180,7 +185,7 @@ await Promise.all([
   copy('library/schema/layout.schema.json', 'data/layout.schema.json'),
   copy('library/examples/layout.json', 'data/example-layout.json'),
   write('assets/site.css', `${await readFile(fromRoot('src/site/site.css'), 'utf8')}\n${slideStyles}`),
-  writeJson('data/catalog.json', { palettes, pairs, scales, recipes, samples, genres: genres.map(({ id, name, palette, pair }) => ({ id, name, palette, pair })), canvas, grid, typeRoles, images: imageData, plates, sampleDesigns }),
+  writeJson('data/catalog.json', { palettes, pairs, scales, recipes, samples, genres: genres.map(({ id, name, palette, pair }) => ({ id, name, palette, pair })), canvas, grid, typeRoles, images: imageData, plates, sampleDesigns, layoutExamples }),
   writeJson('data/layouts.json', layouts),
   writeJson('data/variants.json', variants),
   write('index.html', home({ hero, sampleMarkup, otherSamples })),

@@ -6,7 +6,7 @@
   "purpose": "Let the reader see a complete artifact and understand what it can establish.",
   "rationale": {
     "beat": "Let the reader see a complete artifact and understand what it can establish.",
-    "why_this_composition": "Set the complete record large enough to read its margins, fold and ruling. Pick up the first visible rule with the title on the neighboring paper field and align the source directly beneath it.",
+    "why_this_composition": "The reader encounters the whole record and its credit together. The facing title begins near the record’s first horizontal mark.",
     "use_when": "One bounded image visibly carries the premise and its source or status can be stated accurately.",
     "avoid_when": "The crop removes a meaningful corner or a stand-in could be mistaken for an authenticated artifact.",
     "pairs_with": [
@@ -63,13 +63,13 @@
       "type": "text",
       "id": "item-source",
       "beat": "archive-source",
-      "role": "body",
+      "role": "caption",
       "color": "ink",
       "box": {
-        "x": 115,
-        "y": 80,
-        "w": 69,
-        "h": 20
+        "x": 8,
+        "y": 93,
+        "w": 100,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",

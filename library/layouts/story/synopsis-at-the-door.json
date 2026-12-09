@@ -53,7 +53,7 @@
       "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.5,
+        0.25,
         0.5
       ],
       "artDirection": "An uninterrupted doorway or window used at a story turn."

@@ -72,7 +72,7 @@
       "box": {
         "x": 8,
         "y": 60,
-        "w": 176,
+        "w": 148,
         "h": 42
       },
       "align": "left",
@@ -111,9 +111,9 @@
             "id": "episode-turn",
             "box": {
               "x": 8,
-              "y": 56,
-              "w": 176,
-              "h": 45
+              "y": 55,
+              "w": 150,
+              "h": 47
             }
           }
         ]
@@ -136,9 +136,9 @@
             "id": "episode-turn",
             "box": {
               "x": 22,
-              "y": 63,
-              "w": 161,
-              "h": 39
+              "y": 60,
+              "w": 154,
+              "h": 44
             }
           }
         ]
@@ -161,10 +161,36 @@
             "id": "episode-turn",
             "box": {
               "x": 8,
-              "y": 61,
-              "w": 170,
-              "h": 40
+              "y": 58,
+              "w": 150,
+              "h": 45
             }
+          }
+        ]
+      },
+      {
+        "id": "turn-across-the-open",
+        "name": "A turn into the far field",
+        "why": "Move a short reversal farther across the page when the setup can stay close to the first reading edge.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 104,
+              "h": 35
+            }
+          },
+          {
+            "id": "episode-turn",
+            "box": {
+              "x": 43,
+              "y": 48,
+              "w": 139,
+              "h": 54
+            },
+            "align": "right"
           }
         ]
       }

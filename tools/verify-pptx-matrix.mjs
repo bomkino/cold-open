@@ -7,7 +7,7 @@ import { promisify } from 'node:util';
 import { chromium } from 'playwright';
 import { toHex } from '../src/color/index.ts';
 import { copyIn } from '../src/copyin/index.ts';
-import { assignSampleArt, samplePictureSlots } from '../src/engine/sample-art.ts';
+import { assignSampleArt, preferredSampleVariant, samplePictureSlots } from '../src/engine/sample-art.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { planDeck } from '../src/planner/index.ts';
 import { renderDeck } from '../src/render-html/index.ts';
@@ -200,6 +200,7 @@ async function verifyCombination(recipe, sample, raw, setup, scale, browserDiges
   const plan = planDeck(answers, raw.blocks, library.layouts, {
     recipe, mode: style.mode, variants, fits: fitChecker(style),
     preferredMasters, opening: design?.opening,
+    preferredVariant: (beat, pieces) => preferredSampleVariant(design?.pages[beat], pieces),
   });
   const problems = [];
   const placements = plan.pages.flatMap((page) => page.placements);

@@ -9,8 +9,9 @@ export interface SamplePicture extends ImageAsset {
 
 export interface SamplePageArt {
   layout: string;
+  variant?: string;
   pictures?: Record<string, string>;
-  cues?: Array<{ text: string; pictures: Record<string, string> }>;
+  cues?: Array<{ text: string; variant?: string; pictures: Record<string, string> }>;
 }
 
 interface ArtOptions {
@@ -25,10 +26,19 @@ function frameBeat(frame: ImageLayer, layout: Layout): string {
   return layout.beat;
 }
 
+function matchingCue(design: SamplePageArt, copy: readonly { text: string }[]) {
+  return design.cues?.find((cue) => copy.some((slot) => slot.text.includes(cue.text)));
+}
+
+export function preferredSampleVariant(design: SamplePageArt | undefined, copy: readonly { text: string }[]): string | undefined {
+  if (!design) return undefined;
+  return matchingCue(design, copy)?.variant ?? design.variant;
+}
+
 export function samplePictureSlots(layout: Layout, design: SamplePageArt | undefined,
   copy: Readonly<Record<string, { text: string }>>): Record<string, string> | undefined {
   if (design?.layout !== layout.id.split('.')[0]) return undefined;
-  const cue = design.cues?.find(({ text }) => Object.values(copy).some((slot) => slot.text.includes(text)));
+  const cue = matchingCue(design, Object.values(copy));
   return cue ? { ...design.pictures, ...cue.pictures } : design.pictures;
 }
 

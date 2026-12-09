@@ -61,24 +61,25 @@
     {
       "type": "text",
       "id": "page-heading",
-      "beat": "page-heading",
+      "beat": "frame-observation",
       "role": "title",
       "color": "ink",
       "box": {
         "x": 117,
-        "y": 15,
+        "y": 16,
         "w": 67,
-        "h": 12
+        "h": 24
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
-        "minWords": 1,
-        "maxWords": 8,
-        "placeholder": "Style frame",
-        "example": "Style frame",
-        "caveat": "Use the page title to tell the reader what follows."
-      }
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Name the action you want someone to notice.",
+        "example": "Where the cloth catches the light",
+        "caveat": "Use an observation about movement, texture or light. Leave the heading empty when the action is apparent."
+      },
+      "hideWhenEmpty": true
     },
     {
       "type": "text",
@@ -88,9 +89,9 @@
       "color": "ink",
       "box": {
         "x": 117,
-        "y": 34,
+        "y": 43,
         "w": 67,
-        "h": 61
+        "h": 51
       },
       "align": "left",
       "anchor": "top",
@@ -324,16 +325,16 @@
               "x": 130,
               "y": 7,
               "w": 54,
-              "h": 16
+              "h": 26
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 130,
-              "y": 27,
+              "y": 36,
               "w": 54,
-              "h": 79
+              "h": 69
             },
             "anchor": "center"
           }

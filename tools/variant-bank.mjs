@@ -7,6 +7,7 @@ import { fontStyles, renderSlide, slideStyles } from '../src/render-html/index.t
 import { auditLayout } from './check-library.mjs';
 import { projectFor, selectArt, settled } from './contact-sheet.mjs';
 import { copyCandidates, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
+import { compileLayoutExamples } from './layout-examples.mjs';
 import { readJson } from './schema.mjs';
 import { sampleArtSources } from './sample-art.mjs';
 
@@ -15,13 +16,16 @@ const renderOrigin = 'http://cold-open-review.local';
 const importantText = new Set(['display', 'title', 'quote']);
 let typesChecked = 0;
 
-function textGate(library, fonts, samples, pairs, layout, cache) {
+function textGate(library, fonts, samples, pairs, layout, cache, example) {
   let slack = Infinity;
   let checked = 0;
   for (const layer of layout.layers) {
     if (layer.type !== 'text') continue;
     const eligible = samples.filter((sample) => layout.deckTypes.includes(sample.deckType));
-    const texts = [...new Set([layer.teaching.example, ...eligible.flatMap((sample) => copyCandidates(layer, sample))])];
+    const basic = [layer.teaching.example, ...eligible.flatMap((sample) => copyCandidates(layer, sample))];
+    const explicit = example?.copy[layer.id];
+    if (explicit) basic.push(explicit);
+    const texts = [...new Set(basic)];
     const faceRole = library.typeRoles[layer.role].font;
     const set = new Set(pairs.map((pair) => pair.faces[faceRole].preview));
     for (const scale of library.scales) for (const path of set) for (const text of texts) {
@@ -146,6 +150,7 @@ async function run() {
   if (!masters.length) throw new Error(`No masters match ${selection}.`);
   const fonts = await loadFaces(library.pairs);
   const images = await sampleArtSources();
+  const examples = await compileLayoutExamples(library.layouts, library.samples, images);
   const generated = await readJson('library/plates/manifest.json');
   const stills = generated.stills.map((asset) => ({ ...asset, file: `library/plates/${asset.file}`,
     film: asset.project ?? asset.id, width: asset.width ?? 832, height: asset.height ?? 468, alt: asset.description }));
@@ -162,7 +167,8 @@ async function run() {
   try {
     for (const master of masters) {
       const { candidates, same } = proposeVariants(master, stage);
-      const sample = projectFor(master, library.samples);
+      const example = examples[master.id];
+      const sample = projectFor(master, library.samples, example);
       const standIn = stills.find((item) => item.film === sample.id) ?? stills[0];
       const plates = standIn ? { 'variant-plate': { ...standIn, src: standIn.file } } : {};
       const reject = same.map((id) => ({ id, reason: 'Identical layer geometry and styling.' }));
@@ -171,14 +177,14 @@ async function run() {
         const { layout, choice } = candidate;
         const geometry = auditLayout(layout, library.canvas, library.grid);
         const color = geometry.length ? undefined : paletteGate(library, layout);
-        const fit = geometry.length || color ? {} : textGate(library, fonts, library.samples, library.pairs, layout, cache);
+        const fit = geometry.length || color ? {} : textGate(library, fonts, library.samples, library.pairs, layout, cache, example);
         const reason = geometry[0] || color || fit.issue;
         if (reason) reject.push({ id: choice.id, reason });
         else tested.push({ ...candidate, score: Math.round((candidate.score + Math.min(3, fit.slack ?? 0) * 2) * 100) / 100 });
       }
       tested.sort((first, second) => second.score - first.score || first.choice.id.localeCompare(second.choice.id, 'en'));
-      const toSlide = (layout) => makeSlide(library, { layout, mode, pair, palette, scale, copy: sampleCopy(layout, sample),
-        pictures: selectArt(layout, sample, images, stills, master), plates });
+      const toSlide = (layout) => makeSlide(library, { layout, mode, pair, palette, scale, copy: sampleCopy(layout, sample, example),
+        pictures: selectArt(layout, sample, images, stills, master, example), plates });
       const hashes = tested.length ? await hashSlides(page, [toSlide(master), ...tested.map(({ layout }) => toSlide(layout))]) : [];
       const distinct = [];
       const seen = hashes.length ? [{ id: master.id, signature: hashes[0] }] : [];

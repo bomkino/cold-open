@@ -6,14 +6,14 @@
   "purpose": "Establish form, length, and current stage before the premise.",
   "rationale": {
     "beat": "The mode of production or shape of the series is essential to understanding the next page.",
-    "why_this_composition": "A compact paragraph sits in its own wide reading field. It reads like the first real piece of information after a wordless cover.",
+    "why_this_composition": "A short reading measure gives each supplied field a common left edge. Qualifications continue on the same measure when the project needs more than one line.",
     "use_when": "Use when form, runtime or stage needs to arrive before a reader tries to classify the story.",
-    "avoid_when": "Use the facts page when the reader needs to compare several named production fields.",
+    "avoid_when": "Use the facts page when the reader needs a fuller production record or has to compare versions.",
     "pairs_with": [
       "opening-premise-on-the-cut",
       "facts-readable"
     ],
-    "teaches": "Give the intended form, duration and actual development status in one readable block.",
+    "teaches": "Put each label and its value together, and use one line per supplied field.",
     "precedent": [
       "FD-05",
       "TD-09"
@@ -39,7 +39,7 @@
     "openers",
     "facts"
   ],
-  "soul": "The project’s form gets a title-card entrance even when it has no logo or publicity picture.",
+  "soul": "The first read gives the reader the form, the time commitment, and the current stage of the work.",
   "background": "paper",
   "layers": [
     {
@@ -68,36 +68,27 @@
       "type": "text",
       "id": "format-and-status",
       "beat": "facts",
-      "role": "quote",
+      "role": "subtitle",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 40,
-        "w": 147,
-        "h": 47
+        "y": 35,
+        "w": 125,
+        "h": 67
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 48,
-        "placeholder": "Give the form, length and current stage. Include qualifications the reader needs.",
-        "example": "Format: narrative short. Runtime: 12 minutes. Genre: drama. Stage: revised script. Budget band: microbudget. Locations: a municipal pool, its plant room, and the bus stop outside.",
-        "caveat": "Use the stated figures and say whether they are estimated or final."
+        "placeholder": "Give the form, length and current stage. Keep each supplied label with its value.",
+        "example": "Format: narrative short.\nRuntime: 12 minutes.\nGenre: drama.\nStage: revised script.\nBudget band: microbudget.\nLocations: a municipal pool, its plant room, and the bus stop outside.",
+        "caveat": "Use the stated figures and preserve source qualifications such as estimated or final."
       }
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the complete authored format on the same reading line and apart from page navigation.",
+    "rule": "Read each label and value together from a common left edge.",
     "arrangements": [
       {
         "id": "format-beside-heading",
@@ -108,20 +99,19 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 29,
-              "w": 46,
-              "h": 23
+              "y": 24,
+              "w": 43,
+              "h": 30
             }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 60,
-              "y": 26,
-              "w": 124,
-              "h": 62
-            },
-            "anchor": "center"
+              "x": 61,
+              "y": 24,
+              "w": 123,
+              "h": 78
+            }
           }
         ]
       },
@@ -133,23 +123,20 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 17,
-              "y": 17,
-              "w": 158,
-              "h": 17
-            },
-            "align": "center"
+              "x": 26,
+              "y": 15,
+              "w": 136,
+              "h": 16
+            }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 17,
-              "y": 39,
-              "w": 158,
-              "h": 55
-            },
-            "align": "center",
-            "anchor": "center"
+              "x": 26,
+              "y": 36,
+              "w": 136,
+              "h": 65
+            }
           }
         ]
       },
@@ -162,21 +149,19 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 171,
-              "h": 17
+              "y": 9,
+              "w": 174,
+              "h": 16
             }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 38,
-              "y": 41,
-              "w": 146,
-              "h": 63
-            },
-            "align": "right",
-            "anchor": "bottom"
+              "x": 60,
+              "y": 40,
+              "w": 124,
+              "h": 64
+            }
           }
         ]
       },
@@ -188,10 +173,10 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 137,
-              "y": 13,
-              "w": 47,
-              "h": 39
+              "x": 113,
+              "y": 81,
+              "w": 72,
+              "h": 21
             }
           },
           {
@@ -199,10 +184,9 @@
             "box": {
               "x": 8,
               "y": 9,
-              "w": 118,
-              "h": 94
-            },
-            "anchor": "center"
+              "w": 101,
+              "h": 91
+            }
           }
         ]
       },
@@ -214,21 +198,20 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 132,
-              "y": 10,
-              "w": 52,
-              "h": 32
+              "x": 136,
+              "y": 11,
+              "w": 48,
+              "h": 31
             }
           },
           {
             "id": "format-and-status",
             "box": {
               "x": 8,
-              "y": 11,
-              "w": 111,
-              "h": 88
-            },
-            "anchor": "top"
+              "y": 13,
+              "w": 122,
+              "h": 89
+            }
           }
         ]
       },
@@ -241,20 +224,19 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 75,
+              "y": 81,
               "w": 176,
-              "h": 23
+              "h": 21
             }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 50,
+              "x": 8,
               "y": 8,
-              "w": 134,
-              "h": 61
-            },
-            "anchor": "center"
+              "w": 148,
+              "h": 66
+            }
           }
         ]
       },
@@ -266,21 +248,20 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 38,
+              "x": 48,
               "y": 8,
-              "w": 130,
+              "w": 123,
               "h": 17
             }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 38,
-              "y": 30,
-              "w": 116,
-              "h": 73
-            },
-            "anchor": "center"
+              "x": 48,
+              "y": 28,
+              "w": 105,
+              "h": 76
+            }
           }
         ]
       }

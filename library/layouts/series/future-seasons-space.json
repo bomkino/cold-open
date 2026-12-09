@@ -134,7 +134,7 @@
       false,
       true
     ],
-    "rule": "The wider final field must feel like a larger version of the same question.",
+    "rule": "Give each season a lower reading start than the one before it, even when the page is mirrored.",
     "arrangements": [
       {
         "id": "reading-edge",
@@ -197,25 +197,25 @@
       },
       {
         "id": "heading-rail",
-        "name": "First and next in one row",
-        "why": "Two distinct horizons arrive before the entire page opens for the last proposal.",
+        "name": "Two staggered starts",
+        "why": "Start the next season lower than the first, so the succession stays visible on either side of the page.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
               "x": 10,
-              "y": 30,
+              "y": 24,
               "w": 69,
-              "h": 35
+              "h": 40
             }
           },
           {
             "id": "next-reach",
             "box": {
               "x": 94,
-              "y": 30,
+              "y": 43,
               "w": 90,
-              "h": 40
+              "h": 28
             }
           },
           {

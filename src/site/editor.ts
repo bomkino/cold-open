@@ -5,7 +5,7 @@ import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.ts';
 import type { CopyInResult } from '../copyin/index.ts';
 import { resolve } from '../engine/index.ts';
 import type { DeckType, FontPair, ImageAsset, Layout, Mode, Palette, Scale, Size, Slide } from '../engine/index.ts';
-import { assignSampleArt, samplePictureSlots } from '../engine/sample-art.ts';
+import { assignSampleArt, preferredSampleVariant, samplePictureSlots } from '../engine/sample-art.ts';
 import { fitPositionedText } from '../engine/text-fit.ts';
 import { readFontMetrics } from '../engine/text-metrics.ts';
 import type { FontMetrics } from '../engine/text-metrics.ts';
@@ -309,6 +309,7 @@ async function buildDeck(focus = true, shared?: ShareChoices): Promise<void> {
       ? Object.fromEntries(Object.entries(design.pages).map(([beat, proof]) => [beat, proof.layout])) : undefined;
     const available = preferredMasters?.cover === 'cover-at-the-waterline' ? layouts : layouts.filter(({ id }) => id !== 'cover-at-the-waterline');
     const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, variants, preferredMasters,
+      preferredVariant: preferredMasters ? (beat, pieces) => preferredSampleVariant(design?.pages[beat], pieces) : undefined,
       opening: design?.opening,
       paletteIds: catalog.palettes.map(({ id }) => id), pairIds: catalog.pairs.map(({ id }) => id),
       fits: (layout, copy) => getSlide(layout, copy, style).boxes.every((box) => {

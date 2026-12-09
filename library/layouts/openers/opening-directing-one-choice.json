@@ -6,14 +6,14 @@
   "purpose": "Give a director room to make one formal choice intelligible.",
   "rationale": {
     "beat": "A formal decision belongs near the front when it changes what an audience can know or feel.",
-    "why_this_composition": "The statement sits at the lower left. A quiet right-hand label rises above its first line, so the presentation draws the eye to why the choice matters before it looks like a list of techniques.",
+    "why_this_composition": "A short directing principle lands in display type. The concrete instruction begins on the same edge, close enough to read as the next sentence.",
     "use_when": "Use when the maker can tie one concrete formal choice to a consequence for the viewer.",
     "avoid_when": "Use the observation page when the explanation begins with a visible object that can be shown.",
     "pairs_with": [
       "opening-maker-observation",
       "tone-beside-the-still"
     ],
-    "teaches": "Describe one choice about the form, where the audience encounters it, and what happens as a result.",
+    "teaches": "Lead with the choice in the director’s own words. Follow it with what someone will do in a scene.",
     "precedent": [
       "FD-01",
       "TY-01"
@@ -36,42 +36,31 @@
     "openers",
     "creator-note"
   ],
-  "soul": "The first-person statement occupies the place where the next frame would cut in.",
+  "soul": "The rule for playing the scene gets the whole weight of a title card. The next sentence gives an actor something to do.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
-      "id": "page-heading",
-      "beat": "page-heading",
-      "role": "title",
+      "id": "directing-principle",
+      "beat": "directing-principle",
+      "role": "display",
       "color": "ink",
       "box": {
-        "x": 129,
-        "y": 14,
-        "w": 55,
-        "h": 17
+        "x": 8,
+        "y": 11,
+        "w": 176,
+        "h": 41
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
+      "hideWhenEmpty": true,
       "teaching": {
         "minWords": 0,
-        "maxWords": 5,
-        "placeholder": "Direction",
-        "example": "Direction",
-        "caveat": "Use this title only when it describes the page."
+        "maxWords": 10,
+        "placeholder": "Open with one short directing principle.",
+        "example": "Comedy comes from the clerk.",
+        "caveat": "Use a sentence from the director’s note. Leave this blank if the idea needs the full paragraph."
       }
-    },
-    {
-      "type": "shape",
-      "id": "directing-axis",
-      "box": {
-        "x": 8,
-        "y": 48,
-        "w": 176,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "rule"
     },
     {
       "type": "text",
@@ -81,99 +70,134 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 56,
-        "w": 132,
-        "h": 43
+        "y": 58,
+        "w": 110,
+        "h": 46
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 82,
-        "placeholder": "Name one choice about form and what the audience can perceive because of it.",
-        "example": "A person who spends a career keeping her voice level is a good person to put in a room where the voice itself becomes suspect. I want the audience to recognize a lie first in how gently someone says their name. The tunnel is old enough to remember what the operations room chose to forget.",
-        "caveat": "Describe what this film will do in a scene. Keep claims about the viewer grounded in that choice."
+        "placeholder": "Say what the director wants someone to do in a scene.",
+        "example": "Give the applicant a good reason for every weird thing they ask her to do.",
+        "caveat": "Ground the direction in something the audience can see or hear."
       }
     }
   ],
   "axes": {
     "densities": [
       "lean",
-      "standard",
-      "expansive"
+      "standard"
     ],
     "mirrors": [
       false,
       true
     ],
-    "rule": "Keep the single formal choice alongside the quiet heading and below the full-width start.",
+    "rule": "Keep the principle prominent and give its concrete instruction a separate reading measure.",
     "arrangements": [
       {
         "id": "note-after-heading",
-        "name": "A statement below its heading",
-        "why": "Make the directing choice easy to find when the opening is read in a meeting or reviewed out of order.",
+        "name": "The principle at the top",
+        "why": "Bring the principle forward when the instruction needs extra lines below it.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "directing-principle",
             "box": {
               "x": 8,
               "y": 10,
-              "w": 164,
-              "h": 17
-            }
-          },
-          {
-            "id": "directing-axis",
-            "box": {
-              "x": 8,
-              "y": 31,
               "w": 176,
-              "h": 1
-            }
+              "h": 27
+            },
+            "anchor": "top"
           },
           {
             "id": "formal-choice",
             "box": {
               "x": 8,
-              "y": 39,
-              "w": 166,
-              "h": 61
+              "y": 41,
+              "w": 150,
+              "h": 60
             }
           }
         ]
       },
       {
         "id": "director-in-margin",
-        "name": "Direction held at the margin",
-        "why": "Let the formal choice take one uninterrupted reading measure beside a quieter section label.",
+        "name": "Two reading measures",
+        "why": "Give a short principle and a longer instruction side-by-side fields when each needs its own line breaks.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "directing-principle",
             "box": {
               "x": 8,
-              "y": 13,
-              "w": 42,
-              "h": 24
-            }
+              "y": 10,
+              "w": 92,
+              "h": 88
+            },
+            "anchor": "center"
           },
           {
-            "id": "directing-axis",
+            "id": "formal-choice",
             "box": {
-              "x": 53,
-              "y": 13,
-              "w": 1,
-              "h": 84
+              "x": 108,
+              "y": 10,
+              "w": 76,
+              "h": 88
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "instruction-set-in",
+        "name": "An indented instruction",
+        "why": "Give the directing principle a long line and set the instruction in on its own measure.",
+        "layers": [
+          {
+            "id": "directing-principle",
+            "box": {
+              "x": 12,
+              "y": 9,
+              "w": 176,
+              "h": 40
             }
           },
           {
             "id": "formal-choice",
             "box": {
-              "x": 62,
-              "y": 14,
+              "x": 47,
+              "y": 56,
               "w": 122,
-              "h": 84
+              "h": 44
+            }
+          }
+        ]
+      },
+      {
+        "id": "instruction-at-the-foot",
+        "name": "An instruction after a pause",
+        "why": "Leave a pause after a short principle when the instruction answers it with a specific action.",
+        "layers": [
+          {
+            "id": "directing-principle",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 36
             },
-            "anchor": "center"
+            "anchor": "top"
+          },
+          {
+            "id": "formal-choice",
+            "box": {
+              "x": 36,
+              "y": 61,
+              "w": 148,
+              "h": 39
+            },
+            "anchor": "bottom"
           }
         ]
       }

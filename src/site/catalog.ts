@@ -1,4 +1,5 @@
 import { toHex } from '../color/index.ts';
+import { layoutExampleCopy } from '../engine/layout-example.ts';
 import type { Layout, Slide, SlotLayer } from '../engine/index.ts';
 import { byId, colorRoles, demoSlide, getCatalog, getLayouts, humanize, make, selectOptions, setFonts, slideFrame } from './shared.ts';
 import type { Catalog } from './shared.ts';
@@ -50,12 +51,13 @@ function exampleProject(catalog: Catalog, layout: Layout, index: number, filter:
   return choices[index % choices.length];
 }
 
-function sourceLabel(slide: Slide, title: string): string {
+function sourceLabel(slide: Slide, title: string, illustrative: boolean): string {
   const photos = slide.boxes.filter((box) => box.type === 'image' && box.asset);
   const abstract = photos.filter((box) => box.type === 'image' && box.asset?.src.startsWith('/assets/plates/')).length;
-  if (!photos.length) return '';
-  if (abstract === photos.length) return `${title} · Abstract stand-ins`;
-  return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract stand-ins' : ''}`;
+  const copy = illustrative ? ' · Illustrative copy' : '';
+  if (!photos.length) return illustrative ? `${title}${copy}` : '';
+  if (abstract === photos.length) return `${title} · Abstract stand-ins${copy}`;
+  return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract stand-ins' : ''}${copy}`;
 }
 
 function layoutCatalog(catalog: Catalog, layouts: Layout[]): void {
@@ -68,12 +70,14 @@ function layoutCatalog(catalog: Catalog, layouts: Layout[]): void {
     const filtered = layouts.filter((layout) => (family.value === 'all' || layout.family === family.value) &&
       (deck.value === 'all' || layout.deckTypes.some((id) => id === deck.value)));
     list.replaceChildren(...filtered.map((layout, index) => {
-      const featured = exampleProject(catalog, layout, index, deck.value);
-      const slide = demoSlide(catalog, layout, index, undefined, undefined, 'night', featured?.id);
+      const example = catalog.layoutExamples[layout.id];
+      const featured = catalog.samples.find(({ id }) => id === example?.sample) ?? exampleProject(catalog, layout, index, deck.value);
+      const { illustrative } = layoutExampleCopy(layout, featured, example);
+      const slide = demoSlide(catalog, layout, index, undefined, undefined, 'night', featured?.id, 'M', example);
       slides.push(slide);
       const article = card(layout.name, slideFrame(slide, true), layout.purpose);
       if (featured) {
-        const caption = sourceLabel(slide, featured.title);
+        const caption = sourceLabel(slide, featured.title, illustrative);
         if (caption) article.append(make('p', 'catalog-source', caption));
       }
       article.append(slotNotes(layout));

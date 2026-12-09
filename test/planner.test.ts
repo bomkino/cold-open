@@ -4,6 +4,7 @@ import test from 'node:test';
 import { copyIn, copyInRuleCount, countWords } from '../src/copyin/index.ts';
 import { createShareCodec } from '../src/code/index.ts';
 import { resolve } from '../src/engine/index.ts';
+import { preferredSampleVariant } from '../src/engine/sample-art.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { readFontMetrics } from '../src/engine/text-metrics.ts';
 import type { CanvasTokens, DeckRecipe, FontPair, GridTokens, Layout, Mode, Palette, RoleTokens, SampleProject, Scale, SlotLayer, TypeRole } from '../src/engine/types.ts';
@@ -58,6 +59,25 @@ const storyRecipe: DeckRecipe = {
 };
 
 const textBlock = (id: string, text: string): PlanBlock => ({ id, beat: 'story', text, words: countWords(text) });
+
+test('a sample cue can choose a kept variant without overriding copy fit', () => {
+  const base = fixture('sample-story', 24);
+  const variant = fixture('sample-story.o-across-the-room', 24);
+  const design = { layout: base.id, cues: [{ text: 'second visit', variant: variant.id, pictures: {} }] };
+  const options = {
+    recipe: storyRecipe,
+    variants: { [base.id]: [variant] },
+    preferredMasters: { story: base.id },
+    preferredVariant: (_beat: string, pieces: readonly { text: string }[]) => preferredSampleVariant(design, pieces),
+  };
+  const source = [textBlock('visit', 'On her second visit she keeps the door open.')];
+  const planned = planDeck(defaults, source, [base], options);
+  assert.equal(planned.pages[0].layout?.id, variant.id);
+  checkCopy(planned, source);
+  const fallback = planDeck(defaults, source, [base], { ...options, fits: (layout) => layout.id !== variant.id });
+  assert.equal(fallback.pages[0].layout?.id, base.id);
+  checkCopy(fallback, source);
+});
 
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {

@@ -1,5 +1,6 @@
 import { resolve } from '../engine/index.js';
 import { assignSampleArt } from '../engine/sample-art.js';
+import { layoutExampleCopy } from '../engine/layout-example.js';
 import { fontStyles, renderSlide } from '../render-html/index.js';
 export function byId(id) {
     return document.getElementById(id);
@@ -52,17 +53,17 @@ export function pictureAssignments(layout, pictures) {
     const frames = layout.layers.filter((layer) => layer.type === 'image');
     return Object.fromEntries(frames.slice(0, available.length).map((frame, index) => [frame.id, available[index]]));
 }
-export function demoSlide(catalog, layout, index = 0, palette, pair, requestedMode = 'night', sampleId = 'the-pool-at-six', size = 'M') {
+export function demoSlide(catalog, layout, index = 0, palette, pair, requestedMode = 'night', sampleId = 'the-pool-at-six', size = 'M', example) {
     const mode = layout.modes.includes(requestedMode) ? requestedMode : layout.modes[0];
     const sample = catalog.samples.find((project) => project.id === sampleId);
     const assets = catalog.images[sampleId] ?? [];
-    const copy = Object.fromEntries(layout.layers.filter((layer) => layer.type === 'text').map((layer) => {
-        const beat = layer.beat === 'title' ? 'cover' : layer.beat;
-        const value = sample?.blocks.find((block) => block.beat === beat && block.words <= layer.teaching.maxWords);
-        return [layer.id, layer.teaching.maxWords ? value?.text ?? layer.teaching.example : layer.teaching.placeholder];
-    }));
+    const { copy } = layoutExampleCopy(layout, sample, example);
     const start = index % Math.max(assets.length, 1);
-    const pictures = assignSampleArt(layout, [...assets.slice(start), ...assets.slice(0, start), ...availablePlates(catalog, sampleId)]);
+    const slots = Object.fromEntries(Object.entries(example?.pictures ?? {}).flatMap(([slot, id]) => {
+        const picture = assets.find(({ src }) => src.endsWith(`/${id}.jpg`));
+        return picture ? [[slot, picture.src]] : [];
+    }));
+    const pictures = assignSampleArt(layout, [...assets.slice(start), ...assets.slice(0, start), ...availablePlates(catalog, sampleId)], { slots });
     return resolve({ layout, palette: palette ?? catalog.palettes.find(({ id }) => id === 'pool-light') ?? catalog.palettes[0],
         fontPair: pair ?? catalog.pairs.find(({ id }) => id === 'instrument-dm') ?? catalog.pairs[0],
         scale: catalog.scales.find(({ id }) => id === size) ?? catalog.scales[0], mode, canvas: catalog.canvas,

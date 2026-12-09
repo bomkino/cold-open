@@ -6,6 +6,7 @@ import { assignSampleArt } from '../src/engine/sample-art.ts';
 import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
 import { applyVariant } from '../src/variants/index.ts';
 import { fitSlide, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
+import { compileLayoutExamples } from './layout-examples.mjs';
 import { readJson } from './schema.mjs';
 import { sampleArtSources } from './sample-art.mjs';
 
@@ -27,6 +28,8 @@ const proofFilms = {
   'wild-a-line-before-we-see': 'the-pool-at-six',
   'wild-one-object-returns': 'the-pool-at-six',
   'cover-poster-on-paper': 'the-pool-at-six',
+  'cover-page-from-the-script': 'the-pool-at-six',
+  'cover-entrance-in-vertical-format': 'the-pool-at-six',
   'cover-the-service-changes': 'the-tide-has-a-timetable',
   'archive-pair-provenance': 'the-tide-has-a-timetable', 'artist-note-at-work': 'the-tide-has-a-timetable',
   'look-costume-through-use': 'juniper-and-the-weather-wardrobe',
@@ -36,6 +39,7 @@ const proofPictures = {
   'a-testable-scene': { 'proof-frame': 'detail-pool-plant-room' },
   'creator-first-underwater': { 'camera-point-of-view': 'next-pool-last-length-underwater' },
   'cover-poster-on-paper': { 'unlettered-poster': 'third-pool-key-at-the-waterline' },
+  'cover-entrance-in-vertical-format': { 'vertical-entry': 'third-pool-proof-at-the-plant-door', 'vertical-destination': 'detail-pool-plant-room' },
   'cover-the-service-changes': { 'journey-frame': 'tide-overland-wait' },
   'archive-pair-provenance': { 'record-a': 'next-master-archive-pair-provenance-record-a', 'record-b': 'next-master-archive-pair-provenance-record-b' },
   'artist-note-at-work': { 'working-material': 'tide-nevin' },
@@ -50,24 +54,24 @@ const proofPictures = {
   },
 };
 
-export function projectFor(layout, samples) {
+export function projectFor(layout, samples, example) {
   const byFamily = { documentary: 'documentary', animation: 'animation', series: 'series', proof: 'feature', 'festival-grant': 'documentary' };
   const representative = byFamily[layout.family];
   const eligible = samples.filter((film) => layout.deckTypes.includes(film.deckType));
-  const exact = samples.find((film) => film.id === proofFilms[layout.id.split('.')[0]]);
+  const exact = samples.find((film) => film.id === (example?.sample ?? proofFilms[layout.id.split('.')[0]]));
   const choices = eligible.length ? eligible : samples;
   const spread = [...layout.id.split('.')[0]].reduce((hash, char) => (Math.imul(hash, 31) + char.codePointAt(0)) >>> 0, 0);
   return exact ?? eligible.find((film) => film.deckType === representative) ?? choices[spread % choices.length];
 }
 
-export function selectArt(layout, sample, pictures, standIns, original = layout) {
+export function selectArt(layout, sample, pictures, standIns, original = layout, example) {
   const sameFilm = pictures.filter((asset) => asset.film === sample.id);
   const exactAsset = layout.id.startsWith('tone-in-close-up') ? 'detail-pool-sock-and-block' : undefined;
   const fallbacks = [...standIns.filter((entry) => entry.film === sample.id), ...standIns.filter((entry) => entry.film !== sample.id)];
   const candidates = [...sameFilm, ...fallbacks.map((entry) => ({ ...entry, standIn: true }))]
     .map((entry) => ({ ...entry, src: entry.file }));
   const preferred = sameFilm.find(({ id }) => id === exactAsset)?.file;
-  const slots = Object.fromEntries(Object.entries(proofPictures[original.id] ?? {}).flatMap(([slot, id]) => {
+  const slots = Object.fromEntries(Object.entries({ ...proofPictures[original.id], ...example?.pictures }).flatMap(([slot, id]) => {
     const exact = candidates.find((entry) => entry.id === id);
     return exact ? [[slot, exact.src]] : [];
   }));
@@ -173,6 +177,7 @@ async function main() {
   const library = await loadLibrary();
   const metrics = await loadFaces(library.pairs);
   const manifest = await sampleArtSources();
+  const examples = await compileLayoutExamples(library.layouts, library.samples, manifest);
   const generated = await readJson('library/plates/manifest.json');
   const stills = generated.stills.map((asset) => ({ ...asset, file: `library/plates/${asset.file}`,
     film: asset.project ?? asset.id, width: asset.width ?? 832, height: asset.height ?? 468,
@@ -200,7 +205,21 @@ async function main() {
       const k = seed % (i + 1);
       [random[i], random[k]] = [random[k], random[i]];
     }
-    layouts = [...random.slice(0, familySelection ? 24 : 100), ...weakest];
+    if (familySelection) {
+      const byMaster = new Map();
+      for (const variant of random) {
+        const master = variant.id.split('.')[0];
+        if (!byMaster.has(master)) byMaster.set(master, []);
+        byMaster.get(master).push(variant);
+      }
+      const sampled = [];
+      for (let round = 0; sampled.length < Math.min(24, random.length); round++) {
+        for (const choices of byMaster.values()) if (choices[round] && sampled.length < 24) sampled.push(choices[round]);
+      }
+      layouts = [...sampled, ...weakest];
+    } else {
+      layouts = random.slice(0, 100);
+    }
     if (!layouts.length) throw new Error('There are no kept variants in this selection.');
   }
   const section = familySelection ? `variants-${familySelection}` : argument ?? 'masters';
@@ -217,11 +236,13 @@ async function main() {
       const palette = library.palettes.find((item) => item.id === (mode === 'day' ? day : night));
       const images = [];
       for (const layout of layouts) {
-        const sample = projectFor(layout, library.samples);
+        const masterId = layout.id.split('.')[0];
+        const example = examples[masterId];
+        const sample = projectFor(layout, library.samples, example);
         const pair = mode === 'day' ? defaultPair : contrastPair;
-        const copy = sampleCopy(layout, sample);
-        const master = library.layouts.find(({ id }) => id === layout.id.split('.')[0]);
-        const art = selectArt(layout, sample, manifest, stills, master);
+        const copy = sampleCopy(layout, sample, example);
+        const master = library.layouts.find(({ id }) => id === masterId);
+        const art = selectArt(layout, sample, manifest, stills, master, example);
         const rendered = fitSlide(makeSlide(library, { layout, palette, scale, pair, mode, copy, pictures: art }), metrics);
         const file = `${root}/${layout.id}-${mode}.png`;
         await page.setContent(articleHtml(rendered.slide));

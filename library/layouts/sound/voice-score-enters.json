@@ -6,7 +6,7 @@
   "purpose": "Make the composer’s first entrance a decision the reader can locate.",
   "rationale": {
     "beat": "Make the composer’s first entrance a decision the reader can locate.",
-    "why_this_composition": "An empty upper margin turns into a low score strip on the left. The surrounding sound note has a distinctly wider reading field to the right.",
+    "why_this_composition": "The score note holds a narrower measure on the right. The exact entrance arrives lower down in its own shallow strip.",
     "use_when": "The filmmaker has one proposed point where a composed cue changes what the audience knows.",
     "avoid_when": "A desired track or composer on its own cannot explain the entrance.",
     "pairs_with": [
@@ -69,10 +69,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 60,
+        "x": 84,
         "y": 31,
-        "w": 124,
-        "h": 41
+        "w": 100,
+        "h": 42
       },
       "align": "left",
       "anchor": "top",
@@ -89,9 +89,9 @@
       "id": "cue-surface",
       "box": {
         "x": 8,
-        "y": 74,
-        "w": 150,
-        "h": 26
+        "y": 79,
+        "w": 127,
+        "h": 18
       },
       "shape": "rect",
       "color": "accent",
@@ -105,9 +105,9 @@
       "color": "accent-ink",
       "box": {
         "x": 12,
-        "y": 78,
-        "w": 141,
-        "h": 16
+        "y": 82,
+        "w": 119,
+        "h": 12
       },
       "align": "left",
       "anchor": "center",
@@ -129,10 +129,6 @@
     "mirrors": [
       false,
       true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
     ],
     "rule": "The separate cue stays on its accent surface and is read after the explanation.",
     "arrangements": [
@@ -219,6 +215,50 @@
               "y": 82,
               "w": 162,
               "h": 20
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "cue-at-the-change",
+        "name": "A cue slip at the change",
+        "why": "Read the longer note down one column. A small field across the gutter holds the exact entrance in the space where it becomes relevant.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 95,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 93,
+              "h": 72
+            }
+          },
+          {
+            "id": "cue-surface",
+            "box": {
+              "x": 110,
+              "y": 52,
+              "w": 82,
+              "h": 34
+            }
+          },
+          {
+            "id": "entry-cue",
+            "box": {
+              "x": 118,
+              "y": 58,
+              "w": 66,
+              "h": 22
             },
             "anchor": "center"
           }

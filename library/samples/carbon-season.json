@@ -173,7 +173,7 @@
       "words": 1
     }
   ],
-  "raw": "CARBON SEASON\n\nCover record: Illustrative original and second copy.\n\nstart when it's still possible to believe the families already left. cut the photograph I had here, paper should have to do the work.\n\nLogline: A valley clerk has six weeks to get two versions of a housing list onto the same table before the reservoir rises.\n\nCreator's statement\n---\nThe story starts when two good copies get sent to two different offices.\n\nSynopsis\n---\nMera, the clerk, starts with two versions of the housing list. Sella's truck list names a kitchen beyond the last official address. Ula can still deliver mail there. Mera puts the residents’ copy beside the official list and asks them to count the household out loud.\n\nFacts: Limited / 6 x 52 minutes / period / pilot draft / contained period / valley, post room and temporary street.\n\nEpisode 1: Sister in the next room. One household on the page. Mera copies it before taking the sheet to the man who signed.\n\nEpisode 2: Noll and Mera follow the omitted lane to the warm kitchens.\n\nEpisode 3: Broken axle, roadside lunch. Don't show the address in close-up yet.\n\nEpisode 4: Ula hands over the letter in public.\n\nEpisode 5: Unfold the original map on the unfinished street. Get enough chairs for the hearing.\n\nEpisode 6: Read it twice. On the second pass start with the people who are still standing.\n\nMERA (40s), clerk, squares the carbon by touch.\n\nNOLL (20s), can measure the new road, can't walk to half the addresses on his office map.\n\nSELLA (30s), moving truck, useful list in an oily notebook.\n\nULA (60s), post room, will sometimes turn the sign for a single person.\n\nNESK (50s), a courier who was once asked to stay close while an official copied the register.\n\nRelationships: Sella and Ula know what Mera has stopped asking people. Noll still thinks there's time for another survey.\n\nTone: Let the good June weather stay good outside the awful meeting.\n\nWorld: Larkreach, 1977. Six weeks to clear the old valley. One still unpaved street to build.\n\nThemes: Who was counted at home, what a neighbor has a right to say out loud.\n\nSound: Typebar through a wall, truck brake, letter slot, line of wind in a hearing.\n\nVisual references: Milk paint, carbon blue, ochre road dust. Distance between two porches.\n\nWhy now: People can lose the record of their home while they're still living there.\n\nComps: A Notice on the Door / The Ninth Copy. Invented titles.\n\nAsk: Series producer and research for the room.\n\nTeam: Creator-writer, producer, period researcher.\n\nContact: carbon-season@example.com",
+  "raw": "CARBON SEASON\n\nCover record: Carbon-transfer study. Larkreach, 1977.\n\nstart when it's still possible to believe the families already left. cut the photograph I had here, paper should have to do the work.\n\nLogline: A valley clerk has six weeks to get two versions of a housing list onto the same table before the reservoir rises.\n\nCreator's statement\n---\nThe story starts when two good copies get sent to two different offices.\n\nSynopsis\n---\nSella's truck list names a kitchen beyond the last official address. Ula can still deliver mail there.\n\nFinal action: Mera puts the residents’ copy beside the official list and asks them to count the household out loud.\n\nFacts: Limited / 6 x 52 minutes / period / pilot draft / contained period / valley, post room and temporary street.\n\nEpisode 1: Sister in the next room. One household on the page. Mera copies it before taking the sheet to the man who signed.\n\nEpisode 2: Noll and Mera follow the omitted lane to the warm kitchens.\n\nEpisode 3: Broken axle, roadside lunch. Don't show the address in close-up yet.\n\nEpisode 4: Ula hands over the letter in public.\n\nEpisode 5: Unfold the original map on the unfinished street. Get enough chairs for the hearing.\n\nEpisode 6: Read it twice. On the second pass start with the people who are still standing.\n\nMERA (40s), clerk, squares the carbon by touch.\n\nNOLL (20s), can measure the new road, can't walk to half the addresses on his office map.\n\nSELLA (30s), moving truck, useful list in an oily notebook.\n\nULA (60s), post room, will sometimes turn the sign for a single person.\n\nNESK (50s), a courier who was once asked to stay close while an official copied the register.\n\nRelationships: Sella and Ula know what Mera has stopped asking people. Noll still thinks there's time for another survey.\n\nTone: Let the good June weather stay good outside the awful meeting.\n\nWorld: Larkreach, 1977. Six weeks to clear the old valley.\nOne still unpaved street to build.\n\nThemes: Who was counted at home, what a neighbor has a right to say out loud.\n\nSound: Typebar through a wall, truck brake, letter slot, line of wind in a hearing.\n\nVisual references: Milk paint, carbon blue, ochre road dust. Distance between two porches.\n\nWhy now: People can lose the record of their home while they're still living there.\n\nComps: A Notice on the Door / The Ninth Copy. Invented titles.\n\nAsk: Series producer and research for the room.\n\nTeam: Creator-writer, producer, period researcher.\n\nContact: carbon-season@example.com",
   "rawExpected": [
     {
       "id": "raw-title",
@@ -185,8 +185,8 @@
     {
       "id": "raw-cover-record",
       "beat": "archive-source",
-      "text": "Illustrative original and second copy.",
-      "words": 5,
+      "text": "Carbon-transfer study. Larkreach, 1977.",
+      "words": 4,
       "label": "Cover record"
     },
     {
@@ -213,9 +213,16 @@
     {
       "id": "raw-summary",
       "beat": "synopsis",
-      "text": "Mera, the clerk, starts with two versions of the housing list. Sella's truck list names a kitchen beyond the last official address. Ula can still deliver mail there. Mera puts the residents’ copy beside the official list and asks them to count the household out loud.",
-      "words": 46,
+      "text": "Sella's truck list names a kitchen beyond the last official address. Ula can still deliver mail there.",
+      "words": 17,
       "label": "Synopsis"
+    },
+    {
+      "id": "raw-last-action",
+      "beat": "synopsis-coda",
+      "text": "Mera puts the residents’ copy beside the official list and asks them to count the household out loud.",
+      "words": 18,
+      "label": "Final action"
     },
     {
       "id": "raw-facts",
@@ -318,7 +325,7 @@
     {
       "id": "raw-world",
       "beat": "world",
-      "text": "Larkreach, 1977. Six weeks to clear the old valley. One still unpaved street to build.",
+      "text": "Larkreach, 1977. Six weeks to clear the old valley.\nOne still unpaved street to build.",
       "words": 15,
       "label": "World"
     },

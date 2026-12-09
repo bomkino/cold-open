@@ -3,10 +3,10 @@
   "family": "series",
   "name": "The pilot’s decision",
   "beat": "pilot",
-  "purpose": "The original setup and change occupy one generous field within a shallow frame.",
+  "purpose": "Give the event that starts a series its own reading field.",
   "rationale": {
-    "beat": "Use when a one-time pilot turn demonstrates what a series can repeat.",
-    "why_this_composition": "The original setup and change occupy one generous field within a shallow frame. It has room for the moment that changes how the series can continue.",
+    "beat": "Make it clear which incident changes what the characters can do from then on.",
+    "why_this_composition": "A solid spine carries the pilot label. The account of the first decision gets the wide reading field beside it.",
     "use_when": "Use when a one-time pilot turn demonstrates what a series can repeat.",
     "avoid_when": "Avoid an episode list that never says what makes the first episode different.",
     "pairs_with": [
@@ -37,35 +37,35 @@
   "tags": [
     "series"
   ],
-  "soul": "A pause before the copy lets the pilot decision arrive from a clear start.",
+  "soul": "The first episode gets a spine of its own, like a script waiting to be opened.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
       "id": "pilot-marker",
       "box": {
-        "x": 8,
-        "y": 15,
-        "w": 8,
-        "h": 1
+        "x": 0,
+        "y": 0,
+        "w": 54,
+        "h": 108
       },
       "shape": "rect",
-      "color": "accent"
+      "color": "ink"
     },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "role": "display",
+      "color": "paper",
       "box": {
         "x": 8,
-        "y": 20,
-        "w": 165,
-        "h": 12
+        "y": 12,
+        "w": 38,
+        "h": 84
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
@@ -78,16 +78,16 @@
       "type": "text",
       "id": "main-copy",
       "beat": "pilot",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 39,
-        "w": 162,
-        "h": 56
+        "x": 62,
+        "y": 12,
+        "w": 122,
+        "h": 84
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 148,
@@ -102,106 +102,142 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the pilot label against the solid edge and leave the account of the decision on paper.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Use the leading rule to introduce one actual pilot turn before its explanation.",
+        "name": "A pilot label across the top",
+        "why": "Open with a wide section title and leave a broad measure for a detailed first episode.",
         "layers": [
+          {
+            "id": "pilot-marker",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 30
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 8,
+              "w": 176,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
-            }
-          },
-          {
-            "id": "pilot-marker",
-            "box": {
-              "x": 8,
-              "y": 27,
-              "w": 18,
-              "h": 1
-            }
+              "y": 38,
+              "w": 168,
+              "h": 60
+            },
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Hold the story inward and make room above its first line for the setup.",
+        "name": "The pilot label at the foot",
+        "why": "Let the action introduce the page when the first sentence puts the audience directly into the pilot.",
         "layers": [
+          {
+            "id": "pilot-marker",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 65,
+              "h": 24
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 16,
+              "y": 81,
+              "w": 49,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
+              "x": 8,
+              "y": 10,
+              "w": 168,
               "h": 59
-            }
-          },
-          {
-            "id": "pilot-marker",
-            "box": {
-              "x": 26,
-              "y": 31,
-              "w": 26,
-              "h": 1
-            }
+            },
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "An inset pilot label beside the story",
+        "why": "Hold the opening label near the first lines without carrying it to the edge of the page.",
         "layers": [
+          {
+            "id": "pilot-marker",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 57,
+              "h": 43
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "x": 14,
+              "y": 19,
+              "w": 45,
+              "h": 29
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 75,
+              "y": 15,
+              "w": 109,
+              "h": 82
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "decision-below-the-sill",
+        "name": "The pilot label over a lower account",
+        "why": "Hold the section title in a taller field when the first decision belongs near the foot of the page.",
+        "layers": [
           {
             "id": "pilot-marker",
             "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 47
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
               "x": 8,
-              "y": 54,
-              "w": 20,
-              "h": 1
+              "y": 10,
+              "w": 176,
+              "h": 27
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 52,
+              "w": 156,
+              "h": 48
             }
           }
         ]
