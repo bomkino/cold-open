@@ -40,6 +40,7 @@ The first thread writes these, and keeps this section true:
 
 ## Working here
 
+- An overnight Codex run follows `CODEX_BRIEF.md`, with its state in `codex/STATE.md`; it works on its own branch and never pushes to `main`.
 - Ours to change: everything in this repo. `public/` is the site, served as is. The templates themselves live in Canva; this repo holds the site, the notes and anything a person needs to reuse them.
 - Kay has approved, for this repo: installing packages, fetching from the web, pushing to any branch, opening pull requests, and landing a pull request when its brief says to. Commit by path, with a message that says what and why. Commit before a big rework, so git is the undo.
 - Keep approved work exactly as approved. Once Kay reacts to a render, that version is final until Kay says otherwise.

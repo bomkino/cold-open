@@ -32,19 +32,19 @@
 
 ## Pictures
 
-- **Use stand-in stills and real type from the first layout,** even in a layout test. Grey boxes make every layout look like PowerPoint.
+- **Use stand-in stills and real type from the first layout,** even in a layout test. Gray boxes make every layout look like PowerPoint.
 - **Never cover faces** with type or graphics. Make room through composition, not by covering.
 - **A soft scrim under text on pictures,** eased, never a flat translucent box.
 - **One grade per deck.** Use each image once per deck, near-duplicates included.
 - **Test the real copy on each crop.**
-- **Log every image's source and licence.** A reference you looked at is not an asset you may use.
+- **Log every image's source and license.** A reference you looked at is not an asset you may use.
 
-## Colour and backgrounds
+## Color and backgrounds
 
-- **Give the palette a job from the story,** and decide on purpose which colour means what.
+- **Give the palette a job from the story,** and decide on purpose which color means what.
 - **A visible texture or none.** One grain per deck.
-- **Never three same-colour pages in a row.**
-- **Hand-made gradients look flat** because the fade is linear, colours blend in RGB through a muddy middle, and dark fades band without dither or grain. Eased stops, OKLab and dither fix all three.
+- **Never three same-color pages in a row.**
+- **Hand-made gradients look flat** because the fade is linear, colors blend in RGB through a muddy middle, and dark fades band without dither or grain. Eased stops, OKLab and dither fix all three.
 
 ## Look and taste
 

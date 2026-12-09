@@ -1,0 +1,21 @@
+{
+  "name": "cold-open",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Free, open-source film and TV pitch decks: one layout library, rendered to HTML, PPTX and Canva.",
+  "license": "CC0-1.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@canva/asset": "2.4.0",
+    "@canva/design": "3.0.0",
+    "@types/node": "26.6.11",
+    "playwright": "1.65.2",
+    "typescript": "7.0.2"
+  }
+}

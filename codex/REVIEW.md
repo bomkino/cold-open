@@ -9,13 +9,15 @@
 3. **`npm run check`** green.
 4. **Eyes, in this order:** the contact sheet (flow and balance), each page at full size, then zoomed crops (corners, baselines, picture edges, the smallest type, dark gradients at 400 %). Open the image files and look.
 5. **Fill in the sheet.** Score 1 to 5 per line; name the worst offender per line with its id.
-6. **Fix everything under 4.** Re-render and re-score. At most 3 rounds, then log what's left under "I'd still improve".
-7. **Critic** (layout batches, the site, polish): a fresh read-only subagent gets only the contact sheet, the page images and Section 5 of the brief, with this instruction: "Find what's generic, broken, crowded, off-grid or soulless. Be specific: id, what, where, why. Don't praise." Answer each point: fixed, or why not.
+6. **Critic:** a fresh `critic` spawn (Astra) gets only the contact sheet, the page images and Sections 1a and 5 of the brief, with this instruction: "Answer the executive test yes or no. Then find what's generic, broken, crowded, off-grid or soulless, most serious first, marking each serious or minor. Be specific: id, what, where, why. Don't praise." Answer each point: fixed, or why not.
+7. **Fix, re-render, re-score: that's one round.** Repeat until the bar clears (the brief, Section 4, "The gauntlet"): check green, every line 4+, executive test yes, no serious points, filmmaker test passes, soul line per page. After 5 rounds with no gain, cut or redesign from a different idea. Never lower the bar.
 
 ## The sheet
 
 ```markdown
 # Review: [phase or batch], round [n], [date -u]
+
+Executive test (critic): [yes / no, and the three giveaways]   Filmmaker test: [pass / slots that fail]   Scores last round → this round: [..]
 
 Contact sheet: [path]   Thumbnails: [path]   Check: [green / what failed]
 

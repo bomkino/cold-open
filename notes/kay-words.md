@@ -25,3 +25,17 @@
 > And double check work. And find reference. And what not.
 >
 > This is super important. Thanks.
+
+## 2026-12-09 17:38
+
+> Double check the brief and ask it to run Astra 6.2 xhigh as a sub agent for the task you want it?
+>
+> What do you think?
+>
+> I'm running it on cloud codex. So make sure it works in a way it can do everything it can do on cloud codex. And I'll hit run and go to sleep. So make it a problem solver and a never asker. If it gets stuck, it thinks of new ways to unstuck. For many tries. If it can't, it moves on and does other things in the brief. What do you think? Will that be cool? I want it to work relentlessly for 12 hours. Thanks.
+
+## 2026-12-09 17:42
+
+> I want the final output to be extremely considered, well thought out. And very robust. Many layouts and reason for layouts and what not.
+>
+> So, do well. Give it ambition. Give it a real task. Give it a robust plan and a north star goal. And ask it to gauntlet loop till it gets there.
