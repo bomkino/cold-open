@@ -14,7 +14,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
 - Run ends: 2026-12-10 06:04:02 UTC
 - Hourly recovery heartbeat scheduled in this thread, 20:04 UTC through the cutoff. It reads checkpoints and reports a stale run or the morning report. The active session owns edits and pushes.
-- Independent local checkpoint monitor restarted as a live process at 20:16 UTC and records the branch hash and state age every five minutes until cutoff.
+- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. Verified locally at 21:20 UTC after the transport restart.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
@@ -30,10 +30,12 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 | 2026-12-09 19:27:30 | Current Codex session | 5.4 | Resumed from compaction at pushed checkpoint `b459a51`. Verified the completed native deck proof and clean-checkout browser reports. |
 | 2026-12-09 19:57:00 | Current Codex session | 5.4 | Exec runtime reconnected. Pushed checkpoint `ed71440` and the worktree survived. Scoped spare and contact culls completed. |
 | 2026-12-09 20:48:16 | Current Codex session | 5.4 and 12.1 | Resumed from compaction. The latest first-five browser proofs and scoped raw-copy fixes were ready. |
+| 2026-12-09 21:20:35 | Current Codex session | 5.4 and 12.1 | The command transport lost the previous cull and local checkpoint process. Pushed `d2c6056`, verified the checkpoint, and restarted both processes. |
+| 2026-12-09 21:40:03 | Current Codex session | 5.4, 6 and 8b | Restored the commands after transport reset. Confirmed worktree and `d2c6056`. Restarted local monitor and assigned the two open variant floors. |
 
 ## Now
 
-- 5.4 and 12.1: Re-render the bank using shared, film-specific copy and picture fixtures. Review the corrected random/weak samples by family and record the artwork and copy rationale. The Night and Tide opening revisions have new native browser proofs awaiting a fresh critic.
+- 5.4: All 175 master fixtures now pair copy and pictures from one film. Rebuild the full bank, close four remaining cover, opener and practical variant floors and reissue all family samples for independent review. The eight sample openings and type system passed their visual rounds.
 
 ## Phases
 
@@ -58,17 +60,17 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 16/16 · world 20/16 · sound 5/4 · facts 14/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 175 authored masters need their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,858 kept in the fourteenth cull, at least five per master
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,853 kept in the seventeenth cull, four individual floors in repair
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
-- [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
+- [x] **6. Palettes, pairs, sizes** (Sol xhigh)
   - [x] 36 palettes · [x] 26 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [x] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
   - [x] recipes (9 + one-sheet) · [x] genre logic (18/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (over 120) · [x] share code · [x] paste test (found/misplaced/lost)
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
-- [ ] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [ ] prompts for slots in the growing bank · [x] pictures 346/240 · [ ] finished sample deck picture review
+- [x] **8b. Placeholder pictures** (Sol prompter, imagers)
+  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 347/240 · [x] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -100,7 +102,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Browser editor handed back nine routes and editable files for all eight samples.
 - Two designers delivered further family sets; reviewed evidence and fixes are landing.
 - Variant builder is improving actual composition changes after the first cull.
-- 346 generated stills in the manifest. Engine art selection respects the film, authored frame, aperture, and previous use. The checked library cap is 80 MB.
+- 347 generated stills in the manifest. Engine art selection respects the film, authored frame, aperture, and previous use. The checked library cap is 80 MB.
 - Covers, story and people, facts and application pages are being revised against the new print standard. A fresh critic is ranking the weakest across the bank.
 
 ## Evidence log
@@ -195,11 +197,24 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-09 21:19 UTC · 5.3 · Fourteenth bank cull retained 1,858 from 13,360 proposals across 175 masters, at least five per master. It made 2,271,796 fit measurements. The next cull includes the last craft and practical example bindings and the complete Tide approach crop. The branch check passed all 125 tests.
 
+- 2026-12-09 21:20 UTC · 9 · Re-ran the 60 native PowerPoint combinations from the current writing and fixture mappings. 1,430 slides, zero fit exceptions or failed exports, browser/Node byte agreement and independent editable text checks. The five Pool pages also open in LibreOffice.
+- 2026-12-09 21:20 UTC · 11 · The pushed `d2c6056` version passed the nine routes at four widths, keyboard-to-PPTX, exact variant bindings and all sample opening screenshots. Night and Tide native proofs were sent for another fresh visual review.
+
+- 2026-12-09 21:42 UTC · 6 · All 242 native face/color specimens fit. Public Sans, League Spartan and Space Grotesk were rebuilt and their normal PostScript names verified in Chromium. Topographic Day and Service Tunnel received distinct physical color ideas. The independent type and palette review passed after the Tone measure correction. [Specimen review](reviews/specimens/review.md)
+- 2026-12-09 21:42 UTC · 7 and 8b · 231 actual annotated blocks preserve 3,195 words. The original still library has 347 JPEGs and 78,255,717 bytes. The library check now covers the 154 native master picture briefs and 38 named sample slots. [Still contacts](reviews/pictures/review.md)
+- 2026-12-09 21:42 UTC · 11 and 12.1 · All eight openings now passed their independent executive and cover reviews. Tide names a regular and introduces his route before access. Capturing each slide alone removed a compositor tile from Course page 3. The same captures supply the contacts. The Pool's print CSS produced 24 selectable-text PDF pages at 1,440 × 810 pt and 5,003,098 bytes.
+
+- 2026-12-09 21:43 UTC · 8b · Every compiled master image slot has explicit same-film default art. The full browser preview of all eight sample decks filled 183 picture placements from original stills. No empty frames or procedural stand-ins appeared in those decks.
+
+- 2026-12-09 21:45 UTC · 5.3 and 5.4 · Seventeenth cull retained 1,853 from 13,360 proposals after 2,374,043 font-fit checks. It used 175 finished example bindings. Four masters still need five distinct variants. The newest family and whole-bank native captures are running.
+
+- 2026-12-09 21:46 UTC · 5.4 · The 350 current master renders and refreshed 100-variant sample had zero text fit or sampled picture contrast findings. Fourteen family contacts are ready for the next independent reading. The guide includes a rendered master from each of the 15 families. [Master wall](reviews/bank/master-wall.jpg) · [100 variants](reviews/bank/variants-wall.jpg)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The full bank cull and family visual reviews are in progress. The hosted recovery schedule is active, with no execution history observed at 21:14 UTC. The local checkpoint monitor recorded through 21:16 UTC. There is no verified in-account Canva result.
+- The full bank cull and family visual reviews are in progress. The hosted recovery schedule is active, with no execution history observed at 21:14 UTC. The local checkpoint monitor restarted at 21:40 UTC. In-account Canva verification is outside the run.
 
 ## Left over
 

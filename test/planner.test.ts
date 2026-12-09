@@ -79,6 +79,19 @@ test('a sample cue can choose a kept variant without overriding copy fit', () =>
   checkCopy(fallback, source);
 });
 
+test('an opening cue can place one documentary participant before access', () => {
+  const sample = read<SampleProject>('samples/the-tide-has-a-timetable.json');
+  const source = copyIn(sample.raw).blocks;
+  const plan = planDeck({ ...defaults, deckType: sample.deckType, genre: sample.genre }, source, bank, {
+    recipe: recipe(sample.deckType),
+    opening: ['cover', 'logline', 'creator-note', { beat: 'character', cue: 'OTE' }, 'access'],
+  });
+  assert.deepEqual(plan.pages.slice(0, 5).map(({ beat }) => beat), ['cover', 'logline', 'creator-note', 'character', 'access']);
+  assert.match(plan.pages[3].placements.map(({ text }) => text).join(' '), /carries both bags/);
+  assert.ok(plan.pages.slice(5).some((page) => page.placements.some(({ text }) => text.includes('NEVIN'))));
+  checkCopy(plan, source);
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;

@@ -46,7 +46,11 @@ for family in SOURCES['families']:
         font = TTFont(io.BytesIO(raw), recalcTimestamp=False)
         if 'fvar' in font:
             axes = {axis.axisTag: axis.defaultValue for axis in font['fvar'].axes}
-            font = instantiateVariableFont(font, axes, inplace=True)
+            weight = family.get('weight', 400)
+            weight_changed = 'wght' in axes and axes['wght'] != weight
+            if 'wght' in axes:
+                axes['wght'] = weight
+            font = instantiateVariableFont(font, axes, inplace=True, updateFontNames=weight_changed)
         if name := family.get('rename'):
             table = font['name']
             replaced = {1, 2, 3, 4, 6, 16, 17, 18, 21, 22, 25}

@@ -20,6 +20,8 @@ export interface PlannerAnswers {
   room: 'pitch-meeting' | 'email' | 'festival-portal';
 }
 
+export type OpeningBeat = string | { beat: string; cue: string };
+
 export interface PlannerOptions {
   recipe: DeckRecipe;
   mode?: Mode;
@@ -29,7 +31,7 @@ export interface PlannerOptions {
   fits?: FitCheck;
   preferredMasters?: Readonly<Record<string, string>>;
   preferredVariant?: (beat: string, pieces: readonly TextPiece[]) => string | undefined;
-  opening?: readonly string[];
+  opening?: readonly OpeningBeat[];
 }
 
 export interface PlanBlock extends SampleBlock {
@@ -113,7 +115,7 @@ function goalsFor(
   blocks: readonly PlanBlock[],
   recipe: DeckRecipe,
   genre: GenreProfile,
-  opening?: readonly string[],
+  opening?: readonly OpeningBeat[],
 ): Goal[] {
   if (recipe.id === 'one-sheet') return [{
     ...recipe.pages[0],
@@ -149,12 +151,7 @@ function goalsFor(
   }));
   groups.splice(ask < 0 ? groups.length : ask, 0, ...leftoverPages);
   if (contents.has('other-notes')) groups.push({ beat: 'other-notes', reason: assignmentRules.notes });
-  if (opening?.length) {
-    const ranks = new Map(opening.map((beat, index) => [beat, index]));
-    groups.sort((a, b) => (ranks.get(a.beat) ?? opening.length) - (ranks.get(b.beat) ?? opening.length));
-  }
-
-  return groups.flatMap(page => {
+  const goals = groups.flatMap(page => {
     const pieces = contents.get(page.beat) ?? [];
     if (!individual.has(page.beat) || pieces.length < 2) return [{ ...page, pieces }];
     const related: Goal[] = [];
@@ -167,6 +164,13 @@ function goalsFor(
     }
     return related;
   });
+  if (!opening?.length) return goals;
+  const rank = (goal: Goal) => {
+    const position = opening.findIndex((entry) => typeof entry === 'string' ? goal.beat === entry :
+      goal.beat === entry.beat && goal.pieces.some(({ text }) => text.includes(entry.cue)));
+    return position < 0 ? opening.length : position;
+  };
+  return goals.sort((a, b) => rank(a) - rank(b));
 }
 
 function recommended(ids: readonly string[], available?: readonly string[]): string | undefined {

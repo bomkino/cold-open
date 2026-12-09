@@ -1,0 +1,227 @@
+{
+  "appendix-with-room": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "evidence-title": {
+        "text": "Landing access and consent"
+      },
+      "main-copy": {
+        "block": "access"
+      },
+      "evidence-source": {
+        "text": "The Tide Has a Timetable · Access note"
+      }
+    }
+  },
+  "blank-two-fields": {
+    "sample": "the-pool-at-six",
+    "copy": {}
+  },
+  "contents-by-journey": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "text": "Synopsis\nStory\nCharacters\nSound"
+      }
+    }
+  },
+  "divider-plain": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "main-copy": {
+        "text": "The last crossing"
+      }
+    }
+  },
+  "feature-after-proof": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "text": "First rehearse the twelve-minute pool scene at dawn to see whether the valve turn can be heard across the rooms. If the action stays legible, outline a feature around the people who keep coming back to the pool between shifts. Use the rehearsal to budget the shared location."
+      }
+    }
+  },
+  "notes-for-the-maker": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "raw-opening-note"
+      },
+      "notes-action": {
+        "text": "Choose which lost-property detail stays before export."
+      }
+    }
+  },
+  "press-with-context": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "press-title": {
+        "text": "The Pool at Six · Press example"
+      },
+      "press-source": {
+        "text": "Publication and date pending"
+      },
+      "press-locator": {
+        "text": "Add a public citation"
+      },
+      "main-copy": {
+        "text": "This example reserves a place for coverage of The Pool at Six. Add the actual outlet, date, and public link once the piece is published."
+      }
+    }
+  },
+  "quote-with-attribution": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "raw-story",
+        "text": "I can wait."
+      },
+      "attribution": {
+        "text": "Ludo · The Pool at Six, supplied pool scene"
+      }
+    }
+  },
+  "spare-blank-grid": {
+    "sample": "the-pool-at-six",
+    "copy": {}
+  },
+  "start-here-editing": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "text": "Keep Ludo’s line as written. Compare the open and closed pool-door frames and check that the rail and tiled steps survive each crop. Check that every still and credited line comes from The Pool at Six. Save this page with the editable file so a collaborator can repeat the checks."
+      },
+      "export-check": {
+        "text": "Remove this handoff page before exporting."
+      }
+    }
+  },
+  "wild-a-line-before-we-see": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "opening-cue": {
+        "block": "sound",
+        "text": "low strokes of air"
+      },
+      "main-copy": {
+        "block": "sound"
+      }
+    },
+    "pictures": {
+      "revealing-fragment": "next-pool-last-length-underwater"
+    }
+  },
+  "wild-a-missing-seat": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "main-copy": {
+        "block": "story-waiters",
+        "text": "Dinner starts late because the bride has put one of her banquet waiters on the seating plan. He happens to be invited to the other room too. Ren and Eli send a plate from each menu to the seat while nobody can figure out what time his break is."
+      }
+    },
+    "pictures": {
+      "seat-kept": "next-course-open-seat"
+    }
+  },
+  "wild-eyeline-with-no-match": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": {
+        "text": "Across the lane"
+      },
+      "main-copy": {
+        "text": "The frame stays with Mara at the rail when Ludo calls from the water. Hear him ask her to come in before the camera takes her view across the lane."
+      }
+    },
+    "pictures": {
+      "held-view": "third-pool-listens-across-the-lane"
+    }
+  },
+  "wild-one-object-returns": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "text": "Amber light spills through the pool door before the swim. At dawn the same wire-glass door is shut. The tiled steps and steel rail let us recognize it."
+      }
+    },
+    "pictures": {
+      "object-first-seen": "next-pool-pool-door-before",
+      "object-has-returned": "detail-pool-pool-door-after"
+    }
+  },
+  "wild-sound-crosses-the-cut": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "raw-sound"
+      }
+    },
+    "pictures": {
+      "sound-first-space": "pool-empty",
+      "sound-second-space": "pool-pump-valve"
+    }
+  },
+  "wild-the-cut-in-the-record": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "main-copy": {
+        "text": "The timetable card and punched ticket show the kinds of record the film would seek. These are undated mockups. We would need dated records from the ferry operator on either side of the gap before assigning times to it."
+      }
+    },
+    "pictures": {
+      "record-before": "next-master-archive-pair-provenance-record-a",
+      "record-after": "third-tide-archive-ticket-stock"
+    }
+  },
+  "wild-the-door-stays-closed": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "main-copy": {
+        "block": "story-window",
+        "text": "Keir asks Edda to stay beside the last open window in the booth. Rescue lights move along the bank. Their echoes arrive over the handset in a different order than they can be seen outside. Keir gives up the tape and starts counting aloud."
+      }
+    }
+  },
+  "wild-the-room-in-subtitles": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "text": "In this illustrative rehearsal, Ludo can wait at the starting block. His first line is from the supplied scene. Mara’s imagined reply lets the person with the keys be the one who asks."
+      },
+      "first-line": {
+        "block": "raw-story",
+        "text": "I can wait."
+      },
+      "answer-line": {
+        "text": "Can I come in?"
+      }
+    }
+  },
+  "wild-the-same-second": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "main-copy": {
+        "block": "story-pass",
+        "text": "Nothing is exactly right until Ren slides a dish back three inches, enough space for Eli to put a hand down alongside hers."
+      }
+    },
+    "pictures": {
+      "first-view": "next-course-blocking-position-one",
+      "other-view": "next-course-blocking-position-two"
+    }
+  },
+  "wild-unsent-reply": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "reply-context": {
+        "text": "Cera starts a message to the porch light across the missing ring and leaves it in the station log."
+      },
+      "main-copy": {
+        "text": "Leave the porch light on. I know where to look now."
+      },
+      "quote-credit": {
+        "text": "Illustrative station log · unsent"
+      }
+    }
+  }
+}

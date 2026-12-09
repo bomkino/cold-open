@@ -1,0 +1,117 @@
+{
+  "creator-first-underwater": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "raw-note"
+      }
+    },
+    "pictures": {
+      "camera-point-of-view": "next-pool-last-length-underwater"
+    }
+  },
+  "creator-open-letter": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "main-copy": {
+        "block": "creator-note"
+      }
+    }
+  },
+  "logline-obstacle": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "main-copy": {
+        "block": "raw-logline"
+      }
+    },
+    "pictures": {
+      "obstacle": "next-window-engine"
+    }
+  },
+  "logline-page-turn": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "main-copy": {
+        "block": "raw-logline"
+      }
+    }
+  },
+  "logline-quiet": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "main-copy": {
+        "block": "raw-logline"
+      }
+    }
+  },
+  "opening-attributed-voice": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "voice-and-source": {
+        "block": "raw-story",
+        "text": "LUDO\nI can wait."
+      }
+    }
+  },
+  "opening-directing-one-choice": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "directing-principle": {
+        "block": "raw-directing-principle"
+      },
+      "formal-choice": {
+        "block": "raw-note"
+      }
+    }
+  },
+  "opening-format-up-front": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "format-and-status": {
+        "text": "Format: narrative feature.\nRuntime: 104 minutes.\nGenre: thriller.\nStage: second draft.\nBudget band: independent.\nLocations: a toll booth, the tunnel's operations room, and a river crossing."
+      }
+    }
+  },
+  "opening-maker-observation": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "observed-detail": {
+        "block": "raw-note"
+      }
+    },
+    "pictures": {
+      "maker-detail": "support-toll-03-plant-leaves"
+    }
+  },
+  "opening-premise-on-the-cut": {
+    "sample": "night-shift-at-the-spare-sky",
+    "copy": {
+      "whole-premise": {
+        "block": "raw-logline"
+      }
+    },
+    "pictures": {
+      "opening-frame": "next-night-theme"
+    }
+  },
+  "opening-reading-route": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "resolved-index": {
+        "text": "The last morning at Brookstep\nMara and Ludo\nStart the camera under the water\nRehearsal and pool access"
+      }
+    }
+  },
+  "opening-scene-in-progress": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "scene-excerpt": {
+        "block": "raw-story"
+      }
+    },
+    "pictures": {
+      "next-frame": "next-pool-ludo-person-in-action"
+    }
+  }
+}

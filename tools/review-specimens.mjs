@@ -12,7 +12,7 @@ const pair = library.pairs.find(({ id }) => id === 'instrument-dm');
 const project = library.samples.find(({ id }) => id === 'the-pool-at-six');
 const pictures = await sampleArtSources();
 const scale = library.scales.find(({ id }) => id === 'M');
-const layouts = ['cover-title-on-color', 'logline-page-turn', 'tone-in-close-up']
+const layouts = ['cover-title-on-color', 'logline-page-turn', 'tone-beside-the-still']
   .map((id) => library.layouts.find((layout) => layout.id === id));
 if (layouts.some((layout) => !layout)) throw new Error('The review needs the three sample proof masters.');
 const reports = [];
@@ -50,7 +50,10 @@ function minimumColorDistance(palettes) {
 try {
   const page = await browser.newPage();
   await routeAssets(page);
-  async function capture(slide, id, fit) {
+  const devtools = await page.context().newCDPSession(page);
+  await devtools.send('DOM.enable');
+  await devtools.send('CSS.enable');
+  async function capture(slide, id, fit, typeSample = false) {
     await page.setViewportSize({ width: library.canvas.width, height: library.canvas.height });
     await page.setContent(articleHtml(slide));
     await settled(page);
@@ -59,7 +62,25 @@ try {
     const overset = await page.locator('.co-copy').evaluateAll((boxes) => boxes.flatMap((box) =>
       box.firstElementChild.getBoundingClientRect().height > box.clientHeight + 1 ||
       box.firstElementChild.scrollWidth > box.clientWidth + 1 ? [box.getAttribute('data-layer')] : []));
-    reports.push({ id, overset, measured: fit.filter((item) => !item.fits).map(({ id, slack }) => ({ slot: id, slack })) });
+    let type;
+    if (typeSample) {
+      const { root: { nodeId } } = await devtools.send('DOM.getDocument');
+      type = await Promise.all(['title', 'body'].map(async (slot) => {
+        const selector = `.co-copy[data-layer="${slot}"]`;
+        const child = await devtools.send('DOM.querySelector', { nodeId, selector });
+        const { fonts } = await devtools.send('CSS.getPlatformFontsForNode', child);
+        const { fontFamily, fontWeight } = await page.locator(selector).evaluate((element) => {
+          const style = getComputedStyle(element);
+          return { fontFamily: style.fontFamily, fontWeight: Number(style.fontWeight) };
+        });
+        const expected = slide.boxes.find((box) => box.type === 'text' && box.id === slot);
+        if (fontWeight !== expected.fontWeight || !fonts.length || fonts.some(({ isCustomFont }) => !isCustomFont)) {
+          throw new Error(`${id}/${slot} uses an unexpected font or weight.`);
+        }
+        return { slot, fontFamily, fontWeight, fonts };
+      }));
+    }
+    reports.push({ id, overset, type, measured: fit.filter((item) => !item.fits).map(({ id, slack }) => ({ slot: id, slack })) });
     return { id, file };
   }
 
@@ -71,8 +92,12 @@ try {
     for (const current of orderForPalette(library.palettes)) {
       for (const layout of layouts) {
         const artProject = project;
+        const copy = sampleCopy(layout, artProject);
+        const tone = layout.beat === 'tone';
+        if (tone) copy['main-copy'] = artProject.rawExpected.find(({ beat }) => beat === 'tone').text;
+        const example = tone ? { pictures: { 'tone-still': 'detail-pool-sock-and-block' } } : undefined;
         const { slide, fit } = fitSlide(makeSlide(library, { layout, palette: current, pair, scale, mode,
-          copy: sampleCopy(layout, artProject), pictures: selectArt(layout, artProject, pictures, []) }), metrics);
+          copy, pictures: selectArt(layout, artProject, pictures, [], layout, example) }), metrics);
         tiles.push(await capture(slide, `${current.id}-${layout.beat}-${mode}`, fit));
       }
     }
@@ -86,17 +111,16 @@ try {
   const typeLayout = {
     id: 'type-specimen', name: 'Title and body specimen', background: 'paper', modes: ['day','night'],
     layers: [
-      { type: 'text', id: 'title', beat: 'title', role: 'display', color: 'ink', box: { x: 8, y: 16, w: 176, h: 37 }, align: 'left', anchor: 'top' },
-      { type: 'shape', id: 'rule', color: 'rule', shape: 'rect', box: { x: 8, y: 57, w: 176, h: 1 } },
-      { type: 'text', id: 'body', beat: 'logline', role: 'body', color: 'ink', box: { x: 8, y: 67, w: 152, h: 32 }, align: 'left', anchor: 'top' },
+      { type: 'text', id: 'title', beat: 'title', role: 'display', color: 'ink', box: { x: 8, y: 10, w: 176, h: 38 }, align: 'left', anchor: 'bottom' },
+      { type: 'text', id: 'body', beat: 'logline', role: 'body', color: 'ink', box: { x: 8, y: 54, w: 126, h: 45 }, align: 'left', anchor: 'top' },
     ].map((layer) => layer.type === 'text' ? { ...layer, teaching: { placeholder: '', example: '', caveat: '', minWords: 0, maxWords: 50 } } : layer),
   };
   for (const [index, current] of library.pairs.entries()) {
     const example = library.samples.find((sample) => current.genres.includes(sample.genre)) ?? library.samples[index % library.samples.length];
-    const body = example.blocks.find(({ beat }) => beat === 'logline').text;
+    const body = example.blocks.find(({ beat }) => beat === 'logline').text.replace(/(\p{L})'(?=\p{L})/gu, '$1’');
     const { slide, fit } = fitSlide(makeSlide(library, { layout: typeLayout, palette, scale, mode: index % 2 ? 'night' : 'day',
       pair: current, copy: { title: example.title, body } }), metrics);
-    typeTiles.push(await capture(slide, current.id, fit));
+    typeTiles.push(await capture(slide, current.id, fit, true));
   }
   for (let i = 0; i < typeTiles.length; i += 12) {
     await contactSheet(page, typeTiles.slice(i,i+12), `${destination}/type-${String(i/12+1).padStart(2,'0')}.jpg`);

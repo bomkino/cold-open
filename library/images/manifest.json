@@ -3504,6 +3504,22 @@
     "kind": "generated, fictional"
   },
   {
+    "id": "commission-course-eli-at-last-plate",
+    "film": "the-second-first-course",
+    "beat": "character",
+    "alt": "Eli, turned toward the pass, slides a plate of two pieces of pear toast past the sink and hanging round strainer.",
+    "prompt": "One new original native 3:4 portrait photographic film still from the fictional hotel romance The Second First Course, upright 1200 by 1600 pixels or larger if possible, genuine edge-to-edge rectangle. A second shot of the same fictional house cook Eli in an actual later service moment. Camera slightly closer at the cook's usual working chest height, looking past his LEFT shoulder toward screen-right along the same cramped staff-service stainless sink and ledge. He stands at left-center, his shoulders naturally square to the counter on the right, his head turned toward the plate in mostly visible left profile, face and hair clearly enough to recognize. His head is angular and long with tawny olive skin, nearly clean-shaven with only the faintest shadow, a dark brown narrow expression, two thick dark slightly curved brows, deep-set brown eyes with slightly tired lower lids, one noticeably high long nose bridge that is very slightly convex, thin but natural lips, long angular jaw and round small chin. Dense short dark-brown tousled curls drawn closely to his head, short practical sideburns with no facial hair beyond that, hairline a little raised at temples. He has the physically adult late-30s height and wiry shoulders of an unposed ordinary working cook. The EXACT unchanged work clothes are a pale desaturated blue modest cotton button shirt with sleeves loosely turned up once to his elbows, overlaid by a plain off-white bistro apron with a narrow off-white strap high across one shoulder and two visible ties gathered just at his natural waist. No other cook, no smile, his left-side face in clean cold work light while he looks down at his work. Continuity anchors: same compact neutral cool metal sink, big curved silver gooseneck faucet at the far right middle depth, one clearly visible LARGE ROUND wire mesh colander on a hook under the stainless overhead shelf to screen right, a smaller circular mesh skimmer hangs just to its left and a tiny plain ladle on its right, dull steel bowl nested on the overhead shelf. Narrow aperture open through kitchen left in soft distance, one long cool-white fluorescent strip above shines genuinely white. At the lower right ahead of his torso, he is sliding one plain shallow cream dish with precisely two small pieces of toasted bread each topped with two thin pickled pear slices, from the sink's dry adjacent steel ledge toward the pass. The plate rests horizontally on the solid counter, fingertips of a single anatomical right hand naturally curved closed on its nearest edge, realistic thumb and partly concealed fingers. Other hand well outside scene. No plums, crate, metal labels, extra people, print, readable text, name patch, logos, brand, recognizable face from the real world. The restrained color of golden toast and diluted olive pear belongs to actual food only; all whites are neutral, no yellow wash in steel or skin, no orange-blue grade, no vignette or graphic. Candid held work action, not a headshot.",
+    "file": "library/images/the-second-first-course/commission-course-eli-at-last-plate.jpg",
+    "width": 1200,
+    "height": 1600,
+    "license": "CC0-1.0",
+    "tool": "OpenAI ImageGen",
+    "sha256": "0375ba83aae32ac5d5b1b79fd9d0a039f9188bead6a758de5b9a508850043056",
+    "source": "https://raw.githubusercontent.com/bomkino/cold-open/refs/heads/codex/overnight-1/library/images/the-second-first-course/commission-course-eli-at-last-plate.jpg",
+    "date": "2026-12-09",
+    "kind": "generated, fictional"
+  },
+  {
     "film": "the-second-first-course",
     "id": "course-pear-toast",
     "beat": "cover",

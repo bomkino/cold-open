@@ -6935,6 +6935,42 @@
       "file": "library/images/carbon-season/commission-carbon-hand-drawn-route.jpg",
       "prompt": "Create one original photographic film still of a handmade story prop for the fictional 1977 township drama Carbon Season, in fictional Larkreach. Native 2.70:1 ultra-wide landscape raster, exactly 2160 pixels across by 800 pixels high if possible, full bleed and no black bands or borders. Observe the clerk's real work surface almost vertically from above with a 50 mm lens, one fairly flat single sheet of folded and reopened off-white unbleached survey paper filling most of the wide rectangle, photographed as an existing object in the space. Its four actual paper edges stay inside the frame with a very narrow dark neutral worn-gray counter edge around all sides. One visible soft vertical fold ridge catches cool gray side-window cloudlight naturally. DRAWN PHYSICALLY ON THE PAPER, one conspicuous thick hand-drawn blue-black graphite and navy carbon-pencil street route, wide and instantly legible at across-the-room size. It starts at a small dense dark hand-marked dot on the left, runs horizontally across the middle of the paper, then turns a clear RIGHT ANGLE near two-thirds across and runs vertically down to its other dark hand-marked end dot. These are the only two end marks and never numerals, characters, arrows or printed symbols. Along the vertical stretch, a thinner double-line driveway branches sharply to the right into a visibly empty unmarked cream lot. The driveway ends in blank paper, no household or home icon. Give the street line strong continuous pressure, sightly uneven freehand drag, bits of fuller navy deposit and a little sharper angle where the pencil turned and accumulated at the fold. The visible pencil marks must dominate the large white page, and the open right-hand branch and both end marks have to be seen. All marks exist inside the photographed prop sheet itself, never projected, digitally overlaid, charted, modeled or floating. No additional roads, labels, letters, readable writing, text, chart legend, printed numbers, signature, map-neat computer lines, icons, brands, identifiable landmark or real person. Period honesty from unglamorous folded paper fibers and a dull scuffed counter, warm paper color localized just to physical unbleached stock, decidedly neutral low gray daylight without yellow filter, no competing props.",
       "notes": "Existing original matches the requested 2.70:1 aperture within rounding to native sensor pixels. The four edges and both hand-drawn endpoints remain visible."
+    },
+    {
+      "id": "commission-course-eli-at-last-plate",
+      "film": "the-second-first-course",
+      "beat": "story",
+      "ratio": 0.75,
+      "layout": "story-return-to-a-place",
+      "slot": "later-view",
+      "use": "existing",
+      "file": "library/images/the-second-first-course/commission-course-eli-at-last-plate.jpg",
+      "prompt": "One new original native 3:4 portrait photographic film still from the fictional hotel romance The Second First Course, upright 1200 by 1600 pixels or larger if possible, genuine edge-to-edge rectangle. A second shot of the same fictional house cook Eli in an actual later service moment. Camera slightly closer at the cook's usual working chest height, looking past his LEFT shoulder toward screen-right along the same cramped staff-service stainless sink and ledge. He stands at left-center, his shoulders naturally square to the counter on the right, his head turned toward the plate in mostly visible left profile, face and hair clearly enough to recognize. His head is angular and long with tawny olive skin, nearly clean-shaven with only the faintest shadow, a dark brown narrow expression, two thick dark slightly curved brows, deep-set brown eyes with slightly tired lower lids, one noticeably high long nose bridge that is very slightly convex, thin but natural lips, long angular jaw and round small chin. Dense short dark-brown tousled curls drawn closely to his head, short practical sideburns with no facial hair beyond that, hairline a little raised at temples. He has the physically adult late-30s height and wiry shoulders of an unposed ordinary working cook. The EXACT unchanged work clothes are a pale desaturated blue modest cotton button shirt with sleeves loosely turned up once to his elbows, overlaid by a plain off-white bistro apron with a narrow off-white strap high across one shoulder and two visible ties gathered just at his natural waist. No other cook, no smile, his left-side face in clean cold work light while he looks down at his work. Continuity anchors: same compact neutral cool metal sink, big curved silver gooseneck faucet at the far right middle depth, one clearly visible LARGE ROUND wire mesh colander on a hook under the stainless overhead shelf to screen right, a smaller circular mesh skimmer hangs just to its left and a tiny plain ladle on its right, dull steel bowl nested on the overhead shelf. Narrow aperture open through kitchen left in soft distance, one long cool-white fluorescent strip above shines genuinely white. At the lower right ahead of his torso, he is sliding one plain shallow cream dish with precisely two small pieces of toasted bread each topped with two thin pickled pear slices, from the sink's dry adjacent steel ledge toward the pass. The plate rests horizontally on the solid counter, fingertips of a single anatomical right hand naturally curved closed on its nearest edge, realistic thumb and partly concealed fingers. Other hand well outside scene. No plums, crate, metal labels, extra people, print, readable text, name patch, logos, brand, recognizable face from the real world. The restrained color of golden toast and diluted olive pear belongs to actual food only; all whites are neutral, no yellow wash in steel or skin, no orange-blue grade, no vignette or graphic. Candid held work action, not a headshot.",
+      "notes": "Existing native 3:4 continuation references the approved earlier sink still. The hanging strainer, blue cuff and apron carry the physical continuity."
+    },
+    {
+      "id": "sample-night-cover-before-and-after-place-before",
+      "film": "night-shift-at-the-spare-sky",
+      "beat": "cover",
+      "layout": "cover-before-and-after",
+      "use": "sample",
+      "slot": "place-before",
+      "ratio": 0.6724137931034483,
+      "fallbackAsset": "next-night-window-routine-two",
+      "prompt": "Original photoreal fictional night-shift still. Native upright 0.67:1 at least 1600 px high. Straight on at console height across one reinforced window in the station wall. Keep its real steel sill and cool arc of earthlight in the lower half, with the white work strip glancing off the upper corner. The cabin beyond is dark. No face, plant, domestic room, print, mark or logo. Slate gray steel stays neutral and unwaxed, cold cobalt only from the light outside. Quiet walkaround exposure before the night technician installs the alternate projection.",
+      "notes": "Pair with the later aperture. Keep the shared visual clue of blue light along the window, and preserve the sill in view. The fallback is a separate original with fitted center framing."
+    },
+    {
+      "id": "sample-night-cover-before-and-after-place-after",
+      "film": "night-shift-at-the-spare-sky",
+      "beat": "cover",
+      "layout": "cover-before-and-after",
+      "use": "sample",
+      "slot": "place-after",
+      "ratio": 2.293103448275862,
+      "fallbackAsset": "night-reflected-kitchen",
+      "prompt": "Original photoreal fictional night-shift still. Native 2.29:1 landscape at least 1600 px long. From the same station side of the work window after the spare projection goes live, hold the ordinary steel return on the near left and the same cobalt orbital edge along the bottom. Only on the right, a reflected kitchenette with a shallow old sink, one dark towel and a single milk-warm bulb begins to appear inside the glass. Maintain cold steel and true navy in the outer field. Localize warmth to the bulb and the physical sink and shelves it reaches. One credible reflection, no face, recognizable place, border, graphic or readable mark.",
+      "notes": "The ordinary window and domestic detail must fit together natively. Existing wider composition of the same event may be used as a fitted stand-in."
     }
   ]
 }

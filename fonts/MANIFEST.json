@@ -182,13 +182,13 @@
   {
     "file": "fonts/league-spartan/regular.woff2",
     "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/leaguespartan/LeagueSpartan%5Bwght%5D.ttf",
-    "sha256": "b0bd398b06668d34a849557ccf6fdfa11a115c3ba6bd10b45d18bb0de716173b",
+    "sha256": "12862c4a338d539c5f9f361695c08781a77bd5217178381a1d520b27b37ff1d7",
     "license": "OFL-1.1"
   },
   {
     "file": "fonts/league-spartan/regular.ttf",
     "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/leaguespartan/LeagueSpartan%5Bwght%5D.ttf",
-    "sha256": "a1b5cc8ab0bae635f6dd1a4781459a930a8f9964dd91b443fdcedbe818ada5d3",
+    "sha256": "08355ddb6e6aca5b9a028190356d7a80339168ef03fc643afb4f74c165693d05",
     "license": "OFL-1.1"
   },
   {
@@ -272,13 +272,13 @@
   {
     "file": "fonts/public-sans/regular.woff2",
     "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/publicsans/PublicSans%5Bwght%5D.ttf",
-    "sha256": "b3f032fba62600585052b6e88027dcafeb7e69262eeef18c439a1c96090e778e",
+    "sha256": "1ca3b0ebda4d65e03a43d89f8ef8d2f0d2177b396f30a74e0cfa8bee312051f8",
     "license": "OFL-1.1"
   },
   {
     "file": "fonts/public-sans/regular.ttf",
     "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/publicsans/PublicSans%5Bwght%5D.ttf",
-    "sha256": "190878310ef14952fb205494349edb2f680d101b5c4bb831e26195a6c0e48183",
+    "sha256": "4a693314573a8c63d75bf96961a846d0c8fe4968b4f3be00281eb94b519813d5",
     "license": "OFL-1.1"
   },
   {
@@ -308,13 +308,13 @@
   {
     "file": "fonts/space-grotesk/regular.woff2",
     "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf",
-    "sha256": "02b1513b9fabbec3d6610f3e41cbac60496d452fc09c21e3080021af3916ca12",
+    "sha256": "b740a4a3388342c69d00fc796f37907fbf0fb2e05866ceb42f0ac202422d46aa",
     "license": "OFL-1.1"
   },
   {
     "file": "fonts/space-grotesk/regular.ttf",
     "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf",
-    "sha256": "8fba74c8aff612fd591b060ce513f6f1c029a0d75e4d01da3c1755350b7f9dcd",
+    "sha256": "3da1d59fcfe5b66b0c6b41c437c564b6cdd110abdff5471e85e487aee336975a",
     "license": "OFL-1.1"
   },
   {

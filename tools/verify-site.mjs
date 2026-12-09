@@ -141,12 +141,34 @@ try {
   assert.equal(new Set(pictures).size,pictures.length,'Avoid repeating featured stills in the opening.');
   await sample.locator('#pages .co-slide').nth(3).screenshot({path:`${artifact}/sample-synopsis.jpg`,type:'jpeg',quality:88,animations:'disabled'});
   observations.push({journey:'Featured sample opens with the five composed pages',opening});
+  if (process.argv.includes('--pdf')) {
+    const printSlides = sample.locator('#print-deck .co-slide');
+    const slides = await printSlides.count();
+    assert.equal(slides,await sample.locator('#pages .co-slide').count());
+    await sample.emulateMedia({media:'print'});
+    await sample.evaluate(async () => {
+      await document.fonts.ready;
+      await Promise.all([...document.querySelectorAll('#print-deck img')].map((image) => image.decode()));
+    });
+    const path = `${artifact}/the-pool-print.pdf`;
+    const bytes = await sample.pdf({path,preferCSSPageSize:true,printBackground:true});
+    const {stdout:info} = await exec('pdfinfo',[path]);
+    const {stdout:words} = await exec('pdftotext',[path,'-']);
+    assert.equal(Number(info.match(/^Pages:\s+(\d+)/m)?.[1]),slides,'The printed deck needs one PDF page per slide.');
+    assert.match(info,/^Page size:\s+1440 x 810 pts/m);
+    assert.match(words,/Then Mara cuts the pool[’']s pump\./);
+    observations.push({journey:'Every featured slide prints as native-size PDF with selectable text',slides,bytes:bytes.length});
+  }
+  await sample.close();
   const inspectedSamples = [];
   for (const [id, design] of Object.entries(designs)) {
     const display = await newProof(sampleContext,id);
     try {
       await display.goto(`${origin}/build/?sample=${id}&view=deck`,{waitUntil:'networkidle'});
       await display.locator('#preview').waitFor({state:'visible'});
+      assert.equal(await display.locator('#pages .co-image-missing').count(),0,`${id} must fill every picture frame.`);
+      const picturesInDeck = await display.locator('#pages .co-image img').count();
+      const abstractInDeck = await display.locator('#pages .co-image img[src^="/assets/plates/"]').count();
       const cover = display.locator('#pages .co-slide').first();
       assert.ok((await cover.getAttribute('data-layout'))?.split('.')[0] === design.pages.cover.layout,`${id} should open with its designed cover.`);
       const pictured = await cover.locator('img').evaluateAll((images) => images.map(({ src }) => new URL(src).pathname.split('/').at(-1)));
@@ -167,30 +189,39 @@ try {
           .map((slot) => ({ page:index+1, layout:slide.getAttribute('data-layout'), slot:slot.dataset.layer, text:slot.textContent }))));
       if (unfilled.length) failures.push(`${id} has unfilled opening copy: ${JSON.stringify(unfilled)}`);
       await display.setViewportSize({ width:1920, height:1080 });
-      await display.locator('#pages .slide-frame').evaluateAll(async (elements, length) => {
+      const native = await display.locator('#pages .slide-frame').evaluateAll((elements, length) => {
         const frames = elements.slice(0, length);
-        const fonts = document.getElementById('deck-fonts');
         for (const frame of frames) frame.style.inlineSize = '1920px';
-        document.body.replaceChildren(...frames, ...(fonts ? [fonts] : []));
-        await document.fonts.ready;
-        await Promise.all([...document.images].map((image) => {
-          image.loading = 'eager';
-          image.decoding = 'sync';
-          return image.decode();
-        }));
-        await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+        return { frames:frames.map((frame) => frame.outerHTML), fonts:document.getElementById('deck-fonts')?.outerHTML ?? '' };
       }, sequenceLength);
-      const frames = display.locator('body > .slide-frame');
-      for (let index = 0; index < await frames.count(); index++) {
+      await display.addStyleTag({content:'body{margin:0;padding:0;overflow:hidden}.slide-frame{margin:0;max-inline-size:none}'});
+      const captures = [];
+      for (const [index, frame] of native.frames.entries()) {
+        await display.evaluate(async (html) => {
+          const template = document.createElement('template');
+          template.innerHTML = html;
+          document.body.replaceChildren(template.content);
+          window.scrollTo(0,0);
+          await document.fonts.ready;
+          await Promise.all([...document.images].map((image) => {
+            image.loading = 'eager';
+            image.decoding = 'sync';
+            return image.decode();
+          }));
+          await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+        }, frame + native.fonts);
+        assert.deepEqual(await display.locator('body > .slide-frame').boundingBox(), {x:0,y:0,width:1920,height:1080});
         const name = index === 0 ? `sample-cover-${id}` : `sample-opening-${id}-${index + 1}`;
-        await frames.nth(index).screenshot({path:`${artifact}/${name}.jpg`,type:'jpeg',quality:85,animations:'disabled'});
+        captures.push(await display.screenshot({path:`${artifact}/${name}.jpg`,type:'jpeg',quality:85,animations:'disabled'}));
       }
       if (sequenceLength > 1) {
-        await display.setViewportSize({width:1496,height:580});
-        await display.addStyleTag({content:'body{display:grid;grid-template-columns:repeat(3,480px);gap:12px;padding:16px;background:#e9e4d7}.slide-frame{inline-size:480px!important}'});
+        await display.setViewportSize({width:1496,height:584});
+        const tiles = captures.map((bytes) => `<img width="480" height="270" src="data:image/jpeg;base64,${bytes.toString('base64')}">`);
+        await display.setContent(`<style>body{margin:0;display:grid;grid-template-columns:repeat(3,480px);gap:12px;padding:16px;background:#e9e4d7}</style>${tiles.join('')}`);
+        await display.evaluate(() => Promise.all([...document.images].map((image) => image.decode())));
         await display.screenshot({path:`${artifact}/sample-sequence-${id}.jpg`,type:'jpeg',quality:85,animations:'disabled',fullPage:true});
       }
-      inspectedSamples.push({id,pages:pages.map(({layout,pictures})=>({layout,pictures}))});
+      inspectedSamples.push({id,picturesInDeck,abstractInDeck,pages:pages.map(({layout,pictures})=>({layout,pictures}))});
     } finally {
       await display.close();
     }

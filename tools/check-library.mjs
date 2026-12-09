@@ -3,7 +3,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { deriveGrid, inside, inPixels } from '../src/engine/grid.ts';
 import { contrast, toHex } from '../src/color/index.ts';
 import { readJson } from './schema.mjs';
-import { loadLibrary } from './library.mjs';
+import { loadFaces, loadLibrary } from './library.mjs';
 import { imageSize } from './image-size.mjs';
 import { compileLayoutExamples } from './layout-examples.mjs';
 
@@ -110,6 +110,31 @@ export function auditTypeScales(scales, typeRoles) {
   return issues;
 }
 
+async function auditPicturePrompts(layouts) {
+  const [{ prompts }, designs] = await Promise.all([
+    readJson('library/images/prompts.json'), readJson('library/images/deck-art.json'),
+  ]);
+  const issues = [];
+  const masters = new Map(prompts.filter(({ use }) => use === 'master').map((row) => [`${row.layout}/${row.slot}`, row]));
+  const samples = new Set(prompts.filter(({ use, prompt }) => use === 'sample' && prompt?.trim()).map((row) => `${row.film}/${row.layout}/${row.slot}`));
+  for (const layout of layouts) for (const layer of layout.layers) {
+    if (layer.type !== 'image') continue;
+    const key = `${layout.id}/${layer.id}`;
+    const prompt = masters.get(key);
+    if (!prompt?.prompt?.trim() || !Number.isFinite(prompt.ratio) || Math.abs(prompt.ratio - layer.aspect) > 0.005) {
+      issues.push(`${key} needs a master picture brief at its intended ratio.`);
+    }
+  }
+  for (const [sample, design] of Object.entries(designs)) for (const page of Object.values(design.pages)) {
+    const slots = new Set([page.pictures ?? {}, ...(page.cues ?? []).map(({ pictures }) => pictures)].flatMap((pictures) => Object.keys(pictures)));
+    for (const slot of slots) {
+      const key = `${sample}/${page.layout}/${slot}`;
+      if (!samples.has(key)) issues.push(`${key} needs a sample picture brief.`);
+    }
+  }
+  return issues;
+}
+
 export async function checkLibrary() {
   const library = await loadLibrary();
   deriveGrid(library.canvas, library.grid);
@@ -123,8 +148,20 @@ export async function checkLibrary() {
     issues.push(...auditLayout(layout, library.canvas, library.grid).map((issue) => `${layout.id}: ${issue}`));
   }
   issues.push(...auditTypeScales(library.scales, library.typeRoles));
+  issues.push(...await auditPicturePrompts(library.layouts));
+  const metrics = await loadFaces(library.pairs);
+  const faces = new Map(library.pairs.flatMap((pair) => Object.values(pair.faces).map((face) => [`${face.preview}/${face.weight}`, face])));
+  for (const face of faces.values()) {
+    const weight = metrics.get(face.preview)?.weightClass;
+    if (weight !== face.weight) issues.push(`${face.preview} declares weight ${face.weight} but the font uses ${weight ?? 'an unknown weight'}.`);
+  }
   try {
-    await compileLayoutExamples(library.layouts, library.samples, await readJson('library/images/manifest.json'));
+    const examples = await compileLayoutExamples(library.layouts, library.samples, await readJson('library/images/manifest.json'));
+    for (const layout of library.layouts) for (const layer of layout.layers) {
+      if (layer.type === 'image' && !examples[layout.id]?.pictures[layer.id]) {
+        issues.push(`${layout.id}/${layer.id} needs a default image from its sample film.`);
+      }
+    }
   } catch (error) {
     issues.push(error.message);
   }

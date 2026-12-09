@@ -13,4 +13,8 @@ The browser captured five consecutive pages for each fictional project at 1920 Ã
 | The Tide Has a Timetable | Revise | Revise | The filmmaker watches the ferry from shore. The access page now asks where a regular can wait in the rain and shows a proposed stop beside the question. |
 | The Window for Exceptions | Revise | Pass | The director's own sentence leads. A single column holds the recurring case rule beside two concrete results. |
 
-All eight covers have been judged at full size in Chromium. The first panel for Night Shift did not pass as a poster in the second review. Its revised pair of windows needs a fresh reading. The reviews assess composition and typography from the browser renders. Physical print proofs remain open.
+## Final visual reading
+
+All eight openings passed the independent executive test over the review rounds. The Night Shift cover passed after a cold reference window faced the reflected kitchen and a girl's red shoe carried into the lift sequence. Tide passed after the first regular's shopping trip stood on its own page before the access terms. Course passed after its native proof was recaptured and its two kitchen images kept the same person and setting. The compositor now renders each native slide separately and assembles contacts from those captures.
+
+All eight covers passed as full-size digital print compositions. Physical prints remain unverified.

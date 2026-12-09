@@ -1,5 +1,6 @@
 export interface FontMetrics {
   readonly unitsPerEm: number;
+  readonly weightClass?: number;
   readonly ascender: number;
   readonly descender: number;
   readonly lineGap: number;
@@ -404,6 +405,7 @@ export function readFontMetrics(bytes: Uint8Array): FontMetrics {
   const legacy = !pairs.length && kern ? legacyKerning(kern) : undefined;
   return {
     unitsPerEm,
+    weightClass: tables.get('OS/2')?.u16(4),
     ascender: hhea.i16(4),
     descender: hhea.i16(6),
     lineGap: hhea.i16(8),

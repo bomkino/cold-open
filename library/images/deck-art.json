@@ -224,7 +224,7 @@
         }
       },
       "logline": {
-        "layout": "logline-quiet",
+        "layout": "logline-page-turn",
         "pictures": {}
       },
       "creator-note": {
@@ -238,7 +238,7 @@
         "variant": "story-return-to-a-place.d2o-return-in-two-details",
         "pictures": {
           "earlier-view": "next-course-eli",
-          "later-view": "third-course-eli-person-in-action"
+          "later-view": "commission-course-eli-at-last-plate"
         }
       }
     }
@@ -278,6 +278,35 @@
         "pictures": {
           "route-view": "next-tide-mood-pole-b-place"
         }
+      },
+      "character": {
+        "layout": "person-in-action",
+        "cues": [
+          {
+            "text": "OTE",
+            "pictures": {
+              "working-frame": "detail-tide-ote"
+            }
+          },
+          {
+            "text": "VELA (40s)",
+            "pictures": {
+              "working-frame": "detail-tide-vela"
+            }
+          },
+          {
+            "text": "ARI (20s)",
+            "pictures": {
+              "working-frame": "next-tide-ari-person-in-action"
+            }
+          },
+          {
+            "text": "NEVIN (50s)",
+            "pictures": {
+              "working-frame": "next-tide-nevin-person-in-action"
+            }
+          }
+        ]
       }
     },
     "style": {
@@ -290,8 +319,11 @@
       "cover",
       "logline",
       "creator-note",
-      "access",
-      "ethics"
+      {
+        "beat": "character",
+        "cue": "OTE"
+      },
+      "access"
     ]
   },
   "the-window-for-exceptions": {

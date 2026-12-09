@@ -71,11 +71,7 @@ function goalsFor(answers, blocks, recipe, genre, opening) {
     groups.splice(ask < 0 ? groups.length : ask, 0, ...leftoverPages);
     if (contents.has('other-notes'))
         groups.push({ beat: 'other-notes', reason: assignmentRules.notes });
-    if (opening?.length) {
-        const ranks = new Map(opening.map((beat, index) => [beat, index]));
-        groups.sort((a, b) => (ranks.get(a.beat) ?? opening.length) - (ranks.get(b.beat) ?? opening.length));
-    }
-    return groups.flatMap(page => {
+    const goals = groups.flatMap(page => {
         const pieces = contents.get(page.beat) ?? [];
         if (!individual.has(page.beat) || pieces.length < 2)
             return [{ ...page, pieces }];
@@ -90,6 +86,14 @@ function goalsFor(answers, blocks, recipe, genre, opening) {
         }
         return related;
     });
+    if (!opening?.length)
+        return goals;
+    const rank = (goal) => {
+        const position = opening.findIndex((entry) => typeof entry === 'string' ? goal.beat === entry :
+            goal.beat === entry.beat && goal.pieces.some(({ text }) => text.includes(entry.cue)));
+        return position < 0 ? opening.length : position;
+    };
+    return goals.sort((a, b) => rank(a) - rank(b));
 }
 function recommended(ids, available) {
     return available ? ids.find(id => available.includes(id)) ?? available[0] : ids[0];

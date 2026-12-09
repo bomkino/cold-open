@@ -3,11 +3,13 @@ import { chromium } from 'playwright';
 import { fitPositionedText, isLoneShortWord } from '../src/engine/text-fit.ts';
 import { fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
 import { applyVariant } from '../src/variants/index.ts';
-import { copyCandidates, loadFaces, loadLibrary, makeSlide } from './library.mjs';
+import { copyCandidates, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
+import { compileLayoutExamples } from './layout-examples.mjs';
 import { routeAssets, settled } from './contact-sheet.mjs';
 import { readJson } from './schema.mjs';
 
 const library = await loadLibrary();
+const examples = await compileLayoutExamples(library.layouts, library.samples, await readJson('library/images/manifest.json'));
 const includeVariants = process.argv.includes('--with-variants');
 const wantedFamily = process.argv.find((value, index) => index > 1 && !value.startsWith('--'));
 const layouts = library.layouts.filter((layout) => !wantedFamily || layout.family === wantedFamily || layout.id === wantedFamily);
@@ -90,20 +92,24 @@ try {
       const projects = library.samples.filter((sample) => layout.deckTypes.includes(sample.deckType));
       if (!projects.length) projects.push(library.samples[0]);
       for (const project of projects) {
-        const copy = copies(layout, project);
-        for (const scale of library.scales) {
-          for (const [index, pair] of library.pairs.entries()) {
-            const mode = index % 2 ? 'night' : 'day';
-            const slide = makeSlide(library, { layout, pair, scale, mode, palette: firstPalette, copy });
-            const label = `${layout.id}/${project.id}/${pair.id}/${scale.id}`;
-            const fits = new Map();
-            for (const box of slide.boxes.filter(({type})=>type==='text')) {
-              const measured = ownFit(box);
-              reportScope(label,box,measured);
-              fits.set(box.id, measured.lines.length);
+        const input = [{ copy: copies(layout, project), suffix: '' }];
+        const example = examples[master.id];
+        if (example?.sample === project.id) input.push({ copy: sampleCopy(layout, project, example), suffix: '/example' });
+        for (const { copy, suffix } of input) {
+          for (const scale of library.scales) {
+            for (const [index, pair] of library.pairs.entries()) {
+              const mode = index % 2 ? 'night' : 'day';
+              const slide = makeSlide(library, { layout, pair, scale, mode, palette: firstPalette, copy });
+              const label = `${layout.id}/${project.id}/${pair.id}/${scale.id}${suffix}`;
+              const fits = new Map();
+              for (const box of slide.boxes.filter(({type})=>type==='text')) {
+                const measured = ownFit(box);
+                reportScope(label,box,measured);
+                fits.set(box.id, measured.lines.length);
+              }
+              if (styles.some((style) => style.id === pair.id)) batch.push({ slide, label, fits });
+              if (batch.length >= 28) await measure(page, batch.splice(0));
             }
-            if (styles.some((style) => style.id === pair.id)) batch.push({ slide, label, fits });
-            if (batch.length >= 28) await measure(page, batch.splice(0));
           }
         }
       }

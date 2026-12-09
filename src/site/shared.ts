@@ -3,6 +3,7 @@ import { assignSampleArt } from '../engine/sample-art.ts';
 import type { SamplePageArt, SamplePicture } from '../engine/sample-art.ts';
 import { layoutExampleCopy } from '../engine/layout-example.ts';
 import type { LayoutExample } from '../engine/layout-example.ts';
+import type { OpeningBeat } from '../planner/index.ts';
 import type {
   CanvasTokens, DeckRecipe, FontPair, GridTokens, Layout, Mode, Palette, RoleTokens,
   SampleProject, Scale, Slide, TypeRole,
@@ -13,7 +14,7 @@ export interface Option { id: string; name: string }
 export type SitePicture = SamplePicture;
 
 export interface SampleDesign {
-  opening?: string[];
+  opening?: OpeningBeat[];
   style?: { palette: string; pair: string; size: Scale['id']; mode: Mode };
   pages: Record<string, SamplePageArt>;
 }
