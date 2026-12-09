@@ -6,7 +6,7 @@
   "purpose": "The central sentence takes display scale over a short, settled width.",
   "rationale": {
     "beat": "Use when the premise has a clear action and reads aloud as a complete thought.",
-    "why_this_composition": "A larger reading role uses a deliberate measure so the premise can occupy three or four readable lines. A small rule fixes the opening without taking attention from the sentence.",
+    "why_this_composition": "The sentence starts at the cover’s reading edge and takes five lines at most. A wide break gives the reader time to hear an ordinary sentence as the film’s premise.",
     "use_when": "Use when the premise has a clear action and reads aloud as a complete thought.",
     "avoid_when": "Avoid a long logline with three secondary conflicts. Use the wider reading master or split supplied story into another page.",
     "pairs_with": [
@@ -41,34 +41,22 @@
   "background": "paper",
   "layers": [
     {
-      "type": "shape",
-      "id": "small-rule",
-      "box": {
-        "x": 10,
-        "y": 19,
-        "w": 14,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "accent"
-    },
-    {
       "type": "text",
       "id": "main-copy",
       "beat": "logline",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
         "x": 10,
-        "y": 28,
-        "w": 128,
-        "h": 70
+        "y": 22,
+        "w": 148,
+        "h": 75
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 48,
+        "maxWords": 27,
         "placeholder": "Give one sentence about a person, an action and what is at stake.",
         "example": "A cleaner has twelve minutes to give her brother the swim she owes him.",
         "caveat": "Keep the action and the stakes in the same sentence."
@@ -92,21 +80,12 @@
         "why": "Start lower in the page when the preceding cover sets a strong image and the sentence should feel delayed.",
         "layers": [
           {
-            "id": "small-rule",
-            "box": {
-              "x": 8,
-              "y": 32,
-              "w": 22,
-              "h": 1
-            }
-          },
-          {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 43,
-              "w": 145,
-              "h": 56
+              "y": 25,
+              "w": 149,
+              "h": 73
             }
           }
         ]
@@ -117,21 +96,12 @@
         "why": "Use a deeper measure for a short premise that can take three or four steady lines.",
         "layers": [
           {
-            "id": "small-rule",
-            "box": {
-              "x": 29,
-              "y": 18,
-              "w": 13,
-              "h": 1
-            }
-          },
-          {
             "id": "main-copy",
             "box": {
               "x": 29,
-              "y": 28,
-              "w": 117,
-              "h": 72
+              "y": 25,
+              "w": 132,
+              "h": 73
             }
           }
         ]

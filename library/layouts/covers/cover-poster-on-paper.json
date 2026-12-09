@@ -3,21 +3,22 @@
   "family": "covers",
   "name": "Poster on paper",
   "beat": "cover",
-  "purpose": "Let a finished image carry its native composition with an editable title nearby.",
+  "purpose": "Present original unlettered key art at the scale of a print, with an editable project name alongside.",
   "rationale": {
-    "beat": "Let a finished image carry its native composition with an editable title nearby.",
-    "why_this_composition": "The entire portrait key art stays centered in a large paper field. The independent title drops from its lower edge down the same central axis.",
-    "use_when": "One piece of finished vertical key art exists in a clean, unlettered version.",
-    "avoid_when": "The file already contains the project’s name or has a border that the filmmaker expects to trim.",
+    "beat": "Present original unlettered key art at the scale of a print, with an editable project name alongside.",
+    "why_this_composition": "A full-height mat gives the complete portrait its own pigment and edge. The taller picture can be read as a print while its editable title has the width of a second page.",
+    "use_when": "You have one original vertical work of key art whose complete border should remain visible.",
+    "avoid_when": "The finished artwork already carries the project name or its aspect is so different from portrait that the piece needs a horizontal presentation.",
     "pairs_with": [
       "spare-single-frame",
       "creator-open-letter",
       "look-contact-pair"
     ],
-    "teaches": "Use original unlettered art with all four edges intact. Leave the name editable below.",
+    "teaches": "Use the unlettered artwork and align the editable title beside its middle. Match the mat to a project pigment and keep the original crop untouched.",
     "precedent": [
       "Studio precedents: Pictures",
-      "Original cover concept: Poster on paper"
+      "TD-12: One dominant shape and a distinct information register",
+      "Original cover: Poster on paper"
     ]
   },
   "deckTypes": [
@@ -41,48 +42,61 @@
     "contained-art",
     "portrait-format"
   ],
-  "soul": "The paper is a mat for the art and the type is a line outside the artwork.",
+  "soul": "The picture has a physical mat and the project name reads like lettering on the wall beside it.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "poster-mat",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 91,
+        "h": 108
+      },
+      "color": "accent",
+      "shape": "rect",
+      "intentionalGridBreak": "The full-height material field meets the paper along one 10 px grid line."
+    },
     {
       "type": "image",
       "id": "unlettered-poster",
       "box": {
-        "x": 74,
-        "y": 8,
-        "w": 44,
-        "h": 66
+        "x": 11,
+        "y": 5,
+        "w": 69,
+        "h": 98
       },
       "aspect": 0.6666666666666666,
       "align": "center",
-      "anchor": "top",
+      "anchor": "center",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "Place the original portrait key art without its title, logos or billing. Preserve the full composition including the top and bottom edges."
+      "artDirection": "Use one finished vertical artwork with its original four edges. Choose an unlettered copy so the deck title can stay editable."
     },
     {
       "type": "text",
       "id": "film-title",
       "beat": "title",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
-        "x": 74,
-        "y": 76,
-        "w": 44,
-        "h": 24
+        "x": 98,
+        "y": 15,
+        "w": 86,
+        "h": 78
       },
-      "align": "center",
-      "anchor": "top",
+      "align": "left",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
         "placeholder": "Your film title",
         "example": "Juniper and the\nWeather Wardrobe",
-        "caveat": "Use the official name only. With tall art, a shorter line or two deliberate title lines will sit best."
+        "caveat": "Use the official title in the paper field. Keep the art unlettered and do not trim its border to make space for the title."
       }
     }
   ],
@@ -97,31 +111,40 @@
       "type-led",
       "picture-led"
     ],
-    "rule": "Contain the artwork at every ratio. Hold the same center line and reserve the complete title area beneath it.",
+    "rule": "Keep all four corners of the portrait art intact. Anywhere the mat goes, the entire picture aperture sits on the mat, and the name stays on the independent paper field.",
     "arrangements": [
       {
         "id": "key-art-alongside-title",
-        "name": "Key art beside a broad title",
-        "why": "Give the original portrait art most of the height. Use the adjacent field for a long title the poster itself never has to carry.",
+        "name": "The print in an inset mat",
+        "why": "Use a shorter portrait and let its colored mat occupy the lower right. Make room for the title to read in a taller left field.",
         "layers": [
+          {
+            "id": "poster-mat",
+            "box": {
+              "x": 102,
+              "y": 14,
+              "w": 82,
+              "h": 90
+            }
+          },
           {
             "id": "unlettered-poster",
             "box": {
-              "x": 8,
-              "y": 8,
+              "x": 110,
+              "y": 22,
               "w": 66,
-              "h": 92
+              "h": 74
             },
-            "align": "left",
+            "align": "center",
             "anchor": "center"
           },
           {
             "id": "film-title",
             "box": {
-              "x": 82,
-              "y": 27,
-              "w": 102,
-              "h": 54
+              "x": 8,
+              "y": 15,
+              "w": 86,
+              "h": 79
             },
             "align": "left",
             "anchor": "center"
@@ -130,30 +153,153 @@
       },
       {
         "id": "title-then-key-art",
-        "name": "The title above the key art",
-        "why": "Lead with the editable name on the center line, then let the lower part of the page act as a mat for the unlettered poster.",
+        "name": "The title above the matted print",
+        "why": "Read the project name across the top before looking at a centrally matted portrait. The mat is a separate rectangle with all its edges visible.",
         "layers": [
           {
-            "id": "film-title",
+            "id": "poster-mat",
             "box": {
-              "x": 19,
-              "y": 8,
-              "w": 154,
-              "h": 23
+              "x": 61,
+              "y": 49,
+              "w": 70,
+              "h": 59
+            }
+          },
+          {
+            "id": "unlettered-poster",
+            "box": {
+              "x": 65,
+              "y": 54,
+              "w": 62,
+              "h": 49
             },
             "align": "center",
             "anchor": "center"
           },
           {
-            "id": "unlettered-poster",
+            "id": "film-title",
             "box": {
-              "x": 55,
-              "y": 34,
-              "w": 82,
-              "h": 66
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 38
             },
             "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "print-in-a-wide-bottom-mat",
+        "name": "One upright print in a low color field",
+        "why": "Use a portrait detail or modest print. Its uncut border sits inside a color field that reaches the bottom trim, with the title alone above it.",
+        "layers": [
+          {
+            "id": "poster-mat",
+            "box": {
+              "x": 0,
+              "y": 45,
+              "w": 192,
+              "h": 63
+            }
+          },
+          {
+            "id": "unlettered-poster",
+            "box": {
+              "x": 48,
+              "y": 49,
+              "w": 58,
+              "h": 55
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 32
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "print-above-a-wide-title",
+        "name": "The matted print before the name",
+        "why": "Leave a colored upper rail around the complete print and set an uninterrupted title in the broad paper strip below.",
+        "layers": [
+          {
+            "id": "poster-mat",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 70
+            }
+          },
+          {
+            "id": "unlettered-poster",
+            "box": {
+              "x": 122,
+              "y": 5,
+              "w": 52,
+              "h": 60
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 176,
+              "h": 26
+            },
+            "align": "left",
             "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "large-inset-print-mat",
+        "name": "A detached mat placed at the left",
+        "why": "Hold the mat and its complete print away from every edge. Use the broad right field to read the title across several deliberate lines.",
+        "layers": [
+          {
+            "id": "poster-mat",
+            "box": {
+              "x": 26,
+              "y": 8,
+              "w": 78,
+              "h": 92
+            }
+          },
+          {
+            "id": "unlettered-poster",
+            "box": {
+              "x": 34,
+              "y": 14,
+              "w": 62,
+              "h": 80
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 112,
+              "y": 10,
+              "w": 72,
+              "h": 86
+            },
+            "align": "left",
+            "anchor": "center"
           }
         ]
       }

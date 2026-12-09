@@ -1,0 +1,542 @@
+{
+  "id": "grant-what-changes",
+  "family": "festival-grant",
+  "name": "What support changes",
+  "beat": "grant",
+  "purpose": "Give a panel a baseline, a specific funded action, and a milestone it will be able to recognize.",
+  "rationale": {
+    "beat": "Place one concrete thing already in hand alongside the work still to be paid for and what finishing it would make possible.",
+    "why_this_composition": "The existing evidence sits in a smaller field by itself. A longer answer has room to connect the requested cost to the later milestone in ordinary language.",
+    "use_when": "The grant asks how its money moves the project from its current stage to a specific next stage.",
+    "avoid_when": "A grant with its own ordered form needs to keep that order. In-kind conversations and hoped-for access need wording that records where they really stand.",
+    "pairs_with": [
+      "grant-purpose-field",
+      "one-deliverable-in-frame",
+      "financing-with-status"
+    ],
+    "teaches": "Name what was completed, then state which funded activity will leave a reviewable result.",
+    "precedent": [
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#look-and-taste"
+    ]
+  },
+  "tags": [
+    "festival-grant",
+    "grant",
+    "milestone",
+    "readiness"
+  ],
+  "soul": "The completed work earns one quiet field beside the proposed change.",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 174,
+        "h": 18
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "What support changes",
+        "example": "What support changes",
+        "caveat": "Use the exact wording of a required grant field when it matters."
+      }
+    },
+    {
+      "type": "text",
+      "id": "baseline-label",
+      "beat": "baseline-label",
+      "role": "label",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 60,
+        "h": 7
+      },
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Work in hand",
+        "example": "Work in hand",
+        "caveat": "Use the existing completed work as the baseline."
+      }
+    },
+    {
+      "type": "text",
+      "id": "work-in-hand",
+      "beat": "grant-evidence",
+      "role": "stat",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 44,
+        "w": 60,
+        "h": 44
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Current stage",
+        "example": "Revised script",
+        "caveat": "Name one discrete piece of work that already exists and can be looked at."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "baseline-rule",
+      "box": {
+        "x": 75,
+        "y": 34,
+        "w": 1,
+        "h": 45
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "grant-result-label",
+      "beat": "grant-result-label",
+      "role": "label",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "box": {
+        "x": 84,
+        "y": 34,
+        "w": 100,
+        "h": 7
+      },
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "With support",
+        "example": "With support",
+        "caveat": "Keep the requested help tied to the anticipated results."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "grant",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 84,
+        "y": 45,
+        "w": 100,
+        "h": 54
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 91,
+        "placeholder": "Say what the money pays for and name the result a reviewer could check.",
+        "example": "The short-film grant application covers the timed location rehearsal, water safety supervision, and captioning. The funded rehearsal would give the crew a locked camera plan and a practical run of the twelve-minute sequence.",
+        "caveat": "State the outcome as funded work and use a concrete result the project can deliver."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the completed baseline and the prospective answer distinct. Give more room to the evidence of what support makes possible.",
+    "arrangements": [
+      {
+        "id": "baseline-up-top",
+        "name": "Completed work first",
+        "why": "Put the existing work and the funded milestone in successive rows when their wording works best as a single reading path.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 8,
+              "w": 158,
+              "h": 16
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 74,
+              "y": 26,
+              "w": 100,
+              "h": 18
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 18,
+              "y": 47,
+              "w": 156,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 61,
+              "w": 145,
+              "h": 40
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 18,
+              "y": 28,
+              "w": 53,
+              "h": 7
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 18,
+              "y": 52,
+              "w": 55,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "result-steps-forward",
+        "name": "Funded work in the main field",
+        "why": "Keep the answer at the upper reading line and let the smaller baseline finish in the left margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 66,
+              "h": 29
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 65,
+              "h": 34
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 79,
+              "y": 12,
+              "w": 1,
+              "h": 85
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 89,
+              "y": 27,
+              "w": 95,
+              "h": 72
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 65,
+              "h": 7
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 89,
+              "y": 14,
+              "w": 95,
+              "h": 9
+            }
+          }
+        ]
+      },
+      {
+        "id": "question-and-result",
+        "name": "Question above the funded action",
+        "why": "Let the requested outcome follow the heading while the already-completed work occupies a narrow sidebar.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 116,
+              "h": 17
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 133,
+              "y": 35,
+              "w": 51,
+              "h": 55
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 126,
+              "y": 11,
+              "w": 1,
+              "h": 86
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 110,
+              "h": 59
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 133,
+              "y": 13,
+              "w": 51,
+              "h": 8
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 110,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "baseline-quiet",
+        "name": "Baseline follows the grant response",
+        "why": "Finish with the existing evidence to keep what the grant unlocks at the first reading line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 16
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 66,
+              "y": 80,
+              "w": 117,
+              "h": 18
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 150,
+              "h": 31
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 53,
+              "h": 7
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 150,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "offset-evidence",
+        "name": "A small current state and a large next step",
+        "why": "Inset the milestone so the visual center gives weight to the funded change.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 19,
+              "y": 11,
+              "w": 155,
+              "h": 17
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 19,
+              "y": 45,
+              "w": 64,
+              "h": 44
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 19,
+              "y": 32,
+              "w": 64,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 94,
+              "y": 53,
+              "w": 87,
+              "h": 48
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 19,
+              "y": 36,
+              "w": 64,
+              "h": 7
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 94,
+              "y": 43,
+              "w": 87,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "close-to-the-ask",
+        "name": "Baseline near the header",
+        "why": "Keep what is ready near the title and give the funded activity the lower reading area.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 101,
+              "h": 18
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 118,
+              "y": 22,
+              "w": 65,
+              "h": 38
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 47,
+              "y": 75,
+              "w": 137,
+              "h": 28
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 118,
+              "y": 10,
+              "w": 65,
+              "h": 7
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 47,
+              "y": 66,
+              "w": 137,
+              "h": 7
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "background": "paper"
+}

@@ -158,9 +158,9 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 25,
+              "y": 23,
               "w": 76,
-              "h": 57
+              "h": 62
             },
             "align": "right",
             "anchor": "center"
@@ -169,27 +169,27 @@
       },
       {
         "id": "turn-at-the-landing",
-        "name": "The threshold above a low landing",
-        "why": "Place the title low and across from a high, inset frame when the doorway leads into a stairwell, hall or space below it.",
+        "name": "The threshold below the title",
+        "why": "Use a landing or space below the character’s point of arrival. The upper title gives way to a broad view of the room and its floor.",
         "layers": [
-          {
-            "id": "room-threshold",
-            "box": {
-              "x": 44,
-              "y": 8,
-              "w": 140,
-              "h": 50
-            },
-            "align": "right",
-            "anchor": "top"
-          },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 62,
+              "y": 8,
               "w": 176,
               "h": 38
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "room-threshold",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 176,
+              "h": 50
             },
             "align": "left",
             "anchor": "bottom"

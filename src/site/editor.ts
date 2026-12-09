@@ -5,6 +5,7 @@ import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.ts';
 import type { CopyInResult } from '../copyin/index.ts';
 import { resolve } from '../engine/index.ts';
 import type { DeckType, FontPair, ImageAsset, Layout, Mode, Palette, Scale, Size, Slide } from '../engine/index.ts';
+import { assignSampleArt } from '../engine/sample-art.ts';
 import { fitPositionedText } from '../engine/text-fit.ts';
 import { readFontMetrics } from '../engine/text-metrics.ts';
 import type { FontMetrics } from '../engine/text-metrics.ts';
@@ -184,7 +185,7 @@ function choicesFor(master: MasterChoice): LayoutChoice[] {
   return [...(master.base ? [master.base] : []), ...master.variants];
 }
 
-function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePicture[], next: { index: number }, useProof: boolean): Slide | undefined {
+function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePicture[], next: { index: number; used: Set<string> }, sampleArt: boolean): Slide | undefined {
   if (!page.layout) return undefined;
   const selected = choices.get(page.id);
   const master = page.options.find((option) => option.master.id === selected?.master);
@@ -192,9 +193,14 @@ function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePictur
   const layout = option?.layout ?? page.layout;
   const start = next.index % Math.max(pictures.length, 1);
   const available = [...pictures.slice(start), ...pictures.slice(0, start), ...plates];
-  const art = useProof ? catalog.sampleProofs[page.beat]?.picture : undefined;
-  const attachments = pictureAssignments(layout, available, art, useProof);
-  next.index += Object.values(attachments).filter((picture) => !picture.standIn).length;
+  const proof = sampleId === 'the-pool-at-six' ? catalog.sampleProofs[page.beat] : undefined;
+  const preferred = proof?.layout === layout.id.split('.')[0] ? proof.picture : undefined;
+  const attachments = sampleArt ? assignSampleArt(layout, available, { preferred, used: next.used }) : pictureAssignments(layout, available);
+  for (const picture of Object.values(attachments)) {
+    if (picture.standIn) continue;
+    next.index++;
+    next.used.add(picture.src);
+  }
   const slide = getSlide(layout, option?.copy ?? page.copy, activeStyle, attachments, beatName(page.beat));
   for (const box of slide.boxes) {
     if (box.type !== 'text') continue;
@@ -223,9 +229,9 @@ function drawDeck(refocus?: { index: number; field: number }): void {
   const wantsStills = val('stills') === 'yes';
   const usingLocal = wantsStills && localPictures.length > 0;
   const pictures = usingLocal ? localPictures.map(({ asset }) => asset) : wantsStills && sampleId ? sampleAssets(catalog, sampleId) : [];
-  const next = { index: 0 };
+  const next = { index: 0, used: new Set<string>() };
   const slideRows = currentPlan.pages.map((page, index) => {
-    const slide = slideFor(page, pictures, plates, next, sampleId === 'the-pool-at-six' && wantsStills && !usingLocal);
+    const slide = slideFor(page, pictures, plates, next, Boolean(sampleId) && wantsStills && !usingLocal);
     const row = make('li', 'deck-page');
     const ui = make('div', 'deck-page-details');
     const description = make('div');
@@ -300,10 +306,12 @@ async function buildDeck(focus = true, shared?: ShareChoices): Promise<void> {
   try {
     const fonts = await loadMetrics(style);
     if (request !== planRequest) return;
-    const preferredMasters = sampleId === 'the-pool-at-six' && answers.hasStills && !localPictures.length
+    const featuredOpening = sampleId === 'the-pool-at-six' && answers.deckType === 'short';
+    const preferredMasters = featuredOpening && answers.hasStills && !localPictures.length
       ? Object.fromEntries(Object.entries(catalog.sampleProofs).map(([beat, proof]) => [beat, proof.layout])) : undefined;
     const available = preferredMasters ? layouts : layouts.filter(({ id }) => id !== 'cover-at-the-waterline');
     const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, variants, preferredMasters,
+      opening: featuredOpening ? Object.keys(catalog.sampleProofs) : undefined,
       paletteIds: catalog.palettes.map(({ id }) => id), pairIds: catalog.pairs.map(({ id }) => id),
       fits: (layout, copy) => getSlide(layout, copy, style).boxes.every((box) => {
         if (box.type !== 'text' || box.placeholder) return true;

@@ -1,0 +1,379 @@
+{
+  "id": "wild-the-same-second",
+  "family": "wildcards",
+  "name": "The same second",
+  "beat": "story",
+  "purpose": "Put two experiences of one beat in view together so a reader can grasp its simultaneity.",
+  "rationale": {
+    "beat": "The same small event means something different to the two people who are living it.",
+    "why_this_composition": "Two views share an image field, with each edge of the sequence kept visible. The copy stands beside both so the reader can connect them through the same action.",
+    "use_when": "At the kitchen pass, in adjoining offices, or across a street, two people act during a specific shared moment.",
+    "avoid_when": "Use a chronological image sequence if the order of actions is what changes the scene. A repeated matching detail elsewhere in the film needs the object-return page.",
+    "pairs_with": [
+      "wild-eyeline-with-no-match",
+      "wild-one-object-returns",
+      "character-in-relation"
+    ],
+    "teaches": "Put a specific shared instant on the page. Pick views in which each person is doing something the other picture could not tell us.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures",
+      "codex/PRECEDENTS.md#look-and-taste"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept"
+  ],
+  "tags": [
+    "wildcards",
+    "story",
+    "point-of-view",
+    "simultaneity"
+  ],
+  "soul": "Both views have already happened when the reader reaches the sentence that binds them.",
+  "layers": [
+    {
+      "type": "image",
+      "id": "first-view",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 77,
+        "h": 59
+      },
+      "aspect": 0.95,
+      "align": "left",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.43
+      ],
+      "artDirection": "Frame the first person’s concrete action and preserve the object or movement that makes the instant legible."
+    },
+    {
+      "type": "image",
+      "id": "other-view",
+      "box": {
+        "x": 33,
+        "y": 68,
+        "w": 64,
+        "h": 33
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.63
+      ],
+      "artDirection": "Use the other person’s view of the same moment. Retain enough of their surroundings for the image to add context."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 108,
+        "y": 22,
+        "w": 74,
+        "h": 69
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 90,
+        "placeholder": "Describe what each person is doing at the same instant and what seeing both views changes.",
+        "example": "Ren arrives with six shallow pans and a written schedule. Eli is washing a crate of plums at the other sink. They are old enough to ask about each other’s lives without admitting they know the answers from someone else. Her aunt leaves a packet of old table numbers on the counter. Forty-eight guests are expected in one room and twenty more in the other.",
+        "caveat": "Choose one beat that the two shots can carry. Label illustrative frames as references if the scene has yet to be filmed."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Both views belong to one instant. Keep both in view with their different information legible, and keep the story apart from the images.",
+    "arrangements": [
+      {
+        "id": "shared-horizon",
+        "name": "Two people at one height",
+        "why": "Put the views on a shared horizon and give the event a broad lower reading field.",
+        "layers": [
+          {
+            "id": "first-view",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 84,
+              "h": 47
+            },
+            "focal": [
+              0.5,
+              0.64
+            ],
+            "aspect": 1.85,
+            "align": "center"
+          },
+          {
+            "id": "other-view",
+            "box": {
+              "x": 100,
+              "y": 8,
+              "w": 84,
+              "h": 47
+            },
+            "focal": [
+              0.5,
+              0.61
+            ]
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 150,
+              "h": 41
+            }
+          }
+        ]
+      },
+      {
+        "id": "other-action-gains-weight",
+        "name": "Weight on the other view",
+        "why": "Let the second action take more room when it reveals the reason for the first.",
+        "layers": [
+          {
+            "id": "first-view",
+            "box": {
+              "x": 99,
+              "y": 8,
+              "w": 67,
+              "h": 38
+            },
+            "focal": [
+              0.5,
+              0.64
+            ],
+            "aspect": 1.85,
+            "align": "center"
+          },
+          {
+            "id": "other-view",
+            "box": {
+              "x": 87,
+              "y": 51,
+              "w": 97,
+              "h": 50
+            },
+            "focal": [
+              0.5,
+              0.61
+            ]
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 70,
+              "h": 73
+            }
+          }
+        ]
+      },
+      {
+        "id": "story-between-views",
+        "name": "One sentence field between two actions",
+        "why": "Place the shared beat between two angles when both views carry their own information.",
+        "layers": [
+          {
+            "id": "first-view",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 50,
+              "h": 76
+            },
+            "aspect": 0.95,
+            "anchor": "top",
+            "focal": [
+              0.5,
+              0.43
+            ]
+          },
+          {
+            "id": "other-view",
+            "box": {
+              "x": 134,
+              "y": 33,
+              "w": 50,
+              "h": 67
+            },
+            "aspect": 0.95,
+            "anchor": "bottom",
+            "focal": [
+              0.5,
+              0.43
+            ]
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 65,
+              "y": 20,
+              "w": 62,
+              "h": 80
+            }
+          }
+        ]
+      },
+      {
+        "id": "side-by-side-at-the-foot",
+        "name": "Two views follow the shared moment",
+        "why": "Let the reader learn the action before looking for its two simultaneous expressions in the lower field.",
+        "layers": [
+          {
+            "id": "first-view",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 87,
+              "h": 49
+            },
+            "focal": [
+              0.5,
+              0.64
+            ],
+            "aspect": 1.85,
+            "align": "center"
+          },
+          {
+            "id": "other-view",
+            "box": {
+              "x": 101,
+              "y": 50,
+              "w": 83,
+              "h": 49
+            },
+            "focal": [
+              0.5,
+              0.61
+            ]
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 164,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "equal-views-with-step",
+        "name": "Two angles at different heights",
+        "why": "Step one shot down so a compact field can hold both the text and both views without layering.",
+        "layers": [
+          {
+            "id": "first-view",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 89,
+              "h": 35
+            },
+            "aspect": 2.39,
+            "focal": [
+              0.5,
+              0.64
+            ]
+          },
+          {
+            "id": "other-view",
+            "box": {
+              "x": 110,
+              "y": 31,
+              "w": 74,
+              "h": 45
+            },
+            "focal": [
+              0.5,
+              0.61
+            ]
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 96,
+              "h": 56
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-view-narrow-view",
+        "name": "One shared environment and one detail",
+        "why": "Give context to the same beat with a large view and a small pocket of action below its explanation.",
+        "layers": [
+          {
+            "id": "first-view",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 108,
+              "h": 49
+            },
+            "aspect": 2.39,
+            "anchor": "top",
+            "focal": [
+              0.5,
+              0.64
+            ]
+          },
+          {
+            "id": "other-view",
+            "box": {
+              "x": 133,
+              "y": 18,
+              "w": 51,
+              "h": 36
+            },
+            "aspect": 1.33,
+            "focal": [
+              0.5,
+              0.61
+            ]
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 62,
+              "w": 142,
+              "h": 41
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "modes": [
+    "day",
+    "night"
+  ],
+  "background": "paper"
+}

@@ -1,21 +1,24 @@
 {
   "id": "grant-purpose-field",
   "family": "festival-grant",
-  "name": "The grant request",
+  "name": "What the grant pays for",
   "beat": "grant",
-  "purpose": "A deliberate upper margin leaves room for the fund’s heading.",
+  "purpose": "Tie the requested support to one tangible activity and give its outcome as a complete application response.",
   "rationale": {
-    "beat": "Use when the request needs to explain what support would make possible.",
-    "why_this_composition": "A deliberate upper margin leaves room for the fund’s heading. One broad plate of text holds purpose, use and deliverable in order.",
-    "use_when": "Use when the request needs to explain what support would make possible.",
-    "avoid_when": "Avoid claims about fund eligibility or selection.",
+    "beat": "Name exactly what the grant would pay for and give the practical outcome in the supplied answer.",
+    "why_this_composition": "The funded action is written at title scale. A separate field holds the complete answer. A small site study makes the proposed work tangible without representing it as already completed.",
+    "use_when": "An application asks for purpose and deliverables and one visual can clarify the work involved.",
+    "avoid_when": "Leave an irrelevant illustration to the lookbook. When the image cannot establish the intended work, use the separate grant milestone page.",
+    "teaches": "Tie the request to one real activity. Explain its outputs and give the reviewer a reason to value that spend.",
     "pairs_with": [
-      "festival-with-field",
-      "ask-with-room"
+      "grant-what-changes",
+      "one-deliverable-in-frame",
+      "schedule-sequence"
     ],
-    "teaches": "Use the fund’s exact limits and verify what counts as eligible.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#pictures",
+      "https://www.posterhouse.org/exhibition/the-push-pin-legacy/"
     ]
   },
   "deckTypes": [
@@ -37,29 +40,51 @@
   "tags": [
     "festival-grant"
   ],
-  "soul": "The first action the money would make possible stays next to the reason for it.",
+  "soul": "The funded action and a small site study sit like the cover and swatch of a working production packet.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "label",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 15,
-        "w": 165,
-        "h": 12
+        "y": 9,
+        "w": 176,
+        "h": 10
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
-        "placeholder": "Grant application",
-        "example": "Grant application",
-        "caveat": "Use the page title to tell the reader what follows."
+        "maxWords": 5,
+        "placeholder": "Grant purpose",
+        "example": "Grant purpose",
+        "caveat": "Match the section heading to the reader’s task."
+      }
+    },
+    {
+      "type": "text",
+      "id": "funded-action",
+      "beat": "funded-action",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 21,
+        "w": 167,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Funded action",
+        "example": "Timed location rehearsal",
+        "caveat": "Use the activity the fund would support. Keep it conditional until funding is confirmed."
       }
     },
     {
@@ -70,19 +95,62 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 41,
-        "w": 164,
-        "h": 53
+        "y": 53,
+        "w": 92,
+        "h": 48
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 140,
-        "placeholder": "Describe the work the support would let you complete.",
-        "example": "Support would buy a full day on the ferry for a sound test.",
-        "caveat": "Use the fund’s exact limits and verify what counts as eligible."
+        "maxWords": 58,
+        "placeholder": "Explain what the grant would pay for and the practical result of that work.",
+        "example": "The short-film grant application covers the timed location rehearsal, water safety supervision, and captioning. The funded rehearsal would give the crew a locked camera plan and a practical run of the twelve-minute sequence.",
+        "caveat": "Retain required wording and condition the result on the support."
       }
+    },
+    {
+      "type": "shape",
+      "id": "work-fold",
+      "box": {
+        "x": 104,
+        "y": 52,
+        "w": 2,
+        "h": 45
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "work-foot",
+      "box": {
+        "x": 107,
+        "y": 99,
+        "w": 42,
+        "h": 2
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "image",
+      "id": "work-example",
+      "box": {
+        "x": 107,
+        "y": 48,
+        "w": 77,
+        "h": 50
+      },
+      "aspect": 1.66,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the actual location or a clearly identified study for the funded work. Keep the proposed activity distinct from work already done."
     }
   ],
   "axes": {
@@ -90,79 +158,313 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the complete response alongside the funded action. The visual stays a supporting study with no text over it.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Use the main reading field when the writer gives actual outcomes for the requested support.",
+        "name": "Activity high with picture at left",
+        "why": "Lead with the work and pull the evidence toward the left while the application text gets a full right column.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 8,
+              "w": 168,
+              "h": 10
+            }
+          },
+          {
+            "id": "funded-action",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 173,
+              "h": 26
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 90,
+              "y": 46,
+              "w": 94,
+              "h": 56
+            }
+          },
+          {
+            "id": "work-example",
+            "box": {
+              "x": 10,
+              "y": 48,
+              "w": 71,
+              "h": 47
+            }
+          },
+          {
+            "id": "work-fold",
+            "box": {
+              "x": 82,
+              "y": 52,
+              "w": 2,
+              "h": 42
+            }
+          },
+          {
+            "id": "work-foot",
+            "box": {
+              "x": 10,
+              "y": 96,
+              "w": 38,
+              "h": 2
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Frame the requested work as one sustained answer with enough measure for a qualification.",
+        "name": "Activity follows a study",
+        "why": "Let a recognizable working location lead. Keep the request wide enough to read through.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 83,
+              "y": 8,
+              "w": 101,
+              "h": 9
+            }
+          },
+          {
+            "id": "funded-action",
+            "box": {
+              "x": 83,
+              "y": 19,
+              "w": 101,
+              "h": 41
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 83,
+              "y": 63,
+              "w": 101,
+              "h": 40
+            }
+          },
+          {
+            "id": "work-example",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 66,
+              "h": 82
+            },
+            "aspect": 1
+          },
+          {
+            "id": "work-fold",
+            "box": {
+              "x": 75,
+              "y": 16,
+              "w": 2,
+              "h": 77
+            }
+          },
+          {
+            "id": "work-foot",
+            "box": {
+              "x": 8,
+              "y": 95,
+              "w": 36,
+              "h": 2
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Large work note and a smaller visual",
+        "why": "Keep the main request left and use the open field above the visual as a working note.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "y": 13,
+              "w": 169,
+              "h": 10
+            }
+          },
+          {
+            "id": "funded-action",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 174,
+              "h": 26
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 8,
+              "y": 56,
+              "w": 107,
+              "h": 47
+            }
+          },
+          {
+            "id": "work-example",
+            "box": {
+              "x": 126,
+              "y": 52,
+              "w": 57,
+              "h": 45
+            },
+            "aspect": 1.33
+          },
+          {
+            "id": "work-fold",
+            "box": {
+              "x": 123,
+              "y": 56,
+              "w": 2,
+              "h": 40
+            }
+          },
+          {
+            "id": "work-foot",
+            "box": {
+              "x": 126,
+              "y": 98,
+              "w": 31,
+              "h": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-rehearsal",
+        "name": "Picture across the upper panel",
+        "why": "Show more of a useful location when the answer can follow under the work name.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 82,
+              "h": 9
+            }
+          },
+          {
+            "id": "funded-action",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 82,
+              "h": 50
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 171,
+              "h": 30
+            }
+          },
+          {
+            "id": "work-example",
+            "box": {
+              "x": 98,
+              "y": 8,
+              "w": 86,
+              "h": 50
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "work-fold",
+            "box": {
+              "x": 95,
+              "y": 12,
+              "w": 2,
+              "h": 45
+            }
+          },
+          {
+            "id": "work-foot",
+            "box": {
+              "x": 98,
+              "y": 59,
+              "w": 46,
+              "h": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "third-depth",
+        "name": "Work between the study and its response",
+        "why": "Use the upper tier for a longer documentary view, with work name and supporting copy below its edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 44,
+              "h": 10
+            }
+          },
+          {
+            "id": "funded-action",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 75,
+              "h": 50
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 72,
+              "w": 156,
+              "h": 31
+            }
+          },
+          {
+            "id": "work-example",
+            "box": {
+              "x": 87,
+              "y": 8,
+              "w": 97,
+              "h": 44
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "work-fold",
+            "box": {
+              "x": 84,
+              "y": 12,
+              "w": 2,
+              "h": 39
+            }
+          },
+          {
+            "id": "work-foot",
+            "box": {
+              "x": 87,
+              "y": 53,
+              "w": 52,
+              "h": 2
             }
           }
         ]

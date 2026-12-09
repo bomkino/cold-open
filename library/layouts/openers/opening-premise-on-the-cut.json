@@ -114,7 +114,7 @@
               "x": 8,
               "y": 8,
               "w": 176,
-              "h": 56
+              "h": 49
             },
             "aspect": 1.85,
             "align": "center",
@@ -123,10 +123,10 @@
           {
             "id": "whole-premise",
             "box": {
-              "x": 14,
-              "y": 70,
-              "w": 164,
-              "h": 33
+              "x": 12,
+              "y": 60,
+              "w": 168,
+              "h": 44
             },
             "align": "center",
             "anchor": "center"
@@ -146,9 +146,13 @@
               "w": 88,
               "h": 108
             },
-            "aspect": 0.82,
+            "aspect": 0.81,
             "align": "left",
-            "anchor": "center"
+            "anchor": "center",
+            "focal": [
+              0.7,
+              0.57
+            ]
           },
           {
             "id": "whole-premise",

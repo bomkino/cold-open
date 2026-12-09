@@ -1,4 +1,5 @@
 import { countWords } from '../copyin/index.ts';
+import { supplementalPages } from '../copyin/rules.ts';
 import type { CopyValue, Layout, SlotLayer } from '../engine/types.ts';
 import { slotAliases } from './rules.ts';
 
@@ -36,11 +37,11 @@ export function slotsFor(layout: Layout): SlotLayer[] {
   return layout.layers.filter((layer): layer is SlotLayer => layer.type === 'text' && layer.teaching.maxWords >= 1);
 }
 
-function canUse(slot: SlotLayer, piece: TextPiece, goalBeat: string, layoutBeat: string): boolean {
+function canUse(slot: SlotLayer, piece: TextPiece, goalBeat: string, layoutBeat: string, supplemental: boolean): boolean {
   // A page marked as a story can also serve an explicit pilot summary.
   if (piece.beat === slot.beat || slotAliases[piece.beat]?.includes(slot.beat)) return true;
   if (goalBeat === 'one-sheet') return false;
-  if (piece.beat !== goalBeat) return false;
+  if (piece.beat !== goalBeat && !supplemental) return false;
   return slot.beat === layoutBeat || fallbackSlots.has(slot.beat);
 }
 
@@ -110,8 +111,10 @@ export function allocate(
   let words = 0;
   let distance = 0;
   let filledSlots = 0;
+  const slots = slotsFor(layout);
+  const dedicatedBeats = new Set(slots.map(({ beat }) => beat));
 
-  for (const slot of slotsFor(layout)) {
+  for (const slot of slots) {
     let occupied = 0;
     let slotText = '';
     let sourceIds: string[] = [];
@@ -119,8 +122,9 @@ export function allocate(
     // If there is a dedicated slot for a beat, leave that copy for its own slot.
     const exact = rest.some(piece => piece.beat === slot.beat || slotAliases[piece.beat]?.includes(slot.beat));
     for (const piece of rest) {
-      if (!canUse(slot, piece, beat, layout.beat)) continue;
-      if (exact && piece.beat !== slot.beat && !slotAliases[piece.beat]?.includes(slot.beat)) continue;
+      const supplemental = supplementalPages.get(piece.beat) === beat && !dedicatedBeats.has(piece.beat);
+      if (!canUse(slot, piece, beat, layout.beat, supplemental)) continue;
+      if (exact && !supplemental && piece.beat !== slot.beat && !slotAliases[piece.beat]?.includes(slot.beat)) continue;
       const separator = slotText ? '\n\n' : '';
       const nextIds = sourceIds.includes(piece.sourceId) ? sourceIds : [...sourceIds, piece.sourceId];
       const accepts = (prefix: string) => !fits || fits(layout, {

@@ -1,0 +1,396 @@
+{
+  "id": "wild-sound-crosses-the-cut",
+  "family": "wildcards",
+  "name": "Sound crosses the cut",
+  "beat": "sound",
+  "purpose": "Demonstrate continuity of one audible cue across a cut between two spaces.",
+  "rationale": {
+    "beat": "The reader understands one part of the edit by following the same sound through two different views.",
+    "why_this_composition": "Separate apertures make the picture change visible. One thin line crosses the break so the gesture continues under both, and a single paragraph gives the filmmaker room to write how it works.",
+    "use_when": "Two shots can make a specific cue intelligible across a change of space, time, or point of view.",
+    "avoid_when": "Use a sound world or score page if the cue could describe the entire film. The two apertures need actually different views so the break can read.",
+    "pairs_with": [
+      "sound-after-picture",
+      "voice-silence-with-a-floor",
+      "wild-a-line-before-we-see"
+    ],
+    "teaches": "Name the audible cue, the action on either side of the cut, and the reason for carrying the sound through.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures",
+      "codex/PRECEDENTS.md#look-and-taste"
+    ]
+  },
+  "tags": [
+    "wildcards",
+    "sound",
+    "edit",
+    "continuity"
+  ],
+  "soul": "The picture breaks and the line beneath it carries on.",
+  "layers": [
+    {
+      "type": "image",
+      "id": "sound-first-space",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 98,
+        "h": 52
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.52
+      ],
+      "artDirection": "Use the outgoing shot. Keep the reason we hear the continuing cue inside the image when it is visible."
+    },
+    {
+      "type": "image",
+      "id": "sound-second-space",
+      "box": {
+        "x": 113,
+        "y": 17,
+        "w": 71,
+        "h": 43
+      },
+      "aspect": 1.66,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.51
+      ],
+      "artDirection": "Use the incoming shot of the other space. Let the new place register as soon as the reader reaches it."
+    },
+    {
+      "type": "shape",
+      "id": "continuing-line",
+      "box": {
+        "x": 8,
+        "y": 64,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "sound",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 72,
+        "w": 150,
+        "h": 31
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 56,
+        "placeholder": "Tell us what is still audible after the picture changes and what the carry does.",
+        "example": "Hear the water in the working square before the cut. It is still in the room when we see the kitchen in the missing ring. For that instant both spaces feel occupied.",
+        "caveat": "Choose a cue the audience can identify as continuous. A production still can suggest a cut. The sound belongs in the filmmaker’s own words."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Preserve the edge between the two different images and the uninterrupted line between them and the copy.",
+    "arrangements": [
+      {
+        "id": "longer-listen",
+        "name": "Two shots share a listening line",
+        "why": "Give both sides a level baseline and more space under the images for a cue that needs explaining.",
+        "layers": [
+          {
+            "id": "sound-first-space",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 74,
+              "h": 48
+            },
+            "aspect": 1.66
+          },
+          {
+            "id": "sound-second-space",
+            "box": {
+              "x": 91,
+              "y": 10,
+              "w": 93,
+              "h": 48
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "continuing-line",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 71,
+              "w": 164,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "hang-on-the-cut",
+        "name": "New view drops into frame",
+        "why": "Let the outgoing shot begin higher and carry the line under the dropped incoming frame.",
+        "layers": [
+          {
+            "id": "sound-first-space",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 110,
+              "h": 44
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "sound-second-space",
+            "box": {
+              "x": 123,
+              "y": 29,
+              "w": 61,
+              "h": 33
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "continuing-line",
+            "box": {
+              "x": 8,
+              "y": 66,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 30,
+              "y": 74,
+              "w": 149,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "out-of-frame",
+        "name": "Hear it before the landing",
+        "why": "Leave a large break in the pictures and use the line to carry the cue over the empty stretch.",
+        "layers": [
+          {
+            "id": "sound-first-space",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 72,
+              "h": 41
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "sound-second-space",
+            "box": {
+              "x": 113,
+              "y": 10,
+              "w": 71,
+              "h": 40
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "continuing-line",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 125,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "cut-and-hold",
+        "name": "Listen longer in the second space",
+        "why": "Let the new view hold open longer when its sound reveals how it is joined to the first.",
+        "layers": [
+          {
+            "id": "sound-first-space",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 62,
+              "h": 34
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "sound-second-space",
+            "box": {
+              "x": 80,
+              "y": 8,
+              "w": 104,
+              "h": 48
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "continuing-line",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 72,
+              "y": 69,
+              "w": 110,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "listen-beneath",
+        "name": "The cue begins on a low reading edge",
+        "why": "Keep the words close to the first image and open up more silence under the second.",
+        "layers": [
+          {
+            "id": "sound-first-space",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 77,
+              "h": 42
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "sound-second-space",
+            "box": {
+              "x": 91,
+              "y": 8,
+              "w": 93,
+              "h": 49
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "continuing-line",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 91,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "under-the-edit",
+        "name": "Pictures in a narrow upper field",
+        "why": "Bring the two shots into closer visual correspondence and make the explanation a clear lower field.",
+        "layers": [
+          {
+            "id": "sound-first-space",
+            "box": {
+              "x": 32,
+              "y": 9,
+              "w": 64,
+              "h": 38
+            },
+            "aspect": 1.66
+          },
+          {
+            "id": "sound-second-space",
+            "box": {
+              "x": 102,
+              "y": 9,
+              "w": 70,
+              "h": 38
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "continuing-line",
+            "box": {
+              "x": 32,
+              "y": 53,
+              "w": 140,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 32,
+              "y": 65,
+              "w": 138,
+              "h": 38
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "background": "paper"
+}

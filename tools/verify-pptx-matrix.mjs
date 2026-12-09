@@ -7,6 +7,7 @@ import { promisify } from 'node:util';
 import { chromium } from 'playwright';
 import { toHex } from '../src/color/index.ts';
 import { copyIn } from '../src/copyin/index.ts';
+import { assignSampleArt } from '../src/engine/sample-art.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { planDeck } from '../src/planner/index.ts';
 import { renderDeck } from '../src/render-html/index.ts';
@@ -14,6 +15,7 @@ import { renderPptx } from '../src/render-pptx/index.ts';
 import { applyVariant } from '../src/variants/index.ts';
 import { loadFaces, loadLibrary, makeSlide } from './library.mjs';
 import { readJson } from './schema.mjs';
+import { sampleArtSources } from './sample-art.mjs';
 
 const exec = promisify(execFile);
 const output = 'build/pptx-matrix';
@@ -38,7 +40,7 @@ const preferredMasters = {
 };
 
 const [library, stills, plates, variantIndex] = await Promise.all([
-  loadLibrary(), readJson('library/images/manifest.json'), readJson('library/plates/manifest.json'),
+  loadLibrary(), sampleArtSources(), readJson('library/plates/manifest.json'),
   readJson('library/variant-index.json'),
 ]);
 const select = (entries, id) => {
@@ -65,23 +67,21 @@ async function registerPicture(entry, source, dimensions) {
 }
 
 const images = await Promise.all(stills.map(async (entry) =>
-  ({ ...entry, asset: await registerPicture(entry, entry.file, entry) })));
+  ({ ...entry, ...await registerPicture(entry, entry.file, entry) })));
 const fallback = new Map(await Promise.all(plates.stills.map(async (entry) => [
-  entry.id, await registerPicture(entry, `library/plates/${entry.file}`, entry.settings),
+  entry.id, { ...await registerPicture(entry, `library/plates/${entry.file}`, entry.settings), standIn: true },
 ])));
 
-function picturesFor(layout, beat, sampleId, position) {
+function picturesFor(layout, beat, sampleId, used) {
   const source = images.filter(({ film }) => film === sampleId);
-  const poolProof = sampleId === 'the-pool-at-six' ? { cover: 'pool-empty', 'creator-note': 'pool-last-length', tone: 'detail-pool-sock-and-block' }[beat] : undefined;
-  const featured = source.find((item) => item.id === poolProof);
-  const beatMatches = [...(featured ? [featured] : []), ...source.filter((item) => item.beat === beat && item !== featured)];
-  const others = source.filter((item) => item.beat !== beat && item.beat !== 'cover');
+  const isOpeningProof = sampleId === 'the-pool-at-six' && layout.id.split('.')[0] === preferredMasters[beat];
+  const poolProof = isOpeningProof ? { cover: 'pool-empty', 'creator-note': 'next-pool-last-length-underwater', tone: 'detail-pool-sock-and-block' }[beat] : undefined;
+  const preferred = source.find((item) => item.id === poolProof)?.src;
   const fallbackPicture = fallback.get(sampleId);
   assert.ok(fallbackPicture, `No licensed fallback picture for ${sampleId}.`);
-  const candidates = [...beatMatches, ...others].map(({ asset }) => asset);
-  const pool = candidates.length ? candidates : [fallbackPicture];
-  return Object.fromEntries(layout.layers.filter(({ type }) => type === 'image')
-    .map(({ id }, index) => [id, pool[(beatMatches.length ? index : position + index) % pool.length]]));
+  const assigned = assignSampleArt(layout, [...source, fallbackPicture], { preferred, used });
+  for (const picture of Object.values(assigned)) if (!picture.standIn) used.add(picture.src);
+  return assigned;
 }
 
 function fitChecker(style) {
@@ -202,7 +202,7 @@ async function verifyCombination(recipe, sample, raw, setup, scale, browserDiges
   const answers = { deckType: recipe.id, genre: sample.genre, length: 'lean', hasStills: true, hasCast: true, room: 'email' };
   const plan = planDeck(answers, raw.blocks, library.layouts, {
     recipe, mode: style.mode, variants, fits: fitChecker(style),
-    ...(recipe.id === 'short' ? { preferredMasters } : {}),
+    ...(recipe.id === 'short' ? { preferredMasters, opening: Object.keys(preferredMasters) } : {}),
   });
   const problems = [];
   const placements = plan.pages.flatMap((page) => page.placements);
@@ -221,12 +221,13 @@ async function verifyCombination(recipe, sample, raw, setup, scale, browserDiges
       problems.push(`Copy block ${block.id} (${block.beat}) differs from the source.`);
     }
   }
-  const pages = plan.pages.flatMap((page, index) => {
+  const usedPictures = new Set();
+  const pages = plan.pages.flatMap((page) => {
     if (!page.layout) {
       problems.push(`${page.id} (${page.beat}) omitted ${page.held.length} held text pieces.`);
       return [];
     }
-    const pictures = picturesFor(page.layout, page.beat, sample.id, index);
+    const pictures = picturesFor(page.layout, page.beat, sample.id, usedPictures);
     const slide = makeSlide(library, { ...style, layout: page.layout, copy: page.copy, pictures, title: page.beat });
     for (const box of slide.boxes) {
       if (box.type !== 'text') continue;
@@ -246,10 +247,10 @@ async function verifyCombination(recipe, sample, raw, setup, scale, browserDiges
   const options = { title: sample.title, theme, images: imageBytes };
   const result = await exportDeck(name, pages.map(({ slide }) => slide), options, browserDigest);
   let comparison;
-  if (name === 'short-pool-light-night-M') {
+  if (name === 'short-pool-light-night-L') {
     const beats = ['cover', 'logline', 'creator-note', 'synopsis', 'tone'];
-    const chosen = beats.map((beat) => pages.find((page) => page.beat === beat));
-    assert.ok(chosen.every(Boolean), 'The comparison needs all five sample pages.');
+    const chosen = pages.slice(0, beats.length);
+    assert.deepEqual(chosen.map(({ beat }) => beat), beats, 'The comparison needs the actual five sample opening pages.');
     const proof = await exportDeck('the-pool-at-six', chosen.map(({ slide }) => slide), options, browserDigest, true);
     await exec(process.execPath, ['tools/verify-pptx-contact-sheet.mjs', join(output, 'the-pool-at-six.html'), output, '--full-size']);
     comparison = { ...proof, masters: chosen.map(({ beat, master, slide }) => ({ beat, master, layout: slide.id })) };

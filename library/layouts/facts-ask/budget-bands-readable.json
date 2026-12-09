@@ -1,21 +1,23 @@
 {
   "id": "budget-bands-readable",
   "family": "facts-ask",
-  "name": "Budget in plain sight",
+  "name": "Working budget band",
   "beat": "budget",
-  "purpose": "A quiet ledger rule supports a simple text list of actual categories and bands.",
+  "purpose": "Put the current order of magnitude and the production plan it covers into one quick read.",
   "rationale": {
-    "beat": "Use when the reader needs order of magnitude or the parts of the total.",
-    "why_this_composition": "A quiet ledger rule supports a simple text list of actual categories and bands. The geometry is editable and makes no proportional claim on its own.",
-    "use_when": "Use when the reader needs order of magnitude or the parts of the total.",
-    "avoid_when": "Avoid unsupported precision and distinguish working estimates from approved commitments.",
+    "beat": "Name the current working budget band and its practical scope, including the costs that carry the estimate.",
+    "why_this_composition": "Three sides mark off the band without turning it into a quantitative graphic. The opening points directly to the production scope that gives the band meaning.",
+    "use_when": "A reader needs the order of magnitude and the locations, crew needs, or production days it currently covers.",
+    "avoid_when": "A detailed line budget needs its own page or attachment. Contradictory ranges need a decision and an explanation.",
+    "teaches": "Name the working band first. State what the estimate covers and which meaningful costs the estimate carries.",
+    "precedent": [
+      "codex/PRECEDENTS.md#look-and-taste",
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "https://www.moma.org/collection/works/4882"
+    ],
     "pairs_with": [
       "schedule-sequence",
       "financing-with-status"
-    ],
-    "teaches": "Include assumptions next to the estimates they affect.",
-    "precedent": [
-      "original"
     ]
   },
   "deckTypes": [
@@ -37,42 +39,110 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "The work is described first, without a made-up visualization taking its place.",
+  "soul": "A three-sided crop holds the estimate open at the edge where its production assumptions start.",
   "background": "paper",
   "layers": [
     {
-      "type": "text",
-      "id": "page-heading",
-      "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "type": "shape",
+      "id": "scope-top",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 160,
-        "h": 12
+        "y": 21,
+        "w": 88,
+        "h": 2
       },
-      "align": "left",
-      "anchor": "top",
-      "teaching": {
-        "minWords": 1,
-        "maxWords": 8,
-        "placeholder": "Budget",
-        "example": "Budget",
-        "caveat": "Use the page title to tell the reader what follows."
-      }
+      "shape": "rect",
+      "color": "accent"
     },
     {
       "type": "shape",
       "id": "ledger-rule",
       "box": {
         "x": 8,
-        "y": 30,
-        "w": 176,
-        "h": 1
+        "y": 21,
+        "w": 2,
+        "h": 59
       },
       "shape": "rect",
-      "color": "rule"
+      "color": "accent"
+    },
+    {
+      "type": "shape",
+      "id": "scope-foot",
+      "box": {
+        "x": 8,
+        "y": 78,
+        "w": 88,
+        "h": 2
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 15,
+        "y": 29,
+        "w": 68,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Working budget band",
+        "example": "Working budget band",
+        "caveat": "Match the section heading to the reader’s task."
+      }
+    },
+    {
+      "type": "text",
+      "id": "working-band",
+      "beat": "working-band",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 15,
+        "y": 40,
+        "w": 83,
+        "h": 33
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 3,
+        "placeholder": "Enter band",
+        "example": "Microbudget",
+        "caveat": "Use a band the production has actually estimated."
+      }
+    },
+    {
+      "type": "text",
+      "id": "scope-label",
+      "beat": "scope-label",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 100,
+        "y": 29,
+        "w": 81,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "What it covers",
+        "example": "What it covers",
+        "caveat": "Identify the production scope attached to the current estimate."
+      }
     },
     {
       "type": "text",
@@ -81,19 +151,19 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 41,
-        "w": 164,
-        "h": 55
+        "x": 100,
+        "y": 42,
+        "w": 84,
+        "h": 59
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 143,
-        "placeholder": "State your working budget band and the important cost drivers.",
-        "example": "One location and night work drive the current estimate.",
-        "caveat": "Include assumptions next to the estimates they affect."
+        "maxWords": 72,
+        "placeholder": "Set out the production scope and the main costs included in this budget band.",
+        "example": "The working band covers one pool, its plant room, and the bus stop outside. Account for supervised water work and captioning.",
+        "caveat": "State which costs are provisional and tie the band to your current plan."
       }
     }
   ],
@@ -102,106 +172,354 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Let the band breathe inside an open frame. Keep the complete body outside its edges.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Align real budget assumptions with the column a producer will already have been reading.",
+        "name": "Scope below the band",
+        "why": "Read the working band at full width before the team reviews the scope.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "scope-top",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "y": 9,
+              "w": 176,
+              "h": 2
             }
           },
           {
             "id": "ledger-rule",
             "box": {
               "x": 8,
-              "y": 27,
-              "w": 165,
-              "h": 1
+              "y": 9,
+              "w": 2,
+              "h": 48
+            }
+          },
+          {
+            "id": "scope-foot",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 176,
+              "h": 2
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 16,
+              "w": 150,
+              "h": 8
+            }
+          },
+          {
+            "id": "working-band",
+            "box": {
+              "x": 17,
+              "y": 26,
+              "w": 159,
+              "h": 28
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 18,
+              "y": 63,
+              "w": 130,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 73,
+              "w": 149,
+              "h": 29
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "A narrower budget field makes line breaks easier to review when the copy is a list.",
+        "name": "Band on a low line",
+        "why": "Give the scope the high reading line and frame the band under it.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "scope-top",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 65,
+              "y": 59,
+              "w": 118,
+              "h": 2
             }
           },
           {
             "id": "ledger-rule",
             "box": {
-              "x": 26,
-              "y": 32,
-              "w": 149,
-              "h": 1
+              "x": 181,
+              "y": 59,
+              "w": 2,
+              "h": 43
+            }
+          },
+          {
+            "id": "scope-foot",
+            "box": {
+              "x": 65,
+              "y": 100,
+              "w": 118,
+              "h": 2
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 73,
+              "y": 64,
+              "w": 106,
+              "h": 8
+            }
+          },
+          {
+            "id": "working-band",
+            "box": {
+              "x": 73,
+              "y": 74,
+              "w": 105,
+              "h": 27
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 142,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 154,
+              "h": 37
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Tall estimate bracket",
+        "why": "Keep the bracket like a typeset folio beside a long scope statement.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "scope-top",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "y": 8,
+              "w": 90,
+              "h": 2
             }
           },
           {
             "id": "ledger-rule",
             "box": {
               "x": 8,
-              "y": 54,
-              "w": 37,
-              "h": 1
+              "y": 8,
+              "w": 2,
+              "h": 92
+            }
+          },
+          {
+            "id": "scope-foot",
+            "box": {
+              "x": 8,
+              "y": 98,
+              "w": 90,
+              "h": 2
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 21,
+              "w": 75,
+              "h": 10
+            }
+          },
+          {
+            "id": "working-band",
+            "box": {
+              "x": 17,
+              "y": 34,
+              "w": 83,
+              "h": 47
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 108,
+              "y": 16,
+              "w": 73,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 108,
+              "y": 29,
+              "w": 74,
+              "h": 68
+            }
+          }
+        ]
+      },
+      {
+        "id": "short-frame",
+        "name": "Near the line items",
+        "why": "Use a shallow bracket in the upper right so the actual commentary reads first.",
+        "layers": [
+          {
+            "id": "scope-top",
+            "box": {
+              "x": 98,
+              "y": 10,
+              "w": 86,
+              "h": 2
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 182,
+              "y": 10,
+              "w": 2,
+              "h": 51
+            }
+          },
+          {
+            "id": "scope-foot",
+            "box": {
+              "x": 98,
+              "y": 59,
+              "w": 86,
+              "h": 2
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 106,
+              "y": 15,
+              "w": 72,
+              "h": 9
+            }
+          },
+          {
+            "id": "working-band",
+            "box": {
+              "x": 100,
+              "y": 26,
+              "w": 81,
+              "h": 33
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 85,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 84,
+              "h": 58
+            }
+          }
+        ]
+      },
+      {
+        "id": "offset-scope",
+        "name": "Explanatory text drops below",
+        "why": "Keep the bracket high and open, including a full lower reading field for the explanation.",
+        "layers": [
+          {
+            "id": "scope-top",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 122,
+              "h": 2
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 2,
+              "h": 44
+            }
+          },
+          {
+            "id": "scope-foot",
+            "box": {
+              "x": 8,
+              "y": 51,
+              "w": 122,
+              "h": 2
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 14,
+              "w": 110,
+              "h": 8
+            }
+          },
+          {
+            "id": "working-band",
+            "box": {
+              "x": 17,
+              "y": 23,
+              "w": 111,
+              "h": 28
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 34,
+              "y": 59,
+              "w": 134,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 34,
+              "y": 69,
+              "w": 147,
+              "h": 33
             }
           }
         ]

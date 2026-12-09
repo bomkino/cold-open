@@ -1,18 +1,18 @@
 {
   "id": "future-seasons-space",
   "family": "series",
-  "name": "Room for future seasons",
+  "name": "The story opens outward",
   "beat": "future-seasons",
-  "purpose": "Text starts on a broad upper field with empty space at the bottom.",
+  "purpose": "Compare what grows from one season to the next.",
   "rationale": {
-    "beat": "Use when the pitch names a different conflict the same story engine could sustain.",
-    "why_this_composition": "Text starts on a broad upper field with empty space at the bottom. The design makes room for what remains open in the idea.",
-    "use_when": "Use when the pitch names a different conflict the same story engine could sustain.",
-    "avoid_when": "Avoid promising seasons that are neither planned nor commissioned.",
+    "beat": "Compare what grows from one season to the next.",
+    "why_this_composition": "Three fields advance across the page. The widening measure and increasing scale show how one repeatable situation can reach further.",
+    "use_when": "Use when the writer supplies the baseline, the next season and a further direction.",
+    "avoid_when": "Use the one-field season handoff when there is only one proposed direction.",
     "pairs_with": [
       "series-engine-turn"
     ],
-    "teaches": "Describe a direction, not a commission or commitment.",
+    "teaches": "Use Future seasons, Next season and Later seasons labels. Describe plans as possibilities.",
     "precedent": [
       "original"
     ]
@@ -34,53 +34,98 @@
     "night"
   ],
   "tags": [
-    "series"
+    "series",
+    "copy-gated"
   ],
-  "soul": "The unused lower third leaves the ending open without withholding a sentence.",
+  "soul": "The later season takes the broadest line and still leaves somewhere to go.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "role": "label",
+      "color": "ink-muted",
       "box": {
-        "x": 8,
-        "y": 8,
-        "w": 165,
-        "h": 12
+        "x": 10,
+        "y": 9,
+        "w": 120,
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
-        "minWords": 1,
+        "minWords": 0,
         "maxWords": 8,
         "placeholder": "Future seasons",
         "example": "Future seasons",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Choose a heading that tells the reader what follows."
       }
     },
     {
       "type": "text",
       "id": "main-copy",
       "beat": "future-seasons",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 26,
-        "w": 160,
-        "h": 66
+        "x": 10,
+        "y": 23,
+        "w": 87,
+        "h": 25
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 146,
-        "placeholder": "Show what a later season can put under pressure.",
-        "example": "A new team reads the files the original clerks left in an unlocked cabinet.",
-        "caveat": "Describe a direction, not a commission or commitment."
+        "maxWords": 30,
+        "placeholder": "State the starting reach of the story.",
+        "example": "First bring the ring closer.",
+        "caveat": "Keep the returning situation visible."
+      }
+    },
+    {
+      "type": "text",
+      "id": "next-reach",
+      "beat": "next-season",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 23,
+        "y": 48,
+        "w": 118,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Show one concrete change the next season could introduce.",
+        "example": "Then make both sides inhabit a single day.",
+        "caveat": "Use the direction given in the writing."
+      }
+    },
+    {
+      "type": "text",
+      "id": "further-reach",
+      "beat": "later-season",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 40,
+        "y": 75,
+        "w": 144,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Show how the later version might reach further.",
+        "example": "Last, pay a visit to another station’s spare sky.",
+        "caveat": "Keep this a possibility, even when the image is precise."
       }
     }
   ],
@@ -89,79 +134,97 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "The wider final field must feel like a larger version of the same question.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Let the next season begin on the current reading edge so its relationship to the pilot is clear.",
+        "name": "Continuous spine",
+        "why": "Keep the same start as the spatial rhythm widens.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "next-reach",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "x": 10,
+              "y": 49,
+              "w": 117,
+              "h": 23
             }
           },
           {
-            "id": "main-copy",
+            "id": "further-reach",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 10,
+              "y": 75,
+              "w": 174,
+              "h": 26
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Use an inset to mark the shift into a different future conflict.",
+        "name": "A deeper advance",
+        "why": "Move the first step and the next step visibly further into the open page.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
-            }
-          },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 24,
+              "y": 24,
+              "w": 73,
+              "h": 23
+            }
+          },
+          {
+            "id": "next-reach",
+            "box": {
+              "x": 39,
+              "y": 48,
+              "w": 112,
+              "h": 23
+            }
+          },
+          {
+            "id": "further-reach",
+            "box": {
+              "x": 55,
+              "y": 75,
+              "w": 129,
+              "h": 26
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "First and next in one row",
+        "why": "Two distinct horizons arrive before the entire page opens for the last proposal.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
-            }
-          },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 10,
+              "y": 30,
+              "w": 69,
+              "h": 35
+            }
+          },
+          {
+            "id": "next-reach",
+            "box": {
+              "x": 94,
+              "y": 30,
+              "w": 90,
+              "h": 40
+            }
+          },
+          {
+            "id": "further-reach",
+            "box": {
+              "x": 24,
+              "y": 75,
+              "w": 160,
+              "h": 26
             }
           }
         ]

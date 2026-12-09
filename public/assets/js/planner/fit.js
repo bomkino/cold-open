@@ -1,16 +1,17 @@
 import { countWords } from '../copyin/index.js';
+import { supplementalPages } from '../copyin/rules.js';
 import { slotAliases } from './rules.js';
 const fallbackSlots = new Set(['body', 'copy', 'text']);
 export function slotsFor(layout) {
     return layout.layers.filter((layer) => layer.type === 'text' && layer.teaching.maxWords >= 1);
 }
-function canUse(slot, piece, goalBeat, layoutBeat) {
+function canUse(slot, piece, goalBeat, layoutBeat, supplemental) {
     // A page marked as a story can also serve an explicit pilot summary.
     if (piece.beat === slot.beat || slotAliases[piece.beat]?.includes(slot.beat))
         return true;
     if (goalBeat === 'one-sheet')
         return false;
-    if (piece.beat !== goalBeat)
+    if (piece.beat !== goalBeat && !supplemental)
         return false;
     return slot.beat === layoutBeat || fallbackSlots.has(slot.beat);
 }
@@ -74,16 +75,19 @@ export function allocate(layout, input, beat, density, fits) {
     let words = 0;
     let distance = 0;
     let filledSlots = 0;
-    for (const slot of slotsFor(layout)) {
+    const slots = slotsFor(layout);
+    const dedicatedBeats = new Set(slots.map(({ beat }) => beat));
+    for (const slot of slots) {
         let occupied = 0;
         let slotText = '';
         let sourceIds = [];
         // If there is a dedicated slot for a beat, leave that copy for its own slot.
         const exact = rest.some(piece => piece.beat === slot.beat || slotAliases[piece.beat]?.includes(slot.beat));
         for (const piece of rest) {
-            if (!canUse(slot, piece, beat, layout.beat))
+            const supplemental = supplementalPages.get(piece.beat) === beat && !dedicatedBeats.has(piece.beat);
+            if (!canUse(slot, piece, beat, layout.beat, supplemental))
                 continue;
-            if (exact && piece.beat !== slot.beat && !slotAliases[piece.beat]?.includes(slot.beat))
+            if (exact && !supplemental && piece.beat !== slot.beat && !slotAliases[piece.beat]?.includes(slot.beat))
                 continue;
             const separator = slotText ? '\n\n' : '';
             const nextIds = sourceIds.includes(piece.sourceId) ? sourceIds : [...sourceIds, piece.sourceId];

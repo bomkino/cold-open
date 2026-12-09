@@ -6,7 +6,7 @@
   "purpose": "Describe the end of what can be shared and let the author name the limitation.",
   "rationale": {
     "beat": "The writer has explicitly chosen to withhold a final revelation from this audience.",
-    "why_this_composition": "The page stays entirely in type. A quiet side note is held apart from the final shared action, so the note cannot be mistaken for a new scene.",
+    "why_this_composition": "A tall crop holds the last room or threshold the audience is allowed to see. Prose occupies the other side of the cut, and an attached disclosure explains where the author has chosen to stop.",
     "use_when": "Use when a redacted version of the story still needs the reader to understand its stakes.",
     "avoid_when": "Give a complete ending when coverage, financing or the application calls for one.",
     "pairs_with": [
@@ -35,20 +35,39 @@
   "tags": [
     "story"
   ],
-  "soul": "The page ends in a statement about the missing fact instead of an empty picture frame.",
+  "soul": "The picture stops where the writer stops, holding on the room just before the secret enters it.",
   "background": "paper",
   "layers": [
+    {
+      "type": "image",
+      "id": "last-public-image",
+      "box": {
+        "x": 121,
+        "y": 0,
+        "w": 71,
+        "h": 68
+      },
+      "aspect": 1.06,
+      "align": "right",
+      "anchor": "top",
+      "focal": [
+        0.59,
+        0.5
+      ],
+      "fit": "cover",
+      "artDirection": "The last shareable room, threshold or detail before the withheld event. Keep the withheld person or outcome outside the frame."
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 146,
-        "h": 16
+        "y": 6,
+        "w": 104,
+        "h": 28
       },
       "align": "left",
       "anchor": "top",
@@ -69,8 +88,8 @@
       "box": {
         "x": 8,
         "y": 36,
-        "w": 101,
-        "h": 56
+        "w": 102,
+        "h": 64
       },
       "align": "left",
       "anchor": "top",
@@ -83,28 +102,16 @@
       }
     },
     {
-      "type": "shape",
-      "id": "editorial-limit",
-      "box": {
-        "x": 123,
-        "y": 58,
-        "w": 29,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "accent"
-    },
-    {
       "type": "text",
       "id": "authored-limit",
       "beat": "disclosure-note",
       "role": "body",
       "color": "ink-muted",
       "box": {
-        "x": 123,
-        "y": 64,
-        "w": 61,
-        "h": 32
+        "x": 121,
+        "y": 72,
+        "w": 63,
+        "h": 31
       },
       "align": "left",
       "anchor": "top",
@@ -127,91 +134,103 @@
       false,
       true
     ],
-    "rule": "Keep the disclosure separate from the action and adjacent to its ending.",
+    "rule": "Use only a cleared frame from before the revelation. Keep the disclosure distinct from the last action.",
     "arrangements": [
       {
         "id": "note-after",
-        "name": "Disclosure after the action",
-        "why": "Let readers reach the last shared scene before encountering the author’s explanation of what is withheld.",
+        "name": "Hold on the room first",
+        "why": "Use a tall cleared room still as the first read, then set the event and its disclosure on one prose edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 18,
-              "y": 8,
-              "w": 155,
-              "h": 16
+              "x": 74,
+              "y": 6,
+              "w": 110,
+              "h": 26
             }
           },
           {
             "id": "last-shared-action",
             "box": {
-              "x": 18,
-              "y": 30,
-              "w": 150,
-              "h": 42
-            }
-          },
-          {
-            "id": "editorial-limit",
-            "box": {
-              "x": 18,
-              "y": 76,
-              "w": 156,
-              "h": 1
+              "x": 74,
+              "y": 34,
+              "w": 110,
+              "h": 46
             }
           },
           {
             "id": "authored-limit",
             "box": {
-              "x": 18,
-              "y": 81,
-              "w": 153,
-              "h": 20
+              "x": 74,
+              "y": 83,
+              "w": 110,
+              "h": 21
             }
+          },
+          {
+            "id": "last-public-image",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 65,
+              "h": 108
+            },
+            "aspect": 0.6,
+            "align": "left",
+            "focal": [
+              0.51,
+              0.49
+            ]
           }
         ]
       },
       {
         "id": "note-in-margin",
-        "name": "Disclosure in the margin",
-        "why": "Make the viewing limitation visible at the start for a room that expects a complete treatment.",
+        "name": "Disclosure below the last frame",
+        "why": "Keep the cut and the qualification together when the reader should see exactly where the author stops.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 60,
-              "h": 17
+              "y": 5,
+              "w": 176,
+              "h": 25
             }
           },
           {
             "id": "last-shared-action",
             "box": {
-              "x": 76,
-              "y": 30,
-              "w": 108,
-              "h": 65
-            }
-          },
-          {
-            "id": "editorial-limit",
-            "box": {
-              "x": 8,
-              "y": 31,
-              "w": 54,
-              "h": 1
+              "x": 80,
+              "y": 32,
+              "w": 104,
+              "h": 71
             }
           },
           {
             "id": "authored-limit",
             "box": {
               "x": 8,
-              "y": 36,
-              "w": 54,
-              "h": 36
+              "y": 73,
+              "w": 65,
+              "h": 31
             }
+          },
+          {
+            "id": "last-public-image",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 64,
+              "h": 39
+            },
+            "aspect": 1.5,
+            "align": "left",
+            "focal": [
+              0.54,
+              0.5
+            ]
           }
         ]
       }

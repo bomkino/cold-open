@@ -6,18 +6,19 @@
   "purpose": "Introduce the ensemble as the subject of the film.",
   "rationale": {
     "beat": "Introduce the ensemble as the subject of the film.",
-    "why_this_composition": "Three equal frames sit on one ground line, with enough space below for the name of the thing these people share.",
-    "use_when": "Three principal people have similar importance and comparable head-and-shoulder images are available.",
-    "avoid_when": "A single lead drives the film, or the group includes someone who is only a casting reference.",
+    "why_this_composition": "Three matched, upright portraits meet the same top edge and share a continuous ground line. The narrow gaps join three separate moments into one wall, with the name given a clean paper register below.",
+    "use_when": "Three principal people carry the story as an ensemble and you can match their scale, eye height and lighting across portrait or head-and-shoulder frames.",
+    "avoid_when": "One face should lead, the frames use visibly mismatched distance, or any picture is only a possible casting reference.",
     "pairs_with": [
       "team-credit-column",
       "relationships-two-wants",
       "series-engine-turn"
     ],
-    "teaches": "Compare head size and eye height across the samples. Choose three people with a real reason to share a wall.",
+    "teaches": "Pick three people with an actual shared world. Match head size and eye height but keep each person’s characteristic hands, gaze or posture.",
     "precedent": [
       "Studio precedents: Pictures",
-      "Original cover concept: The cast shares a wall"
+      "TD-07: A person and their setting can make one argument",
+      "Original cover: The cast shares a wall"
     ]
   },
   "deckTypes": [
@@ -38,65 +39,65 @@
     "three-images",
     "equal-weight"
   ],
-  "soul": "Everyone gets the same physical room before the shared title appears.",
+  "soul": "Three people caught in separate moments take up one unbroken wall of space.",
   "background": "paper",
   "layers": [
     {
       "type": "image",
       "id": "ensemble-first",
       "box": {
-        "x": 8,
-        "y": 10,
-        "w": 56,
-        "h": 46
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 70
       },
-      "aspect": 1.22,
+      "aspect": 0.8857142857142857,
       "align": "center",
-      "anchor": "bottom",
+      "anchor": "top",
       "fit": "cover",
       "focal": [
         0.5,
-        0.42
+        0.39
       ],
-      "artDirection": "Frame the first member in head and shoulders against a simple background. Use an actual character still or clearly identified concept image."
+      "artDirection": "Choose the first person in their own working or living space. Preserve one characteristic gesture and use a head scale the other two can match."
     },
     {
       "type": "image",
       "id": "ensemble-second",
       "box": {
-        "x": 68,
-        "y": 10,
-        "w": 56,
-        "h": 46
+        "x": 65,
+        "y": 0,
+        "w": 62,
+        "h": 70
       },
-      "aspect": 1.22,
+      "aspect": 0.8857142857142857,
       "align": "center",
-      "anchor": "bottom",
+      "anchor": "top",
       "fit": "cover",
       "focal": [
         0.5,
-        0.42
+        0.39
       ],
-      "artDirection": "Match the first person’s head scale and eye height. Keep enough room on all sides for the same framing."
+      "artDirection": "Place the second person at the same eye height and head scale. Keep their individual gesture within the neighboring composition."
     },
     {
       "type": "image",
       "id": "ensemble-third",
       "box": {
-        "x": 128,
-        "y": 10,
-        "w": 56,
-        "h": 46
+        "x": 130,
+        "y": 0,
+        "w": 62,
+        "h": 70
       },
-      "aspect": 1.22,
+      "aspect": 0.8857142857142857,
       "align": "center",
-      "anchor": "bottom",
+      "anchor": "top",
       "fit": "cover",
       "focal": [
         0.5,
-        0.42
+        0.39
       ],
-      "artDirection": "Match the other two in distance and height so this character enters with the same weight."
+      "artDirection": "Place the third person on the same visual ground line, at the same head scale. Keep the lighting and distance consistent with the first two."
     },
     {
       "type": "text",
@@ -106,9 +107,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 68,
+        "y": 74,
         "w": 176,
-        "h": 32
+        "h": 26
       },
       "align": "left",
       "anchor": "bottom",
@@ -117,7 +118,7 @@
         "maxWords": 8,
         "placeholder": "Your film title",
         "example": "Night Shift at the Spare Sky",
-        "caveat": "Use the title as it appears on the script or project file."
+        "caveat": "Use the official project title. Keep individual cast names for the following page unless they are part of the title."
       }
     }
   ],
@@ -144,7 +145,7 @@
     "pictureCounts": [
       3
     ],
-    "rule": "Keep all portraits at an equal size, ratio and baseline. Change the whole framing together so no one becomes a lead by accident.",
+    "rule": "Hold equal picture cells and a shared edge. The narrow gaps should still read as the gaps between three people in the same world. Adjust their eyes and head sizes together.",
     "arrangements": [
       {
         "id": "cast-after-the-name",

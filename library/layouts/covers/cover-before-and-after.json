@@ -140,24 +140,32 @@
             "box": {
               "x": 8,
               "y": 8,
-              "w": 110,
+              "w": 102,
               "h": 22
             },
             "align": "left",
             "anchor": "top",
-            "aspect": 5
+            "aspect": 4.6,
+            "focal": [
+              0.5,
+              0.6
+            ]
           },
           {
             "id": "place-after",
             "box": {
               "x": 8,
               "y": 33,
-              "w": 135,
+              "w": 124,
               "h": 27
             },
             "align": "left",
             "anchor": "top",
-            "aspect": 5
+            "aspect": 4.6,
+            "focal": [
+              0.5,
+              0.6
+            ]
           },
           {
             "id": "film-title",

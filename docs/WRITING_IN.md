@@ -10,7 +10,9 @@ The ten recipes in [library/recipes](../library/recipes/) set the order before t
 
 The planner uses the slot budgets to compare layouts. It tries additional capacity and continuation pages at the same type size when copy runs long. Layout options for a page all carry the same passages, with a separate mapping for each choice. When the application supplies a physical fit check, each proposed slot assignment also has to pass that check. A word that still cannot fit remains available in the plan and gets a warning.
 
-Each choice and recipe page gives a reason. The current data contains 58 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Specific labels can open more expressive layouts. Use **Final action** after **Synopsis**, **Episode turn** after the episode it changes, or **Access limits** alongside **Access**. Use **Next season** and **Later seasons** after **Future seasons** to show how an idea grows. Continuous layouts keep the same copy together in a reading field.
+
+Each choice and recipe page gives a reason. The current data contains 71 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 
@@ -21,12 +23,12 @@ The expected block texts, labels, and beats are stored beside each sample's raw 
 | A Voice Below the Toll | 23 | 379 | 0 | 0 |
 | Carbon Season | 28 | 380 | 0 | 0 |
 | Juniper and the Weather Wardrobe | 24 | 368 | 0 | 0 |
-| Night Shift at the Spare Sky | 27 | 457 | 0 | 0 |
-| The Pool at Six | 24 | 361 | 0 | 0 |
+| Night Shift at the Spare Sky | 29 | 457 | 0 | 0 |
+| The Pool at Six | 25 | 361 | 0 | 0 |
 | The Second First Course | 23 | 355 | 0 | 0 |
-| The Tide Has a Timetable | 27 | 409 | 0 | 0 |
-| The Window for Exceptions | 26 | 337 | 0 | 0 |
-| **Total** | **202** | **3,045** | **0** | **0** |
+| The Tide Has a Timetable | 28 | 409 | 0 | 0 |
+| The Window for Exceptions | 27 | 337 | 0 | 0 |
+| **Total** | **207** | **3,045** | **0** | **0** |
 
 ## Share codes
 

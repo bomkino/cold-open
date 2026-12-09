@@ -6,7 +6,7 @@
   "purpose": "Tie a theme to the choice that brings it into view.",
   "rationale": {
     "beat": "The story’s recurring idea can be observed in a concrete action.",
-    "why_this_composition": "A wide frame stops partway across the canvas. The theme sits under its far edge and leads the reader back to the same detail with new information.",
+    "why_this_composition": "A single practical detail takes over half the page. The text looks at the same detail from beside the image and makes its consequence legible in words.",
     "use_when": "Use when one actual action is specific enough to carry the idea behind the film.",
     "avoid_when": "Choose the neutral theme page when the only still restates the mood.",
     "pairs_with": [
@@ -36,7 +36,7 @@
     "story",
     "themes"
   ],
-  "soul": "The text begins below the action, where a caption would begin, and tells the reader what the action costs instead.",
+  "soul": "A ferry bench, a tool or a key receives the visual weight normally reserved for the lead because the story shows who needs it.",
   "background": "paper",
   "layers": [
     {
@@ -45,18 +45,18 @@
       "box": {
         "x": 0,
         "y": 0,
-        "w": 132,
-        "h": 60
+        "w": 101,
+        "h": 108
       },
-      "aspect": 2.2,
+      "aspect": 0.93,
       "align": "left",
       "anchor": "top",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.56,
+        0.54
       ],
-      "artDirection": "A single action from the treatment with a visible consequence. Keep the person and evidence of the trade in frame."
+      "artDirection": "Choose one cleared shot of an ordinary object or action whose consequence matters. Keep the key evidence in frame."
     },
     {
       "type": "text",
@@ -65,10 +65,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 137,
-        "y": 14,
-        "w": 47,
-        "h": 27
+        "x": 112,
+        "y": 10,
+        "w": 72,
+        "h": 30
       },
       "align": "left",
       "anchor": "top",
@@ -87,13 +87,13 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 55,
-        "y": 69,
-        "w": 129,
-        "h": 30
+        "x": 112,
+        "y": 49,
+        "w": 72,
+        "h": 53
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 62,
@@ -105,87 +105,91 @@
   ],
   "axes": {
     "ratios": [
-      1.85,
-      2.2,
-      2.39
+      0.75,
+      0.93,
+      1.08
     ],
     "mirrors": [
       false,
       true
     ],
-    "rule": "The text begins below the visual action and continues into a clear paper field.",
+    "rule": "Keep the working object, person or physical evidence visible at every allowed crop. The type must remain outside the picture.",
     "arrangements": [
       {
         "id": "beneath-the-action",
-        "name": "Read under the action",
-        "why": "Keep an uninterrupted wide frame when the whole event explains the cost of the decision.",
-        "layers": [
-          {
-            "id": "observed-action",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 48
-            },
-            "aspect": 2.39,
-            "align": "center",
-            "anchor": "center"
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 64,
-              "w": 51,
-              "h": 31
-            }
-          },
-          {
-            "id": "action-and-meaning",
-            "box": {
-              "x": 65,
-              "y": 65,
-              "w": 119,
-              "h": 36
-            },
-            "anchor": "top"
-          }
-        ]
-      },
-      {
-        "id": "around-the-visible-detail",
-        "name": "Read beside one detail",
-        "why": "Use a tall view for an action whose physical consequence is clear in a narrow frame.",
+        "name": "A whole gesture above the reading",
+        "why": "Keep the full width of an action when both the person and the consequence have to be in view.",
         "layers": [
           {
             "id": "observed-action",
             "box": {
               "x": 0,
               "y": 0,
-              "w": 82,
-              "h": 108
+              "w": 139,
+              "h": 59
             },
-            "aspect": 0.76,
+            "aspect": 2.35,
             "align": "left",
             "anchor": "top"
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 94,
-              "y": 15,
-              "w": 90,
+              "x": 145,
+              "y": 12,
+              "w": 39,
+              "h": 32
+            }
+          },
+          {
+            "id": "action-and-meaning",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 176,
+              "h": 37
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "around-the-visible-detail",
+        "name": "The object looks back at the words",
+        "why": "Let the action or the specific evidence occupy the opposite edge while the author explains its real cost.",
+        "layers": [
+          {
+            "id": "observed-action",
+            "box": {
+              "x": 111,
+              "y": 0,
+              "w": 81,
+              "h": 108
+            },
+            "aspect": 0.75,
+            "align": "right",
+            "anchor": "top",
+            "focal": [
+              0.57,
+              0.52
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 94,
               "h": 18
             }
           },
           {
             "id": "action-and-meaning",
             "box": {
-              "x": 94,
-              "y": 39,
-              "w": 90,
-              "h": 58
+              "x": 8,
+              "y": 38,
+              "w": 93,
+              "h": 61
             },
             "anchor": "center"
           }

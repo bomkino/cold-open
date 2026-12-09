@@ -1,12 +1,14 @@
 import { resolve } from '../engine/index.ts';
+import { assignSampleArt } from '../engine/sample-art.ts';
+import type { SamplePicture } from '../engine/sample-art.ts';
 import type {
-  CanvasTokens, DeckRecipe, FontPair, GridTokens, ImageAsset, Layout, Mode, Palette, RoleTokens,
+  CanvasTokens, DeckRecipe, FontPair, GridTokens, Layout, Mode, Palette, RoleTokens,
   SampleProject, Scale, Slide, TypeRole,
 } from '../engine/index.ts';
 import { fontStyles, renderSlide } from '../render-html/index.ts';
 
 export interface Option { id: string; name: string }
-export interface SitePicture extends ImageAsset { beat?: string; standIn?: boolean }
+export type SitePicture = SamplePicture;
 
 export interface Catalog {
   palettes: Palette[];
@@ -73,19 +75,10 @@ export function availablePlates(catalog: Catalog, id: string): SitePicture[] {
   return [...preferred, ...Object.entries(catalog.plates).flatMap(([film, pictures]) => film === id ? [] : pictures)];
 }
 
-export function pictureAssignments(layout: Layout, pictures: readonly SitePicture[], preferred?: string, matchBeat = false): Record<string, SitePicture> {
+export function pictureAssignments(layout: Layout, pictures: readonly SitePicture[]): Record<string, SitePicture> {
   const available = [...new Map(pictures.map((picture) => [picture.src, picture])).values()];
   const frames = layout.layers.filter((layer) => layer.type === 'image');
-  const assigned: Record<string, SitePicture> = {};
-  for (const [index, frame] of frames.entries()) {
-    const requested = index === 0 && preferred ? available.findIndex(({ src }) => src === preferred) : -1;
-    const role = /character|portrait|close-face/.test(frame.id) ? 'character' : /style-frame|motion/.test(frame.id) ? 'style-frame' : layout.beat;
-    const suitable = matchBeat ? available.findIndex(({ beat }) => beat === role) : -1;
-    const availableIndex = requested >= 0 ? requested : Math.max(0, suitable);
-    const [picture] = available.splice(availableIndex, 1);
-    if (picture) assigned[frame.id] = picture;
-  }
-  return assigned;
+  return Object.fromEntries(frames.slice(0, available.length).map((frame, index) => [frame.id, available[index]]));
 }
 
 export function demoSlide(catalog: Catalog, layout: Layout, index = 0, palette?: Palette, pair?: FontPair, requestedMode: Mode = 'night', sampleId = 'the-pool-at-six', size: Scale['id'] = 'M'): Slide {
@@ -98,7 +91,7 @@ export function demoSlide(catalog: Catalog, layout: Layout, index = 0, palette?:
     return [layer.id, layer.teaching.maxWords ? value?.text ?? layer.teaching.example : layer.teaching.placeholder];
   }));
   const start = index % Math.max(assets.length, 1);
-  const pictures = pictureAssignments(layout, [...assets.slice(start), ...assets.slice(0, start), ...availablePlates(catalog, sampleId)], undefined, true);
+  const pictures = assignSampleArt(layout, [...assets.slice(start), ...assets.slice(0, start), ...availablePlates(catalog, sampleId)]);
   return resolve({ layout, palette: palette ?? catalog.palettes.find(({ id }) => id === 'pool-light') ?? catalog.palettes[0],
     fontPair: pair ?? catalog.pairs.find(({ id }) => id === 'instrument-dm') ?? catalog.pairs[0],
     scale: catalog.scales.find(({ id }) => id === size) ?? catalog.scales[0], mode, canvas: catalog.canvas,

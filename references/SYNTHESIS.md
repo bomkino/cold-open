@@ -15,3 +15,4 @@
 13. Use the filmmaker’s own stills for claims about people or places. Let a cleared rail, wood, or other texture serve as visual direction while it awaits a real still. [PS-07, PS-08](README.md)
 14. Make the connection from pasted copy to a page visible and correctable. Offer the options that fit the current slot and image count. [CA-01, CA-02, CA-05](README.md)
 15. Judge the neutral surfaces and faces before the accent. A warm lamp can stay warm where it falls while white tiles and nearby gray materials retain a believable baseline. [CG-12](README.md)
+16. Learn from a print’s optical staging. Give the primary action its own scale and put practical details where they belong. One ordinary artifact can set the page’s whole composition. [EG-03, TD-15](README.md)

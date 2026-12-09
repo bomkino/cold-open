@@ -1,19 +1,19 @@
 {
   "id": "synopsis-direct-sequence",
   "family": "story",
-  "name": "A direct synopsis",
+  "name": "The last action",
   "beat": "synopsis",
-  "purpose": "Give action and consequence a short, readable column.",
+  "purpose": "Give the last action the weight of a cut.",
   "rationale": {
-    "beat": "Follow the writer through the short sequence of decisions and see who remains at the end.",
-    "why_this_composition": "One substantial measure holds the opening and ending within the same reading field. A strong upper heading uses the same edge so there is no jump between labels and copy.",
-    "use_when": "Use for a short synopsis with a clear turn and no more than one change of place.",
-    "avoid_when": "Use the continuous synopsis or continuation pages for a long treatment, an album of stills, or multiple plot lines.",
+    "beat": "Give the last action the weight of a cut.",
+    "why_this_composition": "The synopsis holds the set-up against the margin. The final action hits a different register at the bottom, where the color field changes with it.",
+    "use_when": "Use when the writing supplies a separate final action that changes the scene.",
+    "avoid_when": "Keep a continuous synopsis together when the ending needs more context or carries a spoiler.",
     "pairs_with": [
       "creator-first-underwater",
       "tone-in-close-up"
     ],
-    "teaches": "Name the people who arrive and make the consequence of the last choice clear.",
+    "teaches": "Put the supplied ending after a Final action label. Name what somebody does.",
     "precedent": [
       "original"
     ]
@@ -36,31 +36,44 @@
   ],
   "tags": [
     "story",
-    "short-synopsis"
+    "short-synopsis",
+    "copy-gated"
   ],
-  "soul": "A single, substantial reading column gives the choice and the result equal weight.",
+  "soul": "The reader reaches the end of the synopsis the instant the room changes color.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "closing-field",
+      "box": {
+        "x": 0,
+        "y": 63,
+        "w": 192,
+        "h": 45
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "role": "label",
+      "color": "ink-muted",
       "box": {
-        "x": 22,
-        "y": 14,
-        "w": 150,
-        "h": 13
+        "x": 10,
+        "y": 12,
+        "w": 100,
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
-        "minWords": 1,
+        "minWords": 0,
         "maxWords": 8,
         "placeholder": "Synopsis",
         "example": "Synopsis",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Choose a heading that tells the reader what follows."
       }
     },
     {
@@ -70,79 +83,149 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 22,
-        "y": 36,
-        "w": 116,
-        "h": 62
+        "x": 10,
+        "y": 26,
+        "w": 138,
+        "h": 34
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 102,
-        "placeholder": "Give the central decision and what changes for the people in the scene.",
-        "example": "Rory and Penn join the last swim. All four are still in the pool when Mara cuts the pump.",
-        "caveat": "Make the link from the choice to the consequence clear and keep the actual character names."
+        "maxWords": 60,
+        "placeholder": "Set up the choice in one or two sentences.",
+        "example": "On Mara’s last shift at Brookstep, Ludo arrives in his trunks. He turns out to be a strong swimmer. Rory and Penn join them.",
+        "caveat": "Keep the setup specific and leave the action that closes it for the last line."
+      }
+    },
+    {
+      "type": "text",
+      "id": "last-action",
+      "beat": "synopsis-coda",
+      "role": "title",
+      "color": "accent-ink",
+      "box": {
+        "x": 10,
+        "y": 75,
+        "w": 174,
+        "h": 24
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 16,
+        "placeholder": "Write the final action as its own line.",
+        "example": "Then Mara cuts the pool’s pump.",
+        "caveat": "Use the supplied action. A spoiler may need to stay out of a public deck."
       }
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "expansive"
+    "mirrors": [
+      false,
+      true
     ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the heading and continuous reading measure on a clear, common edge.",
+    "rule": "Keep the last action inside the color field.",
     "arrangements": [
       {
         "id": "left-spine",
-        "name": "Opening reading edge",
-        "why": "The early page aligns with the first title and the final ask when the deck uses a common left spine.",
+        "name": "High cut",
+        "why": "The final action needs enough room for two full lines.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "closing-field",
             "box": {
-              "x": 8,
-              "y": 14,
-              "w": 162,
-              "h": 13
+              "x": 0,
+              "y": 59,
+              "w": 192,
+              "h": 49
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 10,
+              "y": 69,
+              "w": 174,
+              "h": 32
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 36,
-              "w": 112,
-              "h": 62
+              "x": 10,
+              "y": 25,
+              "w": 138,
+              "h": 31
             }
           }
         ]
       },
       {
         "id": "wider-account",
-        "name": "Wider reading measure",
-        "why": "A longer synopsis needs a slightly wider line when the reader is on a small screen.",
+        "name": "Wide setup",
+        "why": "A longer setup reads across a wide field before the cutoff.",
         "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 20,
+              "y": 24,
+              "w": 160,
+              "h": 36
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 15,
-              "y": 13,
-              "w": 160,
-              "h": 13
+              "x": 20,
+              "y": 10,
+              "w": 145,
+              "h": 8
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 20,
+              "y": 80,
+              "w": 164,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "low-ending",
+        "name": "Delayed ending",
+        "why": "Let a brief setup sit in an open field before the final movement.",
+        "layers": [
+          {
+            "id": "closing-field",
+            "box": {
+              "x": 0,
+              "y": 73,
+              "w": 192,
+              "h": 35
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 35,
+              "y": 80,
+              "w": 148,
+              "h": 21
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 15,
-              "y": 34,
-              "w": 147,
-              "h": 63
+              "x": 10,
+              "y": 27,
+              "w": 122,
+              "h": 41
             }
           }
         ]

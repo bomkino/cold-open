@@ -1,0 +1,299 @@
+{
+  "id": "person-casting-attachments",
+  "family": "people",
+  "name": "Which roles are attached",
+  "beat": "casting",
+  "purpose": "Keep confirmed attachment, permission to name and open casting visible.",
+  "rationale": {
+    "beat": "A project has a role with a confirmed attachment while other roles or public billing remain open.",
+    "why_this_composition": "One line says what can be shared about the confirmed role. The other sits after a clear break and names what is still open.",
+    "use_when": "Use only when the maker supplies a confirmed status and can state its public credit limits.",
+    "avoid_when": "Choose casting references when the page is about qualities or possibilities still being explored.",
+    "pairs_with": [
+      "casting-confirmed",
+      "person-casting-reference"
+    ],
+    "teaches": "State attachment and permission separately. Preserve the difference between confirmed and open.",
+    "precedent": [
+      "FD-14",
+      "EG-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "casting",
+    "source-needed"
+  ],
+  "soul": "The open roles get their own text, so they cannot take on the leading line’s status.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Which roles are attached",
+        "example": "Which roles are attached",
+        "caveat": "Choose a heading that describes what the page shows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "confirmed-label",
+      "beat": "confirmed-label",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 38,
+        "h": 11
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Confirmed role",
+        "example": "Confirmed role",
+        "caveat": "Keep the label consistent with the supplied text."
+      }
+    },
+    {
+      "type": "text",
+      "id": "confirmed-status",
+      "beat": "casting",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 53,
+        "y": 31,
+        "w": 131,
+        "h": 24
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 52,
+        "placeholder": "Name the confirmed role and whether its performer can be credited.",
+        "example": "Example status: lead attached. Public billing permission pending.",
+        "caveat": "Use only a supplied confirmed status. Leave out names without permission."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "status-break",
+      "box": {
+        "x": 8,
+        "y": 58,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "open-label",
+      "beat": "open-label",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 67,
+        "w": 38,
+        "h": 11
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Still open",
+        "example": "Still open",
+        "caveat": "Keep the label consistent with the supplied text."
+      }
+    },
+    {
+      "type": "text",
+      "id": "remaining-status",
+      "beat": "casting-open-status",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 53,
+        "y": 64,
+        "w": 131,
+        "h": 33
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 51,
+        "placeholder": "Identify the roles or credit details that are still open.",
+        "example": "Example status: supporting roles remain open.",
+        "caveat": "Leave this field blank if the maker supplied no separate open status."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "arrangements": [
+      {
+        "id": "two-casting-columns",
+        "name": "Compare attached and open roles",
+        "why": "Use two balanced fields when casting is the decision the reader came to the page to make.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 172,
+              "h": 17
+            }
+          },
+          {
+            "id": "confirmed-label",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 80,
+              "h": 11
+            }
+          },
+          {
+            "id": "confirmed-status",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 80,
+              "h": 53
+            }
+          },
+          {
+            "id": "status-break",
+            "box": {
+              "x": 96,
+              "y": 31,
+              "w": 1,
+              "h": 69
+            }
+          },
+          {
+            "id": "open-label",
+            "box": {
+              "x": 104,
+              "y": 31,
+              "w": 80,
+              "h": 11
+            }
+          },
+          {
+            "id": "remaining-status",
+            "box": {
+              "x": 104,
+              "y": 46,
+              "w": 80,
+              "h": 53
+            }
+          }
+        ]
+      },
+      {
+        "id": "attachment-above-room",
+        "name": "Attachment first, then room to cast",
+        "why": "Use one wide list when the precise terms of an attachment are more substantial than the remaining open options.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 43,
+              "h": 31
+            }
+          },
+          {
+            "id": "confirmed-label",
+            "box": {
+              "x": 57,
+              "y": 10,
+              "w": 127,
+              "h": 9
+            }
+          },
+          {
+            "id": "confirmed-status",
+            "box": {
+              "x": 57,
+              "y": 22,
+              "w": 127,
+              "h": 30
+            }
+          },
+          {
+            "id": "status-break",
+            "box": {
+              "x": 57,
+              "y": 56,
+              "w": 127,
+              "h": 1
+            }
+          },
+          {
+            "id": "open-label",
+            "box": {
+              "x": 57,
+              "y": 61,
+              "w": 127,
+              "h": 9
+            }
+          },
+          {
+            "id": "remaining-status",
+            "box": {
+              "x": 57,
+              "y": 74,
+              "w": 127,
+              "h": 28
+            }
+          }
+        ]
+      }
+    ],
+    "rule": "Keep confirmed and open copy in separate native editable fields, including a visible qualification."
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "id": "story-information-gap",
+  "family": "story",
+  "name": "Who knows first",
+  "beat": "story",
+  "purpose": "Show what the viewer knows before a character can act on it.",
+  "rationale": {
+    "beat": "A significant detail enters the film before it reaches someone inside the story.",
+    "why_this_composition": "The viewer’s knowledge gets a separate surface. The other field stays in normal reading color, so the two accounts stay distinguishable even when their events happen together.",
+    "use_when": "Use when the screenplay makes the sequence of knowing explicit.",
+    "avoid_when": "Choose the incident ledger for a straightforward chronology of events everyone experiences in the same order.",
+    "pairs_with": [
+      "story-ending-withheld",
+      "opening-directing-one-choice"
+    ],
+    "teaches": "Point to the actual sight, sound or record the viewer gets early, and say who sees it later.",
+    "precedent": [
+      "FD-07",
+      "TD-06"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story",
+    "source-needed"
+  ],
+  "soul": "The audience’s knowledge changes the color of its part of the page before the other account can catch up.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "viewer-field",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 83,
+        "h": 65
+      },
+      "shape": "rect",
+      "color": "ink"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Who knows first",
+        "example": "Who knows first",
+        "caveat": "Choose a heading that describes what the page shows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "viewer-label",
+      "beat": "viewer-label",
+      "role": "label",
+      "color": "paper",
+      "box": {
+        "x": 14,
+        "y": 41,
+        "w": 70,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "What the viewer knows",
+        "example": "What the viewer knows",
+        "caveat": "Keep the label consistent with the supplied text."
+      }
+    },
+    {
+      "type": "text",
+      "id": "viewer-knowledge",
+      "beat": "story",
+      "role": "body",
+      "color": "paper",
+      "box": {
+        "x": 14,
+        "y": 55,
+        "w": 70,
+        "h": 39
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 48,
+        "placeholder": "Give the detail the film reveals to the viewer first.",
+        "example": "Cera writes the date down as the girl gives it. The audience reads it in the interval before any of the crew does.",
+        "caveat": "Say what the screenplay lets the audience know."
+      }
+    },
+    {
+      "type": "text",
+      "id": "character-label",
+      "beat": "character-label",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 107,
+        "y": 41,
+        "w": 70,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "What the characters know",
+        "example": "What the characters know",
+        "caveat": "Keep the label consistent with the supplied text."
+      }
+    },
+    {
+      "type": "text",
+      "id": "character-knowledge",
+      "beat": "character-knowledge",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 107,
+        "y": 55,
+        "w": 77,
+        "h": 39
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 48,
+        "placeholder": "Give what the character can actually know at this point.",
+        "example": "The crew sees a girl step out of the reflection. The date she gives Cera is still out of their sight.",
+        "caveat": "Only add information the writer has supplied."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "arrangements": [
+      {
+        "id": "frame-then-character",
+        "name": "The viewer’s information above the characters",
+        "why": "Keep both accounts wide and use the viewer’s surface first when readers should learn the detail in film order.",
+        "layers": [
+          {
+            "id": "viewer-field",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 176,
+              "h": 36
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 169,
+              "h": 16
+            }
+          },
+          {
+            "id": "viewer-label",
+            "box": {
+              "x": 14,
+              "y": 28,
+              "w": 161,
+              "h": 9
+            }
+          },
+          {
+            "id": "viewer-knowledge",
+            "box": {
+              "x": 14,
+              "y": 39,
+              "w": 163,
+              "h": 21
+            }
+          },
+          {
+            "id": "character-label",
+            "box": {
+              "x": 14,
+              "y": 66,
+              "w": 161,
+              "h": 9
+            }
+          },
+          {
+            "id": "character-knowledge",
+            "box": {
+              "x": 14,
+              "y": 77,
+              "w": 161,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "viewer-in-the-margin",
+        "name": "A reveal in the margin",
+        "why": "Put the viewer’s detail in a distinct inset when the character’s experience needs the main reading field.",
+        "layers": [
+          {
+            "id": "viewer-field",
+            "box": {
+              "x": 119,
+              "y": 25,
+              "w": 65,
+              "h": 75
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 105,
+              "h": 18
+            }
+          },
+          {
+            "id": "viewer-label",
+            "box": {
+              "x": 124,
+              "y": 32,
+              "w": 54,
+              "h": 10
+            }
+          },
+          {
+            "id": "viewer-knowledge",
+            "box": {
+              "x": 124,
+              "y": 46,
+              "w": 54,
+              "h": 49
+            }
+          },
+          {
+            "id": "character-label",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 101,
+              "h": 10
+            }
+          },
+          {
+            "id": "character-knowledge",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 101,
+              "h": 46
+            }
+          }
+        ]
+      }
+    ],
+    "rule": "Keep the viewer’s text wholly inside its color field and keep the two accounts distinguishable."
+  }
+}

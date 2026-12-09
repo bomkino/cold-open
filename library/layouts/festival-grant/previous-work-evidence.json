@@ -1,21 +1,24 @@
 {
   "id": "previous-work-evidence",
   "family": "festival-grant",
-  "name": "Earlier work in context",
+  "name": "One prior work sample",
   "beat": "previous-work",
-  "purpose": "The project name and relevance stay adjacent in one text field.",
+  "purpose": "Let one attributable work sample show a capability relevant to the proposed film.",
   "rationale": {
-    "beat": "Use when a selected prior work supports the new proposal.",
-    "why_this_composition": "The project name and relevance stay adjacent in one text field. No borrowed image distracts from the specific evidence a reader is evaluating.",
-    "use_when": "Use when a selected prior work supports the new proposal.",
-    "avoid_when": "Avoid a long list of badges, citations or unverified credits.",
+    "beat": "Identify one earlier work, show a still or artifact the maker can use, and explain the personal contribution that belongs in this deck.",
+    "why_this_composition": "The contact-print matte keeps the exact source next to the sample. An independent text field gives the piece its title and context. The design values an attributable bit of work over a silent gallery of impressions.",
+    "use_when": "A filmmaker can show licensed material from one earlier project and explain a specific craft decision or responsibility.",
+    "avoid_when": "A pitch still can be shared as a look study when its status is clear. A credit list needs to stand on its own if there is no attributable image.",
+    "teaches": "Connect a piece of evidence to your particular responsibility. Credit the source and distinguish an illustration from a prior credit.",
     "pairs_with": [
-      "grant-purpose-field",
-      "team-credit-column"
+      "one-deliverable-in-frame",
+      "artist-note-at-work",
+      "person-in-their-own-words"
     ],
-    "teaches": "Include only credits and links you can share publicly.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#pictures",
+      "https://www.posterhouse.org/exhibition/the-push-pin-legacy/"
     ]
   },
   "deckTypes": [
@@ -37,29 +40,104 @@
   "tags": [
     "festival-grant"
   ],
-  "soul": "A credit has space for a description of the actual work it supports.",
+  "soul": "The image sits in a contact print with its source attached to the physical frame.",
   "background": "paper",
   "layers": [
     {
-      "type": "text",
-      "id": "page-heading",
-      "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "type": "shape",
+      "id": "print-matte",
       "box": {
         "x": 8,
         "y": 12,
-        "w": 175,
-        "h": 12
+        "w": 110,
+        "h": 81
+      },
+      "shape": "rect",
+      "color": "ink"
+    },
+    {
+      "type": "image",
+      "id": "credited-frame",
+      "box": {
+        "x": 10,
+        "y": 14,
+        "w": 106,
+        "h": 71
+      },
+      "aspect": 1.66,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show an image, excerpt image, or approved artifact from the project named on this page. Keep it alongside its credit."
+    },
+    {
+      "type": "text",
+      "id": "work-source",
+      "beat": "work-source",
+      "role": "caption",
+      "color": "paper",
+      "box": {
+        "x": 13,
+        "y": 86,
+        "w": 100,
+        "h": 7
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
+        "placeholder": "Source and credit",
+        "example": "Illustrative study",
+        "caveat": "Give the source and the credit for this specific image."
+      }
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 127,
+        "y": 18,
+        "w": 57,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
         "placeholder": "Previous work",
         "example": "Previous work",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Match the section heading to the reader’s task."
+      }
+    },
+    {
+      "type": "text",
+      "id": "prior-title",
+      "beat": "prior-title",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 127,
+        "y": 30,
+        "w": 57,
+        "h": 29
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Project title",
+        "example": "Pool ladder camera study",
+        "caveat": "Use the actual project title, or accurately name an exercise or study."
       }
     },
     {
@@ -69,19 +147,19 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 34,
-        "w": 155,
-        "h": 61
+        "x": 127,
+        "y": 61,
+        "w": 57,
+        "h": 42
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 145,
-        "placeholder": "Name one relevant earlier work and your role in it.",
-        "example": "The director made a short that follows a single room from opening to closing.",
-        "caveat": "Include only credits and links you can share publicly."
+        "maxWords": 26,
+        "placeholder": "Name your role and what this exact piece of work shows.",
+        "example": "A photograph can show how a filmmaker staged one practical action in a room. Use a piece from your own work and describe what you did.",
+        "caveat": "Use cleared work. State your own role precisely and identify any illustrative stand-in."
       }
     }
   ],
@@ -90,79 +168,314 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the source attached to the sample’s matte and its title and context in the separate reading field.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Give each real prior credit a common edge with its explanation.",
+        "name": "Panoramic contact print",
+        "why": "Let the work use the full upper field while source and note remain on its reading line.",
         "layers": [
+          {
+            "id": "print-matte",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 58
+            }
+          },
+          {
+            "id": "credited-frame",
+            "box": {
+              "x": 10,
+              "y": 8,
+              "w": 172,
+              "h": 48
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 13,
+              "y": 57,
+              "w": 166,
+              "h": 7
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 69,
+              "w": 52,
+              "h": 8
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 65,
+              "h": 25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 80,
+              "y": 70,
+              "w": 104,
+              "h": 32
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "An inset field leaves room to give one previous project its full context.",
+        "name": "Print beside a longer credit note",
+        "why": "Give the source join a compact matte and reserve a clear long reading lane.",
         "layers": [
+          {
+            "id": "print-matte",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 91,
+              "h": 78
+            }
+          },
+          {
+            "id": "credited-frame",
+            "box": {
+              "x": 10,
+              "y": 17,
+              "w": 87,
+              "h": 68
+            },
+            "aspect": 1.33
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 13,
+              "y": 86,
+              "w": 81,
+              "h": 7
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 110,
+              "y": 11,
+              "w": 74,
+              "h": 8
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 110,
+              "y": 21,
+              "w": 74,
+              "h": 25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 110,
+              "y": 48,
+              "w": 74,
+              "h": 53
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Work sample at the right edge",
+        "why": "Open the page with the title and reading note so the reader arrives at the evidence with its context.",
         "layers": [
+          {
+            "id": "print-matte",
+            "box": {
+              "x": 89,
+              "y": 10,
+              "w": 95,
+              "h": 86
+            }
+          },
+          {
+            "id": "credited-frame",
+            "box": {
+              "x": 91,
+              "y": 12,
+              "w": 91,
+              "h": 76
+            },
+            "aspect": 1.33
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 94,
+              "y": 89,
+              "w": 85,
+              "h": 7
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
+              "y": 14,
+              "w": 73,
+              "h": 8
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 73,
+              "h": 26
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 73,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "exhibit-slip",
+        "name": "Print slightly beyond the title",
+        "why": "Use an offset print and separate the actual work title from its contribution note.",
+        "layers": [
+          {
+            "id": "print-matte",
+            "box": {
+              "x": 79,
+              "y": 6,
+              "w": 105,
+              "h": 53
+            }
+          },
+          {
+            "id": "credited-frame",
+            "box": {
+              "x": 81,
+              "y": 8,
+              "w": 101,
+              "h": 43
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 84,
+              "y": 52,
+              "w": 95,
+              "h": 7
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 61,
+              "h": 8
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 61,
               "h": 32
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 26,
+              "y": 65,
+              "w": 150,
+              "h": 37
+            }
+          }
+        ]
+      },
+      {
+        "id": "counterprint",
+        "name": "Work sample under the heading",
+        "why": "Keep a broad contribution note beside a focused image with a firm header.",
+        "layers": [
+          {
+            "id": "print-matte",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 86,
+              "h": 64
+            }
+          },
+          {
+            "id": "credited-frame",
+            "box": {
+              "x": 10,
+              "y": 38,
+              "w": 82,
+              "h": 54
+            },
+            "aspect": 1.66
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 13,
+              "y": 93,
+              "w": 76,
+              "h": 7
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 168,
+              "h": 10
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 168,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 103,
+              "y": 43,
+              "w": 81,
+              "h": 56
             }
           }
         ]

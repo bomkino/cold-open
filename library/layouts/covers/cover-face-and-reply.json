@@ -125,7 +125,11 @@
             },
             "align": "right",
             "anchor": "bottom",
-            "aspect": 1.9
+            "aspect": 1.9,
+            "focal": [
+              0.55,
+              0.3
+            ]
           },
           {
             "id": "film-title",

@@ -3,14 +3,14 @@ import { chromium } from 'playwright';
 import { toHex, hexToRgb } from '../src/color/index.ts';
 import { articleHtml, contactSheet, routeAssets, selectArt, settled } from './contact-sheet.mjs';
 import { fitSlide, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
-import { readJson } from './schema.mjs';
+import { sampleArtSources } from './sample-art.mjs';
 
 const library = await loadLibrary();
 const metrics = await loadFaces(library.pairs);
 const palette = library.palettes.find(({ id }) => id === 'pool-light');
 const pair = library.pairs.find(({ id }) => id === 'instrument-dm');
 const project = library.samples.find(({ id }) => id === 'the-pool-at-six');
-const pictures = await readJson('library/images/manifest.json');
+const pictures = await sampleArtSources();
 const scale = library.scales.find(({ id }) => id === 'M');
 const layouts = ['cover-title-on-color', 'logline-page-turn', 'tone-in-close-up']
   .map((id) => library.layouts.find((layout) => layout.id === id));

@@ -6,9 +6,9 @@
   "purpose": "Define two useful properties of a music reference without promising a track.",
   "rationale": {
     "beat": "Define two useful properties of a music reference without promising a track.",
-    "why_this_composition": "A short listening brief starts high and wide. Two lower notes sit on an open baseline, giving rhythm and texture equally readable fields without boxes or bars.",
-    "use_when": "The reader cannot listen while using the deck, or music rights are still unresolved.",
-    "avoid_when": "A track name with no audible instruction gives the editor and composer little to act on.",
+    "why_this_composition": "The playable rhythmic instruction enters in display-scale type and stops. The full listening brief starts farther down the page. A close photograph holds one ordinary sound that would still be there in the gap, with the texture note placed beside it.",
+    "use_when": "Use when the applicable reference is a specific instruction for timing, physical texture, or the sound of the room.",
+    "avoid_when": "Use a different layout when the reader needs a recording, a music clearance note, or several unrelated reference tracks.",
     "pairs_with": [
       "voice-score-enters",
       "look-reference-in-words"
@@ -34,23 +34,22 @@
   ],
   "tags": [
     "sound",
-    "music-reference",
-    "words-only"
+    "music-reference"
   ],
-  "soul": "The two auditory instructions are legible even when a file or a link is unavailable.",
+  "soul": "The eye has to wait for the second beat while the room remains audible.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "label",
       "color": "ink",
       "box": {
         "x": 8,
         "y": 9,
-        "w": 160,
-        "h": 15
+        "w": 108,
+        "h": 16
       },
       "align": "left",
       "anchor": "top",
@@ -70,9 +69,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 26,
-        "w": 149,
-        "h": 41
+        "y": 60,
+        "w": 108,
+        "h": 45
       },
       "align": "left",
       "anchor": "top",
@@ -85,35 +84,22 @@
       }
     },
     {
-      "type": "shape",
-      "id": "comparison-line",
-      "box": {
-        "x": 8,
-        "y": 68,
-        "w": 176,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "rule",
-      "opacity": 1
-    },
-    {
       "type": "text",
       "id": "rhythm",
       "beat": "music-rhythm",
-      "role": "body",
+      "role": "quote",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 73,
-        "w": 80,
-        "h": 27
+        "y": 26,
+        "w": 87,
+        "h": 32
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 38,
+        "maxWords": 15,
         "placeholder": "Describe the useful rhythmic property in a sentence.",
         "example": "Let the second beat arrive after the body expects it.",
         "caveat": "Use relative timing unless an actual cue sets the tempo."
@@ -126,10 +112,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 100,
-        "y": 73,
-        "w": 84,
-        "h": 27
+        "x": 124,
+        "y": 68,
+        "w": 60,
+        "h": 36
       },
       "align": "left",
       "anchor": "top",
@@ -140,6 +126,25 @@
         "example": "Keep the lower strings close enough to hear the bow return.",
         "caveat": "Name a specific recording as a reference until you have its rights."
       }
+    },
+    {
+      "type": "image",
+      "id": "listening-detail",
+      "box": {
+        "x": 123,
+        "y": 0,
+        "w": 69,
+        "h": 63
+      },
+      "aspect": 1.1,
+      "fit": "cover",
+      "align": "right",
+      "anchor": "top",
+      "focal": [
+        0.6,
+        0.54
+      ],
+      "artDirection": "A close view of a real story object or room detail the audience hears between beats. Keep the source small enough to feel close without illustrating a music track."
     }
   ],
   "axes": {
@@ -156,109 +161,115 @@
       "top",
       "bottom"
     ],
-    "rule": "Place the listening brief above both comparisons. Maintain the two independent notes on one baseline.",
+    "rule": "Put the rhythmic instruction on the first reading line. Keep the brief intact, the texture separate, and the image grounded in an audible detail from the scene.",
     "arrangements": [
       {
         "id": "listening-columns",
-        "name": "Brief and two listening notes",
-        "why": "Leave the listening brief at the far left and stack the separate rhythm and texture notes beside it.",
+        "name": "Hold the image until the second beat",
+        "why": "Keep the image at the bottom of the facing field, so the graphic pause is visible after the large cue.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 112,
-              "h": 15
+              "w": 105,
+              "h": 16
+            }
+          },
+          {
+            "id": "rhythm",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 108,
+              "h": 30
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 86,
-              "h": 66
-            }
-          },
-          {
-            "id": "comparison-line",
-            "box": {
-              "x": 99,
-              "y": 33,
-              "w": 1,
-              "h": 67
-            }
-          },
-          {
-            "id": "rhythm",
-            "box": {
-              "x": 105,
-              "y": 35,
-              "w": 79,
-              "h": 28
+              "y": 61,
+              "w": 108,
+              "h": 43
             }
           },
           {
             "id": "texture",
             "box": {
-              "x": 105,
-              "y": 70,
-              "w": 79,
-              "h": 30
+              "x": 126,
+              "y": 10,
+              "w": 58,
+              "h": 35
             }
+          },
+          {
+            "id": "listening-detail",
+            "box": {
+              "x": 123,
+              "y": 49,
+              "w": 69,
+              "h": 59
+            },
+            "aspect": 1.18,
+            "align": "right",
+            "anchor": "bottom"
           }
         ]
       },
       {
         "id": "short-listening-line",
-        "name": "Broad brief and matched notes",
-        "why": "Hold the briefing paragraph low enough to lead straight into two matched comparison fields after a quiet top margin.",
+        "name": "Let the cue come after the frame",
+        "why": "Allow a small listening image to establish the room before the instruction arrives at a lower origin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 12,
-              "w": 132,
-              "h": 15
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 27,
-              "y": 37,
-              "w": 157,
-              "h": 32
-            }
-          },
-          {
-            "id": "comparison-line",
-            "box": {
-              "x": 27,
-              "y": 72,
-              "w": 157,
-              "h": 1
+              "y": 10,
+              "w": 89,
+              "h": 16
             }
           },
           {
             "id": "rhythm",
             "box": {
-              "x": 27,
-              "y": 77,
-              "w": 74,
-              "h": 26
+              "x": 17,
+              "y": 38,
+              "w": 158,
+              "h": 28
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 116,
+              "h": 36
             }
           },
           {
             "id": "texture",
             "box": {
-              "x": 109,
-              "y": 77,
-              "w": 75,
-              "h": 26
+              "x": 131,
+              "y": 69,
+              "w": 53,
+              "h": 36
             }
+          },
+          {
+            "id": "listening-detail",
+            "box": {
+              "x": 103,
+              "y": 0,
+              "w": 89,
+              "h": 34
+            },
+            "aspect": 2.39,
+            "align": "right",
+            "anchor": "top"
           }
         ]
       }

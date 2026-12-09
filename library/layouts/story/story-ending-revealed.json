@@ -167,7 +167,11 @@
             },
             "aspect": 0.62,
             "align": "left",
-            "anchor": "top"
+            "anchor": "top",
+            "focal": [
+              0.76,
+              0.5
+            ]
           },
           {
             "id": "page-heading",

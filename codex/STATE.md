@@ -13,6 +13,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - RUN_START: 2026-12-09 18:04:02 UTC
 - Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
 - Run ends: 2026-12-10 06:04:02 UTC
+- Hourly recovery heartbeat scheduled in this thread, 20:04 UTC through the cutoff. It reads checkpoints and reports a stale run or the morning report. The active session owns edits and pushes.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
@@ -25,10 +26,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 |---|---|---|---|
 | 2026-12-09 18:04:02 | Current Codex session (exact runtime settings unverified) | 0.1 | Setup complete from the previous session; began at brief revision `3f5d113`. |
 | 2026-12-09 18:51:54 | Current Codex session | 5.3 | Shell transport reconnected. Confirmed the same worktree and checkpoint `71ad6ff`. |
+| 2026-12-09 19:27:30 | Current Codex session | 5.4 | Resumed from compaction at pushed checkpoint `b459a51`. Verified the completed native deck proof and clean-checkout browser reports. |
 
 ## Now
 
-- 5.4: Review the master bank and kept variants. Fill the remaining family counts and re-run the cull after the current fit changes. Layout has priority. Image batches run in parallel.
+- 5.4 and 12.1: Continue the print-size review, keeping layouts first and background images in parallel. Next do the contents, contact and quiet utility pages. Fix source-to-picture proof bindings, review all kept layouts by family, and close the variant deficits with real alternatives.
 
 ## Phases
 
@@ -52,18 +54,18 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
-  - [ ] 5.2 masters: covers 24/24 authored · openers _/10 · story _/16 · people _/16 · world _/16 · sound _/4 · facts _/14 · documentary _/8 · festival _/8 · spares _/8 · wildcards _/10 · new families _ (150 authored at this checkpoint; gauntlets underway)
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,383 kept in the latest complete cull
+  - [ ] 5.2 masters authored: covers 25/24 · openers 12/10 · story 16/16 · people 16/16 · world 19/16 · sound 4/4 · facts 14/14 · documentary 9/8 · festival 8/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 167 authored masters need their final family gauntlets.
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,481 kept in the latest complete cull
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
-  - [x] 36 palettes · [x] 26 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [ ] specimen and palette sheets
+  - [x] 36 palettes · [x] 26 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [x] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
   - [x] recipes (9 + one-sheet) · [x] genre logic (18/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (over 120) · [x] share code · [x] paste test (found/misplaced/lost)
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [ ] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [ ] look bibles (8) · [ ] prompts (all slots) · [ ] pictures _/240 (or fallback IMAGE_BATCH.md) · [ ] wired into sample decks
+  - [x] look bibles (8) · [ ] prompts for slots in the growing bank · [ ] pictures 153/240 (or fallback IMAGE_BATCH.md) · [ ] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -95,7 +97,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Browser editor handed back nine routes and editable files for all eight samples.
 - Two designers delivered further family sets; reviewed evidence and fixes are landing.
 - Variant builder is improving actual composition changes after the first cull.
-- 53 generated stills in the manifest. Second image batch and complete prompt bank are in progress.
+- 153 generated stills in the manifest at this checkpoint. A further reviewed shard is ready to merge. The engine matches the film’s intended slot and aperture and rotates distinct images when suitable. Imagers have a separate native cover, archive and material batch ongoing.
+- Covers, story and people, facts and application pages are being revised against the new print standard. A fresh critic is ranking the weakest across the bank.
 
 ## Evidence log
 
@@ -152,6 +155,17 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 19:23 UTC · 7 · The sample synopsis now names the other two characters before the cut. The corpus still preserves every block exactly and has 3,045 words across 202 annotated blocks.
 - 2026-12-09 19:23 UTC · 8b · The current art manifest includes 53 individually reviewed stills. New direction uses clean neutral materials, an action already underway and warmth localized to an actual light source.
 - 2026-12-09 19:23 UTC · 11 · A reproducible browser harness checked all nine routes at four widths, with a mobile keyboard path from the home form to a valid PPTX. The first-five visual review is continuing.
+
+- 2026-12-09 19:35 UTC · 4.6 · Re-rendered the 25 covers in day and night. No browser or metric fit exceptions. Picture text sampled at 9.65:1 minimum on the selected artwork.
+- 2026-12-09 19:35 UTC · 5.2 · Added twelve story, people, facts, festival and wildcard masters. All family authored counts met. The six facts, festival and wildcard additions had 84 native proofs and kept five options apiece in a scoped cull.
+- 2026-12-09 19:35 UTC · 6.4 · Regenerated the 216 day and night palette proofs and 26 title/body proofs after separating the silver-and-plum palette. No fit issues.
+- 2026-12-09 19:35 UTC · 8b · Added 32 stills and retired two earlier frames after checking amber tint on stainless and white fabrics. The approved count is 83. A two-test regression covers crop- and source-aware sample picture assignments.
+- 2026-12-09 19:35 UTC · 9 · Short format rerun passed six styles and 150 native pages. An executive critic passed the five-page Pool opening, marking the synopsis soul below four. The next proof clarifies its final action and keeps the logline time phrase together.
+
+- 2026-12-09 19:50 UTC · 5.4 · 167 masters rendered in day and night without fit or sampled picture-text contrast exceptions. The latest cull retained 1,481 from 9,059 proposals and checked 1,035,842 text boxes. Some masters still have fewer than five variants.
+- 2026-12-09 19:50 UTC · 7 · Group explicit closing actions, episode turns, season directions and access limits with their parent beats. The eight originals preserve all 3,045 words across 207 annotated blocks and the episode regression verifies continuous-layout fallback.
+- 2026-12-09 19:50 UTC · 12.1 · Two fresh critics passed the Pool opening. The second confirmed the synopsis hard cut and pinpointed the rhythm fixes on pages 2 and 5. Found and fixed the featured browser order during the end-to-end pass. The preview and native proof use the same five consecutive beats.
+- 2026-12-09 19:50 UTC · 12.1 · Reworked five covers, six story and people pages, six factual pages and three craft pages. Before-and-after sheets and limits in `codex/reviews/bank/poster-pass/`. The new matched animation studies are ready for a production proof.
 
 ## Blocked
 

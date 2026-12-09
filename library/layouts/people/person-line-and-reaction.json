@@ -1,0 +1,236 @@
+{
+  "id": "person-line-and-reaction",
+  "family": "people",
+  "name": "What a line does to someone",
+  "beat": "relationships",
+  "purpose": "Use exact dialogue and a recorded response as evidence of a relationship.",
+  "rationale": {
+    "beat": "A half-beat between a supplied line and the other character’s reply or movement makes a relationship legible.",
+    "why_this_composition": "The scripted utterance has a spot on the page that reads before a still or description of the response. A separate analysis passage explains what the exchange changes.",
+    "use_when": "Use when the writer can supply an attributed line from the script and the real response it provokes.",
+    "avoid_when": "Use a prose relationship page when the response only exists as a treatment summary.",
+    "pairs_with": [
+      "person-in-their-own-words",
+      "person-opposed-wants"
+    ],
+    "teaches": "Keep the speaker, exact words and response in their supplied order.",
+    "precedent": [
+      "FD-14",
+      "TD-06"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "relationships",
+    "source-needed"
+  ],
+  "soul": "The image has to answer the words that come before it.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "A line and its response",
+        "example": "A line and its response",
+        "caveat": "Choose a heading that describes what the page shows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "attributed-line",
+      "beat": "relationship-dialogue",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 29,
+        "w": 82,
+        "h": 40
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 25,
+        "placeholder": "Paste the scripted words with the supplied speaker.",
+        "example": "LUDO\nI can wait.",
+        "caveat": "Use the exact line from the script and preserve its attribution."
+      }
+    },
+    {
+      "type": "image",
+      "id": "reaction-image",
+      "box": {
+        "x": 100,
+        "y": 30,
+        "w": 84,
+        "h": 58
+      },
+      "aspect": 1.66,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use a cleared still of the actual response or a close view of the object it changes."
+    },
+    {
+      "type": "text",
+      "id": "exchange-in-context",
+      "beat": "relationships",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 72,
+        "w": 85,
+        "h": 31
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 46,
+        "placeholder": "Describe what the answering movement or silence changes between them.",
+        "example": "Mara takes the padlock off the ladder.",
+        "caveat": "The example action follows Ludo’s exact line in the sample script. Keep your actual response with its line."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "arrangements": [
+      {
+        "id": "reply-below-the-line",
+        "name": "The response below the line",
+        "why": "Show the reply in a wider image when gesture rather than the expression alone carries its meaning.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 167,
+              "h": 15
+            }
+          },
+          {
+            "id": "attributed-line",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 169,
+              "h": 28
+            }
+          },
+          {
+            "id": "reaction-image",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 95,
+              "h": 43
+            },
+            "aspect": 2.05,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "exchange-in-context",
+            "box": {
+              "x": 112,
+              "y": 59,
+              "w": 72,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "quote-in-a-side-field",
+        "name": "A line beside the response",
+        "why": "Keep the attributed speech in a tall separate field beside the response and its description.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 169,
+              "h": 17
+            }
+          },
+          {
+            "id": "attributed-line",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 76,
+              "h": 66
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "reaction-image",
+            "box": {
+              "x": 93,
+              "y": 30,
+              "w": 91,
+              "h": 38
+            },
+            "aspect": 1.85,
+            "align": "right",
+            "anchor": "top"
+          },
+          {
+            "id": "exchange-in-context",
+            "box": {
+              "x": 93,
+              "y": 70,
+              "w": 91,
+              "h": 32
+            }
+          }
+        ]
+      }
+    ],
+    "rule": "The attributed line is read before the response and remains in one native text box."
+  }
+}

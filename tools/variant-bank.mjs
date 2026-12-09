@@ -5,9 +5,10 @@ import { fitPositionedText, isLoneShortWord } from '../src/engine/text-fit.ts';
 import { hashDistance, proposeVariants, thumbnailHash } from '../src/variants/index.ts';
 import { fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
 import { auditLayout } from './check-library.mjs';
-import { projectFor, selectArt } from './contact-sheet.mjs';
+import { projectFor, selectArt, settled } from './contact-sheet.mjs';
 import { copyCandidates, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
 import { readJson } from './schema.mjs';
+import { sampleArtSources } from './sample-art.mjs';
 
 const thumb = { w: 112, h: 63, columns: 8 };
 const renderOrigin = 'http://cold-open-review.local';
@@ -86,10 +87,7 @@ async function hashSlides(page, slides) {
       *{box-sizing:border-box}html,body{margin:0}body{display:grid;grid-template-columns:repeat(${thumb.columns},${thumb.w}px)}
       .tile{width:${thumb.w}px;height:${thumb.h}px;overflow:hidden}.co-slide{transform:scale(${thumb.w / batch[0].width});transform-origin:left top}
       </style></head><body>${markup}</body></html>`);
-    await page.evaluate(async () => {
-      await document.fonts.ready;
-      await Promise.all([...document.images].map((image) => image.decode()));
-    });
+    await settled(page);
     const png = await page.screenshot();
     const samples = await page.evaluate(async ({ png, count, thumb }) => {
       const image = new Image();
@@ -133,7 +131,7 @@ function closeThumbnails(left, right) {
 async function run() {
   const library = await loadLibrary();
   const fonts = await loadFaces(library.pairs);
-  const images = await readJson('library/images/manifest.json');
+  const images = await sampleArtSources();
   const generated = await readJson('library/plates/manifest.json');
   const stills = generated.stills.map((asset) => ({ ...asset, file: `library/plates/${asset.file}`,
     film: asset.project ?? asset.id, width: asset.width ?? 832, height: asset.height ?? 468, alt: asset.description }));
@@ -166,7 +164,7 @@ async function run() {
       }
       tested.sort((first, second) => second.score - first.score || first.choice.id.localeCompare(second.choice.id, 'en'));
       const toSlide = (layout) => makeSlide(library, { layout, mode, pair, palette, scale, copy: sampleCopy(layout, sample),
-        pictures: selectArt(layout, sample, images, stills), plates });
+        pictures: selectArt(layout, sample, images, stills, master), plates });
       const hashes = tested.length ? await hashSlides(page, [toSlide(master), ...tested.map(({ layout }) => toSlide(layout))]) : [];
       const distinct = [];
       const seen = hashes.length ? [{ id: master.id, signature: hashes[0] }] : [];

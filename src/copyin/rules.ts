@@ -1,5 +1,6 @@
 interface SectionRule {
   beat: string;
+  page?: string;
   names: string[];
   reason: string;
   multiline?: boolean;
@@ -10,6 +11,7 @@ export const sectionRules: readonly SectionRule[] = [
   { beat: 'logline', names: ['logline', 'log line', 'one line', 'one line pitch', 'one liner', 'one sentence', 'the hook', 'elevator pitch', 'premise'], reason: 'The label announces the pitch in a line.' },
   { beat: 'creator-note', names: ["creator's note", "creator's statement", "director's note", "director's statement", "writer's note", "writer's statement", 'note from the director', 'from the director', "creator note", "director note", 'note from the creator', 'artist statement', 'personal statement', 'why me', 'why i want to make this'], reason: 'The writer is introducing their point of view.', multiline: true },
   { beat: 'synopsis', names: ['synopsis', 'short synopsis', 'long synopsis', 'summary', 'short summary', "what it's about", "what this is about", 'one paragraph summary', 'overview', 'about the film'], reason: 'The heading announces an account of the whole project.', multiline: true },
+  { beat: 'synopsis-coda', page: 'synopsis', names: ['final action', 'closing action', 'last action'], reason: 'The heading singles out the last action in the synopsis.' },
   { beat: 'facts', names: ['facts', 'format', 'project facts', 'at a glance', 'the details', 'specs', 'runtime', 'duration', 'running time', 'length', 'genre', 'stage', 'status', 'format and length'], reason: 'Format and production details belong with the project facts.' },
   { beat: 'story', names: ['story', 'the story', 'treatment', 'outline', 'plot', 'beat sheet', 'story beats', 'story outline', 'the turn', 'ending', 'the ending', 'finale', 'opening', 'the beginning', 'narrative arc'], reason: 'The label identifies the events or progression of the story.', multiline: true },
   { beat: 'character', names: ['character', 'characters', 'main characters', 'the characters', 'key characters', 'protagonist', 'antagonist', 'participants', 'contributors', 'subjects', 'people'], reason: 'The heading names the people the film follows.', multiline: true },
@@ -17,8 +19,11 @@ export const sectionRules: readonly SectionRule[] = [
   { beat: 'casting', names: ['cast', 'casting', 'dream cast', 'attached cast', 'casting ideas', 'cast wishlist', 'casting references', 'cast attachments'], reason: 'The heading concerns performers or casting references.' },
   { beat: 'series-engine', names: ['series engine', 'episode engine', 'engine', 'the engine', 'what happens every week', 'every week', 'how it repeats', 'series format', 'episode format', 'the repeatable engine'], reason: 'The heading identifies what generates another episode.', multiline: true },
   { beat: 'episode', names: ['episodes', 'episode breakdown', 'episode outline', 'episode guide', 'episode list', 'season arc', 'season outline', 'the season', 'season breakdown', 'episode summaries'], reason: 'The heading identifies an episode or the shape of a season.', multiline: true },
+  { beat: 'episode-turn', page: 'episode', names: ['episode turn', 'episode discovery', 'episode reversal'], reason: 'The heading gives the change that turns the episode.' },
   { beat: 'pilot', names: ['pilot', 'the pilot', 'pilot story', 'pilot episode'], reason: 'The heading describes the first episode as its own story.', multiline: true },
   { beat: 'future-seasons', names: ['future seasons', 'future series', 'season two and beyond', 'season 2 and beyond', 'beyond season one', 'beyond season 1', 'where it goes', 'next seasons', 'returning seasons'], reason: 'The heading looks beyond the first season.', multiline: true },
+  { beat: 'next-season', page: 'future-seasons', names: ['next season', 'season two direction', 'season 2 direction'], reason: 'The heading proposes what changes in the next season.' },
+  { beat: 'later-season', page: 'future-seasons', names: ['later seasons', 'further seasons', 'season three and beyond', 'season 3 and beyond'], reason: 'The heading proposes a further expansion of the story.' },
   { beat: 'world', names: ['world', 'the world', 'setting', 'the setting', 'time and place', 'locations', 'location', 'where it happens', 'where are we'], reason: 'The heading gives the reader the places and conditions of the story.', multiline: true },
   { beat: 'tone', names: ['tone', 'the tone', 'mood', 'feel', 'how it feels', 'what it feels like', 'texture', 'the feeling'], reason: 'The heading names the feeling and register of the film.', multiline: true },
   { beat: 'visual', names: ['visuals', 'visual', 'visual references', 'visual approach', 'visual language', 'look', 'look and feel', 'the look', 'camera', 'cinematography', 'color', 'colour', 'lighting', 'production design', 'costume', 'moodboard', 'mood board', 'what it looks like'], reason: 'The heading describes what appears in the frame.', multiline: true },
@@ -26,21 +31,30 @@ export const sectionRules: readonly SectionRule[] = [
   { beat: 'themes', names: ['themes', 'theme', 'the themes', 'what lies underneath', 'subtext', 'what it means'], reason: 'The heading points to the ideas running through the story.', multiline: true },
   { beat: 'why-now', names: ['why now', 'why this now', 'why this film now', 'timeliness', 'urgency', 'why it matters now', 'why tell it now'], reason: 'The heading explains why this is the time to make or watch the project.', multiline: true },
   { beat: 'comps', names: ['comps', 'comparisons', 'comparables', 'comparable titles', 'comparison titles', 'reference titles', 'similar films', 'in the company of'], reason: 'The heading places the film in relation to other work.', multiline: true },
+  { beat: 'first-reference', page: 'comps', names: ['first comparison', 'first comp'], reason: 'The heading names the first work in a comparison.' },
+  { beat: 'second-reference', page: 'comps', names: ['second comparison', 'second comp'], reason: 'The heading names the second work in a comparison.' },
   { beat: 'ask', names: ['ask', 'the ask', 'what we need', 'looking for', "what we're looking for", 'next step', 'what would help', 'what are we asking for', 'support needed'], reason: 'The heading asks the reader for a next step.', multiline: true },
   { beat: 'team', names: ['team', 'the team', 'crew', 'key crew', 'bios', 'biographies', 'filmmaker', 'filmmakers', 'director bio', 'creator bio', 'author', 'authors', 'credit', 'credits', 'written by', 'written and directed by'], reason: 'The heading identifies the people making the project.', multiline: true },
   { beat: 'contact', names: ['contact', 'contact info', 'contact information', 'details to reach us', 'get in touch'], reason: 'The label says how to reach the filmmakers.' },
   { beat: 'budget', names: ['budget', 'budget range', 'budget band', 'costs', 'estimated costs', 'production budget'], reason: 'The heading identifies production costs.' },
+  { beat: 'working-band', page: 'budget', names: ['working budget band', 'working band'], reason: 'The heading states the actual working range or band.' },
   { beat: 'schedule', names: ['schedule', 'production schedule', 'timeline', 'shoot dates', 'production timeline', 'draft date', 'key dates'], reason: 'The heading identifies production dates.' },
   { beat: 'financing', names: ['financing', 'finance', 'financing plan', 'funding', 'funding plan', 'raised to date'], reason: 'The heading describes the sources or progress of funding.', multiline: true },
+  { beat: 'state-headline', page: 'financing', names: ['financing status', 'funding status'], reason: 'The heading names the financial status supplied by the writer.' },
   { beat: 'audience', names: ['audience', 'target audience', 'who it is for', "who it's for", 'distribution', 'distribution plan', 'release plan'], reason: 'The heading identifies the audience or how the project will reach it.', multiline: true },
   { beat: 'access', names: ['access', 'access plan', 'subject access', 'location access', 'filming access', 'permissions'], reason: 'The heading describes what the filmmakers can actually observe or film.', multiline: true },
+  { beat: 'access-limits', page: 'access', names: ['access limits', 'filming limits', 'pending permission', 'pending permissions'], reason: 'The heading gives what remains limited or unconfirmed.' },
   { beat: 'ethics', names: ['ethics', 'consent', 'ethics and consent', 'consent plan', 'duty of care', 'participant care', 'safeguarding'], reason: 'The heading describes how people in the film will be treated.', multiline: true },
   { beat: 'archive', names: ['archive', 'archives', 'archive materials', 'archival material', 'archive sources', 'clearance', 'rights'], reason: 'The heading identifies existing records or their permission status.', multiline: true },
   { beat: 'impact', names: ['impact', 'impact strategy', 'impact plan', 'public impact'], reason: 'The heading describes the change the film hopes to support.', multiline: true },
   { beat: 'outreach', names: ['outreach', 'community outreach', 'outreach plan', 'partnerships', 'community engagement'], reason: 'The heading describes relationships beyond the production.', multiline: true },
   { beat: 'festival', names: ['festival', 'festivals', 'festival strategy', 'festival plan', 'festival submission', 'submission notes', 'premiere status'], reason: 'The heading speaks to programming, submissions, or premiere status.', multiline: true },
+  { beat: 'official-field', page: 'festival', names: ['application field', 'festival question'], reason: 'The heading gives the wording requested by the festival.' },
   { beat: 'grant', names: ['grant', 'grant request', 'grant application', 'use of funds', 'work sample', 'support material', 'submission materials'], reason: 'The heading answers an application or funding prompt.', multiline: true },
+  { beat: 'funded-action', page: 'grant', names: ['funded action', 'what funding would pay for'], reason: 'The heading states the particular work the grant would support.' },
   { beat: 'previous-work', names: ['previous work', 'prior work', 'filmography', 'past work', 'selected work'], reason: 'The heading points to past work the filmmakers can show.' },
+  { beat: 'prior-title', page: 'previous-work', names: ['previous work title', 'earlier project title'], reason: 'The heading names the earlier work being shown.' },
+  { beat: 'work-source', page: 'previous-work', names: ['previous work credit', 'work source and credit'], reason: 'The heading gives the source or credit for the earlier work.' },
   { beat: 'style-frame', names: ['style frame', 'style frames', 'frame studies', 'style study', 'concept art'], reason: 'The heading describes a representative frame from the intended visual system.', multiline: true },
   { beat: 'turnaround', names: ['turnaround', 'turnarounds', 'character turnarounds', 'model sheet', 'model sheets', 'character design'], reason: 'The heading shows how an animated character holds together from different angles.', multiline: true },
   { beat: 'animation-method', names: ['animation method', 'animation technique', 'animation pipeline', 'movement tests', 'motion tests', 'how it moves', 'animation process'], reason: 'The heading sets out a practical method for making the animation.', multiline: true },
@@ -107,3 +121,4 @@ export const fallbackRules = {
 export const copyInRuleCount = sectionRules.length + Object.keys(patternRules).length + Object.keys(fallbackRules).length;
 
 export const namedBeats = [...new Set([...sectionRules.map(rule => rule.beat), ...Object.values(patternRules).map(rule => rule.beat)])];
+export const supplementalPages = new Map(sectionRules.flatMap(({ beat, page }) => page ? [[beat, page] as const] : []));

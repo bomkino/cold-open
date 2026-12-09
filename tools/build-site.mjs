@@ -7,6 +7,7 @@ import { readFontMetrics } from '../build/compiled/engine/text-metrics.js';
 import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../build/compiled/render-html/index.js';
 import { genres } from '../build/compiled/planner/index.js';
 import { about, catalog, editor, home, learn, tool } from '../src/site/pages.mjs';
+import { sampleArtSources } from './sample-art.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const output = join(root, 'public');
@@ -67,7 +68,7 @@ async function collectAssets(directory, destination, projects, manifestPath) {
   const described = new Map();
   const manifests = paths.length ? [manifestPath ?? `${directory}/manifest.json`] : [];
   for (const name of manifests) {
-    const metadata = await readJson(name);
+    const metadata = name === 'library/images/manifest.json' ? await sampleArtSources() : await readJson(name);
     const entries = Array.isArray(metadata) ? metadata : [metadata.images, metadata.plates, metadata.stills, metadata.assets, metadata.entries].filter(Array.isArray).flat();
     for (const entry of entries) {
       const path = entry.file ?? entry.filename ?? entry.path ?? entry.src;
@@ -88,7 +89,7 @@ async function collectAssets(directory, destination, projects, manifestPath) {
     const asset = {
       src: `/${target}`, width, height,
       alt: standIn ? `Abstract stand-in${description ? `. ${description}` : ` for ${project.title}`}` : description ?? `Fictional still for ${project.title}`,
-      beat: entry?.beat, standIn,
+      beat: entry.beat, layout: entry.layout, slot: entry.slot, standIn,
     };
     await copy(path, target);
     (results[project.id] ??= []).push(asset);
@@ -114,7 +115,7 @@ const tonePicture = poolStill('detail-pool-sock-and-block') ?? poolStill('pool-l
 const proof = [
   { beat: 'cover', label: 'Cover', candidates: ['cover-at-the-waterline', 'cover-room-and-threshold'], picture: hero },
   { beat: 'logline', label: 'Logline', candidates: ['logline-page-turn', 'logline-quiet'] },
-  { beat: 'creator-note', candidates: ['creator-first-underwater', 'creator-open-letter'], picture: poolStill('pool-last-length') },
+  { beat: 'creator-note', candidates: ['creator-first-underwater', 'creator-open-letter'], picture: poolStill('next-pool-last-length-underwater') ?? poolStill('pool-last-length') },
   { beat: 'synopsis', candidates: ['synopsis-direct-sequence', 'synopsis-continuous'] },
   { beat: 'tone', label: 'Tone', candidates: ['tone-in-close-up', 'tone-beside-the-still'], picture: tonePicture },
 ];

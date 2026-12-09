@@ -1,0 +1,396 @@
+{
+  "id": "audience-first-room",
+  "family": "facts-ask",
+  "name": "First screening",
+  "beat": "audience",
+  "purpose": "Give a distribution reader one plausible room in which the film could meet its first viewers.",
+  "rationale": {
+    "beat": "Name the people who could come, the kind of venue or partner that could reach them, and one feasible first screening.",
+    "why_this_composition": "The location image occupies a separate field from the invitation. The gap and rule let the picture establish place before the reader follows the plan.",
+    "use_when": "A film has a concrete geographic or community audience and a screening route that can be described without an invented audience figure.",
+    "avoid_when": "Use a broader audience page if you still need to explain who is likely to care about the story. A cold outreach plan should name a type of partner unless a specific relationship is approved for inclusion.",
+    "pairs_with": [
+      "audience-next-to-story",
+      "festival-with-field",
+      "ask-with-room"
+    ],
+    "teaches": "Write the route to the first viewers in practical terms. A booking, a conversation, and a proposed screening each need their own wording.",
+    "precedent": [
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "tags": [
+    "facts-ask",
+    "audience",
+    "distribution",
+    "screening"
+  ],
+  "soul": "The film starts its public life in one imaginable room.",
+  "layers": [
+    {
+      "type": "image",
+      "id": "audience-place",
+      "box": {
+        "x": 8,
+        "y": 17,
+        "w": 96,
+        "h": 65
+      },
+      "aspect": 1.66,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.47,
+        0.54
+      ],
+      "artDirection": "Use a still of the place or its approach so the reader can picture how people get there. Identify any illustrative stand-in in the sourced deck."
+    },
+    {
+      "type": "shape",
+      "id": "reading-rule",
+      "box": {
+        "x": 109,
+        "y": 18,
+        "w": 1,
+        "h": 67
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 117,
+        "y": 22,
+        "w": 67,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "First screening",
+        "example": "First screening",
+        "caveat": "Use a heading that fits the scale and status of the plan."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "audience",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 117,
+        "y": 46,
+        "w": 67,
+        "h": 50
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 63,
+        "placeholder": "Say who can come, who can invite them, and what screening you would start with.",
+        "example": "Begin with a screening near the Slipwater inlet for people who use the two landings. Invite a local community venue to host and pair the film with a discussion of the replacement route.",
+        "caveat": "Keep proposed events and confirmed bookings clear. Identify outreach partners only when their role is accurate."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the invitation in its own reading field and preserve enough of the place to explain where the first screening begins.",
+    "arrangements": [
+      {
+        "id": "arrival-later",
+        "name": "Text before the location",
+        "why": "Set out the route before the reader encounters the place at the right edge.",
+        "layers": [
+          {
+            "id": "audience-place",
+            "box": {
+              "x": 97,
+              "y": 15,
+              "w": 87,
+              "h": 73
+            },
+            "aspect": 1.33
+          },
+          {
+            "id": "reading-rule",
+            "box": {
+              "x": 92,
+              "y": 15,
+              "w": 1,
+              "h": 73
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 78,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 45,
+              "w": 78,
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "public-approach",
+        "name": "Approach in a wide band",
+        "why": "Put a landscape across the upper field so both sides of the route survive the crop.",
+        "layers": [
+          {
+            "id": "audience-place",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 48
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "reading-rule",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 59,
+              "h": 31
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 75,
+              "y": 66,
+              "w": 105,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "place-in-the-middle",
+        "name": "Place between title and plan",
+        "why": "Give the screening plan a reading line after a low view of the route.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 15
+            }
+          },
+          {
+            "id": "audience-place",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 176,
+              "h": 41
+            },
+            "aspect": 2.39,
+            "align": "left"
+          },
+          {
+            "id": "reading-rule",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 98,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 170,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "listen-for-the-room",
+        "name": "Invitation on a lower baseline",
+        "why": "Keep the title and place high while a low invitation appears at the point of arrival.",
+        "layers": [
+          {
+            "id": "audience-place",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 96,
+              "h": 90
+            },
+            "aspect": 1.33,
+            "align": "left"
+          },
+          {
+            "id": "reading-rule",
+            "box": {
+              "x": 110,
+              "y": 52,
+              "w": 74,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 110,
+              "y": 12,
+              "w": 74,
+              "h": 24
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 110,
+              "y": 58,
+              "w": 74,
+              "h": 44
+            }
+          }
+        ]
+      },
+      {
+        "id": "destination-in-frame",
+        "name": "Destination set at the right",
+        "why": "Start with the screening plan and use a small wide still to identify the destination.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 20,
+              "y": 14,
+              "w": 150,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 20,
+              "y": 49,
+              "w": 83,
+              "h": 48
+            }
+          },
+          {
+            "id": "reading-rule",
+            "box": {
+              "x": 110,
+              "y": 49,
+              "w": 65,
+              "h": 1
+            }
+          },
+          {
+            "id": "audience-place",
+            "box": {
+              "x": 110,
+              "y": 55,
+              "w": 65,
+              "h": 37
+            },
+            "aspect": 1.85
+          }
+        ]
+      },
+      {
+        "id": "location-first",
+        "name": "Small arrival image above the plan",
+        "why": "Lead with an actual place, then read the invitation along the lower half.",
+        "layers": [
+          {
+            "id": "audience-place",
+            "box": {
+              "x": 86,
+              "y": 8,
+              "w": 98,
+              "h": 50
+            },
+            "aspect": 1.85,
+            "align": "right"
+          },
+          {
+            "id": "reading-rule",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 71,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 48,
+              "y": 70,
+              "w": 131,
+              "h": 30
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "background": "paper"
+}

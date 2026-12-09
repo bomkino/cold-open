@@ -6,7 +6,7 @@
   "purpose": "See how several obligations converge on one person.",
   "rationale": {
     "beat": "A single character can change a situation because several named people rely on them differently.",
-    "why_this_composition": "One broad profile stands on the left. Two relationship notes share a right-hand reading edge. A vertical rule groups the notes without arrows or an invented hierarchy.",
+    "why_this_composition": "The central person has one large, uninterrupted performance still. The two separate obligations are gathered beneath the main account on the opposite side, so the eye can return from each one to the same person.",
     "use_when": "Use when the text names one person as the connection others actually share.",
     "avoid_when": "Use an ensemble page when the story offers several independent centers.",
     "pairs_with": [
@@ -36,9 +36,28 @@
     "people",
     "relationships"
   ],
-  "soul": "The shared edge shows who holds the room together without drawing relationships the author never named.",
+  "soul": "The viewer repeatedly comes back to one face as the separate needs close in around the decision.",
   "background": "paper",
   "layers": [
+    {
+      "type": "image",
+      "id": "central-person-portrait",
+      "box": {
+        "x": 119,
+        "y": 0,
+        "w": 73,
+        "h": 108
+      },
+      "aspect": 0.675,
+      "align": "right",
+      "anchor": "top",
+      "focal": [
+        0.58,
+        0.48
+      ],
+      "fit": "cover",
+      "artDirection": "Choose a cleared performance still of the central person at the moment of listening, deciding or responding. Keep both eyes and any important prop in view."
+    },
     {
       "type": "text",
       "id": "page-heading",
@@ -47,9 +66,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 146,
-        "h": 16
+        "y": 8,
+        "w": 103,
+        "h": 17
       },
       "align": "left",
       "anchor": "top",
@@ -69,9 +88,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 32,
-        "w": 86,
-        "h": 61
+        "y": 28,
+        "w": 102,
+        "h": 44
       },
       "align": "left",
       "anchor": "top",
@@ -84,27 +103,15 @@
       }
     },
     {
-      "type": "shape",
-      "id": "shared-edge",
-      "box": {
-        "x": 106,
-        "y": 33,
-        "w": 1,
-        "h": 63
-      },
-      "shape": "rect",
-      "color": "rule"
-    },
-    {
       "type": "text",
       "id": "first-connection",
       "beat": "relationships",
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 113,
-        "y": 35,
-        "w": 71,
+        "x": 8,
+        "y": 76,
+        "w": 48,
         "h": 29
       },
       "align": "left",
@@ -118,28 +125,16 @@
       }
     },
     {
-      "type": "shape",
-      "id": "relation-break",
-      "box": {
-        "x": 113,
-        "y": 65,
-        "w": 71,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "rule"
-    },
-    {
       "type": "text",
       "id": "second-connection",
       "beat": "relationships",
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 113,
-        "y": 69,
-        "w": 69,
-        "h": 31
+        "x": 62,
+        "y": 76,
+        "w": 48,
+        "h": 29
       },
       "align": "left",
       "anchor": "top",
@@ -162,19 +157,19 @@
       false,
       true
     ],
-    "rule": "The paired notes share an edge and stay attached to one supplied connection.",
+    "rule": "Keep the same central person and the exact supplied relationship copy. No supporting account should look like evidence of a different identity.",
     "arrangements": [
       {
         "id": "common-ground",
-        "name": "The common ground",
-        "why": "State the central decision above the others so readers can compare the two obligations together below it.",
+        "name": "The person between two pressures",
+        "why": "Use a central performance still when the two supplied obligations can face the same person.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 168,
+              "y": 6,
+              "w": 171,
               "h": 15
             }
           },
@@ -182,106 +177,100 @@
             "id": "shared-connection",
             "box": {
               "x": 8,
-              "y": 25,
+              "y": 74,
               "w": 176,
-              "h": 31
+              "h": 29
             }
           },
           {
-            "id": "shared-edge",
+            "id": "central-person-portrait",
             "box": {
-              "x": 8,
-              "y": 60,
-              "w": 176,
-              "h": 1
-            }
+              "x": 68,
+              "y": 24,
+              "w": 56,
+              "h": 48
+            },
+            "aspect": 1.17,
+            "align": "center",
+            "focal": [
+              0.57,
+              0.46
+            ]
           },
           {
             "id": "first-connection",
             "box": {
               "x": 8,
-              "y": 67,
-              "w": 81,
-              "h": 33
-            }
-          },
-          {
-            "id": "relation-break",
-            "box": {
-              "x": 94,
-              "y": 67,
-              "w": 1,
-              "h": 33
+              "y": 28,
+              "w": 53,
+              "h": 41
             }
           },
           {
             "id": "second-connection",
             "box": {
-              "x": 103,
-              "y": 67,
-              "w": 81,
-              "h": 33
+              "x": 131,
+              "y": 28,
+              "w": 53,
+              "h": 41
             }
           }
         ]
       },
       {
         "id": "ties-in-sequence",
-        "name": "Read the ties in sequence",
-        "why": "Use a fixed left title and three full entries when the context of each obligation matters as much as the central decision.",
+        "name": "One decision with two consequences",
+        "why": "Hold a single portrait beside the full account when the roles or consequences cannot be understood at a glance.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 43,
-              "h": 29
+              "y": 7,
+              "w": 75,
+              "h": 27
             }
+          },
+          {
+            "id": "central-person-portrait",
+            "box": {
+              "x": 0,
+              "y": 37,
+              "w": 75,
+              "h": 71
+            },
+            "aspect": 1.055,
+            "align": "left",
+            "focal": [
+              0.55,
+              0.48
+            ]
           },
           {
             "id": "shared-connection",
             "box": {
-              "x": 58,
-              "y": 9,
-              "w": 126,
-              "h": 40
-            }
-          },
-          {
-            "id": "shared-edge",
-            "box": {
-              "x": 58,
-              "y": 51,
-              "w": 126,
-              "h": 1
+              "x": 84,
+              "y": 7,
+              "w": 100,
+              "h": 43
             }
           },
           {
             "id": "first-connection",
             "box": {
-              "x": 58,
-              "y": 55,
-              "w": 126,
-              "h": 20
-            }
-          },
-          {
-            "id": "relation-break",
-            "box": {
-              "x": 58,
-              "y": 77,
-              "w": 126,
-              "h": 1
+              "x": 84,
+              "y": 53,
+              "w": 100,
+              "h": 22
             }
           },
           {
             "id": "second-connection",
             "box": {
-              "x": 58,
-              "y": 81,
-              "w": 126,
-              "h": 21
+              "x": 84,
+              "y": 78,
+              "w": 100,
+              "h": 25
             }
           }
         ]

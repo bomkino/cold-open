@@ -163,7 +163,7 @@
       "type-led",
       "picture-led"
     ],
-    "rule": "The repeating pictures keep their equal geometry and authored order. The exception always ends the row and breaks upward.",
+    "rule": "Keep the recurring actions in equal frames and in their authored order. Give the fourth image its own field where its break from the rule can be seen.",
     "arrangements": [
       {
         "id": "a-column-of-repetition",
@@ -285,6 +285,216 @@
               "y": 49,
               "w": 79,
               "h": 51
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "big-break-below-the-pattern",
+        "name": "A three-beat line over a full-width break",
+        "why": "Read three equally sized actions across the page. The consequence takes a single wide frame underneath, where it can establish the scale of the change.",
+        "layers": [
+          {
+            "id": "routine-first",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 56,
+              "h": 24
+            },
+            "aspect": 2.3333333333333335,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "routine-second",
+            "box": {
+              "x": 68,
+              "y": 8,
+              "w": 56,
+              "h": 24
+            },
+            "aspect": 2.3333333333333335,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "routine-third",
+            "box": {
+              "x": 128,
+              "y": 8,
+              "w": 56,
+              "h": 24
+            },
+            "aspect": 2.3333333333333335,
+            "align": "right",
+            "anchor": "top"
+          },
+          {
+            "id": "rule-broken",
+            "box": {
+              "x": 0,
+              "y": 34,
+              "w": 192,
+              "h": 39
+            },
+            "aspect": 4.923076923076923,
+            "align": "center",
+            "anchor": "top",
+            "focal": [
+              0.5,
+              0.42
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 176,
+              "h": 26
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "marks-down-a-step",
+        "name": "A repeated motion on descending steps",
+        "why": "Let the repeated action descend in three small matched steps. Give the changed fourth moment its own broad floor below the title.",
+        "layers": [
+          {
+            "id": "routine-first",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 23,
+              "h": 24
+            },
+            "aspect": 0.9583333333333334,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "routine-second",
+            "box": {
+              "x": 36,
+              "y": 16,
+              "w": 23,
+              "h": 24
+            },
+            "aspect": 0.9583333333333334,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "routine-third",
+            "box": {
+              "x": 64,
+              "y": 24,
+              "w": 23,
+              "h": 24
+            },
+            "aspect": 0.9583333333333334,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "rule-broken",
+            "box": {
+              "x": 55,
+              "y": 52,
+              "w": 129,
+              "h": 48
+            },
+            "aspect": 2.6875,
+            "align": "right",
+            "anchor": "bottom",
+            "focal": [
+              0.55,
+              0.45
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 95,
+              "y": 9,
+              "w": 89,
+              "h": 40
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-rule-ends-at-the-trim",
+        "name": "An outlier beyond the last frame",
+        "why": "Keep the routine in small matched windows close to the left edge. Let the fourth view leave that scale and touch the trim so its consequence has more physical room.",
+        "layers": [
+          {
+            "id": "routine-first",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 26,
+              "h": 43
+            },
+            "aspect": 0.6046511627906976,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "routine-second",
+            "box": {
+              "x": 37,
+              "y": 9,
+              "w": 26,
+              "h": 43
+            },
+            "aspect": 0.6046511627906976,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "routine-third",
+            "box": {
+              "x": 66,
+              "y": 9,
+              "w": 26,
+              "h": 43
+            },
+            "aspect": 0.6046511627906976,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "rule-broken",
+            "box": {
+              "x": 100,
+              "y": 0,
+              "w": 92,
+              "h": 108
+            },
+            "aspect": 0.8518518518518519,
+            "align": "right",
+            "anchor": "center",
+            "focal": [
+              0.55,
+              0.48
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 86,
+              "h": 44
             },
             "align": "left",
             "anchor": "bottom"

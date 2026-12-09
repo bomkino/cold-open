@@ -4,6 +4,8 @@ Start with a page that gives the reader a reason to turn. Follow a quiet picture
 
 ## Choose from the material
 
+- **Read the page alone.** The first thing you notice should be particular to that film or to the decision on the page. A visible gap can delay a reply, separate one status from another, or hold the room after the action. Give every gap a job.
+- **Read the sequence.** Alternate long and short measures, pictures and voices, tension and quiet. Carry a margin, object, or color across a cut when the next page changes what it means. When the same heading, rule, and paragraph keep turning up, find a different composition for the next beat.
 - **Cover.** Pick the detail the film actually has. A restrained title card can carry a strong name. A place, object or group needs an original still that earns the frame. Use a text-led cover until you have the picture.
 - **Opening pages.** Give the premise, point of view and early obstacle their own beats. An episode pitch can show the series engine soon after the audience understands the pilot. A documentary can establish access and ethics before moving into story.
 - **Type and images.** Choose S for dense reading, M for a room or a shared screen and L for projection. Keep a face clear of type. Use one grade per deck and a different still for each new idea.
@@ -16,12 +18,12 @@ Start with a page that gives the reader a reason to turn. Follow a quiet picture
 |---|---|---|
 | Covers | A title and one thing they can remember about this film. | [Room and threshold](../library/layouts/covers/cover-room-and-threshold.json) when a place has a clear point of entry. |
 | Openers | A voice, premise or fact that makes the rest worth reading. | [One sentence](../library/layouts/openers/logline-quiet.json) when the logline stands on its own. |
-| Story | A clear sequence of choices and consequences. | [Synopsis in one movement](../library/layouts/story/synopsis-continuous.json) for a continuous arc, then [Story in sequence](../library/layouts/story/story-before-dawn.json) for longer passages. |
+| Story | A clear sequence of choices and consequences. | [Synopsis in one movement](../library/layouts/story/synopsis-continuous.json) for a continuous arc, or [The last action](../library/layouts/story/synopsis-direct-sequence.json) when a final action deserves a hard cut. |
 | People | Who wants what and why someone else makes it harder. | [Character across the table](../library/layouts/people/character-in-relation.json) for a portrait and the person’s choice. |
 | World and look | Rules of the place, point of view, light and material. | [A place before people](../library/layouts/world-look/place-before-people.json) when one still can establish the world. |
 | Sound | What the audience hears and which change matters. | [Sound after the cut](../library/layouts/sound/sound-after-picture.json) when what you hear outlasts the image. |
 | Facts and ask | Information the reader needs to make a decision. | [The next step](../library/layouts/facts-ask/ask-with-room.json) when there is one thing the reader can do. |
-| Documentary | Who can speak, who has permission and what the records show. | [Access and its limits](../library/layouts/documentary/access-and-limit.json) beside [How participation works](../library/layouts/documentary/ethics-with-space.json). |
+| Documentary | Who can speak, who has permission and what the records show. | [The permissions boundary](../library/layouts/documentary/access-and-limit.json) beside [How participation works](../library/layouts/documentary/ethics-with-space.json). |
 | Festival and grant | The original application request and a complete response. | [Festival field](../library/layouts/festival-grant/festival-with-field.json), including the organizer’s requested wording. |
 | Series | How the pilot and recurring story differ, and how they support each other. | [What resets each week](../library/layouts/series/series-engine-turn.json), followed by an episode that proves it. |
 | Animation | How a designed world moves and what its materials make possible. | [One style frame in action](../library/layouts/animation/style-frame-action.json) and a drawing you have permission to show. |

@@ -3,10 +3,10 @@
   "family": "world-look",
   "name": "Hold one small detail",
   "beat": "tone",
-  "purpose": "A close still lands on the right at about the size a reader would inspect it.",
+  "purpose": "A close still takes up the left field before the tone line is read.",
   "rationale": {
     "beat": "Use when an object or gesture explains tension, humor or tenderness better than another wide view.",
-    "why_this_composition": "A close still lands on the right at about the size a reader would inspect it. The treatment of that detail appears in a substantial text field to its left.",
+    "why_this_composition": "Let the reader notice a detail while it is still wordless. Keep the short reading column to the right so the description can give the detail a second timing.",
     "use_when": "Use when an object or gesture explains tension, humor or tenderness better than another wide view.",
     "avoid_when": "Avoid reusing an establishing shot or naming a color without action.",
     "pairs_with": [
@@ -47,9 +47,9 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 10,
-        "w": 169,
+        "x": 131,
+        "y": 19,
+        "w": 53,
         "h": 12
       },
       "align": "left",
@@ -69,18 +69,18 @@
       "role": "quote",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 33,
-        "w": 91,
-        "h": 65
+        "x": 131,
+        "y": 38,
+        "w": 53,
+        "h": 61
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 51,
+        "maxWords": 21,
         "placeholder": "Describe how the film handles one action or detail.",
-        "example": "The room is cold. The warmth belongs to the people who stop pretending they came to finish a job.",
+        "example": "Funny enough to see the ridiculous sock,\nquiet enough to hold on the empty starting block.",
         "caveat": "Give the reader something they could film, rather than several mood adjectives."
       }
     },
@@ -88,13 +88,13 @@
       "type": "image",
       "id": "tone-detail",
       "box": {
-        "x": 105,
-        "y": 23,
-        "w": 79,
-        "h": 75
+        "x": 0,
+        "y": 0,
+        "w": 122,
+        "h": 108
       },
-      "aspect": 1.2,
-      "align": "center",
+      "aspect": 1.33,
+      "align": "left",
       "anchor": "center",
       "fit": "cover",
       "focal": [
@@ -130,6 +130,15 @@
         "why": "Let the brief account arrive above a wider patch of photographed material.",
         "layers": [
           {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 165,
+              "h": 12
+            }
+          },
+          {
             "id": "main-copy",
             "box": {
               "x": 8,
@@ -146,7 +155,8 @@
               "w": 84,
               "h": 37
             },
-            "aspect": 1.85
+            "aspect": 1.85,
+            "align": "right"
           }
         ]
       },
@@ -155,6 +165,15 @@
         "name": "Words carry the timing",
         "why": "Choose a crop that leaves more space for how the moment plays rather than repeating the main view.",
         "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 166,
+              "h": 12
+            }
+          },
           {
             "id": "main-copy",
             "box": {
@@ -172,7 +191,8 @@
               "w": 52,
               "h": 54
             },
-            "aspect": 1.0
+            "aspect": 1.0,
+            "align": "right"
           }
         ]
       }

@@ -2,6 +2,7 @@ import { createShareCodec } from '../code/index.js';
 import { toHex } from '../color/index.js';
 import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.js';
 import { resolve } from '../engine/index.js';
+import { assignSampleArt } from '../engine/sample-art.js';
 import { fitPositionedText } from '../engine/text-fit.js';
 import { readFontMetrics } from '../engine/text-metrics.js';
 import { planDeck } from '../planner/index.js';
@@ -163,7 +164,7 @@ function getSlide(layout, copy, style, pictures, title) {
 function choicesFor(master) {
     return [...(master.base ? [master.base] : []), ...master.variants];
 }
-function slideFor(page, pictures, plates, next, useProof) {
+function slideFor(page, pictures, plates, next, sampleArt) {
     if (!page.layout)
         return undefined;
     const selected = choices.get(page.id);
@@ -172,9 +173,15 @@ function slideFor(page, pictures, plates, next, useProof) {
     const layout = option?.layout ?? page.layout;
     const start = next.index % Math.max(pictures.length, 1);
     const available = [...pictures.slice(start), ...pictures.slice(0, start), ...plates];
-    const art = useProof ? catalog.sampleProofs[page.beat]?.picture : undefined;
-    const attachments = pictureAssignments(layout, available, art, useProof);
-    next.index += Object.values(attachments).filter((picture) => !picture.standIn).length;
+    const proof = sampleId === 'the-pool-at-six' ? catalog.sampleProofs[page.beat] : undefined;
+    const preferred = proof?.layout === layout.id.split('.')[0] ? proof.picture : undefined;
+    const attachments = sampleArt ? assignSampleArt(layout, available, { preferred, used: next.used }) : pictureAssignments(layout, available);
+    for (const picture of Object.values(attachments)) {
+        if (picture.standIn)
+            continue;
+        next.index++;
+        next.used.add(picture.src);
+    }
     const slide = getSlide(layout, option?.copy ?? page.copy, activeStyle, attachments, beatName(page.beat));
     for (const box of slide.boxes) {
         if (box.type !== 'text')
@@ -204,9 +211,9 @@ function drawDeck(refocus) {
     const wantsStills = val('stills') === 'yes';
     const usingLocal = wantsStills && localPictures.length > 0;
     const pictures = usingLocal ? localPictures.map(({ asset }) => asset) : wantsStills && sampleId ? sampleAssets(catalog, sampleId) : [];
-    const next = { index: 0 };
+    const next = { index: 0, used: new Set() };
     const slideRows = currentPlan.pages.map((page, index) => {
-        const slide = slideFor(page, pictures, plates, next, sampleId === 'the-pool-at-six' && wantsStills && !usingLocal);
+        const slide = slideFor(page, pictures, plates, next, Boolean(sampleId) && wantsStills && !usingLocal);
         const row = make('li', 'deck-page');
         const ui = make('div', 'deck-page-details');
         const description = make('div');
@@ -283,10 +290,12 @@ async function buildDeck(focus = true, shared) {
         const fonts = await loadMetrics(style);
         if (request !== planRequest)
             return;
-        const preferredMasters = sampleId === 'the-pool-at-six' && answers.hasStills && !localPictures.length
+        const featuredOpening = sampleId === 'the-pool-at-six' && answers.deckType === 'short';
+        const preferredMasters = featuredOpening && answers.hasStills && !localPictures.length
             ? Object.fromEntries(Object.entries(catalog.sampleProofs).map(([beat, proof]) => [beat, proof.layout])) : undefined;
         const available = preferredMasters ? layouts : layouts.filter(({ id }) => id !== 'cover-at-the-waterline');
         const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, variants, preferredMasters,
+            opening: featuredOpening ? Object.keys(catalog.sampleProofs) : undefined,
             paletteIds: catalog.palettes.map(({ id }) => id), pairIds: catalog.pairs.map(({ id }) => id),
             fits: (layout, copy) => getSlide(layout, copy, style).boxes.every((box) => {
                 if (box.type !== 'text' || box.placeholder)

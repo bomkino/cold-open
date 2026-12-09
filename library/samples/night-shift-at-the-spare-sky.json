@@ -173,7 +173,7 @@
       "words": 1
     }
   ],
-  "raw": "NIGHT SHIFT AT THE SPARE SKY\n\nwhat was that red dusk thing, could it be as wrong as a neighbor's light in the stairwell coming on after they moved out.\n\nAn orbital station's night technician installs the backup sky and finds a lost neighborhood still opening its doors in the reflection.\n\nCreator note: The sky is a tool Cera has to work on, but some of the people who used to live beneath it turn up inside it.\n\nShort synopsis: A backup night shows three lit windows inside an old residential ring nobody remembers being able to walk to.\n\nLong synopsis: Sky sticks on dusk. Cera gets an independent eyewitness. The earlier neighborhood turns out to answer signals of attention. A girl walks through to ask about a lift, then gives a date that's still tomorrow.\n\nFacts: Series pilot / 48 min / sci-fi / pilot draft plus season outline / contained / station square, glass walkway and control room.\n\nPilot: Start with a call about a red dusk. Cera puts the old file in. Kitchen light hits the inside of a door. Get to the date on the lift in the last five minutes.\n\nStory: Morning gets late. Reflected walkway gets close enough for outreach. Make the crossing ordinary from the kid's side.\n\nSeries engine: One new street is reachable each week. One person on either side has to decide to make a small difference in a routine.\n\nFuture seasons: First bring the ring closer. Then make both sides inhabit a single day. Last, pay a visit to another station's spare sky.\n\nCERA (30s), technician. Knows which parts of the work other people only register as a good night's sleep.\n\nARVEL (50s), weather reader. Adopt the sound of his keys when it's about to rain from the speakers.\n\nRIALL (30s), structural inspector. Memorized a front door because it was home.\n\nSENN (20s), doesn't know what the evacuated are supposed to look like at her own age.\n\nKETT (11), only steps in a lift if she hears somebody at the other end first.\n\nRelationships: Cera and Arvel can hear each other. Senn and Riall can compare who got put on which bus.\n\nTone: Something strange one room away while everybody tries to stay at work.\n\nWorld: Lifts and public square, backup night, red through the vents.\n\nThemes: A record of your home, and an address for the people who got taken out of that record.\n\nSound: Glass, vents, one familiar drop of water behind the projector.\n\nVisual references: Red in two depths. Lit door behind the glass at the opposite end from the distant stars.\n\nWhy now: An invisible neighborhood made visible by the leftover infrastructure.\n\nComps: First Window Past Midnight + A Lift for the Other Shore. Both imagined.\n\nAsk: Sci-fi producer, shoot the corridor scene as two people and one reflected porch.\n\nTeam: Pilot writer, producer, visual effects lead.\n\nContact: spare-sky@example.com",
+  "raw": "NIGHT SHIFT AT THE SPARE SKY\n\nwhat was that red dusk thing, could it be as wrong as a neighbor's light in the stairwell coming on after they moved out.\n\nAn orbital station's night technician installs the backup sky and finds a lost neighborhood still opening its doors in the reflection.\n\nCreator note: The sky is a tool Cera has to work on, but some of the people who used to live beneath it turn up inside it.\n\nShort synopsis: A backup night shows three lit windows inside an old residential ring nobody remembers being able to walk to.\n\nLong synopsis: Sky sticks on dusk. Cera gets an independent eyewitness. The earlier neighborhood turns out to answer signals of attention. A girl walks through to ask about a lift, then gives a date that's still tomorrow.\n\nFacts: Series pilot / 48 min / sci-fi / pilot draft plus season outline / contained / station square, glass walkway and control room.\n\nPilot: Start with a call about a red dusk. Cera puts the old file in. Kitchen light hits the inside of a door. Get to the date on the lift in the last five minutes.\n\nStory: Morning gets late. Reflected walkway gets close enough for outreach. Make the crossing ordinary from the kid's side.\n\nSeries engine: One new street is reachable each week. One person on either side has to decide to make a small difference in a routine.\n\nFuture seasons: First bring the ring closer.\n\nNext season: Then make both sides inhabit a single day.\n\nLater seasons: Last, pay a visit to another station's spare sky.\n\nCERA (30s), technician. Knows which parts of the work other people only register as a good night's sleep.\n\nARVEL (50s), weather reader. Adopt the sound of his keys when it's about to rain from the speakers.\n\nRIALL (30s), structural inspector. Memorized a front door because it was home.\n\nSENN (20s), doesn't know what the evacuated are supposed to look like at her own age.\n\nKETT (11), only steps in a lift if she hears somebody at the other end first.\n\nRelationships: Cera and Arvel can hear each other. Senn and Riall can compare who got put on which bus.\n\nTone: Something strange one room away while everybody tries to stay at work.\n\nWorld: Lifts and public square, backup night, red through the vents.\n\nThemes: A record of your home, and an address for the people who got taken out of that record.\n\nSound: Glass, vents, one familiar drop of water behind the projector.\n\nVisual references: Red in two depths. Lit door behind the glass at the opposite end from the distant stars.\n\nWhy now: An invisible neighborhood made visible by the leftover infrastructure.\n\nComps: First Window Past Midnight + A Lift for the Other Shore. Both imagined.\n\nAsk: Sci-fi producer, shoot the corridor scene as two people and one reflected porch.\n\nTeam: Pilot writer, producer, visual effects lead.\n\nContact: spare-sky@example.com",
   "rawExpected": [
     {
       "id": "raw-title",
@@ -248,9 +248,23 @@
     {
       "id": "raw-seasons",
       "beat": "future-seasons",
-      "text": "First bring the ring closer. Then make both sides inhabit a single day. Last, pay a visit to another station's spare sky.",
-      "words": 22,
+      "text": "First bring the ring closer.",
+      "words": 5,
       "label": "Future seasons"
+    },
+    {
+      "id": "raw-next-season",
+      "beat": "next-season",
+      "text": "Then make both sides inhabit a single day.",
+      "words": 8,
+      "label": "Next season"
+    },
+    {
+      "id": "raw-later-season",
+      "beat": "later-season",
+      "text": "Last, pay a visit to another station's spare sky.",
+      "words": 9,
+      "label": "Later seasons"
     },
     {
       "id": "raw-cera",

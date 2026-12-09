@@ -1,4 +1,5 @@
 import { namedBeats } from '../copyin/index.ts';
+import { supplementalPages } from '../copyin/rules.ts';
 import type { DeckRecipe, DeckType, Layout, Mode, RecipePage, SampleBlock } from '../engine/types.ts';
 import { allocate, pagePieces } from './fit.ts';
 import type { Allocation, CopyPlacement, FitCheck, LayoutCopy, TextPiece } from './fit.ts';
@@ -27,6 +28,7 @@ export interface PlannerOptions {
   pairIds?: readonly string[];
   fits?: FitCheck;
   preferredMasters?: Readonly<Record<string, string>>;
+  opening?: readonly string[];
 }
 
 export interface PlanBlock extends SampleBlock {
@@ -78,6 +80,7 @@ interface Candidate {
 
 interface FittedCandidate extends Candidate {
   result: Allocation;
+  specializedCopy: number;
 }
 
 const individual = new Set(['cover', 'logline', 'character', 'episode', 'pilot', 'synopsis']);
@@ -108,6 +111,7 @@ function goalsFor(
   blocks: readonly PlanBlock[],
   recipe: DeckRecipe,
   genre: GenreProfile,
+  opening?: readonly string[],
 ): Goal[] {
   if (recipe.id === 'one-sheet') return [{
     ...recipe.pages[0],
@@ -119,9 +123,10 @@ function goalsFor(
     const beat = recognizedBeats.has(block.beat) ? block.beat : 'other-notes';
     const piece = displayPiece(block, beat);
     if (!piece.text.trim()) continue;
-    const collection = contents.get(beat);
+    const page = supplementalPages.get(beat) ?? beat;
+    const collection = contents.get(page);
     if (collection) collection.push(piece);
-    else contents.set(beat, [piece]);
+    else contents.set(page, [piece]);
   }
   const removed = new Set(genre.remove.map(rule => rule.beat));
   const pages = recipe.pages.filter(page => !page.optional || !removed.has(page.beat) || contents.has(page.beat));
@@ -142,10 +147,23 @@ function goalsFor(
   }));
   groups.splice(ask < 0 ? groups.length : ask, 0, ...leftoverPages);
   if (contents.has('other-notes')) groups.push({ beat: 'other-notes', reason: assignmentRules.notes });
+  if (opening?.length) {
+    const ranks = new Map(opening.map((beat, index) => [beat, index]));
+    groups.sort((a, b) => (ranks.get(a.beat) ?? opening.length) - (ranks.get(b.beat) ?? opening.length));
+  }
 
   return groups.flatMap(page => {
     const pieces = contents.get(page.beat) ?? [];
-    return individual.has(page.beat) && pieces.length > 1 ? pieces.map(piece => ({ ...page, pieces: [piece] })) : [{ ...page, pieces }];
+    if (!individual.has(page.beat) || pieces.length < 2) return [{ ...page, pieces }];
+    const related: Goal[] = [];
+    let hasPrimary = false;
+    for (const piece of pieces) {
+      const primary = piece.beat === page.beat;
+      if (!related.length || (primary && hasPrimary)) related.push({ ...page, pieces: [] });
+      related.at(-1)!.pieces.push(piece);
+      hasPrimary ||= primary;
+    }
+    return related;
   });
 }
 
@@ -193,6 +211,7 @@ function sortChoices(
   return b.result.words - a.result.words ||
     Number(a.result.rest.length > 0) - Number(b.result.rest.length > 0) ||
     (completed && preferred ? explicit(a) - explicit(b) : 0) || coverPictures ||
+    (completed ? b.specializedCopy - a.specializedCopy : 0) ||
     a.result.distance - b.result.distance ||
     Number(a.layout.beat !== beat) - Number(b.layout.beat !== beat) ||
     preferredIndex(genre.masters.ids, a.master.id) - preferredIndex(genre.masters.ids, b.master.id) ||
@@ -207,9 +226,12 @@ function sortCandidates(
 ): FittedCandidate[] {
   const density = answersRules.length[answers.length].density;
   const preferred = options.preferredMasters?.[beat];
-  return candidates.map(candidate => ({
-    ...candidate, result: allocate(candidate.layout, pieces, beat, density, options.fits),
-  })).filter(({ master, layout, result }) => result.valid && (!master.tags.includes('copy-gated') ||
+  return candidates.map(candidate => {
+    const result = allocate(candidate.layout, pieces, beat, density, options.fits);
+    const specializedCopy = candidate.layout.layers.filter((layer) => layer.type === 'text' &&
+      supplementalPages.get(layer.beat) === beat && Object.hasOwn(result.copy, layer.id)).length;
+    return { ...candidate, result, specializedCopy };
+  }).filter(({ master, layout, result }) => result.valid && (!master.tags.includes('copy-gated') ||
     layout.layers.every((layer) => layer.type !== 'text' || layer.teaching.minWords === 0 ||
       layer.beat === 'title' || layer.beat === 'page-heading' || layer.role === 'folio' || Object.hasOwn(result.copy, layer.id))))
     .sort((a, b) => sortChoices(a, b, beat, genre, answers, preferred));
@@ -313,7 +335,7 @@ export function planDeck(
     return [];
   }
 
-  for (const goal of goalsFor(answers, blocks, options.recipe, genre)) {
+  for (const goal of goalsFor(answers, blocks, options.recipe, genre, options.opening)) {
     if (goal.beat !== 'one-sheet') {
       paginate(goal);
     } else {

@@ -3,12 +3,12 @@
   "family": "animation",
   "name": "How the image moves",
   "beat": "animation-method",
-  "purpose": "A large paper field takes clear technical writing.",
+  "purpose": "Show how a working material makes the finished action possible.",
   "rationale": {
     "beat": "Use when medium and production method tell the reader what kind of motion to expect.",
-    "why_this_composition": "A large paper field takes clear technical writing. A small material detail demonstrates one part of the physical method.",
-    "use_when": "Use when medium and production method tell the reader what kind of motion to expect.",
-    "avoid_when": "Avoid promising assets, speed or software features you have no plan to use.",
+    "why_this_composition": "An enlarged process image holds the edge, fiber or joint that makes the motion possible. A complete finished frame follows it at the splice. The text describes the method the reader has just seen at work.",
+    "use_when": "Use when a close process image or scan can be paired with the matching effect in a whole finished frame.",
+    "avoid_when": "A finished frame alone cannot establish what the actual material or process was. Match the result to a confirmed test.",
     "pairs_with": [
       "style-frame-action"
     ],
@@ -36,7 +36,7 @@
   "tags": [
     "animation"
   ],
-  "soul": "A contained material fragment explains a practical movement choice.",
+  "soul": "The reader sees how the edge is made before seeing the action that edge gives the character.",
   "background": "paper",
   "layers": [
     {
@@ -47,9 +47,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 163,
-        "h": 12
+        "y": 11,
+        "w": 86,
+        "h": 18
       },
       "align": "left",
       "anchor": "top",
@@ -69,9 +69,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 34,
-        "w": 106,
-        "h": 61
+        "y": 32,
+        "w": 91,
+        "h": 72
       },
       "align": "left",
       "anchor": "top",
@@ -87,20 +87,39 @@
       "type": "image",
       "id": "material",
       "box": {
-        "x": 126,
-        "y": 30,
-        "w": 58,
-        "h": 60
+        "x": 101,
+        "y": 0,
+        "w": 91,
+        "h": 59
       },
-      "aspect": 0.95,
-      "align": "center",
-      "anchor": "center",
+      "aspect": 1.54,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.56,
+        0.52
+      ],
+      "artDirection": "A cleared close original of the real working material and the hand or tool moving it. Protect the relevant joint, fold, or layer edge in the crop."
+    },
+    {
+      "type": "image",
+      "id": "finished-style-frame",
+      "box": {
+        "x": 101,
+        "y": 63,
+        "w": 91,
+        "h": 45
+      },
+      "aspect": 1.85,
       "fit": "contain",
+      "align": "right",
+      "anchor": "bottom",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "A complete sample of a fictional animation material."
+      "artDirection": "A complete frame showing the same material or construction in the intended finished movement."
     }
   ],
   "axes": {
@@ -113,6 +132,106 @@
       1,
       1.33
     ],
-    "rule": "Keep enough text width to read the method, and do not crop material evidence."
+    "rule": "Show the actual working material and its result. Keep the finished frame whole. Use a crop of the process image only when the maker approves the detail and the deciding gesture remains visible.",
+    "arrangements": [
+      {
+        "id": "material-matches-motion",
+        "name": "The material cuts to its result",
+        "why": "Show the decisive workbench detail immediately beside its result before the technical explanation.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 49,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 62,
+              "y": 53,
+              "w": 122,
+              "h": 51
+            }
+          },
+          {
+            "id": "material",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 99,
+              "h": 50
+            },
+            "aspect": 2,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "finished-style-frame",
+            "box": {
+              "x": 102,
+              "y": 0,
+              "w": 90,
+              "h": 50
+            },
+            "aspect": 1.85,
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "method-before-cut",
+        "name": "The method before the frame pair",
+        "why": "Give the confirmed method the wider reading field, then match the process detail and result at the lower edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 47,
+              "h": 37
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 60,
+              "y": 8,
+              "w": 124,
+              "h": 50
+            }
+          },
+          {
+            "id": "material",
+            "box": {
+              "x": 0,
+              "y": 60,
+              "w": 103,
+              "h": 48
+            },
+            "aspect": 2.15,
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "finished-style-frame",
+            "box": {
+              "x": 106,
+              "y": 60,
+              "w": 86,
+              "h": 48
+            },
+            "aspect": 1.8,
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

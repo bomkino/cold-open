@@ -42,7 +42,7 @@
     "title-overlay"
   ],
   "soul": "The title stays above the active area and the reader follows the movement underneath.",
-  "background": "paper",
+  "background": "picture-scrim",
   "layers": [
     {
       "type": "image",
@@ -107,22 +107,22 @@
     ],
     "focals": [
       [
-        0.44,
+        0.68,
         0.48
       ],
       [
-        0.56,
-        0.48
+        0.73,
+        0.5
       ],
       [
-        0.64,
-        0.48
+        0.78,
+        0.51
       ]
     ],
     "backgrounds": [
       "full-bleed"
     ],
-    "rule": "Keep the frame and grade full bleed. A changed crop or mirror earns the variant only if the corresponding lower corner stays clear.",
+    "rule": "Keep the direction of the opening gesture readable. A cropped frame may expose the dark surround so the title can stay clear of it.",
     "arrangements": [
       {
         "id": "open-sky",
@@ -151,9 +151,9 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 27,
+              "y": 22,
               "w": 73,
-              "h": 51
+              "h": 64
             },
             "align": "left",
             "anchor": "center"
@@ -172,6 +172,104 @@
               "y": 62,
               "w": 152,
               "h": 38
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "action-across-the-top",
+        "name": "The action above the title",
+        "why": "Let the motion cross a wide opening before touching the title. Reserve the low coated surface for a long name that needs to stay clear of the frame.",
+        "layers": [
+          {
+            "id": "decisive-still",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 62
+            },
+            "aspect": 3.096774193548387,
+            "align": "center",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 176,
+              "h": 36
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "action-against-the-side",
+        "name": "The action beside a dark rail",
+        "why": "Use a tight view of a gesture, pursuit or entrance. The scene occupies the left side, and the title has its own rail outside the moving subject.",
+        "layers": [
+          {
+            "id": "decisive-still",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 102,
+              "h": 108
+            },
+            "aspect": 0.9444444444444444,
+            "align": "left",
+            "anchor": "center",
+            "focal": [
+              0.72,
+              0.52
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 108,
+              "y": 10,
+              "w": 76,
+              "h": 82
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "action-in-the-aperture",
+        "name": "The action held in an aperture",
+        "why": "Hold all edges of the decisive still away from the trim so the reader can enter slowly. Set the title in the space immediately below the picture.",
+        "layers": [
+          {
+            "id": "decisive-still",
+            "box": {
+              "x": 15,
+              "y": 11,
+              "w": 162,
+              "h": 60
+            },
+            "aspect": 2.7,
+            "align": "center",
+            "anchor": "top",
+            "focal": [
+              0.72,
+              0.52
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 15,
+              "y": 74,
+              "w": 162,
+              "h": 26
             },
             "align": "left",
             "anchor": "bottom"

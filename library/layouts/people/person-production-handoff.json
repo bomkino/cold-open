@@ -1,0 +1,267 @@
+{
+  "id": "person-production-handoff",
+  "family": "people",
+  "name": "Where the work changes hands",
+  "beat": "team",
+  "purpose": "Show what one department can deliver for another department to test.",
+  "rationale": {
+    "beat": "A project needs readers to understand a practical handoff between two named responsibilities.",
+    "why_this_composition": "The originating work sits above a full rule. The receiving role starts below and identifies exactly what can be tested. The picture belongs to the receiving side as practical evidence of the next step.",
+    "use_when": "Use when the maker can share an existing test, rehearsal or artifact and has named the role that works with it next.",
+    "avoid_when": "Use a credits page if the supplied material only lists team names and job titles.",
+    "pairs_with": [
+      "person-crew-responsibilities",
+      "previous-work-evidence"
+    ],
+    "teaches": "Use supplied department credits and describe what is complete separately from what is proposed.",
+    "precedent": [
+      "PS-07",
+      "EG-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "team",
+    "source-needed"
+  ],
+  "soul": "The picture is placed where another department picks up the work.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Where the work changes hands",
+        "example": "Where the work changes hands",
+        "caveat": "Choose a heading that describes what the page shows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "originating-work",
+      "beat": "team",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 30,
+        "w": 174,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 63,
+        "placeholder": "Name the credited role and the practical work being passed on.",
+        "example": "Creator and pilot writer: developing the first-season map from neighborhood shifts. Producer: building around a repeatable corridor and observation room.",
+        "caveat": "Keep planned work in future or present-progressive tense when it is supplied that way."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "handoff",
+      "box": {
+        "x": 8,
+        "y": 56,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "receiving-role",
+      "beat": "team-evidence",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 64,
+        "w": 93,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 53,
+        "placeholder": "Name the receiving role and the existing test or material that describes its job.",
+        "example": "Visual effects lead: testing in-camera glass reflections before committing to a full station view.",
+        "caveat": "Show what the role is testing. Include only evidence already authorized for use."
+      }
+    },
+    {
+      "type": "image",
+      "id": "practical-evidence",
+      "box": {
+        "x": 112,
+        "y": 61,
+        "w": 72,
+        "h": 37
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A cleared set image, test still or rehearsal artifact documenting the task being handed on."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "arrangements": [
+      {
+        "id": "evidence-beside-both",
+        "name": "One piece of evidence beside both roles",
+        "why": "Use a tall or closely framed test still when it bears on both departments’ specific responsibilities.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 172,
+              "h": 16
+            }
+          },
+          {
+            "id": "originating-work",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 98,
+              "h": 29
+            }
+          },
+          {
+            "id": "handoff",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 98,
+              "h": 1
+            }
+          },
+          {
+            "id": "receiving-role",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 98,
+              "h": 36
+            }
+          },
+          {
+            "id": "practical-evidence",
+            "box": {
+              "x": 116,
+              "y": 28,
+              "w": 68,
+              "h": 72
+            },
+            "aspect": 1,
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "evidence-before-roles",
+        "name": "Evidence first, then the two roles",
+        "why": "Open on the shared test when the difference in responsibilities is easier to see after looking at it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 175,
+              "h": 15
+            }
+          },
+          {
+            "id": "practical-evidence",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 176,
+              "h": 32
+            },
+            "aspect": 2.39,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "originating-work",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 83,
+              "h": 39
+            }
+          },
+          {
+            "id": "handoff",
+            "box": {
+              "x": 96,
+              "y": 62,
+              "w": 1,
+              "h": 40
+            }
+          },
+          {
+            "id": "receiving-role",
+            "box": {
+              "x": 104,
+              "y": 63,
+              "w": 80,
+              "h": 39
+            }
+          }
+        ]
+      }
+    ],
+    "rule": "Keep status wording explicit and the image visibly linked to the actual credited work."
+  }
+}

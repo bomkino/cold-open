@@ -141,6 +141,22 @@ test('each sample plans with the words and contextual labels intact', () => {
   }
 });
 
+test('explicit episode turns follow the nearest preceding episode and remain available to plain layouts', () => {
+  const source = ['Episode 1: Mara opens the room.', 'Episode 2: Penn switches off the hall lights.',
+    'Episode turn: A second room has been waiting below the hall.'].join('\n\n');
+  const blocks = copyIn(source).blocks;
+  assert.deepEqual(blocks.map(({ beat }) => beat), ['episode', 'episode', 'episode-turn']);
+  const plan = planDeck({ ...defaults, deckType: 'series' }, blocks, bank, { recipe: recipe('series') });
+  const episodes = plan.pages.filter(({ beat }) => beat === 'episode');
+  assert.equal(episodes.length, 2);
+  assert.notEqual(episodes[0].masterId, 'episode-open-and-turn');
+  assert.equal(episodes[1].masterId, 'episode-open-and-turn');
+  assert.equal(episodes[1].copy['episode-turn'].text, blocks[2].text);
+  assert.ok(episodes[1].options.some(({ master, copy }) => master.id !== 'episode-open-and-turn' &&
+    Object.values(copy).some(({ text }) => text.includes(blocks[2].text))));
+  checkCopy(plan, blocks);
+});
+
 test('all pasted samples still fit when the planner checks real fonts at every size', () => {
   const starters = ['barlow-work', 'instrument-dm'].map(id => read<FontPair>(`fontpairs/${id}.json`));
   const palette = read<Palette>('palettes/pool-light.json');

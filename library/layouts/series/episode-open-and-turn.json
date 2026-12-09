@@ -1,19 +1,19 @@
 {
   "id": "episode-open-and-turn",
   "family": "series",
-  "name": "What happens in one episode",
+  "name": "The episode changes course",
   "beat": "episode",
-  "purpose": "A modest opening heading sits above a generous prose area.",
+  "purpose": "Show the ordinary task and the moment it becomes another story.",
   "rationale": {
-    "beat": "Use for one identifiable episode and its decision or consequence.",
-    "why_this_composition": "A modest opening heading sits above a generous prose area. The right-hand reserve lets consecutive episode pages build at the same pace.",
-    "use_when": "Use for one identifiable episode and its decision or consequence.",
-    "avoid_when": "Avoid compressing four full episode pitches into one unreadable page.",
+    "beat": "Show the ordinary task and the moment it becomes another story.",
+    "why_this_composition": "The episode begins high on the right. Its supplied turn moves left and changes scale so a reader sees the shift at a glance.",
+    "use_when": "Use when the writing describes an episode and labels its actual discovery or reversal.",
+    "avoid_when": "Use a single episode field when the turn is inseparable from the sequence.",
     "pairs_with": [
       "series-engine-turn",
       "pilot-decision"
     ],
-    "teaches": "Keep the supplied episode number or title intact.",
+    "teaches": "Give the episode number and premise, then a separate Episode turn line.",
     "precedent": [
       "original"
     ]
@@ -35,53 +35,54 @@
     "night"
   ],
   "tags": [
-    "series"
+    "series",
+    "copy-gated"
   ],
-  "soul": "Every episode gets the same scale of attention before the next turn.",
+  "soul": "The turn changes direction on the page at the same moment it changes direction in the story.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
-      "id": "page-heading",
-      "beat": "page-heading",
-      "role": "title",
+      "id": "main-copy",
+      "beat": "episode",
+      "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 22,
-        "w": 168,
-        "h": 12
+        "x": 84,
+        "y": 21,
+        "w": 98,
+        "h": 39
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
-        "placeholder": "Episode",
-        "example": "Episode",
-        "caveat": "Use the page title to tell the reader what follows."
+        "maxWords": 52,
+        "placeholder": "Name the episode and state the ordinary task.",
+        "example": "Episode 3\nNell has to renew the compliment board.",
+        "caveat": "Keep the episode number or title exactly as supplied."
       }
     },
     {
       "type": "text",
-      "id": "main-copy",
-      "beat": "episode",
-      "role": "body",
+      "id": "episode-turn",
+      "beat": "episode-turn",
+      "role": "display",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 43,
-        "w": 158,
-        "h": 53
+        "y": 60,
+        "w": 176,
+        "h": 42
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 140,
-        "placeholder": "Describe the opening situation and where the episode leaves it.",
-        "example": "A clerk registers a shop without a street address and discovers someone has been paying for the empty lot.",
-        "caveat": "Keep the supplied episode number or title intact."
+        "maxWords": 18,
+        "placeholder": "Give the discovery in one short line.",
+        "example": "Nobody knows the maintenance worker’s name on paper.",
+        "caveat": "Use the supplied discovery or reversal."
       }
     }
   ],
@@ -90,79 +91,79 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Protect the deliberate change of reading edge and the scale of the turn.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Use the shared edge to make consecutive episodes easy to compare.",
+        "name": "Hard turn",
+        "why": "Give a short discovery a close cut from the right into the low left.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
-            }
-          },
           {
             "id": "main-copy",
             "box": {
+              "x": 90,
+              "y": 22,
+              "w": 94,
+              "h": 33
+            }
+          },
+          {
+            "id": "episode-turn",
+            "box": {
               "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "y": 56,
+              "w": 176,
+              "h": 45
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "An inset version gives a self-contained episode a feeling of one discrete scene.",
+        "name": "Turn in an inset",
+        "why": "A longer setup can sit in a wider field with the larger turn below.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
-            }
-          },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 61,
+              "y": 23,
+              "w": 121,
+              "h": 36
+            }
+          },
+          {
+            "id": "episode-turn",
+            "box": {
+              "x": 22,
+              "y": 63,
+              "w": 161,
+              "h": 39
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Corner before the turn",
+        "why": "Open the setup farther into the upper field and let the discovery cross back to the left.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
-            }
-          },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 74,
+              "y": 17,
+              "w": 110,
+              "h": 39
+            }
+          },
+          {
+            "id": "episode-turn",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 170,
+              "h": 40
             }
           }
         ]

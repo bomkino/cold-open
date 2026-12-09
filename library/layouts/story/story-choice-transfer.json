@@ -1,0 +1,343 @@
+{
+  "id": "story-choice-transfer",
+  "family": "story",
+  "name": "The choice changes hands",
+  "beat": "story",
+  "purpose": "Follow a consequence that becomes the next person’s decision.",
+  "rationale": {
+    "beat": "Three people decide in sequence. Each choice changes what somebody else can do.",
+    "why_this_composition": "Three frames are cut to the same size, so the next actor finds the same physical problem in a new place. The edit advances from the object passed on to the people who can act on it.",
+    "use_when": "Use when the author can point to three different people whose actions depend directly on one another.",
+    "avoid_when": "Use an act outline when the writing describes three large movements rather than three linked choices.",
+    "pairs_with": [
+      "story-decision-gap",
+      "person-at-the-center"
+    ],
+    "teaches": "Carry the author’s sequence through and use each passage to name an action another person can answer.",
+    "precedent": [
+      "FD-02",
+      "TD-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story",
+    "source-needed"
+  ],
+  "soul": "The story moves from paper to letter to hearing, and every new frame gives someone else the decision.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "first-choice-frame",
+      "box": {
+        "x": 0,
+        "y": 34,
+        "w": 63,
+        "h": 33
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "top",
+      "focal": [
+        0.51,
+        0.46
+      ],
+      "fit": "cover",
+      "artDirection": "One cleared still of the first choice or the object it puts into someone else’s hands."
+    },
+    {
+      "type": "image",
+      "id": "second-choice-frame",
+      "box": {
+        "x": 64,
+        "y": 34,
+        "w": 64,
+        "h": 33
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "top",
+      "focal": [
+        0.52,
+        0.52
+      ],
+      "fit": "cover",
+      "artDirection": "One cleared still of the same practical problem as the next person encounters it."
+    },
+    {
+      "type": "image",
+      "id": "third-choice-frame",
+      "box": {
+        "x": 129,
+        "y": 34,
+        "w": 63,
+        "h": 33
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "top",
+      "focal": [
+        0.55,
+        0.48
+      ],
+      "fit": "cover",
+      "artDirection": "A third cleared still of the later action or the room in which it happens."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 6,
+        "w": 176,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "The choice changes hands",
+        "example": "The choice changes hands",
+        "caveat": "Choose a heading that describes what the page shows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-actor",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 70,
+        "w": 53,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 38,
+        "placeholder": "Name who acts first and what their choice changes.",
+        "example": "Mera makes herself a second copy of the page before she asks if the sister can sign for herself.",
+        "caveat": "Make the first action specific."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-actor",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 69,
+        "y": 70,
+        "w": 53,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 38,
+        "placeholder": "Give the choice that responds to the first action.",
+        "example": "Ula invites the recipient to collect the letter in front of the office, where two copies of the register now sit under a stone.",
+        "caveat": "Use a separate actor’s supplied response instead of repeating the initiating action."
+      }
+    },
+    {
+      "type": "text",
+      "id": "third-actor",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 130,
+        "y": 70,
+        "w": 54,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 37,
+        "placeholder": "Show who can act next because of those choices.",
+        "example": "When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it.",
+        "caveat": "Keep the last action within the three-choice sequence."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "arrangements": [
+      {
+        "id": "three-handoffs-across",
+        "name": "Three actions before the image cut",
+        "why": "Give the person and action first when the objects only make sense after the choice is named.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 176,
+              "h": 26
+            }
+          },
+          {
+            "id": "first-actor",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 55,
+              "h": 34
+            }
+          },
+          {
+            "id": "second-actor",
+            "box": {
+              "x": 69,
+              "y": 34,
+              "w": 55,
+              "h": 34
+            }
+          },
+          {
+            "id": "third-actor",
+            "box": {
+              "x": 130,
+              "y": 34,
+              "w": 54,
+              "h": 34
+            }
+          },
+          {
+            "id": "first-choice-frame",
+            "box": {
+              "x": 0,
+              "y": 71,
+              "w": 63,
+              "h": 37
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "second-choice-frame",
+            "box": {
+              "x": 64,
+              "y": 71,
+              "w": 64,
+              "h": 37
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "third-choice-frame",
+            "box": {
+              "x": 129,
+              "y": 71,
+              "w": 63,
+              "h": 37
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "shared-record",
+        "name": "Three cuts in a running account",
+        "why": "Put each image beside its passage when the maker needs a longer phrase to explain the decision.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 4,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "first-actor",
+            "box": {
+              "x": 76,
+              "y": 30,
+              "w": 108,
+              "h": 22
+            }
+          },
+          {
+            "id": "second-actor",
+            "box": {
+              "x": 76,
+              "y": 55,
+              "w": 108,
+              "h": 22
+            }
+          },
+          {
+            "id": "third-actor",
+            "box": {
+              "x": 76,
+              "y": 80,
+              "w": 108,
+              "h": 22
+            }
+          },
+          {
+            "id": "first-choice-frame",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 60,
+              "h": 23
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "second-choice-frame",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 60,
+              "h": 23
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "third-choice-frame",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 60,
+              "h": 23
+            },
+            "aspect": 2.39
+          }
+        ]
+      }
+    ],
+    "rule": "Keep the three images and three passages in the same order so each picture corresponds to the choice it shows."
+  }
+}

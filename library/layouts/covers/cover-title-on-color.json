@@ -3,21 +3,23 @@
   "family": "covers",
   "name": "Title on color",
   "beat": "cover",
-  "purpose": "Give the name the first and only line of the opening.",
+  "purpose": "Let a short title carry a two-field print in the film’s own pigment.",
   "rationale": {
-    "beat": "Give the name the first and only line of the opening.",
-    "why_this_composition": "One uninterrupted story color and a low title leave room for the reader to take a breath. A small opposite credit can mark authorship when a credit exists.",
-    "use_when": "The title is a strong spoken phrase or an image hook would reveal a turn too soon.",
-    "avoid_when": "The title needs natural phrase breaks across several lines, or a supplied place tells the reader more than the color can.",
+    "beat": "Let a short title carry a two-field print in the film’s own pigment.",
+    "why_this_composition": "One corner lifts out of a continuous pigment field. The pigment reappears as lettering on the exposed surface, like pressure transferring an impression from one sheet to the next.",
+    "use_when": "The title feels like a spoken line and the film has a color present in one recurring material, costume or place.",
+    "avoid_when": "The name only works across several pronounced phrase breaks, or an initial scene or object tells more about the project than the abstract color does.",
     "pairs_with": [
       "logline-quiet",
       "creator-open-letter",
       "place-before-people"
     ],
-    "teaches": "Choose a story color you can point to in the writing, then make the next page answer the title.",
+    "teaches": "Choose the pigment from the story. Keep the title intact and use only a credit you can state exactly.",
     "precedent": [
       "Studio precedents: Color and backgrounds",
-      "Original cover concept: Title on color"
+      "TD-01: Air as a readable part of the title",
+      "TD-06: Single-pigment title hierarchy",
+      "Original cover: Title on color"
     ]
   },
   "deckTypes": [
@@ -41,9 +43,22 @@
     "type-only",
     "short-title"
   ],
-  "soul": "The silent upper field gives the name the timing of a line said after a pause.",
+  "soul": "The color stays whole along the top and right, then appears again in the letters left by the exposed corner.",
   "background": "accent",
   "layers": [
+    {
+      "type": "shape",
+      "id": "reversed-field",
+      "box": {
+        "x": 0,
+        "y": 42,
+        "w": 138,
+        "h": 66
+      },
+      "color": "accent-ink",
+      "shape": "rect",
+      "intentionalGridBreak": "The lower left field meets the outer trim. The original pigment continues across the top and right."
+    },
     {
       "type": "text",
       "id": "written-credit",
@@ -71,21 +86,21 @@
       "id": "film-title",
       "beat": "title",
       "role": "display",
-      "color": "accent-ink",
+      "color": "accent",
       "box": {
         "x": 8,
-        "y": 58,
-        "w": 176,
-        "h": 42
+        "y": 52,
+        "w": 122,
+        "h": 48
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
         "placeholder": "Your film title",
         "example": "The Pool at Six",
-        "caveat": "The longest line should read in one breath. Choose the phrase title if the name needs multiple meaningful breaks."
+        "caveat": "Use the title as written. Try the spoken-title cover when the name needs several separate phrases."
       }
     }
   ],
@@ -105,48 +120,67 @@
     "backgrounds": [
       "color"
     ],
-    "rule": "Let the dark or light accent color occupy the whole stage. Mirror the credit with the title and keep enough open room between them for a two-line fallback.",
+    "rule": "Keep the whole title inside the reversed field and the optional credit in the original accent. A change of anchor must preserve both contrast pairs.",
     "arrangements": [
       {
         "id": "two-lines-in-one-field",
-        "name": "The name with its credit close by",
-        "why": "Use the middle of the color field for a compact title and its optional credit. Keep the rest of the stage free.",
+        "name": "The name reversed in a center band",
+        "why": "Place the title in a colored band through the center. The optional credit sits below the band against the first pigment.",
         "layers": [
+          {
+            "id": "reversed-field",
+            "box": {
+              "x": 0,
+              "y": 24,
+              "w": 192,
+              "h": 56
+            }
+          },
           {
             "id": "film-title",
             "box": {
-              "x": 12,
-              "y": 18,
-              "w": 168,
+              "x": 8,
+              "y": 26,
+              "w": 176,
               "h": 51
             },
             "align": "center",
-            "anchor": "bottom"
+            "anchor": "center"
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 46,
-              "y": 73,
-              "w": 100,
-              "h": 12
+              "x": 42,
+              "y": 83,
+              "w": 108,
+              "h": 17
             },
-            "align": "center"
+            "align": "center",
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "opening-line-over-a-credit",
-        "name": "The name opens high in the field",
-        "why": "Start with the title high and to the right as if spoken first. Give the optional credit a separate low-left corner.",
+        "name": "The title reversed high in the field",
+        "why": "A reversed band opens at the top. Leave the broad field beneath empty and hold the optional credit in the left corner.",
         "layers": [
+          {
+            "id": "reversed-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 52
+            }
+          },
           {
             "id": "film-title",
             "box": {
-              "x": 15,
+              "x": 8,
               "y": 8,
-              "w": 169,
-              "h": 44
+              "w": 176,
+              "h": 42
             },
             "align": "right",
             "anchor": "top"
@@ -155,9 +189,9 @@
             "id": "written-credit",
             "box": {
               "x": 8,
-              "y": 78,
-              "w": 84,
-              "h": 22
+              "y": 79,
+              "w": 96,
+              "h": 21
             },
             "align": "left",
             "anchor": "bottom"
@@ -166,30 +200,153 @@
       },
       {
         "id": "name-held-in-the-middle",
-        "name": "The credit above a centered name",
-        "why": "Keep a small credit in the corner and choose a low, centered title field when the title has a clear cadence on one line.",
+        "name": "The title reversed on one side",
+        "why": "For a short phrase, set the reversed field along the left so the opening pigment retains a clearly separate right field.",
         "layers": [
           {
-            "id": "written-credit",
+            "id": "reversed-field",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 112,
-              "h": 13
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 0,
+              "y": 0,
+              "w": 119,
+              "h": 108
+            }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 41,
-              "w": 176,
-              "h": 59
+              "y": 14,
+              "w": 103,
+              "h": 79
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 126,
+              "y": 81,
+              "w": 58,
+              "h": 19
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "floating-impression",
+        "name": "The title on a separate impression",
+        "why": "Hold the reversed pigment inside a single inset field with all four sides visible. Give the credit its own margin so the impression can be read as a complete card.",
+        "layers": [
+          {
+            "id": "reversed-field",
+            "box": {
+              "x": 23,
+              "y": 13,
+              "w": 146,
+              "h": 77
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 31,
+              "y": 20,
+              "w": 130,
+              "h": 62
             },
             "align": "center",
             "anchor": "center"
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 8,
+              "y": 93,
+              "w": 176,
+              "h": 7
+            },
+            "align": "center",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "impression-in-the-opening-corner",
+        "name": "The name in a lifted upper corner",
+        "why": "Put the name at the start of the reading path in a reversed corner. Let the uninterrupted field continue down and right toward the optional credit.",
+        "layers": [
+          {
+            "id": "reversed-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 134,
+              "h": 63
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 118,
+              "h": 48
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 108,
+              "y": 80,
+              "w": 76,
+              "h": 20
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "long-register-at-the-foot",
+        "name": "The name on a full-width foot",
+        "why": "Use one continuous lettered strip below a large unbroken pigment field, with room for a long line on the lower edge.",
+        "layers": [
+          {
+            "id": "reversed-field",
+            "box": {
+              "x": 0,
+              "y": 64,
+              "w": 192,
+              "h": 44
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 176,
+              "h": 32
+            },
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 100,
+              "h": 17
+            },
+            "align": "left",
+            "anchor": "top"
           }
         ]
       }

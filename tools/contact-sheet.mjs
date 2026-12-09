@@ -2,16 +2,18 @@ import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { basename } from 'node:path';
 import { chromium } from 'playwright';
 import { contrast } from '../src/color/index.ts';
+import { assignSampleArt } from '../src/engine/sample-art.ts';
 import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
 import { applyVariant } from '../src/variants/index.ts';
 import { fitSlide, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
 import { readJson } from './schema.mjs';
+import { sampleArtSources } from './sample-art.mjs';
 
 const origin = 'http://cold-open-contacts.local';
 const day = 'pool-light';
 const night = 'monitor-room';
 
-const coverFilms = {
+const proofFilms = {
   'cover-at-the-waterline': 'the-pool-at-six', 'cover-a-deadline': 'the-pool-at-six',
   'cover-horizon': 'the-tide-has-a-timetable', 'cover-sound-arrives-first': 'a-voice-below-the-toll',
   'cover-two-people-speaking': 'the-window-for-exceptions', 'cover-cast-shares-a-wall': 'the-window-for-exceptions',
@@ -19,28 +21,47 @@ const coverFilms = {
   'cover-change-of-material': 'juniper-and-the-weather-wardrobe', 'cover-rule-and-exception': 'juniper-and-the-weather-wardrobe',
   'cover-piece-of-the-record': 'carbon-season', 'cover-hand-drawn-route': 'carbon-season',
   'cover-first-thing-the-audience-knows': 'the-tide-has-a-timetable', 'cover-two-names-for-one-film': 'the-pool-at-six',
+  'synopsis-direct-sequence': 'the-pool-at-six', 'a-testable-scene': 'the-pool-at-six', 'creator-first-underwater': 'the-pool-at-six',
+  'episode-open-and-turn': 'the-window-for-exceptions', 'future-seasons-space': 'night-shift-at-the-spare-sky',
+  'story-choice-transfer': 'carbon-season', 'story-theme-cost': 'the-tide-has-a-timetable',
+  'wild-a-line-before-we-see': 'the-pool-at-six',
+};
+
+const proofPictures = {
+  'a-testable-scene': { 'proof-frame': 'detail-pool-plant-room' },
+  'creator-first-underwater': { 'camera-point-of-view': 'next-pool-last-length-underwater' },
+  'story-choice-transfer': {
+    'first-choice-frame': 'carbon-clerk-ledger-columns', 'second-choice-frame': 'detail-carbon-episode-four',
+    'third-choice-frame': 'support-carbon-03-new-street-hearing',
+  },
 };
 
 export function projectFor(layout, samples) {
   const byFamily = { documentary: 'documentary', animation: 'animation', series: 'series', proof: 'feature', 'festival-grant': 'documentary' };
   const representative = byFamily[layout.family];
   const eligible = samples.filter((film) => layout.deckTypes.includes(film.deckType));
-  const exact = samples.find((film) => film.id === coverFilms[layout.id.split('.')[0]]);
+  const exact = samples.find((film) => film.id === proofFilms[layout.id.split('.')[0]]);
   const choices = eligible.length ? eligible : samples;
-  const spread = [...layout.id].reduce((hash, char) => (Math.imul(hash, 31) + char.codePointAt(0)) >>> 0, 0);
+  const spread = [...layout.id.split('.')[0]].reduce((hash, char) => (Math.imul(hash, 31) + char.codePointAt(0)) >>> 0, 0);
   return exact ?? eligible.find((film) => film.deckType === representative) ?? choices[spread % choices.length];
 }
 
-export function selectArt(layout, sample, pictures, standIns) {
-  const preferred = pictures.filter((asset) => asset.film === sample.id);
-  const exactAsset = layout.id.startsWith('tone-in-close-up') ? 'pool-ladder' : undefined;
-  const matching = (entry) => entry.beat === layout.beat || entry.id === exactAsset;
-  const works = [...preferred.filter(matching), ...preferred.filter((entry) => !matching(entry)), ...standIns.filter((entry) => entry.film === sample.id),
-    ...standIns.filter((entry) => entry.film !== sample.id)];
-  return Object.fromEntries(layout.layers.filter((layer) => layer.type === 'image').map((layer, index) => {
-    const asset = works[index];
-    return [layer.id, asset && { ...asset, src: asset.file }];
-  }));
+export function selectArt(layout, sample, pictures, standIns, original = layout) {
+  const sameFilm = pictures.filter((asset) => asset.film === sample.id);
+  const exactAsset = layout.id.startsWith('tone-in-close-up') ? 'detail-pool-sock-and-block' : undefined;
+  const fallbacks = [...standIns.filter((entry) => entry.film === sample.id), ...standIns.filter((entry) => entry.film !== sample.id)];
+  const candidates = [...sameFilm, ...fallbacks.map((entry) => ({ ...entry, standIn: true }))]
+    .map((entry) => ({ ...entry, src: entry.file }));
+  const preferred = sameFilm.find(({ id }) => id === exactAsset)?.file;
+  const base = assignSampleArt(original, candidates, { preferred });
+  for (const [slot, id] of Object.entries(proofPictures[original.id] ?? {})) {
+    const exact = candidates.find((entry) => entry.id === id);
+    if (exact) base[slot] = exact;
+  }
+  if (layout === original) return base;
+  const used = new Set(Object.values(base).map(({ src }) => src));
+  const extra = assignSampleArt(layout, candidates.filter(({ src }) => !used.has(src)));
+  return { ...extra, ...base };
 }
 
 export async function routeAssets(page) {
@@ -56,7 +77,11 @@ export async function routeAssets(page) {
 export async function settled(page) {
   await page.evaluate(async () => {
     await document.fonts.ready;
-    await Promise.all([...document.images].map((image) => image.decode()));
+    await Promise.all([...document.images].map((image) => {
+      image.decoding = 'sync';
+      return image.decode();
+    }));
+    await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
   });
 }
 
@@ -127,7 +152,7 @@ async function main() {
   const familySelection = argument === 'variants' ? process.argv[3] : undefined;
   const library = await loadLibrary();
   const metrics = await loadFaces(library.pairs);
-  const manifest = await readJson('library/images/manifest.json');
+  const manifest = await sampleArtSources();
   const generated = await readJson('library/plates/manifest.json');
   const stills = generated.stills.map((asset) => ({ ...asset, file: `library/plates/${asset.file}`,
     film: asset.project ?? asset.id, width: asset.width ?? 832, height: asset.height ?? 468,
@@ -174,7 +199,8 @@ async function main() {
         const sample = projectFor(layout, library.samples);
         const pair = mode === 'day' ? defaultPair : contrastPair;
         const copy = sampleCopy(layout, sample);
-        const art = selectArt(layout, sample, manifest, stills);
+        const master = library.layouts.find(({ id }) => id === layout.id.split('.')[0]);
+        const art = selectArt(layout, sample, manifest, stills, master);
         const rendered = fitSlide(makeSlide(library, { layout, palette, scale, pair, mode, copy, pictures: art }), metrics);
         const file = `${root}/${layout.id}-${mode}.png`;
         await page.setContent(articleHtml(rendered.slide));

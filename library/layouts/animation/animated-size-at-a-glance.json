@@ -6,14 +6,14 @@
   "purpose": "Show the amount of reach or space an action needs in an animated world.",
   "rationale": {
     "beat": "Show the amount of reach or space an action needs in an animated world.",
-    "why_this_composition": "A long original view is low in the composition, so that the shared standing line can anchor the page. The explanatory sentence and brief title occupy the open paper above.",
-    "use_when": "One picture can keep a character, an element they use, and a familiar size reference in frame.",
-    "avoid_when": "Perspective in a beauty shot may imply a scale that the design sheet does not establish.",
+    "why_this_composition": "A full frame sets the scale before a tighter view shows exactly where the same gesture meets resistance. Both apertures end at the same lower edge so the reader sees a comparison, then reads the note once.",
+    "use_when": "Use two authored views of one action. The widest shows the whole figure and a known object; the other confirms where contact happens.",
+    "avoid_when": "Different actions, lenses or redesigned props can suggest a size difference the maker never intended.",
     "pairs_with": [
       "animated-motion-contact",
       "style-frame-action"
     ],
-    "teaches": "Say what the scale allows the character to reach, lift or hide behind in the representative action.",
+    "teaches": "Keep the familiar object and its relationship to the full figure in view. The tighter view verifies contact, while the first frame establishes size.",
     "precedent": [
       "codex/PRECEDENTS.md#pictures"
     ]
@@ -33,7 +33,7 @@
     "scale",
     "reach"
   ],
-  "soul": "The picture measures the world with a body doing something.",
+  "soul": "The wider shot teaches the size of the world. The second shot makes the reach felt in a wrist, a foot or a fold.",
   "background": "paper",
   "layers": [
     {
@@ -44,9 +44,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 8,
-        "w": 82,
-        "h": 15
+        "y": 68,
+        "w": 52,
+        "h": 34
       },
       "align": "left",
       "anchor": "top",
@@ -65,10 +65,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 25,
-        "w": 165,
-        "h": 27
+        "x": 67,
+        "y": 66,
+        "w": 117,
+        "h": 39
       },
       "align": "left",
       "anchor": "top",
@@ -84,20 +84,39 @@
       "type": "image",
       "id": "full-body-scale",
       "box": {
-        "x": 8,
-        "y": 53,
-        "w": 176,
-        "h": 49
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 63
       },
-      "aspect": 2.39,
-      "align": "center",
+      "aspect": 1.85,
+      "align": "right",
       "anchor": "bottom",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "Use a full film frame or design sheet showing the figure, object and standing plane together."
+      "artDirection": "The whole figure, a familiar object, and the standing plane in one original frame. Include the object that the second image brings close."
+    },
+    {
+      "type": "image",
+      "id": "reach-detail",
+      "box": {
+        "x": 115,
+        "y": 0,
+        "w": 77,
+        "h": 63
+      },
+      "aspect": 1.33,
+      "fit": "contain",
+      "align": "left",
+      "anchor": "bottom",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A closer original view of the same gesture and the same object. Keep the point of contact visible. Use a crop of the wider original if a second camera view does not exist."
     }
   ],
   "axes": {
@@ -115,76 +134,102 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the design drawing intact. The scale relation is part of the artwork rather than a new overlay.",
+    "rule": "The wider view establishes size and the close view checks contact in the same gesture. Keep both images intact and the source copy outside the frames.",
     "arrangements": [
       {
         "id": "scale-beside-the-copy",
-        "name": "Scale beside the note",
-        "why": "Place the measured frame beside the note when readers need to keep looking back to one gesture or body position.",
+        "name": "Two views beside the note",
+        "why": "Stack a complete context frame and its close match when readers need the full height for the explanation.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 13,
-              "w": 63,
-              "h": 15
+              "x": 103,
+              "y": 9,
+              "w": 81,
+              "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 31,
-              "w": 62,
-              "h": 70
+              "x": 103,
+              "y": 28,
+              "w": 81,
+              "h": 74
             }
           },
           {
             "id": "full-body-scale",
             "box": {
-              "x": 76,
-              "y": 9,
-              "w": 108,
-              "h": 90
+              "x": 0,
+              "y": 0,
+              "w": 94,
+              "h": 53
             },
-            "align": "right",
-            "anchor": "center"
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "reach-detail",
+            "box": {
+              "x": 0,
+              "y": 55,
+              "w": 94,
+              "h": 53
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "artwork-at-the-edge",
-        "name": "Artwork along the lower edge",
-        "why": "Give the drawing a continuous ground line from the middle of the page to the bottom edge, with the note on one shorter measure above.",
+        "name": "Read the action before the cut",
+        "why": "Let the note point out the reach, then compare it with the two views held along the lower edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 117,
-              "h": 15
+              "w": 53,
+              "h": 32
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 50,
-              "y": 25,
-              "w": 134,
-              "h": 27
+              "x": 66,
+              "y": 9,
+              "w": 118,
+              "h": 38
             }
           },
           {
             "id": "full-body-scale",
             "box": {
-              "x": 8,
-              "y": 54,
-              "w": 176,
-              "h": 54
+              "x": 0,
+              "y": 50,
+              "w": 112,
+              "h": 58
             },
+            "aspect": 1.85,
             "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "reach-detail",
+            "box": {
+              "x": 115,
+              "y": 50,
+              "w": 77,
+              "h": 58
+            },
+            "aspect": 1.33,
+            "align": "left",
             "anchor": "bottom"
           }
         ]

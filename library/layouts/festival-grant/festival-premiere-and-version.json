@@ -1,0 +1,466 @@
+{
+  "id": "festival-premiere-and-version",
+  "family": "festival-grant",
+  "name": "Premiere and screening version",
+  "beat": "festival",
+  "purpose": "Help a programmer check the version that can screen and the exact premiere status without hunting through a pitch.",
+  "rationale": {
+    "beat": "Present the runtime, language, accessibility versions, or screening format next to the fact that can affect premiere eligibility.",
+    "why_this_composition": "A thin rule holds a space open around the status. The body can give a complete application response while the programmer locates the eligibility field at a glance.",
+    "use_when": "The organizer asks for a version and a premiere status and the project can supply both precisely.",
+    "avoid_when": "If the supplied application has a strict wording or order, reproduce it in one field so neither the question nor the response is split.",
+    "pairs_with": [
+      "festival-with-field",
+      "submission-in-order",
+      "facts-readable"
+    ],
+    "teaches": "Check premiere geography and prior screenings alongside the version you actually have. Identify any subtitled or described version still in preparation.",
+    "precedent": [
+      "codex/PRECEDENTS.md#structure-and-copy"
+    ]
+  },
+  "tags": [
+    "festival-grant",
+    "festival",
+    "premiere",
+    "screening-version",
+    "accessibility"
+  ],
+  "soul": "The application’s eligibility fact has a dedicated reading position.",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 176,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Premiere and screening version",
+        "example": "Premiere and screening version",
+        "caveat": "Match the organizer’s terms if it specifies a title for the field."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "festival",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 43,
+        "w": 98,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 87,
+        "placeholder": "Specify the version you can send, its language and access options, and any screening requirements.",
+        "example": "Screening version is 12 minutes in English. Open-caption and audio-described versions are planned. A sound check with the venue will confirm the last valve turn is audible.",
+        "caveat": "Name the actual availability of each version at submission time. Retain any required application wording."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "status-rule",
+      "box": {
+        "x": 114,
+        "y": 35,
+        "w": 1,
+        "h": 38
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "status-label",
+      "beat": "status-label",
+      "role": "label",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "box": {
+        "x": 122,
+        "y": 36,
+        "w": 62,
+        "h": 7
+      },
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Premiere status",
+        "example": "Premiere status",
+        "caveat": "Use the current premiere field specified by the festival."
+      }
+    },
+    {
+      "type": "text",
+      "id": "screening-status",
+      "beat": "screening-status",
+      "role": "stat",
+      "color": "ink",
+      "box": {
+        "x": 122,
+        "y": 45,
+        "w": 62,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Enter status",
+        "example": "Available",
+        "caveat": "Confirm the applicable premiere definition and current status before naming it."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Give the exact premiere status and the screening version separate, readable positions. Keep the rule out of both text boxes.",
+    "arrangements": [
+      {
+        "id": "status-high",
+        "name": "Eligibility first",
+        "why": "Put the status high on the page when an eligibility check governs the booking.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 174,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 153,
+              "h": 47
+            }
+          },
+          {
+            "id": "status-rule",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "status-label",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 42,
+              "h": 7
+            }
+          },
+          {
+            "id": "screening-status",
+            "box": {
+              "x": 54,
+              "y": 25,
+              "w": 129,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "status-at-entry",
+        "name": "Eligibility at the reading edge",
+        "why": "Begin the left column at the status and keep a generous formal answer to its right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 169,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 77,
+              "y": 36,
+              "w": 107,
+              "h": 64
+            }
+          },
+          {
+            "id": "status-rule",
+            "box": {
+              "x": 68,
+              "y": 34,
+              "w": 1,
+              "h": 54
+            }
+          },
+          {
+            "id": "status-label",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 55,
+              "h": 7
+            }
+          },
+          {
+            "id": "screening-status",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 55,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "status-just-below",
+        "name": "Premiere field last",
+        "why": "Let the official version description lead into an eligibility field on the lower edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 147,
+              "h": 39
+            }
+          },
+          {
+            "id": "status-rule",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "status-label",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 55,
+              "h": 7
+            }
+          },
+          {
+            "id": "screening-status",
+            "box": {
+              "x": 68,
+              "y": 81,
+              "w": 104,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "status-on-the-sill",
+        "name": "Narrow status with a long response",
+        "why": "Keep the premiere wording in a fixed right column while the response runs long on the left.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 117,
+              "h": 24
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 119,
+              "h": 54
+            }
+          },
+          {
+            "id": "status-rule",
+            "box": {
+              "x": 135,
+              "y": 17,
+              "w": 1,
+              "h": 82
+            }
+          },
+          {
+            "id": "status-label",
+            "box": {
+              "x": 141,
+              "y": 19,
+              "w": 42,
+              "h": 7
+            }
+          },
+          {
+            "id": "screening-status",
+            "box": {
+              "x": 141,
+              "y": 31,
+              "w": 43,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "check-in-the-corner",
+        "name": "Status in its own upper corner",
+        "why": "Leave the programmer a quick check in the upper right and a steady reading edge below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 105,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 20,
+              "y": 62,
+              "w": 150,
+              "h": 40
+            }
+          },
+          {
+            "id": "status-rule",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "status-label",
+            "box": {
+              "x": 123,
+              "y": 12,
+              "w": 60,
+              "h": 7
+            }
+          },
+          {
+            "id": "screening-status",
+            "box": {
+              "x": 123,
+              "y": 21,
+              "w": 61,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "version-below-the-title",
+        "name": "Version follows directly from the heading",
+        "why": "Give a technical answer the full upper left and retain a compact premiere field to its lower right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 168,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 107,
+              "h": 64
+            }
+          },
+          {
+            "id": "status-rule",
+            "box": {
+              "x": 124,
+              "y": 57,
+              "w": 60,
+              "h": 1
+            }
+          },
+          {
+            "id": "status-label",
+            "box": {
+              "x": 124,
+              "y": 62,
+              "w": 59,
+              "h": 7
+            }
+          },
+          {
+            "id": "screening-status",
+            "box": {
+              "x": 124,
+              "y": 72,
+              "w": 60,
+              "h": 28
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "background": "paper"
+}

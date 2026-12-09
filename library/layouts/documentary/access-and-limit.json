@@ -1,19 +1,19 @@
 {
   "id": "access-and-limit",
   "family": "documentary",
-  "name": "Access and its limits",
+  "name": "The permissions boundary",
   "beat": "access",
-  "purpose": "A robust reading field gets the whole left half.",
+  "purpose": "Put agreed access and the limits on different sides of a real boundary.",
   "rationale": {
-    "beat": "Use when participation, permissions or accounts of access are still developing.",
-    "why_this_composition": "A robust reading field gets the whole left half. A narrow empty column sets a visible boundary at its edge that resembles the limit the maker has to state.",
-    "use_when": "Use when participation, permissions or accounts of access are still developing.",
-    "avoid_when": "Avoid treating an invitation or a meeting as permission to film.",
+    "beat": "Put agreed access and the limits on different sides of a real boundary.",
+    "why_this_composition": "The larger left field holds the people who have agreed to take part. The inset shaded field holds the actual limits at the same reading height, so a producer can scan both before making a promise.",
+    "use_when": "Use when the filmmaker supplies access terms and an explicit limit or pending permission.",
+    "avoid_when": "Use a continuous access statement when the limitations have to stay in the agreement sentence.",
     "pairs_with": [
       "ethics-with-space",
       "place-before-people"
     ],
-    "teaches": "Distinguish agreements from permissions you have requested.",
+    "teaches": "Use Access and Access limits to keep permission distinct from a request.",
     "precedent": [
       "original"
     ]
@@ -35,65 +35,88 @@
     "night"
   ],
   "tags": [
-    "documentary"
+    "documentary",
+    "copy-gated"
   ],
-  "soul": "The stated limit has space beside it instead of a photograph that overclaims it.",
+  "soul": "The boundary shows what the filmmaker can promise without making the limit feel like small print.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "limit-rule",
+      "box": {
+        "x": 111,
+        "y": 15,
+        "w": 81,
+        "h": 78
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
       "role": "title",
-      "color": "ink",
+      "color": "ink-muted",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 160,
+        "y": 14,
+        "w": 100,
         "h": 12
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
-        "minWords": 1,
+        "minWords": 0,
         "maxWords": 8,
         "placeholder": "Access",
         "example": "Access",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Choose a heading that tells the reader what follows."
       }
-    },
-    {
-      "type": "shape",
-      "id": "limit-rule",
-      "box": {
-        "x": 144,
-        "y": 31,
-        "w": 1,
-        "h": 63
-      },
-      "shape": "rect",
-      "color": "rule"
     },
     {
       "type": "text",
       "id": "main-copy",
       "beat": "access",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 31,
-        "w": 128,
-        "h": 62
+        "y": 36,
+        "w": 96,
+        "h": 50
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 120,
-        "placeholder": "Say whom you can film, where, and under which conditions.",
-        "example": "The ferry crew has agreed to off-duty conversations. Filming while aboard still needs approval.",
-        "caveat": "Distinguish agreements from permissions you have requested."
+        "maxWords": 67,
+        "placeholder": "Say who can participate, where, and on what terms.",
+        "example": "Operator provisionally okay about the crossing, pending cabin layout. All four adults can decide which parts we see.",
+        "caveat": "Keep any condition that changes the permission."
+      }
+    },
+    {
+      "type": "text",
+      "id": "access-limit",
+      "beat": "access-limits",
+      "role": "subtitle",
+      "color": "accent-ink",
+      "box": {
+        "x": 118,
+        "y": 35,
+        "w": 66,
+        "h": 52
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 40,
+        "placeholder": "Say what remains to do, verify or ask.",
+        "example": "Still need to walk both stops.",
+        "caveat": "Keep pending access distinct from anything already agreed."
       }
     }
   ],
@@ -102,106 +125,106 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the supported limit wholly inside its accent field.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Place the status directly on the deck’s usual left edge so a reviewer can find it again.",
+        "name": "Wide qualification",
+        "why": "Give the limit more width when its condition needs exact wording.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "limit-rule",
             "box": {
-              "x": 14,
-              "y": 10,
-              "w": 161,
-              "h": 13
+              "x": 101,
+              "y": 11,
+              "w": 91,
+              "h": 88
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 14,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 8,
+              "y": 35,
+              "w": 86,
+              "h": 58
             }
           },
           {
-            "id": "limit-rule",
+            "id": "access-limit",
             "box": {
-              "x": 8,
-              "y": 30,
-              "w": 1,
-              "h": 69
+              "x": 110,
+              "y": 34,
+              "w": 74,
+              "h": 58
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Use an inset reading field for a more personal description of access.",
+        "name": "Offset boundary",
+        "why": "Move the limit into a separate inset at the shared reading height.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "limit-rule",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 111,
+              "y": 23,
+              "w": 73,
+              "h": 71
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 119,
+              "y": 40,
+              "w": 57,
+              "h": 47
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
-            }
-          },
-          {
-            "id": "limit-rule",
-            "box": {
-              "x": 20,
-              "y": 36,
-              "w": 1,
-              "h": 62
+              "x": 8,
+              "y": 39,
+              "w": 96,
+              "h": 48
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Read down to the condition",
+        "why": "The boundary becomes a second horizontal field and the agreement reads first.",
         "layers": [
           {
-            "id": "page-heading",
+            "id": "limit-rule",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "x": 0,
+              "y": 61,
+              "w": 192,
+              "h": 47
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 8,
+              "y": 32,
+              "w": 164,
+              "h": 25
             }
           },
           {
-            "id": "limit-rule",
+            "id": "access-limit",
             "box": {
-              "x": 51,
-              "y": 16,
-              "w": 1,
-              "h": 80
+              "x": 8,
+              "y": 68,
+              "w": 172,
+              "h": 33
             }
           }
         ]

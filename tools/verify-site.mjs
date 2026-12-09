@@ -110,9 +110,29 @@ try {
   await page.screenshot({path:`${artifact}/editor-mobile-journey.jpg`,type:'jpeg',quality:86,animations:'disabled'});
   observations.push({journey:'Keyboard access, home paste, assignment scan, preview and native download',slides:count});
   await context.close();
+
+  const sampleContext = await browser.newContext({viewport:{width:1280,height:950},reducedMotion:'reduce'});
+  const sample = await newProof(sampleContext,'featured sample');
+  await sample.goto(`${origin}/build/?sample=the-pool-at-six&view=deck`,{waitUntil:'networkidle'});
+  await sample.locator('#preview').waitFor({state:'visible'});
+  const opening = await sample.locator('#pages .co-slide').evaluateAll((slides) => slides.slice(0,5).map((slide) => ({
+    layout:slide.getAttribute('data-layout'),
+    pictures:[...slide.querySelectorAll('img')].map((image) => new URL(image.src).pathname),
+    copy:[...slide.querySelectorAll('.co-copy')].map((element) => element.textContent),
+  })));
+  assert.deepEqual(opening.map(({layout})=>layout),[
+    'cover-at-the-waterline', 'logline-page-turn', 'creator-first-underwater', 'synopsis-direct-sequence', 'tone-in-close-up',
+  ]);
+  assert.ok(opening[1].copy[0].includes('twelve\u00a0minutes'),'The logline must keep the time phrase together.');
+  assert.ok(opening[3].copy.includes('Then Mara cuts the pool’s pump.'),'The last action must have its own text box.');
+  const pictures = opening.flatMap((slide)=>slide.pictures);
+  assert.equal(new Set(pictures).size,pictures.length,'Avoid repeating featured stills in the opening.');
+  await sample.locator('#pages .co-slide').nth(3).screenshot({path:`${artifact}/sample-synopsis.jpg`,type:'jpeg',quality:88,animations:'disabled'});
+  observations.push({journey:'Featured sample opens with the five composed pages',opening});
+  await sampleContext.close();
 } finally {
   await browser.close();
   await writeFile(`${artifact}/report.json`,`${JSON.stringify({observations,failures},null,2)}\n`);
 }
 assert.deepEqual(failures,[]);
-console.log(`${routes.length} routes × ${screenSizes.length} viewports and the keyboard-to-PPTX journey verified.`);
+console.log(`${routes.length} routes × ${screenSizes.length} viewports, the keyboard-to-PPTX journey and the featured opening verified.`);

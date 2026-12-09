@@ -1,0 +1,316 @@
+{
+  "id": "person-four-around-an-action",
+  "family": "people",
+  "name": "Four people in one scene",
+  "beat": "relationships",
+  "purpose": "Identify four ensemble players by the different work each does in one scene.",
+  "rationale": {
+    "beat": "Four people are necessary to one scene and none is introduced as its only lead.",
+    "why_this_composition": "One full-height image establishes the place or object all four people share. The four accounts occupy the facing field at equal scale, gathered around the same action.",
+    "use_when": "Use when the author can name four distinct pieces of work the cast does in a single scene.",
+    "avoid_when": "Use the single group still when the treatment gives one continuous ensemble paragraph.",
+    "pairs_with": [
+      "person-ensemble-overlap",
+      "story-choice-transfer"
+    ],
+    "teaches": "Use one action and its effect for each named person.",
+    "precedent": [
+      "FD-14",
+      "EG-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "relationships",
+    "source-needed"
+  ],
+  "soul": "The four people fill one place through what they do, while the image lets the viewer know what the room asks of them.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "shared-scene",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 108
+      },
+      "aspect": 0.444,
+      "align": "left",
+      "anchor": "top",
+      "focal": [
+        0.87,
+        0.46
+      ],
+      "fit": "cover",
+      "artDirection": "Use a cleared ensemble image, or a detail in the shared place that each person acts around. Omit names from the picture itself."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 55,
+        "y": 7,
+        "w": 129,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Four people in one scene",
+        "example": "Four people in one scene",
+        "caveat": "Choose a heading that describes what the page shows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "ensemble-one",
+      "beat": "relationships",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 55,
+        "y": 31,
+        "w": 61,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 40,
+        "placeholder": "Name the first person and what they do in the shared scene.",
+        "example": "Mara takes the ladder, then goes down to the plant room and closes the valve.",
+        "caveat": "Keep the same scene in all four entries."
+      }
+    },
+    {
+      "type": "text",
+      "id": "ensemble-two",
+      "beat": "ensemble-role-two",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 123,
+        "y": 31,
+        "w": 61,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 38,
+        "placeholder": "Name the next person and the action somebody else needs from them.",
+        "example": "Ludo makes it to the far end with three strokes to spare. He calls Mara into the water.",
+        "caveat": "Use an action that belongs to this person."
+      }
+    },
+    {
+      "type": "text",
+      "id": "ensemble-three",
+      "beat": "ensemble-role-three",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 55,
+        "y": 69,
+        "w": 61,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 39,
+        "placeholder": "Name the third person and their part in the same scene.",
+        "example": "Rory counts four heads when the new lock goes down on a towel.",
+        "caveat": "Keep the character’s supplied name and distinctions."
+      }
+    },
+    {
+      "type": "text",
+      "id": "ensemble-four",
+      "beat": "ensemble-role-four",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 123,
+        "y": 69,
+        "w": 61,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 39,
+        "placeholder": "Name the fourth person and their own contribution.",
+        "example": "Penn sets down the replacement lock where Mara can see it and steps out of the way.",
+        "caveat": "Give each participant a distinct action."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "arrangements": [
+      {
+        "id": "four-on-one-line",
+        "name": "A shared frame above four actions",
+        "why": "Start with the setting or group, then let each person have one equal length of the page across the lower edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 65,
+              "h": 25
+            }
+          },
+          {
+            "id": "shared-scene",
+            "box": {
+              "x": 77,
+              "y": 5,
+              "w": 107,
+              "h": 41
+            },
+            "aspect": 2.39,
+            "focal": [
+              0.57,
+              0.5
+            ],
+            "align": "right"
+          },
+          {
+            "id": "ensemble-one",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 40,
+              "h": 54
+            }
+          },
+          {
+            "id": "ensemble-two",
+            "box": {
+              "x": 52,
+              "y": 49,
+              "w": 40,
+              "h": 54
+            }
+          },
+          {
+            "id": "ensemble-three",
+            "box": {
+              "x": 100,
+              "y": 49,
+              "w": 40,
+              "h": 54
+            }
+          },
+          {
+            "id": "ensemble-four",
+            "box": {
+              "x": 144,
+              "y": 49,
+              "w": 40,
+              "h": 54
+            }
+          }
+        ]
+      },
+      {
+        "id": "four-actions-in-order",
+        "name": "The setting beside four actions",
+        "why": "Read the actions in the writer’s order with a sustained frame of the thing or place all four people share.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 62,
+              "h": 32
+            }
+          },
+          {
+            "id": "shared-scene",
+            "box": {
+              "x": 0,
+              "y": 43,
+              "w": 67,
+              "h": 65
+            },
+            "aspect": 1.03,
+            "anchor": "bottom",
+            "focal": [
+              0.81,
+              0.51
+            ]
+          },
+          {
+            "id": "ensemble-one",
+            "box": {
+              "x": 76,
+              "y": 7,
+              "w": 108,
+              "h": 22
+            }
+          },
+          {
+            "id": "ensemble-two",
+            "box": {
+              "x": 76,
+              "y": 32,
+              "w": 108,
+              "h": 22
+            }
+          },
+          {
+            "id": "ensemble-three",
+            "box": {
+              "x": 76,
+              "y": 57,
+              "w": 108,
+              "h": 22
+            }
+          },
+          {
+            "id": "ensemble-four",
+            "box": {
+              "x": 76,
+              "y": 82,
+              "w": 108,
+              "h": 22
+            }
+          }
+        ]
+      }
+    ],
+    "rule": "Give the supplied roles equal scale. Keep the picture about the same place or event."
+  }
+}

@@ -1,0 +1,48 @@
+import type { ImageAsset, ImageLayer, Layout } from './types.ts';
+
+export interface SamplePicture extends ImageAsset {
+  beat?: string;
+  layout?: string;
+  slot?: string;
+  standIn?: boolean;
+}
+
+interface ArtOptions {
+  preferred?: string;
+  used?: ReadonlySet<string>;
+}
+
+function frameBeat(frame: ImageLayer, layout: Layout): string {
+  if (/character|portrait|close-face/u.test(frame.id)) return 'character';
+  if (/style-frame|motion/u.test(frame.id)) return 'style-frame';
+  return layout.beat;
+}
+
+/** Choose fictional sample art. Uploaded pictures keep the filmmaker's file order. */
+export function assignSampleArt<T extends SamplePicture>(
+  layout: Layout,
+  pictures: readonly T[],
+  { preferred, used = new Set() }: ArtOptions = {},
+): Record<string, T> {
+  const available = [...new Map(pictures.map((picture) => [picture.src, picture])).values()];
+  const frames = layout.layers.filter((layer) => layer.type === 'image');
+  const master = layout.id.split('.')[0];
+  const assigned: Record<string, T> = {};
+  for (const [index, frame] of frames.entries()) {
+    const beat = frameBeat(frame, layout);
+    const priority = (picture: T) => {
+      if (index === 0 && picture.src === preferred) return 0;
+      if (picture.standIn) return 8;
+      const repeated = used.has(picture.src);
+      if (picture.layout === master && picture.slot === frame.id) return repeated ? 4 : 1;
+      if (picture.beat === beat) return repeated ? 4 : 2;
+      if (picture.beat === 'cover') return repeated ? 7 : 6;
+      return repeated ? 5 : 3;
+    };
+    const apertureDistance = (picture: T) => Math.abs(Math.log(picture.width / picture.height / frame.aspect));
+    available.sort((a, b) => priority(a) - priority(b) || apertureDistance(a) - apertureDistance(b));
+    const picture = available.shift();
+    if (picture) assigned[frame.id] = picture;
+  }
+  return assigned;
+}

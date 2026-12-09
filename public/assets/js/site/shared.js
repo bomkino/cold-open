@@ -1,4 +1,5 @@
 import { resolve } from '../engine/index.js';
+import { assignSampleArt } from '../engine/sample-art.js';
 import { fontStyles, renderSlide } from '../render-html/index.js';
 export function byId(id) {
     return document.getElementById(id);
@@ -46,20 +47,10 @@ export function availablePlates(catalog, id) {
     const preferred = catalog.plates[id] ?? [];
     return [...preferred, ...Object.entries(catalog.plates).flatMap(([film, pictures]) => film === id ? [] : pictures)];
 }
-export function pictureAssignments(layout, pictures, preferred, matchBeat = false) {
+export function pictureAssignments(layout, pictures) {
     const available = [...new Map(pictures.map((picture) => [picture.src, picture])).values()];
     const frames = layout.layers.filter((layer) => layer.type === 'image');
-    const assigned = {};
-    for (const [index, frame] of frames.entries()) {
-        const requested = index === 0 && preferred ? available.findIndex(({ src }) => src === preferred) : -1;
-        const role = /character|portrait|close-face/.test(frame.id) ? 'character' : /style-frame|motion/.test(frame.id) ? 'style-frame' : layout.beat;
-        const suitable = matchBeat ? available.findIndex(({ beat }) => beat === role) : -1;
-        const availableIndex = requested >= 0 ? requested : Math.max(0, suitable);
-        const [picture] = available.splice(availableIndex, 1);
-        if (picture)
-            assigned[frame.id] = picture;
-    }
-    return assigned;
+    return Object.fromEntries(frames.slice(0, available.length).map((frame, index) => [frame.id, available[index]]));
 }
 export function demoSlide(catalog, layout, index = 0, palette, pair, requestedMode = 'night', sampleId = 'the-pool-at-six', size = 'M') {
     const mode = layout.modes.includes(requestedMode) ? requestedMode : layout.modes[0];
@@ -71,7 +62,7 @@ export function demoSlide(catalog, layout, index = 0, palette, pair, requestedMo
         return [layer.id, layer.teaching.maxWords ? value?.text ?? layer.teaching.example : layer.teaching.placeholder];
     }));
     const start = index % Math.max(assets.length, 1);
-    const pictures = pictureAssignments(layout, [...assets.slice(start), ...assets.slice(0, start), ...availablePlates(catalog, sampleId)], undefined, true);
+    const pictures = assignSampleArt(layout, [...assets.slice(start), ...assets.slice(0, start), ...availablePlates(catalog, sampleId)]);
     return resolve({ layout, palette: palette ?? catalog.palettes.find(({ id }) => id === 'pool-light') ?? catalog.palettes[0],
         fontPair: pair ?? catalog.pairs.find(({ id }) => id === 'instrument-dm') ?? catalog.pairs[0],
         scale: catalog.scales.find(({ id }) => id === size) ?? catalog.scales[0], mode, canvas: catalog.canvas,

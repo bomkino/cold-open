@@ -38,7 +38,7 @@
     "covers"
   ],
   "soul": "The film name sits at the height the camera watches the story.",
-  "background": "paper",
+  "background": "picture-scrim",
   "layers": [
     {
       "type": "image",
@@ -105,6 +105,266 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the title within the clear lower-left field. Use the original aperture when the dark corner only exists in one crop."
+    "rule": "Keep a visible edge or reflection at viewing height. Use the dark surround when an active part of the frame needs the original title area.",
+    "arrangements": [
+      {
+        "id": "water-above-title",
+        "name": "The waterline above a dark matte",
+        "why": "Show the location to both edges, then give the title a dark matte beneath the frame. Use it when a reflection fills the former title corner.",
+        "layers": [
+          {
+            "id": "opening-waterline",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 65
+            },
+            "aspect": 2.953846153846154,
+            "align": "center",
+            "anchor": "top",
+            "focal": [
+              0.5,
+              0.58
+            ]
+          },
+          {
+            "id": "soft-global-scrim",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 65
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 176,
+              "h": 31
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "name-before-the-water",
+        "name": "The name before the waterline",
+        "why": "Place the name in the dry field first, then reveal a wide frame at the bottom. The title stays legible when the space above the water is busy.",
+        "layers": [
+          {
+            "id": "opening-waterline",
+            "box": {
+              "x": 0,
+              "y": 44,
+              "w": 192,
+              "h": 64
+            },
+            "aspect": 3.0,
+            "align": "center",
+            "anchor": "bottom",
+            "focal": [
+              0.51,
+              0.49
+            ]
+          },
+          {
+            "id": "soft-global-scrim",
+            "box": {
+              "x": 0,
+              "y": 44,
+              "w": 192,
+              "h": 64
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 32
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "window-from-the-edge",
+        "name": "A tall view beside the title",
+        "why": "Keep the far entrance or subject from the horizontal image in a taller window at the right edge. Set the name apart in the dark field to its left.",
+        "layers": [
+          {
+            "id": "opening-waterline",
+            "box": {
+              "x": 92,
+              "y": 0,
+              "w": 100,
+              "h": 108
+            },
+            "aspect": 0.9259259259259259,
+            "align": "right",
+            "anchor": "center",
+            "focal": [
+              0.74,
+              0.48
+            ]
+          },
+          {
+            "id": "soft-global-scrim",
+            "box": {
+              "x": 92,
+              "y": 0,
+              "w": 100,
+              "h": 108
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 77,
+              "h": 83
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "window-over-an-open-room",
+        "name": "The waterline in a side window",
+        "why": "Give an intimate room or side view a clear inset edge. Let the name look back toward the scene across a dark vertical gap.",
+        "layers": [
+          {
+            "id": "opening-waterline",
+            "box": {
+              "x": 9,
+              "y": 22,
+              "w": 98,
+              "h": 55
+            },
+            "aspect": 1.7818181818181817,
+            "align": "left",
+            "anchor": "center",
+            "focal": [
+              0.45,
+              0.53
+            ]
+          },
+          {
+            "id": "soft-global-scrim",
+            "box": {
+              "x": 9,
+              "y": 22,
+              "w": 98,
+              "h": 55
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 114,
+              "y": 13,
+              "w": 70,
+              "h": 82
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "quiet-center-matte",
+        "name": "The waterline in a shallow center frame",
+        "why": "Use a low continuous reflection that reads through a narrow frame. The black field holds a deliberate pause above the view and the title below it.",
+        "layers": [
+          {
+            "id": "opening-waterline",
+            "box": {
+              "x": 12,
+              "y": 27,
+              "w": 168,
+              "h": 38
+            },
+            "aspect": 4.421052631578948,
+            "align": "center",
+            "anchor": "center",
+            "focal": [
+              0.5,
+              0.56
+            ]
+          },
+          {
+            "id": "soft-global-scrim",
+            "box": {
+              "x": 12,
+              "y": 27,
+              "w": 168,
+              "h": 38
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 176,
+              "h": 31
+            },
+            "align": "center",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "edge-lights-first",
+        "name": "The lit edge at the foot",
+        "why": "Collect an abrupt change of light in a low frame that reaches the lower right corner. Put the name on the upper left where no lighting change can interfere.",
+        "layers": [
+          {
+            "id": "opening-waterline",
+            "box": {
+              "x": 50,
+              "y": 47,
+              "w": 142,
+              "h": 61
+            },
+            "aspect": 2.3278688524590163,
+            "align": "right",
+            "anchor": "bottom",
+            "focal": [
+              0.61,
+              0.48
+            ]
+          },
+          {
+            "id": "soft-global-scrim",
+            "box": {
+              "x": 50,
+              "y": 47,
+              "w": 142,
+              "h": 61
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 35
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

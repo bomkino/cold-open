@@ -6,7 +6,7 @@
   "purpose": "Make three active responsibilities easy to locate.",
   "rationale": {
     "beat": "Readers assessing a project need to see which people cover the work now.",
-    "why_this_composition": "One shared ruled field puts three written roles and tasks at like scales, so the eye can compare the responsibilities without reading a résumé first.",
+    "why_this_composition": "The work itself has a frame before any titles appear. The three practical responsibilities share the baseline below, so a reader connects the actual work to the people who own it.",
     "use_when": "Use when the supplied team description can be read as three independent responsibilities.",
     "avoid_when": "Use the credit-column layout for a longer list or mostly biographical material.",
     "pairs_with": [
@@ -39,9 +39,28 @@
     "people",
     "team"
   ],
-  "soul": "The rails connect the tasks across the page, even when the titles carry different prestige.",
+  "soul": "A controlled shot of the task receives first billing, and the role names read as its working credits.",
   "background": "paper",
   "layers": [
+    {
+      "type": "image",
+      "id": "working-evidence",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 117,
+        "h": 49
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "focal": [
+        0.56,
+        0.51
+      ],
+      "fit": "cover",
+      "artDirection": "Use cleared evidence of the practical work the crew is preparing, such as a real test still, working surface or specific tool."
+    },
     {
       "type": "text",
       "id": "page-heading",
@@ -49,10 +68,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
+        "x": 124,
         "y": 10,
-        "w": 146,
-        "h": 16
+        "w": 60,
+        "h": 36
       },
       "align": "left",
       "anchor": "top",
@@ -65,18 +84,6 @@
       }
     },
     {
-      "type": "shape",
-      "id": "crew-start",
-      "box": {
-        "x": 8,
-        "y": 30,
-        "w": 176,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "rule"
-    },
-    {
       "type": "text",
       "id": "first-responsibility",
       "beat": "team",
@@ -84,9 +91,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 38,
-        "w": 54,
-        "h": 55
+        "y": 52,
+        "w": 55,
+        "h": 53
       },
       "align": "left",
       "anchor": "top",
@@ -106,9 +113,9 @@
       "color": "ink",
       "box": {
         "x": 69,
-        "y": 38,
-        "w": 53,
-        "h": 55
+        "y": 52,
+        "w": 55,
+        "h": 53
       },
       "align": "left",
       "anchor": "top",
@@ -128,9 +135,9 @@
       "color": "ink",
       "box": {
         "x": 130,
-        "y": 38,
+        "y": 52,
         "w": 54,
-        "h": 55
+        "h": 53
       },
       "align": "left",
       "anchor": "top",
@@ -149,55 +156,61 @@
       "standard",
       "expansive"
     ],
-    "rule": "All roles keep the same measure and start. Preserve the supplied credit order where it matters.",
+    "rule": "Keep the roles and status in the writer’s words. Supporting imagery should document or illustrate the work, without claiming a crew attachment.",
     "arrangements": [
       {
         "id": "work-in-order",
-        "name": "Responsibilities in production order",
-        "why": "Read each role and its contribution in a wide row when readers need to follow how work passes from one role to another.",
+        "name": "The work beside a running list",
+        "why": "Use a vertical detail of the actual work when each department needs a wider line for its responsibility.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 45,
-              "h": 34
+              "y": 8,
+              "w": 58,
+              "h": 25
             }
           },
           {
-            "id": "crew-start",
+            "id": "working-evidence",
             "box": {
-              "x": 56,
-              "y": 8,
-              "w": 128,
-              "h": 1
-            }
+              "x": 0,
+              "y": 37,
+              "w": 65,
+              "h": 71
+            },
+            "aspect": 0.915,
+            "anchor": "bottom",
+            "focal": [
+              0.54,
+              0.51
+            ]
           },
           {
             "id": "first-responsibility",
             "box": {
-              "x": 56,
-              "y": 12,
-              "w": 128,
-              "h": 25
+              "x": 74,
+              "y": 8,
+              "w": 110,
+              "h": 26
             }
           },
           {
             "id": "next-responsibility",
             "box": {
-              "x": 56,
-              "y": 42,
-              "w": 128,
-              "h": 25
+              "x": 74,
+              "y": 40,
+              "w": 110,
+              "h": 26
             }
           },
           {
             "id": "last-responsibility",
             "box": {
-              "x": 56,
+              "x": 74,
               "y": 72,
-              "w": 128,
+              "w": 110,
               "h": 30
             }
           }
@@ -205,52 +218,58 @@
       },
       {
         "id": "production-lead-then-team",
-        "name": "Lead responsibility above two others",
-        "why": "Use the wide first row when one confirmed role sets the context for the next two specific contributions.",
+        "name": "First responsibility beside the test",
+        "why": "Keep the first role with the test when that role sets the context for the next two contributions.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 165,
-              "h": 16
+              "y": 7,
+              "w": 105,
+              "h": 20
             }
           },
           {
             "id": "first-responsibility",
             "box": {
               "x": 8,
-              "y": 26,
-              "w": 170,
+              "y": 31,
+              "w": 104,
               "h": 29
             }
           },
           {
-            "id": "crew-start",
+            "id": "working-evidence",
             "box": {
-              "x": 8,
-              "y": 56,
-              "w": 176,
-              "h": 1
-            }
+              "x": 120,
+              "y": 0,
+              "w": 72,
+              "h": 58
+            },
+            "aspect": 1.24,
+            "align": "right",
+            "focal": [
+              0.57,
+              0.51
+            ]
           },
           {
             "id": "next-responsibility",
             "box": {
               "x": 8,
-              "y": 62,
-              "w": 82,
-              "h": 38
+              "y": 65,
+              "w": 83,
+              "h": 37
             }
           },
           {
             "id": "last-responsibility",
             "box": {
-              "x": 102,
-              "y": 62,
-              "w": 82,
-              "h": 38
+              "x": 101,
+              "y": 65,
+              "w": 83,
+              "h": 37
             }
           }
         ]

@@ -3,21 +3,22 @@
   "family": "covers",
   "name": "A deadline",
   "beat": "cover",
-  "purpose": "Let the reader meet the film’s time limit before meeting the person on the clock.",
+  "purpose": "Make a story deadline feel like a space that is closing.",
   "rationale": {
-    "beat": "Let the reader meet the film’s time limit before meeting the person on the clock.",
-    "why_this_composition": "The exact deadline gets the upper part of a strong color field. The title falls into place directly beneath it, with a small picture at the opposite corner.",
-    "use_when": "A clear time, duration or appointment causes the action and is written as a short phrase.",
-    "avoid_when": "The number is a running time, a shooting schedule or a countdown the story never states.",
+    "beat": "Make a story deadline feel like a space that is closing.",
+    "why_this_composition": "A hard vertical cut separates the deadline and title from a full-height still. The fixed field for the words feels small compared with the scene the character has yet to cross.",
+    "use_when": "A short, exact time constraint starts the action and an image shows the person or place it puts under pressure.",
+    "avoid_when": "The time names the film’s running time or the shot cannot survive a tight crop on the person or place affected.",
     "pairs_with": [
       "logline-quiet",
       "synopsis-continuous",
       "character-in-relation"
     ],
-    "teaches": "Lift the story’s own time constraint and include its units or appointment wording.",
+    "teaches": "Keep the actual clock language and put the person, exit or thing at risk close to the cut. Use an image in which the condition can be seen.",
     "precedent": [
       "Studio precedents: Color and backgrounds",
-      "Original cover concept: A deadline"
+      "TD-04: A shared line between type and image",
+      "Original cover: A deadline"
     ]
   },
   "deckTypes": [
@@ -41,7 +42,7 @@
     "stated-constraint",
     "copy-gated"
   ],
-  "soul": "A named time takes up the air the character was counting on.",
+  "soul": "The left field has less room than the person on the clock still needs.",
   "background": "accent",
   "layers": [
     {
@@ -52,18 +53,18 @@
       "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 12,
-        "w": 132,
-        "h": 30
+        "y": 9,
+        "w": 70,
+        "h": 53
       },
       "align": "left",
       "anchor": "bottom",
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
-        "placeholder": "The story’s actual deadline",
+        "maxWords": 5,
+        "placeholder": "Enter the exact deadline",
         "example": "Twelve minutes.",
-        "caveat": "Use the time stated in the story and give its units when needed."
+        "caveat": "Use the story’s deadline with its units. Keep the phrase intact if it breaks into two lines."
       }
     },
     {
@@ -74,9 +75,9 @@
       "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 44,
-        "w": 112,
-        "h": 30
+        "y": 66,
+        "w": 70,
+        "h": 34
       },
       "align": "left",
       "anchor": "top",
@@ -85,27 +86,27 @@
         "maxWords": 8,
         "placeholder": "Your film title",
         "example": "The Window for Exceptions",
-        "caveat": "Use the title as it appears on the script or project file."
+        "caveat": "Keep the exact name. Use its natural phrase breaks when it runs onto more than one line."
       }
     },
     {
       "type": "image",
       "id": "person-on-the-clock",
       "box": {
-        "x": 126,
-        "y": 62,
-        "w": 58,
-        "h": 38
+        "x": 85,
+        "y": 0,
+        "w": 107,
+        "h": 108
       },
-      "aspect": 1.52,
+      "aspect": 0.9907407407407407,
       "align": "right",
-      "anchor": "bottom",
+      "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.82,
+        0.55
       ],
-      "artDirection": "Show the person, tool or place that has to change before the stated deadline. Keep blank clocks and added countdowns out of the image."
+      "artDirection": "Show the person, exit or thing that must change before the deadline. The tall viewport takes a concentrated cut. Keep the subject and the space they have to cross visible."
     }
   ],
   "axes": {
@@ -122,7 +123,7 @@
       "lean",
       "standard"
     ],
-    "rule": "Hold the deadline and title on one axis with the image in the opposite corner. Keep the sequence intact when mirrored.",
+    "rule": "Keep the deadline above its name on one edge. The picture can run to the outside edges when the cut leaves the subject visible.",
     "arrangements": [
       {
         "id": "deadline-and-person",
@@ -156,7 +157,11 @@
               "w": 80,
               "h": 92
             },
-            "aspect": 0.88
+            "aspect": 0.88,
+            "focal": [
+              0.82,
+              0.54
+            ]
           }
         ]
       },
@@ -216,7 +221,11 @@
             },
             "align": "left",
             "anchor": "center",
-            "aspect": 1.18
+            "aspect": 1.18,
+            "focal": [
+              0.76,
+              0.53
+            ]
           },
           {
             "id": "deadline",

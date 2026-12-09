@@ -1,21 +1,23 @@
 {
   "id": "festival-with-field",
   "family": "festival-grant",
-  "name": "Festival field",
+  "name": "Festival submission field",
   "beat": "festival",
-  "purpose": "The header sits above a single field with enough line length to retain the official prompt and answer together.",
+  "purpose": "Keep an exact application field and its complete answer together on one legible sheet.",
   "rationale": {
-    "beat": "Use when the organizer expects a specific answer or eligibility note.",
-    "why_this_composition": "The header sits above a single field with enough line length to retain the official prompt and answer together.",
-    "use_when": "Use when the organizer expects a specific answer or eligibility note.",
-    "avoid_when": "Avoid rephrasing a supplied application question until the writer approves it.",
+    "beat": "Identify the requested application field and retain its answer, including status and technical caveats.",
+    "why_this_composition": "The file slip lifts the official wording out of the deck into one self-contained document. Its corner and notch locate an edge without splitting the answer.",
+    "use_when": "A festival, programmer, or support team requests exact application wording and wants the answer in one field.",
+    "avoid_when": "Use the wider submission sequence if several application fields need to appear together in the organizer’s order.",
+    "teaches": "Copy the current field and answer as supplied. Include promised or pending accessibility versions accurately.",
+    "precedent": [
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#look-and-taste",
+      "https://www.posterhouse.org/exhibition/the-push-pin-legacy/"
+    ],
     "pairs_with": [
       "grant-purpose-field",
       "facts-readable"
-    ],
-    "teaches": "Check the organizer’s current wording and limits before submitting.",
-    "precedent": [
-      "original"
     ]
   },
   "deckTypes": [
@@ -37,29 +39,87 @@
   "tags": [
     "festival-grant"
   ],
-  "soul": "The original question and the answer travel through export together.",
-  "background": "paper",
+  "soul": "The official question sits in an offset file slip with a cut corner and one filing notch.",
+  "background": "ink",
   "layers": [
+    {
+      "type": "shape",
+      "id": "field-paper",
+      "box": {
+        "x": 21,
+        "y": 12,
+        "w": 150,
+        "h": 82
+      },
+      "shape": "rect",
+      "color": "paper"
+    },
+    {
+      "type": "shape",
+      "id": "corner-fold",
+      "box": {
+        "x": 160,
+        "y": 12,
+        "w": 11,
+        "h": 11
+      },
+      "shape": "rect",
+      "color": "ink"
+    },
+    {
+      "type": "shape",
+      "id": "file-notch",
+      "box": {
+        "x": 166,
+        "y": 32,
+        "w": 5,
+        "h": 14
+      },
+      "shape": "rect",
+      "color": "ink"
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 30,
+        "y": 21,
+        "w": 109,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Festival submission",
+        "example": "Festival submission",
+        "caveat": "Match the section heading to the reader’s task."
+      }
+    },
+    {
+      "type": "text",
+      "id": "official-field",
+      "beat": "official-field",
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 10,
-        "w": 160,
-        "h": 12
+        "x": 30,
+        "y": 32,
+        "w": 129,
+        "h": 22
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
-        "placeholder": "Festival submission",
-        "example": "Festival submission",
-        "caveat": "Use the page title to tell the reader what follows."
+        "placeholder": "Exact application field",
+        "example": "Program and screening details",
+        "caveat": "Use the organizer’s current wording wherever it is supplied."
       }
     },
     {
@@ -69,19 +129,19 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 35,
-        "w": 168,
-        "h": 59
+        "x": 30,
+        "y": 58,
+        "w": 130,
+        "h": 34
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 154,
-        "placeholder": "Include the actual application field and its answer.",
-        "example": "Premiere status: the film has not screened publicly.",
-        "caveat": "Check the organizer’s current wording and limits before submitting."
+        "maxWords": 72,
+        "placeholder": "Keep the official question and answer together, with required screening and access information.",
+        "example": "Screening version is 12 minutes in English. Open-caption and audio-described versions are planned.",
+        "caveat": "Check the organizer’s current limits and retain the wording of a required answer."
       }
     }
   ],
@@ -90,79 +150,309 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep every text box inside the slip and outside the two registration cutouts. Preserve the official question and answer.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Start the official wording at a predictable reading origin for a selection reader.",
+        "name": "Wide document slip",
+        "why": "Use a wider filing slip when the intended field and answer both require a long reading measure.",
         "layers": [
+          {
+            "id": "field-paper",
+            "box": {
+              "x": 11,
+              "y": 9,
+              "w": 170,
+              "h": 90
+            }
+          },
+          {
+            "id": "corner-fold",
+            "box": {
+              "x": 170,
+              "y": 9,
+              "w": 11,
+              "h": 11
+            }
+          },
+          {
+            "id": "file-notch",
+            "box": {
+              "x": 176,
+              "y": 29,
+              "w": 5,
+              "h": 14
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "x": 22,
+              "y": 16,
+              "w": 118,
+              "h": 9
+            }
+          },
+          {
+            "id": "official-field",
+            "box": {
+              "x": 22,
+              "y": 29,
+              "w": 137,
+              "h": 24
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 22,
+              "y": 57,
+              "w": 150,
+              "h": 40
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Give a long required answer an inset that draws attention to the prompt itself.",
+        "name": "High-left slip",
+        "why": "Let the filing margin collect on the read-out side of the form.",
         "layers": [
+          {
+            "id": "field-paper",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 149,
+              "h": 87
+            }
+          },
+          {
+            "id": "corner-fold",
+            "box": {
+              "x": 146,
+              "y": 9,
+              "w": 11,
+              "h": 11
+            }
+          },
+          {
+            "id": "file-notch",
+            "box": {
+              "x": 152,
+              "y": 29,
+              "w": 5,
+              "h": 14
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 19,
+              "y": 17,
+              "w": 110,
+              "h": 8
+            }
+          },
+          {
+            "id": "official-field",
+            "box": {
+              "x": 19,
+              "y": 29,
+              "w": 128,
+              "h": 24
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 19,
+              "y": 57,
+              "w": 128,
+              "h": 37
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Field occupies a right-hand slip",
+        "why": "Give the section label a higher line and align the question and answer on an inset on the right.",
         "layers": [
+          {
+            "id": "field-paper",
+            "box": {
+              "x": 43,
+              "y": 12,
+              "w": 139,
+              "h": 88
+            }
+          },
+          {
+            "id": "corner-fold",
+            "box": {
+              "x": 171,
+              "y": 12,
+              "w": 11,
+              "h": 11
+            }
+          },
+          {
+            "id": "file-notch",
+            "box": {
+              "x": 177,
+              "y": 32,
+              "w": 5,
+              "h": 14
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "x": 54,
+              "y": 19,
+              "w": 109,
+              "h": 9
+            }
+          },
+          {
+            "id": "official-field",
+            "box": {
+              "x": 54,
+              "y": 30,
+              "w": 118,
+              "h": 23
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
+              "x": 54,
+              "y": 57,
+              "w": 118,
+              "h": 41
+            }
+          }
+        ]
+      },
+      {
+        "id": "file-at-the-foot",
+        "name": "Lower document in the file",
+        "why": "Move the whole field down when the adjacent page needs a quieter left edge.",
+        "layers": [
+          {
+            "id": "field-paper",
+            "box": {
+              "x": 19,
+              "y": 23,
+              "w": 158,
               "h": 80
+            }
+          },
+          {
+            "id": "corner-fold",
+            "box": {
+              "x": 166,
+              "y": 23,
+              "w": 11,
+              "h": 11
+            }
+          },
+          {
+            "id": "file-notch",
+            "box": {
+              "x": 172,
+              "y": 43,
+              "w": 5,
+              "h": 14
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 29,
+              "y": 29,
+              "w": 110,
+              "h": 8
+            }
+          },
+          {
+            "id": "official-field",
+            "box": {
+              "x": 29,
+              "y": 39,
+              "w": 135,
+              "h": 22
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 29,
+              "y": 64,
+              "w": 136,
+              "h": 37
+            }
+          }
+        ]
+      },
+      {
+        "id": "long-version",
+        "name": "Near-edge response",
+        "why": "Leave a long clean answer field for copy with venue or version details.",
+        "layers": [
+          {
+            "id": "field-paper",
+            "box": {
+              "x": 6,
+              "y": 16,
+              "w": 180,
+              "h": 84
+            }
+          },
+          {
+            "id": "corner-fold",
+            "box": {
+              "x": 175,
+              "y": 16,
+              "w": 11,
+              "h": 11
+            }
+          },
+          {
+            "id": "file-notch",
+            "box": {
+              "x": 181,
+              "y": 36,
+              "w": 5,
+              "h": 14
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 24,
+              "w": 119,
+              "h": 8
+            }
+          },
+          {
+            "id": "official-field",
+            "box": {
+              "x": 17,
+              "y": 35,
+              "w": 145,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 62,
+              "w": 153,
+              "h": 36
             }
           }
         ]
