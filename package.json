@@ -5,11 +5,17 @@
   "description": "Free, open-source film and TV pitch decks: one layout library, rendered to HTML, PPTX and Canva.",
   "license": "CC0-1.0",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
+    "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
-    "test": "node --test",
-    "check": "npm run typecheck && npm test"
+    "test": "node --test 'test/**/*.test.*'",
+    "check": "npm run typecheck && npm test",
+    "render": "node tools/render.mjs",
+    "site": "npm run build && node tools/build-site.mjs",
+    "assets": "node tools/assets.mjs"
   },
   "devDependencies": {
     "@canva/asset": "2.4.0",

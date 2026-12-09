@@ -10,35 +10,36 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Run
 
-- RUN_START: (not started)
-- Polish starts by: (RUN_START + 10h); QA by + 11h15m; report by + 11h40m
-- Run ends: (RUN_START + 12h)
+- RUN_START: 2026-12-09 18:04:02 UTC
+- Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
+- Run ends: 2026-12-10 06:04:02 UTC
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: (Phase 0)
-- Subagents: (Phase 0: which route works, which model answered)
-- Machine: (Phase 0)
-- Network: (Phase 0: which hosts answer)
+- Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
+- Machine: Node 24.22.3, Python 3.12.14, 4 CPU quota, 16 GiB memory, 29 GiB free. Four helpers at once.
+- Network: GitHub, npm, Google Fonts, Canva SDK docs, and Wikimedia Commons returned HTTP 200.
 
 ## Sessions
 
 | Started (UTC) | Model and effort | Resumed at task | Note |
 |---|---|---|---|
+| 2026-12-09 18:04:02 | Current Codex session (exact runtime settings unverified) | 0.1 | Setup complete from the previous session; began at brief revision `3f5d113`. |
 
 ## Now
 
-- (the one task in progress)
+- 0.6: Test the overnight branch push.
 
 ## Phases
 
 - [ ] **0. Set up and look around** (Sol xhigh)
-  - [ ] 0.1 Read and record RUN_START
-  - [ ] 0.2 Setup report and machine
-  - [ ] 0.3 Toolchain and scripts
-  - [ ] 0.4 Browser proven
-  - [ ] 0.5 Internet tested
+  - [x] 0.1 Read and record RUN_START
+  - [x] 0.2 Setup report and machine
+  - [x] 0.3 Toolchain and scripts
+  - [x] 0.4 Browser proven
+  - [x] 0.5 Internet tested
   - [ ] 0.6 Git and push tested
-  - [ ] 0.7 Helpers tested (which route works, which model answered)
-  - [ ] 0.8 Image generation tested (tool, time per picture)
+  - [x] 0.7 Helpers tested (which route works, which model answered)
+  - [x] 0.8 Image generation tested (tool, time per picture)
 - [ ] **1. Hunt references** (Sol xhigh)
   - [ ] film-decks (15) · [ ] title-design (12) · [ ] editorial-grids (8) · [ ] template-products (10) · [ ] open-tech (10) · [ ] color-and-gradients (10) · [ ] type-pairs (15) · [ ] placeholder-stills (10) · [ ] canva-apps (6)
   - [ ] links checked · [ ] SYNTHESIS.md
@@ -80,9 +81,23 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 *Which subagent is building what, the folders it owns, when it started.*
 
+- Sample builder: `library/samples/`, Phase 3.
+- Design scout: film decks, title design, editorial grids and template products, Phase 1.
+- Technical scout: open tech, color, type, stills and Canva apps, Phase 1.
+- Ideas: family and cover briefs, Phase 5.1.
+
 ## Evidence log
 
 *One line per ticked task: time, task, evidence (path, test count, commit).*
+
+- 2026-12-09 18:04 UTC · 0.1 · Read the current brief, state, precedents, review and project notes. Base `3f5d113`.
+- 2026-12-09 18:04 UTC · 0.2 · Verified setup record, Node, four-CPU quota, memory and free disk. Browser and font caches are in writable workspace storage.
+- 2026-12-09 18:05 UTC · 0.7 · Two read-only model probes returned. Explicit spawn accepted Astra xhigh; agents could only identify their model family.
+- 2026-12-09 18:05 UTC · 0.8 · Built-in ImageGen returned one original 1536 × 1024 rink still in 28 seconds. Visually checked the single output.
+
+- 2026-12-09 18:08 UTC · 0.3 · `npm run check`, `npm run site`, `npm run assets` succeeded; first smoke test passed and the asset command is ready to register generators.
+- 2026-12-09 18:08 UTC · 0.4 · Headless Chromium wrote a PNG of the test page, opened and inspected in the workspace.
+- 2026-12-09 18:08 UTC · 0.5 · Verified HTTP 200 from all five service origins.
 
 ## Blocked
 
