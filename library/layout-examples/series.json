@@ -87,7 +87,8 @@
         "text": "One complete episode"
       },
       "case-and-outcome": {
-        "block": "episode-one"
+        "block": "episode-one",
+        "text": "An applicant wants to move the bus stop's painted line out from under a plum tree. Nell sends him to Transportation. His next ticket sends him back to her. She makes him wait while she walks outside and measures the pavement. Her own shoes are in the way when the driver pulls up. She asks him to approve the same fix they have, by now, performed."
       }
     },
     "pictures": {
@@ -118,16 +119,20 @@
     "sample": "carbon-season",
     "copy": {
       "page-heading": {
-        "text": "Two episode threads"
+        "text": "At the street hearing"
       },
       "first-thread": {
-        "block": "episode-five",
-        "text": "Mera asks for a hearing on the new street, while the houses still have numbers anyone can change."
+        "block": "episode-six",
+        "text": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree."
       },
       "second-thread": {
         "block": "episode-six",
-        "text": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree. When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it."
+        "text": "When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it."
       }
+    },
+    "pictures": {
+      "first-thread-frame": "support-carbon-03-new-street-hearing",
+      "second-thread-frame": "commission-carbon-noll-starts-the-third-list"
     }
   },
   "series-future-season-handoff": {
@@ -138,7 +143,7 @@
       },
       "point-of-origin": {
         "block": "series-engine",
-        "text": "An applicant walks in with one plain request. Nell follows it to the shelf where two departments left each other contradictory instructions."
+        "text": "An applicant walks in with one plain request. Nell follows it to the shelf where two departments left each other contradictory instructions."
       },
       "future-progression": {
         "block": "future-seasons"
@@ -155,7 +160,8 @@
         "block": "episode-five"
       },
       "irreversible-outcome": {
-        "block": "episode-six"
+        "block": "episode-six",
+        "text": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree. When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it. The reservoir begins to fill in the distance. At the end the former neighbors ask someone to read their names once more."
       }
     }
   }

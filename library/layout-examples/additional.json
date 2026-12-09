@@ -15,7 +15,17 @@
   },
   "blank-two-fields": {
     "sample": "the-pool-at-six",
-    "copy": {}
+    "copy": {
+      "first-field-guide": {
+        "text": "Place the first item here."
+      },
+      "second-field-guide": {
+        "text": "Place the second item here."
+      },
+      "guide-removal": {
+        "text": "Remove the guide lines and these notes before exporting."
+      }
+    }
   },
   "contents-by-journey": {
     "sample": "the-pool-at-six",
@@ -37,7 +47,7 @@
     "sample": "the-pool-at-six",
     "copy": {
       "main-copy": {
-        "text": "First rehearse the twelve-minute pool scene at dawn to see whether the valve turn can be heard across the rooms. If the action stays legible, outline a feature around the people who keep coming back to the pool between shifts. Use the rehearsal to budget the shared location."
+        "text": "In the dawn rehearsal, listen for the last valve turn from the plant room while Mara crosses the deck. If the crew can record the turn clearly, outline a feature about the people who return between shifts and budget for another morning at the pool."
       }
     }
   },
@@ -133,7 +143,7 @@
         "text": "Across the lane"
       },
       "main-copy": {
-        "text": "Mara stays at the rail. Ludo calls from the water to her right, outside the frame. Hear him ask her to come in before cutting to her view across the lane."
+        "text": "Mara stays at the rail. Ludo calls from the water to her right, outside the frame. Hear him ask her to come in before cutting to her view across the lane."
       }
     },
     "pictures": {
@@ -168,7 +178,13 @@
     "sample": "the-tide-has-a-timetable",
     "copy": {
       "main-copy": {
-        "text": "The timetable card and punched ticket show the kinds of record the film would seek. These are undated mockups. We would need dated records from the ferry operator on either side of the gap before assigning times to it."
+        "text": "The timetable card and punched ticket show the kinds of records the film would seek. We would need dated records from the ferry operator on either side of the gap before assigning times to it."
+      },
+      "before-source": {
+        "text": "Undated mockup"
+      },
+      "after-source": {
+        "text": "Undated mockup"
       }
     },
     "pictures": {

@@ -176,7 +176,7 @@
       {
         "id": "heading-rail",
         "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "why": "Put the story heading under a short opening rule and let the passage start beside it.",
         "layers": [
           {
             "id": "page-heading",
@@ -200,8 +200,8 @@
             "id": "story-rule",
             "box": {
               "x": 8,
-              "y": 44,
-              "w": 37,
+              "y": 12,
+              "w": 32,
               "h": 1
             }
           }
@@ -262,7 +262,7 @@
               "x": 56,
               "y": 15,
               "w": 1,
-              "h": 80
+              "h": 35
             }
           },
           {

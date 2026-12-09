@@ -3,17 +3,17 @@
   "family": "facts-ask",
   "name": "The essential facts",
   "beat": "facts",
-  "purpose": "One continuous field is easier to scan than a row of unlabeled boxes.",
+  "purpose": "Give format, runtime, stage and other production facts a stable line-by-line reading order.",
   "rationale": {
     "beat": "Use when the reader needs format, runtime, genre or production status for a decision.",
-    "why_this_composition": "One continuous field is easier to scan than a row of unlabeled boxes. Keep supplied field names next to the values they describe.",
+    "why_this_composition": "One labeled fact per line gives the reader a small index they can scan. A thin rule marks the start or edge of the reference field.",
     "use_when": "Use when the reader needs format, runtime, genre or production status for a decision.",
     "avoid_when": "Avoid implying that a plan has been confirmed when it is still a proposal.",
     "pairs_with": [
       "ask-with-room",
       "team-credit-column"
     ],
-    "teaches": "Keep any tentative location, band or attachment labeled as tentative.",
+    "teaches": "Name the field before its value. Use the current format, runtime, genre and stage.",
     "precedent": [
       "original"
     ]
@@ -37,7 +37,7 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "Technical facts get the same reading size as the rest of the pitch.",
+  "soul": "The short labels are the index, so the page can be scanned in one pass.",
   "background": "paper",
   "layers": [
     {
@@ -78,61 +78,57 @@
       "type": "text",
       "id": "main-copy",
       "beat": "facts",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
         "x": 8,
         "y": 34,
-        "w": 146,
-        "h": 58
+        "w": 157,
+        "h": 62
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 140,
-        "placeholder": "Give the format, runtime, genre and current stage.",
-        "example": "Short drama / 12 minutes / Script complete",
-        "caveat": "Keep any tentative location, band or attachment labeled as tentative."
+        "placeholder": "List one labeled fact on each line.",
+        "example": "Format: Short\nRuntime: 12 minutes\nGenre: Drama\nStage: Revised script\nBudget: Microbudget\nLocations: Pool and bus stop",
+        "caveat": "Use current facts. Omit any field that has not been set."
       }
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep fact labels and their values on the same left-aligned lines.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Let format, runtime and current stage read at a consistent edge.",
+        "name": "Facts under a short rule",
+        "why": "Use a short, shared heading rule for a compact set of production facts.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "x": 17,
+              "y": 9,
+              "w": 149,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
+              "x": 17,
+              "y": 32,
+              "w": 156,
               "h": 64
             }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 8,
-              "y": 27,
-              "w": 165,
+              "x": 17,
+              "y": 28,
+              "w": 62,
               "h": 1
             }
           }
@@ -140,33 +136,33 @@
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Give a compact field list a clear inset without inventing panels or icons.",
+        "name": "A reference list in a deeper margin",
+        "why": "Give the whole list one narrow reference column when the labels are brief.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 33,
+              "y": 17,
+              "w": 124,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 33,
+              "y": 41,
+              "w": 126,
+              "h": 60
             }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 26,
-              "y": 32,
-              "w": 149,
+              "x": 33,
+              "y": 35,
+              "w": 126,
               "h": 1
             }
           }
@@ -174,66 +170,66 @@
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Facts in a separate reading column",
+        "why": "Let the section title stay in the margin beside the first fact.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "y": 17,
+              "w": 44,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 62,
+              "y": 18,
+              "w": 122,
+              "h": 83
             }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 8,
-              "y": 54,
-              "w": 37,
-              "h": 1
+              "x": 55,
+              "y": 17,
+              "w": 1,
+              "h": 64
             }
           }
         ]
       },
       {
         "id": "fields-first",
-        "name": "Read the facts before the section name",
-        "why": "Start with the exact field values when a reader is scanning for format, runtime, and stage rather than navigating the deck.",
+        "name": "The six fields form one reference strip",
+        "why": "Group the section name and fields on one edge and end the list with a foot rule.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 85,
+              "y": 11,
               "w": 173,
-              "h": 18
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 174,
-              "h": 69
+              "y": 31,
+              "w": 170,
+              "h": 60
             }
           },
           {
             "id": "facts-top",
             "box": {
               "x": 8,
-              "y": 81,
+              "y": 97,
               "w": 176,
               "h": 1
             }
@@ -242,67 +238,67 @@
       },
       {
         "id": "catalogue-edge",
-        "name": "A working reading margin",
-        "why": "Give a long block of source facts a clear edge on a page that may be reread out of order.",
+        "name": "A working reference edge",
+        "why": "Use a vertical running edge to point the reader into the field labels.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 19,
-              "y": 8,
-              "w": 164,
-              "h": 17
+              "x": 16,
+              "y": 12,
+              "w": 167,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 19,
-              "y": 30,
-              "w": 162,
-              "h": 73
+              "x": 24,
+              "y": 33,
+              "w": 160,
+              "h": 68
             }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 9,
-              "y": 8,
-              "w": 2,
-              "h": 96
+              "x": 16,
+              "y": 32,
+              "w": 1,
+              "h": 61
             }
           }
         ]
       },
       {
         "id": "screening-fields-first",
-        "name": "A title above a later reading line",
-        "why": "Keep the deck section name at the opening while an official field set starts on a separate lower line.",
+        "name": "Production facts across the center",
+        "why": "Use a centered field for the facts, with a ragged right edge so the labels are still easy to find.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 172,
-              "h": 18
+              "x": 40,
+              "y": 23,
+              "w": 131,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 28,
-              "y": 49,
-              "w": 151,
-              "h": 55
+              "x": 40,
+              "y": 43,
+              "w": 127,
+              "h": 54
             }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 28,
-              "y": 43,
-              "w": 152,
+              "x": 40,
+              "y": 39,
+              "w": 112,
               "h": 1
             }
           }
@@ -310,104 +306,101 @@
       },
       {
         "id": "facts-at-the-spine",
-        "name": "Fact sheet with a side label",
-        "why": "The reading column stays uninterrupted when facts occupy more room than the heading.",
+        "name": "Fact sheet at the outside edge",
+        "why": "Use this right-hand measure when the facts sit opposite a left-aligned story page.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 35,
-              "w": 45,
-              "h": 29
+              "x": 72,
+              "y": 10,
+              "w": 112,
+              "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 64,
-              "y": 9,
-              "w": 119,
-              "h": 94
+              "x": 72,
+              "y": 33,
+              "w": 112,
+              "h": 69
             }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 56,
-              "y": 9,
-              "w": 2,
-              "h": 94
+              "x": 64,
+              "y": 31,
+              "w": 1,
+              "h": 64
             }
           }
         ]
       },
       {
         "id": "read-at-the-outer-margin",
-        "name": "Reference sheet with a closing edge",
-        "why": "Keep the full plain-text field with an outside rule for a quick read across the facing page.",
+        "name": "An outer boundary to the facts",
+        "why": "Keep a broad left reading measure with the rule on its far side for a fact list with longer values.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 9,
-              "y": 11,
-              "w": 164,
-              "h": 18
+              "x": 8,
+              "y": 17,
+              "w": 146,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 9,
-              "y": 34,
-              "w": 156,
-              "h": 68
+              "x": 8,
+              "y": 39,
+              "w": 153,
+              "h": 60
             }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 175,
-              "y": 8,
-              "w": 2,
-              "h": 94
+              "x": 170,
+              "y": 38,
+              "w": 1,
+              "h": 60
             }
           }
         ]
       },
       {
         "id": "brief-facts-centered",
-        "name": "One small set of facts in the center",
-        "why": "A compact one-line or two-line specification can pause between a narrative page and the production details.",
+        "name": "A short list with a central reading edge",
+        "why": "Set an inset field at mid-page for a concise set of labeled facts.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 25,
-              "y": 9,
-              "w": 142,
-              "h": 19
-            },
-            "align": "center"
+              "x": 56,
+              "y": 26,
+              "w": 124,
+              "h": 14
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 18,
-              "y": 34,
-              "w": 154,
-              "h": 62
-            },
-            "align": "center",
-            "anchor": "center"
+              "x": 56,
+              "y": 48,
+              "w": 124,
+              "h": 54
+            }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 57,
-              "y": 99,
-              "w": 78,
+              "x": 56,
+              "y": 43,
+              "w": 53,
               "h": 1
             }
           }
@@ -415,34 +408,33 @@
       },
       {
         "id": "captioned-field-list",
-        "name": "Facts with a closing label",
-        "why": "Use the actual values as the entry and leave the section label at the lower outer corner.",
+        "name": "Facts with a section line below",
+        "why": "Keep the facts in a single reading field beside an outer line that closes the page.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 111,
-              "y": 82,
-              "w": 73,
-              "h": 20
-            },
-            "align": "right"
+              "x": 26,
+              "y": 14,
+              "w": 148,
+              "h": 14
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 22,
-              "y": 10,
-              "w": 156,
-              "h": 67
+              "x": 26,
+              "y": 35,
+              "w": 153,
+              "h": 57
             }
           },
           {
             "id": "facts-top",
             "box": {
-              "x": 24,
-              "y": 79,
-              "w": 153,
+              "x": 87,
+              "y": 97,
+              "w": 89,
               "h": 1
             }
           }

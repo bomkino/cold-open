@@ -6,7 +6,7 @@
   "purpose": "Set a long name at the pace at which someone would say it.",
   "rationale": {
     "beat": "Set a long name at the pace at which someone would say it.",
-    "why_this_composition": "The title is the only mark on the page. The breaks make the length of the phrases visible and carry their cadence into the opening.",
+    "why_this_composition": "Set the exact name in one editable block. The line endings mark spoken pauses. A light change in the field can put weight on the start, the ending, or the quiet before either.",
     "use_when": "The name has two or three natural phrases, or repeating the film’s exact name is part of the opening.",
     "avoid_when": "The name is a single brief word, or the break would leave a preposition detached from its phrase.",
     "pairs_with": [
@@ -41,9 +41,22 @@
     "phrase-breaks",
     "long-title"
   ],
-  "soul": "The negative space after each line takes the place of an audible pause.",
+  "soul": "The field changes where the title takes a breath.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "pause-field",
+      "box": {
+        "x": 0,
+        "y": 72,
+        "w": 192,
+        "h": 36
+      },
+      "shape": "rect",
+      "color": "accent",
+      "opacity": 0.13
+    },
     {
       "type": "text",
       "id": "film-title",
@@ -68,115 +81,110 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Keep the exact title in one editable reading order. Hold the spoken breaks while placing the whole title where it belongs in the opening sequence.",
+    "rule": "Keep the exact title and the author’s breaks together. The quieter field can register a pause without splitting any words into separate boxes.",
     "arrangements": [
       {
         "id": "centered-phrases",
-        "name": "A centered title card",
-        "why": "Use a common center when a short first phrase introduces a longer reply. Both phrases hold the same point on the screen.",
+        "name": "The complete name held in one field",
+        "why": "Hold every phrase at the same depth in a single inset field. This suits names with two phrases of similar weight.",
         "layers": [
+          {
+            "id": "pause-field",
+            "box": {
+              "x": 23,
+              "y": 25,
+              "w": 146,
+              "h": 58
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 30,
+              "y": 30,
+              "w": 132,
+              "h": 48
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "first-phrase-catches-light",
+        "name": "A first phrase at the change of light",
+        "why": "Set the opening phrase near the exit from a light tint. The longer phrase continues into paper on the same reading edge.",
+        "layers": [
+          {
+            "id": "pause-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 46
+            }
+          },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 10,
+              "y": 33,
               "w": 176,
-              "h": 88
+              "h": 52
             },
-            "align": "center",
-            "anchor": "center"
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "last-phrase-carries-the-frame",
+        "name": "A held ending after the break",
+        "why": "Leave the first phrase on paper and let the longer phrase settle into a lower field. The shared ending edge gives the fuller phrase a final stress.",
+        "layers": [
+          {
+            "id": "pause-field",
+            "box": {
+              "x": 0,
+              "y": 52,
+              "w": 192,
+              "h": 56
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 11,
+              "y": 41,
+              "w": 170,
+              "h": 55
+            },
+            "align": "right",
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "long-ending-low",
-        "name": "A phrase that lands at the foot",
-        "why": "Set an unhurried name after a full field of quiet. Keep the long ending together and give it a firm left edge.",
+        "name": "A name heard as a final line",
+        "why": "Let an empty upper field finish first. Bring the whole title into an inset lower field, as the line that follows a cold open.",
         "layers": [
+          {
+            "id": "pause-field",
+            "box": {
+              "x": 14,
+              "y": 55,
+              "w": 164,
+              "h": 45
+            }
+          },
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 40,
-              "w": 172,
-              "h": 56
-            },
-            "align": "left",
-            "anchor": "bottom"
-          }
-        ]
-      },
-      {
-        "id": "high-right-spoken-phrases",
-        "name": "An ending on the upper right",
-        "why": "Where the last phrase ends sharply, let the preceding lines end on the same right edge. The pause continues into the empty space below.",
-        "layers": [
-          {
-            "id": "film-title",
-            "box": {
-              "x": 24,
-              "y": 12,
-              "w": 156,
-              "h": 59
-            },
-            "align": "right",
-            "anchor": "top"
-          }
-        ]
-      },
-      {
-        "id": "title-enters-at-the-reading-edge",
-        "name": "A title at the reading edge",
-        "why": "Use this opening cue when the next page starts on the same edge. The first spoken phrase sets the point where the reader enters the deck.",
-        "layers": [
-          {
-            "id": "film-title",
-            "box": {
-              "x": 8,
-              "y": 12,
-              "w": 167,
-              "h": 69
-            },
-            "align": "left",
-            "anchor": "top"
-          }
-        ]
-      },
-      {
-        "id": "title-as-a-closing-line",
-        "name": "The title as a closing line",
-        "why": "Place the complete name low and centered when it follows an opening image. The audience reads it as the final line of the preceding beat.",
-        "layers": [
-          {
-            "id": "film-title",
-            "box": {
-              "x": 12,
-              "y": 36,
-              "w": 168,
-              "h": 60
-            },
-            "align": "center",
-            "anchor": "bottom"
-          }
-        ]
-      },
-      {
-        "id": "title-in-a-narrow-measure",
-        "name": "A narrow measure for short phrases",
-        "why": "For a name with several short clauses, a shorter line holds the phrases together as a single stanza near the center. Give longer phrases a wider setting.",
-        "layers": [
-          {
-            "id": "film-title",
-            "box": {
-              "x": 45,
-              "y": 13,
-              "w": 109,
-              "h": 81
+              "x": 22,
+              "y": 60,
+              "w": 148,
+              "h": 38
             },
             "align": "left",
             "anchor": "center"
@@ -184,38 +192,83 @@
         ]
       },
       {
-        "id": "title-on-the-far-reading-edge",
-        "name": "A title on the far reading edge",
-        "why": "Let a long final phrase hold the far edge when the page follows a voice or picture established opposite it.",
+        "id": "an-opening-before-the-name",
+        "name": "A pause before the name",
+        "why": "Open with a broad, quiet field at the top. Begin the title below it on paper when the title arrives after a beat of silence.",
         "layers": [
+          {
+            "id": "pause-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 33
+            }
+          },
           {
             "id": "film-title",
             "box": {
-              "x": 18,
-              "y": 27,
-              "w": 165,
-              "h": 71
+              "x": 20,
+              "y": 43,
+              "w": 152,
+              "h": 55
             },
-            "align": "right",
+            "align": "center",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "a-title-held-in-one-column",
+        "name": "A close reading of short phrases",
+        "why": "Give a compact name a defined measure and leave the trailing field open. The lines read closely before the cut to a wider page.",
+        "layers": [
+          {
+            "id": "pause-field",
+            "box": {
+              "x": 0,
+              "y": 17,
+              "w": 123,
+              "h": 73
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 11,
+              "y": 24,
+              "w": 103,
+              "h": 57
+            },
+            "align": "left",
             "anchor": "center"
           }
         ]
       },
       {
-        "id": "name-before-the-first-shot",
-        "name": "The name before the first shot",
-        "why": "Move the centered name toward the opening so each line reads as an introduction. Keep the lower field clear before the deck moves into the scene.",
+        "id": "a-quiet-exit-for-a-long-name",
+        "name": "A long name with room after it",
+        "why": "Let a title with a long last phrase end on a clear reading edge. The unlettered field to its right leaves a pause after the end of the name.",
         "layers": [
+          {
+            "id": "pause-field",
+            "box": {
+              "x": 132,
+              "y": 0,
+              "w": 60,
+              "h": 108
+            }
+          },
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 176,
-              "h": 67
+              "x": 9,
+              "y": 12,
+              "w": 112,
+              "h": 84
             },
-            "align": "center",
-            "anchor": "top"
+            "align": "left",
+            "anchor": "center"
           }
         ]
       }

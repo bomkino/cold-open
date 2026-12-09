@@ -6,7 +6,7 @@
   "purpose": "Show one audible change through three successive views of the same action.",
   "rationale": {
     "beat": "Show one audible change through three successive views of the same action.",
-    "why_this_composition": "Two equal frames give the viewer time to notice the first small disturbance. The third drops onto a lower line and opens wider. The sound text begins at that cut, so it reaches the reader at the same time as the release.",
+    "why_this_composition": "Each frame takes one step down as the line tugs and the sail lifts. The cue begins directly below the second and third frames so the reader can listen for the change they have just seen.",
     "use_when": "Choose three stills in order with a shared object or point of view. Use a single sound cue that lets the reader hear the change in that action.",
     "avoid_when": "Avoid unrelated atmosphere stills, invented timing, or three views that could be shown in any order.",
     "pairs_with": [
@@ -49,9 +49,9 @@
       "id": "before-sound",
       "box": {
         "x": 8,
-        "y": 9,
-        "w": 65,
-        "h": 37
+        "y": 14,
+        "w": 56,
+        "h": 32
       },
       "aspect": 1.7768331562167907,
       "align": "left",
@@ -67,10 +67,10 @@
       "type": "image",
       "id": "sound-begins",
       "box": {
-        "x": 77,
-        "y": 9,
-        "w": 65,
-        "h": 37
+        "x": 68,
+        "y": 24,
+        "w": 56,
+        "h": 32
       },
       "aspect": 1.7768331562167907,
       "align": "left",
@@ -86,10 +86,10 @@
       "type": "image",
       "id": "sound-carries",
       "box": {
-        "x": 113,
-        "y": 53,
-        "w": 71,
-        "h": 41
+        "x": 128,
+        "y": 35,
+        "w": 56,
+        "h": 32
       },
       "aspect": 1.7768331562167907,
       "align": "left",
@@ -108,10 +108,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 53,
-        "w": 98,
-        "h": 45
+        "x": 68,
+        "y": 71,
+        "w": 105,
+        "h": 32
       },
       "align": "left",
       "anchor": "top",
@@ -125,7 +125,7 @@
     }
   ],
   "axes": {
-    "rule": "Read the stills in order. Keep the shared landmark and the changing detail inside each native frame. Use the intervals to suggest pace and leave exact timing to the edit.",
+    "rule": "Keep all three frames in the order of action. Put the cue directly beside the relevant part of the strip. Use the intervals to suggest pace.",
     "arrangements": [
       {
         "id": "locked-camera-strip",
@@ -162,9 +162,9 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 25,
-              "y": 63,
-              "w": 142,
+              "x": 8,
+              "y": 59,
+              "w": 147,
               "h": 34
             },
             "align": "center"
@@ -180,7 +180,7 @@
             "id": "before-sound",
             "box": {
               "x": 8,
-              "y": 64,
+              "y": 52,
               "w": 56,
               "h": 32
             }
@@ -189,7 +189,7 @@
             "id": "sound-begins",
             "box": {
               "x": 68,
-              "y": 64,
+              "y": 52,
               "w": 56,
               "h": 32
             }
@@ -198,7 +198,7 @@
             "id": "sound-carries",
             "box": {
               "x": 128,
-              "y": 64,
+              "y": 52,
               "w": 56,
               "h": 32
             }
@@ -207,10 +207,11 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 10,
+              "y": 12,
               "w": 147,
-              "h": 43
-            }
+              "h": 37
+            },
+            "anchor": "bottom"
           }
         ]
       },
@@ -304,7 +305,7 @@
       {
         "id": "release-across-the-row",
         "name": "The release opens on the same line",
-        "why": "Use a broad last image on the same line when the sound carries straight through the cut. Set the cue below the two lead-in frames.",
+        "why": "Use a broad last image when the sound carries straight through the cut. Put the cue under the second frame and the release.",
         "layers": [
           {
             "id": "before-sound",
@@ -336,10 +337,10 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 57,
-              "w": 94,
-              "h": 42
+              "x": 57,
+              "y": 72,
+              "w": 115,
+              "h": 31
             }
           }
         ]
@@ -381,7 +382,7 @@
             "box": {
               "x": 94,
               "y": 62,
-              "w": 90,
+              "w": 82,
               "h": 38
             }
           }

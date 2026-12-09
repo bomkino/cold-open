@@ -3,17 +3,17 @@
   "family": "one-sheet",
   "name": "One-sheet as a letter",
   "beat": "one-sheet",
-  "purpose": "The film title and line of action precede a quiet full-width rule.",
+  "purpose": "Introduce the film in one short reading, then give the recipient what they need to reply.",
   "rationale": {
     "beat": "Use when your writing is stronger than your first available photography.",
-    "why_this_composition": "The film title and line of action precede a quiet full-width rule. Two small editable fields below are enough for the facts and the request.",
+    "why_this_composition": "The premise starts directly below the film title. A restrained rule introduces the format, a specific request, and the reply address in that order.",
     "use_when": "Use when your writing is stronger than your first available photography.",
     "avoid_when": "Avoid spending the entire sheet on the reader’s greeting or the writer’s biography.",
     "pairs_with": [
       "one-sheet-spine",
       "one-sheet-image-top"
     ],
-    "teaches": "Keep it to the title a reader should remember.",
+    "teaches": "Keep the title with the premise. End with the one action and the address a recipient needs.",
     "precedent": [
       "original"
     ]
@@ -48,12 +48,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 11,
-        "w": 169,
-        "h": 29
+        "y": 6,
+        "w": 176,
+        "h": 26
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 12,
@@ -70,9 +70,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 42,
-        "w": 167,
-        "h": 31
+        "y": 34,
+        "w": 159,
+        "h": 26
       },
       "align": "left",
       "anchor": "top",
@@ -89,8 +89,8 @@
       "id": "one-sheet-rule",
       "box": {
         "x": 8,
-        "y": 77,
-        "w": 175,
+        "y": 64,
+        "w": 176,
         "h": 1
       },
       "shape": "rect",
@@ -104,9 +104,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 84,
+        "y": 69,
         "w": 51,
-        "h": 15
+        "h": 24
       },
       "align": "left",
       "anchor": "top",
@@ -125,10 +125,10 @@
       "role": "caption",
       "color": "ink",
       "box": {
-        "x": 68,
-        "y": 84,
-        "w": 65,
-        "h": 15
+        "x": 65,
+        "y": 69,
+        "w": 62,
+        "h": 28
       },
       "align": "left",
       "anchor": "top",
@@ -147,10 +147,10 @@
       "role": "caption",
       "color": "ink",
       "box": {
-        "x": 142,
-        "y": 84,
-        "w": 42,
-        "h": 15
+        "x": 132,
+        "y": 69,
+        "w": 52,
+        "h": 24
       },
       "align": "left",
       "anchor": "top",
@@ -164,45 +164,37 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the credit row on one line of sight.",
+    "rule": "Hold the title and premise on one reading edge. Read format, request, and reply in that order.",
     "arrangements": [
       {
         "id": "title-inset",
         "name": "A letter with a clear margin",
-        "why": "Give short writing and the closing credit line the same deliberate inset.",
+        "why": "Keep each successive field on one inset reading edge and give a longer reply its own span.",
         "layers": [
           {
             "id": "film-title",
             "box": {
               "x": 20,
-              "y": 11,
-              "w": 151,
-              "h": 29
+              "y": 9,
+              "w": 152,
+              "h": 26
             }
           },
           {
             "id": "premise",
             "box": {
               "x": 20,
-              "y": 42,
-              "w": 150,
-              "h": 31
+              "y": 37,
+              "w": 148,
+              "h": 26
             }
           },
           {
             "id": "one-sheet-rule",
             "box": {
               "x": 20,
-              "y": 77,
-              "w": 151,
+              "y": 67,
+              "w": 152,
               "h": 1
             }
           },
@@ -210,52 +202,52 @@
             "id": "facts",
             "box": {
               "x": 20,
-              "y": 84,
-              "w": 45,
-              "h": 15
+              "y": 72,
+              "w": 43,
+              "h": 13
             }
           },
           {
             "id": "ask",
             "box": {
-              "x": 74,
-              "y": 84,
-              "w": 54,
-              "h": 15
+              "x": 68,
+              "y": 72,
+              "w": 104,
+              "h": 13
             }
           },
           {
             "id": "contact",
             "box": {
-              "x": 138,
-              "y": 84,
-              "w": 33,
-              "h": 15
+              "x": 20,
+              "y": 90,
+              "w": 152,
+              "h": 12
             }
           }
         ]
       },
       {
         "id": "early-title-late-note",
-        "name": "A note that sets its own pace",
-        "why": "Give more distance between the title and the premise while keeping the reply information together.",
+        "name": "An early pitch and late reply",
+        "why": "Give the pitch the first reading. Leave room after it, then put the practical details together at the foot.",
         "layers": [
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 174,
-              "h": 29
+              "y": 3,
+              "w": 176,
+              "h": 25
             }
           },
           {
             "id": "premise",
             "box": {
               "x": 8,
-              "y": 47,
-              "w": 168,
-              "h": 26
+              "y": 30,
+              "w": 171,
+              "h": 24
             }
           },
           {
@@ -263,8 +255,342 @@
             "box": {
               "x": 8,
               "y": 78,
-              "w": 174,
+              "w": 176,
               "h": 1
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 45,
+              "h": 18
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 58,
+              "y": 83,
+              "w": 71,
+              "h": 18
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 135,
+              "y": 83,
+              "w": 49,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "full-reply-line",
+        "name": "A reply address on its own line",
+        "why": "Stack the reading on a shared edge. A long address stays whole beneath the facts and the request.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 12,
+              "y": 6,
+              "w": 165,
+              "h": 26
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 34,
+              "w": 144,
+              "h": 25
+            }
+          },
+          {
+            "id": "one-sheet-rule",
+            "box": {
+              "x": 12,
+              "y": 61,
+              "w": 168,
+              "h": 1
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 65,
+              "w": 168,
+              "h": 9
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 12,
+              "y": 76,
+              "w": 168,
+              "h": 13
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 12,
+              "y": 91,
+              "w": 168,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-practical-margin",
+        "name": "The practical details at the right",
+        "why": "Give a compact pitch the full opening reading. Fit a right-side note and address together beneath its right edge.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 58,
+              "y": 6,
+              "w": 126,
+              "h": 26
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 58,
+              "y": 34,
+              "w": 126,
+              "h": 29
+            }
+          },
+          {
+            "id": "one-sheet-rule",
+            "box": {
+              "x": 58,
+              "y": 67,
+              "w": 126,
+              "h": 1
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 58,
+              "y": 71,
+              "w": 126,
+              "h": 10
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 58,
+              "y": 83,
+              "w": 72,
+              "h": 18
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 136,
+              "y": 83,
+              "w": 48,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "column-like-a-letter",
+        "name": "A narrow letter with a broad address",
+        "why": "Use one column for the film and two shorter practical lines. A short rule opens the reply details.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 26,
+              "y": 6,
+              "w": 121,
+              "h": 26
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 26,
+              "y": 34,
+              "w": 106,
+              "h": 34
+            }
+          },
+          {
+            "id": "one-sheet-rule",
+            "box": {
+              "x": 26,
+              "y": 70,
+              "w": 35,
+              "h": 1
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 26,
+              "y": 74,
+              "w": 54,
+              "h": 16
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 85,
+              "y": 74,
+              "w": 80,
+              "h": 16
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 26,
+              "y": 93,
+              "w": 139,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "centered-letter",
+        "name": "A letter held on the center",
+        "why": "Keep a short film pitch on the center line, then place the practical details in a compact reading band below.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 176,
+              "h": 26
+            },
+            "align": "center"
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 18,
+              "y": 39,
+              "w": 156,
+              "h": 24
+            },
+            "align": "center"
+          },
+          {
+            "id": "one-sheet-rule",
+            "box": {
+              "x": 34,
+              "y": 66,
+              "w": 124,
+              "h": 1
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 20,
+              "y": 72,
+              "w": 41,
+              "h": 20
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 66,
+              "y": 72,
+              "w": 61,
+              "h": 23
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 132,
+              "y": 72,
+              "w": 52,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "decision-along-the-edge",
+        "name": "A reply block below the letter",
+        "why": "Finish with three successive practical lines under the pitch. A standing rule introduces the block and leads the reader to the reply.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 26
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 161,
+              "h": 25
+            }
+          },
+          {
+            "id": "one-sheet-rule",
+            "box": {
+              "x": 15,
+              "y": 63,
+              "w": 1,
+              "h": 37
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 23,
+              "y": 62,
+              "w": 120,
+              "h": 12
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 23,
+              "y": 75,
+              "w": 134,
+              "h": 15
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 23,
+              "y": 92,
+              "w": 144,
+              "h": 10
             }
           }
         ]

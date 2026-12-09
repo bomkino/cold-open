@@ -12,7 +12,7 @@
       },
       "act-three": {
         "block": "story-line",
-        "text": "The factory windsocks stored in Orra's cupboard have all dried stiff. Juniper asks the people who came for a lost garment to lend one edge of it instead."
+        "text": "The factory windsocks stored in Orra's cupboard have all dried stiff. Juniper asks the people who came for a lost garment to lend one edge of it instead."
       }
     }
   },
@@ -82,7 +82,7 @@
         "block": "story-window"
       },
       "authored-limit": {
-        "text": "This deck stops before the incident record is read aloud. The full treatment gives its wording."
+        "text": "This deck stops before the incident record is read aloud. The full treatment gives its wording."
       }
     },
     "pictures": {
@@ -115,6 +115,9 @@
       "third-event": {
         "block": "story-last-run",
         "text": "Stay on the last posted departure and any later run the scheduler actually adds. On the following weekday, return to the bench at the usual time with whoever chooses to come."
+      },
+      "page-heading": {
+        "text": "When we will film"
       }
     }
   },
@@ -202,7 +205,8 @@
     "sample": "the-window-for-exceptions",
     "copy": {
       "main-copy": {
-        "block": "synopsis-long"
+        "block": "synopsis-long",
+        "text": "Nell has worked permits for eleven years without receiving a complaint in the correct format. Then the city puts permits, records, lost property, and compliments behind one window. When a citizen asks to move a bus stop, Nell discovers it is already in the wrong place, painted against the ordinance that created it. Correcting the mural that has grown around it would technically require a permit. The other clerks clear the line by helping the applicants apply to each other. By closing, Nell has issued one permit and accepted her first handwritten complaint. Somebody returns the next morning to ask her to look at it again."
       }
     }
   },

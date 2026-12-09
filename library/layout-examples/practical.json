@@ -56,7 +56,7 @@
       },
       "main-copy": {
         "block": "access",
-        "text": "Public landings stay available for independent observation. Verify operator permission, safety windows, and local filming requirements before scheduling."
+        "text": "Public landings stay available for independent observation. Verify operator permission, safety windows, and local filming requirements before scheduling."
       }
     },
     "pictures": {
@@ -94,7 +94,7 @@
         "text": "Archive"
       },
       "main-copy": {
-        "text": "Illustrative timetable card. The film would compare Sunday departures using dated records from the ferry operator."
+        "text": "Illustrative timetable card. The film would compare Sunday departures using dated records from the ferry operator."
       }
     },
     "pictures": {
@@ -166,7 +166,7 @@
         "text": "First screening"
       },
       "main-copy": {
-        "text": "Proposed first screening for people who use the two landings. Invite a Slipwater community venue to host a discussion of the replacement route. The room shown is illustrative."
+        "text": "Proposed first screening for people who use the two landings. Invite a Slipwater community venue to host a discussion of the replacement route. The room shown is illustrative."
       }
     },
     "pictures": {
@@ -199,7 +199,7 @@
         "text": "What it covers"
       },
       "main-copy": {
-        "text": "Working scope includes the municipal pool, its plant room, and the bus stop outside. Allow for supervised water work and captioning in the estimate."
+        "text": "Working scope includes the municipal pool, its plant room, and the bus stop outside. The estimate includes water safety supervision and captioning."
       }
     }
   },
@@ -222,18 +222,19 @@
     "sample": "the-pool-at-six",
     "copy": {
       "page-heading": {
-        "text": "Comparisons"
+        "text": "Fictional comparisons"
       },
       "first-reference": {
         "block": "comps",
-        "text": "The Empty Changing Room"
+        "text": "The Empty\nChanging Room"
       },
       "second-reference": {
         "block": "comps",
         "text": "Morning Rota"
       },
       "main-copy": {
-        "block": "comps"
+        "block": "comps",
+        "text": "The Empty Changing Room gives us the held distance of a public interior after closing.\nMorning Rota lends its attention to the movements of a shift change.\nBoth are fictional comparisons."
       }
     }
   },
@@ -280,7 +281,8 @@
         "text": "The facts"
       },
       "main-copy": {
-        "block": "raw-facts"
+        "block": "facts",
+        "text": "Format: scripted drama series pilot.\nRuntime: 48 minutes.\nGenre: science fiction.\nStage: pilot draft and season outline.\nBudget band: contained science fiction.\nLocations: station observation room, covered public square, and one east ring walkway."
       }
     }
   },
@@ -300,7 +302,7 @@
       },
       "main-copy": {
         "block": "festival",
-        "text": "Screening version: 12 minutes, English, with open-caption and audio-described versions planned. Screening history: No public screenings."
+        "text": "Screening version: 12 minutes, English, with open-caption and audio-described versions planned. Screening history: No public screenings."
       }
     }
   },
@@ -327,11 +329,11 @@
         "text": "Financing"
       },
       "state-headline": {
-        "block": "grant",
-        "text": "application"
+        "text": "Grant application"
       },
       "main-copy": {
-        "block": "grant"
+        "block": "grant",
+        "text": "The short-film grant application covers the timed location rehearsal, water safety supervision, and captioning."
       }
     }
   },
@@ -404,7 +406,8 @@
         "block": "raw-title"
       },
       "premise": {
-        "block": "logline"
+        "block": "logline",
+        "text": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him."
       },
       "facts": {
         "block": "facts",
@@ -429,14 +432,16 @@
         "block": "cover"
       },
       "premise": {
-        "block": "raw-logline"
+        "block": "raw-logline",
+        "text": "A valley clerk has six weeks to get two versions of a housing list onto the same table before the reservoir rises."
       },
       "facts": {
         "block": "raw-facts",
         "text": "Limited / 6 x 52 minutes / period / pilot draft"
       },
       "ask": {
-        "block": "raw-ask"
+        "block": "ask",
+        "text": "We are looking for a producer and a story team to research the look and labor of a 1977 relocation."
       },
       "contact": {
         "block": "raw-contact"
@@ -457,7 +462,8 @@
         "text": "Rom-com feature / 101 min / completed first draft"
       },
       "ask": {
-        "block": "raw-ask"
+        "block": "ask",
+        "text": "We are seeking a romantic comedy producer and a closing hotel or double kitchen for a practical location read."
       },
       "contact": {
         "block": "raw-contact"
@@ -491,7 +497,7 @@
         "text": "Illustrative camera study for The Pool at Six"
       },
       "main-copy": {
-        "text": "The water-level angle keeps the swimmer’s reach and watch in the same frame. This is a study for the proposed film."
+        "text": "The water-level angle keeps the swimmer’s reach and watch in the same frame. This is a study for the proposed film."
       }
     },
     "pictures": {
@@ -520,7 +526,7 @@
         "text": "Schedule"
       },
       "main-copy": {
-        "text": "Prepare the six episode outlines for the reading room. Read the pilot with the outlines ready for reference. Production dates still need to be set."
+        "text": "Outlines: Prepare six episode outlines for the reading room.\nPilot read: Keep the outlines available for reference.\nProduction dates: Still to be set."
       }
     }
   },
@@ -543,12 +549,13 @@
         "text": "Team"
       },
       "main-copy": {
-        "block": "team"
+        "block": "team",
+        "text": "Writer and director: developing the linked services in real kitchen time.\nProducer: scouting double kitchens with usable sight lines into dining rooms.\nFood consultant: shaping dishes that can be served at two temperatures and still look like a decision."
       }
     }
   },
   "why-now-line": {
-    "sample": "carbon-season",
+    "sample": "the-tide-has-a-timetable",
     "copy": {
       "page-heading": {
         "text": "Why now"

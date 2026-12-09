@@ -6,7 +6,7 @@
   "purpose": "End a teaser where a deliberate promise to the viewer begins.",
   "rationale": {
     "beat": "End a teaser where a deliberate promise to the viewer begins.",
-    "why_this_composition": "A wide prose field on the left stops against a solid matte field on the right. The final line ends close to the division, with no picture slot to suggest the withheld reveal.",
+    "why_this_composition": "The last action sits close to its heading on open paper. A separate matte field gives the withheld ending a boundary.",
     "use_when": "The writer has chosen an intentional spoiler boundary and can name what the audience already knows at it.",
     "avoid_when": "A full synopsis or funder application may explicitly require the outcome.",
     "pairs_with": [
@@ -80,12 +80,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 42,
-        "w": 113,
-        "h": 59
+        "y": 36,
+        "w": 115,
+        "h": 64
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 85,
@@ -101,37 +101,29 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "The seam between paper and the closed field remains visible. Do not add a picture to the closed field.",
+    "rule": "Keep the last action and its heading together. The closed field stays blank and separate from that account.",
     "arrangements": [
       {
         "id": "closed-at-the-floor",
         "name": "The page closes at its base",
-        "why": "Put the whole stated account before a low blank field that stays closed.",
+        "why": "Read the full stated action as one account before reaching the low closed field.",
         "layers": [
           {
             "id": "closed-section",
             "box": {
               "x": 0,
-              "y": 69,
+              "y": 80,
               "w": 192,
-              "h": 39
+              "h": 28
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 7,
-              "w": 173,
-              "h": 25
+              "y": 10,
+              "w": 174,
+              "h": 22
             }
           },
           {
@@ -139,16 +131,16 @@
             "box": {
               "x": 8,
               "y": 36,
-              "w": 174,
-              "h": 30
+              "w": 175,
+              "h": 41
             }
           }
         ]
       },
       {
         "id": "above-the-account",
-        "name": "A closed field above",
-        "why": "Hold the withheld area before the account. Move the title to the leading edge of what can be said.",
+        "name": "An upper edge stays closed",
+        "why": "Hold a short closed edge above the title, then begin the account immediately underneath it.",
         "layers": [
           {
             "id": "closed-section",
@@ -156,33 +148,33 @@
               "x": 0,
               "y": 0,
               "w": 192,
-              "h": 35
+              "h": 17
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 39,
+              "y": 22,
               "w": 173,
-              "h": 25
+              "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 67,
-              "w": 174,
-              "h": 35
+              "y": 44,
+              "w": 172,
+              "h": 57
             }
           }
         ]
       },
       {
         "id": "corner-kept-closed",
-        "name": "An unprinted corner",
-        "why": "Leave just the upper-right area closed, then give the account the whole stage beneath it.",
+        "name": "A closed corner above the action",
+        "why": "Reserve the upper-right corner for the withheld material and give the whole width below it to the action.",
         "layers": [
           {
             "id": "closed-section",
@@ -190,25 +182,25 @@
               "x": 96,
               "y": 0,
               "w": 96,
-              "h": 47
+              "h": 40
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 7,
+              "y": 8,
               "w": 81,
-              "h": 38
+              "h": 30
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 52,
-              "w": 176,
-              "h": 49
+              "y": 44,
+              "w": 174,
+              "h": 57
             }
           }
         ]
@@ -216,7 +208,7 @@
       {
         "id": "narrow-withheld-edge",
         "name": "A narrow withheld edge",
-        "why": "Keep the indirect account wide where only a small part of the scene stays outside it.",
+        "why": "Give a longer account a broad reading field and hold a narrow blank edge outside the last line.",
         "layers": [
           {
             "id": "closed-section",
@@ -232,17 +224,17 @@
             "box": {
               "x": 8,
               "y": 11,
-              "w": 138,
-              "h": 29
+              "w": 137,
+              "h": 23
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 44,
-              "w": 137,
-              "h": 57
+              "y": 39,
+              "w": 138,
+              "h": 62
             }
           }
         ]
@@ -250,7 +242,7 @@
       {
         "id": "withheld-left-of-the-line",
         "name": "The closed door beside the account",
-        "why": "Put the closed space before the title where the reader would expect to enter.",
+        "why": "Enter the account beside a closed field when the first thing the reader feels is the boundary.",
         "layers": [
           {
             "id": "closed-section",
@@ -265,18 +257,86 @@
             "id": "page-heading",
             "box": {
               "x": 78,
-              "y": 11,
+              "y": 10,
               "w": 106,
-              "h": 29
+              "h": 22
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 78,
-              "y": 44,
+              "y": 37,
               "w": 106,
-              "h": 57
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "seam-opens-under-the-title",
+        "name": "The account meets a low seam",
+        "why": "Give the title a full line, then stop the stated action beside a closed area at its own reading height.",
+        "layers": [
+          {
+            "id": "closed-section",
+            "box": {
+              "x": 129,
+              "y": 32,
+              "w": 63,
+              "h": 76
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 174,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 113,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "closing-rectangle-inset",
+        "name": "An inset final field",
+        "why": "Keep the entire revealed account in one measure and let a separate closed field mark its end lower on the page.",
+        "layers": [
+          {
+            "id": "closed-section",
+            "box": {
+              "x": 31,
+              "y": 81,
+              "w": 130,
+              "h": 20
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 31,
+              "y": 13,
+              "w": 134,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 31,
+              "y": 37,
+              "w": 132,
+              "h": 40
             }
           }
         ]

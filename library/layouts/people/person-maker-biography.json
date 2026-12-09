@@ -3,17 +3,17 @@
   "family": "people",
   "name": "The work behind the maker",
   "beat": "team",
-  "purpose": "Connect a maker’s previous work to a specific responsibility on this project.",
+  "purpose": "Use relevant work to show how the maker will handle this project.",
   "rationale": {
     "beat": "One short biography can give the reader evidence of how the maker will handle this film.",
-    "why_this_composition": "The bio sits above the baseline in a generous column. A smaller contained image sits across from its ending and represents supplied prior work.",
-    "use_when": "Use when the maker can show a relevant piece of prior work beside a short biography.",
+    "why_this_composition": "The bio and the still share the lower half of the page. A source line sits directly with the still.",
+    "use_when": "Use when the maker can show cleared prior work or a labeled study for the current project.",
     "avoid_when": "Choose the crew responsibility page if the decision is about the whole team.",
     "pairs_with": [
       "team-credit-column",
       "previous-work-evidence"
     ],
-    "teaches": "Identify one past work or skill and say how it informs the current project.",
+    "teaches": "Name a relevant skill and connect it to the current film. Identify the image by its actual source.",
     "precedent": [
       "FD-05",
       "PS-07"
@@ -39,7 +39,7 @@
     "people",
     "team"
   ],
-  "soul": "The evidence and the last lines of the bio share a landing point.",
+  "soul": "The way the maker works and the source of the image can be read together.",
   "background": "paper",
   "layers": [
     {
@@ -50,9 +50,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 146,
-        "h": 16
+        "y": 36,
+        "w": 100,
+        "h": 12
       },
       "align": "left",
       "anchor": "top",
@@ -72,18 +72,18 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 38,
+        "y": 50,
         "w": 100,
-        "h": 58
+        "h": 51
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 104,
         "placeholder": "Start with the credited name and role, then describe relevant work and its link to this project.",
         "example": "The writer and director tested the pool story as one uninterrupted rehearsal. They used the rehearsal to find the moment a maintenance job becomes time borrowed for somebody else. The film keeps that practical clock inside the scene.",
-        "caveat": "Use confirmed credits and clear any claims about previous work."
+        "caveat": "Use confirmed credits and say when the work is a study for this project."
       }
     },
     {
@@ -101,9 +101,32 @@
       "fit": "contain",
       "focal": [
         0.5,
-        0.5
+        1
       ],
-      "artDirection": "A cleared still from the relevant work or an owned rehearsal image. Keep any supplied caption and clearance in the source material."
+      "artDirection": "Use a cleared still from named prior work or a labeled rehearsal or study made for the current project."
+    },
+    {
+      "type": "text",
+      "id": "prior-work-source",
+      "beat": "prior-work-source",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 113,
+        "y": 97,
+        "w": 71,
+        "h": 6
+      },
+      "align": "right",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 10,
+        "placeholder": "Name the source of the still.",
+        "example": "Fictional rehearsal view",
+        "caveat": "Identify the actual work, rehearsal, or study. Mark an illustration as such."
+      }
     }
   ],
   "axes": {
@@ -116,12 +139,12 @@
       false,
       true
     ],
-    "rule": "Keep evidence contained and the full biography together at the lower reading line.",
+    "rule": "Keep the still contained, with its source label close to the image and the biography in one reading column.",
     "arrangements": [
       {
         "id": "work-first",
         "name": "The work comes first",
-        "why": "Show the visual evidence before the biography when the prior work can speak for itself.",
+        "why": "Show the evidence first when a named past work or a study for this project illustrates the maker’s approach.",
         "layers": [
           {
             "id": "prior-work",
@@ -153,6 +176,16 @@
               "h": 41
             },
             "anchor": "top"
+          },
+          {
+            "id": "prior-work-source",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 176,
+              "h": 5
+            },
+            "align": "center"
           }
         ]
       },
@@ -171,26 +204,36 @@
             },
             "aspect": 1.2,
             "align": "left",
-            "anchor": "center"
+            "anchor": "bottom"
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 86,
-              "y": 9,
-              "w": 98,
-              "h": 20
+              "x": 84,
+              "y": 36,
+              "w": 100,
+              "h": 14
             }
           },
           {
             "id": "credited-bio",
             "box": {
-              "x": 86,
-              "y": 33,
-              "w": 98,
-              "h": 66
+              "x": 84,
+              "y": 53,
+              "w": 100,
+              "h": 51
             },
-            "anchor": "center"
+            "anchor": "top"
+          },
+          {
+            "id": "prior-work-source",
+            "box": {
+              "x": 8,
+              "y": 98,
+              "w": 67,
+              "h": 6
+            },
+            "align": "left"
           }
         ]
       }

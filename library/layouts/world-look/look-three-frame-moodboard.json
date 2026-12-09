@@ -6,7 +6,7 @@
   "purpose": "Choose how close the audience gets over the course of one scene.",
   "rationale": {
     "beat": "Choose how close the audience gets over the course of one scene.",
-    "why_this_composition": "A wide frame sits on the ground line of the text. Two smaller frames above the next column move from a person at work to the thing they touch.",
+    "why_this_composition": "The establishing frame begins the sequence. The smaller views show who is at work and then the object they touch. The heading and reason for moving closer share one return.",
     "use_when": "You can supply an establishing frame, a view at working distance, and an object from the same sequence.",
     "avoid_when": "Three disconnected references would lose the change of distance.",
     "pairs_with": [
@@ -105,9 +105,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 60,
-        "w": 65,
-        "h": 15
+        "y": 61,
+        "w": 112,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
@@ -127,9 +127,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 76,
-        "w": 176,
-        "h": 26
+        "y": 75,
+        "w": 112,
+        "h": 28
       },
       "align": "left",
       "anchor": "top",
@@ -143,22 +143,424 @@
     }
   ],
   "axes": {
-    "pictureCounts": [
-      3
-    ],
-    "ratios": [
-      1.66,
-      1.85,
-      2.39
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "The establishing frame stays largest and the two near views retain their adjacency."
+    "rule": "Read from the establishing frame to working distance and the detail. Keep the heading with its explanation.",
+    "arrangements": [
+      {
+        "id": "sequence-in-one-band",
+        "name": "Wide, working distance, detail",
+        "why": "Read the three distances on one line with smaller apertures as the attention narrows.",
+        "layers": [
+          {
+            "id": "establishing-distance",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 77,
+              "h": 36
+            }
+          },
+          {
+            "id": "working-distance",
+            "box": {
+              "x": 90,
+              "y": 18,
+              "w": 52,
+              "h": 30
+            }
+          },
+          {
+            "id": "touch-distance",
+            "box": {
+              "x": 148,
+              "y": 18,
+              "w": 36,
+              "h": 25
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 153,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 144,
+              "h": 31
+            }
+          }
+        ]
+      },
+      {
+        "id": "nearer-frames-below",
+        "name": "Wide above the near views",
+        "why": "Place the two near views together below the whole scene and keep their decision at the side.",
+        "layers": [
+          {
+            "id": "establishing-distance",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 111,
+              "h": 47
+            }
+          },
+          {
+            "id": "working-distance",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 53,
+              "h": 36
+            }
+          },
+          {
+            "id": "touch-distance",
+            "box": {
+              "x": 66,
+              "y": 58,
+              "w": 53,
+              "h": 36
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 125,
+              "y": 35,
+              "w": 59,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 125,
+              "y": 51,
+              "w": 59,
+              "h": 48
+            }
+          }
+        ]
+      },
+      {
+        "id": "explanation-first",
+        "name": "State the change, then show it",
+        "why": "Hold the heading and explanation above the row of evidence.",
+        "layers": [
+          {
+            "id": "establishing-distance",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 91,
+              "h": 44
+            }
+          },
+          {
+            "id": "working-distance",
+            "box": {
+              "x": 105,
+              "y": 48,
+              "w": 42,
+              "h": 29
+            }
+          },
+          {
+            "id": "touch-distance",
+            "box": {
+              "x": 153,
+              "y": 48,
+              "w": 31,
+              "h": 23
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 171,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 170,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "close-views-below-inset",
+        "name": "Inset wide and two near views",
+        "why": "Keep the sequence concentrated on the left with the reason for moving closer alongside it.",
+        "layers": [
+          {
+            "id": "establishing-distance",
+            "box": {
+              "x": 18,
+              "y": 13,
+              "w": 104,
+              "h": 46
+            }
+          },
+          {
+            "id": "working-distance",
+            "box": {
+              "x": 18,
+              "y": 61,
+              "w": 49,
+              "h": 33
+            }
+          },
+          {
+            "id": "touch-distance",
+            "box": {
+              "x": 72,
+              "y": 61,
+              "w": 50,
+              "h": 33
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 127,
+              "y": 23,
+              "w": 57,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 127,
+              "y": 40,
+              "w": 57,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "distance-as-a-step",
+        "name": "Distance closes in three steps",
+        "why": "Step down the page from the whole room to the action and then the detail.",
+        "layers": [
+          {
+            "id": "establishing-distance",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 82,
+              "h": 37
+            }
+          },
+          {
+            "id": "working-distance",
+            "box": {
+              "x": 66,
+              "y": 50,
+              "w": 57,
+              "h": 34
+            }
+          },
+          {
+            "id": "touch-distance",
+            "box": {
+              "x": 128,
+              "y": 65,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 99,
+              "y": 9,
+              "w": 85,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 99,
+              "y": 23,
+              "w": 85,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "three-frames-on-the-right",
+        "name": "Explanation beside the frame sequence",
+        "why": "Set the reason at the left and give the whole room the top of the ordered sequence.",
+        "layers": [
+          {
+            "id": "establishing-distance",
+            "box": {
+              "x": 72,
+              "y": 9,
+              "w": 112,
+              "h": 49
+            }
+          },
+          {
+            "id": "working-distance",
+            "box": {
+              "x": 72,
+              "y": 62,
+              "w": 54,
+              "h": 33
+            }
+          },
+          {
+            "id": "touch-distance",
+            "box": {
+              "x": 131,
+              "y": 62,
+              "w": 53,
+              "h": 33
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 58,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 58,
+              "h": 65
+            }
+          }
+        ]
+      },
+      {
+        "id": "low-frame-band",
+        "name": "Frames grouped on a lower band",
+        "why": "Give the heading and reason space above an ordered row with a larger establishing image.",
+        "layers": [
+          {
+            "id": "establishing-distance",
+            "box": {
+              "x": 19,
+              "y": 46,
+              "w": 84,
+              "h": 40
+            }
+          },
+          {
+            "id": "working-distance",
+            "box": {
+              "x": 108,
+              "y": 46,
+              "w": 36,
+              "h": 24
+            }
+          },
+          {
+            "id": "touch-distance",
+            "box": {
+              "x": 149,
+              "y": 46,
+              "w": 35,
+              "h": 23
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 19,
+              "y": 10,
+              "w": 153,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 19,
+              "y": 24,
+              "w": 154,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "caption-with-the-wide",
+        "name": "Read along the wide frame",
+        "why": "Start at the large still and its caption before the two smaller distances beside it.",
+        "layers": [
+          {
+            "id": "establishing-distance",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 103,
+              "h": 44
+            }
+          },
+          {
+            "id": "working-distance",
+            "box": {
+              "x": 117,
+              "y": 22,
+              "w": 67,
+              "h": 39
+            }
+          },
+          {
+            "id": "touch-distance",
+            "box": {
+              "x": 117,
+              "y": 63,
+              "w": 67,
+              "h": 39
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 102,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 102,
+              "h": 27
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -6359,11 +6359,11 @@
       "id": "master-witness-voice-in-frame-context",
       "film": "generic",
       "beat": "quote",
-      "ratio": 0.87,
+      "ratio": 2.39,
       "layout": "witness-voice-in-frame",
       "slot": "context",
       "use": "master",
-      "prompt": "One original fictional film still at 0.87:1 in a native upright composition, edge to edge. 50 mm vertical from one step outside a fictional witness’s usual waiting place on a gray afternoon. An empty wet bench faces an anonymous trolley window. Hold a rubbed place at its arm and cool tobacco-brown enamel in natural light. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional film still composed natively across a 2.39:1 frame, edge to edge. 35 mm at the height of a person sitting at a fictional witness’s waiting place on a gray afternoon. An empty wet bench under a bus shelter faces the bend in the road. Keep enough ordinary ground for the reader to see the approach beyond the shelter glass. Cold limestone, brushed aluminum, tobacco-brown enamel only on the bench. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -7011,8 +7011,30 @@
       "layout": "a-testable-scene",
       "slot": "proof-approach",
       "use": "sample",
-      "fallbackAsset": "third-pool-rehearsal-at-deck-level",
-      "prompt": "One fictional native 2.39:1 dawn rehearsal view from ankle height at the dry side of the Brookstep pool. Follow wet tile and the leading edge of the empty lane toward the door to the plant room. One low work light marks the first turn in the walk. Keep silver daylight in the tile with localized warm light at the fixture only. No swimmer, text, logos, borders, or recognizable location."
+      "fallbackAsset": "commission-pool-mara-crosses-for-the-valve",
+      "prompt": "One fictional native 2.39:1 dawn rehearsal view of Mara crossing the wet ivory deck toward the plant-room door. The cool waterline and warm utility jamb show the distance between the planned audible action and the witness. Keep neutral tile and natural skin; warmth belongs to the single caged utility light."
+    },
+    {
+      "id": "master-series-episode-two-tracks-first-thread-frame",
+      "film": "generic",
+      "beat": "episode",
+      "ratio": 1.66,
+      "layout": "series-episode-two-tracks",
+      "slot": "first-thread-frame",
+      "use": "master",
+      "prompt": "One original fictional 1.66:1 landscape image with native framing. At an outdoor hearing in a fictional town in 1977, residents carry mismatched kitchen chairs into an unfinished residential street. A clerk on a plain trestle begins reading two paper lists to the gathered people. Use ungraded neutral linen, gray cotton and convincing timber in natural light. No readable writing, logos, recognizable people or graphic borders.",
+      "notes": "Sample action for this master slot."
+    },
+    {
+      "id": "master-series-episode-two-tracks-second-thread-frame",
+      "film": "generic",
+      "beat": "episode",
+      "ratio": 1.66,
+      "layout": "series-episode-two-tracks",
+      "slot": "second-thread-frame",
+      "use": "master",
+      "prompt": "One original fictional 1.66:1 landscape image with native framing. Return to the same 1977 hearing from table height. The post clerk holds a folded address sheet as a surveyor starts a third list on rough white paper. Hold the two actions in different focal planes. Use ungraded neutral linen, gray cotton and convincing timber in natural light. No readable writing, logos, recognizable people or graphic borders.",
+      "notes": "Sample action for this master slot."
     }
   ]
 }

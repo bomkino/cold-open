@@ -18,12 +18,14 @@ import type { VariantChoice } from '../variants/index.ts';
 import { takeDraft } from './draft.ts';
 import { availablePlates, byId, colorRoles, download, getCatalog, getLayouts, humanize, make, pictureAssignments, readData, sampleAssets, selectOptions, setFonts, slideFrame } from './shared.ts';
 import type { Catalog, Option, SitePicture } from './shared.ts';
+import { inspectPageButton } from './slide-inspector.ts';
 
 const source = byId<HTMLTextAreaElement>('source-copy');
 const settings = byId<HTMLFormElement>('settings-form');
 const buildButton = settings.querySelector<HTMLButtonElement>('button[type=submit]')!;
 const picturesInput = byId<HTMLInputElement>('pictures');
 const pptxButton = byId<HTMLButtonElement>('pptx');
+const printButton = byId<HTMLButtonElement>('print');
 const beats = [...new Set(['cover', 'logline', 'synopsis', ...namedBeats, 'other-notes'])];
 const names = new Map([['cover', 'Title / cover'], ['logline', 'Logline'], ['other-notes', 'Your other notes'], ['why-now', 'Why now'], ['comps', 'Comparisons'], ['creator-note', 'Filmmaker’s note']]);
 const beatName = (id: string) => names.get(id) ?? humanize(id);
@@ -61,6 +63,19 @@ function select(id: string, options: readonly Option[], value?: string): void {
   selectOptions(byId<HTMLSelectElement>(id), options, value);
 }
 
+function updateDraftStatus(): void {
+  const counts = displayedSlides.map(({ boxes }) => boxes.filter((box) =>
+    box.type === 'text' && box.placeholder && box.teaching.maxWords > 0 && box.beat !== 'page-heading' && box.role !== 'folio').length);
+  const pages = counts.filter(Boolean).length;
+  const prompts = counts.reduce((total, count) => total + count, 0);
+  const promptLabel = prompts === 1 ? 'a writing prompt' : 'writing prompts';
+  const total = prompts > pages ? `${prompts} ` : '';
+  status('draft-status', pages ? `${pages} ${pages === 1 ? 'page still contains' : 'pages still contain'} ${total}${promptLabel}.` : '');
+  expose('draft-status', pages > 0);
+  pptxButton.firstChild!.textContent = pages ? 'Download PowerPoint draft ' : 'Download PowerPoint ';
+  printButton.textContent = pages ? 'Print / save draft PDF' : 'Print / save PDF';
+}
+
 function clearPreview(): void {
   planRequest++;
   currentPlan = undefined;
@@ -68,6 +83,7 @@ function clearPreview(): void {
   choices.clear();
   expose('preview', false);
   expose('share-panel', false);
+  updateDraftStatus();
   status('export-status', '');
   buildButton.disabled = false;
   buildButton.firstChild!.textContent = 'Preview my deck ';
@@ -232,7 +248,8 @@ function drawDeck(refocus?: { index: number; field: number }): void {
     const row = make('li', 'deck-page');
     const ui = make('div', 'deck-page-details');
     const description = make('div');
-    description.append(make('p', 'page-number', `PAGE ${String(index + 1).padStart(2, '0')}`), make('h3', undefined, beatName(page.beat)), make('p', 'page-reason', page.reason));
+    const title = beatName(page.beat);
+    description.append(make('p', 'page-number', `PAGE ${String(index + 1).padStart(2, '0')}`), make('h3', undefined, title), make('p', 'page-reason', page.reason));
     ui.append(description);
     if (slide) {
       const figure = make('figure');
@@ -240,6 +257,7 @@ function drawDeck(refocus?: { index: number; field: number }): void {
       if (slide.boxes.some((box) => box.type === 'image' && box.asset?.src.startsWith('/assets/plates/'))) {
         figure.append(make('figcaption', 'preview-note', 'Abstract picture stand-in. Replace it with a still when you have one.'));
       }
+      description.append(inspectPageButton(slide, `Page ${index + 1} · ${title}`));
       row.append(figure);
     }
     if (page.held.length) {
@@ -279,8 +297,9 @@ function drawDeck(refocus?: { index: number; field: number }): void {
   const hasHeldCopy = currentPlan.pages.some((page) => page.held.length > 0);
   const missing = slideRows.length - displayedSlides.length;
   status('preview-status', `${displayedSlides.length} ${displayedSlides.length === 1 ? 'page' : 'pages'}${missing ? ` · ${missing} without a layout` : ''}`);
+  updateDraftStatus();
   pptxButton.disabled = hasHeldCopy || !displayedSlides.length;
-  byId<HTMLButtonElement>('print').disabled = pptxButton.disabled;
+  printButton.disabled = pptxButton.disabled;
   byId<HTMLButtonElement>('share').disabled = !displayedSlides.length;
   status('export-status', hasHeldCopy ? 'Change the type size or the assignment to give every section a page before export.' : '');
   if (refocus) slideRows[refocus.index].row.querySelectorAll('select')[refocus.field]?.focus({ preventScroll: true });
@@ -296,7 +315,7 @@ async function buildDeck(focus = true, shared?: ShareChoices): Promise<void> {
   buildButton.firstChild!.textContent = 'Making the preview… ';
   if (currentPlan) {
     pptxButton.disabled = true;
-    byId<HTMLButtonElement>('print').disabled = true;
+    printButton.disabled = true;
     status('export-status', 'Updating the preview…');
   }
   alert('');
@@ -336,7 +355,10 @@ async function buildDeck(focus = true, shared?: ShareChoices): Promise<void> {
     drawDeck();
     expose('preview', true);
     if (shared) status('share-status', `Applied ${applied} of ${shared.pages.length} page choices that fit this writing.`);
-    if (focus) byId('preview-title').focus();
+    if (focus) {
+      byId('preview-title').focus({ preventScroll: true });
+      byId('preview').scrollIntoView({ block: 'start' });
+    }
   } catch (error) {
     expose('preview', false);
     alert(error instanceof Error ? error.message : 'The deck could not be planned.');
@@ -501,7 +523,7 @@ async function initialize(): Promise<void> {
   });
   picturesInput.addEventListener('change', () => { void choosePictures(); });
   pptxButton.addEventListener('click', () => { void exportPptx(); });
-  byId('print').addEventListener('click', async () => {
+  printButton.addEventListener('click', async () => {
     await document.fonts.ready;
     await Promise.allSettled([...byId('print-deck').querySelectorAll('img')].map((image) => image.decode()));
     window.print();

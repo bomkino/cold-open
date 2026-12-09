@@ -45,8 +45,8 @@
       "box": {
         "x": 0,
         "y": 0,
-        "w": 127,
-        "h": 38
+        "w": 116,
+        "h": 29
       },
       "shape": "rect",
       "color": "accent"
@@ -59,9 +59,9 @@
       "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 8,
-        "w": 110,
-        "h": 26
+        "y": 4,
+        "w": 103,
+        "h": 24
       },
       "align": "left",
       "anchor": "top",
@@ -81,9 +81,9 @@
       "color": "ink",
       "box": {
         "x": 42,
-        "y": 66,
-        "w": 142,
-        "h": 36
+        "y": 59,
+        "w": 123,
+        "h": 41
       },
       "align": "left",
       "anchor": "top",
@@ -144,16 +144,16 @@
               "x": 0,
               "y": 0,
               "w": 192,
-              "h": 38
+              "h": 29
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 10,
-              "y": 7,
+              "y": 4,
               "w": 172,
-              "h": 27
+              "h": 24
             },
             "align": "center"
           },
@@ -161,9 +161,9 @@
             "id": "main-copy",
             "box": {
               "x": 24,
-              "y": 65,
-              "w": 144,
-              "h": 34
+              "y": 62,
+              "w": 122,
+              "h": 36
             },
             "anchor": "bottom",
             "align": "left"
@@ -217,14 +217,14 @@
               "x": 68,
               "y": 0,
               "w": 124,
-              "h": 42
+              "h": 34
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 79,
-              "y": 9,
+              "y": 5,
               "w": 105,
               "h": 27
             },
@@ -234,9 +234,9 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 68,
-              "w": 116,
-              "h": 34
+              "y": 61,
+              "w": 118,
+              "h": 41
             }
           }
         ]
@@ -244,7 +244,7 @@
       {
         "id": "late-cut-brief-room",
         "name": "A late cut and a short hold",
-        "why": "Sound occupies most of the first half and cuts off at once. The paper starts breathing below it before the room note.",
+        "why": "Hold the heading near the lower edge of the cutoff. Leave a short wait before the room note enters below.",
         "layers": [
           {
             "id": "last-cue-field",
@@ -252,14 +252,14 @@
               "x": 0,
               "y": 0,
               "w": 192,
-              "h": 57
+              "h": 41
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 23,
+              "y": 11,
               "w": 176,
               "h": 29
             },
@@ -269,9 +269,9 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 78,
-              "w": 174,
-              "h": 28
+              "y": 65,
+              "w": 123,
+              "h": 35
             },
             "anchor": "top"
           }

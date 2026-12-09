@@ -105,14 +105,91 @@ try {
   await page.locator('#preview').waitFor({state:'visible'});
   const count = await page.locator('#pages .co-slide').count();
   assert.ok(count >= 4,`The preview only has ${count} pages.`);
+  const draftPages = await page.locator('#pages .co-slide').evaluateAll((slides) => slides.filter((slide) =>
+    slide.querySelector('.co-copy[data-empty-beat]:not([data-empty-beat="page-heading"]):not([data-role="folio"])')).length);
+  assert.ok(draftPages > 0, 'This short paste needs writing prompts on several pages.');
+  assert.match(await page.locator('#draft-status').textContent(), new RegExp(`^${draftPages} pages?\\b`));
+  assert.match(await page.locator('#pptx').textContent(), /PowerPoint draft/);
+  assert.match(await page.locator('#print').textContent(), /draft PDF/);
+  const inspectorTrigger = page.getByRole('button', {name:/Inspect page.*Page 1 ·/});
+  await inspectorTrigger.press('Enter');
+  const inspector = page.getByRole('dialog', {name:/Page 1 ·/});
+  await inspector.waitFor({state:'visible'});
+  assert.ok((await inspector.locator('.co-slide').boundingBox()).width <= screenSizes[0].width);
+  await inspector.getByRole('button', {name:'100%',exact:true}).press('Enter');
+  const inspectSurface = inspector.getByRole('region', {name:'Slide preview'});
+  assert.equal((await inspectSurface.locator('.co-slide').boundingBox()).width, 1920);
+  await inspectSurface.press('ArrowRight');
+  await page.waitForFunction(() => document.querySelector('.slide-inspector-viewport').scrollLeft > 0);
+  await page.screenshot({path:`${artifact}/editor-mobile-native-inspector.jpg`,type:'jpeg',quality:86,animations:'disabled'});
+  await page.keyboard.press('Escape');
+  await inspector.waitFor({state:'hidden'});
+  assert.equal(await inspectorTrigger.evaluate((button) => button === document.activeElement), true, 'Closing the inspector returns focus to its action.');
   const waiting = page.waitForEvent('download');
   await page.locator('#pptx').press('Enter');
   const deck = await waiting;
   await deck.saveAs(`${artifact}/paste-from-home.pptx`);
   await exec('unzip',['-tqq',`${artifact}/paste-from-home.pptx`]);
   await page.screenshot({path:`${artifact}/editor-mobile-journey.jpg`,type:'jpeg',quality:86,animations:'disabled'});
-  observations.push({journey:'Keyboard access, home paste, assignment scan, preview and native download',slides:count});
+  observations.push({journey:'Keyboard access, home paste, draft count, native slide inspection and PowerPoint download',slides:count,draftPages});
+  const scrim = await newProof(context, 'mobile scrim adjustment');
+  await scrim.goto(`${origin}/scrim/`, {waitUntil:'networkidle'});
+  const strength = scrim.getByRole('slider', {name:'Strength'});
+  await strength.scrollIntoViewIfNeeded();
+  const before = await scrim.locator('#tool-canvas').evaluate((canvas) => {
+    const context = canvas.getContext('2d');
+    return Array.from(context.getImageData(Math.round(canvas.width / 2), canvas.height - 4, 1, 1).data);
+  });
+  await strength.fill('0');
+  await scrim.waitForFunction((expected) => {
+    const canvas = document.querySelector('#tool-canvas');
+    const pixel = canvas.getContext('2d').getImageData(Math.round(canvas.width / 2), canvas.height - 4, 1, 1).data;
+    return pixel.some((channel, index) => channel !== expected[index]);
+  }, before);
+  assert.equal(await scrim.locator('#strength-value').textContent(), '0%');
+  const toolBounds = await scrim.locator('#tool-canvas').boundingBox();
+  const strengthBounds = await strength.boundingBox();
+  assert.ok(toolBounds.y >= 0 && toolBounds.y + toolBounds.height <= strengthBounds.y, 'The live Scrim stays above the control while adjusting on a phone.');
+  assert.ok(strengthBounds.y + strengthBounds.height < screenSizes[0].height, 'The strength control should be in the same viewport as the result.');
+  await scrim.screenshot({path:`${artifact}/scrim-mobile-adjustment.jpg`,type:'jpeg',quality:86,animations:'disabled'});
+  observations.push({journey:'Phone Scrim preview stays visible and responds to strength',toolBounds,strengthBounds});
+  await scrim.close();
   await context.close();
+
+  if (process.argv.includes('--paste-corpus')) {
+    const corpus = await browser.newContext({viewport:screenSizes[0],acceptDownloads:true,reducedMotion:'reduce'});
+    const pasted = [];
+    for (const id of Object.keys(designs)) {
+      const project = JSON.parse(await readFile(`library/samples/${id}.json`, 'utf8'));
+      const editor = await newProof(corpus, `raw paste for ${id}`);
+      await editor.goto(`${origin}/build/`, {waitUntil:'networkidle'});
+      await editor.locator('#source-copy').fill(project.raw);
+      await editor.locator('#sort-writing').press('Enter');
+      await editor.locator('#assignments').waitFor({state:'visible'});
+      const assignments = await editor.locator('#blocks > li').evaluateAll((rows) => rows.map((row) => ({
+        text:row.querySelector('.assignment-text').textContent,
+        beat:row.querySelector('select').value,
+      })));
+      assert.deepEqual(assignments, project.rawExpected.map(({beat,text}) => ({text,beat})), `${id} must retain every supplied section and destination.`);
+      await editor.locator('#deck-type').selectOption(project.deckType);
+      await editor.locator('#genre').selectOption(project.genre);
+      await editor.locator('#stills').selectOption('no');
+      await editor.getByRole('button',{name:/preview my deck/i}).press('Enter');
+      await editor.locator('#preview').waitFor({state:'visible'});
+      assert.equal(await editor.locator('#pptx').isEnabled(), true, `${id} has copy held back from export.`);
+      const pages = await editor.locator('#pages .co-slide').count();
+      const waiting = editor.waitForEvent('download');
+      await editor.locator('#pptx').press('Enter');
+      const deck = await waiting;
+      const path = `${artifact}/raw-${id}.pptx`;
+      await deck.saveAs(path);
+      await exec('unzip', ['-tqq', path]);
+      pasted.push({id,sections:assignments.length,pages});
+      await editor.close();
+    }
+    observations.push({journey:'Unassisted raw paste to editable PowerPoint for the eight sample projects',pasted});
+    await corpus.close();
+  }
 
   const sampleContext = await browser.newContext({viewport:{width:1280,height:950},reducedMotion:'reduce'});
   const gallery = await newProof(sampleContext,'series gallery example');
@@ -129,6 +206,12 @@ try {
   }));
   assert.ok(caseStyle.paper.includes(`background:${toHex(office.colors.day.paper)}`), 'The gallery should use this sample’s day paper.');
   assert.match(caseStyle.titleFont, /Space Grotesk/u, 'The gallery should use this sample’s title face.');
+  await gallery.getByRole('button', {name:'Inspect page · One episode, one closed case',exact:true}).press('Enter');
+  const galleryInspector = gallery.getByRole('dialog', {name:'One episode, one closed case',exact:true});
+  await galleryInspector.waitFor({state:'visible'});
+  assert.match(await galleryInspector.locator('.co-slide').innerText(), /bus stop/i);
+  await galleryInspector.getByRole('button', {name:'Close',exact:true}).press('Enter');
+  await galleryInspector.waitFor({state:'hidden'});
   observations.push({journey:'The gallery displays episode copy, imagery and typographic direction from the same sample',caseStyle});
   await gallery.close();
 

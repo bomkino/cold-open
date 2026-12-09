@@ -3,10 +3,10 @@
   "family": "facts-ask",
   "name": "Financing on record",
   "beat": "financing",
-  "purpose": "Make the material status readable immediately and give the producer a place to document it accurately.",
+  "purpose": "State the current financing status with a short account of what is in place or still pending.",
   "rationale": {
     "beat": "State the key present funding status clearly and show what is committed, pending, or still needed in the accompanying record.",
-    "why_this_composition": "A large registration circle puts one state in view without purporting to measure amounts. The answer remains an intact passage, with documented support and open requests spelled out together.",
+    "why_this_composition": "The status has the largest type. A plain divider keeps the supporting record close while giving it a separate reading line.",
     "use_when": "The reader needs the status of an application, verbal interest, a commitment, or a remaining part of the plan.",
     "avoid_when": "Complex financing structures need a longer breakdown. A pledge or application still needs its exact status written beside it.",
     "teaches": "Lead with the state and give the date or source for a material commitment when it is available.",
@@ -39,46 +39,34 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "The financing state sits inside an unfilled registration mark with the supporting record alongside it.",
+  "soul": "One plain status stays attached to the evidence the reader needs to interpret it.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
       "id": "status-divider",
       "box": {
-        "x": 7,
-        "y": 17,
-        "w": 76,
-        "h": 76
+        "x": 12,
+        "y": 39,
+        "w": 165,
+        "h": 1
       },
-      "shape": "ellipse",
-      "color": "ink"
-    },
-    {
-      "type": "shape",
-      "id": "status-cutout",
-      "box": {
-        "x": 9,
-        "y": 19,
-        "w": 72,
-        "h": 72
-      },
-      "shape": "ellipse",
-      "color": "paper"
+      "shape": "rect",
+      "color": "rule"
     },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "label",
+      "role": "caption",
       "color": "ink",
       "box": {
-        "x": 23,
-        "y": 35,
-        "w": 44,
+        "x": 12,
+        "y": 12,
+        "w": 107,
         "h": 8
       },
-      "align": "center",
+      "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
@@ -92,21 +80,21 @@
       "type": "text",
       "id": "state-headline",
       "beat": "state-headline",
-      "role": "stat",
+      "role": "title",
       "color": "ink",
       "box": {
-        "x": 17,
-        "y": 45,
-        "w": 56,
-        "h": 34
+        "x": 12,
+        "y": 21,
+        "w": 165,
+        "h": 15
       },
-      "align": "center",
-      "anchor": "center",
+      "align": "left",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 3,
-        "placeholder": "Enter status",
-        "example": "Application",
+        "placeholder": "Give the current status.",
+        "example": "Application pending",
         "caveat": "Name what you can document today."
       }
     },
@@ -117,285 +105,322 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 96,
+        "x": 12,
         "y": 44,
-        "w": 88,
-        "h": 58
+        "w": 165,
+        "h": 48
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 82,
-        "placeholder": "Name the firm commitments, live applications, and amount or work that still needs support.",
-        "example": "The application covers the location rehearsal, water safety supervision, and captioning. Add committed support only when it is documented.",
-        "caveat": "Use exact statuses. Identify verbal interest and pending applications as such."
+        "placeholder": "Record what is committed and what is still pending.",
+        "example": "The pending application covers the location rehearsal, water safety supervision, and captioning.",
+        "caveat": "Give exact terms and dates when documented. Mark verbal or pending support clearly."
       }
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Hold the short status inside the registration mark and maintain a separate intact field for qualification.",
+    "rule": "Keep the status prominent and the supporting record close enough to read with it.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Start with the record",
-        "why": "Read the qualifications first when the actual record is more complex than one clear opening state.",
+        "name": "The status at the deck’s reading edge",
+        "why": "Use a shared left edge when the main question is the current status of one application.",
         "layers": [
-          {
-            "id": "status-divider",
-            "box": {
-              "x": 106,
-              "y": 17,
-              "w": 76,
-              "h": 76
-            }
-          },
-          {
-            "id": "status-cutout",
-            "box": {
-              "x": 108,
-              "y": 19,
-              "w": 72,
-              "h": 72
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 122,
-              "y": 35,
-              "w": 44,
+              "x": 8,
+              "y": 11,
+              "w": 168,
               "h": 8
             }
           },
           {
             "id": "state-headline",
             "box": {
-              "x": 116,
-              "y": 45,
-              "w": 56,
-              "h": 34
+              "x": 8,
+              "y": 23,
+              "w": 168,
+              "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 24,
-              "w": 89,
-              "h": 75
+              "y": 48,
+              "w": 136,
+              "h": 47
+            }
+          },
+          {
+            "id": "status-divider",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 176,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Financing notes above the stamp",
-        "why": "Anchor the note high and set the material state deeper in the reading field.",
+        "name": "Status and qualification in one column",
+        "why": "Keep the state and the exact scope of the application in a shorter reading measure.",
         "layers": [
-          {
-            "id": "status-divider",
-            "box": {
-              "x": 113,
-              "y": 30,
-              "w": 70,
-              "h": 70
-            }
-          },
-          {
-            "id": "status-cutout",
-            "box": {
-              "x": 115,
-              "y": 32,
-              "w": 66,
-              "h": 66
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 128,
-              "y": 46,
-              "w": 40,
-              "h": 8
+              "x": 34,
+              "y": 18,
+              "w": 133,
+              "h": 9
             }
           },
           {
             "id": "state-headline",
             "box": {
-              "x": 120,
-              "y": 54,
-              "w": 56,
-              "h": 37
+              "x": 34,
+              "y": 30,
+              "w": 139,
+              "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 18,
-              "w": 96,
-              "h": 82
+              "x": 34,
+              "y": 56,
+              "w": 138,
+              "h": 42
+            }
+          },
+          {
+            "id": "status-divider",
+            "box": {
+              "x": 34,
+              "y": 51,
+              "w": 72,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Headline in an upper stamp",
-        "why": "Give the reader a high point of entry and more room for the answer alongside it.",
+        "name": "State beside the financing record",
+        "why": "Read the state first in the left field and use the longer right field for the evidence or next decision.",
         "layers": [
-          {
-            "id": "status-divider",
-            "box": {
-              "x": 9,
-              "y": 5,
-              "w": 72,
-              "h": 72
-            }
-          },
-          {
-            "id": "status-cutout",
-            "box": {
-              "x": 11,
-              "y": 7,
-              "w": 68,
-              "h": 68
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 24,
-              "y": 24,
-              "w": 42,
-              "h": 8
+              "x": 8,
+              "y": 16,
+              "w": 57,
+              "h": 9
             }
           },
           {
             "id": "state-headline",
             "box": {
-              "x": 16,
-              "y": 33,
-              "w": 58,
-              "h": 31
+              "x": 8,
+              "y": 31,
+              "w": 61,
+              "h": 27
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 90,
+              "x": 81,
               "y": 31,
-              "w": 94,
-              "h": 69
+              "w": 103,
+              "h": 68
+            }
+          },
+          {
+            "id": "status-divider",
+            "box": {
+              "x": 74,
+              "y": 17,
+              "w": 1,
+              "h": 64
             }
           }
         ]
       },
       {
         "id": "late-entry",
-        "name": "Financing state on a lower baseline",
-        "why": "Place the registration mark late to make the qualification read first.",
+        "name": "Financing status with a lower note",
+        "why": "When the status itself is the headline, put the note on a lower shared reading edge in a short second read.",
         "layers": [
-          {
-            "id": "status-divider",
-            "box": {
-              "x": 9,
-              "y": 25,
-              "w": 76,
-              "h": 76
-            }
-          },
-          {
-            "id": "status-cutout",
-            "box": {
-              "x": 11,
-              "y": 27,
-              "w": 72,
-              "h": 72
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 24,
-              "y": 46,
-              "w": 45,
-              "h": 8
+              "x": 8,
+              "y": 16,
+              "w": 172,
+              "h": 9
             }
           },
           {
             "id": "state-headline",
             "box": {
-              "x": 19,
-              "y": 54,
-              "w": 56,
-              "h": 34
+              "x": 8,
+              "y": 34,
+              "w": 168,
+              "h": 19
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 93,
-              "y": 14,
-              "w": 91,
-              "h": 72
+              "x": 35,
+              "y": 62,
+              "w": 136,
+              "h": 38
+            }
+          },
+          {
+            "id": "status-divider",
+            "box": {
+              "x": 35,
+              "y": 56,
+              "w": 141,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "wide-field",
-        "name": "Compact circle and a broad record",
-        "why": "Make room for an answer with licensing, public funding, or timing qualifications.",
+        "name": "A broad record under a compact heading",
+        "why": "Keep the explanation uninterrupted when several parts of the request need to stay together.",
         "layers": [
           {
-            "id": "status-divider",
+            "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 19,
-              "w": 61,
-              "h": 61
+              "y": 12,
+              "w": 38,
+              "h": 10
             }
           },
           {
-            "id": "status-cutout",
+            "id": "state-headline",
             "box": {
-              "x": 10,
-              "y": 21,
-              "w": 57,
+              "x": 53,
+              "y": 15,
+              "w": 130,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 53,
+              "y": 42,
+              "w": 130,
               "h": 57
             }
           },
           {
+            "id": "status-divider",
+            "box": {
+              "x": 53,
+              "y": 38,
+              "w": 130,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "record-at-the-outer-edge",
+        "name": "A qualification field against the outside rule",
+        "why": "Use an outer rule to hold a longer qualification while the status and section heading stay in the first read.",
+        "layers": [
+          {
             "id": "page-heading",
             "box": {
-              "x": 18,
-              "y": 27,
-              "w": 41,
+              "x": 8,
+              "y": 13,
+              "w": 144,
+              "h": 9
+            }
+          },
+          {
+            "id": "state-headline",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 145,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 51,
+              "w": 138,
+              "h": 46
+            }
+          },
+          {
+            "id": "status-divider",
+            "box": {
+              "x": 159,
+              "y": 49,
+              "w": 1,
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "small-status-in-a-wide-spread",
+        "name": "A quiet status on an inset measure",
+        "why": "Keep a short state and its supporting note in the same smaller field when the facts around them are already established.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 50,
+              "y": 30,
+              "w": 133,
               "h": 8
             }
           },
           {
             "id": "state-headline",
             "box": {
-              "x": 13,
-              "y": 37,
-              "w": 51,
-              "h": 39
+              "x": 50,
+              "y": 41,
+              "w": 130,
+              "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 80,
-              "y": 20,
-              "w": 104,
-              "h": 80
+              "x": 50,
+              "y": 69,
+              "w": 129,
+              "h": 34
+            }
+          },
+          {
+            "id": "status-divider",
+            "box": {
+              "x": 50,
+              "y": 63,
+              "w": 67,
+              "h": 1
             }
           }
         ]

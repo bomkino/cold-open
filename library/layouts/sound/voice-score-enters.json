@@ -69,10 +69,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 74,
-        "y": 31,
-        "w": 110,
-        "h": 42
+        "x": 8,
+        "y": 29,
+        "w": 125,
+        "h": 32
       },
       "align": "left",
       "anchor": "top",
@@ -89,7 +89,7 @@
       "id": "cue-surface",
       "box": {
         "x": 8,
-        "y": 79,
+        "y": 66,
         "w": 138,
         "h": 18
       },
@@ -105,7 +105,7 @@
       "color": "accent-ink",
       "box": {
         "x": 12,
-        "y": 82,
+        "y": 69,
         "w": 130,
         "h": 12
       },
@@ -130,19 +130,19 @@
       false,
       true
     ],
-    "rule": "The separate cue stays on its accent surface and is read after the explanation.",
+    "rule": "Keep the room note above the colored cue on either side. Size the colored field to the cue sentence.",
     "arrangements": [
       {
         "id": "cue-beside-the-action",
-        "name": "Cue beside the action",
-        "why": "Keep the score note on the left while a full-height side field makes the named entrance easy to find again.",
+        "name": "Hear the room before the theme",
+        "why": "Let the room establish its rhythm on the upper line. A compact field just below it marks the action that lets the theme enter.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 96,
+              "y": 9,
+              "w": 123,
               "h": 15
             }
           },
@@ -150,27 +150,27 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 29,
-              "w": 97,
-              "h": 71
+              "y": 27,
+              "w": 122,
+              "h": 32
             }
           },
           {
             "id": "cue-surface",
             "box": {
-              "x": 119,
-              "y": 0,
-              "w": 73,
-              "h": 108
+              "x": 47,
+              "y": 64,
+              "w": 99,
+              "h": 23
             }
           },
           {
             "id": "entry-cue",
             "box": {
-              "x": 122,
-              "y": 43,
-              "w": 68,
-              "h": 39
+              "x": 52,
+              "y": 67,
+              "w": 89,
+              "h": 17
             },
             "anchor": "center"
           }
@@ -178,14 +178,14 @@
       },
       {
         "id": "full-width-cue",
-        "name": "Full-width cue beneath the note",
-        "why": "Give the upcoming cue an uninterrupted horizontal field after the note, like an entrance that arrives at the final cut.",
+        "name": "The cue has its own line",
+        "why": "Leave a longer pause after the room note. Use enough color for the cue sentence and leave paper visible at both edges.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
+              "x": 23,
+              "y": 10,
               "w": 106,
               "h": 17
             }
@@ -193,28 +193,28 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 25,
-              "y": 28,
-              "w": 138,
-              "h": 43
+              "x": 23,
+              "y": 31,
+              "w": 143,
+              "h": 37
             }
           },
           {
             "id": "cue-surface",
             "box": {
-              "x": 0,
-              "y": 76,
-              "w": 192,
-              "h": 32
+              "x": 20,
+              "y": 77,
+              "w": 152,
+              "h": 19
             }
           },
           {
             "id": "entry-cue",
             "box": {
-              "x": 16,
-              "y": 82,
-              "w": 162,
-              "h": 20
+              "x": 25,
+              "y": 80,
+              "w": 142,
+              "h": 13
             },
             "anchor": "center"
           }
@@ -223,14 +223,14 @@
       {
         "id": "cue-at-the-change",
         "name": "A cue slip at the change",
-        "why": "Read the longer note down one column. A small field across the gutter holds the exact entrance in the space where it becomes relevant.",
+        "why": "Read the room at the top. The slim cue slip sits on the next reading line with the exact event that starts the music.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 95,
+              "w": 110,
               "h": 15
             }
           },
@@ -238,27 +238,71 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 26,
-              "w": 93,
-              "h": 72
+              "y": 27,
+              "w": 115,
+              "h": 34
             }
           },
           {
             "id": "cue-surface",
             "box": {
-              "x": 121,
-              "y": 52,
-              "w": 71,
-              "h": 34
+              "x": 105,
+              "y": 68,
+              "w": 87,
+              "h": 22
             }
           },
           {
             "id": "entry-cue",
             "box": {
-              "x": 125,
-              "y": 58,
-              "w": 65,
-              "h": 22
+              "x": 109,
+              "y": 71,
+              "w": 77,
+              "h": 16
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "cue-keeps-the-room-edge",
+        "name": "The cue follows the room down the page",
+        "why": "Give the section name its own margin. Keep the room note and the cue on one reading edge so the second follows the first.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 79,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 98,
+              "y": 12,
+              "w": 86,
+              "h": 46
+            }
+          },
+          {
+            "id": "cue-surface",
+            "box": {
+              "x": 98,
+              "y": 63,
+              "w": 86,
+              "h": 29
+            }
+          },
+          {
+            "id": "entry-cue",
+            "box": {
+              "x": 103,
+              "y": 68,
+              "w": 76,
+              "h": 19
             },
             "anchor": "center"
           }

@@ -53,7 +53,7 @@
       "fit": "cover",
       "focal": [
         0.5,
-        0.5
+        0.59
       ],
       "artDirection": "A cleared earlier view of a place with a stable landmark in the frame."
     },
@@ -72,7 +72,7 @@
       "fit": "cover",
       "focal": [
         0.5,
-        0.5
+        0.75
       ],
       "artDirection": "The same place after the story event, with the landmark still visible."
     },

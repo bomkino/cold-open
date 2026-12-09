@@ -77,7 +77,8 @@
     "sample": "a-voice-below-the-toll",
     "copy": {
       "observed-detail": {
-        "block": "raw-note"
+        "block": "raw-note",
+        "text": "I keep going back to the plant on her desk. If she didn't think this was a normal shift she'd have watered it before she put it in the box."
       }
     },
     "pictures": {
@@ -111,7 +112,7 @@
       }
     },
     "pictures": {
-      "next-frame": "next-pool-ludo-person-in-action"
+      "next-frame": "commission-pool-ludo-on-the-block"
     }
   }
 }

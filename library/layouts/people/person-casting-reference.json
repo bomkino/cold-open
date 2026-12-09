@@ -262,42 +262,43 @@
       {
         "id": "reference-status-on-a-standing-edge",
         "name": "Reference status in a standing margin",
-        "why": "Keep the open casting status visible beside the full performance description, where the reader can refer to it without interrupting the account.",
+        "why": "Set attachment status at the first lines of the performance brief so it can be read in the same glance.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 67,
-              "y": 8,
-              "w": 117,
-              "h": 16
+              "x": 75,
+              "y": 20,
+              "w": 109,
+              "h": 15
             }
           },
           {
             "id": "casting-disclosure",
             "box": {
-              "x": 52,
-              "y": 0,
-              "w": 5,
-              "h": 108
+              "x": 68,
+              "y": 37,
+              "w": 1,
+              "h": 18
             }
           },
           {
             "id": "attachment-status",
             "box": {
               "x": 8,
-              "y": 36,
-              "w": 39,
-              "h": 36
-            }
+              "y": 38,
+              "w": 55,
+              "h": 29
+            },
+            "align": "right"
           },
           {
             "id": "performance-brief",
             "box": {
-              "x": 67,
-              "y": 30,
-              "w": 117,
-              "h": 74
+              "x": 75,
+              "y": 37,
+              "w": 109,
+              "h": 66
             }
           }
         ]

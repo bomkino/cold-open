@@ -37,7 +37,7 @@
   "tags": [
     "people"
   ],
-  "soul": "One paragraph holds both sides of a decision so the reader can see what changes between them.",
+  "soul": "The two people’s choices stay in one reading column, through the change between them.",
   "background": "paper",
   "layers": [
     {
@@ -86,33 +86,29 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the account in one field at a readable measure.",
+    "rule": "Keep each paragraph on the same left reading edge, with the title close to the first line.",
     "arrangements": [
       {
         "id": "two-edges",
-        "name": "A narrow reading measure",
-        "why": "Set a short passage in a narrower measure with a shared left edge.",
+        "name": "Account on the outer edge",
+        "why": "Put the encounter on the same edge as the page that introduces the second person. Keep both paragraphs left aligned.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 33,
-              "y": 25,
-              "w": 126,
+              "x": 83,
+              "y": 12,
+              "w": 101,
               "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 33,
-              "y": 46,
-              "w": 126,
-              "h": 56
+              "x": 83,
+              "y": 34,
+              "w": 101,
+              "h": 69
             }
           }
         ]
@@ -144,54 +140,54 @@
       },
       {
         "id": "held-between-the-edges",
-        "name": "A centered account",
-        "why": "Center a short standalone passage when it can carry the whole page.",
+        "name": "An inset relationship account",
+        "why": "Give a short standalone exchange a quieter inset while both paragraphs keep the same start.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 31,
-              "y": 24,
-              "w": 130,
-              "h": 17
+              "x": 45,
+              "y": 16,
+              "w": 121,
+              "h": 16
             },
-            "align": "center",
-            "anchor": "center"
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 31,
-              "y": 48,
-              "w": 130,
-              "h": 52
+              "x": 45,
+              "y": 34,
+              "w": 121,
+              "h": 62
             },
             "anchor": "top",
-            "align": "center"
+            "align": "left"
           }
         ]
       },
       {
         "id": "read-the-entire-encounter",
         "name": "Read the encounter in one pass",
-        "why": "Put the label beside the passage when a sustained account needs the full height of the page.",
+        "why": "Start the title and the account together in a lower reading field when the whole exchange needs to be read in one pass.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 12,
-              "w": 49,
-              "h": 32
+              "x": 15,
+              "y": 36,
+              "w": 135,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 60,
-              "y": 20,
-              "w": 124,
-              "h": 75
+              "x": 15,
+              "y": 50,
+              "w": 135,
+              "h": 53
             },
             "anchor": "top"
           }
@@ -244,6 +240,31 @@
               "y": 54,
               "w": 134,
               "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "account-at-the-foot",
+        "name": "An exchange at the foot",
+        "why": "Use a lower shared start for a short relationship passage after a densely written scene.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 150,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 150,
+              "h": 40
             }
           }
         ]

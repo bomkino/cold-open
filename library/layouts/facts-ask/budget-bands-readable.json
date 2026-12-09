@@ -316,34 +316,34 @@
       },
       {
         "id": "heading-rail",
-        "name": "Tall estimate bracket",
-        "why": "Keep the bracket like a typeset folio beside a long scope statement.",
+        "name": "Marked estimate",
+        "why": "Use a short bracket to identify the working estimate alongside the scope.",
         "layers": [
           {
             "id": "scope-top",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 90,
-              "h": 2
+              "y": 15,
+              "w": 20,
+              "h": 1
             }
           },
           {
             "id": "ledger-rule",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 2,
-              "h": 92
+              "y": 15,
+              "w": 1,
+              "h": 44
             }
           },
           {
             "id": "scope-foot",
             "box": {
               "x": 8,
-              "y": 98,
-              "w": 90,
-              "h": 2
+              "y": 58,
+              "w": 8,
+              "h": 1
             }
           },
           {

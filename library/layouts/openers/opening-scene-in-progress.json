@@ -6,7 +6,7 @@
   "purpose": "Let the reader inhabit the opening before they get its explanation.",
   "rationale": {
     "beat": "The first passage of action makes sense as an encounter even before the premise is explained.",
-    "why_this_composition": "The short passage keeps its action and dialogue together in the left field. A wide aperture on the right aligns with the copy’s lower edge, placing the reader at the last visible moment.",
+    "why_this_composition": "The action and dialogue share one flush-left reading edge. A wide aperture meets the lower edge of the copy, ready for the cut from the words to the scene.",
     "use_when": "Use with an actual opening excerpt that establishes a gesture, contrast or sound.",
     "avoid_when": "Choose an attributed opener when the image serves a quoted person’s independent testimony.",
     "pairs_with": [
@@ -70,7 +70,7 @@
       "box": {
         "x": 8,
         "y": 30,
-        "w": 82,
+        "w": 88,
         "h": 64
       },
       "align": "left",
@@ -87,9 +87,9 @@
       "type": "image",
       "id": "next-frame",
       "box": {
-        "x": 98,
+        "x": 102,
         "y": 36,
-        "w": 86,
+        "w": 82,
         "h": 58
       },
       "aspect": 1.85,
@@ -97,8 +97,8 @@
       "anchor": "bottom",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.4,
+        0.445
       ],
       "artDirection": "The first scene’s actual setting and a detail visible by the end of the passage."
     }
@@ -109,11 +109,7 @@
       1.85,
       2.39
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the excerpt whole and the image clear of the text, with a shared lower edge.",
+    "rule": "Keep the excerpt flush left in the supplied line order. Frame what the scene actually reveals and keep the shot clear of the text.",
     "arrangements": [
       {
         "id": "scene-above-the-cut",
@@ -135,16 +131,16 @@
               "x": 8,
               "y": 26,
               "w": 150,
-              "h": 38
+              "h": 40
             }
           },
           {
             "id": "next-frame",
             "box": {
               "x": 72,
-              "y": 66,
+              "y": 68,
               "w": 112,
-              "h": 36
+              "h": 34
             },
             "aspect": 2.39,
             "align": "right",
@@ -171,10 +167,10 @@
             "box": {
               "x": 8,
               "y": 32,
-              "w": 95,
+              "w": 90,
               "h": 68
             },
-            "anchor": "center"
+            "anchor": "top"
           },
           {
             "id": "next-frame",
@@ -186,7 +182,126 @@
             },
             "aspect": 0.73,
             "align": "right",
-            "anchor": "top"
+            "anchor": "top",
+            "focal": [
+              0.397,
+              0.445
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene-after-its-location",
+        "name": "Read the scene beside its location",
+        "why": "Show the location first, then read the action in a flush-left block beyond the still.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 96,
+              "y": 17,
+              "w": 88,
+              "h": 14
+            }
+          },
+          {
+            "id": "scene-excerpt",
+            "box": {
+              "x": 96,
+              "y": 34,
+              "w": 88,
+              "h": 67
+            }
+          },
+          {
+            "id": "next-frame",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 81,
+              "h": 79
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 1.2,
+            "focal": [
+              0.37,
+              0.445
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scene-after-the-cut",
+        "name": "See the still, then read the scene",
+        "why": "Open with the setting above a wide column for the complete passage. The scene heading and actions keep their common reading edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 168,
+              "h": 13
+            }
+          },
+          {
+            "id": "scene-excerpt",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 176,
+              "h": 43
+            }
+          },
+          {
+            "id": "next-frame",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 36
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 2.39
+          }
+        ]
+      },
+      {
+        "id": "scene-in-a-long-reading-measure",
+        "name": "A long scene passage beside a detail",
+        "why": "Use a wide column for a scene with several speaker changes. Give the single visual detail a narrower aperture at the lower edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 110,
+              "h": 14
+            }
+          },
+          {
+            "id": "scene-excerpt",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 108,
+              "h": 74
+            }
+          },
+          {
+            "id": "next-frame",
+            "box": {
+              "x": 122,
+              "y": 38,
+              "w": 62,
+              "h": 61
+            },
+            "align": "right",
+            "anchor": "bottom",
+            "aspect": 1.33
           }
         ]
       }

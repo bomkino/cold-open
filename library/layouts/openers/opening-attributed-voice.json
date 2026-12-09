@@ -6,14 +6,14 @@
   "purpose": "Open with an attributed line that changes the way we read the next page.",
   "rationale": {
     "beat": "A speaker’s exact words can establish a point of view before the filmmaker describes it.",
-    "why_this_composition": "The quotation and source travel together in a tall type field. The source stays on its own line, inside the same editable box.",
+    "why_this_composition": "The speech and its supplied source share one editable block. A short rule cues the reader without taking space from the words.",
     "use_when": "Use only when the text includes the quoted words, attribution and permission for their intended use.",
     "avoid_when": "Choose a scene opener for uncredited original dialogue, or omit speech that cannot be attributed.",
     "pairs_with": [
       "opening-scene-in-progress",
       "access-and-limit"
     ],
-    "teaches": "Transcribe the whole line and keep the supplied speaker or source visibly attached.",
+    "teaches": "Transcribe the whole line and keep the supplied speaker or source visibly attached. Keep a screenplay’s speaker cue before the dialogue if that is how the source gives it.",
     "precedent": [
       "FD-01",
       "TD-06"
@@ -43,59 +43,60 @@
       "box": {
         "x": 23,
         "y": 22,
-        "w": 29,
+        "w": 14,
         "h": 1
       },
       "shape": "rect",
-      "color": "accent"
+      "color": "accent",
+      "opacity": 0.72
     },
     {
       "type": "text",
       "id": "voice-and-source",
       "beat": "quote",
-      "role": "quote",
+      "role": "display",
       "color": "ink",
       "box": {
         "x": 23,
-        "y": 28,
-        "w": 137,
-        "h": 56
+        "y": 29,
+        "w": 153,
+        "h": 63
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 44,
+        "maxWords": 24,
         "placeholder": "Add the exact quotation and give the supplied speaker or source its own line.",
         "example": "“If you stand still by the rail, you can feel the ferry before you see it.”\nAri, fictional ferry passenger",
-        "caveat": "Keep the attribution with the quote. Clear permission for any real speaker or excerpt."
+        "caveat": "Choose a short, complete excerpt and keep its attribution beside it. Clear permission for any real speaker or excerpt."
       }
     }
   ],
   "axes": {
-    "rule": "Hold the words and their attribution in one editable slot. Bring the rule along when the reading position changes.",
+    "rule": "Keep the exact speech and source in the same text block. The short rule marks its beginning or ending without competing with the voice.",
     "arrangements": [
       {
         "id": "centered-testimony",
         "name": "A held voice at center",
-        "why": "Set the line at midheight under a centered rule. The balanced reading field gives a short statement a formal pause before the next page.",
+        "why": "Let a short line settle in the middle of the frame under a small mark. Keep the attribution in the same field.",
         "layers": [
           {
             "id": "voice-entry",
             "box": {
-              "x": 46,
-              "y": 43,
-              "w": 100,
-              "h": 2
+              "x": 89,
+              "y": 36,
+              "w": 14,
+              "h": 1
             }
           },
           {
             "id": "voice-and-source",
             "box": {
-              "x": 16,
-              "y": 48,
-              "w": 160,
-              "h": 52
+              "x": 8,
+              "y": 42,
+              "w": 176,
+              "h": 60
             },
             "align": "center",
             "anchor": "top"
@@ -105,24 +106,24 @@
       {
         "id": "voice-near-the-exit",
         "name": "A voice just before the cut",
-        "why": "Hold the very last line above a rule at the foot of the page so the next page can continue the thought.",
+        "why": "Hold the last words just above a short closing rule, leaving the opening of the page quiet.",
         "layers": [
           {
             "id": "voice-entry",
             "box": {
               "x": 8,
-              "y": 96,
-              "w": 79,
-              "h": 3
+              "y": 95,
+              "w": 18,
+              "h": 1
             }
           },
           {
             "id": "voice-and-source",
             "box": {
               "x": 8,
-              "y": 20,
-              "w": 120,
-              "h": 72
+              "y": 25,
+              "w": 166,
+              "h": 64
             },
             "anchor": "bottom"
           }
@@ -130,78 +131,75 @@
       },
       {
         "id": "one-voice-at-the-edge",
-        "name": "One voice against a standing edge",
-        "why": "Set the speech halfway up a standing margin. The rule holds the reading edge even when the quotation grows to several lines.",
+        "name": "One voice at the reading edge",
+        "why": "Let the words begin on the margin under a small cue. This leaves room for a longer speech to hold the page.",
         "layers": [
           {
             "id": "voice-entry",
             "box": {
               "x": 8,
-              "y": 22,
-              "w": 3,
-              "h": 68
+              "y": 7,
+              "w": 16,
+              "h": 1
             }
           },
           {
             "id": "voice-and-source",
             "box": {
-              "x": 18,
-              "y": 24,
-              "w": 135,
-              "h": 64
-            },
-            "anchor": "center"
+              "x": 8,
+              "y": 13,
+              "w": 168,
+              "h": 78
+            }
           }
         ]
       },
       {
         "id": "source-after-the-silence",
         "name": "An attributed line after a pause",
-        "why": "Leave the upper left quiet, then enter along a right-aligned rule low on the page. Keep the speaker and the quotation on that same edge.",
+        "why": "Leave the beginning of the page still. Let a short speech and its attribution enter together low on the page.",
         "layers": [
           {
             "id": "voice-entry",
             "box": {
-              "x": 94,
-              "y": 57,
-              "w": 90,
-              "h": 2
+              "x": 16,
+              "y": 35,
+              "w": 16,
+              "h": 1
             }
           },
           {
             "id": "voice-and-source",
             "box": {
-              "x": 39,
-              "y": 64,
-              "w": 145,
-              "h": 36
-            },
-            "align": "right",
-            "anchor": "top"
+              "x": 16,
+              "y": 41,
+              "w": 168,
+              "h": 63
+            }
           }
         ]
       },
       {
         "id": "voice-before-the-rule",
         "name": "Read the voice before the pause",
-        "why": "End the reading in the upper half. Let the rule close the statement and leave the whole lower field empty for a pause.",
+        "why": "Close the quote with a short rule and let the whole lower field hold the pause.",
         "layers": [
           {
             "id": "voice-entry",
             "box": {
-              "x": 30,
-              "y": 38,
-              "w": 83,
-              "h": 3
+              "x": 8,
+              "y": 64,
+              "w": 18,
+              "h": 1
             }
           },
           {
             "id": "voice-and-source",
             "box": {
-              "x": 30,
+              "x": 8,
               "y": 8,
-              "w": 148,
-              "h": 26
+              "w": 176,
+              "h": 50
             },
             "anchor": "bottom"
           }
@@ -210,26 +208,53 @@
       {
         "id": "a-narrow-voice-across-the-room",
         "name": "A voice across the room",
-        "why": "Start the voice in a narrow field across the page. A vertical rule follows that field's near edge and leaves the far side quiet.",
+        "why": "Keep an offscreen voice at the far end of the reading field. Let the last spoken words and the cue share that ending edge.",
         "layers": [
           {
             "id": "voice-entry",
             "box": {
-              "x": 101,
-              "y": 13,
-              "w": 3,
-              "h": 66
+              "x": 170,
+              "y": 18,
+              "w": 14,
+              "h": 1
             }
           },
           {
             "id": "voice-and-source",
             "box": {
-              "x": 109,
-              "y": 13,
-              "w": 75,
-              "h": 77
+              "x": 15,
+              "y": 24,
+              "w": 169,
+              "h": 72
             },
-            "anchor": "top"
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "voice-with-a-quiet-start",
+        "name": "A centered voice after a pause",
+        "why": "Delay a short speech until after the quiet opening of the card. Keep the attribution and last words in the same centered reading block.",
+        "layers": [
+          {
+            "id": "voice-entry",
+            "box": {
+              "x": 88,
+              "y": 98,
+              "w": 16,
+              "h": 1
+            }
+          },
+          {
+            "id": "voice-and-source",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 176,
+              "h": 64
+            },
+            "align": "center",
+            "anchor": "bottom"
           }
         ]
       }

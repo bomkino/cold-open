@@ -67,3 +67,15 @@ Fresh reviewers read updated scoped proofs and compared the remaining variants w
 | Wildcards | 4 / 3 / 4 / 3 / 4 / 3 | Revise | Subordinate the band and note to the actual scene. Identify archive mockups beside the objects. |
 
 The current executive passes apply to the eight sample openings reviewed in [the opening read](../site/openings/review.md). The layout bank needs another reading after these changes.
+
+The final five Round 3 reports added these revisions.
+
+| Family | Scores | Executive | Next change |
+| --- | --- | --- | --- |
+| Sound | 4 / 3 / 3 / 3 / 4 / 3 | Revise | Keep the room sound ahead of the music. Let the cloth cues follow their frames and keep its last line together. |
+| Proof of concept | 4 / 3 / 3 / 4 / 4 / 3 | Revise | Show the deck crossing and the room whose valve matters. Keep their credit beside both views and the feature decision close to its heading. |
+| Animation | 4 / 3 / 3 / 3 / 3 / 3 | Revise | Describe what the two poses actually show. Bring the lifted tissue and finished frame close to the material study. |
+| People | 4 / 3 / 3 / 2 / 3 / 3 | Revise | Preserve the condition on private casting. Identify the maker’s camera study and give the paired relationship notes one reading edge. |
+| World and look | 4 / 2 / 3 / 3 / 4 / 3 | Revise | Attach the camera instruction to an identifiable test, distinguish two practical sources, and follow the actual route from the rail to the metal deck. |
+
+The twentieth cull retains 1,636 choices across all 175 masters after the chronology and source decisions. The new browser proof uses each film’s palette and faces and records isolated final lines in the supplied body copy for the detail pass. Its saved contact surfaces match the gallery’s composition.

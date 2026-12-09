@@ -172,8 +172,10 @@ export async function contactSheet(page, rows, target, { tileWidth = 480, column
 }
 
 async function main() {
-  const argument = process.argv[2];
-  const familySelection = argument === 'variants' ? process.argv[3] : undefined;
+  const args = process.argv.slice(2);
+  const [argument, filter] = args.filter((value) => !value.startsWith('--'));
+  const familySelection = argument === 'variants' ? filter : undefined;
+  const projectStyles = args.includes('--project-styles') ? await readJson('library/images/deck-art.json') : undefined;
   const library = await loadLibrary();
   const metrics = await loadFaces(library.pairs);
   const manifest = await sampleArtSources();
@@ -222,7 +224,8 @@ async function main() {
     }
     if (!layouts.length) throw new Error('There are no kept variants in this selection.');
   }
-  const section = familySelection ? `variants-${familySelection}` : argument ?? 'masters';
+  const selectionName = familySelection ? `variants-${familySelection}` : argument ?? 'masters';
+  const section = projectStyles ? `${selectionName}-gallery` : selectionName;
   const root = `build/renders/bank/${section}`;
   const output = `codex/reviews/bank/${section}`;
   await Promise.all([mkdir(root, { recursive: true }), mkdir(output, { recursive: true })]);
@@ -231,42 +234,69 @@ async function main() {
     const page = await browser.newPage();
     await routeAssets(page);
     const findings = [];
-    for (const mode of argument === 'variants' ? ['day'] : ['day', 'night']) {
+    const passes = projectStyles ? ['gallery'] : argument === 'variants' ? ['day'] : ['day', 'night'];
+    for (const pass of passes) {
       await page.setViewportSize({ width: library.canvas.width, height: library.canvas.height });
-      const palette = library.palettes.find((item) => item.id === (mode === 'day' ? day : night));
       const images = [];
       for (const layout of layouts) {
         const masterId = layout.id.split('.')[0];
         const example = examples[masterId];
         const sample = projectFor(layout, library.samples, example);
-        const pair = mode === 'day' ? defaultPair : contrastPair;
+        const style = projectStyles?.[sample.id]?.style;
+        const requestedMode = style?.mode ?? (pass === 'gallery' ? 'night' : pass);
+        const mode = layout.modes.includes(requestedMode) ? requestedMode : layout.modes[0];
+        const paletteId = style?.palette ?? (mode === 'day' || projectStyles ? day : night);
+        const palette = library.palettes.find((item) => item.id === paletteId);
+        const pair = library.pairs.find((item) => item.id === style?.pair) ?? (mode === 'day' || projectStyles ? defaultPair : contrastPair);
         const copy = sampleCopy(layout, sample, example);
         const master = library.layouts.find(({ id }) => id === masterId);
         const art = selectArt(layout, sample, manifest, stills, master, example);
-        const rendered = fitSlide(makeSlide(library, { layout, palette, scale, pair, mode, copy, pictures: art }), metrics);
-        const file = `${root}/${layout.id}-${mode}.png`;
-        await page.setContent(articleHtml(rendered.slide));
+        const slide = makeSlide(library, { layout, palette, scale, pair, mode, copy, pictures: art });
+        const rendered = fitSlide(slide, metrics);
+        const proof = projectStyles ? slide : rendered.slide;
+        const file = `${root}/${layout.id}-${pass}.png`;
+        await page.setContent(articleHtml(proof));
         await settled(page);
         await page.screenshot({ path: file, animations: 'disabled' });
-        const photoContrast = await pictureContrast(page, layout, rendered.slide);
-        const overset = await page.locator('.co-copy').evaluateAll((slots) => slots.flatMap((slot) => {
-          const box = slot.getBoundingClientRect();
-          const content = slot.firstElementChild;
-          return content.scrollWidth > slot.clientWidth + 1 || content.getBoundingClientRect().height > box.height + 1 ? [slot.getAttribute('data-layer')] : [];
-        }));
-        findings.push({ layout: layout.id, mode, film: sample.id, overset, photoContrast,
+        const photoContrast = await pictureContrast(page, layout, proof);
+        const { overset, bodyWidows } = await page.locator('.co-copy').evaluateAll((slots) => {
+          const overset = [];
+          const bodyWidows = [];
+          for (const slot of slots) {
+            const id = slot.getAttribute('data-layer');
+            const box = slot.getBoundingClientRect();
+            const content = slot.firstElementChild;
+            if (content.scrollWidth > slot.clientWidth + 1 || content.getBoundingClientRect().height > box.height + 1) overset.push(id);
+            const node = content.firstChild;
+            if (slot.dataset.role !== 'body' || node?.nodeType !== Node.TEXT_NODE) continue;
+            const words = [...node.textContent.matchAll(/\S+/gu)].slice(-2);
+            if (words.length !== 2) continue;
+            const rows = words.map(({0:word,index}) => {
+              const range = document.createRange();
+              range.setStart(node,index);
+              range.setEnd(node,index + word.length);
+              return Array.from(range.getClientRects()).at(-1)?.top;
+            });
+            if (rows.every(Number.isFinite) && rows[1] - rows[0] > 2 && !node.textContent.slice(words[0].index,words[1].index).includes('\n\n')) {
+              bodyWidows.push({ id, word: words[1][0] });
+            }
+          }
+          return { overset, bodyWidows };
+        });
+        findings.push({ layout: layout.id, mode, film: sample.id, overset, bodyWidows, photoContrast,
           measured: rendered.fit.filter((item) => !item.fits).map(({ id, overflowX, overflowY }) => ({ id, overflowX, overflowY })),
           pictures: Object.values(art).map((asset) => asset?.file ?? null) });
         images.push({ id: `${layout.id} / ${mode}`, file });
       }
       for (let index = 0; index < images.length; index += 12) {
-        await contactSheet(page, images.slice(index, index + 12), `${output}/${mode}-${String(index / 12 + 1).padStart(2, '0')}.jpg`);
+        await contactSheet(page, images.slice(index, index + 12), `${output}/${pass}-${String(index / 12 + 1).padStart(2, '0')}.jpg`);
       }
-      console.log(`Rendered ${images.length} at full size in ${mode}.`);
+      console.log(`Rendered ${images.length} at full size in ${pass}.`);
     }
     await writeFile(`${root}/review-data.json`, `${JSON.stringify(findings, null, 2)}\n`);
     console.log(`${findings.filter((item) => item.overset.length || item.measured.length).length}/${findings.length} proofs reported text fit findings.`);
     console.log(`${findings.flatMap((item)=>item.photoContrast).filter(({ratio,minimum})=>ratio<minimum).length} picture text regions missed contrast.`);
+    console.log(`${findings.flatMap((item) => item.bodyWidows).length} body slots end with a single word. See the review data.`);
   } finally {
     await browser.close();
   }

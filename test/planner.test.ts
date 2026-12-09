@@ -92,6 +92,30 @@ test('an opening cue can place one documentary participant before access', () =>
   checkCopy(plan, source);
 });
 
+test('pasted camera choices and picture credits reach their editable slots', () => {
+  const source = copyIn([
+    'Director bio: The director makes short dramas about shared spaces.',
+    'Bio image source: A lighting rehearsal.',
+    'Visual references: The rehearsal starts far enough back to hold the whole room.',
+    'Camera change heading: At chair height',
+    'Camera change: Lower the camera when the last chair is put away.',
+    'Proof: The test follows the final two steps into the hall.',
+    'Test scene name: Last two steps',
+    'Proof image source: A rehearsal of the crossing.',
+  ].join('\n\n')).blocks;
+  const masters = ['person-maker-biography', 'look-reference-in-words', 'a-testable-scene'];
+  const deckType = 'proof-of-concept';
+  const plan = planDeck({ ...defaults, deckType, hasStills: true }, source,
+    bank.filter(({ id }) => masters.includes(id)), { recipe: recipe(deckType) });
+  const copies = Object.fromEntries(plan.pages.map(({ beat, copy }) => [beat, copy]));
+  assert.equal(copies.team['prior-work-source'].text, 'A lighting rehearsal.');
+  assert.equal(copies.visual['departure-heading'].text, 'At chair height');
+  assert.equal(copies.visual.departure.text, 'Lower the camera when the last chair is put away.');
+  assert.equal(copies.proof['test-scene-name'].text, 'Last two steps');
+  assert.equal(copies.proof['proof-frame-source'].text, 'A rehearsal of the crossing.');
+  checkCopy(plan, source);
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;

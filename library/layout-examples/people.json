@@ -3,11 +3,11 @@
     "sample": "the-second-first-course",
     "copy": {
       "page-heading": {
-        "text": "Ren is attached"
+        "text": "Private pitch use"
       },
       "main-copy": {
         "block": "casting-attachment",
-        "text": "The agreement permits private pitches. Public billing requires a separate release."
+        "text": "Ren is attached subject to dates. The agreement permits private pitches. Public billing requires a separate release."
       }
     }
   },
@@ -33,7 +33,7 @@
         "text": "The makers of the new street agreed to build for the families on the autumn count and ignored the ones who returned under the winter arrangements. Mera asks for a hearing on the new street, while the houses still have numbers anyone can change."
       },
       "first-connection": {
-        "text": "Sella’s freight list holds an address that cannot go in Mera’s register."
+        "text": "Sella’s freight list holds an address that cannot go in Mera’s register."
       },
       "second-connection": {
         "text": "Ula asks the recipient of a disputed letter to collect it in front of the two registers."
@@ -85,7 +85,7 @@
       },
       "first-responsibility": {
         "block": "team",
-        "text": "Writer and director: developing the first call as a practical two-actor test."
+        "text": "Writer and director: developing the first call as a practical two-actor test."
       },
       "next-responsibility": {
         "block": "team",
@@ -190,10 +190,13 @@
     "sample": "the-pool-at-six",
     "copy": {
       "page-heading": {
-        "text": "Twelve minutes with Mara"
+        "text": "Writer and director"
       },
       "credited-bio": {
-        "block": "creator-note"
+        "text": "The writer and director has developed short dramas around everyday jobs. For this film, they blocked the last shift against a pool clock. This fictional camera study tests whether the maintenance route can play at screen time."
+      },
+      "prior-work-source": {
+        "text": "Fictional rehearsal view"
       }
     },
     "pictures": {
@@ -240,7 +243,8 @@
         "text": "Sorel on tape"
       },
       "offscreen-profile": {
-        "block": "character-sorel"
+        "block": "character-sorel",
+        "text": "Sorel Brettin, the dead mentor, appears only as a warmup on old training tapes. Before every take he asks Keir if she has a cup of tea. Midway through one tape, somebody leaves the room without taking theirs."
       }
     },
     "pictures": {
@@ -254,8 +258,7 @@
         "text": "Who asks first?"
       },
       "main-copy": {
-        "block": "relationships",
-        "text": "Vesa taught Ren to predict every plate and Eli to change course while one is still warm.\n\nThey have each been waiting for the other to ask a question at the end of service."
+        "text": "Ren can tell when someone wants more food. At the end of service she needs Eli to ask for something he wants.\n\nEli tells Ren he is free Sunday. Now she is free too and he still has to ask her out."
       }
     }
   }

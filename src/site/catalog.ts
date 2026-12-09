@@ -3,6 +3,7 @@ import { layoutExampleCopy } from '../engine/layout-example.ts';
 import type { Layout, Slide, SlotLayer } from '../engine/index.ts';
 import { byId, colorRoles, demoSlide, getCatalog, getLayouts, humanize, make, selectOptions, setFonts, slideFrame } from './shared.ts';
 import type { Catalog } from './shared.ts';
+import { inspectPageButton } from './slide-inspector.ts';
 
 const root = document.querySelector<HTMLElement>('[data-catalog]')!;
 const list = byId('catalog-list');
@@ -82,7 +83,7 @@ function layoutCatalog(catalog: Catalog, layouts: Layout[]): void {
       const article = card(layout.name, slideFrame(slide, true), layout.purpose);
       const caption = sourceLabel(slide, featured.title, illustrative);
       if (caption) article.append(make('p', 'catalog-source', caption));
-      article.append(slotNotes(layout));
+      article.append(inspectPageButton(slide, layout.name), slotNotes(layout));
       return article;
     }));
     setFonts(slides);

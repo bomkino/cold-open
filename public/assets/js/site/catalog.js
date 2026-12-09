@@ -1,6 +1,7 @@
 import { toHex } from '../color/index.js';
 import { layoutExampleCopy } from '../engine/layout-example.js';
 import { byId, colorRoles, demoSlide, getCatalog, getLayouts, humanize, make, selectOptions, setFonts, slideFrame } from './shared.js';
+import { inspectPageButton } from './slide-inspector.js';
 const root = document.querySelector('[data-catalog]');
 const list = byId('catalog-list');
 const count = byId('catalog-count');
@@ -78,7 +79,7 @@ function layoutCatalog(catalog, layouts) {
             const caption = sourceLabel(slide, featured.title, illustrative);
             if (caption)
                 article.append(make('p', 'catalog-source', caption));
-            article.append(slotNotes(layout));
+            article.append(inspectPageButton(slide, layout.name), slotNotes(layout));
             return article;
         }));
         setFonts(slides);

@@ -3,10 +3,10 @@
   "family": "documentary",
   "name": "The subject speaks",
   "beat": "quote",
-  "purpose": "A contained frame holds the situation without making the speaker into an illustration.",
+  "purpose": "Keep one approved line of testimony, its attribution and the relevant surroundings in view.",
   "rationale": {
     "beat": "Use when one sentence of attributed testimony belongs in the pitch.",
-    "why_this_composition": "A contained frame holds the situation without making the speaker into an illustration. Large editable testimony on paper reads first, with a source line at its foot.",
+    "why_this_composition": "The frame shares an edge or a reading band with the testimony and source line. A place can give a witness context while preserving their anonymity.",
     "use_when": "Use when one sentence of attributed testimony belongs in the pitch.",
     "avoid_when": "Avoid if no speaker has approved a public attribution or the detail could identify them.",
     "pairs_with": [
@@ -44,20 +44,20 @@
       "type": "image",
       "id": "context",
       "box": {
-        "x": 111,
-        "y": 8,
-        "w": 73,
-        "h": 92
+        "x": 102,
+        "y": 29,
+        "w": 82,
+        "h": 35
       },
-      "aspect": 0.87,
-      "align": "center",
-      "anchor": "center",
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "bottom",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "A consensually shared portrait or a place that gives context without identifying a person."
+      "artDirection": "Show a place that gives the testimony context without identifying someone, or an approved portrait with room for the surrounding scene."
     },
     {
       "type": "text",
@@ -67,12 +67,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 18,
-        "w": 92,
-        "h": 57
+        "y": 20,
+        "w": 86,
+        "h": 38
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 43,
@@ -89,9 +89,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 84,
-        "w": 91,
-        "h": 13
+        "y": 61,
+        "w": 88,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
@@ -105,86 +105,148 @@
     }
   ],
   "axes": {
-    "ratios": [
-      0.75,
-      0.87,
-      1.0
-    ],
     "mirrors": [
       false,
       true
     ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the attribution bound to the testimony and the image out of its reading field.",
+    "rule": "Keep the image and testimony on a shared edge or at matching heights, with the attribution close to the last line.",
     "arrangements": [
       {
         "id": "testimony-low",
-        "name": "Words below the place",
-        "why": "A witness’s account can follow an intact picture, with its source held on the same lower edge.",
+        "name": "Testimony below its setting",
+        "why": "Put the context and witness’s words on the same left edge.",
         "layers": [
           {
             "id": "context",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 176,
-              "h": 49
+              "w": 124,
+              "h": 52
             },
-            "aspect": 2.39
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 63,
-              "w": 171,
-              "h": 24
-            }
-          },
-          {
-            "id": "speaker",
-            "box": {
-              "x": 8,
-              "y": 90,
-              "w": 164,
-              "h": 12
-            }
-          }
-        ]
-      },
-      {
-        "id": "voice-led",
-        "name": "The line holds more space",
-        "why": "Give an extended piece of testimony a broad reading field and keep the image subordinate.",
-        "layers": [
-          {
-            "id": "context",
-            "box": {
-              "x": 132,
-              "y": 10,
-              "w": 52,
-              "h": 70
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 18,
-              "w": 113,
-              "h": 61
-            }
+              "y": 62,
+              "w": 92,
+              "h": 22
+            },
+            "anchor": "center"
           },
           {
             "id": "speaker",
             "box": {
               "x": 8,
               "y": 86,
-              "w": 110,
-              "h": 13
+              "w": 168,
+              "h": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "voice-led",
+        "name": "The witness leads",
+        "why": "Give the witness more room, with the context beside the last line and attribution.",
+        "layers": [
+          {
+            "id": "context",
+            "box": {
+              "x": 117,
+              "y": 39,
+              "w": 67,
+              "h": 29
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 101,
+              "h": 37
+            }
+          },
+          {
+            "id": "speaker",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 101,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "place-and-reflection",
+        "name": "Setting then witness",
+        "why": "Let the reader see the setting on entering the page. Keep the testimony and attribution together on the other side.",
+        "layers": [
+          {
+            "id": "context",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 94,
+              "h": 40
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 109,
+              "y": 18,
+              "w": 75,
+              "h": 42
+            }
+          },
+          {
+            "id": "speaker",
+            "box": {
+              "x": 109,
+              "y": 63,
+              "w": 75,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "statement-under-window",
+        "name": "Inset testimony and setting",
+        "why": "Inset the frame and the speaker’s words on one firm reading line.",
+        "layers": [
+          {
+            "id": "context",
+            "box": {
+              "x": 28,
+              "y": 11,
+              "w": 113,
+              "h": 48
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 61,
+              "w": 94,
+              "h": 22
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "speaker",
+            "box": {
+              "x": 28,
+              "y": 85,
+              "w": 145,
+              "h": 11
             }
           }
         ]

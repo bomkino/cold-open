@@ -70,9 +70,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 58,
-        "w": 110,
-        "h": 46
+        "y": 56,
+        "w": 138,
+        "h": 48
       },
       "align": "left",
       "anchor": "top",
@@ -94,30 +94,30 @@
       false,
       true
     ],
-    "rule": "Keep the principle prominent and give its concrete instruction a separate reading measure.",
+    "rule": "Keep the directive and its practical instruction close. When the instruction changes measure, keep its first line near the directive.",
     "arrangements": [
       {
         "id": "note-after-heading",
         "name": "The principle at the top",
-        "why": "Bring the principle forward when the instruction needs extra lines below it.",
+        "why": "Give the instruction extra lines while keeping its first line close to the principle.",
         "layers": [
           {
             "id": "directing-principle",
             "box": {
               "x": 8,
-              "y": 10,
+              "y": 8,
               "w": 176,
-              "h": 27
+              "h": 26
             },
-            "anchor": "top"
+            "anchor": "bottom"
           },
           {
             "id": "formal-choice",
             "box": {
               "x": 8,
-              "y": 41,
+              "y": 38,
               "w": 150,
-              "h": 60
+              "h": 63
             }
           }
         ]
@@ -125,14 +125,14 @@
       {
         "id": "director-in-margin",
         "name": "Two reading measures",
-        "why": "Give a short principle and a longer instruction side-by-side fields when each needs its own line breaks.",
+        "why": "Read the practical instruction immediately beside the principle. The wider instruction measure supports a few longer lines.",
         "layers": [
           {
             "id": "directing-principle",
             "box": {
               "x": 8,
               "y": 10,
-              "w": 92,
+              "w": 76,
               "h": 88
             },
             "anchor": "center"
@@ -140,9 +140,9 @@
           {
             "id": "formal-choice",
             "box": {
-              "x": 108,
+              "x": 90,
               "y": 10,
-              "w": 76,
+              "w": 94,
               "h": 88
             },
             "anchor": "center"
@@ -166,38 +166,67 @@
           {
             "id": "formal-choice",
             "box": {
-              "x": 47,
-              "y": 56,
-              "w": 122,
-              "h": 44
+              "x": 26,
+              "y": 54,
+              "w": 148,
+              "h": 46
             }
           }
         ]
       },
       {
         "id": "instruction-at-the-foot",
-        "name": "An instruction after a pause",
-        "why": "Leave a pause after a short principle when the instruction answers it with a specific action.",
+        "name": "A directive and instruction low on the page",
+        "why": "Leave quiet at the top, then bring the directive and its practical consequence into one reading block at the foot.",
         "layers": [
           {
             "id": "directing-principle",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 33,
               "w": 176,
-              "h": 36
+              "h": 29
             },
-            "anchor": "top"
+            "anchor": "bottom"
           },
           {
             "id": "formal-choice",
             "box": {
-              "x": 36,
-              "y": 61,
-              "w": 148,
-              "h": 39
+              "x": 8,
+              "y": 66,
+              "w": 176,
+              "h": 36
             },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "one-directive-in-the-middle",
+        "name": "One directive held at center",
+        "why": "Keep a single principle and one short action together as a single reading beat in the center.",
+        "layers": [
+          {
+            "id": "directing-principle",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 176,
+              "h": 33
+            },
+            "align": "center",
             "anchor": "bottom"
+          },
+          {
+            "id": "formal-choice",
+            "box": {
+              "x": 22,
+              "y": 55,
+              "w": 148,
+              "h": 46
+            },
+            "align": "center",
+            "anchor": "top"
           }
         ]
       }

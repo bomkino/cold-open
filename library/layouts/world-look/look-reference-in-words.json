@@ -6,7 +6,7 @@
   "purpose": "Translate a visual influence into one instruction the crew can apply.",
   "rationale": {
     "beat": "Translate a visual influence into one instruction the crew can apply.",
-    "why_this_composition": "An accent page holds a small heading and a tall body field at the left. A separate note on the right records where the reference stops applying.",
+    "why_this_composition": "The instruction shares one reading edge with its heading. A shorter companion note names the filmmaker’s departure from the reference.",
     "use_when": "The decisive reference is an approach to looking, and the filmmaker has no image to clear or needs to describe the reference in words.",
     "avoid_when": "A list of favorite films gives the reader taste without a usable direction.",
     "pairs_with": [
@@ -25,7 +25,8 @@
     "limited-series",
     "documentary",
     "animation",
-    "lookbook"
+    "lookbook",
+    "proof-of-concept"
   ],
   "modes": [
     "day",
@@ -37,7 +38,7 @@
     "visual-reference",
     "words-only"
   ],
-  "soul": "The reference has a written limit on the same page as its instruction.",
+  "soul": "Each reference becomes a crew instruction with its own short departure note.",
   "background": "accent",
   "layers": [
     {
@@ -48,12 +49,12 @@
       "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 12,
-        "w": 104,
-        "h": 15
+        "y": 17,
+        "w": 109,
+        "h": 13
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 5,
@@ -70,9 +71,9 @@
       "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 34,
+        "y": 33,
         "w": 107,
-        "h": 67
+        "h": 63
       },
       "align": "left",
       "anchor": "top",
@@ -91,13 +92,13 @@
       "role": "title",
       "color": "accent-ink",
       "box": {
-        "x": 123,
-        "y": 49,
-        "w": 61,
+        "x": 124,
+        "y": 30,
+        "w": 60,
         "h": 16
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 4,
@@ -113,10 +114,10 @@
       "role": "body",
       "color": "accent-ink",
       "box": {
-        "x": 123,
-        "y": 67,
-        "w": 61,
-        "h": 32
+        "x": 124,
+        "y": 49,
+        "w": 60,
+        "h": 40
       },
       "align": "left",
       "anchor": "top",
@@ -130,19 +131,309 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the departure separate from the instruction and preserve the accent surface across the page."
+    "rule": "Keep each heading and its answer together. Give the instruction the first reading position.",
+    "arrangements": [
+      {
+        "id": "both-at-entry",
+        "name": "Instruction with a companion note",
+        "why": "Start both headings from a shared line and keep the longer instruction first.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 106,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 107,
+              "h": 65
+            }
+          },
+          {
+            "id": "departure-heading",
+            "box": {
+              "x": 122,
+              "y": 10,
+              "w": 62,
+              "h": 15
+            }
+          },
+          {
+            "id": "departure",
+            "box": {
+              "x": 122,
+              "y": 26,
+              "w": 60,
+              "h": 53
+            }
+          }
+        ]
+      },
+      {
+        "id": "reference-above-change",
+        "name": "Reference before the change",
+        "why": "Give the reference a wide measure and follow it with a short departure note.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 165,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 173,
+              "h": 40
+            }
+          },
+          {
+            "id": "departure-heading",
+            "box": {
+              "x": 8,
+              "y": 66,
+              "w": 130,
+              "h": 12
+            }
+          },
+          {
+            "id": "departure",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 169,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "margin-note",
+        "name": "Inset instruction with a margin note",
+        "why": "Set the instruction inside the page and use the outward margin for the change.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 22,
+              "w": 97,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 38,
+              "w": 99,
+              "h": 65
+            }
+          },
+          {
+            "id": "departure-heading",
+            "box": {
+              "x": 134,
+              "y": 37,
+              "w": 50,
+              "h": 16
+            }
+          },
+          {
+            "id": "departure",
+            "box": {
+              "x": 134,
+              "y": 54,
+              "w": 50,
+              "h": 43
+            }
+          }
+        ]
+      },
+      {
+        "id": "at-the-table",
+        "name": "Reference lower on the page",
+        "why": "Place the two reading fields lower together for a short crew brief.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 14,
+              "y": 28,
+              "w": 101,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 44,
+              "w": 105,
+              "h": 58
+            }
+          },
+          {
+            "id": "departure-heading",
+            "box": {
+              "x": 123,
+              "y": 39,
+              "w": 57,
+              "h": 16
+            }
+          },
+          {
+            "id": "departure",
+            "box": {
+              "x": 123,
+              "y": 57,
+              "w": 60,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "departure-below",
+        "name": "Change follows at a short indent",
+        "why": "Keep the reference and crew decision together before the change at a small indent.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 14,
+              "y": 16,
+              "w": 155,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 32,
+              "w": 165,
+              "h": 38
+            }
+          },
+          {
+            "id": "departure-heading",
+            "box": {
+              "x": 35,
+              "y": 71,
+              "w": 143,
+              "h": 12
+            }
+          },
+          {
+            "id": "departure",
+            "box": {
+              "x": 35,
+              "y": 84,
+              "w": 135,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "parallel-brief",
+        "name": "Two fields on a shared lower line",
+        "why": "Start the instruction and the departure together lower on the page, with the longer field first.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 94,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 96,
+              "h": 54
+            }
+          },
+          {
+            "id": "departure-heading",
+            "box": {
+              "x": 111,
+              "y": 31,
+              "w": 73,
+              "h": 16
+            }
+          },
+          {
+            "id": "departure",
+            "box": {
+              "x": 111,
+              "y": 48,
+              "w": 68,
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "depart-from-the-far-edge",
+        "name": "Departure in the far margin",
+        "why": "Keep the instruction close to the entry and show the departure as a complete note in the far margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 13,
+              "y": 10,
+              "w": 105,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 13,
+              "y": 27,
+              "w": 106,
+              "h": 68
+            }
+          },
+          {
+            "id": "departure-heading",
+            "box": {
+              "x": 121,
+              "y": 49,
+              "w": 63,
+              "h": 16
+            }
+          },
+          {
+            "id": "departure",
+            "box": {
+              "x": 121,
+              "y": 67,
+              "w": 63,
+              "h": 35
+            }
+          }
+        ]
+      }
+    ]
   }
 }

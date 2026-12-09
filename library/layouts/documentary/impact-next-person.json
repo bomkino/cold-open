@@ -3,10 +3,10 @@
   "family": "documentary",
   "name": "Who can use the film",
   "beat": "impact",
-  "purpose": "The wide heading keeps impact concrete.",
+  "purpose": "Name what a specific audience could do after seeing the film.",
   "rationale": {
     "beat": "Use when the film has a clear audience who can put it to work.",
-    "why_this_composition": "The wide heading keeps impact concrete. A low rule leaves room for an implied handoff after the final line of copy.",
+    "why_this_composition": "A short reading mark sits close to the offer. The audience and what it could do take the main reading position.",
     "use_when": "Use when the film has a clear audience who can put it to work.",
     "avoid_when": "Avoid claiming changes in legislation, behavior or opinion before evidence exists.",
     "pairs_with": [
@@ -70,9 +70,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 38,
-        "w": 152,
-        "h": 50
+        "y": 37,
+        "w": 154,
+        "h": 51
       },
       "align": "left",
       "anchor": "top",
@@ -89,8 +89,8 @@
       "id": "handoff-line",
       "box": {
         "x": 8,
-        "y": 96,
-        "w": 33,
+        "y": 32,
+        "w": 19,
         "h": 1
       },
       "shape": "rect",
@@ -102,7 +102,7 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the audience’s offer prominent and attach any reading mark to its start.",
     "arrangements": [
       {
         "id": "reading-edge",
@@ -131,8 +131,8 @@
             "id": "handoff-line",
             "box": {
               "x": 8,
-              "y": 100,
-              "w": 34,
+              "y": 28,
+              "w": 18,
               "h": 1
             }
           }
@@ -165,8 +165,8 @@
             "id": "handoff-line",
             "box": {
               "x": 26,
-              "y": 101,
-              "w": 48,
+              "y": 33,
+              "w": 18,
               "h": 1
             }
           }
@@ -191,17 +191,17 @@
             "box": {
               "x": 58,
               "y": 16,
-              "w": 126,
+              "w": 125,
               "h": 80
             }
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 8,
-              "y": 54,
-              "w": 25,
-              "h": 1
+              "x": 50,
+              "y": 16,
+              "w": 1,
+              "h": 20
             }
           }
         ]
@@ -233,8 +233,8 @@
             "id": "handoff-line",
             "box": {
               "x": 12,
-              "y": 88,
-              "w": 150,
+              "y": 30,
+              "w": 18,
               "h": 1
             }
           }
@@ -266,10 +266,10 @@
           {
             "id": "handoff-line",
             "box": {
-              "x": 11,
-              "y": 10,
-              "w": 2,
-              "h": 90
+              "x": 14,
+              "y": 36,
+              "w": 1,
+              "h": 16
             }
           }
         ]
@@ -277,32 +277,32 @@
       {
         "id": "effect-at-the-entry",
         "name": "Effect enters before its label",
-        "why": "Put the practical effect in reach first and leave the heading at the point where a discussion would begin.",
+        "why": "Use a short entry mark to lead to the heading and audience offer.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 86,
-              "w": 174,
-              "h": 18
+              "y": 20,
+              "w": 172,
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 173,
-              "h": 67
+              "y": 39,
+              "w": 159,
+              "h": 58
             }
           },
           {
             "id": "handoff-line",
             "box": {
               "x": 8,
-              "y": 81,
-              "w": 140,
+              "y": 14,
+              "w": 19,
               "h": 1
             }
           }
@@ -317,7 +317,7 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 22,
+              "y": 13,
               "w": 47,
               "h": 29
             }
@@ -327,7 +327,7 @@
             "box": {
               "x": 66,
               "y": 13,
-              "w": 117,
+              "w": 110,
               "h": 87
             }
           },
@@ -335,9 +335,9 @@
             "id": "handoff-line",
             "box": {
               "x": 57,
-              "y": 11,
-              "w": 2,
-              "h": 90
+              "y": 13,
+              "w": 1,
+              "h": 14
             }
           }
         ]
@@ -370,7 +370,7 @@
             "box": {
               "x": 27,
               "y": 43,
-              "w": 110,
+              "w": 21,
               "h": 1
             }
           }
@@ -402,10 +402,10 @@
           {
             "id": "handoff-line",
             "box": {
-              "x": 174,
-              "y": 8,
-              "w": 2,
-              "h": 96
+              "x": 8,
+              "y": 28,
+              "w": 18,
+              "h": 1
             }
           }
         ]
@@ -429,19 +429,19 @@
             "id": "main-copy",
             "box": {
               "x": 27,
-              "y": 33,
+              "y": 35,
               "w": 138,
-              "h": 58
+              "h": 60
             },
             "align": "center",
-            "anchor": "center"
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 68,
-              "y": 95,
-              "w": 56,
+              "x": 86,
+              "y": 30,
+              "w": 20,
               "h": 1
             }
           }

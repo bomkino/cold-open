@@ -3,17 +3,17 @@
   "family": "wildcards",
   "name": "A break in the record",
   "beat": "archive",
-  "purpose": "Show what two surviving pieces of a record can establish around a gap.",
+  "purpose": "Compare two documented or illustrative objects and identify what evidence the interval still needs.",
   "rationale": {
     "beat": "Show what two surviving pieces of a record can establish around a gap.",
-    "why_this_composition": "Two contained fragments stop short of each other. The gap remains an exposed paper column, and the explanation underneath begins under the first surviving piece.",
-    "use_when": "A production holds real documentation on both sides of an unresolved interval.",
-    "avoid_when": "Redaction and archival gaps are distinct. Do not imply one from the other or add hidden copy behind an object.",
+    "why_this_composition": "Keep the two pieces intact with an open gap between them. A source or mockup caption stays alongside each object, and the text identifies what remains unknown.",
+    "use_when": "A production has material on both sides of an interval or needs to show what kinds of records it would seek.",
+    "avoid_when": "Redaction differs from an archival gap. Identify illustrative material and leave the missing information open.",
     "pairs_with": [
       "archive-with-caption",
       "access-and-limit"
     ],
-    "teaches": "Name what is on the record, what is unknown and where the supplied pieces came from.",
+    "teaches": "Label each object with its own provenance or mockup status. Name the evidence required to fill the gap.",
     "precedent": [
       "references/SYNTHESIS.md"
     ]
@@ -32,7 +32,7 @@
     "archive-gap",
     "record"
   ],
-  "soul": "There is a visible place for the interval and the pitch keeps its contents unresolved.",
+  "soul": "Each object keeps its own source label, while the space between them stays open.",
   "background": "paper",
   "layers": [
     {
@@ -46,13 +46,13 @@
       },
       "aspect": 1.33,
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "The actual first cleared record from before the gap. Keep edges and dates visible."
+      "artDirection": "Use the first cleared record or an explicitly labeled mockup. Keep the material edges and any visible dates intact."
     },
     {
       "type": "image",
@@ -65,13 +65,59 @@
       },
       "aspect": 1.33,
       "align": "right",
-      "anchor": "top",
+      "anchor": "bottom",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "The actual second cleared record after the gap. Keep edges and dates visible."
+      "artDirection": "Use the second cleared record or an explicitly labeled mockup. Keep the material edges and any visible dates intact."
+    },
+    {
+      "type": "text",
+      "id": "before-source",
+      "beat": "record-a-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 67,
+        "w": 69,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 8,
+        "placeholder": "Give the source or mockup status.",
+        "example": "Undated mockup",
+        "caveat": "For an archive object, name its verified source and date. Identify a mockup or reconstruction as such."
+      }
+    },
+    {
+      "type": "text",
+      "id": "after-source",
+      "beat": "record-b-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 115,
+        "y": 67,
+        "w": 69,
+        "h": 8
+      },
+      "align": "right",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 8,
+        "placeholder": "Give the source or mockup status.",
+        "example": "Undated mockup",
+        "caveat": "For an archive object, name its verified source and date. Identify a mockup or reconstruction as such."
+      }
     },
     {
       "type": "text",
@@ -81,9 +127,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 71,
+        "y": 78,
         "w": 176,
-        "h": 29
+        "h": 24
       },
       "align": "left",
       "anchor": "top",
@@ -102,115 +148,368 @@
       1.33,
       1.66
     ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Never remove the gap or crop the record itself. Change aspect only to fit the source paper or photograph.",
+    "rule": "Keep both objects intact. Keep a visible gap between them and place each provenance caption directly beside its object.",
     "arrangements": [
       {
         "id": "record-before-the-gap",
-        "name": "A large record before the gap",
-        "why": "Give the earlier record its whole material shape and let the later frame arrive at a smaller scale.",
+        "name": "The earlier object at its own scale",
+        "why": "Let the first object occupy a larger area while the second still keeps its own legible source line.",
         "layers": [
           {
             "id": "record-before",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 121,
-              "h": 64
-            }
-          },
-          {
-            "id": "record-after",
-            "box": {
-              "x": 135,
-              "y": 15,
-              "w": 49,
-              "h": 53
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 77,
-              "w": 176,
-              "h": 26
-            }
-          }
-        ]
-      },
-      {
-        "id": "step-from-source",
-        "name": "A visible step across time",
-        "why": "Lower the second source while the earlier one holds the first edge. The line under the first makes the time gap legible.",
-        "layers": [
-          {
-            "id": "record-before",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 89,
+              "w": 119,
               "h": 61
             }
           },
           {
             "id": "record-after",
             "box": {
-              "x": 102,
-              "y": 35,
-              "w": 82,
-              "h": 64
+              "x": 131,
+              "y": 11,
+              "w": 53,
+              "h": 58
+            }
+          },
+          {
+            "id": "before-source",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 111,
+              "h": 8
+            }
+          },
+          {
+            "id": "after-source",
+            "box": {
+              "x": 122,
+              "y": 72,
+              "w": 62,
+              "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 72,
-              "w": 91,
-              "h": 31
+              "y": 83,
+              "w": 176,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "step-from-source",
+        "name": "A visible step across the interval",
+        "why": "Lower the second object and keep each label on the edge of its own material. Put the explanation below the first field.",
+        "layers": [
+          {
+            "id": "record-before",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 85,
+              "h": 53
+            }
+          },
+          {
+            "id": "record-after",
+            "box": {
+              "x": 103,
+              "y": 28,
+              "w": 81,
+              "h": 59
+            }
+          },
+          {
+            "id": "before-source",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 86,
+              "h": 8
+            }
+          },
+          {
+            "id": "after-source",
+            "box": {
+              "x": 103,
+              "y": 90,
+              "w": 81,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 89,
+              "h": 29
             }
           }
         ]
       },
       {
         "id": "read-about-the-cut",
-        "name": "Name the gap before seeing it",
-        "why": "Give the cut its source in words before two intact observations appear in a shared row.",
+        "name": "Name the interval before the pieces",
+        "why": "Give the interval its context first. Both intact observations then enter on the same line with their captions.",
         "layers": [
           {
             "id": "record-before",
             "box": {
-              "x": 22,
-              "y": 37,
-              "w": 65,
-              "h": 63
+              "x": 18,
+              "y": 36,
+              "w": 67,
+              "h": 55
             }
           },
           {
             "id": "record-after",
             "box": {
               "x": 106,
-              "y": 37,
-              "w": 65,
-              "h": 63
+              "y": 36,
+              "w": 67,
+              "h": 55
+            }
+          },
+          {
+            "id": "before-source",
+            "box": {
+              "x": 18,
+              "y": 94,
+              "w": 67,
+              "h": 8
+            }
+          },
+          {
+            "id": "after-source",
+            "box": {
+              "x": 106,
+              "y": 94,
+              "w": 67,
+              "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 7,
+              "y": 8,
               "w": 176,
-              "h": 25
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "later-object-in-the-open",
+        "name": "A closer look at the later object",
+        "why": "Make space for detail in the later object while the earlier reference stays available at its own scale.",
+        "layers": [
+          {
+            "id": "record-before",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 56,
+              "h": 51
+            }
+          },
+          {
+            "id": "record-after",
+            "box": {
+              "x": 85,
+              "y": 7,
+              "w": 99,
+              "h": 57
+            }
+          },
+          {
+            "id": "before-source",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 65,
+              "h": 8
+            }
+          },
+          {
+            "id": "after-source",
+            "box": {
+              "x": 85,
+              "y": 68,
+              "w": 99,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 174,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "sources-beside-a-long-note",
+        "name": "Both objects beside their reading note",
+        "why": "Keep two comparably sized objects on one side when the explanation needs a longer reading column nearby.",
+        "layers": [
+          {
+            "id": "record-before",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 49,
+              "h": 62
+            }
+          },
+          {
+            "id": "record-after",
+            "box": {
+              "x": 65,
+              "y": 16,
+              "w": 49,
+              "h": 62
+            }
+          },
+          {
+            "id": "before-source",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 49,
+              "h": 9
+            }
+          },
+          {
+            "id": "after-source",
+            "box": {
+              "x": 65,
+              "y": 81,
+              "w": 49,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 123,
+              "y": 18,
+              "w": 61,
+              "h": 83
+            }
+          }
+        ]
+      },
+      {
+        "id": "note-opens-onto-both-sources",
+        "name": "The record follows the note",
+        "why": "Run the note on the opening edge and leave two separate windows for the actual or illustrative objects.",
+        "layers": [
+          {
+            "id": "record-before",
+            "box": {
+              "x": 80,
+              "y": 12,
+              "w": 47,
+              "h": 72
+            }
+          },
+          {
+            "id": "record-after",
+            "box": {
+              "x": 136,
+              "y": 12,
+              "w": 48,
+              "h": 72
+            }
+          },
+          {
+            "id": "before-source",
+            "box": {
+              "x": 80,
+              "y": 87,
+              "w": 47,
+              "h": 9
+            }
+          },
+          {
+            "id": "after-source",
+            "box": {
+              "x": 136,
+              "y": 87,
+              "w": 48,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 63,
+              "h": 83
+            }
+          }
+        ]
+      },
+      {
+        "id": "later-object-holds-the-lower-edge",
+        "name": "The later source arrives low",
+        "why": "Hold the first source high and the second deep enough to make the interval part of the reading order.",
+        "layers": [
+          {
+            "id": "record-before",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 76,
+              "h": 51
+            }
+          },
+          {
+            "id": "record-after",
+            "box": {
+              "x": 104,
+              "y": 36,
+              "w": 80,
+              "h": 53
+            }
+          },
+          {
+            "id": "before-source",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 75,
+              "h": 8
+            }
+          },
+          {
+            "id": "after-source",
+            "box": {
+              "x": 104,
+              "y": 92,
+              "w": 80,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 86,
+              "h": 30
             }
           }
         ]

@@ -26,12 +26,12 @@
   </header>
   <main id="main" class="inner"><div class="wrap page-intro"><p class="eyebrow">PICTURE TOOLS</p><h1>Backgrounds</h1><p class="intro-copy">Make a background from your deck’s palette. Save its seed to recreate it later.</p></div>
   <section class="wrap image-tool" data-tool="backgrounds" aria-label="Backgrounds maker">
+    <div id="tool-output" class="tool-output"><canvas id="tool-canvas" width="960" height="540" role="img" aria-label="Backgrounds preview"></canvas></div>
     <form id="tool-form" class="tool-controls">
       <label class="field" for="palette">Palette<select id="palette" name="palette"></select></label><label class="field" for="mode">Light or dark<select id="mode" name="mode"></select></label><label class="field" for="style">Look<select id="style" name="style"></select></label><label class="field" for="seed">Seed<input id="seed" type="number" min="0" max="4294967295" value="62" required></label>
       <div class="tool-actions"><button type="button" id="save-image" class="button button-amber">Download background ↓</button></div>
       <p id="tool-status" class="muted" role="status"></p>
     </form>
-    <div id="tool-output" class="tool-output"><canvas id="tool-canvas" width="960" height="540" role="img" aria-label="Backgrounds preview"></canvas></div>
   </section></main>
   <footer class="footer">
     <div class="wrap footer-inner">

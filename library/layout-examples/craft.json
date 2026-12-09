@@ -26,8 +26,8 @@
       }
     },
     "pictures": {
-      "raw-sample": "third-juniper-dawn-planes-pole-b-object",
-      "movement-test": "third-juniper-caught-fold"
+      "raw-sample": "third-juniper-caught-fold",
+      "movement-test": "commission-juniper-tissue-edge-under-force"
     }
   },
   "animated-motion-contact": {
@@ -90,12 +90,12 @@
         "text": "Rehearse the twelve-minute dawn run at the pool. The test is whether we hear the last valve turn from the plant room while Mara crosses the deck."
       },
       "proof-frame-source": {
-        "text": "Illustrative views of the deck and threshold"
+        "text": "Fictional rehearsal views of the crossing and threshold"
       }
     },
     "pictures": {
       "proof-frame": "detail-pool-plant-room",
-      "proof-approach": "third-pool-rehearsal-at-deck-level"
+      "proof-approach": "commission-pool-mara-crosses-for-the-valve"
     }
   },
   "divider-with-still": {
@@ -192,7 +192,8 @@
         "text": "At the rail"
       },
       "main-copy": {
-        "block": "world"
+        "block": "world",
+        "text": "The counter has a brass rail and a recent laminate sign whose corners have lifted. People in line can overhear the other clerks through a hole somebody drilled to pass a cable. The cable was removed years ago."
       }
     },
     "pictures": {
@@ -228,7 +229,8 @@
     "sample": "the-tide-has-a-timetable",
     "copy": {
       "main-copy": {
-        "block": "world"
+        "block": "world",
+        "text": "Two landings look close enough for a shouted conversation until a gust turns the sound. Their weather boards disagree daily. A painted yellow line at each stop marks the point above which the water has rarely reached."
       }
     },
     "pictures": {
@@ -257,8 +259,7 @@
         "text": "Where the light falls"
       },
       "main-copy": {
-        "block": "visual",
-        "text": "At floor level, a strip of failing fluorescent tubes reflects in the water as a road with a gap in it."
+        "text": "The white room tubes draw long lines on the pool. At the plant door, a single amber utility light makes a smaller reflection that stops at the wet tile."
       }
     },
     "pictures": {
@@ -273,7 +274,7 @@
         "text": "Down to the ferry"
       },
       "main-copy": {
-        "block": "raw-world"
+        "text": "Follow the public rail down the wet path to the ferry landing. At the foot of the slope, the step onto the metal deck changes the pace of the crossing."
       }
     },
     "pictures": {
@@ -288,7 +289,8 @@
         "text": "Paper outside, reflections in"
       },
       "main-copy": {
-        "block": "visual"
+        "block": "visual",
+        "text": "A night of honey-colored windows and blue cloth rendered with visible, uneven edges. Outside, figures move against layers of cut paper. Indoors, machine doors take tiny reflections from watercolor shadows painted onto the same plate."
       }
     },
     "pictures": {
@@ -310,14 +312,13 @@
         "text": "Camera reference"
       },
       "main-copy": {
-        "block": "visual"
+        "text": "In the Pool camera study, ceiling tubes appear in the water as two hard white lines. The far wall still holds a whole empty lane."
       },
       "departure-heading": {
-        "text": "Our change"
+        "text": "At swimmer height"
       },
       "departure": {
-        "block": "raw-note",
-        "text": "I want the first underwater shot to be someone else’s idea."
+        "text": "Drop the lens to the height of a swimmer’s shoulders and let the lines end in the first turn. Stay at that height until Ludo surfaces."
       }
     },
     "pictures": {}
@@ -349,7 +350,7 @@
         "text": "From lane to wrist"
       },
       "main-copy": {
-        "block": "visual"
+        "text": "Begin far enough back to see what a whole lane asks of one person. Watch Mara and Ludo from the deck. At the waterline, let Ludo’s watch take up everything she can see."
       }
     },
     "pictures": {
@@ -399,7 +400,7 @@
     "sample": "juniper-and-the-weather-wardrobe",
     "copy": {
       "main-copy": {
-        "block": "raw-sound"
+        "text": "First hear the loose cloth and one peg tapping its wire. Keep the shop bell offscreen as the edge lifts. When the sail opens, turn over one enormous dry sheet."
       }
     },
     "pictures": {
@@ -461,7 +462,7 @@
     "sample": "juniper-and-the-weather-wardrobe",
     "copy": {
       "main-copy": {
-        "block": "raw-story-line"
+        "text": "Juniper stays beside the post. The first frame holds the sag. Then the sail opens upward while her silhouette and the post stay on the same line."
       }
     },
     "pictures": {

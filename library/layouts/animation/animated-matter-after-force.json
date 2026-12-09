@@ -6,7 +6,7 @@
   "purpose": "Compare an original material sample to what it does under one force.",
   "rationale": {
     "beat": "Compare an original material sample to what it does under one force.",
-    "why_this_composition": "The finished motion study is wide and low. A sheet beside the heading holds the raw sample at a smaller scale; a tall left column explains one change from sample to shot.",
+    "why_this_composition": "The raw sample shows the fibers or seam. The tested image gives a visible change in the edge more space. Read the two near each other before explaining what moved.",
     "use_when": "The process can be demonstrated with a physical or digital swatch and a separate movement test.",
     "avoid_when": "A polished rendered texture and an unrelated prototype cannot establish a believable material rule.",
     "pairs_with": [
@@ -44,8 +44,8 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 86,
+        "y": 9,
+        "w": 77,
         "h": 16
       },
       "align": "left",
@@ -66,8 +66,8 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 30,
-        "w": 75,
+        "y": 28,
+        "w": 79,
         "h": 72
       },
       "align": "left",
@@ -84,68 +84,55 @@
       "type": "image",
       "id": "raw-sample",
       "box": {
-        "x": 94,
+        "x": 91,
         "y": 8,
-        "w": 41,
-        "h": 40
+        "w": 38,
+        "h": 36
       },
       "aspect": 1,
       "align": "left",
       "anchor": "top",
-      "fit": "contain",
+      "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.7,
+        0.58
       ],
-      "artDirection": "Use one whole paper, paint, fabric or digital sample from your own test."
+      "artDirection": "Show the raw seam, fibers, or layers. Center the crop on the part that will change under force."
     },
     {
       "type": "image",
       "id": "movement-test",
       "box": {
         "x": 91,
-        "y": 50,
+        "y": 48,
         "w": 93,
-        "h": 51
+        "h": 53
       },
       "aspect": 1.85,
-      "align": "right",
-      "anchor": "bottom",
+      "align": "left",
+      "anchor": "center",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "Show an original test frame where the force changes the material."
+      "artDirection": "Show an original test frame with the change visible, such as an edge lifting or a seam opening."
     }
   ],
   "axes": {
-    "ratios": [
-      1,
-      1.33,
-      1.85
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "The sample stays distinct from the larger tested action. Keep both complete in each format.",
+    "rule": "Read the sample before the test. Keep the seam or raised edge in view and the explanation close enough to compare both shapes.",
     "arrangements": [
       {
         "id": "test-on-one-line",
         "name": "Sample and movement on one line",
-        "why": "Show the starting material beside the largest movement image so the change registers before the production note.",
+        "why": "Place the sample and the test on a shared lower edge so the eye can move between the two visible edges.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 138,
+              "w": 147,
               "h": 15
             }
           },
@@ -153,29 +140,32 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 72,
-              "w": 170,
-              "h": 32
+              "y": 80,
+              "w": 176,
+              "h": 24
             }
           },
           {
             "id": "raw-sample",
             "box": {
               "x": 8,
-              "y": 27,
-              "w": 53,
-              "h": 42
+              "y": 29,
+              "w": 56,
+              "h": 45
             },
+            "aspect": 1.2444444444444445,
+            "align": "right",
             "anchor": "bottom"
           },
           {
             "id": "movement-test",
             "box": {
-              "x": 67,
-              "y": 26,
-              "w": 117,
-              "h": 43
+              "x": 70,
+              "y": 24,
+              "w": 114,
+              "h": 50
             },
+            "aspect": 1.65,
             "align": "left",
             "anchor": "bottom"
           }
@@ -184,24 +174,24 @@
       {
         "id": "sample-on-the-brief",
         "name": "Sample beside the method",
-        "why": "Keep the raw study above the method line and give the tested result a separate right side of the slide.",
+        "why": "Keep the material by the explanation. Give the moving edge a large right-hand view.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 81,
-              "h": 16
+              "w": 80,
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 56,
-              "w": 80,
-              "h": 48
+              "y": 64,
+              "w": 79,
+              "h": 39
             }
           },
           {
@@ -209,22 +199,269 @@
             "box": {
               "x": 8,
               "y": 26,
-              "w": 55,
-              "h": 28
+              "w": 56,
+              "h": 34
             },
-            "align": "left",
+            "aspect": 1.6470588235294117,
+            "align": "right",
             "anchor": "bottom"
           },
           {
             "id": "movement-test",
             "box": {
-              "x": 93,
-              "y": 13,
-              "w": 91,
-              "h": 81
+              "x": 95,
+              "y": 12,
+              "w": 89,
+              "h": 83
             },
+            "aspect": 1.65,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "movement-under-the-sample",
+        "name": "From grain down to movement",
+        "why": "Stack the workbench close view above the test. Keep the observation beside them on a single edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 87,
+              "y": 12,
+              "w": 97,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 87,
+              "y": 32,
+              "w": 97,
+              "h": 68
+            }
+          },
+          {
+            "id": "raw-sample",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 62,
+              "h": 35
+            },
+            "aspect": 1.7714285714285714,
             "align": "right",
-            "anchor": "center"
+            "anchor": "bottom"
+          },
+          {
+            "id": "movement-test",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 72,
+              "h": 54
+            },
+            "aspect": 1.65,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "method-beside-the-edge",
+        "name": "A long look at the changed edge",
+        "why": "Let the note start the comparison and put a longer test against the raw strip along the lower edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 146,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 162,
+              "h": 27
+            }
+          },
+          {
+            "id": "raw-sample",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 58,
+              "h": 38
+            },
+            "aspect": 1.5263157894736843,
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "movement-test",
+            "box": {
+              "x": 72,
+              "y": 56,
+              "w": 112,
+              "h": 44
+            },
+            "aspect": 1.65,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "result-at-the-foot",
+        "name": "A test at the foot of the page",
+        "why": "Read the raw sample beside the opening note and find the enlarged test directly below it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 87,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 87,
+              "h": 33
+            }
+          },
+          {
+            "id": "raw-sample",
+            "box": {
+              "x": 104,
+              "y": 8,
+              "w": 70,
+              "h": 39
+            },
+            "aspect": 1.794871794871795,
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "movement-test",
+            "box": {
+              "x": 73,
+              "y": 57,
+              "w": 111,
+              "h": 47
+            },
+            "aspect": 1.65,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "texture-then-result",
+        "name": "Texture at the first edge",
+        "why": "Hold the working surface at the outer edge. Let the test come next in an adjoining field with the explanation below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 67,
+              "h": 31
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 81,
+              "y": 69,
+              "w": 100,
+              "h": 32
+            }
+          },
+          {
+            "id": "raw-sample",
+            "box": {
+              "x": 0,
+              "y": 4,
+              "w": 63,
+              "h": 59
+            },
+            "aspect": 1.16,
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "movement-test",
+            "box": {
+              "x": 68,
+              "y": 8,
+              "w": 124,
+              "h": 55
+            },
+            "aspect": 1.65,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "the-edge-opens",
+        "name": "Follow the seam across two spaces",
+        "why": "Let the material move directly into the taller tested image. The text gives their shared point of comparison.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 176,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 176,
+              "h": 27
+            }
+          },
+          {
+            "id": "raw-sample",
+            "box": {
+              "x": 17,
+              "y": 29,
+              "w": 65,
+              "h": 40
+            },
+            "aspect": 1.16,
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "movement-test",
+            "box": {
+              "x": 92,
+              "y": 25,
+              "w": 92,
+              "h": 45
+            },
+            "aspect": 1.65,
+            "align": "left",
+            "anchor": "bottom"
           }
         ]
       }

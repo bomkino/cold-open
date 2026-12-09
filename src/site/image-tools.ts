@@ -76,6 +76,7 @@ function paint(): void {
     history.replaceState(null, '', url);
     return;
   }
+  byId('strength-value').textContent = `${value('strength')}%`;
   const width = previewSource?.width ?? 960;
   const height = previewSource?.height ?? 540;
   const output = renderScrim(scrimOptions(width, height), previewSource);

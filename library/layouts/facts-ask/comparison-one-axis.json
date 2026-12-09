@@ -3,12 +3,12 @@
   "family": "facts-ask",
   "name": "Two points of reference",
   "beat": "comps",
-  "purpose": "Give each comparison equal billing and make its reason readable below the pair.",
+  "purpose": "Name two references and give a distinct reason for each.",
   "rationale": {
-    "beat": "Give two clear examples of the axis a reader should measure the project on, such as tone, narrative scale, or audience.",
-    "why_this_composition": "Each title has the same weight. A shared line and central mark hold them on the same axis. The prose stays in a single reading field with room to state why the two titles belong.",
+    "beat": "Two references help the reader picture specific choices the film makes.",
+    "why_this_composition": "The two titles carry equal weight above the notes that explain what each contributes. Two short marks identify the separate reading starts.",
     "use_when": "Two references genuinely describe how this film will work or reach viewers.",
-    "avoid_when": "Avoid borrowing logos or key art. Use separate pages for unrelated axes when the comparison becomes a list of influences.",
+    "avoid_when": "Avoid borrowed logos and key art. Use a different page if there is only one reference.",
     "teaches": "Name the references and the specific choice each clarifies. Use plain wording that cannot be mistaken for an attachment.",
     "precedent": [
       "codex/PRECEDENTS.md#look-and-taste",
@@ -39,7 +39,7 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "Two names share a baseline and a small registration mark, so the reader looks for the line connecting them.",
+  "soul": "Two titles have their own reading starts. Each returns in the short note that says what it gives this film.",
   "background": "paper",
   "layers": [
     {
@@ -50,11 +50,11 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 7,
+        "y": 10,
         "w": 176,
-        "h": 10
+        "h": 9
       },
-      "align": "center",
+      "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
@@ -72,12 +72,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 18,
+        "y": 23,
         "w": 80,
-        "h": 41
+        "h": 33
       },
-      "align": "center",
-      "anchor": "center",
+      "align": "left",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 7,
@@ -93,28 +93,28 @@
       "role": "stat",
       "color": "ink",
       "box": {
-        "x": 104,
-        "y": 18,
-        "w": 80,
-        "h": 41
+        "x": 103,
+        "y": 23,
+        "w": 81,
+        "h": 33
       },
-      "align": "center",
-      "anchor": "center",
+      "align": "left",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 7,
         "placeholder": "Second title",
         "example": "Morning Rota",
-        "caveat": "Choose a second title the reader can understand on the same axis."
+        "caveat": "Name the second work accurately and explain the choice it supports."
       }
     },
     {
       "type": "shape",
-      "id": "comparison-divider",
+      "id": "first-mark",
       "box": {
-        "x": 15,
-        "y": 63,
-        "w": 162,
+        "x": 8,
+        "y": 60,
+        "w": 10,
         "h": 1
       },
       "shape": "rect",
@@ -122,15 +122,15 @@
     },
     {
       "type": "shape",
-      "id": "comparison-focus",
+      "id": "second-mark",
       "box": {
-        "x": 94,
-        "y": 61,
-        "w": 4,
-        "h": 4
+        "x": 103,
+        "y": 60,
+        "w": 10,
+        "h": 1
       },
-      "shape": "ellipse",
-      "color": "accent"
+      "shape": "rect",
+      "color": "rule"
     },
     {
       "type": "text",
@@ -139,40 +139,39 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 17,
-        "y": 71,
-        "w": 158,
-        "h": 32
+        "x": 8,
+        "y": 67,
+        "w": 165,
+        "h": 35
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 76,
-        "placeholder": "Name the shared axis and explain what each reference helps the reader see.",
-        "example": "The Empty Changing Room gives us the held distance of a public interior after closing. Morning Rota lends its attention to the movements of a shift change. Both are fictional comparisons.",
+        "placeholder": "Give each reference its own line. Name the choice it clarifies.",
+        "example": "The Empty Changing Room gives us the held distance of a public interior after closing.\nMorning Rota lends its attention to the movements of a shift change.\nBoth are fictional comparisons.",
         "caveat": "Keep each title and its reason clear. Avoid claims of affiliation."
       }
     }
   ],
   "axes": {
     "mirrors": [
-      false,
-      true
+      false
     ],
-    "rule": "Keep equal visual weight across the two reference titles, one registration axis, and a single paragraph of reasons.",
+    "rule": "Keep the title before its reason in reading order. Each reference carries the same weight.",
     "arrangements": [
       {
-        "id": "reading-edge",
-        "name": "Comparison underneath",
-        "why": "Lead with equally placed titles at the upper reading edge and use a full measure underneath.",
+        "id": "both-from-the-same-edge",
+        "name": "Two stacked titles",
+        "why": "Read both references down a single spine, then read the editorial notes beside them.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 80,
+              "w": 81,
               "h": 8
             },
             "align": "left"
@@ -181,188 +180,339 @@
             "id": "first-reference",
             "box": {
               "x": 8,
-              "y": 19,
-              "w": 79,
-              "h": 31
+              "y": 18,
+              "w": 78,
+              "h": 34
             },
-            "align": "left"
+            "align": "left",
+            "anchor": "bottom"
           },
           {
             "id": "second-reference",
-            "box": {
-              "x": 103,
-              "y": 19,
-              "w": 81,
-              "h": 31
-            },
-            "align": "left"
-          },
-          {
-            "id": "comparison-divider",
-            "box": {
-              "x": 8,
-              "y": 56,
-              "w": 176,
-              "h": 1
-            }
-          },
-          {
-            "id": "comparison-focus",
-            "box": {
-              "x": 94,
-              "y": 54,
-              "w": 4,
-              "h": 4
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 63,
-              "w": 164,
-              "h": 40
-            }
-          }
-        ]
-      },
-      {
-        "id": "inset-page",
-        "name": "Reason before the names",
-        "why": "Put the explanation in the reading position before the reference titles.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 30,
-              "y": 8,
-              "w": 132,
-              "h": 9
-            },
-            "align": "left"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 30,
-              "y": 20,
-              "w": 154,
-              "h": 36
-            }
-          },
-          {
-            "id": "comparison-divider",
             "box": {
               "x": 8,
               "y": 61,
-              "w": 174,
+              "w": 78,
+              "h": 32
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "first-mark",
+            "box": {
+              "x": 3,
+              "y": 41,
+              "w": 3,
               "h": 1
             }
           },
           {
-            "id": "comparison-focus",
+            "id": "second-mark",
             "box": {
-              "x": 93,
-              "y": 59,
-              "w": 4,
-              "h": 4
+              "x": 3,
+              "y": 66,
+              "w": 3,
+              "h": 1
             }
           },
           {
-            "id": "first-reference",
+            "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 65,
-              "w": 83,
-              "h": 35
-            }
-          },
-          {
-            "id": "second-reference",
-            "box": {
-              "x": 103,
-              "y": 65,
-              "w": 80,
-              "h": 35
-            }
+              "x": 94,
+              "y": 27,
+              "w": 90,
+              "h": 62
+            },
+            "align": "left",
+            "anchor": "center"
           }
         ]
       },
       {
-        "id": "heading-rail",
-        "name": "Reasons sit inside the comparison",
-        "why": "Let the two titles face a wider, central reading field from opposite edges.",
+        "id": "statement-and-titles",
+        "name": "Reason before the names",
+        "why": "Lead with the full comparison note, then give each title its own distinct entry near the foot.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 57,
+              "x": 22,
               "y": 8,
-              "w": 80,
+              "w": 150,
               "h": 9
+            },
+            "align": "left"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 21,
+              "w": 148,
+              "h": 29
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "first-mark",
+            "box": {
+              "x": 22,
+              "y": 54,
+              "w": 10,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-mark",
+            "box": {
+              "x": 109,
+              "y": 54,
+              "w": 10,
+              "h": 1
             }
           },
           {
             "id": "first-reference",
             "box": {
-              "x": 8,
-              "y": 17,
-              "w": 75,
-              "h": 35
+              "x": 22,
+              "y": 58,
+              "w": 72,
+              "h": 32
             },
-            "align": "left"
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "second-reference",
             "box": {
               "x": 109,
-              "y": 17,
+              "y": 58,
               "w": 75,
-              "h": 35
+              "h": 32
             },
-            "align": "right"
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "opposed-entries",
+        "name": "Titles face each other",
+        "why": "Let the two title edges point toward an inset reading field. Keep the reasons on a comfortable flush-left measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 29,
+              "y": 9,
+              "w": 134,
+              "h": 8
+            },
+            "align": "center"
           },
           {
-            "id": "comparison-divider",
+            "id": "first-reference",
             "box": {
-              "x": 48,
-              "y": 56,
-              "w": 96,
+              "x": 8,
+              "y": 21,
+              "w": 78,
+              "h": 35
+            },
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 105,
+              "y": 24,
+              "w": 78,
+              "h": 35
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "first-mark",
+            "box": {
+              "x": 74,
+              "y": 60,
+              "w": 12,
               "h": 1
             }
           },
           {
-            "id": "comparison-focus",
+            "id": "second-mark",
             "box": {
-              "x": 94,
-              "y": 54,
-              "w": 4,
-              "h": 4
+              "x": 105,
+              "y": 60,
+              "w": 12,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 30,
-              "y": 63,
-              "w": 132,
-              "h": 39
-            }
+              "x": 29,
+              "y": 67,
+              "w": 139,
+              "h": 36
+            },
+            "align": "left",
+            "anchor": "top"
           }
         ]
       },
       {
-        "id": "floating-pair",
-        "name": "Two slugs and a low axis",
-        "why": "Use the higher left and lower right starts to follow the explanation in a more authored rhythm.",
+        "id": "three-reading-rungs",
+        "name": "One line at a time",
+        "why": "Read the two names at successive levels on the same edge. Give the description a generously wide third entry.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 7,
+              "w": 170,
+              "h": 8
+            },
+            "align": "left"
+          },
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 12,
+              "y": 15,
+              "w": 167,
+              "h": 21
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 33,
+              "y": 43,
+              "w": 147,
+              "h": 20
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "first-mark",
+            "box": {
+              "x": 12,
+              "y": 38,
+              "w": 12,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-mark",
+            "box": {
+              "x": 33,
+              "y": 64,
+              "w": 12,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 33,
+              "y": 71,
+              "w": 145,
+              "h": 35
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "opposite-bank",
+        "name": "References alongside the notes",
+        "why": "Plant two separate title entries at the right and keep the tagged editorial notes on the left.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 84,
-              "h": 9
+              "y": 8,
+              "w": 175,
+              "h": 8
+            },
+            "align": "left"
+          },
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 107,
+              "y": 19,
+              "w": 77,
+              "h": 32
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 107,
+              "y": 61,
+              "w": 77,
+              "h": 34
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "first-mark",
+            "box": {
+              "x": 103,
+              "y": 29,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-mark",
+            "box": {
+              "x": 103,
+              "y": 72,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 93,
+              "h": 69
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "notes-in-the-center",
+        "name": "A comparison read between the names",
+        "why": "Keep the first title close above the prose. Let the second provide the reading exit on the opposite edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 140,
+              "h": 8
             },
             "align": "left"
           },
@@ -370,112 +520,52 @@
             "id": "first-reference",
             "box": {
               "x": 8,
-              "y": 19,
-              "w": 81,
-              "h": 30
+              "y": 17,
+              "w": 174,
+              "h": 19
             },
-            "align": "left"
+            "align": "left",
+            "anchor": "center"
           },
           {
-            "id": "second-reference",
+            "id": "first-mark",
             "box": {
-              "x": 104,
-              "y": 23,
-              "w": 80,
-              "h": 30
-            },
-            "align": "right"
-          },
-          {
-            "id": "comparison-divider",
-            "box": {
-              "x": 18,
-              "y": 59,
-              "w": 155,
+              "x": 8,
+              "y": 40,
+              "w": 13,
               "h": 1
-            }
-          },
-          {
-            "id": "comparison-focus",
-            "box": {
-              "x": 94,
-              "y": 57,
-              "w": 4,
-              "h": 4
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 46,
-              "y": 65,
-              "w": 137,
-              "h": 37
-            }
-          }
-        ]
-      },
-      {
-        "id": "low-registration",
-        "name": "Balanced wide measure",
-        "why": "Use a low registration line when each reference is easiest to read toward the center.",
-        "layers": [
+              "x": 25,
+              "y": 46,
+              "w": 146,
+              "h": 32
+            },
+            "align": "left",
+            "anchor": "top"
+          },
           {
-            "id": "page-heading",
+            "id": "second-mark",
+            "box": {
+              "x": 169,
+              "y": 78,
+              "w": 13,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-reference",
             "box": {
               "x": 78,
-              "y": 9,
-              "w": 96,
-              "h": 9
+              "y": 84,
+              "w": 104,
+              "h": 20
             },
-            "align": "right"
-          },
-          {
-            "id": "first-reference",
-            "box": {
-              "x": 8,
-              "y": 24,
-              "w": 86,
-              "h": 29
-            },
-            "align": "right"
-          },
-          {
-            "id": "second-reference",
-            "box": {
-              "x": 101,
-              "y": 24,
-              "w": 83,
-              "h": 29
-            },
-            "align": "left"
-          },
-          {
-            "id": "comparison-divider",
-            "box": {
-              "x": 8,
-              "y": 59,
-              "w": 176,
-              "h": 1
-            }
-          },
-          {
-            "id": "comparison-focus",
-            "box": {
-              "x": 94,
-              "y": 57,
-              "w": 4,
-              "h": 4
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 67,
-              "w": 154,
-              "h": 35
-            }
+            "align": "right",
+            "anchor": "center"
           }
         ]
       }

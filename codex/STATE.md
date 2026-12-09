@@ -14,7 +14,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
 - Run ends: 2026-12-10 06:04:02 UTC
 - Hourly recovery heartbeat scheduled in this thread, 20:04 UTC through the cutoff. It reads checkpoints and reports a stale run or the morning report. The active session owns edits and pushes.
-- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. Verified locally at 22:05 UTC.
+- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. Verified locally at 22:25 UTC.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
@@ -35,7 +35,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: All 175 masters have at least five kept variants. Ten fresh family reads point to specific remaining issues in source meaning, hierarchy and wrap. Scoped work on those pages continues alongside full-bank rendering and native export checks.
+- 5.4 and 12.1: All 175 masters have at least five kept variants. Fresh readings of all 15 families guided another round of source, hierarchy and wrap fixes. Native scoped proofs are in and the twentieth global cull passed. Actual film style and seeded family renders are running. The site review added a phone-size inspection control, visible draft status and concurrent Scrim preview work.
 
 ## Phases
 
@@ -60,7 +60,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 16/16 · world 20/16 · sound 5/4 · facts 14/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 175 authored masters need their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,780 kept in the eighteenth cull, every master has at least five
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,636 kept in the twentieth cull, every master has at least five
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -216,11 +216,16 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 22:07 UTC · 5.3 · Eighteenth all-bank cull. 175 masters, 12,136 proposed, 1,780 kept, 10,356 rejected, and 2,333,234 text boxes checked. Every master has at least five retained choices. [Culling record](reviews/bank/cull.json)
 - 2026-12-09 22:07 UTC · 7, 8b and 11 · Current raw pastes match 231 blocks and 3,200 words. Picture briefs cover all 156 master slots and 39 named sample assignments. The staged site passed nine routes at four widths and 193 local links. All eight sample decks fill 182 picture frames without empty frames or abstract fallbacks. The Pool PDF has 24 native pages and selectable text. The series gallery shows its own day paper and title type.
 
+- 2026-12-09 22:24 UTC · 7, 9 and 12.0 · Eight real 390 px paste journeys matched all assigned sections and exported 201 editable pages with no held copy. The 60 native decks contain 1,430 pages, 2,512 editable text boxes and 1,192 picture frames. Browser and Node exports agree. LibreOffice read the featured opening. The full font audit checked 2,791,776 boxes and 214,752 Chromium boxes with no findings.
+- 2026-12-09 22:24 UTC · 8b · The four new original stills resolve differences between the photographed action and the page source. The checked image library contains 351 files in 79,244,337 bytes. [New stills](reviews/pictures/commission-story-craft.jpg)
+
+- 2026-12-09 22:29 UTC · 5.3 · The twentieth cull retains 1,636 of 10,880 proposals, 9,244 rejected, with 2,189,936 measured boxes. All 175 masters have at least five retained choices. Viewable master and family receipts are refreshing. [Culling record](reviews/bank/cull.json)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The full bank cull passed. Family visual revisions are in progress. The hosted recovery schedule is active, with no execution history observed at 21:14 UTC. The local checkpoint monitor restarted at 21:40 UTC. In-account Canva verification is outside the run.
+- Family visual revisions are in progress. The hosted recovery schedule was active at 22:15 UTC. The connector returned no run history. The local monitor confirmed checkpoint `6df0424` at 22:20 UTC. In-account Canva verification is outside the run.
 
 ## Left over
 

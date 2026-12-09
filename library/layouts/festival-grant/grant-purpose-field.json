@@ -6,7 +6,7 @@
   "purpose": "Tie the requested support to one tangible activity and give its outcome as a complete application response.",
   "rationale": {
     "beat": "Name exactly what the grant would pay for and give the practical outcome in the supplied answer.",
-    "why_this_composition": "The funded action is written at title scale. A separate field holds the complete answer. A small site study makes the proposed work tangible without representing it as already completed.",
+    "why_this_composition": "The funded action anchors the layout. The exact answer and the site study sit close enough to explain what the funding would make possible.",
     "use_when": "An application asks for purpose and deliverables and one visual can clarify the work involved.",
     "avoid_when": "Leave an irrelevant illustration to the lookbook. When the image cannot establish the intended work, use the separate grant milestone page.",
     "teaches": "Tie the request to one real activity. Explain its outputs and give the reviewer a reason to value that spend.",
@@ -110,30 +110,6 @@
       }
     },
     {
-      "type": "shape",
-      "id": "work-fold",
-      "box": {
-        "x": 104,
-        "y": 52,
-        "w": 2,
-        "h": 45
-      },
-      "shape": "rect",
-      "color": "rule"
-    },
-    {
-      "type": "shape",
-      "id": "work-foot",
-      "box": {
-        "x": 107,
-        "y": 99,
-        "w": 42,
-        "h": 2
-      },
-      "shape": "rect",
-      "color": "accent"
-    },
-    {
       "type": "image",
       "id": "work-example",
       "box": {
@@ -200,24 +176,6 @@
               "w": 71,
               "h": 47
             }
-          },
-          {
-            "id": "work-fold",
-            "box": {
-              "x": 82,
-              "y": 52,
-              "w": 2,
-              "h": 42
-            }
-          },
-          {
-            "id": "work-foot",
-            "box": {
-              "x": 10,
-              "y": 96,
-              "w": 38,
-              "h": 2
-            }
           }
         ]
       },
@@ -262,24 +220,6 @@
               "h": 82
             },
             "aspect": 1
-          },
-          {
-            "id": "work-fold",
-            "box": {
-              "x": 75,
-              "y": 16,
-              "w": 2,
-              "h": 77
-            }
-          },
-          {
-            "id": "work-foot",
-            "box": {
-              "x": 8,
-              "y": 95,
-              "w": 36,
-              "h": 2
-            }
           }
         ]
       },
@@ -324,24 +264,6 @@
               "h": 45
             },
             "aspect": 1.33
-          },
-          {
-            "id": "work-fold",
-            "box": {
-              "x": 123,
-              "y": 56,
-              "w": 2,
-              "h": 40
-            }
-          },
-          {
-            "id": "work-foot",
-            "box": {
-              "x": 126,
-              "y": 98,
-              "w": 31,
-              "h": 2
-            }
           }
         ]
       },
@@ -386,86 +308,51 @@
               "h": 50
             },
             "aspect": 1.85
-          },
-          {
-            "id": "work-fold",
-            "box": {
-              "x": 95,
-              "y": 12,
-              "w": 2,
-              "h": 45
-            }
-          },
-          {
-            "id": "work-foot",
-            "box": {
-              "x": 98,
-              "y": 59,
-              "w": 46,
-              "h": 2
-            }
           }
         ]
       },
       {
         "id": "third-depth",
         "name": "Work between the study and its response",
-        "why": "Use the upper tier for a longer documentary view, with work name and supporting copy below its edge.",
+        "why": "Keep the funded work and site study together above the exact response.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 44,
-              "h": 10
+              "y": 10,
+              "w": 74,
+              "h": 9
             }
           },
           {
             "id": "funded-action",
             "box": {
               "x": 8,
-              "y": 20,
-              "w": 75,
-              "h": 50
-            }
+              "y": 21,
+              "w": 78,
+              "h": 38
+            },
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 28,
-              "y": 72,
-              "w": 156,
-              "h": 31
+              "x": 8,
+              "y": 61,
+              "w": 162,
+              "h": 40
             }
           },
           {
             "id": "work-example",
             "box": {
-              "x": 87,
-              "y": 8,
-              "w": 97,
-              "h": 44
+              "x": 90,
+              "y": 12,
+              "w": 94,
+              "h": 45
             },
             "aspect": 2.39
-          },
-          {
-            "id": "work-fold",
-            "box": {
-              "x": 84,
-              "y": 12,
-              "w": 2,
-              "h": 39
-            }
-          },
-          {
-            "id": "work-foot",
-            "box": {
-              "x": 87,
-              "y": 53,
-              "w": 52,
-              "h": 2
-            }
           }
         ]
       }

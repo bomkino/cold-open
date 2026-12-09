@@ -6,7 +6,7 @@
   "purpose": "Explain how one on-set practical changes what a character can see.",
   "rationale": {
     "beat": "Explain how one on-set practical changes what a character can see.",
-    "why_this_composition": "The upper right holds the whole room. The source occupies a low separate frame, with a brief on the left lining up between the two.",
+    "why_this_composition": "A room view shows where light falls. A nearby detail identifies the practical. The heading and production note stay close to both.",
     "use_when": "A lamp, open door, phone screen or window is visible within an otherwise dark scene.",
     "avoid_when": "A generated reference can establish intention only. It cannot prove exposure or electrical load.",
     "pairs_with": [
@@ -45,9 +45,9 @@
       "id": "room-with-source",
       "box": {
         "x": 94,
-        "y": 8,
+        "y": 12,
         "w": 90,
-        "h": 53
+        "h": 50
       },
       "aspect": 1.85,
       "align": "right",
@@ -64,7 +64,7 @@
       "id": "practical-detail",
       "box": {
         "x": 123,
-        "y": 62,
+        "y": 65,
         "w": 61,
         "h": 39
       },
@@ -86,12 +86,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 28,
+        "y": 22,
         "w": 77,
-        "h": 16
+        "h": 14
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 5,
@@ -108,9 +108,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 44,
+        "y": 38,
         "w": 77,
-        "h": 52
+        "h": 58
       },
       "align": "left",
       "anchor": "top",
@@ -124,19 +124,227 @@
     }
   ],
   "axes": {
-    "ratios": [
-      1.33,
-      1.66,
-      1.85
-    ],
     "mirrors": [
       false,
       true
     ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the room visually dominant and the practical close to it in the same vertical stack."
+    "rule": "Keep the room and the practical together. Put the heading beside its lighting note and keep both native apertures.",
+    "arrangements": [
+      {
+        "id": "one-reading-band",
+        "name": "Whole room and detail on one line",
+        "why": "Set the source next to the room and keep the light note just below.",
+        "layers": [
+          {
+            "id": "room-with-source",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 96,
+              "h": 54
+            }
+          },
+          {
+            "id": "practical-detail",
+            "box": {
+              "x": 110,
+              "y": 25,
+              "w": 74,
+              "h": 48
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 141,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 162,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "detail-with-its-note",
+        "name": "Room beside the source note",
+        "why": "Leave the room large and put the production note directly under the detail.",
+        "layers": [
+          {
+            "id": "room-with-source",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 103,
+              "h": 58
+            }
+          },
+          {
+            "id": "practical-detail",
+            "box": {
+              "x": 119,
+              "y": 13,
+              "w": 65,
+              "h": 39
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 119,
+              "y": 55,
+              "w": 65,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 119,
+              "y": 72,
+              "w": 65,
+              "h": 31
+            }
+          }
+        ]
+      },
+      {
+        "id": "rooms-on-the-left",
+        "name": "Lighting note beside two views",
+        "why": "Align the room and detail on one side and keep the lighting note at the same working level.",
+        "layers": [
+          {
+            "id": "room-with-source",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 98,
+              "h": 54
+            }
+          },
+          {
+            "id": "practical-detail",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 73,
+              "h": 37
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 114,
+              "y": 31,
+              "w": 70,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 114,
+              "y": 47,
+              "w": 69,
+              "h": 55
+            }
+          }
+        ]
+      },
+      {
+        "id": "read-the-room-first",
+        "name": "Room above the practical",
+        "why": "Give the room the opening position and carry the light note beside its practical.",
+        "layers": [
+          {
+            "id": "room-with-source",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 117,
+              "h": 51
+            }
+          },
+          {
+            "id": "practical-detail",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 72,
+              "h": 43
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 90,
+              "y": 63,
+              "w": 94,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 90,
+              "y": 78,
+              "w": 94,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "answer-then-look",
+        "name": "Light note with the frame pair",
+        "why": "Start with the lighting choice and follow it with the whole room and source side by side.",
+        "layers": [
+          {
+            "id": "room-with-source",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 100,
+              "h": 58
+            }
+          },
+          {
+            "id": "practical-detail",
+            "box": {
+              "x": 115,
+              "y": 41,
+              "w": 69,
+              "h": 48
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 164,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 168,
+              "h": 16
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -49,9 +49,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 9,
-        "w": 163,
-        "h": 18
+        "y": 8,
+        "w": 164,
+        "h": 17
       },
       "align": "left",
       "anchor": "top",
@@ -71,9 +71,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 33,
-        "w": 94,
-        "h": 27
+        "y": 29,
+        "w": 104,
+        "h": 23
       },
       "align": "left",
       "anchor": "top",
@@ -93,8 +93,8 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 65,
-        "w": 94,
+        "y": 55,
+        "w": 109,
         "h": 35
       },
       "align": "left",
@@ -111,10 +111,10 @@
       "type": "shape",
       "id": "notes-edge",
       "box": {
-        "x": 111,
-        "y": 52,
-        "w": 73,
-        "h": 45
+        "x": 122,
+        "y": 77,
+        "w": 62,
+        "h": 24
       },
       "shape": "rect",
       "color": "accent"
@@ -126,10 +126,10 @@
       "role": "subtitle",
       "color": "accent-ink",
       "box": {
-        "x": 118,
-        "y": 61,
-        "w": 60,
-        "h": 28
+        "x": 127,
+        "y": 81,
+        "w": 52,
+        "h": 16
       },
       "align": "left",
       "anchor": "center",
@@ -143,21 +143,12 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the removal notice on its solid field and the working instructions in an uninterrupted reading measure.",
+    "rule": "Read the named edit first, then the contrast and crop recipe. Put the removal notice last, on its solid field.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Handoff ends on an export line",
-        "why": "Use an unbroken reading field with a contrasting instruction at the foot of the page.",
+        "name": "A narrow final reminder across the foot",
+        "why": "Set the two instructions across upper columns and reserve the final edge for the page removal.",
         "layers": [
           {
             "id": "page-heading",
@@ -173,15 +164,24 @@
             "box": {
               "x": 8,
               "y": 29,
-              "w": 73,
-              "h": 47
+              "w": 79,
+              "h": 43
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 92,
+              "y": 29,
+              "w": 92,
+              "h": 44
             }
           },
           {
             "id": "notes-edge",
             "box": {
               "x": 8,
-              "y": 81,
+              "y": 80,
               "w": 176,
               "h": 20
             }
@@ -190,137 +190,180 @@
             "id": "export-check",
             "box": {
               "x": 14,
-              "y": 84,
+              "y": 83,
               "w": 164,
               "h": 14
-            }
-          },
-          {
-            "id": "gradient-recipe",
-            "box": {
-              "x": 89,
-              "y": 29,
-              "w": 94,
-              "h": 47
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Export check before the edit",
-        "why": "Start with the reminder when the editor will immediately work on a copy of the deck.",
+        "name": "An inset one-column handoff",
+        "why": "Keep both notes on a comfortable shared edge and finish with the action to take before export.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 175,
-              "h": 18
+              "x": 23,
+              "y": 7,
+              "w": 146,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 17,
-              "y": 56,
-              "w": 70,
-              "h": 47
+              "x": 23,
+              "y": 28,
+              "w": 150,
+              "h": 22
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 23,
+              "y": 52,
+              "w": 150,
+              "h": 23
             }
           },
           {
             "id": "notes-edge",
             "box": {
-              "x": 8,
-              "y": 30,
-              "w": 176,
+              "x": 23,
+              "y": 80,
+              "w": 146,
               "h": 21
             }
           },
           {
             "id": "export-check",
             "box": {
-              "x": 15,
-              "y": 33,
-              "w": 160,
-              "h": 15
-            }
-          },
-          {
-            "id": "gradient-recipe",
-            "box": {
-              "x": 95,
-              "y": 56,
-              "w": 83,
-              "h": 47
+              "x": 30,
+              "y": 83,
+              "w": 132,
+              "h": 16
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Reminder on a working spine",
-        "why": "Fix the export reminder to a narrow side field and give the copied instructions a long column.",
+        "name": "A heading held in its own margin",
+        "why": "Put the heading in a narrow rail. Start the working notes beside it and close the same column with the removal notice.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 60,
+              "x": 8,
               "y": 10,
-              "w": 124,
-              "h": 17
+              "w": 42,
+              "h": 23
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 60,
-              "y": 32,
-              "w": 124,
-              "h": 25
-            }
-          },
-          {
-            "id": "notes-edge",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 45,
-              "h": 92
-            }
-          },
-          {
-            "id": "export-check",
-            "box": {
-              "x": 12,
-              "y": 38,
-              "w": 37,
-              "h": 35
+              "x": 57,
+              "y": 10,
+              "w": 125,
+              "h": 26
             }
           },
           {
             "id": "gradient-recipe",
             "box": {
-              "x": 60,
-              "y": 63,
-              "w": 124,
-              "h": 39
+              "x": 57,
+              "y": 40,
+              "w": 127,
+              "h": 31
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 57,
+              "y": 77,
+              "w": 127,
+              "h": 24
+            }
+          },
+          {
+            "id": "export-check",
+            "box": {
+              "x": 63,
+              "y": 81,
+              "w": 115,
+              "h": 16
             }
           }
         ]
       },
       {
         "id": "right-page-reminder",
-        "name": "Edit first and see the reminder after",
-        "why": "Use a compact export field at the top of the outer margin alongside the heading.",
+        "name": "A right-hand export reminder",
+        "why": "Give the first instruction a wide field and keep the crop recipe on the right, immediately above the removal action.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 11,
-              "w": 100,
+              "y": 8,
+              "w": 176,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 74,
+              "h": 57
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 90,
+              "y": 29,
+              "w": 94,
+              "h": 42
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 90,
+              "y": 76,
+              "w": 94,
+              "h": 24
+            }
+          },
+          {
+            "id": "export-check",
+            "box": {
+              "x": 96,
+              "y": 80,
+              "w": 82,
+              "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "working-instructions-low",
+        "name": "A handoff in three steps",
+        "why": "Set each instruction on its own edge and put the final removal action below the crop check.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 172,
               "h": 17
             }
           },
@@ -328,96 +371,44 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 42,
-              "w": 76,
-              "h": 57
-            }
-          },
-          {
-            "id": "notes-edge",
-            "box": {
-              "x": 115,
-              "y": 9,
-              "w": 69,
-              "h": 27
-            }
-          },
-          {
-            "id": "export-check",
-            "box": {
-              "x": 121,
-              "y": 13,
-              "w": 57,
-              "h": 19
+              "y": 26,
+              "w": 125,
+              "h": 24
             }
           },
           {
             "id": "gradient-recipe",
             "box": {
-              "x": 94,
-              "y": 42,
-              "w": 90,
-              "h": 57
+              "x": 45,
+              "y": 52,
+              "w": 133,
+              "h": 25
             }
-          }
-        ]
-      },
-      {
-        "id": "working-instructions-low",
-        "name": "Title and reminder above the instructions",
-        "why": "Hold the first reading line for the heading and the main edit before a broad set of instructions below.",
-        "layers": [
+          },
           {
-            "id": "page-heading",
+            "id": "notes-edge",
             "box": {
-              "x": 94,
-              "y": 12,
-              "w": 88,
+              "x": 78,
+              "y": 81,
+              "w": 106,
               "h": 20
             }
           },
           {
-            "id": "main-copy",
-            "box": {
-              "x": 24,
-              "y": 46,
-              "w": 153,
-              "h": 21
-            }
-          },
-          {
-            "id": "notes-edge",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 76,
-              "h": 33
-            }
-          },
-          {
             "id": "export-check",
             "box": {
-              "x": 14,
-              "y": 15,
-              "w": 64,
-              "h": 21
-            }
-          },
-          {
-            "id": "gradient-recipe",
-            "box": {
-              "x": 54,
-              "y": 71,
-              "w": 123,
-              "h": 31
+              "x": 84,
+              "y": 84,
+              "w": 94,
+              "h": 14
             }
           }
         ]
       },
       {
         "id": "check-on-the-outer-edge",
-        "name": "A long working column and a removable tab",
-        "why": "Give a long instruction set the left side and let the export action stay in the outer corner.",
+        "name": "Export closes the left margin",
+        "why": "Place the contrast and crop instructions on a wide inset. Close the handoff on the leftmost edge after both notes have been read.",
         "layers": [
           {
             "id": "page-heading",
@@ -432,36 +423,36 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 31,
-              "w": 170,
-              "h": 25
-            }
-          },
-          {
-            "id": "notes-edge",
-            "box": {
-              "x": 112,
-              "y": 72,
-              "w": 72,
-              "h": 31
-            }
-          },
-          {
-            "id": "export-check",
-            "box": {
-              "x": 118,
-              "y": 76,
-              "w": 60,
-              "h": 21
+              "y": 29,
+              "w": 176,
+              "h": 24
             }
           },
           {
             "id": "gradient-recipe",
             "box": {
+              "x": 49,
+              "y": 53,
+              "w": 115,
+              "h": 27
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
               "x": 8,
-              "y": 62,
-              "w": 96,
-              "h": 41
+              "y": 82,
+              "w": 106,
+              "h": 20
+            }
+          },
+          {
+            "id": "export-check",
+            "box": {
+              "x": 14,
+              "y": 85,
+              "w": 94,
+              "h": 14
             }
           }
         ]

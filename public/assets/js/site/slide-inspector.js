@@ -1,0 +1,60 @@
+import { make, slideFrame } from './shared.js';
+function createInspector() {
+    const dialog = make('dialog', 'slide-inspector');
+    const heading = make('h2');
+    heading.id = 'slide-inspector-title';
+    dialog.setAttribute('aria-labelledby', heading.id);
+    const header = make('div', 'slide-inspector-header');
+    const controls = make('div', 'slide-inspector-controls');
+    const zoom = make('div', 'slide-inspector-zoom');
+    zoom.setAttribute('role', 'group');
+    zoom.setAttribute('aria-label', 'Zoom');
+    const fit = make('button', 'button button-outline', 'Fit');
+    const native = make('button', 'button button-outline', '100%');
+    const close = make('button', 'button button-outline', 'Close');
+    fit.type = native.type = close.type = 'button';
+    const hint = make('p', undefined, 'Scroll or use the arrow keys to see the whole page.');
+    const viewport = make('div', 'slide-inspector-viewport');
+    viewport.setAttribute('role', 'region');
+    viewport.setAttribute('aria-label', 'Slide preview');
+    let opener;
+    function setNative(fullSize) {
+        fit.setAttribute('aria-pressed', String(!fullSize));
+        native.setAttribute('aria-pressed', String(fullSize));
+        viewport.classList.toggle('slide-inspector-native', fullSize);
+        viewport.tabIndex = fullSize ? 0 : -1;
+        hint.hidden = !fullSize;
+        viewport.scrollTo(0, 0);
+    }
+    fit.addEventListener('click', () => setNative(false));
+    native.addEventListener('click', () => setNative(true));
+    close.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => {
+        viewport.replaceChildren();
+        opener?.focus({ preventScroll: true });
+        opener = undefined;
+    });
+    zoom.append(fit, native);
+    controls.append(zoom, hint);
+    header.append(heading, close, controls);
+    dialog.append(header, viewport);
+    document.body.append(dialog);
+    return (slide, title, trigger) => {
+        opener = trigger;
+        heading.textContent = title;
+        viewport.style.setProperty('--slide-aspect', String(slide.width / slide.height));
+        viewport.replaceChildren(slideFrame(slide));
+        setNative(false);
+        dialog.showModal();
+        fit.focus();
+    };
+}
+let openInspector;
+export function inspectPageButton(slide, title) {
+    const button = make('button', 'button button-outline slide-inspector-trigger', 'Inspect page');
+    button.type = 'button';
+    button.setAttribute('aria-haspopup', 'dialog');
+    button.setAttribute('aria-label', `Inspect page · ${title}`);
+    button.addEventListener('click', () => (openInspector ??= createInspector())(slide, title, button));
+    return button;
+}

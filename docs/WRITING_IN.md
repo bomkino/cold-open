@@ -14,7 +14,9 @@ Specific labels can open more expressive layouts. Use **Final action** after **S
 
 Use **Cold open line**, **Cover sound**, or **Cover fact** when the cover needs an actual line or cue. Use **Cover record** to credit the object pictured on the cover. On archive pages, **First record source**, **First record date**, **Second record source**, and **Second record date** keep each source beside its own picture.
 
-Each choice and recipe page gives a reason. The current data contains 90 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Use **Bio image source** to credit the still beside a filmmaker’s biography and **Proof image source** to identify a test or location reference. Use **Camera change** after **Visual references** to distinguish what the film will do from the work it draws on.
+
+Each choice and recipe page gives a reason. The current data contains 96 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

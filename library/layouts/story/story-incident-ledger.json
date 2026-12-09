@@ -1,19 +1,19 @@
 {
   "id": "story-incident-ledger",
   "family": "story",
-  "name": "When things happened",
+  "name": "When things happen",
   "beat": "story",
-  "purpose": "Follow a chronology through explicit time labels.",
+  "purpose": "Follow recorded events or a plan for filming through the times the author provides.",
   "rationale": {
-    "beat": "A span of story time matters to the way the reader connects the events.",
-    "why_this_composition": "The dates or named times sit in one narrow column, on the same lines as short corresponding accounts. Equal rows carry no claim about how long a gap lasted.",
-    "use_when": "Use when the author supplies actual time markers that distinguish the events.",
+    "beat": "The named times organize either a series of events or a plan to observe them.",
+    "why_this_composition": "Each time marker has its own short passage. The rows hold the written order without assigning a scale to elapsed time.",
+    "use_when": "Use when the writing supplies times that distinguish what happened or when filming will follow it.",
     "avoid_when": "Use the decision page when the order matters but the stated times do not.",
     "pairs_with": [
       "story-decision-gap",
       "synopsis-continuous"
     ],
-    "teaches": "Keep dates next to their events and preserve the author’s actual order.",
+    "teaches": "Pair observations or plans with their given times. Keep the author’s order and tense.",
     "precedent": [
       "FD-07",
       "EG-02"
@@ -52,9 +52,9 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 5,
-        "placeholder": "When things happened",
-        "example": "When things happened",
-        "caveat": "Use this title only when it describes the page."
+        "placeholder": "When things happen",
+        "example": "When we will film",
+        "caveat": "Name the plan when the entries describe what will be filmed."
       }
     },
     {
@@ -74,9 +74,9 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 4,
-        "placeholder": "Time of first event",
+        "placeholder": "Time of first entry",
         "example": "First light",
-        "caveat": "Use an actual date or time from the writing."
+        "caveat": "Use a supplied date or named time from the writing."
       }
     },
     {
@@ -96,9 +96,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 32,
-        "placeholder": "Give the first event at that time.",
+        "placeholder": "Describe the first event or planned observation at its stated time.",
         "example": "At first light a passenger takes the stairs, another writes her name on a bag, and a deckhand moves the bench away from a drain.",
-        "caveat": "Keep the supplied temporal anchor with its event."
+        "caveat": "Keep the words that tell the reader when this occurs and whether it has happened yet."
       }
     },
     {
@@ -130,7 +130,7 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 4,
-        "placeholder": "Time of next event",
+        "placeholder": "Time of next entry",
         "example": "Return run",
         "caveat": "Use a relative time only when the author provides one."
       }
@@ -152,7 +152,7 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 32,
-        "placeholder": "Give the next event at its stated time.",
+        "placeholder": "Describe the second event or planned observation at its stated time.",
         "example": "On the return run, a passenger waits on the opposite landing long enough for the landing to go into shade.",
         "caveat": "Keep elapsed time in words only when it is known."
       }
@@ -186,7 +186,7 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 4,
-        "placeholder": "Time of last event",
+        "placeholder": "Time of last entry",
         "example": "Last crossing",
         "caveat": "Use the same wording the treatment gives the time."
       }
@@ -208,9 +208,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 32,
-        "placeholder": "Give the last event on this page.",
+        "placeholder": "Describe the third event or planned observation at its stated time.",
         "example": "The crew takes the usual route one last time. The rider who normally walks off first stays on the bench until the ramp touches the landing.",
-        "caveat": "Use another page for more dates rather than reducing the type."
+        "caveat": "Continue on another page if the plan needs more entries."
       }
     }
   ],
@@ -220,7 +220,7 @@
       "standard",
       "expansive"
     ],
-    "rule": "Align each time to its event. Keep the order fixed and avoid implying a linear time scale.",
+    "rule": "Keep each supplied time with its passage, without making the spacing imply duration.",
     "arrangements": [
       {
         "id": "three-time-posts",
@@ -242,16 +242,16 @@
               "x": 8,
               "y": 31,
               "w": 52,
-              "h": 16
+              "h": 11
             }
           },
           {
             "id": "first-event",
             "box": {
               "x": 8,
-              "y": 50,
+              "y": 44,
               "w": 52,
-              "h": 51
+              "h": 57
             }
           },
           {
@@ -266,25 +266,25 @@
           {
             "id": "second-time",
             "box": {
-              "x": 70,
+              "x": 67,
               "y": 31,
-              "w": 52,
-              "h": 16
+              "w": 51,
+              "h": 11
             }
           },
           {
             "id": "second-event",
             "box": {
-              "x": 70,
-              "y": 50,
-              "w": 52,
-              "h": 51
+              "x": 67,
+              "y": 44,
+              "w": 51,
+              "h": 57
             }
           },
           {
             "id": "before-last-time",
             "box": {
-              "x": 126,
+              "x": 121,
               "y": 31,
               "w": 1,
               "h": 70
@@ -293,19 +293,19 @@
           {
             "id": "third-time",
             "box": {
-              "x": 132,
+              "x": 127,
               "y": 31,
-              "w": 52,
-              "h": 16
+              "w": 57,
+              "h": 11
             }
           },
           {
             "id": "third-event",
             "box": {
-              "x": 132,
-              "y": 50,
-              "w": 52,
-              "h": 51
+              "x": 127,
+              "y": 44,
+              "w": 57,
+              "h": 57
             }
           }
         ]
@@ -327,72 +327,72 @@
           {
             "id": "first-time",
             "box": {
-              "x": 53,
+              "x": 50,
               "y": 5,
-              "w": 131,
+              "w": 134,
               "h": 12
             }
           },
           {
             "id": "first-event",
             "box": {
-              "x": 53,
+              "x": 50,
               "y": 17,
-              "w": 131,
+              "w": 134,
               "h": 22
             }
           },
           {
             "id": "between-times",
             "box": {
-              "x": 53,
+              "x": 50,
               "y": 40,
-              "w": 131,
+              "w": 134,
               "h": 1
             }
           },
           {
             "id": "second-time",
             "box": {
-              "x": 53,
+              "x": 50,
               "y": 41,
-              "w": 131,
+              "w": 134,
               "h": 12
             }
           },
           {
             "id": "second-event",
             "box": {
-              "x": 53,
+              "x": 50,
               "y": 53,
-              "w": 131,
+              "w": 134,
               "h": 20
             }
           },
           {
             "id": "before-last-time",
             "box": {
-              "x": 53,
+              "x": 50,
               "y": 74,
-              "w": 131,
+              "w": 134,
               "h": 1
             }
           },
           {
             "id": "third-time",
             "box": {
-              "x": 53,
+              "x": 50,
               "y": 75,
-              "w": 131,
+              "w": 134,
               "h": 12
             }
           },
           {
             "id": "third-event",
             "box": {
-              "x": 53,
+              "x": 50,
               "y": 87,
-              "w": 131,
+              "w": 134,
               "h": 20
             }
           }
@@ -417,25 +417,25 @@
             "box": {
               "x": 8,
               "y": 32,
-              "w": 44,
+              "w": 36,
               "h": 14
             }
           },
           {
             "id": "first-event",
             "box": {
-              "x": 62,
+              "x": 50,
               "y": 29,
-              "w": 122,
+              "w": 134,
               "h": 21
             }
           },
           {
             "id": "between-times",
             "box": {
-              "x": 54,
+              "x": 46,
               "y": 25,
-              "w": 3,
+              "w": 1,
               "h": 53
             }
           },
@@ -444,25 +444,25 @@
             "box": {
               "x": 8,
               "y": 57,
-              "w": 44,
+              "w": 36,
               "h": 14
             }
           },
           {
             "id": "second-event",
             "box": {
-              "x": 62,
+              "x": 50,
               "y": 54,
-              "w": 122,
+              "w": 134,
               "h": 21
             }
           },
           {
             "id": "before-last-time",
             "box": {
-              "x": 54,
+              "x": 46,
               "y": 78,
-              "w": 3,
+              "w": 1,
               "h": 26
             }
           },
@@ -471,16 +471,16 @@
             "box": {
               "x": 8,
               "y": 82,
-              "w": 44,
+              "w": 36,
               "h": 14
             }
           },
           {
             "id": "third-event",
             "box": {
-              "x": 62,
+              "x": 50,
               "y": 79,
-              "w": 122,
+              "w": 134,
               "h": 23
             }
           }
@@ -620,9 +620,9 @@
           {
             "id": "second-time",
             "box": {
-              "x": 70,
+              "x": 67,
               "y": 33,
-              "w": 52,
+              "w": 51,
               "h": 13
             },
             "align": "center",
@@ -631,16 +631,16 @@
           {
             "id": "second-event",
             "box": {
-              "x": 70,
+              "x": 67,
               "y": 50,
-              "w": 52,
+              "w": 51,
               "h": 47
             }
           },
           {
             "id": "before-last-time",
             "box": {
-              "x": 125,
+              "x": 121,
               "y": 24,
               "w": 3,
               "h": 80
@@ -649,9 +649,9 @@
           {
             "id": "third-time",
             "box": {
-              "x": 132,
+              "x": 127,
               "y": 33,
-              "w": 52,
+              "w": 57,
               "h": 13
             },
             "align": "center",
@@ -660,9 +660,9 @@
           {
             "id": "third-event",
             "box": {
-              "x": 132,
+              "x": 127,
               "y": 50,
-              "w": 52,
+              "w": 57,
               "h": 47
             }
           }
@@ -687,7 +687,7 @@
             "box": {
               "x": 8,
               "y": 26,
-              "w": 79,
+              "w": 64,
               "h": 13
             }
           },
@@ -696,34 +696,34 @@
             "box": {
               "x": 8,
               "y": 40,
-              "w": 79,
+              "w": 64,
               "h": 27
             }
           },
           {
             "id": "between-times",
             "box": {
-              "x": 93,
+              "x": 74,
               "y": 26,
-              "w": 3,
+              "w": 1,
               "h": 41
             }
           },
           {
             "id": "second-time",
             "box": {
-              "x": 104,
+              "x": 110,
               "y": 26,
-              "w": 80,
+              "w": 74,
               "h": 13
             }
           },
           {
             "id": "second-event",
             "box": {
-              "x": 104,
+              "x": 110,
               "y": 40,
-              "w": 80,
+              "w": 74,
               "h": 27
             }
           },
@@ -748,9 +748,9 @@
           {
             "id": "third-event",
             "box": {
-              "x": 57,
+              "x": 51,
               "y": 78,
-              "w": 127,
+              "w": 133,
               "h": 25
             }
           }

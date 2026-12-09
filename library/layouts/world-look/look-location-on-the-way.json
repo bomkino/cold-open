@@ -6,7 +6,7 @@
   "purpose": "Show a scouted approach and a destination as two separate decisions.",
   "rationale": {
     "beat": "Show a scouted approach and a destination as two separate decisions.",
-    "why_this_composition": "The starting frame is low and open. The destination is held high to the right while a brief written turn at the lower right names the route’s limitation.",
+    "why_this_composition": "The approach is the first frame and the arrival is the second. The route note stays with both and names the condition that matters.",
     "use_when": "A performer, visitor or camera cannot simply arrive at the place where the scene begins.",
     "avoid_when": "Two picturesque views with no practical relationship create a route the reader cannot follow.",
     "pairs_with": [
@@ -37,7 +37,7 @@
     "locations",
     "access"
   ],
-  "soul": "Distance is built by moving upward from the near bank to the far place.",
+  "soul": "The reader can follow a route from the first public approach to the practical point of arrival.",
   "background": "paper",
   "layers": [
     {
@@ -48,9 +48,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 20,
-        "w": 84,
-        "h": 15
+        "y": 11,
+        "w": 160,
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
@@ -67,13 +67,13 @@
       "id": "approach",
       "box": {
         "x": 8,
-        "y": 37,
-        "w": 92,
-        "h": 62
+        "y": 30,
+        "w": 95,
+        "h": 52
       },
       "aspect": 1.85,
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "top",
       "fit": "cover",
       "focal": [
         0.5,
@@ -85,13 +85,13 @@
       "type": "image",
       "id": "destination",
       "box": {
-        "x": 106,
-        "y": 8,
-        "w": 78,
-        "h": 47
+        "x": 110,
+        "y": 30,
+        "w": 74,
+        "h": 46
       },
       "aspect": 1.66,
-      "align": "right",
+      "align": "left",
       "anchor": "top",
       "fit": "cover",
       "focal": [
@@ -107,10 +107,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 105,
-        "y": 58,
-        "w": 79,
-        "h": 44
+        "x": 8,
+        "y": 84,
+        "w": 154,
+        "h": 22
       },
       "align": "left",
       "anchor": "top",
@@ -124,20 +124,352 @@
     }
   ],
   "axes": {
-    "ratios": [
-      1.66,
-      1.85,
-      2.39
-    ],
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "The route still reads from the lower starting frame toward the higher arrival frame."
+    "rule": "Keep the approach before the destination, left to right or top to bottom. Preserve both native apertures and keep the route note in their reading path.",
+    "arrangements": [
+      {
+        "id": "step-across",
+        "name": "Approach first, threshold beside it",
+        "why": "Step down slightly from the wide approach to the arrival and keep the condition close below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 159,
+              "h": 14
+            }
+          },
+          {
+            "id": "approach",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 93,
+              "h": 51
+            }
+          },
+          {
+            "id": "destination",
+            "box": {
+              "x": 108,
+              "y": 36,
+              "w": 76,
+              "h": 46
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 169,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "brief-before-route",
+        "name": "Name the route before showing it",
+        "why": "Put the access condition immediately after the heading, then show the two views in travel order.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 169,
+              "h": 13
+            }
+          },
+          {
+            "id": "approach",
+            "box": {
+              "x": 8,
+              "y": 45,
+              "w": 95,
+              "h": 53
+            }
+          },
+          {
+            "id": "destination",
+            "box": {
+              "x": 110,
+              "y": 45,
+              "w": 74,
+              "h": 47
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 155,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "arrival-below",
+        "name": "Cross from the upper approach to the lower arrival",
+        "why": "Give each view its own level and keep the text within the crossing sequence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 159,
+              "h": 14
+            }
+          },
+          {
+            "id": "approach",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 84,
+              "h": 47
+            }
+          },
+          {
+            "id": "destination",
+            "box": {
+              "x": 99,
+              "y": 57,
+              "w": 85,
+              "h": 46
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 99,
+              "y": 25,
+              "w": 85,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "arrival-on-a-shared-line",
+        "name": "Approach and arrival on one reading line",
+        "why": "Emphasize the threshold on a shared frame line after the approach.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 161,
+              "h": 14
+            }
+          },
+          {
+            "id": "approach",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 83,
+              "h": 49
+            }
+          },
+          {
+            "id": "destination",
+            "box": {
+              "x": 100,
+              "y": 26,
+              "w": 84,
+              "h": 53
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 166,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-steps-in-one-column",
+        "name": "Approach above arrival",
+        "why": "Keep the start and finish in one vertical sequence and explain the route beside it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 100,
+              "y": 21,
+              "w": 84,
+              "h": 15
+            }
+          },
+          {
+            "id": "approach",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 80,
+              "h": 44
+            }
+          },
+          {
+            "id": "destination",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 76,
+              "h": 47
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 100,
+              "y": 39,
+              "w": 84,
+              "h": 58
+            }
+          }
+        ]
+      },
+      {
+        "id": "note-at-the-landing",
+        "name": "Arrival and its access note",
+        "why": "Show the wide approach first and attach the condition to the arrival frame.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 160,
+              "h": 14
+            }
+          },
+          {
+            "id": "approach",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 99,
+              "h": 55
+            }
+          },
+          {
+            "id": "destination",
+            "box": {
+              "x": 115,
+              "y": 29,
+              "w": 69,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 115,
+              "y": 65,
+              "w": 64,
+              "h": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-first-step",
+        "name": "Wide approach with an arrival detail",
+        "why": "Let the viewer follow the approach before checking the smaller arrival and its condition.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 160,
+              "h": 13
+            }
+          },
+          {
+            "id": "approach",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 111,
+              "h": 62
+            }
+          },
+          {
+            "id": "destination",
+            "box": {
+              "x": 126,
+              "y": 24,
+              "w": 58,
+              "h": 36
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 126,
+              "y": 62,
+              "w": 58,
+              "h": 44
+            }
+          }
+        ]
+      },
+      {
+        "id": "approach-noted",
+        "name": "Condition beside the approach",
+        "why": "Keep the route note under the starting frame while the arrival stays in the next column.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 15,
+              "y": 11,
+              "w": 163,
+              "h": 13
+            }
+          },
+          {
+            "id": "approach",
+            "box": {
+              "x": 15,
+              "y": 27,
+              "w": 90,
+              "h": 49
+            }
+          },
+          {
+            "id": "destination",
+            "box": {
+              "x": 112,
+              "y": 36,
+              "w": 72,
+              "h": 45
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 15,
+              "y": 77,
+              "w": 91,
+              "h": 29
+            }
+          }
+        ]
+      }
+    ]
   }
 }

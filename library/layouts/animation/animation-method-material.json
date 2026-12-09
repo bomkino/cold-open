@@ -6,13 +6,13 @@
   "purpose": "Show how a working material makes the finished action possible.",
   "rationale": {
     "beat": "Use when medium and production method tell the reader what kind of motion to expect.",
-    "why_this_composition": "An enlarged process image holds the edge, fiber or joint that makes the motion possible. A complete finished frame follows it at the splice. The text describes the method the reader has just seen at work.",
+    "why_this_composition": "The material close view and the complete finished frame meet on one edge. Grain, a joint, or a translucent seam stays large enough to compare.",
     "use_when": "Use when a close process image or scan can be paired with the matching effect in a whole finished frame.",
     "avoid_when": "A finished frame alone cannot establish what the actual material or process was. Match the result to a confirmed test.",
     "pairs_with": [
       "style-frame-action"
     ],
-    "teaches": "Separate art direction from the production process you have confirmed.",
+    "teaches": "Point to the same physical property in both views and state what process has actually been tested.",
     "precedent": [
       "original"
     ]
@@ -47,9 +47,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 11,
-        "w": 86,
-        "h": 18
+        "y": 8,
+        "w": 81,
+        "h": 16
       },
       "align": "left",
       "anchor": "top",
@@ -69,9 +69,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 32,
-        "w": 91,
-        "h": 72
+        "y": 28,
+        "w": 79,
+        "h": 73
       },
       "align": "left",
       "anchor": "top",
@@ -87,18 +87,18 @@
       "type": "image",
       "id": "material",
       "box": {
-        "x": 101,
-        "y": 0,
-        "w": 91,
-        "h": 59
+        "x": 99,
+        "y": 8,
+        "w": 85,
+        "h": 41
       },
       "aspect": 1.54,
-      "align": "right",
-      "anchor": "top",
+      "align": "left",
+      "anchor": "bottom",
       "fit": "cover",
       "focal": [
-        0.56,
-        0.52
+        0.69,
+        0.51
       ],
       "artDirection": "A cleared close original of the real working material and the hand or tool moving it. Protect the relevant joint, fold, or layer edge in the crop."
     },
@@ -106,15 +106,15 @@
       "type": "image",
       "id": "finished-style-frame",
       "box": {
-        "x": 101,
-        "y": 63,
-        "w": 91,
-        "h": 45
+        "x": 99,
+        "y": 51,
+        "w": 85,
+        "h": 50
       },
       "aspect": 1.85,
       "fit": "contain",
-      "align": "right",
-      "anchor": "bottom",
+      "align": "left",
+      "anchor": "top",
       "focal": [
         0.5,
         0.5
@@ -123,59 +123,197 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "ratios": [
-      0.95,
-      1,
-      1.33
-    ],
-    "rule": "Show the actual working material and its result. Keep the finished frame whole. Use a crop of the process image only when the maker approves the detail and the deciding gesture remains visible.",
+    "rule": "Put the working material before the complete finished frame. Keep both pictures close on a shared edge.",
     "arrangements": [
       {
         "id": "material-matches-motion",
         "name": "The material cuts to its result",
-        "why": "Show the decisive workbench detail immediately beside its result before the technical explanation.",
+        "why": "Place the material edge beside the complete frame with a single gutter. Read the technique beneath both.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 56,
-              "w": 49,
-              "h": 34
+              "y": 69,
+              "w": 69,
+              "h": 27
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 62,
-              "y": 53,
-              "w": 122,
-              "h": 51
+              "x": 82,
+              "y": 69,
+              "w": 102,
+              "h": 34
             }
           },
           {
             "id": "material",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 99,
-              "h": 50
+              "x": 8,
+              "y": 8,
+              "w": 77,
+              "h": 52
             },
-            "aspect": 2,
-            "align": "left",
-            "anchor": "top"
+            "aspect": 1.5,
+            "align": "right",
+            "anchor": "bottom"
           },
           {
             "id": "finished-style-frame",
             "box": {
-              "x": 102,
-              "y": 0,
-              "w": 90,
+              "x": 89,
+              "y": 8,
+              "w": 95,
+              "h": 52
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "method-before-cut",
+        "name": "The method before the frame pair",
+        "why": "Keep the two pictures on the same bottom edge and close at the seam after one clear statement of the method.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 75,
+              "h": 22
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 88,
+              "y": 8,
+              "w": 96,
+              "h": 36
+            }
+          },
+          {
+            "id": "material",
+            "box": {
+              "x": 9,
+              "y": 50,
+              "w": 84,
               "h": 50
+            },
+            "aspect": 1.68,
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "finished-style-frame",
+            "box": {
+              "x": 98,
+              "y": 50,
+              "w": 86,
+              "h": 50
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "process-at-the-left",
+        "name": "Process at the first edge",
+        "why": "Read the method on the right and compare the two pictures down a single edge on the left.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 111,
+              "y": 12,
+              "w": 73,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 111,
+              "y": 38,
+              "w": 73,
+              "h": 63
+            }
+          },
+          {
+            "id": "material",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 95,
+              "h": 41
+            },
+            "aspect": 2.25,
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "finished-style-frame",
+            "box": {
+              "x": 8,
+              "y": 52,
+              "w": 95,
+              "h": 50
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "finished-frame-held-low",
+        "name": "The finished effect follows under the note",
+        "why": "Put the material by the heading and the finished scene directly below toward the same edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 82,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 75,
+              "h": 73
+            }
+          },
+          {
+            "id": "material",
+            "box": {
+              "x": 96,
+              "y": 14,
+              "w": 88,
+              "h": 34
+            },
+            "aspect": 2.4,
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "finished-style-frame",
+            "box": {
+              "x": 96,
+              "y": 51,
+              "w": 88,
+              "h": 53
             },
             "aspect": 1.85,
             "align": "right",
@@ -184,50 +322,148 @@
         ]
       },
       {
-        "id": "method-before-cut",
-        "name": "The method before the frame pair",
-        "why": "Give the confirmed method the wider reading field, then match the process detail and result at the lower edge.",
+        "id": "compare-the-grain",
+        "name": "A bigger look at the working surface",
+        "why": "Use a larger close view when the grain or joint is doing the work. Keep its full result on the same reading edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 47,
-              "h": 37
+              "y": 6,
+              "w": 176,
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 60,
-              "y": 8,
-              "w": 124,
-              "h": 50
+              "x": 8,
+              "y": 23,
+              "w": 176,
+              "h": 22
             }
           },
           {
             "id": "material",
             "box": {
               "x": 0,
-              "y": 60,
+              "y": 50,
               "w": 103,
-              "h": 48
+              "h": 58
             },
-            "aspect": 2.15,
-            "align": "left",
+            "aspect": 1.8,
+            "align": "right",
             "anchor": "bottom"
           },
           {
             "id": "finished-style-frame",
             "box": {
-              "x": 106,
-              "y": 60,
-              "w": 86,
+              "x": 108,
+              "y": 50,
+              "w": 84,
+              "h": 58
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "material-inset-finish-wide",
+        "name": "Material inset with the finished frame alongside",
+        "why": "Use a broad frame for the finished action. The smaller material picture meets it at the last shared edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 176,
+              "h": 20
+            }
+          },
+          {
+            "id": "material",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 62,
               "h": 48
             },
-            "aspect": 1.8,
+            "aspect": 1.33,
             "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "finished-style-frame",
+            "box": {
+              "x": 75,
+              "y": 30,
+              "w": 109,
+              "h": 50
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "the-working-edge",
+        "name": "Two adjacent fields before the process note",
+        "why": "Put both pictures together high in the reading. Follow with the heading and a single column of process below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 176,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "material",
+            "box": {
+              "x": 32,
+              "y": 8,
+              "w": 63,
+              "h": 47
+            },
+            "aspect": 1.45,
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "finished-style-frame",
+            "box": {
+              "x": 100,
+              "y": 8,
+              "w": 85,
+              "h": 47
+            },
+            "aspect": 1.85,
+            "align": "left",
             "anchor": "bottom"
           }
         ]

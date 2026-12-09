@@ -23,3 +23,5 @@
 ## Example pages use one film
 
 2026-12-09. The opening review found parts of different sample films on individual library slides. The bank and site now compile the same fixture fields from named sample passages and choose authored pictures from that film. Separately written demonstration copy is marked as illustrative in the gallery. The original paste still drives a real user deck, and the source-specific arrangement can win only when the writing fits.
+
+- 2026-12-09 Keep source captions with the picture they describe and let the filmmaker paste them as named fields. A private casting claim carries its availability condition. Show the two actions at the Carbon hearing within the same episode. Use a companion still for the pool valve test, where the distance between the deck and the plant room is what the crew needs to rehearse. (Codex, overnight)

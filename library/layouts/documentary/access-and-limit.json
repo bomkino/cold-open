@@ -3,10 +3,10 @@
   "family": "documentary",
   "name": "The permissions boundary",
   "beat": "access",
-  "purpose": "Put agreed access and the limits on different sides of a real boundary.",
+  "purpose": "State the actual access terms and show the field question that remains.",
   "rationale": {
-    "beat": "Put agreed access and the limits on different sides of a real boundary.",
-    "why_this_composition": "The larger left field holds the people who have agreed to take part. The inset shaded field holds the actual limits at the same reading height, so a producer can scan both before making a promise.",
+    "beat": "Keep the scope of access, its conditions and the next field question legible.",
+    "why_this_composition": "The access agreement takes the main reading area. A compact field beside it holds the specific condition, permission or visit that remains open.",
     "use_when": "Use when the filmmaker supplies access terms and an explicit limit or pending permission.",
     "avoid_when": "Use a continuous access statement when the limitations have to stay in the agreement sentence.",
     "pairs_with": [
@@ -38,17 +38,17 @@
     "documentary",
     "copy-gated"
   ],
-  "soul": "The boundary shows what the filmmaker can promise without making the limit feel like small print.",
+  "soul": "One compact field marks the next access question while the terms keep the main reading position.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
       "id": "limit-rule",
       "box": {
-        "x": 111,
-        "y": 15,
-        "w": 81,
-        "h": 78
+        "x": 119,
+        "y": 34,
+        "w": 65,
+        "h": 21
       },
       "shape": "rect",
       "color": "accent"
@@ -58,12 +58,12 @@
       "id": "page-heading",
       "beat": "page-heading",
       "role": "title",
-      "color": "ink-muted",
+      "color": "ink",
       "box": {
         "x": 8,
-        "y": 14,
-        "w": 100,
-        "h": 12
+        "y": 18,
+        "w": 103,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
@@ -83,9 +83,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 36,
-        "w": 96,
-        "h": 50
+        "y": 34,
+        "w": 104,
+        "h": 60
       },
       "align": "left",
       "anchor": "top",
@@ -101,19 +101,19 @@
       "type": "text",
       "id": "access-limit",
       "beat": "access-limits",
-      "role": "subtitle",
+      "role": "body",
       "color": "accent-ink",
       "box": {
-        "x": 118,
-        "y": 35,
-        "w": 66,
-        "h": 52
+        "x": 124,
+        "y": 36,
+        "w": 55,
+        "h": 17
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
-        "maxWords": 40,
+        "maxWords": 27,
         "placeholder": "Say what remains to do, verify or ask.",
         "example": "Still need to walk both stops.",
         "caveat": "Keep pending access distinct from anything already agreed."
@@ -125,87 +125,191 @@
       false,
       true
     ],
-    "rule": "Keep the supported limit wholly inside its accent field.",
+    "rule": "Keep the more consequential terms in the main reading area and group the open condition with the agreement.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Wide qualification",
-        "why": "Give the limit more width when its condition needs exact wording.",
+        "name": "Terms and next check",
+        "why": "Put the access terms and the compact field at the same reading height.",
         "layers": [
           {
-            "id": "limit-rule",
+            "id": "page-heading",
             "box": {
-              "x": 101,
-              "y": 11,
-              "w": 91,
-              "h": 88
+              "x": 8,
+              "y": 10,
+              "w": 100,
+              "h": 12
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 35,
-              "w": 86,
-              "h": 58
+              "y": 26,
+              "w": 108,
+              "h": 65
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 123,
+              "y": 26,
+              "w": 61,
+              "h": 25
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 110,
-              "y": 34,
-              "w": 74,
-              "h": 58
+              "x": 128,
+              "y": 28,
+              "w": 51,
+              "h": 21
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Offset boundary",
-        "why": "Move the limit into a separate inset at the shared reading height.",
+        "name": "Inset agreement and next check",
+        "why": "Keep the permission and next check together in a composed inset.",
         "layers": [
           {
-            "id": "limit-rule",
+            "id": "page-heading",
             "box": {
-              "x": 111,
-              "y": 23,
-              "w": 73,
-              "h": 71
-            }
-          },
-          {
-            "id": "access-limit",
-            "box": {
-              "x": 119,
-              "y": 40,
-              "w": 57,
-              "h": 47
+              "x": 18,
+              "y": 21,
+              "w": 87,
+              "h": 12
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
+              "x": 18,
+              "y": 37,
+              "w": 90,
+              "h": 57
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 115,
+              "y": 37,
+              "w": 62,
+              "h": 27
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 120,
               "y": 39,
-              "w": 96,
-              "h": 48
+              "w": 52,
+              "h": 23
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Read down to the condition",
-        "why": "The boundary becomes a second horizontal field and the agreement reads first.",
+        "name": "Permission with its short follow-up",
+        "why": "Give the terms a broad run and put the follow-up directly below.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 14,
-              "w": 100,
+              "w": 36,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 49,
+              "y": 14,
+              "w": 133,
+              "h": 37
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 49,
+              "y": 54,
+              "w": 98,
+              "h": 21
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 54,
+              "y": 56,
+              "w": 88,
+              "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "provisional-at-the-foot",
+        "name": "Agreement first",
+        "why": "Read the access terms before the final check, using the same left edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 13,
+              "y": 12,
+              "w": 155,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 13,
+              "y": 29,
+              "w": 155,
+              "h": 28
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 13,
+              "y": 60,
+              "w": 107,
+              "h": 21
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 19,
+              "y": 62,
+              "w": 95,
+              "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "long-permission-narrow-limit",
+        "name": "Longer terms with a compact question",
+        "why": "Keep the short follow-up beside a longer statement of what the filmmaker can do.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 104,
               "h": 13
             }
           },
@@ -213,328 +317,156 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 28,
-              "w": 174,
-              "h": 36
-            }
-          },
-          {
-            "id": "limit-rule",
-            "box": {
-              "x": 0,
-              "y": 66,
-              "w": 192,
-              "h": 42
-            }
-          },
-          {
-            "id": "access-limit",
-            "box": {
-              "x": 8,
-              "y": 72,
-              "w": 172,
-              "h": 29
-            }
-          }
-        ]
-      },
-      {
-        "id": "provisional-at-the-foot",
-        "name": "Limit after the agreement",
-        "why": "Establish who has already agreed and let the outstanding condition read as the next gate.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 174,
-              "h": 17
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 29,
-              "w": 143,
-              "h": 37
-            }
-          },
-          {
-            "id": "limit-rule",
-            "box": {
-              "x": 8,
-              "y": 69,
-              "w": 176,
-              "h": 34
-            }
-          },
-          {
-            "id": "access-limit",
-            "box": {
-              "x": 15,
-              "y": 74,
-              "w": 161,
-              "h": 24
-            }
-          }
-        ]
-      },
-      {
-        "id": "check-the-limit-first",
-        "name": "Limit above the access note",
-        "why": "Use the upper field when unresolved access governs whether the rest of the proposal can proceed.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 57,
-              "w": 175,
-              "h": 17
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 77,
-              "w": 173,
-              "h": 29
-            }
-          },
-          {
-            "id": "limit-rule",
-            "box": {
-              "x": 8,
-              "y": 7,
-              "w": 176,
-              "h": 44
-            }
-          },
-          {
-            "id": "access-limit",
-            "box": {
-              "x": 15,
-              "y": 14,
-              "w": 163,
-              "h": 33
-            }
-          }
-        ]
-      },
-      {
-        "id": "long-permission-narrow-limit",
-        "name": "Long access note beside one limit",
-        "why": "Give the existing permission more detail and isolate one concise condition toward the lower edge.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 10,
-              "w": 112,
-              "h": 17
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 32,
-              "w": 107,
-              "h": 66
-            }
-          },
-          {
-            "id": "limit-rule",
-            "box": {
-              "x": 122,
-              "y": 48,
-              "w": 62,
-              "h": 54
-            }
-          },
-          {
-            "id": "access-limit",
-            "box": {
-              "x": 128,
-              "y": 54,
-              "w": 50,
-              "h": 41
-            }
-          }
-        ]
-      },
-      {
-        "id": "permission-and-limit-high",
-        "name": "Access begins beside a tall condition",
-        "why": "Start both parts high when a coordinator needs to study the condition in detail alongside the current scope.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 13,
-              "w": 76,
-              "h": 18
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 34,
-              "w": 76,
+              "y": 27,
+              "w": 109,
               "h": 68
             }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 92,
-              "y": 0,
-              "w": 100,
-              "h": 108
+              "x": 125,
+              "y": 40,
+              "w": 59,
+              "h": 28
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 100,
-              "y": 30,
-              "w": 84,
-              "h": 62
+              "x": 130,
+              "y": 42,
+              "w": 49,
+              "h": 24
             }
           }
         ]
       },
       {
         "id": "left-limit-right-scope",
-        "name": "Limit at the entry edge",
-        "why": "Give the restriction first reading position without moving its qualification into the current permission statement.",
+        "name": "Access terms to the right",
+        "why": "Set the question just beside the full terms, below the heading.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 96,
-              "y": 10,
-              "w": 88,
-              "h": 17
+              "x": 82,
+              "y": 15,
+              "w": 102,
+              "h": 12
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 96,
-              "y": 34,
-              "w": 88,
-              "h": 66
+              "x": 82,
+              "y": 31,
+              "w": 102,
+              "h": 62
             }
           },
           {
             "id": "limit-rule",
             "box": {
               "x": 8,
-              "y": 22,
-              "w": 79,
-              "h": 71
+              "y": 31,
+              "w": 64,
+              "h": 23
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 17,
-              "y": 34,
-              "w": 62,
-              "h": 51
+              "x": 13,
+              "y": 33,
+              "w": 54,
+              "h": 19
             }
           }
         ]
       },
       {
         "id": "short-window",
-        "name": "One announced condition beside the title",
-        "why": "Show the status and limit in the upper band, then leave a full measure below for the access already supported.",
+        "name": "Follow-up beside the permission",
+        "why": "Move the short follow-up nearer the end of the access statement.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 11,
-              "w": 63,
-              "h": 17
+              "x": 14,
+              "y": 22,
+              "w": 98,
+              "h": 12
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 56,
-              "w": 174,
-              "h": 47
+              "x": 14,
+              "y": 39,
+              "w": 101,
+              "h": 60
             }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 80,
-              "y": 7,
-              "w": 104,
-              "h": 43
+              "x": 121,
+              "y": 43,
+              "w": 63,
+              "h": 25
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 87,
-              "y": 12,
-              "w": 89,
-              "h": 33
+              "x": 126,
+              "y": 45,
+              "w": 53,
+              "h": 21
             }
           }
         ]
       },
       {
         "id": "condition-in-a-window",
-        "name": "The limit sits inside the working area",
-        "why": "Put a bounded limit into view alongside one continuous account of the existing scope.",
+        "name": "Terms above the remaining condition",
+        "why": "Give a fuller access statement the upper reading position and put the condition beneath it.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 175,
-              "h": 17
+              "y": 10,
+              "w": 162,
+              "h": 12
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 36,
-              "w": 88,
-              "h": 67
+              "y": 27,
+              "w": 163,
+              "h": 38
             }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 104,
-              "y": 32,
-              "w": 74,
-              "h": 58
+              "x": 8,
+              "y": 68,
+              "w": 124,
+              "h": 21
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 111,
-              "y": 39,
-              "w": 60,
-              "h": 44
+              "x": 14,
+              "y": 70,
+              "w": 112,
+              "h": 15
             }
           }
         ]

@@ -6,7 +6,7 @@
   "purpose": "A short first request owns the upper area.",
   "rationale": {
     "beat": "Use only when the writer actually has a primary ask and a smaller next step.",
-    "why_this_composition": "A short first request owns the upper area. Longer copy can explain the first decision before a second field gives an attainable follow-up.",
+    "why_this_composition": "The first read gives the primary decision in larger type. The smaller action follows on the same edge, on a lower line, or in a right-hand field.",
     "use_when": "Use only when the writer actually has a primary ask and a smaller next step.",
     "avoid_when": "Avoid inserting a second ask to fill an empty field.",
     "pairs_with": [
@@ -125,11 +125,7 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Give the commitment the larger type and the first reading position. Set the smaller action where the reader can find it on a second pass.",
+    "rule": "Read the primary request before the secondary next step. Preserve that order on every arrangement.",
     "arrangements": [
       {
         "id": "two-asks-sides",
@@ -218,35 +214,35 @@
             "box": {
               "x": 8,
               "y": 16,
-              "w": 48,
+              "w": 42,
               "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 64,
+              "x": 56,
               "y": 16,
-              "w": 120,
-              "h": 46
+              "w": 128,
+              "h": 53
             }
           },
           {
             "id": "ask-rule",
             "box": {
-              "x": 64,
-              "y": 65,
-              "w": 120,
+              "x": 56,
+              "y": 72,
+              "w": 128,
               "h": 1
             }
           },
           {
             "id": "next-step",
             "box": {
-              "x": 64,
-              "y": 74,
-              "w": 112,
-              "h": 24
+              "x": 56,
+              "y": 80,
+              "w": 121,
+              "h": 20
             }
           }
         ]
@@ -425,6 +421,49 @@
             },
             "align": "center",
             "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "two-asks-finish-on-the-action",
+        "name": "One decision and a lower finishing line",
+        "why": "Use a broad first measure for the commitment. A short divider and lower reading line give the next step a clear place to close.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 16,
+              "y": 13,
+              "w": 159,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 16,
+              "y": 31,
+              "w": 158,
+              "h": 42
+            }
+          },
+          {
+            "id": "ask-rule",
+            "box": {
+              "x": 105,
+              "y": 78,
+              "w": 77,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-step",
+            "box": {
+              "x": 105,
+              "y": 86,
+              "w": 77,
+              "h": 15
+            }
           }
         ]
       }

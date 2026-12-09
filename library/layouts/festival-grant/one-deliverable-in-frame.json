@@ -50,12 +50,12 @@
         "h": 64
       },
       "aspect": 1.85,
-      "align": "center",
-      "anchor": "center",
+      "align": "left",
+      "anchor": "bottom",
       "fit": "contain",
       "focal": [
-        0.5,
-        0.5
+        0,
+        1
       ],
       "artDirection": "One original support item shown in full, without interface chrome."
     },
@@ -67,9 +67,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 79,
-        "w": 167,
-        "h": 22
+        "y": 75,
+        "w": 74,
+        "h": 25
       },
       "align": "left",
       "anchor": "top",
@@ -93,7 +93,7 @@
       "top",
       "bottom"
     ],
-    "rule": "Contain the support item and leave its description adjacent.",
+    "rule": "Keep the support item in full. Align the description to the visible image edge at every aperture.",
     "arrangements": [
       {
         "id": "support-side-reading",
@@ -108,14 +108,20 @@
               "w": 112,
               "h": 92
             },
-            "aspect": 1.33
+            "aspect": 1.33,
+            "align": "right",
+            "anchor": "center",
+            "focal": [
+              1,
+              0.5
+            ]
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 130,
+              "x": 126,
               "y": 39,
-              "w": 54,
+              "w": 58,
               "h": 49
             },
             "anchor": "center"
@@ -130,7 +136,7 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 15,
+              "x": 8,
               "y": 11,
               "w": 163,
               "h": 18
@@ -144,7 +150,12 @@
               "w": 176,
               "h": 67
             },
-            "aspect": 1.85
+            "aspect": 1.85,
+            "anchor": "top",
+            "focal": [
+              0,
+              0
+            ]
           }
         ]
       }

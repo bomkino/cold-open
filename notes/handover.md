@@ -16,7 +16,7 @@
 - Overnight work is on `codex/overnight-1`. The current task and evidence live in `codex/STATE.md`.
 - Paste, beat assignment, fit, editable PowerPoint and PDF all run in the browser. The site build is in `public/`; the current public Pages placeholder stays on `main`.
 - Verified during the run: a full 60-case native PowerPoint QA matrix, all nine site routes at four widths, and full master fit across all 26 pairs and three sizes. Refresh these after bank and art changes.
-- Current proof: eight first-five opening sequences, 347 reviewed original stills, and 175 authored masters and 1,780 retained alternatives. The live sample binds authored geometry and source-specific pictures in `library/images/deck-art.json`. The family reviews are in revision. Each of the eight sample openings passed its independent reading. The gallery previews use each example film’s paper and type.
+- Current proof: eight first-five opening sequences, 351 reviewed original stills, and 175 authored masters and 1,636 retained alternatives. The live sample binds authored geometry and source-specific pictures in `library/images/deck-art.json`. The family reviews are in revision. Each of the eight sample openings passed its independent reading. The gallery previews use each example film’s paper and type.
 
 ## Rules that must survive
 

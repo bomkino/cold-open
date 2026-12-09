@@ -3,17 +3,17 @@
   "family": "series",
   "name": "Two stories inside one episode",
   "beat": "episode",
-  "purpose": "Show how two episode threads affect each other.",
+  "purpose": "Show two concurrent actions in one episode and how they affect one another.",
   "rationale": {
     "beat": "One episode tracks two actions in parallel that eventually affect one another.",
-    "why_this_composition": "One passage reads down from the upper left. The other enters below the shared divider in the right-hand field. The open corners reserve space for each thread to start in its own terms.",
-    "use_when": "Use when the author describes the two threads separately and their relationship matters by the end.",
-    "avoid_when": "Use a single column for one thread that simply changes location.",
+    "why_this_composition": "Each pictured action stays with its own passage. Shared picture proportions let the reader compare the threads at the point where they meet.",
+    "use_when": "Use for two actions in the same episode whose relation changes what happens in the scene.",
+    "avoid_when": "Choose the episode guide for actions that belong to different episodes.",
     "pairs_with": [
       "episode-open-and-turn",
       "series-engine-pressure"
     ],
-    "teaches": "Keep each supplied thread in order and identify where their actions meet.",
+    "teaches": "Keep each supplied thread with its own frame and show where the two actions meet.",
     "precedent": [
       "FD-05",
       "FD-11"
@@ -31,7 +31,7 @@
     "series",
     "episode"
   ],
-  "soul": "The divider marks one shared episode while the offset starts keep two stories legible.",
+  "soul": "The reader can move from one action to its consequence without leaving the episode.",
   "background": "paper",
   "layers": [
     {
@@ -41,10 +41,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 113,
-        "y": 12,
-        "w": 71,
-        "h": 23
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
@@ -64,9 +64,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 15,
-        "w": 100,
-        "h": 39
+        "y": 62,
+        "w": 83,
+        "h": 44
       },
       "align": "left",
       "anchor": "top",
@@ -74,18 +74,18 @@
         "minWords": 1,
         "maxWords": 54,
         "placeholder": "Describe the episode’s first authored thread.",
-        "example": "Mera asks for a hearing on the new street while its houses still have numbers anyone can change. The residents carry out chairs to hear her read two versions of the register.",
-        "caveat": "Use the whole first thread through the point where it meets the other."
+        "example": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree.",
+        "caveat": "Describe the first action in this episode and keep it with the still that shows it."
       }
     },
     {
       "type": "shape",
       "id": "episode-join",
       "box": {
-        "x": 8,
-        "y": 54,
-        "w": 176,
-        "h": 1
+        "x": 93,
+        "y": 21,
+        "w": 1,
+        "h": 39
       },
       "shape": "rect",
       "color": "rule"
@@ -97,10 +97,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 76,
+        "x": 96,
         "y": 62,
-        "w": 105,
-        "h": 40
+        "w": 88,
+        "h": 44
       },
       "align": "left",
       "anchor": "top",
@@ -108,9 +108,47 @@
         "minWords": 1,
         "maxWords": 59,
         "placeholder": "Describe the concurrent thread and how it meets the first.",
-        "example": "Ula brings the forwarding addresses from the post room. When she starts reading aloud, Noll sets down a third list with the unfinished house numbers on it.",
-        "caveat": "Use this slot for an actual second action. Keep the split at the writer’s boundary."
+        "example": "When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it.",
+        "caveat": "Keep the split at the writer’s boundary. Give each entry an action that can be followed on its own."
       }
+    },
+    {
+      "type": "image",
+      "id": "first-thread-frame",
+      "box": {
+        "x": 8,
+        "y": 21,
+        "w": 83,
+        "h": 39
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show one action in the shared episode as it happens. Choose a still that reads alongside the first passage."
+    },
+    {
+      "type": "image",
+      "id": "second-thread-frame",
+      "box": {
+        "x": 96,
+        "y": 21,
+        "w": 88,
+        "h": 39
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the concurrent action and what it sets in motion. Keep it in the same episode and select a still that reads with the second passage."
     }
   ],
   "axes": {
@@ -119,98 +157,55 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the two reading starts staggered and preserve their sequence.",
+    "rule": "Keep each editable passage beside its own still and reserve equal weight for concurrent actions unless one supplies the consequence.",
     "arrangements": [
       {
         "id": "tracks-in-parallel",
-        "name": "The threads in parallel",
-        "why": "Align the two concurrent actions for easy comparison when the reader already knows the episode’s timeline.",
+        "name": "Two views above their accounts",
+        "why": "Start with an even pair of frames, then keep the shared heading and both accounts on a common reading line.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 165,
-              "h": 17
-            }
-          },
-          {
-            "id": "first-thread",
-            "box": {
-              "x": 8,
-              "y": 34,
-              "w": 81,
-              "h": 65
+              "y": 49,
+              "w": 176,
+              "h": 12
             }
           },
           {
             "id": "episode-join",
             "box": {
-              "x": 95,
-              "y": 32,
+              "x": 93,
+              "y": 8,
               "w": 1,
-              "h": 68
+              "h": 38
             }
           },
           {
-            "id": "second-thread",
+            "id": "first-thread-frame",
             "box": {
-              "x": 104,
-              "y": 34,
-              "w": 80,
-              "h": 65
+              "x": 8,
+              "y": 8,
+              "w": 83,
+              "h": 38
+            }
+          },
+          {
+            "id": "second-thread-frame",
+            "box": {
+              "x": 96,
+              "y": 8,
+              "w": 88,
+              "h": 38
             }
           }
         ]
       },
       {
         "id": "tracks-on-one-spine",
-        "name": "One thread then the other",
-        "why": "Keep two wide passages on one reading edge when each thread has its own path into the shared ending.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 46,
-              "h": 33
-            }
-          },
-          {
-            "id": "first-thread",
-            "box": {
-              "x": 60,
-              "y": 10,
-              "w": 124,
-              "h": 40
-            }
-          },
-          {
-            "id": "episode-join",
-            "box": {
-              "x": 60,
-              "y": 54,
-              "w": 124,
-              "h": 1
-            }
-          },
-          {
-            "id": "second-thread",
-            "box": {
-              "x": 60,
-              "y": 59,
-              "w": 124,
-              "h": 43
-            }
-          }
-        ]
-      },
-      {
-        "id": "two-wide-tracks",
-        "name": "One cut between complete tracks",
-        "why": "Give both strands a long uninterrupted measure and let the cut register the moment the second strand answers the first.",
+        "name": "Two matched rows",
+        "why": "Keep the two views on one visual edge when each account needs a longer measure.",
         "layers": [
           {
             "id": "page-heading",
@@ -218,25 +213,86 @@
               "x": 8,
               "y": 7,
               "w": 176,
-              "h": 15
+              "h": 11
             }
           },
           {
             "id": "first-thread",
             "box": {
-              "x": 8,
-              "y": 26,
-              "w": 176,
-              "h": 25
+              "x": 76,
+              "y": 25,
+              "w": 108,
+              "h": 32
             }
           },
           {
             "id": "episode-join",
             "box": {
-              "x": 0,
-              "y": 55,
-              "w": 192,
-              "h": 4
+              "x": 8,
+              "y": 59,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-thread",
+            "box": {
+              "x": 76,
+              "y": 65,
+              "w": 108,
+              "h": 36
+            }
+          },
+          {
+            "id": "first-thread-frame",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 61,
+              "h": 36
+            }
+          },
+          {
+            "id": "second-thread-frame",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 61,
+              "h": 37
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-wide-tracks",
+        "name": "Pictures on opposite sides",
+        "why": "Keep a long reading measure for each account and lead the eye between the two actions.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 11
+            }
+          },
+          {
+            "id": "first-thread",
+            "box": {
+              "x": 87,
+              "y": 21,
+              "w": 97,
+              "h": 38
+            }
+          },
+          {
+            "id": "episode-join",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 176,
+              "h": 1
             }
           },
           {
@@ -244,144 +300,201 @@
             "box": {
               "x": 8,
               "y": 65,
-              "w": 176,
-              "h": 39
+              "w": 97,
+              "h": 38
+            }
+          },
+          {
+            "id": "first-thread-frame",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 72,
+              "h": 38
+            }
+          },
+          {
+            "id": "second-thread-frame",
+            "box": {
+              "x": 112,
+              "y": 64,
+              "w": 72,
+              "h": 38
             }
           }
         ]
       },
       {
         "id": "the-broader-reply",
-        "name": "The wider field belongs to the second thread",
-        "why": "Set the first thread in a short standing field and let the second unfold in a broader reading space when the responses are unequal.",
+        "name": "More space for the consequence",
+        "why": "Give the second view and passage more room when its response changes the course of the scene.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 78,
-              "y": 7,
-              "w": 106,
-              "h": 15
-            }
-          },
           {
             "id": "first-thread",
             "box": {
               "x": 8,
-              "y": 20,
-              "w": 58,
-              "h": 83
+              "y": 56,
+              "w": 68,
+              "h": 49
             }
           },
           {
             "id": "episode-join",
             "box": {
-              "x": 70,
-              "y": 0,
-              "w": 4,
-              "h": 108
+              "x": 85,
+              "y": 22,
+              "w": 1,
+              "h": 78
             }
           },
           {
             "id": "second-thread",
             "box": {
-              "x": 81,
-              "y": 29,
-              "w": 103,
-              "h": 75
-            },
-            "anchor": "center"
+              "x": 90,
+              "y": 62,
+              "w": 94,
+              "h": 42
+            }
+          },
+          {
+            "id": "first-thread-frame",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 74,
+              "h": 34
+            }
+          },
+          {
+            "id": "second-thread-frame",
+            "box": {
+              "x": 90,
+              "y": 21,
+              "w": 94,
+              "h": 39
+            }
           }
         ]
       },
       {
         "id": "title-on-the-turn",
-        "name": "The title lands at the turn",
-        "why": "Come into the first strand directly and keep the section heading at the cut where the second thread takes attention.",
+        "name": "Name the meeting beneath the tracks",
+        "why": "Read both views and their passages first when the section name describes where the actions meet.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 64,
-              "w": 48,
-              "h": 32
+              "y": 90,
+              "w": 176,
+              "h": 13
             }
           },
           {
             "id": "first-thread",
             "box": {
               "x": 8,
-              "y": 11,
-              "w": 165,
-              "h": 39
+              "y": 44,
+              "w": 83,
+              "h": 43
             }
           },
           {
             "id": "episode-join",
             "box": {
-              "x": 0,
-              "y": 56,
-              "w": 192,
-              "h": 4
+              "x": 93,
+              "y": 8,
+              "w": 1,
+              "h": 33
             }
           },
           {
             "id": "second-thread",
             "box": {
-              "x": 65,
-              "y": 64,
-              "w": 119,
-              "h": 40
+              "x": 96,
+              "y": 44,
+              "w": 88,
+              "h": 43
+            }
+          },
+          {
+            "id": "first-thread-frame",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 83,
+              "h": 33
+            }
+          },
+          {
+            "id": "second-thread-frame",
+            "box": {
+              "x": 96,
+              "y": 8,
+              "w": 88,
+              "h": 33
             }
           }
         ]
       },
       {
         "id": "facing-two-readings",
-        "name": "Two tracks that face the common cut",
-        "why": "Let the two passages face the same join when their apparent separation makes the eventual meeting clear.",
+        "name": "Two passages above their pictures",
+        "why": "Lead with the author’s account of each action when the stills confirm how those actions meet.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 7,
               "w": 176,
-              "h": 15
-            },
-            "align": "center",
-            "anchor": "center"
+              "h": 11
+            }
           },
           {
             "id": "first-thread",
             "box": {
               "x": 8,
-              "y": 29,
-              "w": 79,
-              "h": 72
-            },
-            "align": "right",
-            "anchor": "center"
+              "y": 23,
+              "w": 83,
+              "h": 46
+            }
           },
           {
             "id": "episode-join",
             "box": {
-              "x": 94,
-              "y": 26,
-              "w": 4,
-              "h": 77
+              "x": 93,
+              "y": 22,
+              "w": 1,
+              "h": 41
             }
           },
           {
             "id": "second-thread",
             "box": {
-              "x": 105,
-              "y": 29,
-              "w": 79,
-              "h": 72
-            },
-            "anchor": "center"
+              "x": 96,
+              "y": 23,
+              "w": 88,
+              "h": 46
+            }
+          },
+          {
+            "id": "first-thread-frame",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 83,
+              "h": 32
+            }
+          },
+          {
+            "id": "second-thread-frame",
+            "box": {
+              "x": 96,
+              "y": 72,
+              "w": 88,
+              "h": 32
+            }
           }
         ]
       }

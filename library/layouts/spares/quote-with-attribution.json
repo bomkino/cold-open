@@ -6,7 +6,7 @@
   "purpose": "Let the reader hear one exact line, then identify its speaker and source without guesswork.",
   "rationale": {
     "beat": "Use an exact line whose source, speaker and context the maker can name.",
-    "why_this_composition": "The quotation has its own voice-scale type. A quieter credit sets off the actual speaker and work in a secondary reading position.",
+    "why_this_composition": "A quieter credit follows the exact words on the same reading edge. The line between them stays short and close.",
     "use_when": "A participant’s own words, dialogue or a passage from an approved source says something the pitch needs.",
     "avoid_when": "A character’s line can establish voice when it retains its fictional attribution. An endorsement needs its own verified source and context.",
     "pairs_with": [
@@ -48,13 +48,13 @@
       "role": "display",
       "color": "paper",
       "box": {
-        "x": 12,
-        "y": 24,
-        "w": 157,
-        "h": 45
+        "x": 16,
+        "y": 10,
+        "w": 160,
+        "h": 49
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 32,
@@ -67,9 +67,9 @@
       "type": "shape",
       "id": "source-edge",
       "box": {
-        "x": 106,
-        "y": 73,
-        "w": 40,
+        "x": 16,
+        "y": 62,
+        "w": 43,
         "h": 1
       },
       "shape": "rect",
@@ -82,10 +82,10 @@
       "role": "credits",
       "color": "paper",
       "box": {
-        "x": 106,
-        "y": 78,
-        "w": 76,
-        "h": 20
+        "x": 16,
+        "y": 66,
+        "w": 160,
+        "h": 19
       },
       "align": "left",
       "anchor": "top",
@@ -99,43 +99,38 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep exact words and their source in distinct registers and a single reading path.",
+    "rule": "Read the quotation before its source. Align both registers to one edge and keep the credit within the immediate reading group.",
     "arrangements": [
       {
         "id": "source-kept-near",
-        "name": "Source directly beneath",
-        "why": "Read the line and credit quickly when the quotation is brief.",
+        "name": "An upper-left quotation",
+        "why": "Place the exact line high and follow it with the quieter credit on the same edge.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
-              "x": 18,
-              "y": 18,
-              "w": 156,
-              "h": 49
-            },
-            "anchor": "bottom"
-          },
-          {
-            "id": "attribution",
-            "box": {
-              "x": 18,
-              "y": 74,
-              "w": 153,
-              "h": 20
+              "x": 8,
+              "y": 6,
+              "w": 172,
+              "h": 35
             }
           },
           {
             "id": "source-edge",
             "box": {
-              "x": 18,
-              "y": 70,
-              "w": 53,
-              "h": 1
+              "x": 8,
+              "y": 44,
+              "w": 37,
+              "h": 2
+            }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 172,
+              "h": 17
             }
           }
         ]
@@ -143,174 +138,209 @@
       {
         "id": "quotation-low",
         "name": "Quotation after quiet",
-        "why": "Let a line arrive low on the page with an immediately following credit.",
+        "why": "Let the words arrive low. Follow immediately with the credit on the same edge.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 39,
-              "w": 166,
+              "y": 36,
+              "w": 176,
               "h": 47
-            },
-            "anchor": "bottom"
-          },
-          {
-            "id": "attribution",
-            "box": {
-              "x": 8,
-              "y": 91,
-              "w": 166,
-              "h": 14
             }
           },
           {
             "id": "source-edge",
             "box": {
               "x": 8,
-              "y": 88,
-              "w": 176,
+              "y": 86,
+              "w": 63,
               "h": 1
+            }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 176,
+              "h": 15
             }
           }
         ]
       },
       {
         "id": "outside-speech",
-        "name": "Source at the outer edge",
-        "why": "Separate a continuous quotation from bibliographic context without losing the path between them.",
+        "name": "A narrow reading field",
+        "why": "Give a line room to break deliberately in a narrower field. The original source follows the last line directly.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 24,
-              "w": 112,
-              "h": 60
-            }
-          },
-          {
-            "id": "attribution",
-            "box": {
-              "x": 130,
-              "y": 48,
-              "w": 54,
-              "h": 35
+              "x": 28,
+              "y": 8,
+              "w": 107,
+              "h": 43
             }
           },
           {
             "id": "source-edge",
             "box": {
-              "x": 124,
-              "y": 22,
-              "w": 1,
-              "h": 63
-            }
-          }
-        ]
-      },
-      {
-        "id": "name-speaker-first",
-        "name": "Source introduces the voice",
-        "why": "Begin with the speaker and source when an oral history or scene needs that context first.",
-        "layers": [
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 30,
-              "y": 33,
-              "w": 147,
-              "h": 63
-            }
-          },
-          {
-            "id": "attribution",
-            "box": {
-              "x": 8,
-              "y": 10,
-              "w": 169,
-              "h": 15
-            }
-          },
-          {
-            "id": "source-edge",
-            "box": {
-              "x": 8,
-              "y": 28,
-              "w": 176,
+              "x": 28,
+              "y": 54,
+              "w": 49,
               "h": 1
+            }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 28,
+              "y": 58,
+              "w": 120,
+              "h": 19
             }
           }
         ]
       },
       {
         "id": "centered-voice",
-        "name": "Voice in the center",
-        "why": "Let both registers settle on a shared center when a short line should carry a quiet page.",
+        "name": "Voice from the center",
+        "why": "Center the quote and credit together to hold a short statement in quiet.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 17,
+              "y": 11,
               "w": 176,
-              "h": 49
-            },
-            "align": "center"
-          },
-          {
-            "id": "attribution",
-            "box": {
-              "x": 35,
-              "y": 74,
-              "w": 122,
-              "h": 18
+              "h": 41
             },
             "align": "center"
           },
           {
             "id": "source-edge",
             "box": {
-              "x": 77,
-              "y": 69,
-              "w": 38,
+              "x": 75,
+              "y": 55,
+              "w": 42,
               "h": 1
             }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 25,
+              "y": 59,
+              "w": 142,
+              "h": 20
+            },
+            "align": "center"
           }
         ]
       },
       {
         "id": "voice-across-the-gutter",
-        "name": "A source line at the foot",
-        "why": "Give a quoted passage reading room while the source tucks into the far corner.",
+        "name": "Words on the far edge",
+        "why": "Let the words arrive across the page. Keep the credit attached to that same distant edge.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
-              "x": 21,
-              "y": 10,
-              "w": 154,
-              "h": 66
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "attribution",
-            "box": {
-              "x": 101,
-              "y": 87,
-              "w": 83,
-              "h": 17
+              "x": 24,
+              "y": 13,
+              "w": 160,
+              "h": 54
             },
             "align": "right"
           },
           {
             "id": "source-edge",
             "box": {
-              "x": 101,
-              "y": 82,
-              "w": 83,
+              "x": 127,
+              "y": 70,
+              "w": 57,
               "h": 1
+            }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 27,
+              "y": 74,
+              "w": 157,
+              "h": 17
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "directly-before-the-cut",
+        "name": "A quiet center and a late exit",
+        "why": "Set the line nearer the lower right as a final voice before the next page. Read its quieter source underneath.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 29,
+              "y": 28,
+              "w": 155,
+              "h": 55
+            },
+            "align": "right"
+          },
+          {
+            "id": "source-edge",
+            "box": {
+              "x": 145,
+              "y": 86,
+              "w": 39,
+              "h": 2
+            }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 32,
+              "y": 91,
+              "w": 152,
+              "h": 14
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "held-in-the-margin",
+        "name": "A line at an inset edge",
+        "why": "Keep the voice and source close at the bottom of a generous inset.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 50,
+              "y": 23,
+              "w": 134,
+              "h": 49
+            }
+          },
+          {
+            "id": "source-edge",
+            "box": {
+              "x": 50,
+              "y": 75,
+              "w": 69,
+              "h": 1
+            }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 50,
+              "y": 79,
+              "w": 134,
+              "h": 16
             }
           }
         ]

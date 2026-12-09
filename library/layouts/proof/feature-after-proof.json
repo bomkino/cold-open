@@ -174,34 +174,34 @@
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Read the test and decision at one edge",
+        "why": "Keep the heading and the account of the test on the same reading edge. A short vertical rule holds the passage together in either orientation.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "x": 46,
+              "y": 20,
+              "w": 116,
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 46,
+              "y": 40,
+              "w": 116,
+              "h": 61
             }
           },
           {
             "id": "forward-line",
             "box": {
-              "x": 8,
-              "y": 54,
-              "w": 20,
-              "h": 1
+              "x": 41,
+              "y": 20,
+              "w": 1,
+              "h": 45
             }
           }
         ]
