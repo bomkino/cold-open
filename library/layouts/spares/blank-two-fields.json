@@ -211,6 +211,266 @@
             }
           }
         ]
+      },
+      {
+        "id": "same-scene-two-strips",
+        "name": "A wide frame above and below",
+        "why": "Use two wide guides for corresponding frames with one shared horizon.",
+        "layers": [
+          {
+            "id": "left-top",
+            "box": {
+              "x": 12,
+              "y": 9,
+              "w": 168,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-bottom",
+            "box": {
+              "x": 12,
+              "y": 49,
+              "w": 168,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-top",
+            "box": {
+              "x": 12,
+              "y": 58,
+              "w": 168,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-bottom",
+            "box": {
+              "x": 12,
+              "y": 98,
+              "w": 168,
+              "h": 1
+            }
+          },
+          {
+            "id": "gap-guide",
+            "box": {
+              "x": 24,
+              "y": 54,
+              "w": 144,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "straight-pair",
+        "name": "Two upright exhibits",
+        "why": "Use tall fields for documents or life-sized portraits that need comparable dimensions.",
+        "layers": [
+          {
+            "id": "left-top",
+            "box": {
+              "x": 26,
+              "y": 8,
+              "w": 1,
+              "h": 93
+            }
+          },
+          {
+            "id": "left-bottom",
+            "box": {
+              "x": 78,
+              "y": 8,
+              "w": 1,
+              "h": 93
+            }
+          },
+          {
+            "id": "right-top",
+            "box": {
+              "x": 112,
+              "y": 8,
+              "w": 1,
+              "h": 93
+            }
+          },
+          {
+            "id": "right-bottom",
+            "box": {
+              "x": 164,
+              "y": 8,
+              "w": 1,
+              "h": 93
+            }
+          },
+          {
+            "id": "gap-guide",
+            "box": {
+              "x": 95,
+              "y": 16,
+              "w": 1,
+              "h": 77
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-long-one-short",
+        "name": "An image and its note",
+        "why": "Give the source frame a long measure and leave the adjacent note at its natural height.",
+        "layers": [
+          {
+            "id": "left-top",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 116,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-bottom",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 116,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-top",
+            "box": {
+              "x": 142,
+              "y": 37,
+              "w": 42,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-bottom",
+            "box": {
+              "x": 142,
+              "y": 64,
+              "w": 42,
+              "h": 1
+            }
+          },
+          {
+            "id": "gap-guide",
+            "box": {
+              "x": 133,
+              "y": 23,
+              "w": 1,
+              "h": 57
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-entrances",
+        "name": "The second view enters later",
+        "why": "A first long field can point to a later detail on a shifted baseline.",
+        "layers": [
+          {
+            "id": "left-top",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 83,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-bottom",
+            "box": {
+              "x": 8,
+              "y": 66,
+              "w": 83,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-top",
+            "box": {
+              "x": 105,
+              "y": 39,
+              "w": 79,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-bottom",
+            "box": {
+              "x": 105,
+              "y": 94,
+              "w": 79,
+              "h": 1
+            }
+          },
+          {
+            "id": "gap-guide",
+            "box": {
+              "x": 97,
+              "y": 19,
+              "w": 1,
+              "h": 72
+            }
+          }
+        ]
+      },
+      {
+        "id": "paired-insets",
+        "name": "A quiet and a full-height field",
+        "why": "Give a tall illustrated piece room to stand next to a centered small annotation.",
+        "layers": [
+          {
+            "id": "left-top",
+            "box": {
+              "x": 23,
+              "y": 34,
+              "w": 57,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-bottom",
+            "box": {
+              "x": 23,
+              "y": 75,
+              "w": 57,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-top",
+            "box": {
+              "x": 102,
+              "y": 9,
+              "w": 72,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-bottom",
+            "box": {
+              "x": 102,
+              "y": 100,
+              "w": 72,
+              "h": 1
+            }
+          },
+          {
+            "id": "gap-guide",
+            "box": {
+              "x": 93,
+              "y": 11,
+              "w": 1,
+              "h": 86
+            }
+          }
+        ]
       }
     ]
   }

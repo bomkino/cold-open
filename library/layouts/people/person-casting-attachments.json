@@ -292,6 +292,250 @@
             }
           }
         ]
+      },
+      {
+        "id": "confirmed-at-the-edge",
+        "name": "One visible confirmed edge",
+        "why": "Hold the first status together against a standing edge while open decisions read as a distinct account farther in.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 24,
+              "y": 8,
+              "w": 161,
+              "h": 16
+            }
+          },
+          {
+            "id": "confirmed-label",
+            "box": {
+              "x": 24,
+              "y": 32,
+              "w": 76,
+              "h": 12
+            }
+          },
+          {
+            "id": "confirmed-status",
+            "box": {
+              "x": 24,
+              "y": 49,
+              "w": 76,
+              "h": 51
+            }
+          },
+          {
+            "id": "status-break",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 6,
+              "h": 108
+            }
+          },
+          {
+            "id": "open-label",
+            "box": {
+              "x": 113,
+              "y": 52,
+              "w": 71,
+              "h": 13
+            }
+          },
+          {
+            "id": "remaining-status",
+            "box": {
+              "x": 113,
+              "y": 69,
+              "w": 71,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "open-after-the-threshold",
+        "name": "Open roles after the threshold",
+        "why": "Let the confirmed statement finish in the wide measure before a visible break leads readers into roles still open.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 172,
+              "h": 17
+            }
+          },
+          {
+            "id": "confirmed-label",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 168,
+              "h": 11
+            }
+          },
+          {
+            "id": "confirmed-status",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 176,
+              "h": 24
+            }
+          },
+          {
+            "id": "status-break",
+            "box": {
+              "x": 0,
+              "y": 70,
+              "w": 192,
+              "h": 3
+            }
+          },
+          {
+            "id": "open-label",
+            "box": {
+              "x": 24,
+              "y": 79,
+              "w": 42,
+              "h": 10
+            }
+          },
+          {
+            "id": "remaining-status",
+            "box": {
+              "x": 70,
+              "y": 76,
+              "w": 114,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "attachments-and-credit-billing",
+        "name": "Show the status qualification beside the role",
+        "why": "Keep the credit permission close to the confirmed phrase and put the unresolved portion in a narrower field beside both.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 168,
+              "h": 18
+            }
+          },
+          {
+            "id": "confirmed-label",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 108,
+              "h": 11
+            }
+          },
+          {
+            "id": "confirmed-status",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 105,
+              "h": 50
+            }
+          },
+          {
+            "id": "status-break",
+            "box": {
+              "x": 119,
+              "y": 30,
+              "w": 5,
+              "h": 75
+            }
+          },
+          {
+            "id": "open-label",
+            "box": {
+              "x": 133,
+              "y": 33,
+              "w": 51,
+              "h": 12
+            }
+          },
+          {
+            "id": "remaining-status",
+            "box": {
+              "x": 133,
+              "y": 49,
+              "w": 51,
+              "h": 54
+            }
+          }
+        ]
+      },
+      {
+        "id": "open-work-first",
+        "name": "Open work alongside the confirmed role",
+        "why": "Keep the two statuses explicit when the reader is screening for roles they can still act on.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 173,
+              "h": 17
+            }
+          },
+          {
+            "id": "confirmed-label",
+            "box": {
+              "x": 104,
+              "y": 30,
+              "w": 80,
+              "h": 12
+            }
+          },
+          {
+            "id": "confirmed-status",
+            "box": {
+              "x": 104,
+              "y": 47,
+              "w": 80,
+              "h": 55
+            }
+          },
+          {
+            "id": "status-break",
+            "box": {
+              "x": 95,
+              "y": 27,
+              "w": 3,
+              "h": 78
+            }
+          },
+          {
+            "id": "open-label",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 79,
+              "h": 12
+            }
+          },
+          {
+            "id": "remaining-status",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 79,
+              "h": 30
+            }
+          }
+        ]
       }
     ],
     "rule": "Keep confirmed and open copy in separate native editable fields, including a visible qualification."

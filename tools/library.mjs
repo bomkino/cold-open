@@ -3,6 +3,7 @@ import { jsonFiles, readJson } from './schema.mjs';
 import { resolve } from '../src/engine/resolve.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { readFontMetrics } from '../src/engine/text-metrics.ts';
+import { supplementalPages } from '../src/copyin/rules.ts';
 
 export async function collection(directory) {
   return Promise.all((await jsonFiles(directory)).map(readJson));
@@ -33,8 +34,13 @@ export function copyCandidates(layer, project) {
 }
 
 export function sampleCopy(layout, sample) {
-  return Object.fromEntries(layout.layers.filter((layer) => layer.type === 'text')
-    .map((slot) => [slot.id, copyCandidates(slot, sample).sort((a, b) => b.length - a.length)[0]]));
+  const usesRawFields = layout.layers.some((layer) => layer.type === 'text' && supplementalPages.get(layer.beat) === layout.beat &&
+    sample.rawExpected.some((block) => block.beat === layer.beat));
+  return Object.fromEntries(layout.layers.filter((layer) => layer.type === 'text').map((slot) => {
+    const field = usesRawFields ? sample.rawExpected.find((block) =>
+      (block.beat === slot.beat || block.beat === fallbacks[slot.beat]) && block.words <= slot.teaching.maxWords) : undefined;
+    return [slot.id, field?.text ?? copyCandidates(slot, sample).sort((a, b) => b.length - a.length)[0]];
+  }));
 }
 
 export function fitSlide(slide, metrics) {

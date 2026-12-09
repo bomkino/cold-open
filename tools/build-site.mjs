@@ -8,6 +8,7 @@ import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../build/compi
 import { genres } from '../build/compiled/planner/index.js';
 import { about, catalog, editor, home, learn, tool } from '../src/site/pages.mjs';
 import { sampleArtSources } from './sample-art.mjs';
+import { imageSize } from './image-size.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const output = join(root, 'public');
@@ -36,32 +37,6 @@ async function write(path, content) {
   await writeFile(target, clean);
 }
 const writeJson = (path, value) => write(path, `${JSON.stringify(value)}\n`);
-
-function imageSize(data, extension) {
-  if (extension === '.png') return [data.readUInt32BE(16), data.readUInt32BE(20)];
-  if (extension === '.webp') {
-    switch (data.toString('ascii', 12, 16)) {
-      case 'VP8X': return [1 + data.readUIntLE(24, 3), 1 + data.readUIntLE(27, 3)];
-      case 'VP8L': {
-        const packed = data.readUInt32LE(21);
-        return [1 + (packed & 16383), 1 + ((packed >>> 14) & 16383)];
-      }
-      case 'VP8 ': return [data.readUInt16LE(26) & 16383, data.readUInt16LE(28) & 16383];
-      default: throw new Error('Unsupported WebP image.');
-    }
-  }
-  let cursor = 2;
-  while (cursor + 9 < data.length) {
-    const marker = data[cursor + 1];
-    const length = data.readUInt16BE(cursor + 2);
-    if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
-      return [data.readUInt16BE(cursor + 7), data.readUInt16BE(cursor + 5)];
-    }
-    if (length < 2) break;
-    cursor += 2 + length;
-  }
-  throw new Error('Could not determine JPEG size.');
-}
 
 async function collectAssets(directory, destination, projects, manifestPath) {
   const paths = (await files(directory)).filter((path) => /\.(png|jpe?g|webp)$/i.test(path));
@@ -108,34 +83,50 @@ if (!project || !layouts.length || !palettes.length || !pairs.length || !scales.
 await Promise.all(['assets', 'data', 'fonts', 'licenses'].map((directory) => rm(join(output, directory), { recursive: true, force: true })));
 const imageData = await collectAssets('library/images', 'assets/stills', samples);
 const plates = await collectAssets('library/plates/stills', 'assets/plates', samples, 'library/plates/manifest.json');
-const poolPictures = imageData[project.id] ?? plates[project.id] ?? [];
-const hero = poolPictures.find(({ src }) => src.endsWith('/pool-empty.jpg')) ?? poolPictures[0];
-const poolStill = (id) => poolPictures.find(({ src }) => src.endsWith(`/${id}.jpg`));
-const tonePicture = poolStill('detail-pool-sock-and-block') ?? poolStill('pool-ladder');
-const proof = [
-  { beat: 'cover', label: 'Cover', candidates: ['cover-at-the-waterline', 'cover-room-and-threshold'], picture: hero },
-  { beat: 'logline', label: 'Logline', candidates: ['logline-page-turn', 'logline-quiet'] },
-  { beat: 'creator-note', candidates: ['creator-first-underwater', 'creator-open-letter'], picture: poolStill('next-pool-last-length-underwater') ?? poolStill('pool-last-length') },
-  { beat: 'synopsis', candidates: ['synopsis-direct-sequence', 'synopsis-continuous'] },
-  { beat: 'tone', label: 'Tone', candidates: ['tone-in-close-up', 'tone-beside-the-still'], picture: tonePicture },
-];
-const sampleProofs = {};
+const designSource = await readJson('library/images/deck-art.json');
+const sampleDesigns = {};
+for (const [id, design] of Object.entries(designSource)) {
+  const film = samples.find((sample) => sample.id === id);
+  if (!film) throw new Error(`Sample artwork refers to an unknown project ${id}.`);
+  if (design.style && (!palettes.some(({ id }) => id === design.style.palette) || !pairs.some(({ id }) => id === design.style.pair) ||
+      !scales.some(({ id }) => id === design.style.size) || !['day', 'night'].includes(design.style.mode))) {
+    throw new Error(`Sample artwork ${id} has an unknown style.`);
+  }
+  const pages = {};
+  for (const [beat, page] of Object.entries(design.pages)) {
+    const layout = layouts.find((layout) => layout.id === page.layout && layout.beat === beat && layout.deckTypes.includes(film.deckType));
+    if (!layout) throw new Error(`The sample ${id} cannot use ${page.layout} for ${beat}.`);
+    const pictures = {};
+    for (const [slot, assetId] of Object.entries(page.pictures ?? {})) {
+      const picture = imageData[id]?.find(({ src }) => src.endsWith(`/${assetId}.jpg`));
+      if (!picture || !layout.layers.some((layer) => layer.type === 'image' && layer.id === slot)) {
+        throw new Error(`Sample artwork ${id}/${assetId} cannot fill ${page.layout}/${slot}.`);
+      }
+      pictures[slot] = picture.src;
+    }
+    pages[beat] = { layout: layout.id, pictures, copyIncludes: page.copyIncludes };
+  }
+  sampleDesigns[id] = { opening: design.opening, style: design.style, pages };
+}
+
+const poolPictures = imageData[project.id] ?? [];
+const featured = sampleDesigns[project.id].pages;
+const hero = poolPictures.find(({ src }) => src === featured.cover.pictures['opening-waterline']);
+const proof = [ ['cover', 'Cover'], ['logline', 'Logline'], ['tone', 'Tone'] ];
 const palette = palettes.find((entry) => entry.id === 'pool-light') ?? palettes[0];
 const pair = pairs.find((entry) => entry.id === 'instrument-dm') ?? pairs[0];
 const scale = scales.find((entry) => entry.id === 'L') ?? scales[0];
 const sampleSlides = [];
 const proofMetrics = new Map();
-for (const { beat, label, candidates, picture } of proof) {
-  const layout = candidates.map((id) => layouts.find((entry) => entry.id === id)).find(Boolean);
-  if (!layout) continue;
-  sampleProofs[beat] = { layout: layout.id, picture: picture?.src };
-  if (!label) continue;
+for (const [beat, label] of proof) {
+  const design = featured[beat];
+  const layout = layouts.find((layout) => layout.id === design.layout);
   const copy = Object.fromEntries(layout.layers.filter((layer) => layer.type === 'text').map((layer) => {
     const key = layer.beat === 'title' ? 'cover' : layer.beat;
     const text = project.rawExpected.find((block) => block.beat === key && block.words <= layer.teaching.maxWords)?.text;
     return [layer.id, key === 'cover' ? project.title : text ?? layer.teaching.placeholder];
   }));
-  const pictures = Object.fromEntries(layout.layers.filter((layer) => layer.type === 'image').map((layer) => [layer.id, picture]));
+  const pictures = Object.fromEntries(Object.entries(design.pictures).map(([slot, src]) => [slot, poolPictures.find((picture) => picture.src === src)]));
   const slide = resolve({ layout, palette, fontPair: pair, scale, mode: 'night', canvas, grid, typeRoles, copy, pictures });
   for (const box of slide.boxes.filter(({ type }) => type === 'text')) {
     if (!proofMetrics.has(box.fontFile)) {
@@ -150,6 +141,10 @@ for (const { beat, label, candidates, picture } of proof) {
 const fontUrl = (path) => `/${path}`;
 const sampleMarkup = `<style>${fontStyles(sampleSlides.map(({ slide }) => slide), { fontUrl })}</style>` + sampleSlides.map(({ slide, label }) =>
   `<figure><div class="slide-frame">${renderSlide(slide)}</div><figcaption>${label}</figcaption></figure>`).join('');
+const otherSamples = samples.filter(({ id }) => id !== project.id).map(({ id, title, deckType }) => ({
+  title: escapeHtml(title), format: escapeHtml(recipes.find(({ id: format }) => format === deckType).name),
+  href: `/build/?sample=${encodeURIComponent(id)}&amp;view=deck`,
+}));
 
 const manifest = Array.isArray(rawFontManifest) ? rawFontManifest : rawFontManifest.entries;
 const sources = new Set(manifest.filter((entry) => /(?:\.woff2|\/OFL\.txt)$/.test(entry.file)).map((entry) => entry.file));
@@ -185,10 +180,10 @@ await Promise.all([
   copy('library/schema/layout.schema.json', 'data/layout.schema.json'),
   copy('library/examples/layout.json', 'data/example-layout.json'),
   write('assets/site.css', `${await readFile(fromRoot('src/site/site.css'), 'utf8')}\n${slideStyles}`),
-  writeJson('data/catalog.json', { palettes, pairs, scales, recipes, samples, genres: genres.map(({ id, name, palette, pair }) => ({ id, name, palette, pair })), canvas, grid, typeRoles, images: imageData, plates, sampleProofs }),
+  writeJson('data/catalog.json', { palettes, pairs, scales, recipes, samples, genres: genres.map(({ id, name, palette, pair }) => ({ id, name, palette, pair })), canvas, grid, typeRoles, images: imageData, plates, sampleDesigns }),
   writeJson('data/layouts.json', layouts),
   writeJson('data/variants.json', variants),
-  write('index.html', home({ hero, sampleMarkup })),
+  write('index.html', home({ hero, sampleMarkup, otherSamples })),
   write('build/index.html', editor()),
   ...['layouts', 'palettes', 'type'].map((name) => write(`${name}/index.html`, catalog(name))),
   ...['scrim', 'backgrounds'].map((name) => write(`${name}/index.html`, tool(name))),

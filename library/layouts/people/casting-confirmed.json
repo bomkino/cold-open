@@ -205,6 +205,183 @@
             }
           }
         ]
+      },
+      {
+        "id": "billing-slate",
+        "name": "Read the status as a slate",
+        "why": "Let the established casting fact occupy a single broad field with a simple title before any other roles appear.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 20,
+              "y": 12,
+              "w": 152,
+              "h": 28
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "cast-marker",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 19,
+              "y": 45,
+              "w": 154,
+              "h": 58
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "status-at-left",
+        "name": "Status beside a standing title",
+        "why": "Keep the paragraph long and open when the confirmation includes wording about permission or availability.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 16,
+              "y": 14,
+              "w": 52,
+              "h": 32
+            }
+          },
+          {
+            "id": "cast-marker",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 7,
+              "h": 108
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 76,
+              "y": 11,
+              "w": 108,
+              "h": 92
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "account-before-the-label",
+        "name": "The confirmation comes first",
+        "why": "Lead with the complete claim and hold the classification along the far edge when the role or credit is the important information.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 140,
+              "y": 24,
+              "w": 44,
+              "h": 44
+            }
+          },
+          {
+            "id": "cast-marker",
+            "box": {
+              "x": 132,
+              "y": 12,
+              "w": 3,
+              "h": 88
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 116,
+              "h": 89
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "confirm-after-the-cut",
+        "name": "One status after the cut",
+        "why": "Give the actual role and its stated status a field of its own below a full-width break.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 175,
+              "h": 20
+            }
+          },
+          {
+            "id": "cast-marker",
+            "box": {
+              "x": 0,
+              "y": 42,
+              "w": 192,
+              "h": 4
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 53,
+              "w": 176,
+              "h": 52
+            }
+          }
+        ]
+      },
+      {
+        "id": "confirmed-in-a-shorter-measure",
+        "name": "Confirmation in an inset field",
+        "why": "Use a shorter reading line set apart from the title when the exact credit wording needs to be easy to quote back.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 178,
+              "h": 17
+            }
+          },
+          {
+            "id": "cast-marker",
+            "box": {
+              "x": 45,
+              "y": 29,
+              "w": 102,
+              "h": 3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 33,
+              "y": 37,
+              "w": 126,
+              "h": 66
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

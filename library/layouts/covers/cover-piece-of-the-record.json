@@ -6,7 +6,7 @@
   "purpose": "Let the reader see a complete artifact and understand what it can establish.",
   "rationale": {
     "beat": "Let the reader see a complete artifact and understand what it can establish.",
-    "why_this_composition": "A compact Academy-ratio object and its source sit together high in the center. The project title opens a separate and wider register below.",
+    "why_this_composition": "Set the complete record large enough to read its margins, fold and ruling. Pick up the first visible rule with the title on the neighboring paper field and align the source directly beneath it.",
     "use_when": "One bounded image visibly carries the premise and its source or status can be stated accurately.",
     "avoid_when": "The crop removes a meaningful corner or a stand-in could be mistaken for an authenticated artifact.",
     "pairs_with": [
@@ -37,39 +37,39 @@
     "source-needed",
     "archive"
   ],
-  "soul": "The object gets enough quiet to be examined before the title tells the reader what to call the story.",
+  "soul": "The title starts where a first register entry might begin, while the real artifact stays whole and unmarked.",
   "background": "paper",
   "layers": [
     {
       "type": "image",
       "id": "archival-object",
       "box": {
-        "x": 61,
+        "x": 0,
         "y": 8,
-        "w": 70,
-        "h": 54
+        "w": 109,
+        "h": 83
       },
-      "aspect": 1.33,
-      "align": "center",
-      "anchor": "top",
+      "aspect": 1.3333333333333333,
+      "align": "left",
+      "anchor": "center",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "Add a complete photograph, document or original reconstruction. Keep edges, marks and wear that explain what the object is."
+      "artDirection": "Use the complete record or an original illustrative reconstruction. Keep its spine and ruled lines visible. The title sits across from its first usable rule."
     },
     {
       "type": "text",
       "id": "item-source",
       "beat": "archive-source",
-      "role": "caption",
+      "role": "body",
       "color": "ink",
       "box": {
-        "x": 61,
-        "y": 64,
-        "w": 70,
-        "h": 9
+        "x": 115,
+        "y": 80,
+        "w": 69,
+        "h": 20
       },
       "align": "left",
       "anchor": "top",
@@ -88,13 +88,13 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 74,
-        "w": 176,
-        "h": 26
+        "x": 115,
+        "y": 23,
+        "w": 69,
+        "h": 54
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
@@ -120,7 +120,7 @@
       "lean",
       "standard"
     ],
-    "rule": "Keep the source immediately below the bounded image. A mirror may move the title to the other corner while leaving the source next to its object.",
+    "rule": "Keep the artifact’s full edges visible and preserve the title and source as one reading rail. Align the print to a useful rule or leaf where the source has one.",
     "arrangements": [
       {
         "id": "source-next-to-title",
@@ -218,9 +218,9 @@
             "id": "item-source",
             "box": {
               "x": 98,
-              "y": 55,
+              "y": 54,
               "w": 86,
-              "h": 6
+              "h": 10
             },
             "align": "right"
           },
@@ -228,9 +228,9 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 62,
+              "y": 66,
               "w": 176,
-              "h": 38
+              "h": 34
             },
             "align": "left",
             "anchor": "bottom"

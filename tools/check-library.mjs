@@ -4,6 +4,7 @@ import { deriveGrid, inside, inPixels } from '../src/engine/grid.ts';
 import { contrast, toHex } from '../src/color/index.ts';
 import { readJson } from './schema.mjs';
 import { loadLibrary } from './library.mjs';
+import { imageSize } from './image-size.mjs';
 
 export const contrastPairs = [
   ['ink', 'paper', 4.5], ['ink-muted', 'paper', 4.5], ['accent', 'paper', 3],
@@ -58,6 +59,10 @@ export async function auditManifests({ images = true, fonts = true } = {}) {
     const records = Array.isArray(manifest) ? manifest : [...(manifest.overlays ?? []), ...(manifest.stills ?? [])]
       .map((entry) => ({ ...entry, file: `library/plates/${entry.file}` }));
     const names = new Set();
+    const generated = file === 'library/images/manifest.json';
+    const generatedIds = new Set();
+    const generatedHashes = new Set();
+    let generatedSize = 0;
     for (const entry of records) {
       if (names.has(entry.file)) issues.push(`${entry.file} has duplicate manifest rows.`);
       names.add(entry.file);
@@ -67,10 +72,29 @@ export async function auditManifests({ images = true, fonts = true } = {}) {
       });
       if (!entry.license || !entry.source || !entry.sha256 || !data ||
           createHash('sha256').update(data).digest('hex') !== entry.sha256) issues.push(`${entry.file} is missing matching license evidence or bytes.`);
+      if (generated && data) {
+        if (generatedIds.has(entry.id) || generatedHashes.has(entry.sha256)) issues.push(`${entry.file} repeats a generated image ID or digest.`);
+        generatedIds.add(entry.id);
+        generatedHashes.add(entry.sha256);
+        generatedSize += data.length;
+        if (entry.file !== `library/images/${entry.film}/${entry.id}.jpg` || entry.license !== 'CC0-1.0' ||
+            entry.kind !== 'generated, fictional' || !entry.prompt || !entry.tool || !entry.alt || !/^\d{4}-\d{2}-\d{2}$/u.test(entry.date ?? '')) {
+          issues.push(`${entry.file} has incomplete generated-still provenance.`);
+        }
+        try {
+          const [width, height] = imageSize(data, '.jpg');
+          if (entry.width !== width || entry.height !== height || Math.max(width, height) < 1600 || data.length >= 250_000) {
+            issues.push(`${entry.file} misses its declared dimensions, long-edge floor, or 250 KB limit.`);
+          }
+        } catch {
+          issues.push(`${entry.file} is not a readable JPEG.`);
+        }
+      }
       if (file.startsWith('fonts/') && !entry.file.endsWith('OFL.txt')) {
         if (!await stat(`${entry.file.slice(0, entry.file.lastIndexOf('/'))}/OFL.txt`).catch(() => false)) issues.push(`${entry.file} is missing an adjacent OFL license.`);
       }
     }
+    if (generatedSize >= 80_000_000) issues.push('The generated-still library must stay under 80 MB.');
   }
   return issues;
 }

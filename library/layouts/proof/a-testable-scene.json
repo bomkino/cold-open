@@ -3,19 +3,21 @@
   "family": "proof",
   "name": "What the short will prove",
   "beat": "proof",
-  "purpose": "The prospective test sits in the left field.",
+  "purpose": "Name the scene, show the location or staging constraint, and state what a rehearsal will let the crew check.",
   "rationale": {
-    "beat": "Use when a short proves a concrete production or dramatic hypothesis.",
-    "why_this_composition": "The prospective test sits in the left field. The contained picture on the right shows what a maker could actually test on set.",
-    "use_when": "Use when a short proves a concrete production or dramatic hypothesis.",
-    "avoid_when": "Avoid simply summarizing the feature again.",
+    "beat": "Describe a planned scene test with an observable criterion and the practical place or staging condition that affects it.",
+    "why_this_composition": "A full-height frame keeps the scene’s space intact. The proposed action and its test are set off to the side, leaving the reader enough detail to picture the work.",
+    "use_when": "The proposed short or proof of concept needs to demonstrate a specific choice in blocking, timing, safety, lensing, performance or sound.",
+    "avoid_when": "A finished test belongs with its actual evidence. A restated synopsis needs a page that addresses the story directly.",
     "pairs_with": [
       "feature-after-proof",
       "ask-with-room"
     ],
-    "teaches": "Do not present a test as evidence before you have made it.",
+    "teaches": "Describe what you will do once, where it happens, and what you will look or listen for after the take. Identify a reference as an illustration when it is one.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#pictures",
+      "codex/PRECEDENTS.md#look-and-taste"
     ]
   },
   "deckTypes": [
@@ -37,29 +39,70 @@
   "tags": [
     "proof"
   ],
-  "soul": "Each claim about a possible film sits beside something shootable.",
+  "soul": "The reader can see the place where the test succeeds or fails.",
   "background": "paper",
   "layers": [
+    {
+      "type": "image",
+      "id": "proof-frame",
+      "box": {
+        "x": 117,
+        "y": 0,
+        "w": 72,
+        "h": 108
+      },
+      "aspect": 0.667,
+      "align": "center",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Keep the actual staging space intact, including the surface, usable approach and action edge. Use a visibly identified site study until a real test can be shown."
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "label",
       "color": "ink",
-      "box": {
-        "x": 8,
-        "y": 13,
-        "w": 89,
-        "h": 12
-      },
       "align": "left",
       "anchor": "top",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 100,
+        "h": 10
+      },
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
-        "placeholder": "The test",
-        "example": "The test",
-        "caveat": "Use the page title to tell the reader what follows."
+        "maxWords": 5,
+        "placeholder": "Proposed test",
+        "example": "Proposed test",
+        "caveat": "Use the name of this field or section as it appears in the application."
+      }
+    },
+    {
+      "type": "text",
+      "id": "test-scene-name",
+      "beat": "test-scene-name",
+      "role": "display",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "box": {
+        "x": 8,
+        "y": 22,
+        "w": 101,
+        "h": 38
+      },
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Name the scene",
+        "example": "Timed pool rehearsal",
+        "caveat": "Use the scene or action the crew will test. Name a planned test as planned."
       }
     },
     {
@@ -68,40 +111,43 @@
       "beat": "proof",
       "role": "body",
       "color": "ink",
-      "box": {
-        "x": 8,
-        "y": 34,
-        "w": 94,
-        "h": 63
-      },
       "align": "left",
       "anchor": "top",
+      "box": {
+        "x": 8,
+        "y": 62,
+        "w": 101,
+        "h": 34
+      },
       "teaching": {
         "minWords": 1,
-        "maxWords": 93,
-        "placeholder": "Name the scene and what filming it should prove.",
-        "example": "One walk through the closed pool can establish whether the room’s sound tells the story.",
-        "caveat": "Do not present a test as evidence before you have made it."
+        "maxWords": 52,
+        "placeholder": "Name what the crew will do and what you should be able to see or hear.",
+        "example": "Run the twelve-minute scene with four performers. Check whether following them from the pool deck to the plant-room threshold preserves the timing and keeps the last valve turn audible.",
+        "caveat": "Keep the test in the future tense and make the criterion something you can observe."
       }
     },
     {
-      "type": "image",
-      "id": "proof-frame",
+      "type": "text",
+      "id": "proof-frame-source",
+      "beat": "proof-frame-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "align": "left",
+      "anchor": "top",
       "box": {
-        "x": 111,
-        "y": 8,
-        "w": 73,
-        "h": 92
+        "x": 8,
+        "y": 98,
+        "w": 101,
+        "h": 8
       },
-      "aspect": 0.82,
-      "align": "center",
-      "anchor": "center",
-      "fit": "contain",
-      "focal": [
-        0.5,
-        0.5
-      ],
-      "artDirection": "One original still or plan for a testable shot."
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 7,
+        "placeholder": "Image source",
+        "example": "Illustrative location study",
+        "caveat": "Name the source. Identify plans and scouting images separately from footage of an actual test."
+      }
     }
   ],
   "axes": {
@@ -114,64 +160,273 @@
       1,
       1.33
     ],
-    "rule": "Hold the proof and the source still apart, in readable fields.",
+    "rule": "Keep the location and test criterion legible together. Protect the part of the frame that shows how the scene could be staged.",
     "arrangements": [
       {
         "id": "set-test-above",
-        "name": "Test frame above the proposal",
-        "why": "One clear frame begins the page when it describes a staging risk on sight.",
+        "name": "Test frame before the proposal",
+        "why": "Let a bounded source frame lead when the location itself explains what needs testing.",
         "layers": [
           {
             "id": "proof-frame",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 47
+              "y": 5,
+              "w": 61,
+              "h": 50
             },
-            "aspect": 2.39
+            "aspect": 0.667,
+            "align": "left"
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 61,
+              "h": 8
+            }
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 62,
-              "w": 164,
-              "h": 12
+              "x": 77,
+              "y": 10,
+              "w": 101,
+              "h": 10
+            }
+          },
+          {
+            "id": "test-scene-name",
+            "box": {
+              "x": 77,
+              "y": 23,
+              "w": 106,
+              "h": 38
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 78,
-              "w": 167,
-              "h": 23
+              "x": 40,
+              "y": 69,
+              "w": 144,
+              "h": 34
             }
           }
         ]
       },
       {
         "id": "short-proof-photo",
-        "name": "Small proof image",
-        "why": "Use the view as a bounded reference alongside a longer description of the actual test.",
+        "name": "The test beside a compact reference",
+        "why": "Use the reference’s complete height while the proposal keeps its own reading edge.",
         "layers": [
           {
             "id": "proof-frame",
             "box": {
-              "x": 132,
-              "y": 32,
-              "w": 52,
-              "h": 60
+              "x": 128,
+              "y": 23,
+              "w": 56,
+              "h": 66
+            },
+            "aspect": 0.667,
+            "anchor": "center"
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 126,
+              "y": 93,
+              "w": 58,
+              "h": 8
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 108,
+              "h": 10
+            }
+          },
+          {
+            "id": "test-scene-name",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 112,
+              "h": 39
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 112,
-              "h": 63
+              "y": 64,
+              "w": 111,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "threshold-on-the-left",
+        "name": "Location first",
+        "why": "Make the point of entry to the test the point of entry to the slide.",
+        "layers": [
+          {
+            "id": "proof-frame",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 69,
+              "h": 91
+            },
+            "aspect": 0.667
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 8,
+              "y": 98,
+              "w": 69,
+              "h": 8
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 85,
+              "y": 9,
+              "w": 99,
+              "h": 10
+            }
+          },
+          {
+            "id": "test-scene-name",
+            "box": {
+              "x": 85,
+              "y": 24,
+              "w": 99,
+              "h": 40
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 85,
+              "y": 64,
+              "w": 99,
+              "h": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "criterion-opens-the-page",
+        "name": "Read the test before the site",
+        "why": "Start with what the crew will actually check and leave a large enough scouting view at the right.",
+        "layers": [
+          {
+            "id": "proof-frame",
+            "box": {
+              "x": 120,
+              "y": 7,
+              "w": 64,
+              "h": 89
+            },
+            "aspect": 0.667,
+            "align": "right"
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 120,
+              "y": 98,
+              "w": 64,
+              "h": 8
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 101,
+              "h": 9
+            }
+          },
+          {
+            "id": "test-scene-name",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 103,
+              "h": 40
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 103,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "scene-and-criterion",
+        "name": "The proposed scene beside its test",
+        "why": "Give a short test name its own position high, with the set detail on the lower right.",
+        "layers": [
+          {
+            "id": "proof-frame",
+            "box": {
+              "x": 117,
+              "y": 29,
+              "w": 67,
+              "h": 68
+            },
+            "aspect": 0.667,
+            "align": "right"
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 117,
+              "y": 99,
+              "w": 67,
+              "h": 8
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 167,
+              "h": 9
+            }
+          },
+          {
+            "id": "test-scene-name",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 107,
+              "h": 38
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 101,
+              "h": 41
             }
           }
         ]

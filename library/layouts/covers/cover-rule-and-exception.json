@@ -434,7 +434,7 @@
       {
         "id": "the-rule-ends-at-the-trim",
         "name": "An outlier beyond the last frame",
-        "why": "Keep the routine in small matched windows close to the left edge. Let the fourth view leave that scale and touch the trim so its consequence has more physical room.",
+        "why": "Keep the routine in small upright windows on the left. The fourth view breaks into a bigger landscape at the top and right edges. Name the film only after seeing what changed.",
         "layers": [
           {
             "id": "routine-first",
@@ -442,9 +442,9 @@
               "x": 8,
               "y": 9,
               "w": 26,
-              "h": 43
+              "h": 45
             },
-            "aspect": 0.6046511627906976,
+            "aspect": 0.5777777777777777,
             "align": "left",
             "anchor": "top"
           },
@@ -454,9 +454,9 @@
               "x": 37,
               "y": 9,
               "w": 26,
-              "h": 43
+              "h": 45
             },
-            "aspect": 0.6046511627906976,
+            "aspect": 0.5777777777777777,
             "align": "left",
             "anchor": "top"
           },
@@ -466,9 +466,9 @@
               "x": 66,
               "y": 9,
               "w": 26,
-              "h": 43
+              "h": 45
             },
-            "aspect": 0.6046511627906976,
+            "aspect": 0.5777777777777777,
             "align": "left",
             "anchor": "top"
           },
@@ -478,9 +478,9 @@
               "x": 100,
               "y": 0,
               "w": 92,
-              "h": 108
+              "h": 66
             },
-            "aspect": 0.8518518518518519,
+            "aspect": 1.393939393939394,
             "align": "right",
             "anchor": "center",
             "focal": [
@@ -492,11 +492,11 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 56,
-              "w": 86,
-              "h": 44
+              "y": 70,
+              "w": 176,
+              "h": 30
             },
-            "align": "left",
+            "align": "right",
             "anchor": "bottom"
           }
         ]

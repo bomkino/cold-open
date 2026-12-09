@@ -151,6 +151,61 @@
             "anchor": "center"
           }
         ]
+      },
+      {
+        "id": "one-paragraph-at-the-foot",
+        "name": "A synopsis placed at the foot",
+        "why": "Keep the title up and the synopsis down when one intact paragraph should land after a long pause.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 168,
+              "h": 15
+            }
+          },
+          {
+            "id": "brief-overview",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 174,
+              "h": 65
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "one-narrow-synopsis",
+        "name": "One upright reading measure",
+        "why": "Let an uninterrupted paragraph occupy a taller centered field when the reader needs shorter lines of plot.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 56,
+              "y": 8,
+              "w": 116,
+              "h": 16
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "brief-overview",
+            "box": {
+              "x": 38,
+              "y": 28,
+              "w": 116,
+              "h": 73
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

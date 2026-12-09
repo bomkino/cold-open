@@ -274,6 +274,123 @@
             }
           }
         ]
+      },
+      {
+        "id": "portrait-as-the-return-shot",
+        "name": "Return to one face",
+        "why": "Put the central account first and use one large lower portrait to connect the two obligations held beside it.",
+        "layers": [
+          {
+            "id": "central-person-portrait",
+            "box": {
+              "x": 65,
+              "y": 49,
+              "w": 62,
+              "h": 59
+            },
+            "aspect": 1.05,
+            "anchor": "bottom",
+            "focal": [
+              0.58,
+              0.45
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 173,
+              "h": 16
+            }
+          },
+          {
+            "id": "shared-connection",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 176,
+              "h": 24
+            }
+          },
+          {
+            "id": "first-connection",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 50,
+              "h": 48
+            }
+          },
+          {
+            "id": "second-connection",
+            "box": {
+              "x": 134,
+              "y": 54,
+              "w": 50,
+              "h": 48
+            }
+          }
+        ]
+      },
+      {
+        "id": "obligations-before-the-portrait",
+        "name": "Read the obligations into the portrait",
+        "why": "Place the common decision above two independent obligations and hold the portrait in a distinct far-side field.",
+        "layers": [
+          {
+            "id": "central-person-portrait",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 69,
+              "h": 108
+            },
+            "aspect": 0.64,
+            "anchor": "bottom",
+            "align": "left",
+            "focal": [
+              0.58,
+              0.49
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 79,
+              "y": 8,
+              "w": 105,
+              "h": 19
+            }
+          },
+          {
+            "id": "shared-connection",
+            "box": {
+              "x": 79,
+              "y": 30,
+              "w": 105,
+              "h": 43
+            }
+          },
+          {
+            "id": "first-connection",
+            "box": {
+              "x": 79,
+              "y": 76,
+              "w": 48,
+              "h": 28
+            }
+          },
+          {
+            "id": "second-connection",
+            "box": {
+              "x": 135,
+              "y": 76,
+              "w": 49,
+              "h": 28
+            }
+          }
+        ]
       }
     ]
   }

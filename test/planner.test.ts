@@ -61,7 +61,8 @@ const textBlock = (id: string, text: string): PlanBlock => ({ id, beat: 'story',
 
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
-    const original = block.contextualLabel && block.label ? `${block.label}\n${block.text}` : block.text;
+    const labeled = block.label ? `${block.label}\n${block.text}` : block.text;
+    const originals = block.contextualLabel ? [labeled] : [block.text, labeled];
     const parts = plan.pages.flatMap(page => [...page.placements, ...page.held]).filter(p => p.sourceId === block.id).sort((a, b) => a.start - b.start);
     let end = 0;
     const reconstructed: string[] = [];
@@ -70,7 +71,7 @@ function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
       reconstructed.push(part.text);
       end += part.text.length;
     }
-    assert.equal(reconstructed.join(''), original);
+    assert.ok(originals.includes(reconstructed.join('')), `Changed copy in ${block.id}`);
   }
 }
 

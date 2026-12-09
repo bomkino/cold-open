@@ -6,16 +6,19 @@ function frameBeat(frame, layout) {
     return layout.beat;
 }
 /** Choose fictional sample art. Uploaded pictures keep the filmmaker's file order. */
-export function assignSampleArt(layout, pictures, { preferred, used = new Set() } = {}) {
+export function assignSampleArt(layout, pictures, { preferred, slots, used = new Set() } = {}) {
     const available = [...new Map(pictures.map((picture) => [picture.src, picture])).values()];
     const frames = layout.layers.filter((layer) => layer.type === 'image');
+    const reserved = new Set(frames.flatMap(({ id }) => slots?.[id] ?? []));
     const master = layout.id.split('.')[0];
     const assigned = {};
     for (const [index, frame] of frames.entries()) {
         const beat = frameBeat(frame, layout);
         const priority = (picture) => {
-            if (index === 0 && picture.src === preferred)
+            if (picture.src === slots?.[frame.id] || (index === 0 && picture.src === preferred))
                 return 0;
+            if (reserved.has(picture.src))
+                return 9;
             if (picture.standIn)
                 return 8;
             const repeated = used.has(picture.src);

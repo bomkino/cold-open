@@ -165,6 +165,61 @@
             }
           }
         ]
+      },
+      {
+        "id": "one-thought-in-the-center",
+        "name": "Hold one thought at center",
+        "why": "Give the relationship between action and theme a self-contained reading field across the whole sheet.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 176,
+              "h": 15
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 15,
+              "y": 31,
+              "w": 162,
+              "h": 70
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "theme-in-a-standing-column",
+        "name": "Theme in a standing column",
+        "why": "Keep the complete thought in an upright field beside a brief title when the tone is more reflective than declarative.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 50,
+              "h": 28
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 68,
+              "y": 12,
+              "w": 116,
+              "h": 91
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

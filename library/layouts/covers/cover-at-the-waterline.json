@@ -110,17 +110,17 @@
       {
         "id": "water-above-title",
         "name": "The waterline above a dark matte",
-        "why": "Show the location to both edges, then give the title a dark matte beneath the frame. Use it when a reflection fills the former title corner.",
+        "why": "Show the location in one broad scope opening, then give the title a separate dark matte underneath. Use it when a reflection fills the former title corner.",
         "layers": [
           {
             "id": "opening-waterline",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 192,
-              "h": 65
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 54
             },
-            "aspect": 2.953846153846154,
+            "aspect": 3.259259259259259,
             "align": "center",
             "anchor": "top",
             "focal": [
@@ -131,10 +131,10 @@
           {
             "id": "soft-global-scrim",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 192,
-              "h": 65
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 54
             }
           },
           {

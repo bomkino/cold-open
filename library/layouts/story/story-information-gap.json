@@ -289,6 +289,241 @@
             }
           }
         ]
+      },
+      {
+        "id": "viewer-at-the-left-edge",
+        "name": "The viewer reads before the title",
+        "why": "Hold the protected detail in one tall field before the person inside the story reaches the same information.",
+        "layers": [
+          {
+            "id": "viewer-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 68,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 79,
+              "y": 12,
+              "w": 105,
+              "h": 18
+            }
+          },
+          {
+            "id": "viewer-label",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 52,
+              "h": 12
+            }
+          },
+          {
+            "id": "viewer-knowledge",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 52,
+              "h": 57
+            }
+          },
+          {
+            "id": "character-label",
+            "box": {
+              "x": 79,
+              "y": 46,
+              "w": 105,
+              "h": 12
+            }
+          },
+          {
+            "id": "character-knowledge",
+            "box": {
+              "x": 79,
+              "y": 62,
+              "w": 105,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "viewer-finds-out-below",
+        "name": "The reveal comes after the account",
+        "why": "Read the scene at the characters’ knowledge level first, then give the audience-only fact its own lower field.",
+        "layers": [
+          {
+            "id": "viewer-field",
+            "box": {
+              "x": 47,
+              "y": 62,
+              "w": 145,
+              "h": 46
+            }
+          },
+          {
+            "id": "viewer-label",
+            "box": {
+              "x": 54,
+              "y": 69,
+              "w": 130,
+              "h": 10
+            }
+          },
+          {
+            "id": "viewer-knowledge",
+            "box": {
+              "x": 54,
+              "y": 81,
+              "w": 130,
+              "h": 22
+            }
+          },
+          {
+            "id": "character-label",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 176,
+              "h": 10
+            }
+          },
+          {
+            "id": "character-knowledge",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 169,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-small-window-of-knowledge",
+        "name": "A window before the response",
+        "why": "Keep one brief piece of viewer knowledge high opposite the reading field when the character’s account needs more time.",
+        "layers": [
+          {
+            "id": "viewer-field",
+            "box": {
+              "x": 96,
+              "y": 0,
+              "w": 96,
+              "h": 66
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 83,
+              "h": 20
+            }
+          },
+          {
+            "id": "viewer-label",
+            "box": {
+              "x": 103,
+              "y": 10,
+              "w": 81,
+              "h": 10
+            }
+          },
+          {
+            "id": "viewer-knowledge",
+            "box": {
+              "x": 103,
+              "y": 25,
+              "w": 81,
+              "h": 36
+            }
+          },
+          {
+            "id": "character-label",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 81,
+              "h": 12
+            }
+          },
+          {
+            "id": "character-knowledge",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 81,
+              "h": 43
+            }
+          }
+        ]
+      },
+      {
+        "id": "audience-gets-the-room",
+        "name": "Give the audience the room first",
+        "why": "Hold the audience fact in the major field and put the character’s more limited knowledge in a shorter measure.",
+        "layers": [
+          {
+            "id": "viewer-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 126,
+              "h": 83
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 133,
+              "y": 8,
+              "w": 51,
+              "h": 27
+            }
+          },
+          {
+            "id": "viewer-label",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 109,
+              "h": 10
+            }
+          },
+          {
+            "id": "viewer-knowledge",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 109,
+              "h": 36
+            }
+          },
+          {
+            "id": "character-label",
+            "box": {
+              "x": 133,
+              "y": 44,
+              "w": 51,
+              "h": 11
+            }
+          },
+          {
+            "id": "character-knowledge",
+            "box": {
+              "x": 133,
+              "y": 58,
+              "w": 51,
+              "h": 46
+            }
+          }
+        ]
       }
     ],
     "rule": "Keep the viewer’s text wholly inside its color field and keep the two accounts distinguishable."

@@ -6,7 +6,7 @@
   "purpose": "Give a heard event a full beat to travel before showing a listener.",
   "rationale": {
     "beat": "Give a heard event a full beat to travel before showing a listener.",
-    "why_this_composition": "The cue starts on the quiet upper rail. The low scope still arrives after a stretch of paper and the title continues down its edge.",
+    "why_this_composition": "The cue, image and title share a left edge. The line of reading carries the eye from the sound through the object it seems to come from and down into the film name.",
     "use_when": "A written sound cue matters to someone in the frame, and holding back the source is part of the scene.",
     "avoid_when": "You can see the thing making the sound immediately, or the cue only lists music loudness or genre.",
     "pairs_with": [
@@ -41,7 +41,7 @@
     "scope",
     "copy-gated"
   ],
-  "soul": "The eye crosses the paper in the time it takes the sound to reach the listener.",
+  "soul": "The name follows the line of the sound after the frame shows nothing should have answered.",
   "background": "paper",
   "layers": [
     {
@@ -52,12 +52,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 144,
-        "h": 18
+        "y": 8,
+        "w": 176,
+        "h": 16
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 12,
@@ -70,20 +70,20 @@
       "type": "image",
       "id": "listening-still",
       "box": {
-        "x": 42,
-        "y": 36,
-        "w": 142,
-        "h": 38
+        "x": 8,
+        "y": 26,
+        "w": 176,
+        "h": 46
       },
-      "aspect": 2.39,
-      "align": "right",
-      "anchor": "bottom",
+      "aspect": 3.8260869565217392,
+      "align": "left",
+      "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.55,
-        0.46
+        0.54,
+        0.56
       ],
-      "artDirection": "Use the listener’s face or an empty room that responds to the sound. Keep the source outside the frame if the scene withholds it."
+      "artDirection": "Choose the listener, abandoned instrument or room that makes the cue feel impossible. For a disconnected lead, keep both its loose end and the unused connection visible."
     },
     {
       "type": "text",
@@ -92,12 +92,12 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 50,
-        "y": 75,
-        "w": 134,
-        "h": 25
+        "x": 8,
+        "y": 74,
+        "w": 176,
+        "h": 26
       },
-      "align": "right",
+      "align": "left",
       "anchor": "bottom",
       "teaching": {
         "minWords": 1,
@@ -130,7 +130,7 @@
       false,
       true
     ],
-    "rule": "Keep at least one blank row before the listener frame and carry the same far alignment through the title. A different focal point still keeps the source of the sound out of view.",
+    "rule": "Keep the cue and title on a reading edge that belongs to the picture. A focal change must preserve the clue that makes the sound surprising.",
     "arrangements": [
       {
         "id": "cue-across-open-air",

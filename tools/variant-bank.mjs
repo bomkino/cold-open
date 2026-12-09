@@ -120,8 +120,17 @@ async function hashSlides(page, slides) {
   return output;
 }
 
-function closeThumbnails(left, right) {
+function closeThumbnails(left, right, guidesOnly) {
   const total = left.fine.reduce((sum, value, index) => sum + Math.abs(value - right.fine[index]), 0);
+  if (guidesOnly) {
+    // Compare the ink on an editable guide against the ink it actually uses.
+    // A large blank field otherwise makes every thin arrangement look alike.
+    const guideInk = ({ fine }) => {
+      const paper = [...fine].sort((a, b) => a - b)[Math.floor(fine.length / 2)];
+      return fine.reduce((sum, value) => sum + Math.abs(value - paper), 0);
+    };
+    return total <= 0.22 * (guideInk(left) + guideInk(right));
+  }
   const mean = total / left.fine.length;
   // Flat and text-led pages can share a coarse hash even when their reading fields move.
   // Keep a fine luminance check so those changes are visible to the comparison.
@@ -130,6 +139,9 @@ function closeThumbnails(left, right) {
 
 async function run() {
   const library = await loadLibrary();
+  const selection = process.argv[2];
+  const masters = selection ? library.layouts.filter(({ family, id }) => selection === family || selection === id) : library.layouts;
+  if (!masters.length) throw new Error(`No masters match ${selection}.`);
   const fonts = await loadFaces(library.pairs);
   const images = await sampleArtSources();
   const generated = await readJson('library/plates/manifest.json');
@@ -146,7 +158,7 @@ async function run() {
   const scale = library.scales.find((item) => item.id === 'M');
   const palette = library.palettes.find((item) => item.id === 'pool-light') ?? library.palettes[0];
   try {
-    for (const master of library.layouts) {
+    for (const master of masters) {
       const { candidates, same } = proposeVariants(master, stage);
       const sample = projectFor(master, library.samples);
       const standIn = stills.find((item) => item.film === sample.id) ?? stills[0];
@@ -168,9 +180,10 @@ async function run() {
       const hashes = tested.length ? await hashSlides(page, [toSlide(master), ...tested.map(({ layout }) => toSlide(layout))]) : [];
       const distinct = [];
       const seen = hashes.length ? [{ id: master.id, signature: hashes[0] }] : [];
+      const guidesOnly = master.layers.every(({ type }) => type === 'shape');
       for (const [i, item] of tested.entries()) {
         const signature = hashes[i + 1];
-        const match = seen.find((earlier) => closeThumbnails(earlier.signature, signature));
+        const match = seen.find((earlier) => closeThumbnails(earlier.signature, signature, guidesOnly));
         if (match) reject.push({ id: item.choice.id, reason: `Thumbnail too close to ${match.id}.` });
         else {
           distinct.push(item);
@@ -183,20 +196,22 @@ async function run() {
       if (kept.length) index[master.id] = kept.map(({ choice }) => choice);
       audit.push({ master: master.id, proposed: candidates.length + same.length,
         kept: kept.map(({ choice, score }) => ({ id: choice.id, score })), rejected: reject });
-      if (audit.length % 20 === 0) console.log(`Culled ${audit.length}/${library.layouts.length} masters.`);
+      if (audit.length % 20 === 0) console.log(`Culled ${audit.length}/${masters.length} masters.`);
     }
   } finally {
     await browser.close();
   }
-  await mkdir('codex/reviews/bank', { recursive: true });
+  const review = selection ? `build/renders/bank/cull-${selection}` : 'codex/reviews/bank';
+  const indexPath = selection ? `${review}/variant-index.json` : 'library/variant-index.json';
+  await mkdir(review, { recursive: true });
   const summary = {
     masters: audit.length, proposed: audit.reduce((total, entry) => total + entry.proposed, 0),
     kept: Object.values(index).reduce((total, list) => total + list.length, 0),
     rejected: audit.reduce((total, entry) => total + entry.rejected.length, 0), typesChecked,
   };
   await Promise.all([
-    writeFile('library/variant-index.json', `${JSON.stringify(index)}\n`),
-    writeFile('codex/reviews/bank/cull.json', `${JSON.stringify({ ...summary, audit }, null, 2)}\n`),
+    writeFile(indexPath, `${JSON.stringify(index)}\n`),
+    writeFile(`${review}/cull.json`, `${JSON.stringify({ ...summary, audit }, null, 2)}\n`),
   ]);
   console.log(summary);
 }

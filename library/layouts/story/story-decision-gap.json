@@ -210,6 +210,180 @@
             }
           }
         ]
+      },
+      {
+        "id": "two-equal-sides",
+        "name": "Two sides of one decision",
+        "why": "Use an even split when the decision and consequence need comparable reading measures and the causal break lands on one line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 16
+            }
+          },
+          {
+            "id": "choice",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 80,
+              "h": 69
+            }
+          },
+          {
+            "id": "cut",
+            "box": {
+              "x": 94,
+              "y": 30,
+              "w": 4,
+              "h": 73
+            }
+          },
+          {
+            "id": "consequence",
+            "box": {
+              "x": 104,
+              "y": 32,
+              "w": 80,
+              "h": 69
+            }
+          }
+        ]
+      },
+      {
+        "id": "consequence-takes-the-page",
+        "name": "The consequence takes the page",
+        "why": "Keep the decision in a tall introductory field and give the more involved consequence the width it needs.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 59,
+              "h": 16
+            }
+          },
+          {
+            "id": "choice",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 59,
+              "h": 73
+            }
+          },
+          {
+            "id": "cut",
+            "box": {
+              "x": 73,
+              "y": 0,
+              "w": 5,
+              "h": 108
+            }
+          },
+          {
+            "id": "consequence",
+            "box": {
+              "x": 86,
+              "y": 16,
+              "w": 98,
+              "h": 87
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "choice-sets-the-terms",
+        "name": "The choice sets the terms",
+        "why": "Read one full decision at a wide measure before a concentrated consequence on the far side of a hard cut.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 111,
+              "h": 16
+            }
+          },
+          {
+            "id": "choice",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 108,
+              "h": 70
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "cut",
+            "box": {
+              "x": 121,
+              "y": 12,
+              "w": 4,
+              "h": 86
+            }
+          },
+          {
+            "id": "consequence",
+            "box": {
+              "x": 130,
+              "y": 12,
+              "w": 54,
+              "h": 90
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-hard-horizontal-cut",
+        "name": "A hard horizontal cut",
+        "why": "Hold the decision above the break and place the immediate consequence below when the scene change itself matters.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 175,
+              "h": 14
+            }
+          },
+          {
+            "id": "choice",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 176,
+              "h": 28
+            }
+          },
+          {
+            "id": "cut",
+            "box": {
+              "x": 0,
+              "y": 54,
+              "w": 192,
+              "h": 4
+            }
+          },
+          {
+            "id": "consequence",
+            "box": {
+              "x": 24,
+              "y": 62,
+              "w": 160,
+              "h": 43
+            }
+          }
+        ]
       }
     ]
   }

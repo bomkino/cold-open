@@ -336,6 +336,317 @@
             "aspect": 2.39
           }
         ]
+      },
+      {
+        "id": "held-middle-cut",
+        "name": "Hold on the middle decision",
+        "why": "Give the middle figure greater image area when that choice changes how the two other actions connect.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 24
+            }
+          },
+          {
+            "id": "first-choice-frame",
+            "box": {
+              "x": 0,
+              "y": 43,
+              "w": 61,
+              "h": 27
+            },
+            "aspect": 2.3,
+            "anchor": "bottom"
+          },
+          {
+            "id": "second-choice-frame",
+            "box": {
+              "x": 63,
+              "y": 31,
+              "w": 65,
+              "h": 39
+            },
+            "aspect": 1.66,
+            "anchor": "bottom"
+          },
+          {
+            "id": "third-choice-frame",
+            "box": {
+              "x": 131,
+              "y": 43,
+              "w": 61,
+              "h": 27
+            },
+            "aspect": 2.3,
+            "anchor": "bottom"
+          },
+          {
+            "id": "first-actor",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 52,
+              "h": 32
+            }
+          },
+          {
+            "id": "second-actor",
+            "box": {
+              "x": 69,
+              "y": 73,
+              "w": 53,
+              "h": 32
+            }
+          },
+          {
+            "id": "third-actor",
+            "box": {
+              "x": 130,
+              "y": 73,
+              "w": 54,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "last-shot-widens",
+        "name": "The last shot widens",
+        "why": "Read two close early views, then let the third challenge the composition when the consequence needs more people or more room.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 117,
+              "h": 27
+            }
+          },
+          {
+            "id": "first-choice-frame",
+            "box": {
+              "x": 0,
+              "y": 41,
+              "w": 62,
+              "h": 30
+            },
+            "aspect": 2.06,
+            "anchor": "bottom"
+          },
+          {
+            "id": "second-choice-frame",
+            "box": {
+              "x": 63,
+              "y": 41,
+              "w": 62,
+              "h": 30
+            },
+            "aspect": 2.06,
+            "anchor": "bottom"
+          },
+          {
+            "id": "third-choice-frame",
+            "box": {
+              "x": 127,
+              "y": 0,
+              "w": 65,
+              "h": 71
+            },
+            "aspect": 0.91,
+            "anchor": "bottom",
+            "focal": [
+              0.58,
+              0.51
+            ]
+          },
+          {
+            "id": "first-actor",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 53,
+              "h": 30
+            }
+          },
+          {
+            "id": "second-actor",
+            "box": {
+              "x": 69,
+              "y": 75,
+              "w": 53,
+              "h": 30
+            }
+          },
+          {
+            "id": "third-actor",
+            "box": {
+              "x": 130,
+              "y": 75,
+              "w": 54,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "three-separate-scenes",
+        "name": "Three scenes with separate evidence",
+        "why": "Give each choice an independent shot and prose measure when the actions take place at visibly different points in the story.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 4,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "first-choice-frame",
+            "box": {
+              "x": 0,
+              "y": 29,
+              "w": 85,
+              "h": 24
+            },
+            "aspect": 3.3,
+            "anchor": "bottom",
+            "align": "left"
+          },
+          {
+            "id": "second-choice-frame",
+            "box": {
+              "x": 7,
+              "y": 54,
+              "w": 85,
+              "h": 24
+            },
+            "aspect": 3.3,
+            "anchor": "bottom",
+            "align": "left"
+          },
+          {
+            "id": "third-choice-frame",
+            "box": {
+              "x": 14,
+              "y": 80,
+              "w": 85,
+              "h": 24
+            },
+            "aspect": 3.3,
+            "anchor": "bottom",
+            "align": "left"
+          },
+          {
+            "id": "first-actor",
+            "box": {
+              "x": 104,
+              "y": 29,
+              "w": 80,
+              "h": 23
+            }
+          },
+          {
+            "id": "second-actor",
+            "box": {
+              "x": 104,
+              "y": 55,
+              "w": 80,
+              "h": 23
+            }
+          },
+          {
+            "id": "third-actor",
+            "box": {
+              "x": 104,
+              "y": 81,
+              "w": 80,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "cut-on-the-action",
+        "name": "Cut on the action",
+        "why": "Let the first and middle images follow in quick succession. The largest text measure belongs to the final decision and its consequence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 107,
+              "h": 25
+            }
+          },
+          {
+            "id": "first-choice-frame",
+            "box": {
+              "x": 0,
+              "y": 33,
+              "w": 56,
+              "h": 34
+            },
+            "aspect": 1.66,
+            "anchor": "bottom"
+          },
+          {
+            "id": "second-choice-frame",
+            "box": {
+              "x": 58,
+              "y": 33,
+              "w": 56,
+              "h": 34
+            },
+            "aspect": 1.66,
+            "anchor": "bottom"
+          },
+          {
+            "id": "third-choice-frame",
+            "box": {
+              "x": 119,
+              "y": 7,
+              "w": 73,
+              "h": 52
+            },
+            "aspect": 1.4,
+            "anchor": "bottom"
+          },
+          {
+            "id": "first-actor",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 47,
+              "h": 34
+            }
+          },
+          {
+            "id": "second-actor",
+            "box": {
+              "x": 61,
+              "y": 70,
+              "w": 48,
+              "h": 34
+            }
+          },
+          {
+            "id": "third-actor",
+            "box": {
+              "x": 119,
+              "y": 64,
+              "w": 65,
+              "h": 40
+            }
+          }
+        ]
       }
     ],
     "rule": "Keep the three images and three passages in the same order so each picture corresponds to the choice it shows."

@@ -6,7 +6,7 @@
   "purpose": "Make a visible absence the reader’s first question.",
   "rationale": {
     "beat": "Make a visible absence the reader’s first question.",
-    "why_this_composition": "A wide group image runs up to the top and side edges. The name starts in the paper below the open seat, making that omission the visual anchor.",
+    "why_this_composition": "Keep the wide 48:19 view intact so the people on each side define who is missing. A generous title below shares the exact visual center of the unoccupied chair and its plate.",
     "use_when": "A person is deliberately absent from a group image and their seat, station or position is identifiable around the center of the frame.",
     "avoid_when": "The vacancy only appears because somebody has been cropped out or there are too many empty spots to establish which one matters.",
     "pairs_with": [
@@ -41,17 +41,17 @@
     "group-still",
     "full-width"
   ],
-  "soul": "The name occupies the missing person’s place on the page.",
+  "soul": "The chair, plate and title sit on the same axis, holding the missing person’s place.",
   "background": "paper",
   "layers": [
     {
       "type": "image",
       "id": "group-with-gap",
       "box": {
-        "x": 0,
+        "x": 3,
         "y": 0,
-        "w": 192,
-        "h": 76
+        "w": 186,
+        "h": 74
       },
       "aspect": 2.526315789473684,
       "align": "center",
@@ -59,23 +59,23 @@
       "fit": "cover",
       "focal": [
         0.5,
-        0.59
+        0.55
       ],
-      "artDirection": "Use a composed group still with an unoccupied seat or position near the center. Keep its immediate neighbors visible so the vacancy is unmistakable."
+      "artDirection": "Keep the empty chair, its place setting and the people beside it in one 48:19 opening. Choose a view where the place setting stays clear under the center of the frame."
     },
     {
       "type": "text",
       "id": "film-title",
       "beat": "title",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
-        "x": 63,
-        "y": 79,
-        "w": 121,
-        "h": 21
+        "x": 8,
+        "y": 74,
+        "w": 176,
+        "h": 26
       },
-      "align": "left",
+      "align": "center",
       "anchor": "center",
       "teaching": {
         "minWords": 1,
@@ -109,7 +109,7 @@
       false,
       true
     ],
-    "rule": "Keep the visible gap above the title start. Choose the focal point by where the seat stays legible, then mirror only if the visual relationship survives.",
+    "rule": "Use the exact 48:19 aperture when the neighbors define the gap. Align the title optically to the visible chair and plate. Use the alternate field when the empty place falls elsewhere.",
     "arrangements": [
       {
         "id": "unoccupied-place-named-first",
@@ -119,23 +119,24 @@
           {
             "id": "film-title",
             "box": {
-              "x": 50,
+              "x": 8,
               "y": 8,
-              "w": 134,
-              "h": 23
+              "w": 176,
+              "h": 27
             },
-            "anchor": "center"
+            "anchor": "center",
+            "align": "center"
           },
           {
             "id": "group-with-gap",
             "box": {
               "x": 0,
-              "y": 34,
+              "y": 37,
               "w": 192,
-              "h": 74
+              "h": 71
             },
             "anchor": "top",
-            "aspect": 2.5945945945945947
+            "aspect": 2.526315789473684
           }
         ]
       },
@@ -149,7 +150,7 @@
             "box": {
               "x": 8,
               "y": 8,
-              "w": 113,
+              "w": 94,
               "h": 92
             },
             "align": "right",
@@ -159,12 +160,13 @@
           {
             "id": "film-title",
             "box": {
-              "x": 128,
-              "y": 26,
-              "w": 56,
-              "h": 57
+              "x": 108,
+              "y": 17,
+              "w": 76,
+              "h": 73
             },
-            "anchor": "center"
+            "anchor": "center",
+            "align": "left"
           }
         ]
       }

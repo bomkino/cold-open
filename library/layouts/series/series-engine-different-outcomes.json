@@ -206,6 +206,136 @@
             }
           }
         ]
+      },
+      {
+        "id": "one-case-then-the-rule",
+        "name": "One case reveals the rule",
+        "why": "Show one particular case, state what it reveals about the engine, and let the other case demonstrate an outcome with the same underlying rule.",
+        "layers": [
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 25,
+              "y": 36,
+              "w": 157,
+              "h": 36
+            }
+          },
+          {
+            "id": "branch-origin",
+            "box": {
+              "x": 0,
+              "y": 74,
+              "w": 192,
+              "h": 4
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 162,
+              "h": 27
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 42,
+              "y": 81,
+              "w": 142,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "pattern-beside-two-separate-returns",
+        "name": "The pattern beside two returns",
+        "why": "Keep the two cases on the same reading edge while the underlying rule sits in its own field beside them.",
+        "layers": [
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 106,
+              "y": 10,
+              "w": 78,
+              "h": 94
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "branch-origin",
+            "box": {
+              "x": 96,
+              "y": 5,
+              "w": 4,
+              "h": 100
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 81,
+              "h": 42
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 81,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-rule-on-the-long-edge",
+        "name": "A shared rule across the long edge",
+        "why": "Lay out two separate cases with equal reading room beneath one wide statement of the recurring condition.",
+        "layers": [
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 176,
+              "h": 41
+            }
+          },
+          {
+            "id": "branch-origin",
+            "box": {
+              "x": 0,
+              "y": 53,
+              "w": 192,
+              "h": 4
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 84,
+              "h": 42
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 101,
+              "y": 62,
+              "w": 83,
+              "h": 42
+            }
+          }
+        ]
       }
     ]
   }

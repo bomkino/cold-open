@@ -206,6 +206,184 @@
             }
           }
         ]
+      },
+      {
+        "id": "two-wide-tracks",
+        "name": "One cut between complete tracks",
+        "why": "Give both strands a long uninterrupted measure and let the cut register the moment the second strand answers the first.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 15
+            }
+          },
+          {
+            "id": "first-thread",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "episode-join",
+            "box": {
+              "x": 0,
+              "y": 55,
+              "w": 192,
+              "h": 4
+            }
+          },
+          {
+            "id": "second-thread",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 176,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-broader-reply",
+        "name": "The wider field belongs to the second thread",
+        "why": "Set the first thread in a short standing field and let the second unfold in a broader reading space when the responses are unequal.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 78,
+              "y": 7,
+              "w": 106,
+              "h": 15
+            }
+          },
+          {
+            "id": "first-thread",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 58,
+              "h": 83
+            }
+          },
+          {
+            "id": "episode-join",
+            "box": {
+              "x": 70,
+              "y": 0,
+              "w": 4,
+              "h": 108
+            }
+          },
+          {
+            "id": "second-thread",
+            "box": {
+              "x": 81,
+              "y": 29,
+              "w": 103,
+              "h": 75
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "title-on-the-turn",
+        "name": "The title lands at the turn",
+        "why": "Come into the first strand directly and keep the section heading at the cut where the second thread takes attention.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 48,
+              "h": 32
+            }
+          },
+          {
+            "id": "first-thread",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 165,
+              "h": 39
+            }
+          },
+          {
+            "id": "episode-join",
+            "box": {
+              "x": 0,
+              "y": 56,
+              "w": 192,
+              "h": 4
+            }
+          },
+          {
+            "id": "second-thread",
+            "box": {
+              "x": 65,
+              "y": 64,
+              "w": 119,
+              "h": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "facing-two-readings",
+        "name": "Two tracks that face the common cut",
+        "why": "Let the two passages face the same join when their apparent separation makes the eventual meeting clear.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 15
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "first-thread",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 79,
+              "h": 72
+            },
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "episode-join",
+            "box": {
+              "x": 94,
+              "y": 26,
+              "w": 4,
+              "h": 77
+            }
+          },
+          {
+            "id": "second-thread",
+            "box": {
+              "x": 105,
+              "y": 29,
+              "w": 79,
+              "h": 72
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

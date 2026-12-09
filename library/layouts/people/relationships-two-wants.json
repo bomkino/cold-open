@@ -192,6 +192,186 @@
             }
           }
         ]
+      },
+      {
+        "id": "held-between-the-edges",
+        "name": "Held between two edges",
+        "why": "Use equal opposing edges to hold one continuous relational account together when two aims pull at the same scene.",
+        "layers": [
+          {
+            "id": "left-rule",
+            "box": {
+              "x": 0,
+              "y": 23,
+              "w": 5,
+              "h": 79
+            }
+          },
+          {
+            "id": "right-rule",
+            "box": {
+              "x": 187,
+              "y": 23,
+              "w": 5,
+              "h": 79
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 16
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 27,
+              "w": 164,
+              "h": 73
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "read-the-entire-encounter",
+        "name": "Read the encounter in one pass",
+        "why": "Set the whole paragraph beside its standing heading. The opposing marks hold the top and the end of its long continuous measure.",
+        "layers": [
+          {
+            "id": "left-rule",
+            "box": {
+              "x": 59,
+              "y": 13,
+              "w": 36,
+              "h": 2
+            }
+          },
+          {
+            "id": "right-rule",
+            "box": {
+              "x": 151,
+              "y": 97,
+              "w": 33,
+              "h": 2
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 49,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 60,
+              "y": 20,
+              "w": 124,
+              "h": 75
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-first-pause-before-answer",
+        "name": "Pause before the answer",
+        "why": "Place the entire account beneath the heading and hold the far edge open while the two marks indicate where the reader can pause.",
+        "layers": [
+          {
+            "id": "left-rule",
+            "box": {
+              "x": 164,
+              "y": 23,
+              "w": 20,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-rule",
+            "box": {
+              "x": 164,
+              "y": 91,
+              "w": 20,
+              "h": 4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 151,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 144,
+              "h": 65
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "two-poles-of-the-same-scene",
+        "name": "Two poles of the same scene",
+        "why": "Keep a broad prose center as the marks pull from opposite edges on the same line.",
+        "layers": [
+          {
+            "id": "left-rule",
+            "box": {
+              "x": 0,
+              "y": 54,
+              "w": 22,
+              "h": 3
+            }
+          },
+          {
+            "id": "right-rule",
+            "box": {
+              "x": 170,
+              "y": 54,
+              "w": 22,
+              "h": 3
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 25,
+              "y": 7,
+              "w": 142,
+              "h": 17
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 27,
+              "w": 136,
+              "h": 76
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

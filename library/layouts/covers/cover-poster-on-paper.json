@@ -111,7 +111,7 @@
       "type-led",
       "picture-led"
     ],
-    "rule": "Keep all four corners of the portrait art intact. Anywhere the mat goes, the entire picture aperture sits on the mat, and the name stays on the independent paper field.",
+    "rule": "Keep all four corners of the portrait art intact and the name on the independent paper field. The mat may hold the whole print or appear as a second sheet behind it.",
     "arrangements": [
       {
         "id": "key-art-alongside-title",
@@ -238,16 +238,16 @@
               "x": 0,
               "y": 0,
               "w": 192,
-              "h": 70
+              "h": 61
             }
           },
           {
             "id": "unlettered-poster",
             "box": {
-              "x": 122,
-              "y": 5,
-              "w": 52,
-              "h": 60
+              "x": 68,
+              "y": 3,
+              "w": 56,
+              "h": 56
             },
             "align": "center",
             "anchor": "center"
@@ -256,11 +256,11 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 74,
+              "y": 62,
               "w": 176,
-              "h": 26
+              "h": 38
             },
-            "align": "left",
+            "align": "center",
             "anchor": "bottom"
           }
         ]
@@ -297,6 +297,44 @@
               "y": 10,
               "w": 72,
               "h": 86
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "print-over-a-second-sheet",
+        "name": "The intact print over a second sheet",
+        "why": "Lay the art over a second sheet of colored stock so the top of the print sits beyond the colored edge. Keep the entire title on the separate paper field.",
+        "layers": [
+          {
+            "id": "poster-mat",
+            "box": {
+              "x": 92,
+              "y": 19,
+              "w": 100,
+              "h": 89
+            }
+          },
+          {
+            "id": "unlettered-poster",
+            "box": {
+              "x": 105,
+              "y": 6,
+              "w": 75,
+              "h": 97
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 77,
+              "h": 82
             },
             "align": "left",
             "anchor": "center"

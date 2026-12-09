@@ -35,13 +35,9 @@ const sampleFor = {
   'proof-of-concept': 'a-voice-below-the-toll',
   'one-sheet': 'the-second-first-course',
 };
-const preferredMasters = {
-  cover: 'cover-at-the-waterline', logline: 'logline-page-turn', 'creator-note': 'creator-first-underwater', synopsis: 'synopsis-direct-sequence', tone: 'tone-in-close-up',
-};
-
-const [library, stills, plates, variantIndex] = await Promise.all([
+const [library, stills, plates, variantIndex, designs] = await Promise.all([
   loadLibrary(), sampleArtSources(), readJson('library/plates/manifest.json'),
-  readJson('library/variant-index.json'),
+  readJson('library/variant-index.json'), readJson('library/images/deck-art.json'),
 ]);
 const select = (entries, id) => {
   const entry = entries.find((entry) => entry.id === id);
@@ -72,14 +68,15 @@ const fallback = new Map(await Promise.all(plates.stills.map(async (entry) => [
   entry.id, { ...await registerPicture(entry, `library/plates/${entry.file}`, entry.settings), standIn: true },
 ])));
 
-function picturesFor(layout, beat, sampleId, used) {
+function picturesFor(layout, beat, sampleId, used, copy) {
   const source = images.filter(({ film }) => film === sampleId);
-  const isOpeningProof = sampleId === 'the-pool-at-six' && layout.id.split('.')[0] === preferredMasters[beat];
-  const poolProof = isOpeningProof ? { cover: 'pool-empty', 'creator-note': 'next-pool-last-length-underwater', tone: 'detail-pool-sock-and-block' }[beat] : undefined;
-  const preferred = source.find((item) => item.id === poolProof)?.src;
+  const proof = designs[sampleId]?.pages[beat];
+  const useProof = proof?.layout === layout.id.split('.')[0] &&
+    (!proof.copyIncludes || Object.values(copy).some(({ text }) => text.includes(proof.copyIncludes)));
+  const slots = useProof ? Object.fromEntries(Object.entries(proof.pictures ?? {}).map(([slot, id]) => [slot, select(source, id).src])) : undefined;
   const fallbackPicture = fallback.get(sampleId);
   assert.ok(fallbackPicture, `No licensed fallback picture for ${sampleId}.`);
-  const assigned = assignSampleArt(layout, [...source, fallbackPicture], { preferred, used });
+  const assigned = assignSampleArt(layout, [...source, fallbackPicture], { slots, used });
   for (const picture of Object.values(assigned)) if (!picture.standIn) used.add(picture.src);
   return assigned;
 }
@@ -200,9 +197,11 @@ async function verifyCombination(recipe, sample, raw, setup, scale, browserDiges
   const style = { palette, pair, scale, mode: setup.mode };
   const name = `${recipe.id}-${palette.id}-${setup.mode}-${scale.id}`;
   const answers = { deckType: recipe.id, genre: sample.genre, length: 'lean', hasStills: true, hasCast: true, room: 'email' };
+  const design = sample.deckType === recipe.id ? designs[sample.id] : undefined;
+  const preferredMasters = design ? Object.fromEntries(Object.entries(design.pages).map(([beat, { layout }]) => [beat, layout])) : undefined;
   const plan = planDeck(answers, raw.blocks, library.layouts, {
     recipe, mode: style.mode, variants, fits: fitChecker(style),
-    ...(recipe.id === 'short' ? { preferredMasters, opening: Object.keys(preferredMasters) } : {}),
+    preferredMasters, opening: design?.opening,
   });
   const problems = [];
   const placements = plan.pages.flatMap((page) => page.placements);
@@ -227,7 +226,7 @@ async function verifyCombination(recipe, sample, raw, setup, scale, browserDiges
       problems.push(`${page.id} (${page.beat}) omitted ${page.held.length} held text pieces.`);
       return [];
     }
-    const pictures = picturesFor(page.layout, page.beat, sample.id, usedPictures);
+    const pictures = picturesFor(page.layout, page.beat, sample.id, usedPictures, page.copy);
     const slide = makeSlide(library, { ...style, layout: page.layout, copy: page.copy, pictures, title: page.beat });
     for (const box of slide.boxes) {
       if (box.type !== 'text') continue;

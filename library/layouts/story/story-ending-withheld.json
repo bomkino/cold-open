@@ -233,6 +233,106 @@
             ]
           }
         ]
+      },
+      {
+        "id": "quiet-shot-at-the-foot",
+        "name": "Hold the last image at the foot",
+        "why": "Read the permitted action first, then stop at one modest image and its disclosure along the lower edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 169,
+              "h": 26
+            }
+          },
+          {
+            "id": "last-shared-action",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 169,
+              "h": 31
+            }
+          },
+          {
+            "id": "authored-limit",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 61,
+              "h": 32
+            }
+          },
+          {
+            "id": "last-public-image",
+            "box": {
+              "x": 77,
+              "y": 68,
+              "w": 115,
+              "h": 40
+            },
+            "aspect": 2.39,
+            "anchor": "bottom",
+            "align": "right",
+            "focal": [
+              0.6,
+              0.54
+            ]
+          }
+        ]
+      },
+      {
+        "id": "withhold-at-the-edge",
+        "name": "Cut the frame at the threshold",
+        "why": "Give the last shareable frame a wide field near the disclosure when the absence itself makes a strong end image.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 91,
+              "y": 8,
+              "w": 93,
+              "h": 27
+            }
+          },
+          {
+            "id": "last-shared-action",
+            "box": {
+              "x": 91,
+              "y": 38,
+              "w": 93,
+              "h": 65
+            }
+          },
+          {
+            "id": "authored-limit",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 75,
+              "h": 30
+            }
+          },
+          {
+            "id": "last-public-image",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 84,
+              "h": 70
+            },
+            "aspect": 1.2,
+            "anchor": "bottom",
+            "align": "left",
+            "focal": [
+              0.54,
+              0.5
+            ]
+          }
+        ]
       }
     ]
   }

@@ -118,14 +118,10 @@ function useSample(id, focus) {
     set('stills', 'yes');
     syncPicturesField();
     applyGenreDefaults();
-    if (id === 'the-pool-at-six') {
-        set('size', 'L');
-        set('mode', 'night');
-        if (catalog.palettes.find(({ id: value }) => value === 'pool-light'))
-            set('palette', 'pool-light');
-        if (catalog.pairs.find(({ id: value }) => value === 'instrument-dm'))
-            set('pair', 'instrument-dm');
-    }
+    const style = catalog.sampleDesigns[id]?.style;
+    if (style)
+        for (const [field, value] of Object.entries(style))
+            set(field, value);
     readWriting(focus);
 }
 function currentStyle() {
@@ -173,16 +169,20 @@ function slideFor(page, pictures, plates, next, sampleArt) {
     const layout = option?.layout ?? page.layout;
     const start = next.index % Math.max(pictures.length, 1);
     const available = [...pictures.slice(start), ...pictures.slice(0, start), ...plates];
-    const proof = sampleId === 'the-pool-at-six' ? catalog.sampleProofs[page.beat] : undefined;
-    const preferred = proof?.layout === layout.id.split('.')[0] ? proof.picture : undefined;
-    const attachments = sampleArt ? assignSampleArt(layout, available, { preferred, used: next.used }) : pictureAssignments(layout, available);
+    const copy = option?.copy ?? page.copy;
+    const proof = sampleId ? catalog.sampleDesigns[sampleId]?.pages[page.beat] : undefined;
+    const cue = proof?.copyIncludes;
+    const designApplies = proof?.layout === layout.id.split('.')[0] &&
+        (!cue || Object.values(copy).some(({ text }) => text.includes(cue)));
+    const slots = designApplies ? proof.pictures : undefined;
+    const attachments = sampleArt ? assignSampleArt(layout, available, { slots, used: next.used }) : pictureAssignments(layout, available);
     for (const picture of Object.values(attachments)) {
         if (picture.standIn)
             continue;
         next.index++;
         next.used.add(picture.src);
     }
-    const slide = getSlide(layout, option?.copy ?? page.copy, activeStyle, attachments, beatName(page.beat));
+    const slide = getSlide(layout, copy, activeStyle, attachments, beatName(page.beat));
     for (const box of slide.boxes) {
         if (box.type !== 'text')
             continue;
@@ -290,12 +290,13 @@ async function buildDeck(focus = true, shared) {
         const fonts = await loadMetrics(style);
         if (request !== planRequest)
             return;
-        const featuredOpening = sampleId === 'the-pool-at-six' && answers.deckType === 'short';
-        const preferredMasters = featuredOpening && answers.hasStills && !localPictures.length
-            ? Object.fromEntries(Object.entries(catalog.sampleProofs).map(([beat, proof]) => [beat, proof.layout])) : undefined;
-        const available = preferredMasters ? layouts : layouts.filter(({ id }) => id !== 'cover-at-the-waterline');
+        const example = catalog.samples.find(({ id }) => id === sampleId);
+        const design = example?.deckType === answers.deckType ? catalog.sampleDesigns[example.id] : undefined;
+        const preferredMasters = design && answers.hasStills && !localPictures.length
+            ? Object.fromEntries(Object.entries(design.pages).map(([beat, proof]) => [beat, proof.layout])) : undefined;
+        const available = preferredMasters?.cover === 'cover-at-the-waterline' ? layouts : layouts.filter(({ id }) => id !== 'cover-at-the-waterline');
         const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, variants, preferredMasters,
-            opening: featuredOpening ? Object.keys(catalog.sampleProofs) : undefined,
+            opening: design?.opening,
             paletteIds: catalog.palettes.map(({ id }) => id), pairIds: catalog.pairs.map(({ id }) => id),
             fits: (layout, copy) => getSlide(layout, copy, style).boxes.every((box) => {
                 if (box.type !== 'text' || box.placeholder)

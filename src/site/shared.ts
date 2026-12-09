@@ -10,6 +10,12 @@ import { fontStyles, renderSlide } from '../render-html/index.ts';
 export interface Option { id: string; name: string }
 export type SitePicture = SamplePicture;
 
+export interface SampleDesign {
+  opening?: string[];
+  style?: { palette: string; pair: string; size: Scale['id']; mode: Mode };
+  pages: Record<string, { layout: string; pictures?: Record<string, string>; copyIncludes?: string }>;
+}
+
 export interface Catalog {
   palettes: Palette[];
   pairs: FontPair[];
@@ -22,7 +28,7 @@ export interface Catalog {
   typeRoles: Record<TypeRole, RoleTokens>;
   images: Record<string, SitePicture[]>;
   plates: Record<string, SitePicture[]>;
-  sampleProofs: Record<string, { layout: string; picture?: string }>;
+  sampleDesigns: Record<string, SampleDesign>;
 }
 
 export function byId<T extends HTMLElement = HTMLElement>(id: string): T {

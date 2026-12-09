@@ -397,6 +397,364 @@
             }
           }
         ]
+      },
+      {
+        "id": "times-in-the-margin",
+        "name": "Time held on the left",
+        "why": "Keep time in a standing margin while the three events read in a longer measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 168,
+              "h": 16
+            }
+          },
+          {
+            "id": "first-time",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 44,
+              "h": 14
+            }
+          },
+          {
+            "id": "first-event",
+            "box": {
+              "x": 62,
+              "y": 29,
+              "w": 122,
+              "h": 21
+            }
+          },
+          {
+            "id": "between-times",
+            "box": {
+              "x": 54,
+              "y": 25,
+              "w": 3,
+              "h": 53
+            }
+          },
+          {
+            "id": "second-time",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 44,
+              "h": 14
+            }
+          },
+          {
+            "id": "second-event",
+            "box": {
+              "x": 62,
+              "y": 54,
+              "w": 122,
+              "h": 21
+            }
+          },
+          {
+            "id": "before-last-time",
+            "box": {
+              "x": 54,
+              "y": 78,
+              "w": 3,
+              "h": 26
+            }
+          },
+          {
+            "id": "third-time",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 44,
+              "h": 14
+            }
+          },
+          {
+            "id": "third-event",
+            "box": {
+              "x": 62,
+              "y": 79,
+              "w": 122,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "time-moves-across-the-page",
+        "name": "Time moves across the page",
+        "why": "Advance each time and event to a new reading origin to help three changes in place or state register.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 167,
+              "h": 15
+            }
+          },
+          {
+            "id": "first-time",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 31,
+              "h": 13
+            }
+          },
+          {
+            "id": "first-event",
+            "box": {
+              "x": 44,
+              "y": 25,
+              "w": 140,
+              "h": 19
+            }
+          },
+          {
+            "id": "between-times",
+            "box": {
+              "x": 23,
+              "y": 46,
+              "w": 128,
+              "h": 2
+            }
+          },
+          {
+            "id": "second-time",
+            "box": {
+              "x": 24,
+              "y": 51,
+              "w": 31,
+              "h": 13
+            }
+          },
+          {
+            "id": "second-event",
+            "box": {
+              "x": 59,
+              "y": 50,
+              "w": 125,
+              "h": 20
+            }
+          },
+          {
+            "id": "before-last-time",
+            "box": {
+              "x": 42,
+              "y": 73,
+              "w": 142,
+              "h": 2
+            }
+          },
+          {
+            "id": "third-time",
+            "box": {
+              "x": 43,
+              "y": 79,
+              "w": 31,
+              "h": 13
+            }
+          },
+          {
+            "id": "third-event",
+            "box": {
+              "x": 79,
+              "y": 78,
+              "w": 105,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "three-pauses",
+        "name": "Three distinct moments",
+        "why": "Give each time and event a separate column when the jumps in time matter more than a running narrative.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 145,
+              "h": 16
+            }
+          },
+          {
+            "id": "first-time",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 53,
+              "h": 13
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "first-event",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 53,
+              "h": 47
+            }
+          },
+          {
+            "id": "between-times",
+            "box": {
+              "x": 64,
+              "y": 24,
+              "w": 3,
+              "h": 80
+            }
+          },
+          {
+            "id": "second-time",
+            "box": {
+              "x": 70,
+              "y": 33,
+              "w": 52,
+              "h": 13
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "second-event",
+            "box": {
+              "x": 70,
+              "y": 50,
+              "w": 52,
+              "h": 47
+            }
+          },
+          {
+            "id": "before-last-time",
+            "box": {
+              "x": 125,
+              "y": 24,
+              "w": 3,
+              "h": 80
+            }
+          },
+          {
+            "id": "third-time",
+            "box": {
+              "x": 132,
+              "y": 33,
+              "w": 52,
+              "h": 13
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "third-event",
+            "box": {
+              "x": 132,
+              "y": 50,
+              "w": 52,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "last-moment-holds",
+        "name": "Give the last moment more room",
+        "why": "Read the first two entries together and give the final moment the full measure when it carries the consequence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 168,
+              "h": 16
+            }
+          },
+          {
+            "id": "first-time",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 79,
+              "h": 13
+            }
+          },
+          {
+            "id": "first-event",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 79,
+              "h": 27
+            }
+          },
+          {
+            "id": "between-times",
+            "box": {
+              "x": 93,
+              "y": 26,
+              "w": 3,
+              "h": 41
+            }
+          },
+          {
+            "id": "second-time",
+            "box": {
+              "x": 104,
+              "y": 26,
+              "w": 80,
+              "h": 13
+            }
+          },
+          {
+            "id": "second-event",
+            "box": {
+              "x": 104,
+              "y": 40,
+              "w": 80,
+              "h": 27
+            }
+          },
+          {
+            "id": "before-last-time",
+            "box": {
+              "x": 0,
+              "y": 69,
+              "w": 192,
+              "h": 3
+            }
+          },
+          {
+            "id": "third-time",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 41,
+              "h": 15
+            }
+          },
+          {
+            "id": "third-event",
+            "box": {
+              "x": 57,
+              "y": 78,
+              "w": 127,
+              "h": 25
+            }
+          }
+        ]
       }
     ]
   }

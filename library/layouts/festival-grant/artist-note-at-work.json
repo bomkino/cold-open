@@ -3,19 +3,21 @@
   "family": "festival-grant",
   "name": "Artist statement",
   "beat": "creator-note",
-  "purpose": "The author’s words fill the upper half and a small contained frame carries one actual working material below.",
+  "purpose": "Present the complete artist statement alongside one image in which the stated working method is visible.",
   "rationale": {
-    "beat": "Use when the application asks about practice or point of view across work.",
-    "why_this_composition": "The author’s words fill the upper half and a small contained frame carries one actual working material below. The artist’s method can be read before a project image sets a mood.",
-    "use_when": "Use when the application asks about practice or point of view across work.",
-    "avoid_when": "Avoid using a mood board in place of an artist’s statement.",
+    "beat": "Connect the artist’s point of view to an observable decision or gesture in this film.",
+    "why_this_composition": "A generous image field can show a hand, material, and place together. The uninterrupted statement has its own measure, and the small credit identifies what the reader sees.",
+    "use_when": "One moment, object, or action can clarify how the author looks at the world or actually works.",
+    "avoid_when": "A portrait or mood image needs a connection to the choice described in the note. Keep required application wording intact.",
     "pairs_with": [
       "festival-with-field",
       "grant-purpose-field"
     ],
-    "teaches": "Answer the application’s actual question before extending into biography.",
+    "teaches": "Use first person and name one method or decision the viewer can observe. State whether the pictured work is an illustration or evidence of actual production.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#pictures",
+      "codex/PRECEDENTS.md#look-and-taste"
     ]
   },
   "deckTypes": [
@@ -37,29 +39,70 @@
   "tags": [
     "festival-grant"
   ],
-  "soul": "The page ends on something made by the same hands who wrote the statement.",
+  "soul": "The way someone works is large enough to read before the statement says what it means.",
   "background": "paper",
   "layers": [
+    {
+      "type": "image",
+      "id": "working-material",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 108,
+        "h": 95
+      },
+      "aspect": 1.14,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.57,
+        0.46
+      ],
+      "artDirection": "Show a gesture, tool, material, or scouting view that makes the artist’s stated method visible."
+    },
+    {
+      "type": "text",
+      "id": "working-material-source",
+      "beat": "working-material-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "align": "left",
+      "anchor": "top",
+      "box": {
+        "x": 8,
+        "y": 98,
+        "w": 99,
+        "h": 8
+      },
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 7,
+        "placeholder": "Image source",
+        "example": "Illustrative work study",
+        "caveat": "Use the precise source and say whether the picture is an illustration."
+      }
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
       "role": "title",
       "color": "ink",
-      "box": {
-        "x": 8,
-        "y": 11,
-        "w": 170,
-        "h": 12
-      },
       "align": "left",
       "anchor": "top",
+      "box": {
+        "x": 119,
+        "y": 15,
+        "w": 65,
+        "h": 18
+      },
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
+        "maxWords": 5,
         "placeholder": "Artist statement",
         "example": "Artist statement",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Use the name of this field or section as it appears in the application."
       }
     },
     {
@@ -68,40 +111,21 @@
       "beat": "creator-note",
       "role": "body",
       "color": "ink",
-      "box": {
-        "x": 8,
-        "y": 32,
-        "w": 171,
-        "h": 48
-      },
       "align": "left",
       "anchor": "top",
+      "box": {
+        "x": 119,
+        "y": 35,
+        "w": 65,
+        "h": 67
+      },
       "teaching": {
         "minWords": 1,
-        "maxWords": 125,
+        "maxWords": 76,
         "placeholder": "Connect your practice to one specific choice in the film.",
-        "example": "I keep the setup small enough to watch a room become occupied.",
-        "caveat": "Answer the application’s actual question before extending into biography."
+        "example": "The first cut starts at the ferry bench because that is where people tell each other what is happening. I want to film each person on an outward trip and a return in daylight. The gap between those two crossings is time the film should be able to account for.",
+        "caveat": "Answer the application’s actual question in your own voice before extending into biography."
       }
-    },
-    {
-      "type": "image",
-      "id": "working-material",
-      "box": {
-        "x": 123,
-        "y": 84,
-        "w": 61,
-        "h": 16
-      },
-      "aspect": 2.39,
-      "align": "center",
-      "anchor": "center",
-      "fit": "contain",
-      "focal": [
-        0.5,
-        0.5
-      ],
-      "artDirection": "A small contained detail of original production material."
     }
   ],
   "axes": {
@@ -113,65 +137,242 @@
       false,
       true
     ],
-    "rule": "Leave the statement its full reading width and treat the image as supporting material.",
+    "rule": "Keep the source attached to the picture and give the statement a continuous reading field. Preserve the gesture and maker’s visual evidence.",
     "arrangements": [
       {
         "id": "work-beside-letter",
-        "name": "A working object beside the note",
-        "why": "A single tool or working material belongs next to the exact decision it helped make.",
+        "name": "Work beside the statement",
+        "why": "Keep a tall, tactile working crop in view while the statement has a broad reading measure.",
         "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 102,
+              "h": 18
+            }
+          },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 107,
-              "h": 61
+              "y": 36,
+              "w": 104,
+              "h": 66
             }
           },
           {
             "id": "working-material",
             "box": {
-              "x": 126,
-              "y": 34,
-              "w": 58,
-              "h": 58
+              "x": 121,
+              "y": 8,
+              "w": 63,
+              "h": 83
             },
-            "aspect": 1
+            "aspect": 1,
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 121,
+              "y": 94,
+              "w": 63,
+              "h": 8
+            }
           }
         ]
       },
       {
         "id": "working-object-first",
-        "name": "The work introduces the maker",
-        "why": "An image of the actual work can begin the statement before its process is described.",
+        "name": "The work opens the statement",
+        "why": "Let a wide working view introduce the place before the author’s method enters.",
         "layers": [
           {
             "id": "working-material",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 5,
               "w": 176,
-              "h": 41
+              "h": 44
             },
-            "aspect": 2.39
+            "aspect": 2.39,
+            "align": "center",
+            "focal": [
+              0.5,
+              0.41
+            ]
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 8,
+              "y": 51,
+              "w": 176,
+              "h": 8
+            }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 54,
-              "w": 164,
-              "h": 12
+              "y": 63,
+              "w": 53,
+              "h": 31
             }
           },
           {
             "id": "main-copy",
             "box": {
+              "x": 68,
+              "y": 62,
+              "w": 116,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "note-above-the-work",
+        "name": "Statement before a wide work view",
+        "why": "Give the words the first reading line and hold the gesture in a wide view below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
               "x": 8,
-              "y": 70,
-              "w": 168,
-              "h": 31
+              "y": 8,
+              "w": 55,
+              "h": 24
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 68,
+              "y": 9,
+              "w": 116,
+              "h": 43
+            }
+          },
+          {
+            "id": "working-material",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 176,
+              "h": 43
+            },
+            "aspect": 2.39,
+            "align": "center",
+            "anchor": "bottom",
+            "focal": [
+              0.5,
+              0.43
+            ]
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 8,
+              "y": 99,
+              "w": 176,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "artist-contact-print",
+        "name": "Work inset beside the statement",
+        "why": "Retain an original aspect while the supporting credit stays on a fixed line under the image.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 106,
+              "y": 9,
+              "w": 77,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 106,
+              "y": 31,
+              "w": 78,
+              "h": 71
+            }
+          },
+          {
+            "id": "working-material",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 88,
+              "h": 73
+            },
+            "aspect": 1.33,
+            "anchor": "center"
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 8,
+              "y": 92,
+              "w": 88,
+              "h": 9
+            }
+          }
+        ]
+      },
+      {
+        "id": "work-below-the-title",
+        "name": "The artist introduces the image at left",
+        "why": "Set the statement off to one side and hold its observable action below the section name.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 100,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 125,
+              "y": 20,
+              "w": 59,
+              "h": 81
+            }
+          },
+          {
+            "id": "working-material",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 107,
+              "h": 62
+            },
+            "aspect": 1.66,
+            "focal": [
+              0.56,
+              0.43
+            ]
+          },
+          {
+            "id": "working-material-source",
+            "box": {
+              "x": 8,
+              "y": 94,
+              "w": 107,
+              "h": 8
             }
           }
         ]

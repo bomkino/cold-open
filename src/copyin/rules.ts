@@ -8,6 +8,11 @@ interface SectionRule {
 
 export const sectionRules: readonly SectionRule[] = [
   { beat: 'cover', names: ['title', 'project title', 'working title', 'film title', 'series title'], reason: 'The label identifies the project title.' },
+  { beat: 'scene-line', page: 'cover', names: ['cold open line', 'cover scene line'], reason: 'The heading gives the line that comes before the title.' },
+  { beat: 'sound-cue', page: 'cover', names: ['cover sound', 'cover sound cue'], reason: 'The heading gives the audible event that opens the film.' },
+  { beat: 'archive-source', page: 'cover', names: ['cover record', 'cover record credit'], reason: 'The heading credits the record shown on the cover.' },
+  { beat: 'opening-fact', page: 'cover', names: ['cover fact', 'cover premise'], reason: 'The heading states the fact the cover introduces.' },
+  { beat: 'fact-source', page: 'cover', names: ['cover fact source', 'cover source'], reason: 'The heading identifies the supplied source for the cover fact.' },
   { beat: 'logline', names: ['logline', 'log line', 'one line', 'one line pitch', 'one liner', 'one sentence', 'the hook', 'elevator pitch', 'premise'], reason: 'The label announces the pitch in a line.' },
   { beat: 'creator-note', names: ["creator's note", "creator's statement", "director's note", "director's statement", "writer's note", "writer's statement", 'note from the director', 'from the director', "creator note", "director note", 'note from the creator', 'artist statement', 'personal statement', 'why me', 'why i want to make this'], reason: 'The writer is introducing their point of view.', multiline: true },
   { beat: 'synopsis', names: ['synopsis', 'short synopsis', 'long synopsis', 'summary', 'short summary', "what it's about", "what this is about", 'one paragraph summary', 'overview', 'about the film'], reason: 'The heading announces an account of the whole project.', multiline: true },
@@ -46,6 +51,10 @@ export const sectionRules: readonly SectionRule[] = [
   { beat: 'access-limits', page: 'access', names: ['access limits', 'filming limits', 'pending permission', 'pending permissions'], reason: 'The heading gives what remains limited or unconfirmed.' },
   { beat: 'ethics', names: ['ethics', 'consent', 'ethics and consent', 'consent plan', 'duty of care', 'participant care', 'safeguarding'], reason: 'The heading describes how people in the film will be treated.', multiline: true },
   { beat: 'archive', names: ['archive', 'archives', 'archive materials', 'archival material', 'archive sources', 'clearance', 'rights'], reason: 'The heading identifies existing records or their permission status.', multiline: true },
+  { beat: 'record-a-source', page: 'archive', names: ['first record source', 'archive a source'], reason: 'The heading identifies the source of the first item.' },
+  { beat: 'record-a-date', page: 'archive', names: ['first record date', 'archive a date'], reason: 'The heading states the supplied date for the first item.' },
+  { beat: 'record-b-source', page: 'archive', names: ['second record source', 'archive b source'], reason: 'The heading identifies the source of the second item.' },
+  { beat: 'record-b-date', page: 'archive', names: ['second record date', 'archive b date'], reason: 'The heading states the supplied date for the second item.' },
   { beat: 'impact', names: ['impact', 'impact strategy', 'impact plan', 'public impact'], reason: 'The heading describes the change the film hopes to support.', multiline: true },
   { beat: 'outreach', names: ['outreach', 'community outreach', 'outreach plan', 'partnerships', 'community engagement'], reason: 'The heading describes relationships beyond the production.', multiline: true },
   { beat: 'festival', names: ['festival', 'festivals', 'festival strategy', 'festival plan', 'festival submission', 'submission notes', 'premiere status'], reason: 'The heading speaks to programming, submissions, or premiere status.', multiline: true },

@@ -517,6 +517,43 @@ textarea::placeholder {
   margin-top: .45rem;
 }
 
+.sample-list {
+  margin-top: 2.2rem;
+  border-block: 1px solid var(--dark-line);
+}
+
+.sample-list summary {
+  padding-block: .8rem;
+}
+
+.sample-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(15rem,100%),1fr));
+  gap: 0 1.4rem;
+}
+
+.sample-list a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: .2rem .7rem;
+  padding-block: .7rem;
+  border-block-start: 1px solid var(--dark-line);
+}
+
+.sample-list a small {
+  grid-row: 2;
+  color: #d1d8ca;
+}
+
+.sample-list a span:last-child {
+  grid-row: 1;
+  grid-column: 2;
+}
+
 .slide-frame {
   position: relative;
   overflow: hidden;

@@ -9,6 +9,7 @@ export interface SamplePicture extends ImageAsset {
 
 interface ArtOptions {
   preferred?: string;
+  slots?: Readonly<Record<string, string>>;
   used?: ReadonlySet<string>;
 }
 
@@ -22,16 +23,18 @@ function frameBeat(frame: ImageLayer, layout: Layout): string {
 export function assignSampleArt<T extends SamplePicture>(
   layout: Layout,
   pictures: readonly T[],
-  { preferred, used = new Set() }: ArtOptions = {},
+  { preferred, slots, used = new Set() }: ArtOptions = {},
 ): Record<string, T> {
   const available = [...new Map(pictures.map((picture) => [picture.src, picture])).values()];
   const frames = layout.layers.filter((layer) => layer.type === 'image');
+  const reserved = new Set(frames.flatMap(({ id }) => slots?.[id] ?? []));
   const master = layout.id.split('.')[0];
   const assigned: Record<string, T> = {};
   for (const [index, frame] of frames.entries()) {
     const beat = frameBeat(frame, layout);
     const priority = (picture: T) => {
-      if (index === 0 && picture.src === preferred) return 0;
+      if (picture.src === slots?.[frame.id] || (index === 0 && picture.src === preferred)) return 0;
+      if (reserved.has(picture.src)) return 9;
       if (picture.standIn) return 8;
       const repeated = used.has(picture.src);
       if (picture.layout === master && picture.slot === frame.id) return repeated ? 4 : 1;

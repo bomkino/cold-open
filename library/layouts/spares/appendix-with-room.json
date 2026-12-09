@@ -3,19 +3,20 @@
   "family": "spares",
   "name": "Supporting material",
   "beat": "appendix",
-  "purpose": "A compact title leaves a plain, wide reading space for the support detail.",
+  "purpose": "Give one supporting item its own name, intact explanation and source.",
   "rationale": {
-    "beat": "Use for evidence a reader may want after the main story.",
-    "why_this_composition": "A compact title leaves a plain, wide reading space for the support detail. Continuous baseline makes additional material feel deliberate.",
-    "use_when": "Use for evidence a reader may want after the main story.",
-    "avoid_when": "Avoid moving the only copy of a central point into the appendix.",
+    "beat": "Identify a supplementary item that someone may need to check after the main story or ask.",
+    "why_this_composition": "A binding rule separates the section from the named item. The prose runs continuously, with the source in its own line where a reader can find it again.",
+    "use_when": "Technical notes, access details, or supporting material need a reference page a reader can consult separately.",
+    "avoid_when": "The deck’s first explanation of a central point belongs before the appendix.",
     "pairs_with": [
       "ask-with-room",
       "notes-for-the-maker"
     ],
-    "teaches": "Give a source when an item needs one.",
+    "teaches": "Name the item and give an exact source when one exists. Make the explanation useful if a reader opens this page by itself.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#look-and-taste"
     ]
   },
   "deckTypes": [
@@ -37,29 +38,63 @@
   "tags": [
     "spares"
   ],
-  "soul": "The material carries its own explanation instead of arriving as a loose file.",
+  "soul": "The supporting material holds together when lifted out to answer a reader’s question.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "label",
       "color": "ink",
       "box": {
-        "x": 16,
+        "x": 8,
         "y": 12,
-        "w": 164,
-        "h": 12
+        "w": 33,
+        "h": 13
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
+        "maxWords": 5,
         "placeholder": "Appendix",
         "example": "Appendix",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Name this section in the maker’s own words."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "binding-rule",
+      "box": {
+        "x": 45,
+        "y": 11,
+        "w": 1,
+        "h": 90
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "evidence-title",
+      "beat": "evidence-title",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 52,
+        "y": 11,
+        "w": 130,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 9,
+        "placeholder": "Name the supporting item",
+        "example": "Ferry access and consent",
+        "caveat": "Use a name the reader can match to the attachment."
       }
     },
     {
@@ -69,19 +104,41 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 16,
-        "y": 35,
-        "w": 159,
-        "h": 61
+        "x": 52,
+        "y": 32,
+        "w": 130,
+        "h": 57
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 155,
-        "placeholder": "Say what the extra material is and why it belongs here.",
-        "example": "A location test explains how the pool keeps a continuous ambient sound.",
-        "caveat": "Give a source when an item needs one."
+        "maxWords": 136,
+        "placeholder": "Explain the supporting item and any qualifications a reader needs to use it.",
+        "example": "The proposed film assumes provisional permission to film the crossing. Public landings stay available for independent observation. Verify operator permission, safety windows, and local filming requirements before scheduling.",
+        "caveat": "Use a current source for any material fact and keep provisional permissions explicit."
+      }
+    },
+    {
+      "type": "text",
+      "id": "evidence-source",
+      "beat": "evidence-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 52,
+        "y": 93,
+        "w": 131,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 15,
+        "placeholder": "Name the document or source",
+        "example": "The Tide Has a Timetable · Access note",
+        "caveat": "Enter the credited source and exact section as shown in the supporting material."
       }
     }
   ],
@@ -90,80 +147,320 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the document name, complete note and source together. Preserve the reading measure for long notes.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Keep reference and supporting material accessible on the same reading edge as the pitch.",
+        "name": "Single bound reading edge",
+        "why": "Keep the note on one line of reference from its label to the source.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
+              "x": 12,
+              "y": 8,
+              "w": 156,
+              "h": 8
+            }
+          },
+          {
+            "id": "binding-rule",
+            "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 8,
+              "w": 1,
+              "h": 95
+            }
+          },
+          {
+            "id": "evidence-title",
+            "box": {
+              "x": 12,
+              "y": 19,
+              "w": 168,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 12,
+              "y": 39,
+              "w": 155,
+              "h": 52
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 12,
+              "y": 94,
+              "w": 165,
+              "h": 10
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Set an inset reading area for a detailed support item without making it compete with the main ask.",
+        "name": "Inset reference sheet",
+        "why": "A wider margin suits an appendix page that is consulted on its own.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 24,
+              "y": 8,
+              "w": 152,
+              "h": 8
+            }
+          },
+          {
+            "id": "binding-rule",
+            "box": {
+              "x": 24,
+              "y": 24,
+              "w": 147,
+              "h": 1
+            }
+          },
+          {
+            "id": "evidence-title",
+            "box": {
+              "x": 24,
+              "y": 26,
+              "w": 149,
+              "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 24,
+              "y": 45,
+              "w": 145,
+              "h": 49
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 24,
+              "y": 96,
+              "w": 151,
+              "h": 9
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Binding at the back edge",
+        "why": "Give the evidence a long left reading field and set the section in the outer margin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
+              "x": 148,
+              "y": 11,
+              "w": 36,
+              "h": 9
+            },
+            "align": "right"
+          },
+          {
+            "id": "binding-rule",
+            "box": {
+              "x": 142,
+              "y": 9,
+              "w": 1,
+              "h": 94
+            }
+          },
+          {
+            "id": "evidence-title",
+            "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "y": 13,
+              "w": 129,
+              "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 8,
+              "y": 35,
+              "w": 129,
+              "h": 55
             }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 8,
+              "y": 94,
+              "w": 129,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "source-at-the-spine",
+        "name": "Source in the margin",
+        "why": "Keep the exact citation on the binding side when the reader needs to find it quickly.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 40,
+              "h": 9
+            }
+          },
+          {
+            "id": "binding-rule",
+            "box": {
+              "x": 50,
+              "y": 10,
+              "w": 1,
+              "h": 93
+            }
+          },
+          {
+            "id": "evidence-title",
+            "box": {
+              "x": 57,
+              "y": 9,
+              "w": 127,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 57,
+              "y": 31,
+              "w": 127,
+              "h": 72
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 38,
+              "h": 43
+            }
+          }
+        ]
+      },
+      {
+        "id": "indexed-reference",
+        "name": "Source set before the note",
+        "why": "Lead with the named item and source before asking the reader to use the evidence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 100,
+              "h": 9
+            }
+          },
+          {
+            "id": "binding-rule",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "evidence-title",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 99,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 21,
+              "y": 44,
+              "w": 151,
+              "h": 58
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 113,
+              "y": 16,
+              "w": 71,
+              "h": 16
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "source-on-the-fold",
+        "name": "Long note and a foot reference",
+        "why": "Leave a full reading field for a long explanation and keep its source off the text line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 50,
+              "h": 9
+            }
+          },
+          {
+            "id": "binding-rule",
+            "box": {
+              "x": 8,
+              "y": 93,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "evidence-title",
+            "box": {
+              "x": 61,
+              "y": 6,
+              "w": 122,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 173,
+              "h": 63
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 86,
+              "y": 96,
+              "w": 98,
+              "h": 9
+            },
+            "align": "right"
           }
         ]
       }

@@ -167,6 +167,83 @@
             }
           }
         ]
+      },
+      {
+        "id": "a-note-after-the-pause",
+        "name": "A letter low on the page",
+        "why": "Keep the author’s introduction high and let the uninterrupted letter land at the foot when a quiet pause belongs before it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 172,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 174,
+              "h": 74
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "a-note-with-a-standing-heading",
+        "name": "A letter beside its standing heading",
+        "why": "Give the writer a sustained reading field while the small heading stays off its far edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 140,
+              "y": 11,
+              "w": 44,
+              "h": 37
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 123,
+              "h": 94
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "one-letter-standing-measure",
+        "name": "One standing measure for the letter",
+        "why": "Use shorter lines of continuous reading when a longer letter needs the rhythm of a page from the writer’s notebook.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 58,
+              "y": 6,
+              "w": 113,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 46,
+              "y": 27,
+              "w": 108,
+              "h": 77
+            }
+          }
+        ]
       }
     ]
   }

@@ -3,19 +3,20 @@
   "family": "spares",
   "name": "Press and recognition",
   "beat": "press",
-  "purpose": "The claim and qualification sit in a single full-size prose field.",
+  "purpose": "Give published coverage or recognition an exact, usable citation and a fair account of what it means.",
   "rationale": {
-    "beat": "Use for accurate coverage or recognition that helps the reader place the work.",
-    "why_this_composition": "The claim and qualification sit in a single full-size prose field. No emblem or decorative laurel takes the place of evidence.",
-    "use_when": "Use for accurate coverage or recognition that helps the reader place the work.",
-    "avoid_when": "Avoid implying a selection was an award, a review was a partnership, or a tentative invitation was public.",
+    "beat": "Name a public item that mentions the work, with enough source detail for someone to find it.",
+    "why_this_composition": "The item title gets the upper type field. A citation line leads to a publication, date and locator. The explanatory copy sits beside them in a distinct reading area.",
+    "use_when": "You can verify published coverage, a screening notice, an official selection or an award.",
+    "avoid_when": "A tentative invitation needs a different description. A listing and an award need the terms used by the organization.",
     "pairs_with": [
       "previous-work-evidence",
       "appendix-with-room"
     ],
-    "teaches": "Check official wording and date before you publish a claim.",
+    "teaches": "Transcribe the item title, publisher and date. Add a public URL or an issue and page number. State what the source actually says.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "references/README.md#reference-index"
     ]
   },
   "deckTypes": [
@@ -37,29 +38,107 @@
   "tags": [
     "spares"
   ],
-  "soul": "Recognition stays legible as exact words with context.",
+  "soul": "The reader can verify the notice as easily as they can read the headline.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "label",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 160,
+        "y": 8,
+        "w": 176,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Press and recognition",
+        "example": "Press and recognition",
+        "caveat": "Name this section in the maker’s own words."
+      }
+    },
+    {
+      "type": "text",
+      "id": "press-title",
+      "beat": "press-title",
+      "role": "stat",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 21,
+        "w": 166,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 13,
+        "placeholder": "Item title",
+        "example": "Creating a Multimedia Lookbook for Producers",
+        "caveat": "Use the printed title or its recognizable short form with the exact source locator."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "citation-seam",
+      "box": {
+        "x": 8,
+        "y": 59,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "press-source",
+      "beat": "press-source",
+      "role": "credits",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 66,
+        "w": 77,
         "h": 12
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
-        "placeholder": "Press and recognition",
-        "example": "Press and recognition",
-        "caveat": "Use the page title to tell the reader what follows."
+        "maxWords": 12,
+        "placeholder": "Outlet and date",
+        "example": "No Film School · August 30, 2011",
+        "caveat": "Transcribe the outlet’s name and the publication date."
+      }
+    },
+    {
+      "type": "text",
+      "id": "press-locator",
+      "beat": "press-locator",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 82,
+        "w": 84,
+        "h": 14
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Public link or issue and page",
+        "example": "nofilmschool.com/2011/08/multimedia-lookbook",
+        "caveat": "Enter a public URL, stable identifier, or issue and page that a reader can retrieve."
       }
     },
     {
@@ -69,19 +148,19 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 36,
-        "w": 161,
-        "h": 60
+        "x": 99,
+        "y": 66,
+        "w": 84,
+        "h": 37
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 154,
-        "placeholder": "Name the coverage or recognition and explain what was covered.",
-        "example": "A local program screened the director’s previous short film.",
-        "caveat": "Check official wording and date before you publish a claim."
+        "maxWords": 38,
+        "placeholder": "Say what the source covered and which project it refers to.",
+        "example": "The article covers a different film’s multimedia lookbook and how its maker pitched it to producers.",
+        "caveat": "Keep the exact claim distinct from the maker’s interpretation."
       }
     }
   ],
@@ -90,79 +169,370 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep source and locator together. The article title and contextual statement should stay distinct and independently readable.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Use the main reading field if a real credit needs a qualification beside it.",
+        "name": "Full-width due credit",
+        "why": "Keep the citation on a readable foot line after a wide contextual response.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 7,
+              "w": 176,
+              "h": 9
+            }
+          },
+          {
+            "id": "press-title",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 176,
+              "h": 32
+            }
+          },
+          {
+            "id": "citation-seam",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "press-source",
+            "box": {
+              "x": 8,
+              "y": 89,
+              "w": 85,
+              "h": 14
+            }
+          },
+          {
+            "id": "press-locator",
+            "box": {
+              "x": 96,
+              "y": 89,
+              "w": 88,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "y": 54,
+              "w": 158,
+              "h": 28
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Keep a single short notice in an inset field with room for its source.",
+        "name": "Notice on a reading card",
+        "why": "Keep the notice inset and put the citation directly below the headline.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 23,
+              "y": 8,
+              "w": 155,
+              "h": 9
+            }
+          },
+          {
+            "id": "press-title",
+            "box": {
+              "x": 23,
+              "y": 19,
+              "w": 152,
+              "h": 38
+            }
+          },
+          {
+            "id": "citation-seam",
+            "box": {
+              "x": 23,
+              "y": 70,
+              "w": 151,
+              "h": 1
+            }
+          },
+          {
+            "id": "press-source",
+            "box": {
+              "x": 23,
+              "y": 57,
+              "w": 70,
+              "h": 12
+            }
+          },
+          {
+            "id": "press-locator",
+            "box": {
+              "x": 96,
+              "y": 57,
+              "w": 79,
+              "h": 12
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 23,
+              "y": 75,
+              "w": 151,
+              "h": 28
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Publisher in the reference margin",
+        "why": "Use a continuous side citation for a notice that needs qualifications.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "y": 9,
+              "w": 63,
+              "h": 12
+            }
+          },
+          {
+            "id": "press-title",
+            "box": {
+              "x": 77,
+              "y": 10,
+              "w": 106,
+              "h": 49
+            }
+          },
+          {
+            "id": "citation-seam",
+            "box": {
+              "x": 71,
+              "y": 9,
+              "w": 1,
+              "h": 91
+            }
+          },
+          {
+            "id": "press-source",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 61,
+              "h": 16
+            }
+          },
+          {
+            "id": "press-locator",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 61,
+              "h": 20
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 77,
+              "y": 63,
+              "w": 106,
+              "h": 41
+            }
+          }
+        ]
+      },
+      {
+        "id": "source-first",
+        "name": "Citation before the notice",
+        "why": "Make the verifiable source the reader’s first point after the section label.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 60,
+              "h": 10
+            }
+          },
+          {
+            "id": "press-title",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 176,
+              "h": 40
+            }
+          },
+          {
+            "id": "citation-seam",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "press-source",
+            "box": {
+              "x": 70,
+              "y": 8,
+              "w": 51,
+              "h": 14
+            }
+          },
+          {
+            "id": "press-locator",
+            "box": {
+              "x": 123,
+              "y": 8,
+              "w": 61,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 142,
+              "h": 33
+            }
+          }
+        ]
+      },
+      {
+        "id": "ending-the-notice",
+        "name": "Leave the published title last",
+        "why": "When context is essential, set out the relationship to this deck before the notice itself.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 110,
+              "h": 10
+            }
+          },
+          {
+            "id": "press-title",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 175,
+              "h": 43
+            }
+          },
+          {
+            "id": "citation-seam",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "press-source",
+            "box": {
+              "x": 123,
+              "y": 21,
+              "w": 61,
+              "h": 12
+            }
+          },
+          {
+            "id": "press-locator",
+            "box": {
+              "x": 123,
+              "y": 35,
+              "w": 61,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 105,
+              "h": 33
+            }
+          }
+        ]
+      },
+      {
+        "id": "footnote-panel",
+        "name": "A narrow citation face",
+        "why": "Use an outer citation field when the article title and context read as one main group.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 111,
+              "h": 10
+            }
+          },
+          {
+            "id": "press-title",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 110,
+              "h": 46
+            }
+          },
+          {
+            "id": "citation-seam",
+            "box": {
+              "x": 121,
+              "y": 8,
+              "w": 1,
+              "h": 95
+            }
+          },
+          {
+            "id": "press-source",
+            "box": {
+              "x": 127,
+              "y": 45,
+              "w": 57,
+              "h": 16
+            }
+          },
+          {
+            "id": "press-locator",
+            "box": {
+              "x": 127,
+              "y": 65,
+              "w": 57,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 110,
+              "h": 34
             }
           }
         ]

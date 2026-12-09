@@ -131,6 +131,111 @@
             }
           }
         ]
+      },
+      {
+        "id": "one-sentence-held-at-center",
+        "name": "Hold a single sentence at center",
+        "why": "Use one calm measure across the center when the whole premise should register before the next shot.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 79,
+              "y": 21,
+              "w": 34,
+              "h": 2
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 28,
+              "w": 156,
+              "h": 65
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "one-sentence-at-a-standing-edge",
+        "name": "A sentence with a standing reading edge",
+        "why": "Keep the whole line beside an uninterrupted left edge when its internal turn needs longer lines.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 0,
+              "y": 14,
+              "w": 4,
+              "h": 80
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 19,
+              "y": 17,
+              "w": 164,
+              "h": 85
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "premise-before-the-pause",
+        "name": "Read the premise before the pause",
+        "why": "Let the intact logline arrive near the top and leave the brief mark below it as the reader looks for what follows.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 38,
+              "h": 2
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 176,
+              "h": 57
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "the-premise-fills-one-side",
+        "name": "One longer standing sentence",
+        "why": "Give the premise the far field with room for deliberate long and short lines when the present tense should be read patiently.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 48,
+              "y": 15,
+              "w": 5,
+              "h": 78
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 62,
+              "y": 13,
+              "w": 122,
+              "h": 85
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

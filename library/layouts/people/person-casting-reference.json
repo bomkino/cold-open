@@ -215,6 +215,92 @@
             }
           }
         ]
+      },
+      {
+        "id": "reference-note-across-the-foot",
+        "name": "Keep the reference qualification at the foot",
+        "why": "Let the description lead into the actual qualification in an explicit second field at the end of the page.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 173,
+              "h": 16
+            }
+          },
+          {
+            "id": "casting-disclosure",
+            "box": {
+              "x": 0,
+              "y": 77,
+              "w": 192,
+              "h": 3
+            }
+          },
+          {
+            "id": "attachment-status",
+            "box": {
+              "x": 8,
+              "y": 86,
+              "w": 169,
+              "h": 17
+            }
+          },
+          {
+            "id": "performance-brief",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 169,
+              "h": 45
+            }
+          }
+        ]
+      },
+      {
+        "id": "reference-status-on-a-standing-edge",
+        "name": "Reference status in a standing margin",
+        "why": "Keep the open casting status visible beside the full performance description, where the reader can refer to it without interrupting the account.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 67,
+              "y": 8,
+              "w": 117,
+              "h": 16
+            }
+          },
+          {
+            "id": "casting-disclosure",
+            "box": {
+              "x": 52,
+              "y": 0,
+              "w": 5,
+              "h": 108
+            }
+          },
+          {
+            "id": "attachment-status",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 39,
+              "h": 36
+            }
+          },
+          {
+            "id": "performance-brief",
+            "box": {
+              "x": 67,
+              "y": 30,
+              "w": 117,
+              "h": 74
+            }
+          }
+        ]
       }
     ]
   }

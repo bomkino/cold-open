@@ -1,0 +1,61 @@
+{
+  "a-voice-below-the-toll": {
+    "style": { "palette": "sodium-street", "pair": "source-public", "size": "L", "mode": "night" },
+    "pages": {
+      "cover": { "layout": "cover-sound-arrives-first", "pictures": { "listening-still": "next-toll-slack-cord" } },
+      "logline": { "layout": "logline-obstacle", "pictures": { "obstacle": "third-toll-dead-line" } }
+    }
+  },
+  "carbon-season": {
+    "style": { "palette": "carbon-paper", "pair": "baskerville-work", "size": "L", "mode": "day" },
+    "pages": {
+      "cover": { "layout": "cover-piece-of-the-record", "pictures": { "archival-object": "next-carbon-register" } },
+      "logline": { "layout": "logline-obstacle", "pictures": { "obstacle": "third-carbon-second-copy" } }
+    }
+  },
+  "juniper-and-the-weather-wardrobe": {
+    "style": { "palette": "painted-cels", "pair": "crimson-instrument", "size": "L", "mode": "day" },
+    "pages": {
+      "cover": { "layout": "cover-first-thing-the-audience-knows", "pictures": { "fact-in-the-world": "fourth-juniper-laundry-fact" } },
+      "style-frame": { "layout": "style-frame-action", "pictures": { "style-frame": "third-juniper-hand-in-fold-native" } }
+    }
+  },
+  "night-shift-at-the-spare-sky": {
+    "pages": {
+      "cover": { "layout": "cover-rule-and-exception", "pictures": { "routine-first": "next-night-window-routine-one", "routine-second": "next-night-window-routine-two", "routine-third": "next-night-window-routine-three", "rule-broken": "next-night-window-exception" } },
+      "logline": { "layout": "opening-premise-on-the-cut", "pictures": { "opening-frame": "next-night-stuck-dusk-opening-premise-on-the-cut" } }
+    }
+  },
+  "the-pool-at-six": {
+    "style": { "palette": "pool-light", "pair": "instrument-dm", "size": "L", "mode": "night" },
+    "opening": ["cover", "logline", "creator-note", "synopsis", "tone"],
+    "pages": {
+      "cover": { "layout": "cover-at-the-waterline", "pictures": { "opening-waterline": "pool-empty" } },
+      "logline": { "layout": "logline-page-turn" },
+      "creator-note": { "layout": "creator-first-underwater", "pictures": { "camera-point-of-view": "next-pool-last-length-underwater" } },
+      "synopsis": { "layout": "synopsis-direct-sequence" },
+      "tone": { "layout": "tone-in-close-up", "pictures": { "tone-detail": "detail-pool-sock-and-block" } }
+    }
+  },
+  "the-second-first-course": {
+    "style": { "palette": "late-dinner", "pair": "newsreader-public", "size": "L", "mode": "night" },
+    "pages": {
+      "cover": { "layout": "cover-empty-place-at-the-table", "pictures": { "group-with-gap": "next-course-open-seat" } },
+      "synopsis": { "layout": "synopsis-at-the-door", "pictures": { "threshold": "next-course-dining-door" } }
+    }
+  },
+  "the-tide-has-a-timetable": {
+    "pages": {
+      "cover": { "layout": "cover-horizon", "pictures": { "scope-horizon": "tide-public-bank" } },
+      "creator-note": { "layout": "artist-note-at-work", "pictures": { "working-material": "tide-nevin" } },
+      "archive": { "layout": "archive-pair-provenance", "pictures": { "record-a": "next-master-archive-pair-provenance-record-a", "record-b": "next-master-archive-pair-provenance-record-b" } }
+    }
+  },
+  "the-window-for-exceptions": {
+    "style": { "palette": "office-day", "pair": "space-instrument", "size": "L", "mode": "day" },
+    "pages": {
+      "cover": { "layout": "cover-the-cold-open", "pictures": { "opening-scene-still": "commission-window-drawer-and-piano" } },
+      "episode": { "layout": "series-episode-closed-case", "copyIncludes": "Episode 2", "pictures": { "case-detail": "support-window-02-lost-piano" } }
+    }
+  }
+}

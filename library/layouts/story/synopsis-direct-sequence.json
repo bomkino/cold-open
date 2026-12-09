@@ -229,6 +229,182 @@
             }
           }
         ]
+      },
+      {
+        "id": "closing-action-on-the-standing-edge",
+        "name": "End on a standing field",
+        "why": "Keep the synopsis continuous on the left and give the supplied last action a distinct deep field when it should feel like a separate shot.",
+        "layers": [
+          {
+            "id": "closing-field",
+            "box": {
+              "x": 112,
+              "y": 0,
+              "w": 80,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 98,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 95,
+              "h": 74
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 122,
+              "y": 19,
+              "w": 61,
+              "h": 72
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "closing-action-on-a-wide-horizon",
+        "name": "End on a wider horizon",
+        "why": "Keep the ending low and place the earlier account in an inset when the last visible action needs the wide screen.",
+        "layers": [
+          {
+            "id": "closing-field",
+            "box": {
+              "x": 0,
+              "y": 62,
+              "w": 192,
+              "h": 46
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 30,
+              "y": 8,
+              "w": 153,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 30,
+              "y": 25,
+              "w": 154,
+              "h": 33
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 10,
+              "y": 71,
+              "w": 174,
+              "h": 30
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "last-shot-at-the-right-foot",
+        "name": "Let the last shot land at the far edge",
+        "why": "Keep the earlier action together at its original reading start. Hold the last visible action apart in a shorter field at the far edge.",
+        "layers": [
+          {
+            "id": "closing-field",
+            "box": {
+              "x": 69,
+              "y": 61,
+              "w": 123,
+              "h": 47
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 144,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 170,
+              "h": 32
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 81,
+              "y": 70,
+              "w": 103,
+              "h": 30
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "last-shot-in-closeup",
+        "name": "End in a narrow field",
+        "why": "Set a fuller synopsis beside one concentrated final action when the film ends on a specific detail.",
+        "layers": [
+          {
+            "id": "closing-field",
+            "box": {
+              "x": 136,
+              "y": 0,
+              "w": 56,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 115,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 120,
+              "h": 76
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 142,
+              "y": 14,
+              "w": 43,
+              "h": 82
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

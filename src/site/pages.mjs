@@ -49,7 +49,7 @@ function intro(label, title, description) {
   return `<div class="wrap page-intro">${label ? `<p class="eyebrow">${label}</p>` : ''}<h1>${title}</h1><p class="intro-copy">${description}</p></div>`;
 }
 
-export function home({ hero, sampleMarkup }) {
+export function home({ hero, sampleMarkup, otherSamples = [] }) {
   const image = hero ? `<img class="hero-photo" src="${hero.src}" alt="${hero.alt}" width="${hero.width}" height="${hero.height}" fetchpriority="high">` : '';
   return page({ path: '/', title: 'Cold Open', description: 'Turn your treatment, notes, or script into an editable film or TV pitch deck.', script: 'home', body: `
   <section class="wrap hero" aria-labelledby="title">
@@ -74,6 +74,7 @@ export function home({ hero, sampleMarkup }) {
       <div class="sample-heading"><div><p class="eyebrow">SAMPLE DECK</p><h2 id="sample-title">The Pool at Six</h2></div><a href="/build/?sample=the-pool-at-six&amp;view=deck" class="button button-outline">Open the full deck ${right}</a></div>
       <p class="sample-summary">On the last morning of a public pool, a cleaner has twelve minutes to give her brother the swim she owes him.</p>
       <div class="sample-grid">${sampleMarkup}</div>
+      ${otherSamples.length ? `<details class="sample-list"><summary>More sample decks</summary><ul>${otherSamples.map(({ title, format, href }) => `<li><a href="${href}"><span>${title}</span><small>${format}</small>${arrow}</a></li>`).join('')}</ul></details>` : ''}
     </div>
   </section>` });
 }

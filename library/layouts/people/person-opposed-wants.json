@@ -244,6 +244,110 @@
             }
           }
         ]
+      },
+      {
+        "id": "positions-at-opposed-heights",
+        "name": "Two positions across a gap",
+        "why": "Offset the two statements around the same space when the disagreement is clearer if the reader comes to each voice independently.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 174,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-start",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 76,
+              "h": 3
+            }
+          },
+          {
+            "id": "second-start",
+            "box": {
+              "x": 108,
+              "y": 46,
+              "w": 76,
+              "h": 3
+            }
+          },
+          {
+            "id": "first-want",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 79,
+              "h": 66
+            }
+          },
+          {
+            "id": "second-want",
+            "box": {
+              "x": 104,
+              "y": 51,
+              "w": 80,
+              "h": 52
+            }
+          }
+        ]
+      },
+      {
+        "id": "each-position-as-a-scene",
+        "name": "One position per cut",
+        "why": "Give each position a broad reading field when their competing choices need to be heard at full sentence length.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 175,
+              "h": 16
+            }
+          },
+          {
+            "id": "first-start",
+            "box": {
+              "x": 0,
+              "y": 28,
+              "w": 192,
+              "h": 3
+            }
+          },
+          {
+            "id": "second-start",
+            "box": {
+              "x": 0,
+              "y": 66,
+              "w": 192,
+              "h": 3
+            }
+          },
+          {
+            "id": "first-want",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 175,
+              "h": 29
+            }
+          },
+          {
+            "id": "second-want",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 175,
+              "h": 32
+            }
+          }
+        ]
       }
     ]
   }

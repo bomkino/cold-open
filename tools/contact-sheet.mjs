@@ -25,11 +25,21 @@ const proofFilms = {
   'episode-open-and-turn': 'the-window-for-exceptions', 'future-seasons-space': 'night-shift-at-the-spare-sky',
   'story-choice-transfer': 'carbon-season', 'story-theme-cost': 'the-tide-has-a-timetable',
   'wild-a-line-before-we-see': 'the-pool-at-six',
+  'cover-poster-on-paper': 'the-pool-at-six',
+  'archive-pair-provenance': 'the-tide-has-a-timetable', 'artist-note-at-work': 'the-tide-has-a-timetable',
+  'look-costume-through-use': 'juniper-and-the-weather-wardrobe',
 };
 
 const proofPictures = {
   'a-testable-scene': { 'proof-frame': 'detail-pool-plant-room' },
   'creator-first-underwater': { 'camera-point-of-view': 'next-pool-last-length-underwater' },
+  'cover-poster-on-paper': { 'unlettered-poster': 'third-pool-key-at-the-waterline' },
+  'archive-pair-provenance': { 'record-a': 'next-master-archive-pair-provenance-record-a', 'record-b': 'next-master-archive-pair-provenance-record-b' },
+  'artist-note-at-work': { 'working-material': 'tide-nevin' },
+  'look-costume-through-use': { 'whole-garment': 'third-juniper-juniper-person-in-action', 'garment-is-changed': 'third-juniper-garment-garment-is-changed' },
+  'wild-a-line-before-we-see': { 'revealing-fragment': 'next-pool-last-length-underwater' },
+  'animated-size-at-a-glance': { 'full-body-scale': 'third-juniper-juniper-person-in-action', 'reach-detail': 'third-juniper-hand-in-fold-native' },
+  'animation-method-material': { material: 'third-juniper-dawn-planes-pole-a-surface', 'finished-style-frame': 'third-juniper-hand-in-fold-animated-depth-for-a-reason' },
   'story-choice-transfer': {
     'first-choice-frame': 'carbon-clerk-ledger-columns', 'second-choice-frame': 'detail-carbon-episode-four',
     'third-choice-frame': 'support-carbon-03-new-street-hearing',
@@ -53,11 +63,11 @@ export function selectArt(layout, sample, pictures, standIns, original = layout)
   const candidates = [...sameFilm, ...fallbacks.map((entry) => ({ ...entry, standIn: true }))]
     .map((entry) => ({ ...entry, src: entry.file }));
   const preferred = sameFilm.find(({ id }) => id === exactAsset)?.file;
-  const base = assignSampleArt(original, candidates, { preferred });
-  for (const [slot, id] of Object.entries(proofPictures[original.id] ?? {})) {
+  const slots = Object.fromEntries(Object.entries(proofPictures[original.id] ?? {}).flatMap(([slot, id]) => {
     const exact = candidates.find((entry) => entry.id === id);
-    if (exact) base[slot] = exact;
-  }
+    return exact ? [[slot, exact.src]] : [];
+  }));
+  const base = assignSampleArt(original, candidates, { preferred, slots });
   if (layout === original) return base;
   const used = new Set(Object.values(base).map(({ src }) => src));
   const extra = assignSampleArt(layout, candidates.filter(({ src }) => !used.has(src)));

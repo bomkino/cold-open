@@ -3,10 +3,10 @@
   "family": "facts-ask",
   "name": "A way to reach you",
   "beat": "contact",
-  "purpose": "A single contact area sits where a credit line usually lands.",
+  "purpose": "Give the reader one clear route back into the project.",
   "rationale": {
     "beat": "Use when a reader needs to follow up outside the meeting.",
-    "why_this_composition": "A single contact area sits where a credit line usually lands. The page has no ornamental sign-off.",
+    "why_this_composition": "The contact line is the last large piece of type and sits over a solid field. The small heading gives it context without turning the final page into a sign-off.",
     "use_when": "Use when a reader needs to follow up outside the meeting.",
     "avoid_when": "Avoid private numbers on a deck intended for broad circulation.",
     "pairs_with": [
@@ -36,20 +36,32 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "The last page gives the reader a way back to the project.",
+  "soul": "The address arrives where the end title would be, turning the last page into an invitation to act.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "reply-field",
+      "shape": "rect",
+      "color": "ink",
+      "box": {
+        "x": 0,
+        "y": 49,
+        "w": 192,
+        "h": 59
+      }
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "label",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 48,
-        "w": 165,
-        "h": 12
+        "y": 36,
+        "w": 172,
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
@@ -65,13 +77,13 @@
       "type": "text",
       "id": "main-copy",
       "beat": "contact",
-      "role": "subtitle",
-      "color": "ink",
+      "role": "quote",
+      "color": "paper",
       "box": {
         "x": 8,
-        "y": 66,
-        "w": 166,
-        "h": 27
+        "y": 62,
+        "w": 176,
+        "h": 36
       },
       "align": "left",
       "anchor": "top",
@@ -89,54 +101,174 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "The follow-up line stays inside the solid field and the heading stays outside it.",
     "arrangements": [
       {
         "id": "contact-at-desk",
-        "name": "Contact on the reading edge",
-        "why": "Place short follow-up details next to the point where the reader starts a new section.",
+        "name": "Address in a print inset",
+        "why": "Use a broad paper surround when the deck ends as a printed handout.",
         "layers": [
+          {
+            "id": "reply-field",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 176,
+              "h": 51
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 19,
-              "w": 140,
-              "h": 13
+              "y": 29,
+              "w": 164,
+              "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 41,
-              "w": 172,
-              "h": 35
+              "x": 15,
+              "y": 59,
+              "w": 158,
+              "h": 36
             }
           }
         ]
       },
       {
         "id": "contact-as-credit",
-        "name": "Contact at the foot",
-        "why": "Use the normal credits area for a discreet address on a deck that ends on a strong image or claim.",
+        "name": "Address as an end credit",
+        "why": "A wide low line creates a full-screen pause after a strong last image.",
         "layers": [
+          {
+            "id": "reply-field",
+            "box": {
+              "x": 0,
+              "y": 66,
+              "w": 192,
+              "h": 42
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 17,
-              "y": 59,
-              "w": 154,
-              "h": 13
+              "x": 10,
+              "y": 54,
+              "w": 168,
+              "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 17,
-              "y": 79,
-              "w": 155,
-              "h": 20
+              "x": 10,
+              "y": 72,
+              "w": 174,
+              "h": 33
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-at-entry",
+        "name": "Here is the way in",
+        "why": "Give the last line a raised left edge after a low call to action.",
+        "layers": [
+          {
+            "id": "reply-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 56
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 10,
+              "y": 68,
+              "w": 174,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 10,
+              "y": 12,
+              "w": 174,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-note-on-right",
+        "name": "A note attached on the right",
+        "why": "Hold the left side open for the reader’s pause before finding the address.",
+        "layers": [
+          {
+            "id": "reply-field",
+            "box": {
+              "x": 33,
+              "y": 31,
+              "w": 159,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 166,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 40,
+              "y": 43,
+              "w": 144,
+              "h": 46
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-label-under",
+        "name": "Return address at the bottom",
+        "why": "An inset wide address leaves the small contact heading below it.",
+        "layers": [
+          {
+            "id": "reply-field",
+            "box": {
+              "x": 16,
+              "y": 18,
+              "w": 168,
+              "h": 55
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 16,
+              "y": 83,
+              "w": 164,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 23,
+              "y": 27,
+              "w": 153,
+              "h": 41
             }
           }
         ]

@@ -116,6 +116,131 @@
             }
           }
         ]
+      },
+      {
+        "id": "open-left-rail",
+        "name": "Working left and right rails",
+        "why": "Use two long vertical guides to keep an added image and its caption at the same width.",
+        "layers": [
+          {
+            "id": "template-top",
+            "box": {
+              "x": 28,
+              "y": 8,
+              "w": 1,
+              "h": 92
+            }
+          },
+          {
+            "id": "template-bottom",
+            "box": {
+              "x": 164,
+              "y": 8,
+              "w": 1,
+              "h": 92
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-cinema-window",
+        "name": "Wide comparison strip",
+        "why": "Hold a centered opening for a cropped strip you want to read across.",
+        "layers": [
+          {
+            "id": "template-top",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "template-bottom",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 176,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "small-document",
+        "name": "A single portrait-sized document",
+        "why": "Keep the document away from the center when the opposite field will hold a description.",
+        "layers": [
+          {
+            "id": "template-top",
+            "box": {
+              "x": 113,
+              "y": 10,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "template-bottom",
+            "box": {
+              "x": 113,
+              "y": 94,
+              "w": 54,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "caption-led-guide",
+        "name": "The low return",
+        "why": "Leave a full upper field clear and give a late caption one steady measure.",
+        "layers": [
+          {
+            "id": "template-top",
+            "box": {
+              "x": 9,
+              "y": 76,
+              "w": 125,
+              "h": 1
+            }
+          },
+          {
+            "id": "template-bottom",
+            "box": {
+              "x": 9,
+              "y": 99,
+              "w": 125,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrow-start",
+        "name": "An inset reading strip",
+        "why": "Place dense notes along a narrow reading edge and leave the other side open for editing.",
+        "layers": [
+          {
+            "id": "template-top",
+            "box": {
+              "x": 12,
+              "y": 16,
+              "w": 82,
+              "h": 1
+            }
+          },
+          {
+            "id": "template-bottom",
+            "box": {
+              "x": 12,
+              "y": 91,
+              "w": 82,
+              "h": 1
+            }
+          }
+        ]
       }
     ]
   }

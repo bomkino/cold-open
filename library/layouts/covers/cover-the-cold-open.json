@@ -6,7 +6,7 @@
   "purpose": "Let one in-scene line change the meaning of the picture immediately before the title.",
   "rationale": {
     "beat": "Let one in-scene line change the meaning of the picture immediately before the title.",
-    "why_this_composition": "The frame has a quiet full-width line underneath. Empty paper between the line and a modest right-hand title makes a visible cut before the deck turns.",
+    "why_this_composition": "Give the image and its line a common left edge. Place the title at a different scale and at the opposite end of the last line, so the reader has time to hear the scene before meeting its name.",
     "use_when": "An exact line from an opening scene changes how a reader interprets the still. A recipe with a separate title page can defer the same title slot until the turn.",
     "avoid_when": "The image already explains the line, or the filmmaker needs invented dialogue to make the timing work.",
     "pairs_with": [
@@ -89,13 +89,13 @@
       "type": "text",
       "id": "film-title",
       "beat": "title",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
-        "x": 66,
-        "y": 83,
-        "w": 118,
-        "h": 17
+        "x": 8,
+        "y": 81,
+        "w": 176,
+        "h": 26
       },
       "align": "right",
       "anchor": "bottom",
@@ -139,7 +139,7 @@
             "box": {
               "x": 8,
               "y": 8,
-              "w": 99,
+              "w": 91,
               "h": 92
             },
             "align": "right",
@@ -149,9 +149,9 @@
           {
             "id": "opening-line",
             "box": {
-              "x": 113,
-              "y": 28,
-              "w": 71,
+              "x": 105,
+              "y": 14,
+              "w": 79,
               "h": 29
             },
             "anchor": "center"
@@ -159,10 +159,10 @@
           {
             "id": "film-title",
             "box": {
-              "x": 113,
-              "y": 66,
-              "w": 71,
-              "h": 34
+              "x": 105,
+              "y": 48,
+              "w": 79,
+              "h": 53
             },
             "align": "left",
             "anchor": "bottom"
@@ -180,28 +180,28 @@
               "x": 0,
               "y": 0,
               "w": 192,
-              "h": 61
+              "h": 54
             },
             "align": "center",
             "anchor": "top",
-            "aspect": 3.14
+            "aspect": 3.55
           },
           {
             "id": "opening-line",
             "box": {
               "x": 8,
-              "y": 64,
+              "y": 56,
               "w": 176,
-              "h": 15
+              "h": 16
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 83,
+              "y": 77,
               "w": 176,
-              "h": 17
+              "h": 28
             },
             "align": "left",
             "anchor": "bottom"
@@ -219,7 +219,7 @@
               "x": 51,
               "y": 8,
               "w": 133,
-              "h": 53
+              "h": 50
             },
             "align": "right",
             "anchor": "top",
@@ -229,9 +229,9 @@
             "id": "opening-line",
             "box": {
               "x": 51,
-              "y": 64,
+              "y": 60,
               "w": 133,
-              "h": 13
+              "h": 14
             },
             "align": "right"
           },
@@ -239,9 +239,9 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 82,
+              "y": 80,
               "w": 176,
-              "h": 18
+              "h": 26
             },
             "align": "left",
             "anchor": "bottom"

@@ -6,7 +6,7 @@
   "purpose": "Give the reader one verifiable fact that changes how an ordinary image reads.",
   "rationale": {
     "beat": "Give the reader one verifiable fact that changes how an ordinary image reads.",
-    "why_this_composition": "The fact gets a wide, quiet field with its source close by. In the lower register a picture tests the claim and the title sits on its near edge.",
+    "why_this_composition": "Give the action the larger, full-height field and give the claim its own reading rail. The title sits below the source so the reader can look back and see the pictured fact take hold.",
     "use_when": "The deck has a documented fact or an explicit premise and an image that shows what it means in the film.",
     "avoid_when": "The claim is promotional, its source cannot be given, or the image would be mistaken for corroboration it does not provide.",
     "pairs_with": [
@@ -41,7 +41,7 @@
     "source-needed",
     "copy-gated"
   ],
-  "soul": "The reader uses the image to test the idea before reaching the title at its foot.",
+  "soul": "The fact takes up space as something a person can do, while the title and source stay together beside it.",
   "background": "paper",
   "layers": [
     {
@@ -52,9 +52,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 9,
-        "w": 163,
-        "h": 23
+        "y": 8,
+        "w": 62,
+        "h": 28
       },
       "align": "left",
       "anchor": "bottom",
@@ -74,9 +74,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 33,
-        "w": 114,
-        "h": 11
+        "y": 37,
+        "w": 74,
+        "h": 9
       },
       "align": "left",
       "anchor": "top",
@@ -92,20 +92,20 @@
       "type": "image",
       "id": "fact-in-the-world",
       "box": {
-        "x": 116,
-        "y": 52,
-        "w": 68,
-        "h": 48
+        "x": 104,
+        "y": 0,
+        "w": 88,
+        "h": 108
       },
-      "aspect": 1.5,
+      "aspect": 0.8148148148148148,
       "align": "right",
-      "anchor": "bottom",
+      "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.53,
-        0.55
+        0.72,
+        0.52
       ],
-      "artDirection": "Choose the ordinary place or object the fact changes. Keep the physical sign of the fact visible and label illustrative material when needed."
+      "artDirection": "Show the instant the premise becomes visible. Keep the face, hand or object that makes it happen inside the tall crop and let the action reach the frame edge."
     },
     {
       "type": "text",
@@ -115,12 +115,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 62,
-        "w": 104,
-        "h": 38
+        "y": 50,
+        "w": 92,
+        "h": 50
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
@@ -151,7 +151,7 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the claim first and its source near it. A change to the picture emphasis must leave an intact and readable title to its left.",
+    "rule": "Keep the claim and its source close and give the pictured action enough room to establish the claim. A wider claim can use the horizontal arrangement.",
     "arrangements": [
       {
         "id": "claim-and-evidence",

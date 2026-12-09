@@ -1,19 +1,19 @@
 {
   "id": "contents-by-journey",
   "family": "spares",
-  "name": "Contents at a glance",
+  "name": "A route through the deck",
   "beat": "contents",
-  "purpose": "The page is a left reading column with a short line marking the start.",
+  "purpose": "List the real section names like stops along a route.",
   "rationale": {
     "beat": "Use on a longer pitch where people will need to find parts again.",
-    "why_this_composition": "The page is a left reading column with a short line marking the start. It follows page order the deck actually uses.",
+    "why_this_composition": "The section names each take their own line on the large reading field. The smaller index title sits at an edge of it like the naming on a film program.",
     "use_when": "Use on a longer pitch where people will need to find parts again.",
     "avoid_when": "Avoid an index that stays stale after you reorder or remove a slide.",
     "pairs_with": [
       "logline-quiet",
       "divider-plain"
     ],
-    "teaches": "Use page numbers only once you check them against the final deck.",
+    "teaches": "Give each chapter its own line and check its name against the final deck.",
     "precedent": [
       "original"
     ]
@@ -37,20 +37,32 @@
   "tags": [
     "spares"
   ],
-  "soul": "A short deck can skip the index; a longer one can use actual page names.",
+  "soul": "From a distance the large section names make a route the reader can follow.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "contents-marker",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 52,
+        "h": 108
+      },
+      "shape": "rect",
+      "color": "ink"
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "role": "label",
+      "color": "paper",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 160,
-        "h": 12
+        "y": 19,
+        "w": 37,
+        "h": 9
       },
       "align": "left",
       "anchor": "top",
@@ -63,36 +75,24 @@
       }
     },
     {
-      "type": "shape",
-      "id": "contents-marker",
-      "box": {
-        "x": 8,
-        "y": 28,
-        "w": 14,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "accent"
-    },
-    {
       "type": "text",
       "id": "main-copy",
       "beat": "contents",
-      "role": "body",
+      "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 39,
-        "w": 158,
-        "h": 55
+        "x": 67,
+        "y": 15,
+        "w": 117,
+        "h": 84
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 125,
-        "placeholder": "List the sections in the order they are read.",
-        "example": "Story / People / The look / The ask",
+        "maxWords": 32,
+        "placeholder": "Put each section name on a separate line in the order it appears.",
+        "example": "Story\nPeople\nThe look\nThe ask",
         "caveat": "Use page numbers only once you check them against the final deck."
       }
     }
@@ -102,106 +102,174 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the title in its contrasting field and leave one clear baseline for each destination.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Keep the actual ordered chapter names aligned with the rest of the reading sequence.",
+        "name": "Index after the top bar",
+        "why": "Use a continuous edge when the index follows a direct, type-led cover.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 9,
+              "y": 8,
+              "w": 160,
+              "h": 9
             }
           },
           {
             "id": "contents-marker",
             "box": {
-              "x": 8,
-              "y": 27,
-              "w": 18,
-              "h": 1
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 23
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 9,
+              "y": 31,
+              "w": 175,
+              "h": 69
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Use the inset version to set a formal index apart from the next story page.",
+        "name": "Index like a bookplate",
+        "why": "Inset the narrow title field and give the complete list its own reading margin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 14,
+              "y": 21,
+              "w": 38,
+              "h": 9
             }
           },
           {
             "id": "contents-marker",
             "box": {
-              "x": 26,
-              "y": 31,
-              "w": 26,
-              "h": 1
+              "x": 8,
+              "y": 14,
+              "w": 52,
+              "h": 80
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 72,
+              "y": 14,
+              "w": 111,
+              "h": 82
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Take the low route",
+        "why": "Open with the list and let the index title sit near its last stop.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "y": 84,
+              "w": 34,
+              "h": 9
             }
           },
           {
             "id": "contents-marker",
             "box": {
+              "x": 0,
+              "y": 65,
+              "w": 49,
+              "h": 43
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 62,
+              "y": 16,
+              "w": 122,
+              "h": 82
+            }
+          }
+        ]
+      },
+      {
+        "id": "side-label",
+        "name": "Wide quiet field",
+        "why": "A narrow contrasting edge lets longer section names use the whole rhythm of the right field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
               "x": 8,
-              "y": 54,
-              "w": 20,
-              "h": 1
+              "y": 15,
+              "w": 28,
+              "h": 9
+            }
+          },
+          {
+            "id": "contents-marker",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 41,
+              "h": 108
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 54,
+              "y": 15,
+              "w": 130,
+              "h": 84
+            }
+          }
+        ]
+      },
+      {
+        "id": "bottom-imprint",
+        "name": "Index with a colophon",
+        "why": "Use the imprint at the foot to mark the pause before the first section.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 91,
+              "w": 155,
+              "h": 9
+            }
+          },
+          {
+            "id": "contents-marker",
+            "box": {
+              "x": 0,
+              "y": 83,
+              "w": 192,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 12,
+              "y": 9,
+              "w": 168,
+              "h": 71
             }
           }
         ]

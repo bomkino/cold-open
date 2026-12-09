@@ -205,6 +205,137 @@
             }
           }
         ]
+      },
+      {
+        "id": "the-ending-opens-out",
+        "name": "Let the ending open out",
+        "why": "Set up the pressures in a tall first field and leave the irreversible outcome more width for its final details.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 68,
+              "h": 24
+            }
+          },
+          {
+            "id": "accumulation",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 63,
+              "h": 68
+            }
+          },
+          {
+            "id": "final-threshold",
+            "box": {
+              "x": 76,
+              "y": 0,
+              "w": 4,
+              "h": 108
+            }
+          },
+          {
+            "id": "irreversible-outcome",
+            "box": {
+              "x": 87,
+              "y": 13,
+              "w": 97,
+              "h": 90
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-end-has-a-horizon",
+        "name": "A wide field for the endpoint",
+        "why": "Make the accumulation one continuous read, then give its ultimate effect the uninterrupted lower edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 171,
+              "h": 15
+            }
+          },
+          {
+            "id": "accumulation",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 176,
+              "h": 28
+            }
+          },
+          {
+            "id": "final-threshold",
+            "box": {
+              "x": 0,
+              "y": 60,
+              "w": 192,
+              "h": 4
+            }
+          },
+          {
+            "id": "irreversible-outcome",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 176,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "end-in-tight-detail",
+        "name": "End in tighter detail",
+        "why": "Give the accumulated events the broad first field and make the last irreversible action a narrower, more concentrated read.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 98,
+              "h": 17
+            }
+          },
+          {
+            "id": "accumulation",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 91,
+              "h": 76
+            }
+          },
+          {
+            "id": "final-threshold",
+            "box": {
+              "x": 105,
+              "y": 7,
+              "w": 4,
+              "h": 98
+            }
+          },
+          {
+            "id": "irreversible-outcome",
+            "box": {
+              "x": 117,
+              "y": 34,
+              "w": 67,
+              "h": 69
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

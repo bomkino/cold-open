@@ -152,6 +152,137 @@
             "anchor": "center"
           }
         ]
+      },
+      {
+        "id": "the-format-lands-late",
+        "name": "The format lands after a pause",
+        "why": "Let the exact form and current stage arrive at the foot of the page when the deck needs a held introduction before the main story.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 171,
+              "h": 17
+            }
+          },
+          {
+            "id": "format-and-status",
+            "box": {
+              "x": 38,
+              "y": 41,
+              "w": 146,
+              "h": 63
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "the-format-gets-first-billing",
+        "name": "The form gets first billing",
+        "why": "Put the precise format in one generous field and let the heading act as its quiet classification beside it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 137,
+              "y": 13,
+              "w": 47,
+              "h": 39
+            }
+          },
+          {
+            "id": "format-and-status",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 118,
+              "h": 94
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "a-straight-opening-statement",
+        "name": "Start with the project format itself",
+        "why": "Give the full form and stage the first reading start and keep the familiar label in the nearby upper margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 132,
+              "y": 10,
+              "w": 52,
+              "h": 32
+            }
+          },
+          {
+            "id": "format-and-status",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 111,
+              "h": 88
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "field-note-before-the-heading",
+        "name": "Format before its heading",
+        "why": "Keep the whole description in a broad high field and put the small heading below when readers should encounter the specific form first.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 176,
+              "h": 23
+            }
+          },
+          {
+            "id": "format-and-status",
+            "box": {
+              "x": 50,
+              "y": 8,
+              "w": 134,
+              "h": 61
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-format-in-one-standing-measure",
+        "name": "One standing measure for the format",
+        "why": "Use one moderate line length for an authored format that includes its running time and status alongside the genre.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 38,
+              "y": 8,
+              "w": 130,
+              "h": 17
+            }
+          },
+          {
+            "id": "format-and-status",
+            "box": {
+              "x": 38,
+              "y": 30,
+              "w": 116,
+              "h": 73
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

@@ -119,9 +119,6 @@
         0.51
       ]
     ],
-    "backgrounds": [
-      "full-bleed"
-    ],
     "rule": "Keep the direction of the opening gesture readable. A cropped frame may expose the dark surround so the title can stay clear of it.",
     "arrangements": [
       {

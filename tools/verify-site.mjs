@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
-import { mkdir, stat, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { extname, join, resolve, relative } from 'node:path';
 import { promisify } from 'node:util';
 import { chromium } from 'playwright';
@@ -8,6 +8,7 @@ import { chromium } from 'playwright';
 const exec = promisify(execFile);
 const artifact = 'build/site-proof';
 const root = resolve('public');
+const designs = JSON.parse(await readFile('library/images/deck-art.json', 'utf8'));
 const origin = 'http://cold-open-site.test';
 const routes = ['/', '/build/', '/layouts/', '/palettes/', '/type/', '/scrim/', '/backgrounds/', '/learn/', '/about/'];
 const screenSizes = [{width:390,height:844},{width:768,height:1024},{width:1280,height:860},{width:1920,height:1080}];
@@ -129,10 +130,41 @@ try {
   assert.equal(new Set(pictures).size,pictures.length,'Avoid repeating featured stills in the opening.');
   await sample.locator('#pages .co-slide').nth(3).screenshot({path:`${artifact}/sample-synopsis.jpg`,type:'jpeg',quality:88,animations:'disabled'});
   observations.push({journey:'Featured sample opens with the five composed pages',opening});
+  const inspectedSamples = [];
+  for (const [id, design] of Object.entries(designs)) {
+    const display = await newProof(sampleContext,id);
+    try {
+      await display.goto(`${origin}/build/?sample=${id}&view=deck`,{waitUntil:'networkidle'});
+      await display.locator('#preview').waitFor({state:'visible'});
+      const cover = display.locator('#pages .co-slide').first();
+      assert.ok((await cover.getAttribute('data-layout'))?.split('.')[0] === design.pages.cover.layout,`${id} should open with its designed cover.`);
+      const pictured = await cover.locator('img').evaluateAll((images) => images.map(({ src }) => new URL(src).pathname.split('/').at(-1)));
+      assert.deepEqual(pictured, Object.values(design.pages.cover.pictures).map((asset) => `${asset}.jpg`), `${id} needs its own cover artwork.`);
+      await display.setViewportSize({ width:1920, height:1080 });
+      await cover.evaluate(async (slide) => {
+        const frame = slide.parentElement;
+        const fonts = document.getElementById('deck-fonts');
+        frame.style.inlineSize = '1920px';
+        document.body.replaceChildren(frame, ...(fonts ? [fonts] : []));
+        await document.fonts.ready;
+        await Promise.all([...frame.querySelectorAll('img')].map((image) => {
+          image.loading = 'eager';
+          image.decoding = 'sync';
+          return image.decode();
+        }));
+        await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+      });
+      await display.locator('.slide-frame').screenshot({path:`${artifact}/sample-cover-${id}.jpg`,type:'jpeg',quality:85,animations:'disabled'});
+      inspectedSamples.push({id,layout:design.pages.cover.layout,pictured});
+    } finally {
+      await display.close();
+    }
+  }
+  observations.push({journey:'Every fictional sample has its own designed cover and artwork',samples:inspectedSamples});
   await sampleContext.close();
 } finally {
   await browser.close();
   await writeFile(`${artifact}/report.json`,`${JSON.stringify({observations,failures},null,2)}\n`);
 }
 assert.deepEqual(failures,[]);
-console.log(`${routes.length} routes × ${screenSizes.length} viewports, the keyboard-to-PPTX journey and the featured opening verified.`);
+console.log(`${routes.length} routes × ${screenSizes.length} viewports, keyboard-to-PPTX, the featured opening and all eight sample covers verified.`);

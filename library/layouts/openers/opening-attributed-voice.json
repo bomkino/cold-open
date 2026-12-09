@@ -136,6 +136,111 @@
             "anchor": "bottom"
           }
         ]
+      },
+      {
+        "id": "one-voice-at-the-edge",
+        "name": "One voice against a standing edge",
+        "why": "Hold the exact words and attribution together in a voice field that arrives from one distinct edge of the page.",
+        "layers": [
+          {
+            "id": "voice-entry",
+            "box": {
+              "x": 0,
+              "y": 14,
+              "w": 4,
+              "h": 85
+            }
+          },
+          {
+            "id": "voice-and-source",
+            "box": {
+              "x": 18,
+              "y": 20,
+              "w": 161,
+              "h": 78
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "source-after-the-silence",
+        "name": "An attributed line after a pause",
+        "why": "Let the upper field stay quiet. Read the whole quote together with its source near the lower edge.",
+        "layers": [
+          {
+            "id": "voice-entry",
+            "box": {
+              "x": 112,
+              "y": 38,
+              "w": 73,
+              "h": 2
+            }
+          },
+          {
+            "id": "voice-and-source",
+            "box": {
+              "x": 43,
+              "y": 48,
+              "w": 141,
+              "h": 57
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "voice-before-the-rule",
+        "name": "Read the voice before the pause",
+        "why": "Keep the quotation and source intact high on the page, then place the separating mark after them so the next page can answer.",
+        "layers": [
+          {
+            "id": "voice-entry",
+            "box": {
+              "x": 31,
+              "y": 79,
+              "w": 62,
+              "h": 2
+            }
+          },
+          {
+            "id": "voice-and-source",
+            "box": {
+              "x": 31,
+              "y": 10,
+              "w": 148,
+              "h": 63
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "a-narrow-voice-across-the-room",
+        "name": "A voice across the room",
+        "why": "Set the exact line in a shorter measure away from the opening mark when its cadence needs a separate reading field.",
+        "layers": [
+          {
+            "id": "voice-entry",
+            "box": {
+              "x": 43,
+              "y": 16,
+              "w": 32,
+              "h": 2
+            }
+          },
+          {
+            "id": "voice-and-source",
+            "box": {
+              "x": 89,
+              "y": 13,
+              "w": 95,
+              "h": 80
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

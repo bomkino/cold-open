@@ -3,18 +3,20 @@
   "family": "spares",
   "name": "A clean break",
   "beat": "divider",
-  "purpose": "The short heading sits at the next section’s left origin.",
+  "purpose": "Give the reader one clear section name and a pause at the change.",
   "rationale": {
-    "beat": "Use at a genuine change in the reader’s task.",
-    "why_this_composition": "The short heading sits at the next section’s left origin. An empty field gives the reader a beat between runs of copy.",
-    "use_when": "Use at a genuine change in the reader’s task.",
-    "avoid_when": "Avoid adding dividers to make a very short deck longer.",
+    "beat": "The next section asks the reader to make a different kind of decision.",
+    "why_this_composition": "The word and its nearby threshold occupy a deliberate reading position. The surrounding space gives a previous argument time to end.",
+    "use_when": "The deck makes a meaningful move into a new subject, such as switching from story to look or production.",
+    "avoid_when": "A short continuous deck can carry its structure through simple titles on the content pages.",
     "pairs_with": [
-      "place-before-people"
+      "place-before-people",
+      "divider-with-still"
     ],
-    "teaches": "Keep the divider only when it marks a change in subject.",
+    "teaches": "Use the name of the section a reader is about to enter. Choose the divider’s position by looking at the pages on either side.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#look-and-taste",
+      "references/README.md#reference-index"
     ]
   },
   "deckTypes": [
@@ -36,9 +38,21 @@
   "tags": [
     "spares"
   ],
-  "soul": "The next section can start on this same reading edge.",
+  "soul": "One threshold mark gives you the entry point for the next section.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "threshold-rule",
+      "box": {
+        "x": 8,
+        "y": 40,
+        "w": 36,
+        "h": 2
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
     {
       "type": "text",
       "id": "main-copy",
@@ -47,18 +61,18 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 37,
-        "w": 164,
-        "h": 37
+        "y": 48,
+        "w": 163,
+        "h": 38
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 12,
-        "placeholder": "Name the next section in a few words.",
-        "example": "The world",
-        "caveat": "Keep the divider only when it marks a change in subject."
+        "maxWords": 7,
+        "placeholder": "Name the next section",
+        "example": "Look and sound",
+        "caveat": "Choose a short section name that gives the reader a reason to pause."
       }
     }
   ],
@@ -67,37 +81,216 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep an open field between sections.",
+    "rule": "Give the section name and its threshold mark a genuine entry or exit position.",
     "arrangements": [
       {
         "id": "divider-low",
         "name": "Section at the foot",
-        "why": "A quiet lower title gives the previous section time to end before the next word appears.",
+        "why": "Let the previous section settle before the new name arrives low.",
         "layers": [
+          {
+            "id": "threshold-rule",
+            "box": {
+              "x": 8,
+              "y": 92,
+              "w": 52,
+              "h": 2
+            }
+          },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 58,
-              "w": 167,
-              "h": 35
-            }
+              "y": 52,
+              "w": 166,
+              "h": 38
+            },
+            "anchor": "bottom"
           }
         ]
       },
       {
         "id": "divider-first-edge",
-        "name": "Section at the first line",
-        "why": "Use the normal reading edge when the divider also needs to introduce a new section directly.",
+        "name": "Start on the next reading edge",
+        "why": "Place the word at the normal page origin for a direct change in subject.",
         "layers": [
+          {
+            "id": "threshold-rule",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 138,
+              "h": 2
+            }
+          },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 173,
-              "h": 41
+              "y": 17,
+              "w": 176,
+              "h": 43
             }
+          }
+        ]
+      },
+      {
+        "id": "central-pause",
+        "name": "Centered neutral pause",
+        "why": "Use a centered pause between sections whose titles and images enter on different sides.",
+        "layers": [
+          {
+            "id": "threshold-rule",
+            "box": {
+              "x": 72,
+              "y": 76,
+              "w": 48,
+              "h": 2
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 28,
+              "w": 158,
+              "h": 46
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "late-entrance",
+        "name": "Read from the far edge",
+        "why": "End the prior run by changing sides as the new subject arrives.",
+        "layers": [
+          {
+            "id": "threshold-rule",
+            "box": {
+              "x": 153,
+              "y": 90,
+              "w": 31,
+              "h": 2
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 20,
+              "y": 52,
+              "w": 164,
+              "h": 36
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "doorpost",
+        "name": "A vertical threshold",
+        "why": "Set a tall margin at the actual point where the reader enters the next chapter.",
+        "layers": [
+          {
+            "id": "threshold-rule",
+            "box": {
+              "x": 9,
+              "y": 9,
+              "w": 2,
+              "h": 90
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 32,
+              "w": 161,
+              "h": 44
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "high-right",
+        "name": "New section at the upper right",
+        "why": "Use the upper outer reading corner after a page whose attention finishes low.",
+        "layers": [
+          {
+            "id": "threshold-rule",
+            "box": {
+              "x": 181,
+              "y": 10,
+              "w": 3,
+              "h": 45
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 14,
+              "w": 155,
+              "h": 39
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "bottom-ledge",
+        "name": "A formal lower ledge",
+        "why": "Close a longer run with a line across the foot and a centered section name above it.",
+        "layers": [
+          {
+            "id": "threshold-rule",
+            "box": {
+              "x": 8,
+              "y": 100,
+              "w": 176,
+              "h": 2
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 57,
+              "w": 158,
+              "h": 39
+            },
+            "align": "center",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "left-of-the-crease",
+        "name": "A break at the far margin",
+        "why": "Give a central section name its own reading field alongside an outer crease.",
+        "layers": [
+          {
+            "id": "threshold-rule",
+            "box": {
+              "x": 178,
+              "y": 6,
+              "w": 3,
+              "h": 96
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 161,
+              "h": 49
+            },
+            "align": "center",
+            "anchor": "bottom"
           }
         ]
       }

@@ -14,6 +14,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
 - Run ends: 2026-12-10 06:04:02 UTC
 - Hourly recovery heartbeat scheduled in this thread, 20:04 UTC through the cutoff. It reads checkpoints and reports a stale run or the morning report. The active session owns edits and pushes.
+- Independent local checkpoint monitor restarted as a live process at 20:16 UTC and records the branch hash and state age every five minutes until cutoff.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
@@ -27,10 +28,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 | 2026-12-09 18:04:02 | Current Codex session (exact runtime settings unverified) | 0.1 | Setup complete from the previous session; began at brief revision `3f5d113`. |
 | 2026-12-09 18:51:54 | Current Codex session | 5.3 | Shell transport reconnected. Confirmed the same worktree and checkpoint `71ad6ff`. |
 | 2026-12-09 19:27:30 | Current Codex session | 5.4 | Resumed from compaction at pushed checkpoint `b459a51`. Verified the completed native deck proof and clean-checkout browser reports. |
+| 2026-12-09 19:57:00 | Current Codex session | 5.4 | Exec runtime reconnected. Pushed checkpoint `ed71440` and the worktree survived. Scoped spare and contact culls completed. |
 
 ## Now
 
-- 5.4 and 12.1: Continue the print-size review, keeping layouts first and background images in parallel. Next do the contents, contact and quiet utility pages. Fix source-to-picture proof bindings, review all kept layouts by family, and close the variant deficits with real alternatives.
+- 5.4 and 12.1: A fresh full-size cover review passed five films. Sharpen the source images for Carbon, Night and Tide, then review the whole sequences. Close the remaining variant gaps in world and look, wildcards, facts, documentary, and one-sheets. Render each family’s random and lowest-scoring examples.
 
 ## Phases
 
@@ -50,12 +52,12 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 2.1 canvas · [x] 2.2 grid · [x] 2.3 type roles and scales · [x] 2.4 color roles · [x] 2.5 schemas · [x] 2.6 decision records · [x] 2.7 starter palettes and pairs · [x] 2.8 schema critique answered
 - [x] **3. Sample projects** (Sol xhigh)
   - [x] short · [x] feature · [x] series · [x] documentary · [x] limited series · [x] animated · [x] rom-com · [x] sci-fi pilot · [x] raw writing for all eight · [x] lean and expansive story pages
-- [ ] **4. Tooling** (Sol xhigh)
+- [x] **4. Tooling** (Sol xhigh)
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters authored: covers 25/24 · openers 12/10 · story 16/16 · people 16/16 · world 19/16 · sound 4/4 · facts 14/14 · documentary 9/8 · festival 8/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 167 authored masters need their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,481 kept in the latest complete cull
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,758 kept in the eighth cull
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -65,7 +67,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [ ] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [ ] prompts for slots in the growing bank · [ ] pictures 153/240 (or fallback IMAGE_BATCH.md) · [ ] finished sample deck picture review
+  - [x] look bibles (8) · [ ] prompts for slots in the growing bank · [x] pictures 308/240 · [ ] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -97,7 +99,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Browser editor handed back nine routes and editable files for all eight samples.
 - Two designers delivered further family sets; reviewed evidence and fixes are landing.
 - Variant builder is improving actual composition changes after the first cull.
-- 153 generated stills in the manifest at this checkpoint. A further reviewed shard is ready to merge. The engine matches the film’s intended slot and aperture and rotates distinct images when suitable. Imagers have a separate native cover, archive and material batch ongoing.
+- 308 generated stills in the manifest at this checkpoint. Engine art selection respects the film, authored frame, aperture, and previous use. A further set of wordless key art and native stills is running in the background. The checked library cap is 80 MB.
 - Covers, story and people, facts and application pages are being revised against the new print standard. A fresh critic is ranking the weakest across the bank.
 
 ## Evidence log
@@ -167,11 +169,20 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 19:50 UTC · 12.1 · Two fresh critics passed the Pool opening. The second confirmed the synopsis hard cut and pinpointed the rhythm fixes on pages 2 and 5. Found and fixed the featured browser order during the end-to-end pass. The preview and native proof use the same five consecutive beats.
 - 2026-12-09 19:50 UTC · 12.1 · Reworked five covers, six story and people pages, six factual pages and three craft pages. Before-and-after sheets and limits in `codex/reviews/bank/poster-pass/`. The new matched animation studies are ready for a production proof.
 
+- 2026-12-09 20:18 UTC · 5.3 · Seventh cull retained 1,740 from 9,641 proposals. Its real 100-variant native sample had zero fit issues, and the cull ran 1,150,306 fit checks. Twenty-three masters still have fewer than five alternatives. The scoped utility, story, people, series and openers reviews report at least five each.
+- 2026-12-09 20:18 UTC · 7 · The eight original samples now have 217 checked blocks and 3,106 words. Labeled cover cues and archive provenance remain with the exact page through paste and export.
+- 2026-12-09 20:18 UTC · 8b · 308 licensed fictional stills are indexed at 70,285,038 bytes. The current audit checks provenance, JPEG bounds, dimensions, duplicate digest, per-file size and the 80 MB limit. A few 3.45:1 prompt slots need the exact native art later. The generators stayed at 3:1 after the fresh attempt.
+- 2026-12-09 20:18 UTC · 9 · The revised sample matrix passed 60 decks and 1,441 pages. Verified 3,129 native text boxes, 790 picture frames and the actual ordered opening proof.
+- 2026-12-09 20:18 UTC · 11 · All nine routes at four widths are green, with 193 local links/assets. The actual eight film covers opened with their chosen layout and pictures and were captured natively at 1920 × 1080. [Cover contact](reviews/site/sample-covers.jpg)
+- 2026-12-09 20:20 UTC · 4.4 · Seventh full bank fit checked 2,377,128 text boxes and 182,856 Chromium boxes. Zero oversets, short final lines, or line-count differences above one. A previous mixed snapshot flagged the old Press arrangement, which was fixed and re-culled.
+- 2026-12-09 20:20 UTC · 5.3 · Eighth cull used 9,729 proposals and retained 1,758 after 1,160,756 fit checks. This refresh includes the settled utility, series and cover arrangements.
+- 2026-12-09 20:20 UTC · 12.1 · The latest independent 1920 × 1080 cover review passed five. Carbon needs a visible duplicate record, Night a visibly domestic exception, and Tide an actual regular undertaking the crossing or its replacement.
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The 1,383-choice cull cleared the bank-wide count. Some individual masters still have fewer than five options. Follow the current design and visual audit before treating the whole bank as cleared.
+- The 1,758-choice cull clears the bank-wide count. Some individual masters still have fewer than five options. The family visual samples and source-specific cover revisions remain in progress.
 
 ## Left over
 

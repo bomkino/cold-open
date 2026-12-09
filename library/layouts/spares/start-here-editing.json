@@ -3,19 +3,20 @@
   "family": "spares",
   "name": "Start here before you edit",
   "beat": "other-notes",
-  "purpose": "A print-like reading column leaves a clean, empty band at the right for a filmmaker’s own edit notes.",
+  "purpose": "Give a collaborator the editing checks and make the removable handoff instruction easy to see.",
   "rationale": {
-    "beat": "Use in your working file when a collaborator will replace stills and revise copy.",
-    "why_this_composition": "A print-like reading column leaves a clean, empty band at the right for a filmmaker’s own edit notes. It functions as a working instruction sheet before a deck leaves the desk.",
-    "use_when": "Use in your working file when a collaborator will replace stills and revise copy.",
-    "avoid_when": "Avoid sending this slide to programmers or producers as part of the pitch.",
+    "beat": "Hand the deck to an editor who will update pictures, check facts, and export a clean copy.",
+    "why_this_composition": "The editing instructions form one readable passage. A contrasting field carries the single action that belongs at export time.",
+    "use_when": "This page stays in a working copy shared with a co-editor or filmmaker.",
+    "avoid_when": "Move notes into the working file before the deck goes to a producer or programmer.",
     "pairs_with": [
       "spare-blank-grid",
       "notes-for-the-maker"
     ],
-    "teaches": "Keep your own source notes in the working file.",
+    "teaches": "Keep sources attached. Check type over pictures after changing the crop and remove the working page before export.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#pictures"
     ]
   },
   "deckTypes": [
@@ -37,7 +38,7 @@
   "tags": [
     "spares"
   ],
-  "soul": "The instructions have their own removable page with the size and permission checks in view.",
+  "soul": "The working instructions end at a distinct line telling the editor when to remove the page.",
   "background": "paper",
   "layers": [
     {
@@ -48,18 +49,18 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 12,
-        "w": 151,
-        "h": 12
+        "y": 9,
+        "w": 163,
+        "h": 18
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
+        "maxWords": 5,
         "placeholder": "Start here",
         "example": "Start here",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Name this section in the maker’s own words."
       }
     },
     {
@@ -70,31 +71,53 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 34,
-        "w": 136,
-        "h": 61
+        "y": 33,
+        "w": 94,
+        "h": 67
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 155,
-        "placeholder": "Note any layouts, stills or facts a co-editor needs to check.",
-        "example": "Replace the sample stills, check every figure, and take this page out before you send.",
-        "caveat": "Keep your own source notes in the working file."
+        "maxWords": 93,
+        "placeholder": "Give the editor the exact stills, facts, credits, and crops to check.",
+        "example": "Replace the sample stills. Check that names, figures, and image credits are correct. For text over a picture, place a dark-to-transparent gradient between the picture and the type. Test the contrast where the picture is lightest. Keep your source notes in the working file.",
+        "caveat": "Keep source notes in the working copy and verify the edited deck before export."
       }
     },
     {
       "type": "shape",
       "id": "notes-edge",
       "box": {
-        "x": 154,
-        "y": 35,
-        "w": 1,
-        "h": 61
+        "x": 111,
+        "y": 52,
+        "w": 73,
+        "h": 45
       },
       "shape": "rect",
-      "color": "rule"
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "export-check",
+      "beat": "export-check",
+      "role": "subtitle",
+      "color": "accent-ink",
+      "box": {
+        "x": 118,
+        "y": 61,
+        "w": 60,
+        "h": 28
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Remove this page before exporting.",
+        "example": "Remove this page before exporting.",
+        "caveat": "Use a final action specific to the export."
+      }
     }
   ],
   "axes": {
@@ -107,29 +130,72 @@
       false,
       true
     ],
-    "rule": "Keep instruction text separate from the blank working margin.",
+    "rule": "Keep the removal notice on its solid field and the working instructions in an uninterrupted reading measure.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Make the instructions read like an editable page with their own working edge.",
+        "name": "Handoff ends on an export line",
+        "why": "Use an unbroken reading field with a contrasting instruction at the foot of the page.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 14,
-              "y": 10,
-              "w": 161,
-              "h": 13
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
+              "x": 8,
+              "y": 28,
+              "w": 171,
+              "h": 50
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 176,
+              "h": 20
+            }
+          },
+          {
+            "id": "export-check",
+            "box": {
               "x": 14,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "y": 84,
+              "w": 164,
+              "h": 14
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-page",
+        "name": "Export check before the edit",
+        "why": "Start with the reminder when the editor will immediately work on a copy of the deck.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 175,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 56,
+              "w": 154,
+              "h": 47
             }
           },
           {
@@ -137,76 +203,189 @@
             "box": {
               "x": 8,
               "y": 30,
-              "w": 1,
-              "h": 69
-            }
-          }
-        ]
-      },
-      {
-        "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Bring the instructions into an inset where a maker can hold the page by itself.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "w": 176,
+              "h": 21
             }
           },
           {
-            "id": "main-copy",
+            "id": "export-check",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
-            }
-          },
-          {
-            "id": "notes-edge",
-            "box": {
-              "x": 20,
-              "y": 36,
-              "w": 1,
-              "h": 62
+              "x": 15,
+              "y": 33,
+              "w": 160,
+              "h": 15
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Reminder on a working spine",
+        "why": "Fix the export reminder to a narrow side field and give the copied instructions a long column.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "x": 60,
+              "y": 10,
+              "w": 124,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 60,
+              "y": 32,
+              "w": 124,
+              "h": 70
             }
           },
           {
             "id": "notes-edge",
             "box": {
-              "x": 51,
-              "y": 16,
-              "w": 1,
-              "h": 80
+              "x": 8,
+              "y": 9,
+              "w": 45,
+              "h": 92
+            }
+          },
+          {
+            "id": "export-check",
+            "box": {
+              "x": 12,
+              "y": 38,
+              "w": 37,
+              "h": 35
+            }
+          }
+        ]
+      },
+      {
+        "id": "right-page-reminder",
+        "name": "Edit first and see the reminder after",
+        "why": "Use a compact export field at the top of the outer margin alongside the heading.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 100,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 167,
+              "h": 61
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 115,
+              "y": 9,
+              "w": 69,
+              "h": 27
+            }
+          },
+          {
+            "id": "export-check",
+            "box": {
+              "x": 121,
+              "y": 13,
+              "w": 57,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "working-instructions-low",
+        "name": "Title and reminder above the instructions",
+        "why": "Hold the first reading line for the heading and the main edit before a broad set of instructions below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 94,
+              "y": 12,
+              "w": 88,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 36,
+              "y": 46,
+              "w": 145,
+              "h": 57
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 76,
+              "h": 33
+            }
+          },
+          {
+            "id": "export-check",
+            "box": {
+              "x": 14,
+              "y": 15,
+              "w": 64,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "check-on-the-outer-edge",
+        "name": "A long working column and a removable tab",
+        "why": "Give a long instruction set the left side and let the export action stay in the outer corner.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 171,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 98,
+              "h": 72
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 112,
+              "y": 72,
+              "w": 72,
+              "h": 31
+            }
+          },
+          {
+            "id": "export-check",
+            "box": {
+              "x": 118,
+              "y": 76,
+              "w": 60,
+              "h": 21
             }
           }
         ]

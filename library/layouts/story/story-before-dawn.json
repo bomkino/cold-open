@@ -206,6 +206,76 @@
             }
           }
         ]
+      },
+      {
+        "id": "read-from-the-foot",
+        "name": "Read toward the last light",
+        "why": "Keep the heading high and the account on a generous low measure when the action is one run toward a timed end.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 163,
+              "h": 16
+            }
+          },
+          {
+            "id": "story-rule",
+            "box": {
+              "x": 0,
+              "y": 31,
+              "w": 192,
+              "h": 3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 21,
+              "y": 40,
+              "w": 151,
+              "h": 63
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "timing-in-the-margin",
+        "name": "One reading measure beside the heading",
+        "why": "Give the whole action a sustained measure and hold time or the section heading at the start of a standing margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 43,
+              "h": 30
+            }
+          },
+          {
+            "id": "story-rule",
+            "box": {
+              "x": 56,
+              "y": 9,
+              "w": 3,
+              "h": 92
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 67,
+              "y": 11,
+              "w": 117,
+              "h": 92
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }
