@@ -45,10 +45,10 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [ ] links checked · [ ] SYNTHESIS.md
 - [ ] **2. Foundations** (Sol xhigh)
   - [x] 2.1 canvas · [ ] 2.2 grid · [x] 2.3 type roles and scales · [x] 2.4 color roles · [x] 2.5 schemas · [x] 2.6 decision records · [x] 2.7 starter palettes and pairs · [ ] 2.8 schema critique answered
-- [ ] **3. Sample projects** (Sol xhigh)
-  - [ ] short · [ ] feature · [ ] series · [ ] documentary · [ ] limited series · [ ] animated · [ ] rom-com · [ ] sci-fi pilot · [ ] raw writing for all eight · [ ] lean and expansive story pages
+- [x] **3. Sample projects** (Sol xhigh)
+  - [x] short · [x] feature · [x] series · [x] documentary · [x] limited series · [x] animated · [x] rom-com · [x] sci-fi pilot · [x] raw writing for all eight · [x] lean and expansive story pages
 - [ ] **4. Tooling** (Sol xhigh)
-  - [x] 4.1 engine · [ ] 4.1b own text measurer · [ ] 4.2 HTML renderer · [x] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
+  - [x] 4.1 engine · [ ] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [ ] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters: covers _/24 · openers _/10 · story _/16 · people _/16 · world _/16 · sound _/4 · facts _/14 · documentary _/8 · festival _/8 · spares _/8 · wildcards _/10 · new families _ (total _/150)
@@ -81,9 +81,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 *Which subagent is building what, the folders it owns, when it started.*
 
-- Sample builder: `library/samples/`, Phase 3.
+- Sample builder: eight projects integrated. Phase 3 handed back.
+- Text fit builder: TrueType metrics and line breaking, Phase 4.1b.
+- Cover designer: 24 cover concepts, Phase 5.2.
 - Design scout: film decks, title design, editorial grids and template products, Phase 1.
-- Technical scout: open tech, color, type, stills and Canva apps, Phase 1.
+- Technical scout: five topic notes handed back; references folding pending.
 - Ideas: family and cover brief handed back in `codex/ideas/families.md`.
 - Writing builder: Copy In, planner, recipes and share code, Phase 7.
 - PowerPoint builder: OOXML, ZIP and tests, Phase 9.
@@ -112,6 +114,9 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 18:15 UTC · 2.7 · Two starter palettes and two font pairs. Canva availability remains unverified.
 - 2026-12-09 18:15 UTC · 4.1 · Pure resolver converts layers to native-size boxes with CSS, PPTX and Canva inputs.
 - 2026-12-09 18:15 UTC · 4.3 · Five OFL preview families with licenses, source URLs, SHA-256 and asset rebuild script.
+
+- 2026-12-09 18:17 UTC · 3 · Eight fictional projects, 214 original deck blocks, 202 expected paste occurrences, 3,046 payload words, and lean/expansive story pages. Raw inputs reconstruct exactly. Schema and sample tests passed.
+- 2026-12-09 18:17 UTC · 4.2 · HTML renderer shares the engine crop, keeps all text selectable, sanitizes copy and supports native-canvas PDF print. Renderer tests passed.
 
 ## Blocked
 

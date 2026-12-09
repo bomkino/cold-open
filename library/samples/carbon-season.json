@@ -1,0 +1,375 @@
+{
+  "id": "carbon-season",
+  "deckType": "limited-series",
+  "genre": "period",
+  "title": "Carbon Season",
+  "blocks": [
+    {
+      "id": "cover",
+      "beat": "cover",
+      "text": "Carbon Season",
+      "words": 2
+    },
+    {
+      "id": "logline",
+      "beat": "logline",
+      "text": "In 1977, a township clerk discovers that the carbon copies of a relocation register tell a different story from the pages sent upriver. To get her neighbors rehoused before their valley is flooded, she has to put both sets of names on the same table.",
+      "words": 45
+    },
+    {
+      "id": "creator-note",
+      "beat": "creator-note",
+      "text": "Build the first episode around five people who all use the word address to mean something different. A paper copy is an intimate thing in this town. You can tell when your neighbor leaned hard enough to make the letter go through, and when she let up.",
+      "words": 47
+    },
+    {
+      "id": "synopsis-short",
+      "beat": "synopsis",
+      "text": "When a reservoir project gives a small valley six weeks to clear out, its clerk must reconcile two versions of the relocation list. Every change of address that makes it into the record helps one household and exposes another.",
+      "words": 39
+    },
+    {
+      "id": "synopsis-long",
+      "beat": "synopsis",
+      "text": "Mera makes both running copies for each household leaving a fictional valley before the Larkreach reservoir opens. During an audit she sees that years of side agreements have allowed the township to count houses as empty while neighbors still live in them. The junior surveyor believes what appears on the latest map. The local mover keeps records in a grease-dark notebook. A woman who operates the post room knows which absent names still receive mail. As the road crews pull up stakes, those records converge on Mera's table. The valley empties. The families on the new road sit in borrowed chairs to hear the register read out in full.",
+      "words": 109
+    },
+    {
+      "id": "facts",
+      "beat": "facts",
+      "text": "Format: limited series. Runtime: six episodes of 52 minutes. Genre: period drama. Stage: pilot draft and full series treatment. Budget band: contained period. Locations: valley clerk's office, roadside post room, two farm roads, and an unfinished relocation street.",
+      "words": 38
+    },
+    {
+      "id": "episode-one",
+      "beat": "episode",
+      "text": "In June 1977, Mera puts a carbon sheet under the first relocation form. A man signs for his sister, who is waiting in the next room. The envelope returned from the central office lists one person at that address. Mera makes herself a second copy of the page before she asks if the sister can sign for herself.",
+      "words": 58
+    },
+    {
+      "id": "episode-two",
+      "beat": "episode",
+      "text": "Surveyor Noll drives Mera out to a lane omitted from the relocation map. They arrive at a row of kitchens still warm from lunch. On the way back, Noll shows her the empty boxes where the later roads are meant to go. Someone has chalked a house number onto a gate in the old lane so the movers can tell the houses apart.",
+      "words": 63
+    },
+    {
+      "id": "episode-three",
+      "beat": "episode",
+      "text": "A broken axle stops Sella's moving truck against a bank of willow trees. Her passengers unpack the kitchen they just loaded and make lunch on the roadside. One address on the freight list cannot appear on Mera's register for a reason the family has kept quiet. Mera takes the freight sheet back to the clerk's office beside the replacement wheel.",
+      "words": 60
+    },
+    {
+      "id": "episode-four",
+      "beat": "episode",
+      "text": "Ula empties the post room into eight open sacks. A letter arrives whose recipient moved away three years earlier, according to the township register. She invites the recipient to collect it in front of the office, where two copies of the register now sit under a stone. Nobody can replace the letter with a cleaner version of the record.",
+      "words": 59
+    },
+    {
+      "id": "episode-five",
+      "beat": "episode",
+      "text": "Noll brings the original survey, a folded sheet gone soft at the corners. The makers of the new street agreed to build for the families on the autumn count and ignored the ones who returned under the winter arrangements. Mera asks for a hearing on the new street, while the houses still have numbers anyone can change.",
+      "words": 57
+    },
+    {
+      "id": "episode-six",
+      "beat": "episode",
+      "text": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree. When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it. The reservoir begins to fill in the distance. At the end the former neighbors ask someone to read their names once more.",
+      "words": 62
+    },
+    {
+      "id": "character-mera",
+      "beat": "character",
+      "text": "Mera Tervel, 42, worked out how to square the raised edge of a carbon sheet by touch. She wanted to go into bookkeeping and became the township clerk because a ledge near the telephone took the light well enough for her to work on. Now there is a letter-sized gap between the work people saw her do and the part that counted.",
+      "words": 62
+    },
+    {
+      "id": "character-noll",
+      "beat": "character",
+      "text": "Noll Fennerick, 26, arrives with new boots and a map someone else signed. He can put a survey mark within an inch of a fencepost. He starts to mistrust the map only when he uses it to walk to one of the addresses on it.",
+      "words": 45
+    },
+    {
+      "id": "character-sella",
+      "beat": "character",
+      "text": "Sella Orrin, 35, owns the moving truck and keeps its freight list in a notebook she can flip with her elbow. She has never let a bad road decide which things a family can take. Her list is more complete than the office's and she will have to decide what making it public will cost other people.",
+      "words": 57
+    },
+    {
+      "id": "character-ula",
+      "beat": "character",
+      "text": "Ula Marravel, 66, has kept the post room through three changes of road name. Government notices reach her through a slot cut into a former shop window. The door to the room says closed whenever a woman comes in to collect a letter she should never have had to ask for by name.",
+      "words": 53
+    },
+    {
+      "id": "character-nesk",
+      "beat": "character",
+      "text": "Nesk Brennal, 53, delivered the envelopes to the central relocation office and photocopied the final count there himself. He was told to wait for the printed receipt and learned how much a person can change while another person is keeping him waiting.",
+      "words": 42
+    },
+    {
+      "id": "relationships",
+      "beat": "relationships",
+      "text": "Mera, Sella, and Ula each keep records the others have used for years without asking to see. Noll can join their lists once he starts walking the places he has drawn. Nesk is the one person who remembers who first promised that there would be room.",
+      "words": 46
+    },
+    {
+      "id": "tone",
+      "beat": "tone",
+      "text": "Plain, contained, with patience for the good parts of the place people are about to lose. Play a public meeting as three or four conversations a listener has to turn their head to follow.",
+      "words": 34
+    },
+    {
+      "id": "world",
+      "beat": "world",
+      "text": "Six weeks of 1977 in a fictional valley. Faded milk paint on plank walls, one photocopier sixty miles away, address notices tacked to a screen door. We see as much of the new street being made as the old roads coming apart.",
+      "words": 42
+    },
+    {
+      "id": "themes",
+      "beat": "themes",
+      "text": "A public record can carry the marks of both care and exclusion. The relocation forces people to decide which private arrangements they can name together, before somebody in another room decides who counts.",
+      "words": 33
+    },
+    {
+      "id": "sound",
+      "beat": "sound",
+      "text": "Typebar strikes from the next room, a spring on the letter slot, tires slowing where tarmac turns to gravel. When the hearing moves outdoors, the sound of paper in the wind interrupts the most carefully composed sentence.",
+      "words": 37
+    },
+    {
+      "id": "visual",
+      "beat": "visual",
+      "text": "Spacing comes from register columns, long pale roads, and dark doorways. Ochre dust belongs to the half-finished houses. The valley is gray-green and seldom seen from a raised position until it has started to fill.",
+      "words": 35
+    },
+    {
+      "id": "why-now",
+      "beat": "why-now",
+      "text": "People are again learning how a home can disappear from public memory before the door is locked. A period story leaves time to watch the human decisions inside that process, with every revision still visible on paper.",
+      "words": 37
+    },
+    {
+      "id": "comps",
+      "beat": "comps",
+      "text": "A Notice on the Door provides a model for household-scale politics. The Ninth Copy supplies the patience to let a single administrative error grow into six episodes. Both are fictional comparisons.",
+      "words": 31
+    },
+    {
+      "id": "ask",
+      "beat": "ask",
+      "text": "We are looking for a producer and a story team to research the look and labor of a 1977 relocation. The next milestone is a pilot reading with all six episode outlines ready for the room.",
+      "words": 36
+    },
+    {
+      "id": "team",
+      "beat": "team",
+      "text": "Creator and writer: developed the six-episode map from the relocation timeline. Series producer: planning repeatable valley and street locations. Period researcher: preparing postal, survey, and small-office material for the first writers' room.",
+      "words": 32
+    },
+    {
+      "id": "contact",
+      "beat": "contact",
+      "text": "carbon-season@example.com",
+      "words": 1
+    }
+  ],
+  "raw": "CARBON SEASON\n\nstart when it's still possible to believe the families already left. cut the photograph I had here, paper should have to do the work.\n\nLogline: A valley clerk has six weeks to get two versions of a housing list onto the same table before the reservoir rises.\n\nCreator's statement\n---\nThe story starts when two good copies get sent to two different offices.\n\nSynopsis\n---\nMera keeps the running book. Sella has the actual truck list. Ula knows who's still getting mail. Nobody can put up enough houses until the three lists have been read out together.\n\nFacts: Limited / 6 x 52 minutes / period / pilot draft / contained period / valley, post room and temporary street.\n\nEpisode 1: Sister in the next room. One household on the page. Mera copies it before taking the sheet to the man who signed.\n\nEpisode 2: Noll and Mera follow the omitted lane to the warm kitchens.\n\nEpisode 3: Broken axle, roadside lunch. Don't show the address in close-up yet.\n\nEpisode 4: Ula hands over the letter in public.\n\nEpisode 5: Unfold the original map on the unfinished street. Get enough chairs for the hearing.\n\nEpisode 6: Read it twice. On the second pass start with the people who are still standing.\n\nMERA (40s), clerk, squares the carbon by touch.\n\nNOLL (20s), can measure the new road, can't walk to half the addresses on his office map.\n\nSELLA (30s), moving truck, useful list in an oily notebook.\n\nULA (60s), post room, will sometimes turn the sign for a single person.\n\nNESK (50s), a courier who was once asked to stay close while an official copied the register.\n\nRelationships: Sella and Ula know what Mera has stopped asking people. Noll still thinks there's time for another survey.\n\nTone: Let the good June weather stay good outside the awful meeting.\n\nWorld: 1977, Larkreach reservoir, six weeks to clear the old valley, one still unpaved street to build.\n\nThemes: Who was counted at home, what a neighbor has a right to say out loud.\n\nSound: Typebar through a wall, truck brake, letter slot, line of wind in a hearing.\n\nVisual references: Milk paint, carbon blue, ochre road dust. Distance between two porches.\n\nWhy now: People can lose the record of their home while they're still living there.\n\nComps: A Notice on the Door / The Ninth Copy. Invented titles.\n\nAsk: Series producer and research for the room.\n\nTeam: Creator-writer, producer, period researcher.\n\nContact: carbon-season@example.com",
+  "rawExpected": [
+    {
+      "id": "raw-title",
+      "beat": "cover",
+      "text": "CARBON SEASON",
+      "words": 2,
+      "label": null
+    },
+    {
+      "id": "raw-aside",
+      "beat": "other-notes",
+      "text": "start when it's still possible to believe the families already left. cut the photograph I had here, paper should have to do the work.",
+      "words": 24,
+      "label": null
+    },
+    {
+      "id": "raw-logline",
+      "beat": "logline",
+      "text": "A valley clerk has six weeks to get two versions of a housing list onto the same table before the reservoir rises.",
+      "words": 22,
+      "label": "Logline"
+    },
+    {
+      "id": "raw-note",
+      "beat": "creator-note",
+      "text": "The story starts when two good copies get sent to two different offices.",
+      "words": 13,
+      "label": "Creator's statement"
+    },
+    {
+      "id": "raw-summary",
+      "beat": "synopsis",
+      "text": "Mera keeps the running book. Sella has the actual truck list. Ula knows who's still getting mail. Nobody can put up enough houses until the three lists have been read out together.",
+      "words": 32,
+      "label": "Synopsis"
+    },
+    {
+      "id": "raw-facts",
+      "beat": "facts",
+      "text": "Limited / 6 x 52 minutes / period / pilot draft / contained period / valley, post room and temporary street.",
+      "words": 21,
+      "label": "Facts"
+    },
+    {
+      "id": "raw-one",
+      "beat": "episode",
+      "text": "Sister in the next room. One household on the page. Mera copies it before taking the sheet to the man who signed.",
+      "words": 22,
+      "label": "Episode 1"
+    },
+    {
+      "id": "raw-two",
+      "beat": "episode",
+      "text": "Noll and Mera follow the omitted lane to the warm kitchens.",
+      "words": 11,
+      "label": "Episode 2"
+    },
+    {
+      "id": "raw-three",
+      "beat": "episode",
+      "text": "Broken axle, roadside lunch. Don't show the address in close-up yet.",
+      "words": 11,
+      "label": "Episode 3"
+    },
+    {
+      "id": "raw-four",
+      "beat": "episode",
+      "text": "Ula hands over the letter in public.",
+      "words": 7,
+      "label": "Episode 4"
+    },
+    {
+      "id": "raw-five",
+      "beat": "episode",
+      "text": "Unfold the original map on the unfinished street. Get enough chairs for the hearing.",
+      "words": 14,
+      "label": "Episode 5"
+    },
+    {
+      "id": "raw-six",
+      "beat": "episode",
+      "text": "Read it twice. On the second pass start with the people who are still standing.",
+      "words": 15,
+      "label": "Episode 6"
+    },
+    {
+      "id": "raw-mera",
+      "beat": "character",
+      "text": "MERA (40s), clerk, squares the carbon by touch.",
+      "words": 8,
+      "label": null
+    },
+    {
+      "id": "raw-noll",
+      "beat": "character",
+      "text": "NOLL (20s), can measure the new road, can't walk to half the addresses on his office map.",
+      "words": 17,
+      "label": null
+    },
+    {
+      "id": "raw-sella",
+      "beat": "character",
+      "text": "SELLA (30s), moving truck, useful list in an oily notebook.",
+      "words": 10,
+      "label": null
+    },
+    {
+      "id": "raw-ula",
+      "beat": "character",
+      "text": "ULA (60s), post room, will sometimes turn the sign for a single person.",
+      "words": 13,
+      "label": null
+    },
+    {
+      "id": "raw-nesk",
+      "beat": "character",
+      "text": "NESK (50s), a courier who was once asked to stay close while an official copied the register.",
+      "words": 17,
+      "label": null
+    },
+    {
+      "id": "raw-relationships",
+      "beat": "relationships",
+      "text": "Sella and Ula know what Mera has stopped asking people. Noll still thinks there's time for another survey.",
+      "words": 18,
+      "label": "Relationships"
+    },
+    {
+      "id": "raw-tone",
+      "beat": "tone",
+      "text": "Let the good June weather stay good outside the awful meeting.",
+      "words": 11,
+      "label": "Tone"
+    },
+    {
+      "id": "raw-world",
+      "beat": "world",
+      "text": "1977, Larkreach reservoir, six weeks to clear the old valley, one still unpaved street to build.",
+      "words": 16,
+      "label": "World"
+    },
+    {
+      "id": "raw-themes",
+      "beat": "themes",
+      "text": "Who was counted at home, what a neighbor has a right to say out loud.",
+      "words": 15,
+      "label": "Themes"
+    },
+    {
+      "id": "raw-sound",
+      "beat": "sound",
+      "text": "Typebar through a wall, truck brake, letter slot, line of wind in a hearing.",
+      "words": 14,
+      "label": "Sound"
+    },
+    {
+      "id": "raw-visual",
+      "beat": "visual",
+      "text": "Milk paint, carbon blue, ochre road dust. Distance between two porches.",
+      "words": 11,
+      "label": "Visual references"
+    },
+    {
+      "id": "raw-why-now",
+      "beat": "why-now",
+      "text": "People can lose the record of their home while they're still living there.",
+      "words": 13,
+      "label": "Why now"
+    },
+    {
+      "id": "raw-comps",
+      "beat": "comps",
+      "text": "A Notice on the Door / The Ninth Copy. Invented titles.",
+      "words": 11,
+      "label": "Comps"
+    },
+    {
+      "id": "raw-ask",
+      "beat": "ask",
+      "text": "Series producer and research for the room.",
+      "words": 7,
+      "label": "Ask"
+    },
+    {
+      "id": "raw-team",
+      "beat": "team",
+      "text": "Creator-writer, producer, period researcher.",
+      "words": 4,
+      "label": "Team"
+    },
+    {
+      "id": "raw-contact",
+      "beat": "contact",
+      "text": "carbon-season@example.com",
+      "words": 1,
+      "label": "Contact"
+    }
+  ]
+}

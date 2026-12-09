@@ -1,0 +1,341 @@
+{
+  "id": "juniper-and-the-weather-wardrobe",
+  "deckType": "animation",
+  "genre": "family",
+  "title": "Juniper and the Weather Wardrobe",
+  "blocks": [
+    {
+      "id": "cover",
+      "beat": "cover",
+      "text": "Juniper and the Weather Wardrobe",
+      "words": 5
+    },
+    {
+      "id": "logline",
+      "beat": "logline",
+      "text": "After a girl folds her town's wind into a bedsheet, she has until sunrise to coax it outside again. The wind likes the company of people who have forgotten how to sit still.",
+      "words": 33
+    },
+    {
+      "id": "creator-note",
+      "beat": "creator-note",
+      "text": "A sheet in the air looks alive for half a second after somebody lets go. That is enough of a starting point for the wind. I want a child in the audience to catch sight of all the work adults do to keep a room comfortable, and an adult to recognize what it takes for a child to ask someone to stay.",
+      "words": 62
+    },
+    {
+      "id": "synopsis-short",
+      "beat": "synopsis",
+      "text": "Juniper saves the loose laundry by folding the wind into a sheet. When the wind hides among the unclaimed clothes, she has a whole night at a laundromat to figure out what it came in for.",
+      "words": 36
+    },
+    {
+      "id": "synopsis-long",
+      "beat": "synopsis",
+      "text": "Juniper wants the laundry dry before her father comes home. She catches the wind in one clean sheet and brings it indoors. On the hill, the sails that carry seeds up to the spring beds go limp. In the laundromat, the wind tries on every coat from the lost property rack and attaches itself to a small boy asleep on a bench. Juniper promises the wardrobe's impatient keeper a new fence of cloth before dawn. She makes it out of unclaimed laundry until every neighbor who wants a piece back has to bring it to the hill and hold an edge. The wind leaves when Juniper trusts everyone to let go together.",
+      "words": 112
+    },
+    {
+      "id": "facts",
+      "beat": "facts",
+      "text": "Format: animated feature. Runtime: 86 minutes. Genre: family adventure. Stage: beat outline and style studies. Budget band: independent animation. Locations: one laundromat, a row of flats, and the communal seed hill.",
+      "words": 31
+    },
+    {
+      "id": "story-fold",
+      "beat": "story",
+      "text": "Juniper races the storm across the courtyard with one clear corner of the laundry line left to save. She folds a wet sheet in half, feels something kick, and folds again. The courtyard goes still. She carries the sheet through the bright laundromat doorway. Through the louvers behind her, the sails on the hill drop softly against their posts.",
+      "words": 59
+    },
+    {
+      "id": "story-rack",
+      "beat": "story",
+      "text": "The sheet stands up in a washer and swims along the row of machines. By the time Juniper reaches the wardrobe where Orra puts unclaimed clothes, the wind has a scarf, a sleeve, and affection for seven sleeping people. Juniper sees a little boy hold out an arm for the scarf. She asks Orra how to get the wind out without waking him.",
+      "words": 63
+    },
+    {
+      "id": "story-line",
+      "beat": "story",
+      "text": "The factory windsocks stored in Orra's cupboard have all dried stiff. Juniper asks the people who came for a lost garment to lend one edge of it instead. On the hill they hold the new line chest-high. Everyone feels the tug go along it, one hand at a time. At first light Juniper lets go of the corner she saved last night.",
+      "words": 62
+    },
+    {
+      "id": "story-spring",
+      "beat": "story",
+      "text": "The old seed sails lift with a rip that takes everybody by surprise. Juniper watches the wind choose which pocket to rattle on its way up the hill. The people at the far end of the shared line bring it back to the laundromat in a long loose fold. Juniper puts six clean towels on the rack. Orra is already setting one aside.",
+      "words": 63
+    },
+    {
+      "id": "character-juniper",
+      "beat": "character",
+      "text": "Juniper Cerrel, 10, can tell which socket in the laundromat stays live after closing. She is short enough to fold a sheet against the glass doors rather than the floor. She takes people at their word because she would like her word to count for the same amount.",
+      "words": 48
+    },
+    {
+      "id": "character-orra",
+      "beat": "character",
+      "text": "Orra Sandrel, 61, is responsible for the laundromat and everything residents leave in it. She saves a left glove every winter because everybody comes back to ask about a left glove. She is tempted to mark the wind as claimed.",
+      "words": 40
+    },
+    {
+      "id": "character-tovin",
+      "beat": "character",
+      "text": "Tovin Merrit, 6, waits at the laundromat while his mother finishes the late tram run. He is happy in a seat just wide enough for two. When the wind slips the scarf around him, he stays very still so it can spend a little longer figuring out how to tie it.",
+      "words": 51
+    },
+    {
+      "id": "character-fell",
+      "beat": "character",
+      "text": "Fell Cerrel, 38, Juniper's father, repaints the seed sails each spring. He has been trying to keep an odd shift from changing the hours his daughter keeps. When he finds her on the hill, she asks him to hold his end twice; once to teach him, and once in case he lets go too soon.",
+      "words": 55
+    },
+    {
+      "id": "character-wind",
+      "beat": "character",
+      "text": "The wind looks like an empty lift in the fabric, then an uneven seam, then a shiver in a bank of dry grass. It never speaks. Give it decisions through where it stops and how long it waits, as if it has only recently learned that hands can hold something for it.",
+      "words": 52
+    },
+    {
+      "id": "relationships",
+      "beat": "relationships",
+      "text": "Juniper knows which of Orra's rules she can ask about. Tovin gives the wind a reason to stay, and Fell learns to trust a task his daughter gives him before he knows all the steps. The four people make the wind's choice possible.",
+      "words": 43
+    },
+    {
+      "id": "tone",
+      "beat": "tone",
+      "text": "Gentle suspense played as physical comedy. A line of empty wash drums makes a promising place to hide until somebody presses four Start buttons. Let the dawn have a clean stretch of quiet.",
+      "words": 33
+    },
+    {
+      "id": "world",
+      "beat": "world",
+      "text": "Rust-colored foothills sit below a ring of seed sails. The laundromat is the only room with a warm clear window after the tram goes quiet. Coats on its lost property rail are dated on scraps of masking tape, with spare ends folded so anyone can pull them off.",
+      "words": 48
+    },
+    {
+      "id": "themes",
+      "beat": "themes",
+      "text": "Juniper feels safe once everything has a place. The story gives her a reason to leave the door open and count on somebody else to hold the other edge.",
+      "words": 29
+    },
+    {
+      "id": "sound",
+      "beat": "sound",
+      "text": "Find the wind in loose cloth and the skip of an empty clothes peg on a wire. Let the motors fall out of sync and leave a beat free for a giggle. On the hill, give the first rising sail the sound of one enormous sheet turned over dry.",
+      "words": 49
+    },
+    {
+      "id": "visual",
+      "beat": "visual",
+      "text": "A night of honey-colored windows and blue cloth rendered with visible, uneven edges. Outside, figures move against layers of cut paper. Indoors, machine doors take tiny reflections from watercolor shadows painted onto the same plate.",
+      "words": 35
+    },
+    {
+      "id": "style-frame",
+      "beat": "style-frame",
+      "text": "Juniper has one hand inside the fold of a white sheet in a yellow doorway. At the far right she can see the hill shorn of motion. Begin with a charcoal drawing. Paint the wind's path in lifting, translucent layers of tissue so its edge exists only where the cloth it moved has caught more light.",
+      "words": 56
+    },
+    {
+      "id": "why-now",
+      "beat": "why-now",
+      "text": "Children hear a lot about how much is changing outside their front doors. A shared job on a windy hill can give them part of the story they can do with their own hands.",
+      "words": 34
+    },
+    {
+      "id": "comps",
+      "beat": "comps",
+      "text": "The Last Clothespin supplies our handmade sense of scale. Five Pockets of Snow offers a model for giving a change in weather an emotional life without putting a face on it. Both are fictional comparisons.",
+      "words": 35
+    },
+    {
+      "id": "ask",
+      "beat": "ask",
+      "text": "We are seeking an animation producer and development time for two style frames, a short movement test, and a recorded table read with room for children in the audience.",
+      "words": 29
+    },
+    {
+      "id": "team",
+      "beat": "team",
+      "text": "Writer and director: building the story around gestures that read without dialogue. Art lead: testing cut paper, fabrics, and paint. Animation producer: planning a piece of wind action small enough to test in a single shot.",
+      "words": 36
+    },
+    {
+      "id": "contact",
+      "beat": "contact",
+      "text": "weather-wardrobe@example.com",
+      "words": 1
+    }
+  ],
+  "raw": "## Title\nJuniper and the Weather Wardrobe\n\nLogline: Juniper folds her town's wind in the last dry sheet and has one night to get it out of a laundromat that is warmer and better lit than the hill.\n\n## Director's note\nSomething can look alive just because somebody let go of it while it was in the air.\n\n## What it's about\nShe saves the clothes and dries out the hill by mistake. The wind finds the wardrobe and wants to stay where a boy is warming his hands. The neighbors have to bring their spare cloth up outside and wait for the wind to choose.\n\n**Facts**: Feature animation / 86 min / family / outline and style studies / independent / laundromat, flats and hill.\n\n## Story\nClean sheet kicks while she folds it. Courtyard goes quiet. First view of the empty sails happens in the corner alongside the doorway.\n\n## Ending\nEverybody takes one side of the materials they wanted back. Juniper lets go properly this time. Show first sail from below.\n\nJUNIPER (10), earnest, cuts across the courtyard when the first tram goes.\n\nORRA (60s), puts some clothes on the lost rail where she can see them from her chair.\n\nTOVIN (6), waves without waking up all the way.\n\nFELL (30s), Juniper's dad, painting the sails whenever it's dry.\n\n## Character: The Wind\nNo mouth or face. It stops where it can feel somebody making room for it.\n\n**Relationships**: Juniper asks Orra for help she wanted to give Tovin. Fell needs her to tell him how to hold his end.\n\n**Tone**: A sheet caught in a dryer, funny until she realizes the hill is still still.\n\n**World**: Laundry rooms and communal seed sails. Dry paper labels around wet clothes from all over the flats.\n\n**Themes**: Looking after a place by letting things leave it.\n\n**Sound**: Cloth pegs, shop bell, not too much music in the middle of the wind test.\n\n**Visual references**: Papery hills outdoors, honey windows in the flats, blue shade indoors.\n\n## Style frame\nDoorway, sheet, still slope. Trace motion only where the cloth has caught the light.\n\n**Why now**: Kids hear about the weather changing. Give them good work and adults willing to follow it.\n\n**Comps**: The Last Clothespin / Five Pockets of Snow. Both made up.\n\n**The ask**: Producer and enough development to see one piece of cloth move.\n\n**Team**: Writer-director, art lead, animation producer.\n\n**Contact**: weather-wardrobe@example.com",
+  "rawExpected": [
+    {
+      "id": "raw-title",
+      "beat": "cover",
+      "text": "Juniper and the Weather Wardrobe",
+      "words": 5,
+      "label": "Title"
+    },
+    {
+      "id": "raw-logline",
+      "beat": "logline",
+      "text": "Juniper folds her town's wind in the last dry sheet and has one night to get it out of a laundromat that is warmer and better lit than the hill.",
+      "words": 30,
+      "label": "Logline"
+    },
+    {
+      "id": "raw-note",
+      "beat": "creator-note",
+      "text": "Something can look alive just because somebody let go of it while it was in the air.",
+      "words": 17,
+      "label": "Director's note"
+    },
+    {
+      "id": "raw-synopsis",
+      "beat": "synopsis",
+      "text": "She saves the clothes and dries out the hill by mistake. The wind finds the wardrobe and wants to stay where a boy is warming his hands. The neighbors have to bring their spare cloth up outside and wait for the wind to choose.",
+      "words": 44,
+      "label": "What it's about"
+    },
+    {
+      "id": "raw-facts",
+      "beat": "facts",
+      "text": "Feature animation / 86 min / family / outline and style studies / independent / laundromat, flats and hill.",
+      "words": 19,
+      "label": "Facts"
+    },
+    {
+      "id": "raw-story-fold",
+      "beat": "story",
+      "text": "Clean sheet kicks while she folds it. Courtyard goes quiet. First view of the empty sails happens in the corner alongside the doorway.",
+      "words": 23,
+      "label": "Story"
+    },
+    {
+      "id": "raw-story-line",
+      "beat": "story",
+      "text": "Everybody takes one side of the materials they wanted back. Juniper lets go properly this time. Show first sail from below.",
+      "words": 21,
+      "label": "Ending"
+    },
+    {
+      "id": "raw-juniper",
+      "beat": "character",
+      "text": "JUNIPER (10), earnest, cuts across the courtyard when the first tram goes.",
+      "words": 12,
+      "label": null
+    },
+    {
+      "id": "raw-orra",
+      "beat": "character",
+      "text": "ORRA (60s), puts some clothes on the lost rail where she can see them from her chair.",
+      "words": 17,
+      "label": null
+    },
+    {
+      "id": "raw-tovin",
+      "beat": "character",
+      "text": "TOVIN (6), waves without waking up all the way.",
+      "words": 9,
+      "label": null
+    },
+    {
+      "id": "raw-fell",
+      "beat": "character",
+      "text": "FELL (30s), Juniper's dad, painting the sails whenever it's dry.",
+      "words": 10,
+      "label": null
+    },
+    {
+      "id": "raw-wind",
+      "beat": "character",
+      "text": "No mouth or face. It stops where it can feel somebody making room for it.",
+      "words": 15,
+      "label": "Character: The Wind"
+    },
+    {
+      "id": "raw-relationships",
+      "beat": "relationships",
+      "text": "Juniper asks Orra for help she wanted to give Tovin. Fell needs her to tell him how to hold his end.",
+      "words": 21,
+      "label": "Relationships"
+    },
+    {
+      "id": "raw-tone",
+      "beat": "tone",
+      "text": "A sheet caught in a dryer, funny until she realizes the hill is still still.",
+      "words": 15,
+      "label": "Tone"
+    },
+    {
+      "id": "raw-world",
+      "beat": "world",
+      "text": "Laundry rooms and communal seed sails. Dry paper labels around wet clothes from all over the flats.",
+      "words": 17,
+      "label": "World"
+    },
+    {
+      "id": "raw-themes",
+      "beat": "themes",
+      "text": "Looking after a place by letting things leave it.",
+      "words": 9,
+      "label": "Themes"
+    },
+    {
+      "id": "raw-sound",
+      "beat": "sound",
+      "text": "Cloth pegs, shop bell, not too much music in the middle of the wind test.",
+      "words": 15,
+      "label": "Sound"
+    },
+    {
+      "id": "raw-visual",
+      "beat": "visual",
+      "text": "Papery hills outdoors, honey windows in the flats, blue shade indoors.",
+      "words": 11,
+      "label": "Visual references"
+    },
+    {
+      "id": "raw-frame",
+      "beat": "style-frame",
+      "text": "Doorway, sheet, still slope. Trace motion only where the cloth has caught the light.",
+      "words": 14,
+      "label": "Style frame"
+    },
+    {
+      "id": "raw-why-now",
+      "beat": "why-now",
+      "text": "Kids hear about the weather changing. Give them good work and adults willing to follow it.",
+      "words": 16,
+      "label": "Why now"
+    },
+    {
+      "id": "raw-comps",
+      "beat": "comps",
+      "text": "The Last Clothespin / Five Pockets of Snow. Both made up.",
+      "words": 11,
+      "label": "Comps"
+    },
+    {
+      "id": "raw-ask",
+      "beat": "ask",
+      "text": "Producer and enough development to see one piece of cloth move.",
+      "words": 11,
+      "label": "The ask"
+    },
+    {
+      "id": "raw-team",
+      "beat": "team",
+      "text": "Writer-director, art lead, animation producer.",
+      "words": 5,
+      "label": "Team"
+    },
+    {
+      "id": "raw-contact",
+      "beat": "contact",
+      "text": "weather-wardrobe@example.com",
+      "words": 1,
+      "label": "Contact"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "id": "night-shift-at-the-spare-sky",
+  "deckType": "series",
+  "genre": "sci-fi",
+  "title": "Night Shift at the Spare Sky",
+  "blocks": [
+    {
+      "id": "cover",
+      "beat": "cover",
+      "text": "Night Shift at the Spare Sky",
+      "words": 6
+    },
+    {
+      "id": "logline",
+      "beat": "logline",
+      "text": "An orbital station's sky technician finds a neighborhood everyone was told had been evacuated still opening its front doors inside the backup night. She has until the next sunrise to get an actual person to answer one of them.",
+      "words": 39
+    },
+    {
+      "id": "creator-note",
+      "beat": "creator-note",
+      "text": "The sky on the night shift should qualify as somebody's industrial equipment. Give it the unglamorous problems that follow. A technician brings a warm drink to her console. She knows what her view is supposed to do. Let us sit close enough to see that view knock on a door she's walked past her whole life.",
+      "words": 56
+    },
+    {
+      "id": "synopsis-short",
+      "beat": "synopsis",
+      "text": "When the official night fails, a technician sees the station's demolished east ring reflected in the backup sky. Its lights answer hers over a stretch of space all the station's papers call empty.",
+      "words": 33
+    },
+    {
+      "id": "synopsis-long",
+      "beat": "synopsis",
+      "text": "Cera installs a spare night over Hush Dock station after the main projection stalls. An old row of porch lights comes on at the point where everyone remembers the east ring being removed. In the morning, part of the reflected neighborhood is still there. A weather reader, a structural inspector, and the daughter of an evacuated resident join her to find out what the reflected people want. They open an old public corridor and leave the station's next night running late. A girl steps out of the reflection to ask for directions to the lift. On the official station clock, the date she gives them is tomorrow.",
+      "words": 107
+    },
+    {
+      "id": "facts",
+      "beat": "facts",
+      "text": "Format: scripted drama series pilot. Runtime: 48 minutes. Genre: science fiction. Stage: pilot draft and season outline. Budget band: contained science fiction. Locations: station observation room, covered public square, and one east ring walkway.",
+      "words": 34
+    },
+    {
+      "id": "pilot",
+      "beat": "pilot",
+      "text": "The pilot begins as a routine call about a red dusk that will not go away. When Cera installs the old file, she sees a light turn on in a kitchen behind her, in a direction where there has never been a kitchen. Her supervisor asks her to record the fault without turning around. She spends the rest of the night making other people look.",
+      "words": 65
+    },
+    {
+      "id": "story-failure",
+      "beat": "story",
+      "text": "A red dusk stops changing halfway through a station-wide dim. Cera walks the length of the monitoring room, checks the viewing glass at every chair, and replaces the palette. A second dusk rises below it where the station has nothing to project onto. Light from three narrow windows falls on the corridor floor. One goes out as a door opens.",
+      "words": 60
+    },
+    {
+      "id": "story-first-door",
+      "beat": "story",
+      "text": "Cera and Arvel watch the public square's clock from under the balcony. Riall nearly misses the woman who once lived beneath his family's lift. She appears in the reflection, with a shopping bag held low so the door can close. Senn puts her hand in the reflected light and notices a warmth the sky projector cannot make.",
+      "words": 57
+    },
+    {
+      "id": "story-sunrise",
+      "beat": "story",
+      "text": "With the city waiting for the familiar dawn sequence, Cera stays on the walk long enough to meet the person whose light she saw in the kitchen. A girl who has never seen the new lift doors puts one shoe from the far walkway into their morning. Cera writes the date down as the girl gives it. The audience reads it in the interval before any of the crew does.",
+      "words": 70
+    },
+    {
+      "id": "series-engine",
+      "beat": "series-engine",
+      "text": "Each week a routine sky change opens one more reachable part of the missing ring. Cera's crew meets the people who used to live there at different points in their own time. Finding a way to keep an opening means getting somebody on both sides to do one ordinary thing differently. A block of streets can come home one window at a time.",
+      "words": 63
+    },
+    {
+      "id": "future-seasons",
+      "beat": "future-seasons",
+      "text": "The first season follows the streets back to the room where someone chose which night to save. The second brings people on both sides into everyday contact before they can agree on what time it is. The third takes the same unplanned crossings out to stations that have never agreed to share a sky.",
+      "words": 54
+    },
+    {
+      "id": "character-cera",
+      "beat": "character",
+      "text": "Cera Veldrin, 34, has spent years tuning something nobody wants to look at directly. She is good at waiting and counts an answer as any change from the last time she asked. Her first red dusk went bad when she was an apprentice, and she drove the chief to the hospital in the still-red square.",
+      "words": 55
+    },
+    {
+      "id": "character-arvel",
+      "beat": "character",
+      "text": "Arvel Derren, 55, reads the station's weather before a walk up a slope to the square. The readings have always been a courtesy for residents whose walls change temperature at night. He can hear when the rain in a speaker starts before someone throws open a window.",
+      "words": 47
+    },
+    {
+      "id": "character-riall",
+      "beat": "character",
+      "text": "Riall Fenrel, 32, inspects the public corridors in boots he inherited from the parent whose name is on the evacuation list. In his bag is an address card with the old route home. He does not show it until he sees a door in the reflected corridor he could draw from memory.",
+      "words": 52
+    },
+    {
+      "id": "character-senn",
+      "beat": "character",
+      "text": "Senn Correl, 24, spent childhood holidays waiting beside the east lift for relatives. She recognizes when a porch light comes on late enough that a person is expected. She follows a woman in a reflection all the way back to the place where she last waved.",
+      "words": 46
+    },
+    {
+      "id": "character-kett",
+      "beat": "character",
+      "text": "Kett Welkin, 11, has her own rule for taking an unreliable lift: go when somebody at the other end calls your name. She walks out into the station's tomorrow wearing the shoes she will grow out of that month. She asks first where they have put the morning.",
+      "words": 48
+    },
+    {
+      "id": "relationships",
+      "beat": "relationships",
+      "text": "Cera sees things other workers usually send her a warning about. Arvel makes room for what she can only report as a feeling. Riall and Senn hold opposite halves of an evacuation story and meet Kett before they learn how to agree about it.",
+      "words": 44
+    },
+    {
+      "id": "tone",
+      "beat": "tone",
+      "text": "Procedural attention with the vulnerability of looking into a lit room from outdoors. Let people move slowly enough to notice a second event unfolding on the other side of the glass.",
+      "words": 31
+    },
+    {
+      "id": "world",
+      "beat": "world",
+      "text": "Hush Dock is lived in at elbow height: school hooks, narrow service steps, weather cards clipped inside lifts. The orbital station can darken public light, but it has never owned all the light coming from inside houses.",
+      "words": 37
+    },
+    {
+      "id": "themes",
+      "beat": "themes",
+      "text": "The story makes the difference between preserving a record of a home and giving the people who live there a way to come back to it visible. Memory starts to ask for room on the same side of the glass.",
+      "words": 40
+    },
+    {
+      "id": "sound",
+      "beat": "sound",
+      "text": "A projector cooling, a pane humming under a hand, and water climbing a drainpipe before anyone sees a shower. The spaces of the missing ring receive the same ordinary room sound as the working square.",
+      "words": 35
+    },
+    {
+      "id": "visual",
+      "beat": "visual",
+      "text": "Red dusk repeated in two depths. A lit kitchenette reflected against an unlit corridor with separate grain in each layer. Start in clean working whites and make room for a single yellow porch bulb without changing the color of what is around it.",
+      "words": 43
+    },
+    {
+      "id": "why-now",
+      "beat": "why-now",
+      "text": "City life gets recorded by systems long before people have agreed how those records will be used. Imagine finding the people who fell out of one record waiting beside the lift, with somewhere to be in the morning.",
+      "words": 38
+    },
+    {
+      "id": "comps",
+      "beat": "comps",
+      "text": "First Window Past Midnight is a fictional reference for workaday suspense at the edge of an unexplained sight. A Lift for the Other Shore gives us the scale of one small row of houses where the rules of time can change. Both are fictional comparisons.",
+      "words": 45
+    },
+    {
+      "id": "ask",
+      "beat": "ask",
+      "text": "We are seeking a science fiction producer and help developing the pilot's two-layer corridor test. The next step is one practical sky projection, one reflected door, and a timed rehearsal across both sides of the glass.",
+      "words": 36
+    },
+    {
+      "id": "team",
+      "beat": "team",
+      "text": "Creator and pilot writer: developing the first-season map from neighborhood shifts. Producer: building around a repeatable corridor and observation room. Visual effects lead: testing in-camera glass reflections before committing to a full station view.",
+      "words": 34
+    },
+    {
+      "id": "contact",
+      "beat": "contact",
+      "text": "spare-sky@example.com",
+      "words": 1
+    }
+  ],
+  "raw": "NIGHT SHIFT AT THE SPARE SKY\n\nwhat was that red dusk thing, could it be as wrong as a neighbor's light in the stairwell coming on after they moved out.\n\nAn orbital station's night technician installs the backup sky and finds a lost neighborhood still opening its doors in the reflection.\n\nCreator note: The sky is a tool Cera has to work on, but some of the people who used to live beneath it turn up inside it.\n\nShort synopsis: A backup night shows three lit windows inside an old residential ring nobody remembers being able to walk to.\n\nLong synopsis: Sky sticks on dusk. Cera gets an independent eyewitness. The earlier neighborhood turns out to answer signals of attention. A girl walks through to ask about a lift, then gives a date that's still tomorrow.\n\nFacts: Series pilot / 48 min / sci-fi / pilot draft plus season outline / contained / station square, glass walkway and control room.\n\nPilot: Start with a call about a red dusk. Cera puts the old file in. Kitchen light hits the inside of a door. Get to the date on the lift in the last five minutes.\n\nStory: Morning gets late. Reflected walkway gets close enough for outreach. Make the crossing ordinary from the kid's side.\n\nSeries engine: One new street is reachable each week. One person on either side has to decide to make a small difference in a routine.\n\nFuture seasons: First bring the ring closer. Then make both sides inhabit a single day. Last, pay a visit to another station's spare sky.\n\nCERA (30s), technician. Knows which parts of the work other people only register as a good night's sleep.\n\nARVEL (50s), weather reader. Adopt the sound of his keys when it's about to rain from the speakers.\n\nRIALL (30s), structural inspector. Memorized a front door because it was home.\n\nSENN (20s), doesn't know what the evacuated are supposed to look like at her own age.\n\nKETT (11), only steps in a lift if she hears somebody at the other end first.\n\nRelationships: Cera and Arvel can hear each other. Senn and Riall can compare who got put on which bus.\n\nTone: Something strange one room away while everybody tries to stay at work.\n\nWorld: Lifts and public square, backup night, red through the vents.\n\nThemes: A record of your home, and an address for the people who got taken out of that record.\n\nSound: Glass, vents, one familiar drop of water behind the projector.\n\nVisual references: Red in two depths. Lit door behind the glass at the opposite end from the distant stars.\n\nWhy now: An invisible neighborhood made visible by the leftover infrastructure.\n\nComps: First Window Past Midnight + A Lift for the Other Shore. Both imagined.\n\nAsk: Sci-fi producer, shoot the corridor scene as two people and one reflected porch.\n\nTeam: Pilot writer, producer, visual effects lead.\n\nContact: spare-sky@example.com",
+  "rawExpected": [
+    {
+      "id": "raw-title",
+      "beat": "cover",
+      "text": "NIGHT SHIFT AT THE SPARE SKY",
+      "words": 6,
+      "label": null
+    },
+    {
+      "id": "raw-note-to-self",
+      "beat": "other-notes",
+      "text": "what was that red dusk thing, could it be as wrong as a neighbor's light in the stairwell coming on after they moved out.",
+      "words": 24,
+      "label": null
+    },
+    {
+      "id": "raw-logline",
+      "beat": "logline",
+      "text": "An orbital station's night technician installs the backup sky and finds a lost neighborhood still opening its doors in the reflection.",
+      "words": 21,
+      "label": null
+    },
+    {
+      "id": "raw-note",
+      "beat": "creator-note",
+      "text": "The sky is a tool Cera has to work on, but some of the people who used to live beneath it turn up inside it.",
+      "words": 25,
+      "label": "Creator note"
+    },
+    {
+      "id": "raw-short",
+      "beat": "synopsis",
+      "text": "A backup night shows three lit windows inside an old residential ring nobody remembers being able to walk to.",
+      "words": 19,
+      "label": "Short synopsis"
+    },
+    {
+      "id": "raw-long",
+      "beat": "synopsis",
+      "text": "Sky sticks on dusk. Cera gets an independent eyewitness. The earlier neighborhood turns out to answer signals of attention. A girl walks through to ask about a lift, then gives a date that's still tomorrow.",
+      "words": 35,
+      "label": "Long synopsis"
+    },
+    {
+      "id": "raw-facts",
+      "beat": "facts",
+      "text": "Series pilot / 48 min / sci-fi / pilot draft plus season outline / contained / station square, glass walkway and control room.",
+      "words": 23,
+      "label": "Facts"
+    },
+    {
+      "id": "raw-pilot",
+      "beat": "pilot",
+      "text": "Start with a call about a red dusk. Cera puts the old file in. Kitchen light hits the inside of a door. Get to the date on the lift in the last five minutes.",
+      "words": 34,
+      "label": "Pilot"
+    },
+    {
+      "id": "raw-story",
+      "beat": "story",
+      "text": "Morning gets late. Reflected walkway gets close enough for outreach. Make the crossing ordinary from the kid's side.",
+      "words": 18,
+      "label": "Story"
+    },
+    {
+      "id": "raw-engine",
+      "beat": "series-engine",
+      "text": "One new street is reachable each week. One person on either side has to decide to make a small difference in a routine.",
+      "words": 23,
+      "label": "Series engine"
+    },
+    {
+      "id": "raw-seasons",
+      "beat": "future-seasons",
+      "text": "First bring the ring closer. Then make both sides inhabit a single day. Last, pay a visit to another station's spare sky.",
+      "words": 22,
+      "label": "Future seasons"
+    },
+    {
+      "id": "raw-cera",
+      "beat": "character",
+      "text": "CERA (30s), technician. Knows which parts of the work other people only register as a good night's sleep.",
+      "words": 18,
+      "label": null
+    },
+    {
+      "id": "raw-arvel",
+      "beat": "character",
+      "text": "ARVEL (50s), weather reader. Adopt the sound of his keys when it's about to rain from the speakers.",
+      "words": 18,
+      "label": null
+    },
+    {
+      "id": "raw-riall",
+      "beat": "character",
+      "text": "RIALL (30s), structural inspector. Memorized a front door because it was home.",
+      "words": 12,
+      "label": null
+    },
+    {
+      "id": "raw-senn",
+      "beat": "character",
+      "text": "SENN (20s), doesn't know what the evacuated are supposed to look like at her own age.",
+      "words": 16,
+      "label": null
+    },
+    {
+      "id": "raw-kett",
+      "beat": "character",
+      "text": "KETT (11), only steps in a lift if she hears somebody at the other end first.",
+      "words": 16,
+      "label": null
+    },
+    {
+      "id": "raw-relationships",
+      "beat": "relationships",
+      "text": "Cera and Arvel can hear each other. Senn and Riall can compare who got put on which bus.",
+      "words": 18,
+      "label": "Relationships"
+    },
+    {
+      "id": "raw-tone",
+      "beat": "tone",
+      "text": "Something strange one room away while everybody tries to stay at work.",
+      "words": 12,
+      "label": "Tone"
+    },
+    {
+      "id": "raw-world",
+      "beat": "world",
+      "text": "Lifts and public square, backup night, red through the vents.",
+      "words": 10,
+      "label": "World"
+    },
+    {
+      "id": "raw-themes",
+      "beat": "themes",
+      "text": "A record of your home, and an address for the people who got taken out of that record.",
+      "words": 18,
+      "label": "Themes"
+    },
+    {
+      "id": "raw-sound",
+      "beat": "sound",
+      "text": "Glass, vents, one familiar drop of water behind the projector.",
+      "words": 10,
+      "label": "Sound"
+    },
+    {
+      "id": "raw-visual",
+      "beat": "visual",
+      "text": "Red in two depths. Lit door behind the glass at the opposite end from the distant stars.",
+      "words": 17,
+      "label": "Visual references"
+    },
+    {
+      "id": "raw-why-now",
+      "beat": "why-now",
+      "text": "An invisible neighborhood made visible by the leftover infrastructure.",
+      "words": 9,
+      "label": "Why now"
+    },
+    {
+      "id": "raw-comps",
+      "beat": "comps",
+      "text": "First Window Past Midnight + A Lift for the Other Shore. Both imagined.",
+      "words": 13,
+      "label": "Comps"
+    },
+    {
+      "id": "raw-ask",
+      "beat": "ask",
+      "text": "Sci-fi producer, shoot the corridor scene as two people and one reflected porch.",
+      "words": 13,
+      "label": "Ask"
+    },
+    {
+      "id": "raw-team",
+      "beat": "team",
+      "text": "Pilot writer, producer, visual effects lead.",
+      "words": 6,
+      "label": "Team"
+    },
+    {
+      "id": "raw-contact",
+      "beat": "contact",
+      "text": "spare-sky@example.com",
+      "words": 1,
+      "label": "Contact"
+    }
+  ]
+}

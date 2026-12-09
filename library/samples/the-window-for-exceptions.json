@@ -1,0 +1,355 @@
+{
+  "id": "the-window-for-exceptions",
+  "deckType": "series",
+  "genre": "comedy",
+  "title": "The Window for Exceptions",
+  "blocks": [
+    {
+      "id": "cover",
+      "beat": "cover",
+      "text": "The Window for Exceptions",
+      "words": 4
+    },
+    {
+      "id": "logline",
+      "beat": "logline",
+      "text": "When the municipal permit office combines four desks into one, a rule-loving clerk inherits every problem the other desks used to call someone else's. Her new job description is one word: exceptions.",
+      "words": 32
+    },
+    {
+      "id": "creator-note",
+      "beat": "creator-note",
+      "text": "I want to stay on the clerk after a customer says something very strange as if it's an ordinary request. The clerk still has to ask for two forms of identification. The jokes come from watching people take their work seriously long after the form has run out of boxes.",
+      "words": 50
+    },
+    {
+      "id": "synopsis-short",
+      "beat": "synopsis",
+      "text": "The city opens one window for every request its forms cannot handle. On day one a resident wants to move a bus stop three feet and the clerk's boss needs it to look as though nobody waited.",
+      "words": 37
+    },
+    {
+      "id": "synopsis-long",
+      "beat": "synopsis",
+      "text": "Nell has worked permits for eleven years without receiving a complaint in the correct format. Then the city puts permits, records, lost property, and compliments behind one window. When a citizen asks to move a bus stop, Nell discovers it is already in the wrong place, painted against the ordinance that created it. Correcting the mural that has grown around it would technically require a permit. The other clerks clear the line by helping the applicants apply to each other. By closing, Nell has issued one permit and accepted her first handwritten complaint. Somebody returns the next morning to ask her to look at it again.",
+      "words": 106
+    },
+    {
+      "id": "facts",
+      "beat": "facts",
+      "text": "Format: scripted episodic comedy. Runtime: 30 minutes per episode. Genre: workplace comedy. Stage: pilot and season outline. Budget band: contained. Locations: permit counter, records room, one city block.",
+      "words": 28
+    },
+    {
+      "id": "episode-one",
+      "beat": "episode",
+      "text": "An applicant wants to move the bus stop's painted line out from under a plum tree. Nell sends him to Transportation. His next ticket sends him back to her. She makes him wait while she walks outside and measures the pavement. Her own shoes are in the way when the driver pulls up. She asks him to approve the same fix they have, by now, performed.",
+      "words": 66
+    },
+    {
+      "id": "episode-two",
+      "beat": "episode",
+      "text": "A piano is turned in to Lost Property. Davi needs it to fit in a drawer in the inventory system. Ivo offers to call it a set of keys. At lunch, a courier sits down to play. The building directory briefly gains a person named Bagatelle, who receives an appointment notice with a time, a window number, and no further explanation.",
+      "words": 61
+    },
+    {
+      "id": "episode-three",
+      "beat": "episode",
+      "text": "The city has to renew its own compliment board. Every clerk must enter a compliment under the employee who received it. Nobody can remember the name of the maintenance worker who holds the elevator in the morning. Nell posts his empty form at the front. By five she has enough handwritten signatures to start a competing department.",
+      "words": 57
+    },
+    {
+      "id": "episode-six",
+      "beat": "episode",
+      "text": "The season ends with an audit. Nell finds half the line sitting in borrowed chairs because word has spread the auditor can authorize repairs. Two residents switch tickets halfway through their hearings. They each know more about the other's problem. The auditor agrees to put both cases on the schedule, then asks Nell where to take a number.",
+      "words": 58
+    },
+    {
+      "id": "series-engine",
+      "beat": "series-engine",
+      "text": "An applicant walks in with one plain request. Nell follows it to the shelf where two departments left each other contradictory instructions. The staff has until closing to get a result somebody can sign for. People in the line remember the city better than the records do, so the queue becomes the only department that can settle it.",
+      "words": 58
+    },
+    {
+      "id": "future-seasons",
+      "beat": "future-seasons",
+      "text": "The second season opens satellite counters in a bowling alley and a public greenhouse, with staff still sharing a printer downtown. A round of elections makes the counter the only piece of government that opens on time. By the third season, Nell trains a replacement who sees all the exceptions as precedent.",
+      "words": 52
+    },
+    {
+      "id": "character-nell",
+      "beat": "character",
+      "text": "Nell Serrit, 39, handles permits as if the exact right checkbox can make two strangers agree. She remembers the issue date of every local ordinance and nearly all her neighbors' birthdays. One of those skills has always been permitted at work.",
+      "words": 41
+    },
+    {
+      "id": "character-ivo",
+      "beat": "character",
+      "text": "Ivo Malven, 63, came from records and opens every new file with the sentence he would want to find in it forty years later. His colleagues call him during breaks for answers. He knows where to find the facts even when he has to get up for them.",
+      "words": 48
+    },
+    {
+      "id": "character-davi",
+      "beat": "character",
+      "text": "Davi Orrel, 24, can repair the ticket dispenser with office supplies, which gives them an authority no supervisor has officially noticed. They enjoy handling lost property because it is the only place people arrive hoping to leave with exactly what they brought.",
+      "words": 42
+    },
+    {
+      "id": "character-tessa",
+      "beat": "character",
+      "text": "Tessa Vendt, 48, has been acting manager for three years and keeps managing another month at a time. She prefers an issue that people can describe in a spreadsheet. There is always a snack in her drawer for the person who turns out to have a problem she cannot measure.",
+      "words": 50
+    },
+    {
+      "id": "relationships",
+      "beat": "relationships",
+      "text": "Ivo quietly supplies facts Nell has no boxes for. Davi improves a process only after Nell has explained why it cannot change. Tessa sends all of them home early whenever she can get one of them to admit how tired they are.",
+      "words": 42
+    },
+    {
+      "id": "tone",
+      "beat": "tone",
+      "text": "Dry, played at the speed of a person finishing paperwork with someone watching. We stay on a face through the one-second hope that a bureaucratic sentence will turn out to mean something else.",
+      "words": 33
+    },
+    {
+      "id": "world",
+      "beat": "world",
+      "text": "The counter has a brass rail and a recent laminate sign whose corners have lifted. People in line can overhear the other clerks through a hole somebody drilled to pass a cable. The cable was removed years ago.",
+      "words": 38
+    },
+    {
+      "id": "themes",
+      "beat": "themes",
+      "text": "The staff is the public on the way in each morning. A workable exception holds open that small fact until somebody is willing to make a rule.",
+      "words": 27
+    },
+    {
+      "id": "sound",
+      "beat": "sound",
+      "text": "The opening theme waits until the ticket printer has cleared its throat. A lull after a roomful of overlapping phones has the force of a spoken line. Save the fluorescent hum for the staff's lunch.",
+      "words": 35
+    },
+    {
+      "id": "visual",
+      "beat": "visual",
+      "text": "The window frames the clerk and a row of faces above a forest of coats and bags. Case documents are photographed from waist height, with thumbs holding edges down and someone on the other side already reaching for a turn.",
+      "words": 40
+    },
+    {
+      "id": "why-now",
+      "beat": "why-now",
+      "text": "Putting a service online can move the line into a browser. This show stays with the people whose ordinary questions have never fit a drop-down.",
+      "words": 25
+    },
+    {
+      "id": "comps",
+      "beat": "comps",
+      "text": "Pending Inspection provides a fictional model for humor played straight across a counter. Room for Eleven supplies the pleasure of an ensemble accumulating a shared memory, one reopened case at a time. Both are fictional comparisons.",
+      "words": 36
+    },
+    {
+      "id": "ask",
+      "beat": "ask",
+      "text": "We are looking for a comedy producer and support for a table read that includes one evening with people who have worked a public counter.",
+      "words": 25
+    },
+    {
+      "id": "team",
+      "beat": "team",
+      "text": "Creator and lead writer: developing the first season around cases that can be played in one civic building. Series producer: planning a low-footprint pilot. Story editor: organizing counter staff interviews and tracking the life of each case across episodes.",
+      "words": 39
+    },
+    {
+      "id": "contact",
+      "beat": "contact",
+      "text": "the-exceptions-window@example.com",
+      "words": 1
+    }
+  ],
+  "raw": "THE WINDOW FOR EXCEPTIONS\n\nFormat: Half hour / workplace comedy / pilot + outline / contained / city hall and one block.\n\nLogline: One municipal permit window for every question the city's forms can't answer. Nell follows every rule until she has to follow two of them at once.\n\nCreator's note\nComedy comes from the clerk. Give the applicant a good reason for every weird thing they ask her to do.\n\nSynopsis: Someone wants a bus stop moved the width of a chair. It was painted wrong twenty years ago, so doing nothing also counts as a decision.\n\nWhat happens every week\nOne real case crosses two departments before lunch. They have until five to give a person something they can keep.\n\nEpisode 1: The bus stop, the tree, a tape measure, one signed permit.\n\nEpisode 2: Lost piano takes up the only level stretch of floor in the building.\n\nEpisode 3: Nell has to renew the compliment board. Nobody knows the maintenance worker's name on paper.\n\nEpisode 6: The auditor gets in line because it's the only line that ends at the auditor.\n\nNELL (30s), knows the public ordinance by date and the public by birthday.\n\nIVO (60s), former records clerk, good for things the form wasn't expecting.\n\nDAVI (20s), invented three improvements and had to undo one in front of Tessa.\n\nTESSA (40s), has been 'acting' manager for three years.\n\nFuture seasons\nStart the second in a public greenhouse. Third season Nell's training the person who'll replace her.\n\nRelationships: Nell asks Ivo on the way past. Davi actually listens to her answer. Tessa keeps people fed.\n\nTone: Let the silence after a very long policy sentence count as a joke.\n\nWorld: The brass rail is older than everyone working at the desk.\n\nThemes: The city is an office full of residents.\n\nSound: Ticket printer, broom in the main hall, everything on a little delay.\n\nVisuals: Paper fills the bottom third. We can see everybody's hands.\n\nWhy now: The drop-down menu doesn't know you've got two front doors.\n\nComps: Pending Inspection / Room for Eleven. Both invented.\n\nAsk: Producer and a table read with counter staff in the room.\n\nTeam: Creator, producer and story editor.\n\nContact: the-exceptions-window@example.com",
+  "rawExpected": [
+    {
+      "id": "raw-title",
+      "beat": "cover",
+      "text": "THE WINDOW FOR EXCEPTIONS",
+      "words": 4,
+      "label": null
+    },
+    {
+      "id": "raw-facts",
+      "beat": "facts",
+      "text": "Half hour / workplace comedy / pilot + outline / contained / city hall and one block.",
+      "words": 17,
+      "label": "Format"
+    },
+    {
+      "id": "raw-logline",
+      "beat": "logline",
+      "text": "One municipal permit window for every question the city's forms can't answer. Nell follows every rule until she has to follow two of them at once.",
+      "words": 26,
+      "label": "Logline"
+    },
+    {
+      "id": "raw-note",
+      "beat": "creator-note",
+      "text": "Comedy comes from the clerk. Give the applicant a good reason for every weird thing they ask her to do.",
+      "words": 20,
+      "label": "Creator's note"
+    },
+    {
+      "id": "raw-synopsis",
+      "beat": "synopsis",
+      "text": "Someone wants a bus stop moved the width of a chair. It was painted wrong twenty years ago, so doing nothing also counts as a decision.",
+      "words": 26,
+      "label": "Synopsis"
+    },
+    {
+      "id": "raw-engine",
+      "beat": "series-engine",
+      "text": "One real case crosses two departments before lunch. They have until five to give a person something they can keep.",
+      "words": 20,
+      "label": "What happens every week"
+    },
+    {
+      "id": "raw-one",
+      "beat": "episode",
+      "text": "The bus stop, the tree, a tape measure, one signed permit.",
+      "words": 11,
+      "label": "Episode 1"
+    },
+    {
+      "id": "raw-two",
+      "beat": "episode",
+      "text": "Lost piano takes up the only level stretch of floor in the building.",
+      "words": 13,
+      "label": "Episode 2"
+    },
+    {
+      "id": "raw-three",
+      "beat": "episode",
+      "text": "Nell has to renew the compliment board. Nobody knows the maintenance worker's name on paper.",
+      "words": 15,
+      "label": "Episode 3"
+    },
+    {
+      "id": "raw-six",
+      "beat": "episode",
+      "text": "The auditor gets in line because it's the only line that ends at the auditor.",
+      "words": 15,
+      "label": "Episode 6"
+    },
+    {
+      "id": "raw-nell",
+      "beat": "character",
+      "text": "NELL (30s), knows the public ordinance by date and the public by birthday.",
+      "words": 13,
+      "label": null
+    },
+    {
+      "id": "raw-ivo",
+      "beat": "character",
+      "text": "IVO (60s), former records clerk, good for things the form wasn't expecting.",
+      "words": 12,
+      "label": null
+    },
+    {
+      "id": "raw-davi",
+      "beat": "character",
+      "text": "DAVI (20s), invented three improvements and had to undo one in front of Tessa.",
+      "words": 14,
+      "label": null
+    },
+    {
+      "id": "raw-tessa",
+      "beat": "character",
+      "text": "TESSA (40s), has been 'acting' manager for three years.",
+      "words": 9,
+      "label": null
+    },
+    {
+      "id": "raw-seasons",
+      "beat": "future-seasons",
+      "text": "Start the second in a public greenhouse. Third season Nell's training the person who'll replace her.",
+      "words": 16,
+      "label": "Future seasons"
+    },
+    {
+      "id": "raw-relationships",
+      "beat": "relationships",
+      "text": "Nell asks Ivo on the way past. Davi actually listens to her answer. Tessa keeps people fed.",
+      "words": 17,
+      "label": "Relationships"
+    },
+    {
+      "id": "raw-tone",
+      "beat": "tone",
+      "text": "Let the silence after a very long policy sentence count as a joke.",
+      "words": 13,
+      "label": "Tone"
+    },
+    {
+      "id": "raw-world",
+      "beat": "world",
+      "text": "The brass rail is older than everyone working at the desk.",
+      "words": 11,
+      "label": "World"
+    },
+    {
+      "id": "raw-themes",
+      "beat": "themes",
+      "text": "The city is an office full of residents.",
+      "words": 8,
+      "label": "Themes"
+    },
+    {
+      "id": "raw-sound",
+      "beat": "sound",
+      "text": "Ticket printer, broom in the main hall, everything on a little delay.",
+      "words": 12,
+      "label": "Sound"
+    },
+    {
+      "id": "raw-visual",
+      "beat": "visual",
+      "text": "Paper fills the bottom third. We can see everybody's hands.",
+      "words": 10,
+      "label": "Visuals"
+    },
+    {
+      "id": "raw-why-now",
+      "beat": "why-now",
+      "text": "The drop-down menu doesn't know you've got two front doors.",
+      "words": 10,
+      "label": "Why now"
+    },
+    {
+      "id": "raw-comps",
+      "beat": "comps",
+      "text": "Pending Inspection / Room for Eleven. Both invented.",
+      "words": 8,
+      "label": "Comps"
+    },
+    {
+      "id": "raw-ask",
+      "beat": "ask",
+      "text": "Producer and a table read with counter staff in the room.",
+      "words": 11,
+      "label": "Ask"
+    },
+    {
+      "id": "raw-team",
+      "beat": "team",
+      "text": "Creator, producer and story editor.",
+      "words": 5,
+      "label": "Team"
+    },
+    {
+      "id": "raw-contact",
+      "beat": "contact",
+      "text": "the-exceptions-window@example.com",
+      "words": 1,
+      "label": "Contact"
+    }
+  ]
+}

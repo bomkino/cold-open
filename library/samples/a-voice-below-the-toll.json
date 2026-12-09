@@ -1,0 +1,328 @@
+{
+  "id": "a-voice-below-the-toll",
+  "deckType": "feature",
+  "genre": "thriller",
+  "title": "A Voice Below the Toll",
+  "blocks": [
+    {
+      "id": "cover",
+      "beat": "cover",
+      "text": "A Voice Below the Toll",
+      "words": 5
+    },
+    {
+      "id": "logline",
+      "beat": "logline",
+      "text": "The dispatcher on a condemned tunnel's final night hears a stranded inspector call in on a line that was disconnected a year ago. To reach him, she has to prove a voice can belong to the living and the dead at once.",
+      "words": 42
+    },
+    {
+      "id": "creator-note",
+      "beat": "creator-note",
+      "text": "A person who spends a career keeping her voice level is a good person to put in a room where the voice itself becomes suspect. I want the audience to recognize a lie first in how gently someone says their name. The tunnel is old enough to remember what the operations room chose to forget.",
+      "words": 55
+    },
+    {
+      "id": "synopsis-short",
+      "beat": "synopsis",
+      "text": "A final shift brings dispatcher Keir a call from low inside a tunnel due to close before dawn. The voice matches a dead colleague's training tape. A silent count between breaths convinces her someone is still down there.",
+      "words": 38
+    },
+    {
+      "id": "synopsis-long",
+      "beat": "synopsis",
+      "text": "Keir Ordel's last tunnel shift is a checklist until an obsolete handset rings. The caller borrows the phrases her mentor used before a fatal incident the station recorded as a drill. Keir brings in an inspector on the surface and listens to seven old recordings. A live voice on a surviving tunnel line is trying to get through a test tape that keeps resetting. As dawn approaches, the tunnel's closure crew waits above. Keir opens the operations-room window, guides a pair of rescuers by ordinary noises bleeding into the handset, and leaves the old emergency recording playing long enough for everyone to hear her own unanswered voice.",
+      "words": 107
+    },
+    {
+      "id": "facts",
+      "beat": "facts",
+      "text": "Format: narrative feature. Runtime: 104 minutes. Genre: thriller. Stage: second draft. Budget band: independent. Locations: a toll booth, the tunnel's operations room, and a river crossing.",
+      "words": 26
+    },
+    {
+      "id": "story-call",
+      "beat": "story",
+      "text": "At the end of the final shift, Keir packs her desk plant into a cardboard box. A handset unplugged from the switchboard begins to ring. The caller knows which glass panes rattle in the booth, and uses the name Keir's mentor had for the river. Under his familiar words she hears a weaker sound, as if a second person is waiting for a gap big enough to breathe through.",
+      "words": 69
+    },
+    {
+      "id": "story-tape",
+      "beat": "story",
+      "text": "Keir and Edda play the training tapes back one at a time. The same sentence starts halfway through the seventh. The closed line carries a test recording that repeats between live calls. The rasp after it is new. Edda sends Tirren to check on the last inspector. His coat is still in the toll locker with a sandwich wrapped inside. Keir marks every point when the caller breathes on the back of her desk calendar and finds one breath missing from every pass.",
+      "words": 83
+    },
+    {
+      "id": "story-window",
+      "beat": "story",
+      "text": "Keir asks Edda to stay beside the last open window in the booth. Rescue lights move along the bank. Their echoes arrive over the handset in a different order than they can be seen outside. Keir gives up the tape and starts counting aloud. The live inspector finally answers her in his own voice. She puts the receiver down only after somebody in the room answers her count.",
+      "words": 68
+    },
+    {
+      "id": "story-record",
+      "beat": "story",
+      "text": "On the bank, Keir watches the inspector turn his face away from morning. Tirren asks what to put on the incident sheet. Keir gives him his pen and reads the time from the wall clock. She reads her mentor's name aloud in the operations room that once called his death a drill. When the closure crew takes the desk away, she carries out the plant, leaving the tape in its machine.",
+      "words": 71
+    },
+    {
+      "id": "character-keir",
+      "beat": "character",
+      "text": "Keir Ordel, 46, keeps the index cards for every phrase she is allowed to say to a frightened caller. She wrote most of them. Her mentor once called from inside the tunnel while she was making tea. Her first job tonight is to decide whether the first voice is worth answering twice.",
+      "words": 52
+    },
+    {
+      "id": "character-edda",
+      "beat": "character",
+      "text": "Edda Sornet, 59, returned to inspect the closure after spending twenty years repairing boats upriver. She remembers the river from the bottom, the sound it makes against a low hull, and an old slip of paper she carried out of the operations room.",
+      "words": 43
+    },
+    {
+      "id": "character-tirren",
+      "beat": "character",
+      "text": "Tirren Vaul, 32, works for the closure crew and has a different set of gloves for every hour of a shift. He trusts a written time. Keir asks him to keep a notebook of everything the official wall clock misses.",
+      "words": 40
+    },
+    {
+      "id": "character-ilven",
+      "beat": "character",
+      "text": "Ilven Marric, 27, the last inspector inside, makes elaborate lunches he almost never finishes. His training taught him to keep his speech regular in an emergency. When Keir finds him, his first complete sentence is a request for somebody to turn the light down.",
+      "words": 44
+    },
+    {
+      "id": "character-sorel",
+      "beat": "character",
+      "text": "Sorel Brettin, the dead mentor, appears only as a warmup on old training tapes. Before every take he asks Keir if she has a cup of tea. Midway through one tape, somebody leaves the room without taking theirs.",
+      "words": 38
+    },
+    {
+      "id": "relationships",
+      "beat": "relationships",
+      "text": "Edda remembers the earlier call while Keir remembers what the room did afterward. Tirren can put a time beside something he has never heard. Ilven becomes their shared test of whether a true story still needs a witness.",
+      "words": 38
+    },
+    {
+      "id": "tone",
+      "beat": "tone",
+      "text": "Patient, lucid dread. Let tea cool in a half-lit room while the handset rings. The first act keeps the audience close to Keir's hands, and the last opens the river into a wide, plain morning.",
+      "words": 35
+    },
+    {
+      "id": "world",
+      "beat": "world",
+      "text": "The crossing predates the roads feeding it. The toll booth is bright where a cup has rubbed a line in the paint. The code words were agreed twenty years ago and still contain a local name for this bend of the river.",
+      "words": 42
+    },
+    {
+      "id": "themes",
+      "beat": "themes",
+      "text": "A fixed record can preserve a choice to look away. Keir's duty is to make room on the same page for the person still asking for help.",
+      "words": 27
+    },
+    {
+      "id": "sound",
+      "beat": "sound",
+      "text": "Give every return of the voice the same distance apart. Hide the new breath at the end of one phrase. Let the last tape run with its lead-out hiss under ordinary traffic so the noise becomes part of the rescue record.",
+      "words": 41
+    },
+    {
+      "id": "visual",
+      "beat": "visual",
+      "text": "The first image is orange light suspended in a toll window. Keep the far river bank absent until sunrise. Thin black cables hang free behind the handset. A single leaf from Keir's desk plant leans into the room when the window opens.",
+      "words": 42
+    },
+    {
+      "id": "why-now",
+      "beat": "why-now",
+      "text": "People increasingly meet the places they depend on through a voice with a script. The film takes that reassuring distance apart by asking who has to recognize an emergency before the system will admit one.",
+      "words": 35
+    },
+    {
+      "id": "comps",
+      "beat": "comps",
+      "text": "Amber at the Turnstile supplies the patient geometry of one working room. Every Light Below lends the intimacy of a stranger heard before they can be seen. Both are fictional comparisons.",
+      "words": 31
+    },
+    {
+      "id": "ask",
+      "beat": "ask",
+      "text": "We are seeking a producer who can secure a controlled tunnel location and support a practical sound-led proof scene. The next step is to record the first call with two performers in separate rooms.",
+      "words": 34
+    },
+    {
+      "id": "team",
+      "beat": "team",
+      "text": "Writer and director: developing the first call as a practical two-actor test. Producer: scouting a disused crossing and a stand-in booth. Sound lead: preparing a repeatable session for two voices recorded at separate distances.",
+      "words": 34
+    },
+    {
+      "id": "contact",
+      "beat": "contact",
+      "text": "below-the-toll@example.com",
+      "words": 1
+    }
+  ],
+  "raw": "A VOICE BELOW THE TOLL\n\n**Log line**: The dispatcher on a condemned tunnel's last night hears a stranded inspector on a disconnected handset, speaking in her dead mentor's voice.\n\n## Director's statement\nI keep going back to the plant on her desk. If she didn't think this was a normal shift she'd have watered it before she put it in the box.\n\n## Short synopsis\nTraining tape, live call, two people trying to get through the same small speaker. Her supervisor called the earlier one a drill.\n\n## Long synopsis\nKeir gets the final call a little before dawn. Edda brings the tapes up from a cabinet too low for her knees. Tirren checks the inspector's coat and finds the sandwich. They get the inspector out. Keir leaves the old tape running until the room has heard what it did last year.\n\n**Facts**: Feature, thriller, 104 min, second draft, independent, tunnel and toll booth.\n\n## The story\nStart on the desk plant. One call gets through. The lamp makes the dangling wire visible. End on the plant again, this time outdoors while Keir lets whatever is on the tape keep playing inside.\n\n## Keir Ordel (40s)\nKnows how long silence takes on a call, because she writes the cards about it.\n\n## Edda Sornet (50s)\nUsed to work the river from a boat. Hasn't said why she keeps the paper from that shift.\n\n## Tirren Vaul (30s)\nClosure crew. Good witness to the stuff he can measure.\n\n## Ilven Marric (20s)\nInside. Give him one ordinary concern when he gets out, e.g. light in his eyes.\n\n## Sorel Brettin (late shift voice)\nAsk Keir about tea each take. Save the variation for the last one.\n\n## Relationships\nEdda and Keir remember different minutes. Tirren has to write both down.\n\n## Tone\nThere should be time to notice the little motions on either side of the first ring.\n\n## World\nOne booth and the river bend it belongs to. Windows always salt-streaked on the lower pane.\n\n## Themes\nEmergency record as something people decide to keep.\n\n## Sound\nSame first take on the tape every time. New breath at the end, almost under the hiss.\n\n## Visual references\nLow sun makes the toll window orange even with every light inside off.\n\n## Why now\nHow long would you stay on a recorded line before you start to believe nobody is listening.\n\n## Comparisons\nAmber at the Turnstile + Every Light Below, inventions for this deck.\n\n## The ask\nFind a location with a booth and a stretch of old crossing.\n\n## Team\nWriter and director, location producer, sound lead.\n\n**Contact**: below-the-toll@example.com",
+  "rawExpected": [
+    {
+      "id": "raw-title",
+      "beat": "cover",
+      "text": "A VOICE BELOW THE TOLL",
+      "words": 5,
+      "label": null
+    },
+    {
+      "id": "raw-logline",
+      "beat": "logline",
+      "text": "The dispatcher on a condemned tunnel's last night hears a stranded inspector on a disconnected handset, speaking in her dead mentor's voice.",
+      "words": 22,
+      "label": "Log line"
+    },
+    {
+      "id": "raw-note",
+      "beat": "creator-note",
+      "text": "I keep going back to the plant on her desk. If she didn't think this was a normal shift she'd have watered it before she put it in the box.",
+      "words": 30,
+      "label": "Director's statement"
+    },
+    {
+      "id": "raw-short",
+      "beat": "synopsis",
+      "text": "Training tape, live call, two people trying to get through the same small speaker. Her supervisor called the earlier one a drill.",
+      "words": 22,
+      "label": "Short synopsis"
+    },
+    {
+      "id": "raw-long",
+      "beat": "synopsis",
+      "text": "Keir gets the final call a little before dawn. Edda brings the tapes up from a cabinet too low for her knees. Tirren checks the inspector's coat and finds the sandwich. They get the inspector out. Keir leaves the old tape running until the room has heard what it did last year.",
+      "words": 52,
+      "label": "Long synopsis"
+    },
+    {
+      "id": "raw-facts",
+      "beat": "facts",
+      "text": "Feature, thriller, 104 min, second draft, independent, tunnel and toll booth.",
+      "words": 11,
+      "label": "Facts"
+    },
+    {
+      "id": "raw-story",
+      "beat": "story",
+      "text": "Start on the desk plant. One call gets through. The lamp makes the dangling wire visible. End on the plant again, this time outdoors while Keir lets whatever is on the tape keep playing inside.",
+      "words": 35,
+      "label": "The story"
+    },
+    {
+      "id": "raw-keir",
+      "beat": "character",
+      "text": "Knows how long silence takes on a call, because she writes the cards about it.",
+      "words": 15,
+      "label": "Keir Ordel (40s)"
+    },
+    {
+      "id": "raw-edda",
+      "beat": "character",
+      "text": "Used to work the river from a boat. Hasn't said why she keeps the paper from that shift.",
+      "words": 18,
+      "label": "Edda Sornet (50s)"
+    },
+    {
+      "id": "raw-tirren",
+      "beat": "character",
+      "text": "Closure crew. Good witness to the stuff he can measure.",
+      "words": 10,
+      "label": "Tirren Vaul (30s)"
+    },
+    {
+      "id": "raw-ilven",
+      "beat": "character",
+      "text": "Inside. Give him one ordinary concern when he gets out, e.g. light in his eyes.",
+      "words": 15,
+      "label": "Ilven Marric (20s)"
+    },
+    {
+      "id": "raw-sorel",
+      "beat": "character",
+      "text": "Ask Keir about tea each take. Save the variation for the last one.",
+      "words": 13,
+      "label": "Sorel Brettin (late shift voice)"
+    },
+    {
+      "id": "raw-relationships",
+      "beat": "relationships",
+      "text": "Edda and Keir remember different minutes. Tirren has to write both down.",
+      "words": 12,
+      "label": "Relationships"
+    },
+    {
+      "id": "raw-tone",
+      "beat": "tone",
+      "text": "There should be time to notice the little motions on either side of the first ring.",
+      "words": 16,
+      "label": "Tone"
+    },
+    {
+      "id": "raw-world",
+      "beat": "world",
+      "text": "One booth and the river bend it belongs to. Windows always salt-streaked on the lower pane.",
+      "words": 16,
+      "label": "World"
+    },
+    {
+      "id": "raw-themes",
+      "beat": "themes",
+      "text": "Emergency record as something people decide to keep.",
+      "words": 8,
+      "label": "Themes"
+    },
+    {
+      "id": "raw-sound",
+      "beat": "sound",
+      "text": "Same first take on the tape every time. New breath at the end, almost under the hiss.",
+      "words": 17,
+      "label": "Sound"
+    },
+    {
+      "id": "raw-visual",
+      "beat": "visual",
+      "text": "Low sun makes the toll window orange even with every light inside off.",
+      "words": 13,
+      "label": "Visual references"
+    },
+    {
+      "id": "raw-why-now",
+      "beat": "why-now",
+      "text": "How long would you stay on a recorded line before you start to believe nobody is listening.",
+      "words": 17,
+      "label": "Why now"
+    },
+    {
+      "id": "raw-comps",
+      "beat": "comps",
+      "text": "Amber at the Turnstile + Every Light Below, inventions for this deck.",
+      "words": 12,
+      "label": "Comparisons"
+    },
+    {
+      "id": "raw-ask",
+      "beat": "ask",
+      "text": "Find a location with a booth and a stretch of old crossing.",
+      "words": 12,
+      "label": "The ask"
+    },
+    {
+      "id": "raw-team",
+      "beat": "team",
+      "text": "Writer and director, location producer, sound lead.",
+      "words": 7,
+      "label": "Team"
+    },
+    {
+      "id": "raw-contact",
+      "beat": "contact",
+      "text": "below-the-toll@example.com",
+      "words": 1,
+      "label": "Contact"
+    }
+  ]
+}

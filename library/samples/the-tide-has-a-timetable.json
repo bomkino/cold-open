@@ -1,0 +1,356 @@
+{
+  "id": "the-tide-has-a-timetable",
+  "deckType": "documentary",
+  "genre": "documentary",
+  "title": "The Tide Has a Timetable",
+  "blocks": [
+    {
+      "id": "cover",
+      "beat": "cover",
+      "text": "The Tide Has a Timetable",
+      "words": 5
+    },
+    {
+      "id": "logline",
+      "beat": "logline",
+      "text": "In the final winter of a walk-on ferry, four regulars keep crossing a tidal inlet while they figure out how to make the same journey overland without it.",
+      "words": 28
+    },
+    {
+      "id": "creator-note",
+      "beat": "creator-note",
+      "text": "The first cut starts at the ferry bench because that is where people tell each other what is happening. I want to film each person on an outward trip and a return in daylight. The gap between those two crossings is time the film should be able to account for.",
+      "words": 50
+    },
+    {
+      "id": "synopsis-short",
+      "beat": "synopsis",
+      "text": "A short ferry ride connects two sides of an inlet. On the winter timetable, which will be its last, a deckhand, a student, a grocery runner, and a scheduler trace the shape of the journeys it leaves behind.",
+      "words": 38
+    },
+    {
+      "id": "synopsis-long",
+      "beat": "synopsis",
+      "text": "The Slipwater ferry carries fifty passengers on foot, turns around between tides, and may finish its last winter before the replacement bus connection is ready. Each participant chooses one journey the film follows from door to door. The deckhand takes her own lunch break aboard. A student tries the overland trip on a school morning. The grocery runner decides which paper bag to carry first. The service scheduler watches the tide from each landing as she drafts a timetable. The film will return to the bench after the final scheduled crossing, when the people who set the pace for thirty years come back without a boat to wait for.",
+      "words": 109
+    },
+    {
+      "id": "facts",
+      "beat": "facts",
+      "text": "Format: feature documentary. Runtime: 89 minutes planned. Genre: observational documentary. Stage: access development. Budget band: independent. Locations: the Slipwater inlet, two landings, and the replacement bus route.",
+      "words": 27
+    },
+    {
+      "id": "story-first-run",
+      "beat": "story",
+      "text": "Meet the routines. At first light a passenger walks one set of stairs, another puts a bag down to write her name on it, and a deckhand pulls the bench away from a drain on the deck. Start with a complete crossing and its ordinary interruptions. Repeat it from the other shore so that one person's quick trip has to share a frame with another person's long wait.",
+      "words": 68
+    },
+    {
+      "id": "story-rehearsal",
+      "beat": "story",
+      "text": "Follow participants taking the overland journeys they are likely to need. Time the intervals where the timetables leave a blank, especially the stretch between two stops on a school morning. Each person chooses what the camera follows between stops. Set the footage against a second crossing in a different tide, with enough room to watch someone's first plan change.",
+      "words": 59
+    },
+    {
+      "id": "story-last-run",
+      "beat": "story",
+      "text": "Stay on the last posted departure and any later run the scheduler actually adds. On the following weekday, return to the bench at the usual time with whoever chooses to come. Take the replacement bus and watch the walking section once more. The last shot will depend on whether there is still somewhere dry to sit after the service clips its final notice to the rail.",
+      "words": 66
+    },
+    {
+      "id": "character-nevin",
+      "beat": "character",
+      "text": "Nevin Halven, deckhand, tends the sloping bench so it drains between crossings. She has spoken to the same passengers for years without ever visiting them at home. She asked to take the camera across on her lunch break, when she usually gets to sit down.",
+      "words": 45
+    },
+    {
+      "id": "character-ari",
+      "beat": "character",
+      "text": "Ari Trillen, an apprentice pastry cook, takes an early class across the inlet. They travel while it is still dark and use the first crossing to practice lifting a finished tart without breaking the shell. They would rather time the new journey themselves than hear an estimate.",
+      "words": 47
+    },
+    {
+      "id": "character-ote",
+      "beat": "character",
+      "text": "Ote Carwin runs groceries for neighbors on the uphill side of one landing. He buys from both shores because the shops keep different hours. On the boat he sets all his bags down together. The long route forces him to choose which household gets served first.",
+      "words": 46
+    },
+    {
+      "id": "character-vela",
+      "beat": "character",
+      "text": "Vela Harkle writes the service timetable. She has been asked to estimate the new connection without using the minutes passengers say they usually wait. She has agreed to walk each landing's route in the company of somebody who uses it.",
+      "words": 40
+    },
+    {
+      "id": "relationships",
+      "beat": "relationships",
+      "text": "Nevin knows Ote by the label on the bags. Ari has met Vela only through a photocopy fastened to a rail. The film gives them a shared duration, the time it actually takes to stand at one landing and arrive at the other.",
+      "words": 43
+    },
+    {
+      "id": "tone",
+      "beat": "tone",
+      "text": "Measured with room for ordinary humor. Stay on the person who can already hear the ferry coming while someone at the back of the bench keeps talking.",
+      "words": 27
+    },
+    {
+      "id": "world",
+      "beat": "world",
+      "text": "Two landings look close enough for a shouted conversation until a gust turns the sound. Their weather boards disagree daily. A painted yellow line at each stop marks the point above which the water has rarely reached.",
+      "words": 37
+    },
+    {
+      "id": "themes",
+      "beat": "themes",
+      "text": "A seat can function as public infrastructure. So can a person who knows that a bag of onions belongs on the uphill side of the landing. The film makes the waiting and improvised work visible.",
+      "words": 35
+    },
+    {
+      "id": "sound",
+      "beat": "sound",
+      "text": "Listen from the landing before putting a mic on the boat. Inside the cabin use breaths, zipper pulls, and unsecured windows. Leave one whole crossing without music, including the long part after someone sees the shore and before they can get off.",
+      "words": 42
+    },
+    {
+      "id": "visual",
+      "beat": "visual",
+      "text": "Two shores in shallow winter light, an aluminum rail at wrist height, a cream enamel board crowded with revised times. Follow bags, shoes, and gloved hands close up. Let the bench recur at exactly the same width in the frame.",
+      "words": 40
+    },
+    {
+      "id": "why-now",
+      "beat": "why-now",
+      "text": "When a small route closes, the map usually improves before a trip does. The interval between the old timetable and the replacement can be measured in mornings, bags, and seats while the people making the trips are still here to count.",
+      "words": 41
+    },
+    {
+      "id": "comps",
+      "beat": "comps",
+      "text": "The Bench Across the Cut lends its attention to waiting bodies. Before the First Departure is our reference for following a posted plan into the weather. Both are fictional comparisons.",
+      "words": 30
+    },
+    {
+      "id": "access",
+      "beat": "access",
+      "text": "All participants and places in this sample are fictional. The proposed film assumes provisional permission from the ferry operator to film the public crossing and from the four adults to follow the journeys they choose. Public landings stay available for independent observation. Verify operator permission, safety windows, and local filming requirements before scheduling.",
+      "words": 53
+    },
+    {
+      "id": "ethics",
+      "beat": "ethics",
+      "text": "Get affirmative consent from featured passengers before any identifiable recording. Keep a seated camera-free area in the cabin and a way to board without passing a lens. Reconfirm participation before a home or workplace visit. Agree to an identification review and set a withdrawal deadline before picture lock. No fares, access arrangements, or support depend on appearing on screen.",
+      "words": 59
+    },
+    {
+      "id": "ask",
+      "beat": "ask",
+      "text": "We are seeking a documentary producer and development support for a two-tide access rehearsal, a route walk with the participants, and a consent protocol the crew can explain at the landing.",
+      "words": 31
+    },
+    {
+      "id": "team",
+      "beat": "team",
+      "text": "Director and camera lead: testing fixed landing positions across tides. Field producer: handling operator access and independent participant check-ins. Editor: logging changes in trip duration with the families of shots recorded on each shore.",
+      "words": 34
+    },
+    {
+      "id": "contact",
+      "beat": "contact",
+      "text": "slipwater-ferry@example.com",
+      "words": 1
+    }
+  ],
+  "raw": "Subject: Ferry deck, notes from the second crossing\n\nHi everyone, copying the parts from the pad before it dries. Took the wrong bus home and that needs to be in here.\n\nTitle: The Tide Has a Timetable\n\nLogline: Follow four regulars during the last winter of a walk-on ferry as they try to make their usual journeys overland for the first time.\n\nCreator's note: I'd like to start by letting the ferry show up before we go inside.\n\nSummary\nWhen the service goes, the map shows a new line. Nobody waits where the map says they wait. Show each person's usual first leg before asking them to try a replacement.\n\nFacts: 89 min planned / feature doc / observational / access development / independent / Slipwater landing and replacement bus.\n\nAccess\nOperator provisionally okay about the crossing, pending cabin layout. All four adults can decide which parts we see. Still need to walk both stops.\n\nEthics\nSeat away from the camera, no recording anyone's conversation without permission, ask again at each door, agree when people can withdraw.\n\nStory\nDo one whole run. Get back on going the other way. Put the worst bit of the bus journey against the best bit of the crossing.\n\nEnding\nCome back to the bench on the next weekday and see who needs to be somewhere at the same time.\n\nNEVIN (50s), deckhand. Agreed to sit on her own bench once we're past the first marker.\n\nARI (20s), apprentice, would like to time the new trip with their kitchen timer.\n\nOTE (60s), carries groceries for three people uphill from the second landing.\n\nVELA (40s), has typed all the new times but hasn't walked the connection yet.\n\nRelationships: Nevin recognizes the bags before she can see Ote. All four know the notice Vela types.\n\nTone: Colder air than some of the conversations.\n\nWorld: Two landings, crosswind, aluminum rails, three versions of the winter schedule stuck to one board.\n\nThemes: How long a transfer feels and who is still able to make it.\n\nSound: Footsteps up to the landing and the window tick where the cabin frame doesn't quite close.\n\nVisuals: Same bench from the same height in a different tide.\n\nWhy now: We can still film a normal winter trip before the notice comes down.\n\nComps: The Bench Across the Cut / Before the First Departure. Made-up refs.\n\nAsk: Doc producer, help with the first rehearsals and the consent plan.\n\nTeam: Director and camera lead, field producer, editor.\n\nContact: slipwater-ferry@example.com\n\nPlease put the clean version in with the route notes when you get time. Back on the 8:10.",
+  "rawExpected": [
+    {
+      "id": "raw-email-subject",
+      "beat": "other-notes",
+      "text": "Ferry deck, notes from the second crossing",
+      "words": 7,
+      "label": "Subject"
+    },
+    {
+      "id": "raw-email-opening",
+      "beat": "other-notes",
+      "text": "Hi everyone, copying the parts from the pad before it dries. Took the wrong bus home and that needs to be in here.",
+      "words": 23,
+      "label": null
+    },
+    {
+      "id": "raw-title",
+      "beat": "cover",
+      "text": "The Tide Has a Timetable",
+      "words": 5,
+      "label": "Title"
+    },
+    {
+      "id": "raw-line",
+      "beat": "logline",
+      "text": "Follow four regulars during the last winter of a walk-on ferry as they try to make their usual journeys overland for the first time.",
+      "words": 24,
+      "label": "Logline"
+    },
+    {
+      "id": "raw-note",
+      "beat": "creator-note",
+      "text": "I'd like to start by letting the ferry show up before we go inside.",
+      "words": 14,
+      "label": "Creator's note"
+    },
+    {
+      "id": "raw-synopsis",
+      "beat": "synopsis",
+      "text": "When the service goes, the map shows a new line. Nobody waits where the map says they wait. Show each person's usual first leg before asking them to try a replacement.",
+      "words": 31,
+      "label": "Summary"
+    },
+    {
+      "id": "raw-facts",
+      "beat": "facts",
+      "text": "89 min planned / feature doc / observational / access development / independent / Slipwater landing and replacement bus.",
+      "words": 19,
+      "label": "Facts"
+    },
+    {
+      "id": "raw-access",
+      "beat": "access",
+      "text": "Operator provisionally okay about the crossing, pending cabin layout. All four adults can decide which parts we see. Still need to walk both stops.",
+      "words": 24,
+      "label": "Access"
+    },
+    {
+      "id": "raw-consent",
+      "beat": "ethics",
+      "text": "Seat away from the camera, no recording anyone's conversation without permission, ask again at each door, agree when people can withdraw.",
+      "words": 21,
+      "label": "Ethics"
+    },
+    {
+      "id": "raw-first-run",
+      "beat": "story",
+      "text": "Do one whole run. Get back on going the other way. Put the worst bit of the bus journey against the best bit of the crossing.",
+      "words": 26,
+      "label": "Story"
+    },
+    {
+      "id": "raw-last-run",
+      "beat": "story",
+      "text": "Come back to the bench on the next weekday and see who needs to be somewhere at the same time.",
+      "words": 20,
+      "label": "Ending"
+    },
+    {
+      "id": "raw-nevin",
+      "beat": "character",
+      "text": "NEVIN (50s), deckhand. Agreed to sit on her own bench once we're past the first marker.",
+      "words": 16,
+      "label": null
+    },
+    {
+      "id": "raw-ari",
+      "beat": "character",
+      "text": "ARI (20s), apprentice, would like to time the new trip with their kitchen timer.",
+      "words": 14,
+      "label": null
+    },
+    {
+      "id": "raw-ote",
+      "beat": "character",
+      "text": "OTE (60s), carries groceries for three people uphill from the second landing.",
+      "words": 12,
+      "label": null
+    },
+    {
+      "id": "raw-vela",
+      "beat": "character",
+      "text": "VELA (40s), has typed all the new times but hasn't walked the connection yet.",
+      "words": 14,
+      "label": null
+    },
+    {
+      "id": "raw-relationships",
+      "beat": "relationships",
+      "text": "Nevin recognizes the bags before she can see Ote. All four know the notice Vela types.",
+      "words": 16,
+      "label": "Relationships"
+    },
+    {
+      "id": "raw-tone",
+      "beat": "tone",
+      "text": "Colder air than some of the conversations.",
+      "words": 7,
+      "label": "Tone"
+    },
+    {
+      "id": "raw-world",
+      "beat": "world",
+      "text": "Two landings, crosswind, aluminum rails, three versions of the winter schedule stuck to one board.",
+      "words": 15,
+      "label": "World"
+    },
+    {
+      "id": "raw-themes",
+      "beat": "themes",
+      "text": "How long a transfer feels and who is still able to make it.",
+      "words": 13,
+      "label": "Themes"
+    },
+    {
+      "id": "raw-sound",
+      "beat": "sound",
+      "text": "Footsteps up to the landing and the window tick where the cabin frame doesn't quite close.",
+      "words": 16,
+      "label": "Sound"
+    },
+    {
+      "id": "raw-visual",
+      "beat": "visual",
+      "text": "Same bench from the same height in a different tide.",
+      "words": 10,
+      "label": "Visuals"
+    },
+    {
+      "id": "raw-why-now",
+      "beat": "why-now",
+      "text": "We can still film a normal winter trip before the notice comes down.",
+      "words": 13,
+      "label": "Why now"
+    },
+    {
+      "id": "raw-comps",
+      "beat": "comps",
+      "text": "The Bench Across the Cut / Before the First Departure. Made-up refs.",
+      "words": 12,
+      "label": "Comps"
+    },
+    {
+      "id": "raw-ask",
+      "beat": "ask",
+      "text": "Doc producer, help with the first rehearsals and the consent plan.",
+      "words": 11,
+      "label": "Ask"
+    },
+    {
+      "id": "raw-team",
+      "beat": "team",
+      "text": "Director and camera lead, field producer, editor.",
+      "words": 7,
+      "label": "Team"
+    },
+    {
+      "id": "raw-contact",
+      "beat": "contact",
+      "text": "slipwater-ferry@example.com",
+      "words": 1,
+      "label": "Contact"
+    },
+    {
+      "id": "raw-email-close",
+      "beat": "other-notes",
+      "text": "Please put the clean version in with the route notes when you get time. Back on the 8:10.",
+      "words": 18,
+      "label": null
+    }
+  ]
+}
