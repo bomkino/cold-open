@@ -1,0 +1,12 @@
+{
+  "display": {"font":"display","minimum":72,"purpose":"Film title and the rare line that opens a deck."},
+  "title": {"font":"display","minimum":46,"purpose":"Name the page's dramatic beat."},
+  "subtitle": {"font":"body","minimum":28,"purpose":"A single supporting thought or credit."},
+  "body": {"font":"body","minimum":24,"purpose":"Read extended thought at a distance."},
+  "caption": {"font":"body","minimum":18,"purpose":"Explain what the adjacent image shows."},
+  "label": {"font":"mono","minimum":18,"purpose":"Identify a fact, scene or section without relying on color."},
+  "stat": {"font":"display","minimum":48,"purpose":"Give one meaningful number room."},
+  "quote": {"font":"display","minimum":36,"purpose":"Set a distinctive line of voice apart."},
+  "folio": {"font":"mono","minimum":16,"purpose":"Locate a reader within the deck."},
+  "credits": {"font":"body","minimum":20,"purpose":"Read names and production roles."}
+}

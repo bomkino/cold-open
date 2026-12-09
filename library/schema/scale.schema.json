@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scale",
+  "type": "object",
+  "properties": {
+    "id": {
+      "enum": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "roles": {
+      "type": "object",
+      "properties": {
+        "display": {
+          "$ref": "#/$defs/setting"
+        },
+        "title": {
+          "$ref": "#/$defs/setting"
+        },
+        "subtitle": {
+          "$ref": "#/$defs/setting"
+        },
+        "body": {
+          "$ref": "#/$defs/setting"
+        },
+        "caption": {
+          "$ref": "#/$defs/setting"
+        },
+        "label": {
+          "$ref": "#/$defs/setting"
+        },
+        "stat": {
+          "$ref": "#/$defs/setting"
+        },
+        "quote": {
+          "$ref": "#/$defs/setting"
+        },
+        "folio": {
+          "$ref": "#/$defs/setting"
+        },
+        "credits": {
+          "$ref": "#/$defs/setting"
+        }
+      },
+      "required": [
+        "display",
+        "title",
+        "subtitle",
+        "body",
+        "caption",
+        "label",
+        "stat",
+        "quote",
+        "folio",
+        "credits"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "purpose",
+    "roles"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "setting": {
+      "type": "object",
+      "properties": {
+        "size": {
+          "type": "number",
+          "minimum": 16,
+          "maximum": 200
+        },
+        "lineHeight": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2.5
+        },
+        "letterSpacing": {
+          "type": "number",
+          "minimum": -0.2,
+          "maximum": 0.8
+        }
+      },
+      "required": [
+        "size",
+        "lineHeight",
+        "letterSpacing"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

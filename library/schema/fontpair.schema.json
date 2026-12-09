@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "fontpair",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "faces": {
+      "type": "object",
+      "properties": {
+        "display": {
+          "$ref": "#/$defs/face"
+        },
+        "body": {
+          "$ref": "#/$defs/face"
+        },
+        "mono": {
+          "$ref": "#/$defs/face"
+        }
+      },
+      "required": [
+        "display",
+        "body",
+        "mono"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "purpose",
+    "genres",
+    "faces"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "face": {
+      "type": "object",
+      "properties": {
+        "google": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canva": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canva_verified": {
+          "const": false
+        },
+        "license": {
+          "const": "OFL-1.1"
+        },
+        "preview": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weight": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 900
+        },
+        "availability": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "google",
+        "canva",
+        "canva_verified",
+        "license",
+        "preview",
+        "weight",
+        "availability"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

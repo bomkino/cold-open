@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "sample-copy",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+    },
+    "deckType": {
+      "enum": [
+        "short",
+        "feature",
+        "series",
+        "limited-series",
+        "documentary",
+        "animation",
+        "lookbook",
+        "festival",
+        "proof-of-concept",
+        "one-sheet"
+      ]
+    },
+    "genre": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/block"
+      },
+      "minItems": 1
+    },
+    "raw": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rawExpected": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/rawBlock"
+      },
+      "minItems": 1
+    },
+    "stories": {
+      "type": "object",
+      "properties": {
+        "lean": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/block"
+          },
+          "minItems": 1
+        },
+        "expansive": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/block"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "lean",
+        "expansive"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "deckType",
+    "genre",
+    "title",
+    "blocks",
+    "raw",
+    "rawExpected"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "block": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "beat": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "words": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "id",
+        "beat",
+        "text",
+        "words"
+      ],
+      "additionalProperties": false
+    },
+    "rawBlock": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "beat": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "words": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "beat",
+        "text",
+        "words",
+        "label"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

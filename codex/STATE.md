@@ -16,7 +16,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
-- Machine: Node 24.22.3, Python 3.12.14, 4 CPU quota, 16 GiB memory, 29 GiB free. Four helpers at once.
+- Machine: Node 24.22.3, Python 3.12.14, 4 CPU quota, 16 GiB memory, 29 GiB free. Six mostly I/O or editing helpers permitted after observing low cgroup load.
 - Network: GitHub, npm, Google Fonts, Canva SDK docs, and Wikimedia Commons returned HTTP 200.
 
 ## Sessions
@@ -27,7 +27,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 2.1–2.5: Build the canvas, role tokens and six schemas while Phase 1 and Phase 3 helpers work.
+- 2.2 and 4.2: Render the grid and real type specimens through the HTML renderer.
 
 ## Phases
 
@@ -44,11 +44,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [ ] film-decks (15) · [ ] title-design (12) · [ ] editorial-grids (8) · [ ] template-products (10) · [ ] open-tech (10) · [ ] color-and-gradients (10) · [ ] type-pairs (15) · [ ] placeholder-stills (10) · [ ] canva-apps (6)
   - [ ] links checked · [ ] SYNTHESIS.md
 - [ ] **2. Foundations** (Sol xhigh)
-  - [ ] 2.1 canvas · [ ] 2.2 grid · [ ] 2.3 type roles and scales · [ ] 2.4 color roles · [ ] 2.5 schemas · [ ] 2.6 decision records · [ ] 2.7 starter palettes and pairs · [ ] 2.8 schema critique answered
+  - [x] 2.1 canvas · [ ] 2.2 grid · [x] 2.3 type roles and scales · [x] 2.4 color roles · [x] 2.5 schemas · [x] 2.6 decision records · [x] 2.7 starter palettes and pairs · [ ] 2.8 schema critique answered
 - [ ] **3. Sample projects** (Sol xhigh)
   - [ ] short · [ ] feature · [ ] series · [ ] documentary · [ ] limited series · [ ] animated · [ ] rom-com · [ ] sci-fi pilot · [ ] raw writing for all eight · [ ] lean and expansive story pages
 - [ ] **4. Tooling** (Sol xhigh)
-  - [ ] 4.1 engine · [ ] 4.1b own text measurer · [ ] 4.2 HTML renderer · [ ] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
+  - [x] 4.1 engine · [ ] 4.1b own text measurer · [ ] 4.2 HTML renderer · [x] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [ ] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters: covers _/24 · openers _/10 · story _/16 · people _/16 · world _/16 · sound _/4 · facts _/14 · documentary _/8 · festival _/8 · spares _/8 · wildcards _/10 · new families _ (total _/150)
@@ -84,7 +84,10 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Sample builder: `library/samples/`, Phase 3.
 - Design scout: film decks, title design, editorial grids and template products, Phase 1.
 - Technical scout: open tech, color, type, stills and Canva apps, Phase 1.
-- Ideas: family and cover briefs, Phase 5.1.
+- Ideas: family and cover brief handed back in `codex/ideas/families.md`.
+- Writing builder: Copy In, planner, recipes and share code, Phase 7.
+- PowerPoint builder: OOXML, ZIP and tests, Phase 9.
+- Canva builder: pure SDK payload adapter and tests, Phase 10.
 
 ## Evidence log
 
@@ -100,6 +103,15 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 18:08 UTC · 0.5 · Verified HTTP 200 from all five service origins.
 
 - 2026-12-09 18:09 UTC · 0.6 · Push succeeded for `944a005` on `codex/overnight-1`.
+
+- 2026-12-09 18:15 UTC · 2.1 · `library/tokens/canvas.json` fixes 1920 × 1080 geometry.
+- 2026-12-09 18:15 UTC · 2.3 · Ten documented type roles and S, M, L settings. Body floor is 24 px.
+- 2026-12-09 18:15 UTC · 2.4 · `src/color/index.ts` resolves OKLCH to sRGB and computes WCAG contrast.
+- 2026-12-09 18:15 UTC · 2.5 · Six JSON Schemas and valid checked examples. A test rejects a raw color and missing teaching.
+- 2026-12-09 18:15 UTC · 2.6 · `docs/decisions/0001` through `0004` record reasoning and costs.
+- 2026-12-09 18:15 UTC · 2.7 · Two starter palettes and two font pairs. Canva availability remains unverified.
+- 2026-12-09 18:15 UTC · 4.1 · Pure resolver converts layers to native-size boxes with CSS, PPTX and Canva inputs.
+- 2026-12-09 18:15 UTC · 4.3 · Five OFL preview families with licenses, source URLs, SHA-256 and asset rebuild script.
 
 ## Blocked
 

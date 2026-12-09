@@ -1,0 +1,86 @@
+[
+  {
+    "file": "fonts/barlow-condensed/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/barlowcondensed/OFL.txt",
+    "sha256": "10b0e6bb43166a50fbe7cde2895bd7f703738a5da843acb5c97c95dc9ea26817",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/barlow-condensed/regular.woff2",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/barlowcondensed/BarlowCondensed-Regular.ttf",
+    "sha256": "75b5a5b7ad85a0831929d40d6205653cca601630803ae038332b240d252b3388",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/barlow-condensed/regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/barlowcondensed/BarlowCondensed-Regular.ttf",
+    "sha256": "8ad9fd57774dab43d0070712a2498ba90e68f8bddf9137cc46494f979f3a6d0f",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/dm-sans/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/dmsans/OFL.txt",
+    "sha256": "7ec15e79c59bc14b86436a17e5eb7926b46cbcaeb08e1a7e6c110b415e6eb2a2",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/dm-sans/regular.woff2",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf",
+    "sha256": "4146c1de87e477799c03026a04b6f078fcc33a62635c78ce378a03cc4a9ea3d8",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/dm-sans/regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf",
+    "sha256": "f1744ed2f900a9e4ce5b27a9abd6c9cc82889a7852bb6e7cfeefac6106b18c46",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/ibm-plex-mono/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/ibmplexmono/OFL.txt",
+    "sha256": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/ibm-plex-mono/regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/ibmplexmono/IBMPlexMono-Regular.ttf",
+    "sha256": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/instrument-serif/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/instrumentserif/OFL.txt",
+    "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/instrument-serif/regular.woff2",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+    "sha256": "8f2c247cc76d504b5dd19818507f1f4d22d28503afda684a1372b241370ddaed",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/instrument-serif/regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+    "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/work-sans/OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/worksans/OFL.txt",
+    "sha256": "2786ce9d9f2272d1382d3ccb7a6e5887ac87dba5c8dd09266ba1ceb7be16d711",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/work-sans/regular.woff2",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/worksans/WorkSans%5Bwght%5D.ttf",
+    "sha256": "ad72f4b5168a4b1e73d643002ef4d4cefccc64e4c0378c6fd81be31ee159135c",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/work-sans/regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/worksans/WorkSans%5Bwght%5D.ttf",
+    "sha256": "be2cff2b1493f1858fdf34c1964547ecf3ff1496a820e267c93dc5118ab7e0ca",
+    "license": "OFL-1.1"
+  }
+]

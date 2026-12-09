@@ -1,0 +1,39 @@
+{
+  "id": "barlow-work",
+  "name": "Barlow Condensed / Work Sans",
+  "purpose": "Condensed type places a long title within one column group. The body face stays readable in a tight logline.",
+  "genres": [
+    "thriller",
+    "sci-fi",
+    "crime"
+  ],
+  "faces": {
+    "display": {
+      "google": "Barlow Condensed",
+      "canva": "Barlow Condensed",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/barlow-condensed/regular.woff2",
+      "weight": 400,
+      "availability": "Google Fonts specimen; Canva family name and availability unverified."
+    },
+    "body": {
+      "google": "Work Sans",
+      "canva": "Work Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/work-sans/regular.woff2",
+      "weight": 400,
+      "availability": "Google Fonts specimen; Canva family name and availability unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "Preview is the unmodified OFL font. Canva title and availability unverified."
+    }
+  }
+}

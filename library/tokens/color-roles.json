@@ -1,0 +1,10 @@
+{
+  "paper": "Main surface. Carries long reading and quiet between pictures.",
+  "ink": "Primary text and shapes on paper.",
+  "ink-muted": "Supporting captions and labels on paper at the same reading contrast.",
+  "accent": "Spot color for one shift in emphasis. Supports large text and rules on paper.",
+  "accent-ink": "Readable text on an accent surface.",
+  "picture-scrim": "Darkens the clear part of a picture when it carries type.",
+  "ink-on-picture": "Text over a dark scrim. Contrast comes from the composited picture.",
+  "rule": "Thin edges and quiet dividers. It never carries information on its own."
+}

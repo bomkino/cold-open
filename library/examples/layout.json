@@ -1,0 +1,106 @@
+{
+  "id": "room-before-title",
+  "family": "covers",
+  "name": "Room before title",
+  "beat": "cover",
+  "purpose": "Let a single place set the mood before the title.",
+  "rationale": {
+    "beat": "The viewer remembers a place and its mood before reading the title.",
+    "why_this_composition": "A wide still reads as one field. The title has its own paper strip so a replacement picture cannot obscure any letters.",
+    "use_when": "The place says more about the film than a portrait would.",
+    "avoid_when": "The decisive detail needs a tight portrait crop.",
+    "pairs_with": [
+      "short-logline"
+    ],
+    "teaches": "Choose one place and leave the title short.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "title",
+    "wide-still"
+  ],
+  "soul": "The title arrives below an uninterrupted cinema aperture.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "opening-place",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 70
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A wide place seen before anyone speaks."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 82,
+        "w": 156,
+        "h": 18
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 7,
+        "placeholder": "Your film title",
+        "example": "The Pool at Six",
+        "caveat": "Keep the logline for the next page."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.85,
+      2.39
+    ],
+    "focals": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.65,
+        0.5
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the entire image above the title strip."
+  }
+}

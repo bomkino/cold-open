@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { contrast, toHex } from '../src/color/index.ts';
+import { deriveGrid } from '../src/engine/grid.ts';
+import { focalCrop, frameAperture } from '../src/engine/resolve.ts';
+
+const canvas = { width: 1920, height: 1080 };
+const grid = { step: 10, margin: 80, gutter: 40, columns: 12, baseline: 20 };
+
+test('grid columns, pitch and rows derive from the same fine step', () => {
+  assert.deepEqual(deriveGrid(canvas, grid), { ...grid, column: 110, pitch: 150, rows: 46 });
+  assert.throws(() => deriveGrid({ ...canvas, width: 1910 }, grid), /whole fine-grid steps/);
+});
+
+test('a widescreen aperture keeps its exact ratio inside a rectangular grid cell', () => {
+  const frame = frameAperture({ x: 80, y: 80, w: 1760, h: 700 }, { aspect: 2.39, align: 'center', anchor: 'top' });
+  assert.equal(frame.w / frame.h, 2.39);
+  assert.equal(frame.y, 80);
+  assert.ok(Math.abs(frame.x + frame.w / 2 - 960) < 1e-8);
+});
+
+test('picture crop keeps the focal point centered until the source edge is reached', () => {
+  const asset = { width: 900, height: 300 };
+  const aperture = { x: 80, y: 80, w: 240, h: 240 };
+  assert.deepEqual(focalCrop(asset, aperture, [0.5, 0.5]), { x: 300, y: 0, w: 300, h: 300 });
+  assert.deepEqual(focalCrop(asset, aperture, [0.95, 0.5]), { x: 600, y: 0, w: 300, h: 300 });
+});
+
+test('neutral palette endpoints and WCAG contrast are stable', () => {
+  assert.equal(toHex([0, 0, 0]), '#000000');
+  assert.equal(toHex([1, 0, 0]), '#ffffff');
+  assert.equal(contrast('#000000', '#ffffff'), 21);
+  assert.equal(contrast('#ffffff', '#ffffff'), 1);
+});

@@ -1,0 +1,10 @@
+{
+  "revision": "1179807583d55291a13604e30b6affd988d08bb4",
+  "families": [
+    {"id":"barlow-condensed","directory":"barlowcondensed","regular":"BarlowCondensed-Regular.ttf","subset":true},
+    {"id":"dm-sans","directory":"dmsans","regular":"DMSans[opsz,wght].ttf","subset":true},
+    {"id":"ibm-plex-mono","directory":"ibmplexmono","regular":"IBMPlexMono-Regular.ttf","subset":false},
+    {"id":"instrument-serif","directory":"instrumentserif","regular":"InstrumentSerif-Regular.ttf","subset":true},
+    {"id":"work-sans","directory":"worksans","regular":"WorkSans[wght].ttf","subset":true}
+  ]
+}

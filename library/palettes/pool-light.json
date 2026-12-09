@@ -1,0 +1,96 @@
+{
+  "id": "pool-light",
+  "name": "Pool light",
+  "purpose": "Warm concrete against the green-blue of water after closing.",
+  "genres": [
+    "drama",
+    "documentary",
+    "family"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.958,
+        0.019,
+        90
+      ],
+      "ink": [
+        0.19,
+        0.026,
+        167
+      ],
+      "ink-muted": [
+        0.42,
+        0.035,
+        167
+      ],
+      "accent": [
+        0.48,
+        0.115,
+        183
+      ],
+      "accent-ink": [
+        0.982,
+        0.01,
+        90
+      ],
+      "picture-scrim": [
+        0.12,
+        0.012,
+        167
+      ],
+      "ink-on-picture": [
+        0.982,
+        0.01,
+        90
+      ],
+      "rule": [
+        0.66,
+        0.04,
+        167
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.03,
+        167
+      ],
+      "ink": [
+        0.95,
+        0.022,
+        90
+      ],
+      "ink-muted": [
+        0.74,
+        0.038,
+        167
+      ],
+      "accent": [
+        0.78,
+        0.117,
+        183
+      ],
+      "accent-ink": [
+        0.16,
+        0.015,
+        167
+      ],
+      "picture-scrim": [
+        0.12,
+        0.012,
+        167
+      ],
+      "ink-on-picture": [
+        0.982,
+        0.01,
+        90
+      ],
+      "rule": [
+        0.53,
+        0.05,
+        167
+      ]
+    }
+  }
+}

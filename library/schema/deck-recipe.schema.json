@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "deck-recipe",
+  "type": "object",
+  "properties": {
+    "id": {
+      "enum": [
+        "short",
+        "feature",
+        "series",
+        "limited-series",
+        "documentary",
+        "animation",
+        "lookbook",
+        "festival",
+        "proof-of-concept",
+        "one-sheet"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/page"
+      },
+      "minItems": 1
+    },
+    "spares": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/page"
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "pages",
+    "spares"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "page": {
+      "type": "object",
+      "properties": {
+        "beat": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "optional": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "beat",
+        "reason"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

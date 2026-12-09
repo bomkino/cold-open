@@ -1,0 +1,20 @@
+{
+  "id": "short",
+  "name": "Short film",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Give the reader the film title."
+    },
+    {
+      "beat": "logline",
+      "reason": "Name the action and what is at stake."
+    }
+  ],
+  "spares": [
+    {
+      "beat": "divider",
+      "reason": "Mark a change of subject without adding a claim."
+    }
+  ]
+}

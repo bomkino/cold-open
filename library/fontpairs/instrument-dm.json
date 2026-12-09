@@ -1,0 +1,39 @@
+{
+  "id": "instrument-dm",
+  "name": "Instrument Serif / DM Sans",
+  "purpose": "The compact serif lets titles sit large without crowding the frame. Open letterforms keep long text quiet.",
+  "genres": [
+    "drama",
+    "romance",
+    "documentary"
+  ],
+  "faces": {
+    "display": {
+      "google": "Instrument Serif",
+      "canva": "Instrument Serif",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/instrument-serif/regular.woff2",
+      "weight": 400,
+      "availability": "Google Fonts specimen; Canva family name and availability unverified."
+    },
+    "body": {
+      "google": "DM Sans",
+      "canva": "DM Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/dm-sans/regular.woff2",
+      "weight": 400,
+      "availability": "Google Fonts specimen; Canva family name and availability unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "Preview is the unmodified OFL font. Canva title and availability unverified."
+    }
+  }
+}

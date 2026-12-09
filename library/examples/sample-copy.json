@@ -1,0 +1,24 @@
+{
+  "id": "the-pool-at-six",
+  "deckType": "short",
+  "genre": "drama",
+  "title": "The Pool at Six",
+  "blocks": [
+    {
+      "id": "room-title",
+      "beat": "title",
+      "text": "The Pool at Six",
+      "words": 4
+    }
+  ],
+  "raw": "Title: The Pool at Six",
+  "rawExpected": [
+    {
+      "id": "room-title",
+      "beat": "title",
+      "text": "The Pool at Six",
+      "words": 4,
+      "label": "Title"
+    }
+  ]
+}

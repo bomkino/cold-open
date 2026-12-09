@@ -1,0 +1,97 @@
+{
+  "id": "monitor-room",
+  "name": "Monitor room",
+  "purpose": "Silver paper and a warning light borrowed from a control panel.",
+  "genres": [
+    "thriller",
+    "horror",
+    "sci-fi",
+    "crime"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.958,
+        0.019,
+        250
+      ],
+      "ink": [
+        0.19,
+        0.026,
+        252
+      ],
+      "ink-muted": [
+        0.42,
+        0.035,
+        252
+      ],
+      "accent": [
+        0.48,
+        0.115,
+        32
+      ],
+      "accent-ink": [
+        0.982,
+        0.01,
+        250
+      ],
+      "picture-scrim": [
+        0.12,
+        0.012,
+        252
+      ],
+      "ink-on-picture": [
+        0.982,
+        0.01,
+        250
+      ],
+      "rule": [
+        0.66,
+        0.04,
+        252
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.03,
+        252
+      ],
+      "ink": [
+        0.95,
+        0.022,
+        250
+      ],
+      "ink-muted": [
+        0.74,
+        0.038,
+        252
+      ],
+      "accent": [
+        0.78,
+        0.117,
+        32
+      ],
+      "accent-ink": [
+        0.16,
+        0.015,
+        252
+      ],
+      "picture-scrim": [
+        0.12,
+        0.012,
+        252
+      ],
+      "ink-on-picture": [
+        0.982,
+        0.01,
+        250
+      ],
+      "rule": [
+        0.53,
+        0.05,
+        252
+      ]
+    }
+  }
+}
