@@ -47,3 +47,45 @@
 ## 2026-12-09 17:53
 
 > No. I want an overwhelming bank that is also fucking strong. I want both. 12 hours is more than enough to get it.
+
+## 2026-12-09 17:58
+
+> Be outrageous and ambitious.
+>
+> 100x this.
+>
+> Imagine cold open is all you need to take your stupid writing to Canva. And then, just add images there. And you're good.
+>
+> And you have options. And sub options.
+>
+> And it's so deeply, deeply, deeply thoughtful. It has thought of everything.
+>
+> Every permutation and combination.
+>
+> And it's done such a banger job at it all.
+>
+> Use the models more smartly. Get Astra 6.2 to think of ideas. Sol 6.2 to execute and search. And Astra 6.2 to sniper critique. Makes sense, right?
+>
+> And be outrageous.
+>
+> Also, do you want to ask it to spawn a secondary chat (6.2 sol high) and write image prompts for placeholder images for every slide. And then multiple sub agents or chats to create these images in parallel?
+>
+> Minmax. 80-20.
+>
+> Go for greatness.
+>
+> Push for 100x.
+>
+> It's all possible.
+>
+> Just need to be outrageous and insane.
+>
+> And the quality needs to be insane without circlejerking or masturbation or overcooking.
+
+## 2026-12-09 17:59
+
+> By 100x I meant our ambition. Our outlook. Our output. Our outrageousness.
+
+## 2026-12-09 18:00
+
+> And no double passes on a single image. No overcooking. It causes the images to get super ugly. So best use of ChatGPT images.
