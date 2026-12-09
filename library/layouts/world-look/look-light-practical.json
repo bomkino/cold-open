@@ -124,16 +124,12 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the room and the practical together. Put the heading beside its lighting note and keep both native apertures.",
+    "rule": "Let the room establish where the light falls before showing the source in detail. Keep that order in the reading band and retain both native apertures.",
     "arrangements": [
       {
         "id": "one-reading-band",
         "name": "Whole room and detail on one line",
-        "why": "Set the source next to the room and keep the light note just below.",
+        "why": "Start with the room on the left, bring the source in on the right, and keep the light note beneath them in the same reading order.",
         "layers": [
           {
             "id": "room-with-source",
@@ -141,15 +137,16 @@
               "x": 8,
               "y": 25,
               "w": 96,
-              "h": 54
-            }
+              "h": 52
+            },
+            "align": "left"
           },
           {
             "id": "practical-detail",
             "box": {
-              "x": 110,
+              "x": 118,
               "y": 25,
-              "w": 74,
+              "w": 66,
               "h": 48
             }
           },
@@ -182,7 +179,7 @@
             "id": "room-with-source",
             "box": {
               "x": 8,
-              "y": 14,
+              "y": 12,
               "w": 103,
               "h": 58
             }
@@ -190,28 +187,29 @@
           {
             "id": "practical-detail",
             "box": {
-              "x": 119,
-              "y": 13,
-              "w": 65,
-              "h": 39
-            }
+              "x": 115,
+              "y": 19,
+              "w": 69,
+              "h": 30
+            },
+            "align": "left"
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 119,
-              "y": 55,
-              "w": 65,
-              "h": 16
+              "x": 115,
+              "y": 50,
+              "w": 69,
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 119,
-              "y": 72,
-              "w": 65,
-              "h": 31
+              "x": 115,
+              "y": 66,
+              "w": 69,
+              "h": 40
             }
           }
         ]
@@ -341,6 +339,95 @@
               "y": 23,
               "w": 168,
               "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "detail-at-the-foot",
+        "name": "Small source at the end of the page",
+        "why": "Let the room's light fill the page first. Keep the production note on its edge and leave the source at the lower-right finish.",
+        "layers": [
+          {
+            "id": "room-with-source",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 112,
+              "h": 53
+            },
+            "align": "left"
+          },
+          {
+            "id": "practical-detail",
+            "box": {
+              "x": 125,
+              "y": 64,
+              "w": 59,
+              "h": 40
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 112,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 77,
+              "w": 112,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "note-between-views",
+        "name": "The note before the source",
+        "why": "Frame the whole room first. On the right, give the source a distinct second entrance below the note that describes it.",
+        "layers": [
+          {
+            "id": "room-with-source",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 101,
+              "h": 61
+            },
+            "align": "left"
+          },
+          {
+            "id": "practical-detail",
+            "box": {
+              "x": 114,
+              "y": 70,
+              "w": 70,
+              "h": 34
+            },
+            "align": "left"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 114,
+              "y": 10,
+              "w": 70,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 114,
+              "y": 29,
+              "w": 70,
+              "h": 39
             }
           }
         ]

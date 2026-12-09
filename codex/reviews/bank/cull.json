@@ -1,9 +1,9 @@
 {
-  "masters": 175,
-  "proposed": 9837,
-  "kept": 1452,
-  "rejected": 8385,
-  "typesChecked": 1950696,
+  "masters": 180,
+  "proposed": 9742,
+  "kept": 1482,
+  "rejected": 8260,
+  "typesChecked": 1935911,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -7507,84 +7507,56 @@
     },
     {
       "master": "cover-title-on-color",
-      "proposed": 62,
+      "proposed": 20,
       "kept": [
         {
-          "id": "cover-title-on-color.m1o-opening-line-over-a-credit",
-          "score": 100.72
+          "id": "cover-title-on-color.m1o-long-register-at-the-foot",
+          "score": 95.94
+        },
+        {
+          "id": "cover-title-on-color.o-long-register-at-the-foot",
+          "score": 95.94
         },
         {
           "id": "cover-title-on-color.m1o-two-lines-in-one-field",
-          "score": 100.58
+          "score": 94.69
         },
         {
-          "id": "cover-title-on-color.m1o-name-held-in-the-middle",
-          "score": 99.89
-        },
-        {
-          "id": "cover-title-on-color.o-floating-impression",
-          "score": 99.89
-        },
-        {
-          "id": "cover-title-on-color.o-name-held-in-the-middle",
-          "score": 99.89
-        },
-        {
-          "id": "cover-title-on-color.m1o-long-register-at-the-foot",
-          "score": 95.67
-        },
-        {
-          "id": "cover-title-on-color.m1",
-          "score": 95.56
+          "id": "cover-title-on-color.o-two-lines-in-one-field",
+          "score": 94.69
         },
         {
           "id": "cover-title-on-color.m1o-impression-in-the-opening-corner",
-          "score": 94.91
+          "score": 94.37
+        },
+        {
+          "id": "cover-title-on-color.o-impression-in-the-opening-corner",
+          "score": 94.37
+        },
+        {
+          "id": "cover-title-on-color.m1o-opening-line-over-a-credit",
+          "score": 94.35
+        },
+        {
+          "id": "cover-title-on-color.o-opening-line-over-a-credit",
+          "score": 94.35
+        },
+        {
+          "id": "cover-title-on-color.m1",
+          "score": 94.13
+        },
+        {
+          "id": "cover-title-on-color.m1o-floating-impression",
+          "score": 93.07
+        },
+        {
+          "id": "cover-title-on-color.o-floating-impression",
+          "score": 93.07
         }
       ],
       "rejected": [
         {
-          "id": "cover-title-on-color.d1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "cover-title-on-color.m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d0m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1o-floating-impression",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1o-impression-in-the-opening-corner",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1o-long-register-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1o-name-held-in-the-middle",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1o-opening-line-over-a-credit",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1o-two-lines-in-one-field",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -7612,151 +7584,11 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "cover-title-on-color.m1o-floating-impression",
-          "reason": "Identical layer geometry and styling."
+          "id": "cover-title-on-color.m1o-name-held-in-the-middle",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
-          "id": "cover-title-on-color.d0m0o-floating-impression",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d0m0o-impression-in-the-opening-corner",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d0m0o-long-register-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d0m0o-name-held-in-the-middle",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d0m0o-opening-line-over-a-credit",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d0m0o-two-lines-in-one-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m0o-floating-impression",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m0o-impression-in-the-opening-corner",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m0o-long-register-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m0o-name-held-in-the-middle",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m0o-opening-line-over-a-credit",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m0o-two-lines-in-one-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m1o-floating-impression",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m1o-impression-in-the-opening-corner",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m1o-long-register-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m1o-name-held-in-the-middle",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m1o-opening-line-over-a-credit",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.d1m1o-two-lines-in-one-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-title-on-color.o-opening-line-over-a-credit",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-opening-line-over-a-credit."
-        },
-        {
-          "id": "cover-title-on-color.o-two-lines-in-one-field",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-two-lines-in-one-field."
-        },
-        {
-          "id": "cover-title-on-color.d0m1o-opening-line-over-a-credit",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-opening-line-over-a-credit."
-        },
-        {
-          "id": "cover-title-on-color.d0o-opening-line-over-a-credit",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-opening-line-over-a-credit."
-        },
-        {
-          "id": "cover-title-on-color.d0m1o-floating-impression",
-          "reason": "Thumbnail too close to cover-title-on-color.o-floating-impression."
-        },
-        {
-          "id": "cover-title-on-color.d0o-floating-impression",
-          "reason": "Thumbnail too close to cover-title-on-color.o-floating-impression."
-        },
-        {
-          "id": "cover-title-on-color.d0m1o-name-held-in-the-middle",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-name-held-in-the-middle."
-        },
-        {
-          "id": "cover-title-on-color.d0o-name-held-in-the-middle",
-          "reason": "Thumbnail too close to cover-title-on-color.o-name-held-in-the-middle."
-        },
-        {
-          "id": "cover-title-on-color.d0m1o-two-lines-in-one-field",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-two-lines-in-one-field."
-        },
-        {
-          "id": "cover-title-on-color.d0o-two-lines-in-one-field",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-two-lines-in-one-field."
-        },
-        {
-          "id": "cover-title-on-color.o-long-register-at-the-foot",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-long-register-at-the-foot."
-        },
-        {
-          "id": "cover-title-on-color.d0m1o-long-register-at-the-foot",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-long-register-at-the-foot."
-        },
-        {
-          "id": "cover-title-on-color.d0o-long-register-at-the-foot",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-long-register-at-the-foot."
-        },
-        {
-          "id": "cover-title-on-color.d0m1o-impression-in-the-opening-corner",
-          "reason": "Thumbnail too close to cover-title-on-color.m1o-impression-in-the-opening-corner."
-        },
-        {
-          "id": "cover-title-on-color.d0o-impression-in-the-opening-corner",
-          "reason": "Thumbnail too close to cover-title-on-color.o-impression-in-the-opening-corner."
-        },
-        {
-          "id": "cover-title-on-color.d0",
-          "reason": "Thumbnail too close to cover-title-on-color."
-        },
-        {
-          "id": "cover-title-on-color.d0m1",
-          "reason": "Thumbnail too close to cover-title-on-color.m1."
-        },
-        {
-          "id": "cover-title-on-color.o-impression-in-the-opening-corner",
+          "id": "cover-title-on-color.o-name-held-in-the-middle",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -9959,45 +9791,45 @@
       "kept": [
         {
           "id": "ask-with-room.o-heading-rail",
-          "score": 105.19
-        },
-        {
-          "id": "ask-with-room.o-proposal-on-the-left-title-on-the-right",
-          "score": 104.51
-        },
-        {
-          "id": "ask-with-room.o-actions-near-the-entry",
-          "score": 103.75
-        },
-        {
-          "id": "ask-with-room.o-inset-page",
-          "score": 101.56
+          "score": 101.75
         },
         {
           "id": "ask-with-room.o-ask-beside-a-date",
-          "score": 99.47
-        },
-        {
-          "id": "ask-with-room.o-invitation-at-outer-edge",
-          "score": 99.3
+          "score": 99.44
         },
         {
           "id": "ask-with-room.o-answer-before-heading",
-          "score": 98.92
+          "score": 97.76
         },
         {
-          "id": "ask-with-room.o-invitation-at-the-foot",
-          "score": 98.02
+          "id": "ask-with-room.o-direct-request-centered",
+          "score": 97.55
+        },
+        {
+          "id": "ask-with-room.o-invitation-at-outer-edge",
+          "score": 97.5
+        },
+        {
+          "id": "ask-with-room.o-actions-near-the-entry",
+          "score": 97.03
+        },
+        {
+          "id": "ask-with-room.o-inset-page",
+          "score": 95.53
+        },
+        {
+          "id": "ask-with-room.o-reading-edge",
+          "score": 94.91
         }
       ],
       "rejected": [
         {
-          "id": "ask-with-room.o-direct-request-centered",
-          "reason": "Thumbnail too close to ask-with-room.o-actions-near-the-entry."
+          "id": "ask-with-room.o-proposal-on-the-left-title-on-the-right",
+          "reason": "Thumbnail too close to ask-with-room."
         },
         {
-          "id": "ask-with-room.o-reading-edge",
-          "reason": "Thumbnail too close to ask-with-room."
+          "id": "ask-with-room.o-invitation-at-the-foot",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
           "id": "ask-with-room.o-ask-holds-low-right",
@@ -10394,28 +10226,64 @@
       ]
     },
     {
+      "master": "comparison-four-uses",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "comparison-four-uses.o-pair-against-pair",
+          "score": 104.49
+        },
+        {
+          "id": "comparison-four-uses.o-begin-beside-a-whole-note",
+          "score": 104.38
+        },
+        {
+          "id": "comparison-four-uses.o-close-on-one-work",
+          "score": 104.16
+        },
+        {
+          "id": "comparison-four-uses.o-high-left-low-right",
+          "score": 104.14
+        },
+        {
+          "id": "comparison-four-uses.o-a-full-reading-register",
+          "score": 103.02
+        }
+      ],
+      "rejected": [
+        {
+          "id": "comparison-four-uses.o-a-later-pair-enters",
+          "reason": "Thumbnail too close to comparison-four-uses.o-high-left-low-right."
+        },
+        {
+          "id": "comparison-four-uses.o-pairs-on-a-spine",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
       "master": "comparison-one-axis",
       "proposed": 13,
       "kept": [
         {
-          "id": "comparison-one-axis.o-opposite-bank",
-          "score": 106.94
-        },
-        {
           "id": "comparison-one-axis.o-opposed-entries",
-          "score": 105.01
+          "score": 108.33
         },
         {
-          "id": "comparison-one-axis.o-both-from-the-same-edge",
-          "score": 104.32
-        },
-        {
-          "id": "comparison-one-axis.o-three-reading-rungs",
-          "score": 104.14
+          "id": "comparison-one-axis.o-opposite-bank",
+          "score": 105.45
         },
         {
           "id": "comparison-one-axis.o-statement-and-titles",
-          "score": 102.89
+          "score": 103.32
+        },
+        {
+          "id": "comparison-one-axis.o-three-reading-rungs",
+          "score": 101.7
+        },
+        {
+          "id": "comparison-one-axis.o-both-from-the-same-edge",
+          "score": 101.54
         }
       ],
       "rejected": [
@@ -10449,6 +10317,78 @@
         },
         {
           "id": "comparison-one-axis.o-notes-in-the-center",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "comparison-six-register",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "comparison-six-register.o-a-single-index",
+          "score": 104.12
+        },
+        {
+          "id": "comparison-six-register.o-first-pair-at-the-edge",
+          "score": 104.08
+        },
+        {
+          "id": "comparison-six-register.o-two-cue-threes",
+          "score": 103.9
+        },
+        {
+          "id": "comparison-six-register.o-last-reference-leads-onward",
+          "score": 103.35
+        },
+        {
+          "id": "comparison-six-register.o-small-step-across-the-record",
+          "score": 102.85
+        }
+      ],
+      "rejected": [
+        {
+          "id": "comparison-six-register.o-two-stacked-registries",
+          "reason": "Thumbnail too close to comparison-six-register."
+        },
+        {
+          "id": "comparison-six-register.o-a-title-beside-the-register",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "comparison-three-choices",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "comparison-three-choices.o-strongest-first",
+          "score": 106.61
+        },
+        {
+          "id": "comparison-three-choices.o-a-third-that-changes-it",
+          "score": 103.65
+        },
+        {
+          "id": "comparison-three-choices.o-three-equal-entries",
+          "score": 103.4
+        },
+        {
+          "id": "comparison-three-choices.o-left-pair-and-right-reply",
+          "score": 103.23
+        },
+        {
+          "id": "comparison-three-choices.o-one-title-spine",
+          "score": 99.29
+        },
+        {
+          "id": "comparison-three-choices.o-entries-in-three-turns",
+          "score": 99.1
+        }
+      ],
+      "rejected": [
+        {
+          "id": "comparison-three-choices.o-a-deep-reference-ledger",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -11911,31 +11851,31 @@
       "kept": [
         {
           "id": "creator-open-letter.d2o-reading-edge",
-          "score": 106.2
+          "score": 105.14
         },
         {
-          "id": "creator-open-letter.d2o-heading-rail",
-          "score": 104
-        },
-        {
-          "id": "creator-open-letter.d2o-one-letter-standing-measure",
-          "score": 103.24
+          "id": "creator-open-letter.o-heading-rail",
+          "score": 104.29
         },
         {
           "id": "creator-open-letter.d2o-inset-page",
-          "score": 102.13
+          "score": 101.6
+        },
+        {
+          "id": "creator-open-letter.d2o-one-letter-standing-measure",
+          "score": 101.56
         },
         {
           "id": "creator-open-letter.d2o-a-note-after-the-pause",
-          "score": 97.88
-        },
-        {
-          "id": "creator-open-letter.d0o-inset-page",
-          "score": 96.49
+          "score": 98.34
         },
         {
           "id": "creator-open-letter.d2o-a-note-with-a-standing-heading",
-          "score": 96.42
+          "score": 97.78
+        },
+        {
+          "id": "creator-open-letter.d0o-inset-page",
+          "score": 96.21
         }
       ],
       "rejected": [
@@ -11968,28 +11908,32 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "creator-open-letter.o-heading-rail",
-          "reason": "Thumbnail too close to creator-open-letter.d2o-heading-rail."
+          "id": "creator-open-letter.d2o-heading-rail",
+          "reason": "Identical layer geometry and styling."
+        },
+        {
+          "id": "creator-open-letter.d0o-a-note-after-the-pause",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "creator-open-letter.d2",
           "reason": "Thumbnail too close to creator-open-letter."
         },
         {
-          "id": "creator-open-letter.o-one-letter-standing-measure",
-          "reason": "Thumbnail too close to creator-open-letter.d2o-one-letter-standing-measure."
-        },
-        {
           "id": "creator-open-letter.d0o-heading-rail",
-          "reason": "Thumbnail too close to creator-open-letter.d2o-heading-rail."
-        },
-        {
-          "id": "creator-open-letter.o-inset-page",
-          "reason": "Thumbnail too close to creator-open-letter.d2o-inset-page."
+          "reason": "Thumbnail too close to creator-open-letter.o-heading-rail."
         },
         {
           "id": "creator-open-letter.o-reading-edge",
           "reason": "Thumbnail too close to creator-open-letter.d2o-reading-edge."
+        },
+        {
+          "id": "creator-open-letter.o-one-letter-standing-measure",
+          "reason": "Thumbnail too close to creator-open-letter.d2o-one-letter-standing-measure."
+        },
+        {
+          "id": "creator-open-letter.o-inset-page",
+          "reason": "Thumbnail too close to creator-open-letter.d2o-inset-page."
         },
         {
           "id": "creator-open-letter.d0o-one-letter-standing-measure",
@@ -12010,10 +11954,6 @@
         {
           "id": "creator-open-letter.d0",
           "reason": "Thumbnail too close to creator-open-letter."
-        },
-        {
-          "id": "creator-open-letter.d0o-a-note-after-the-pause",
-          "reason": "Thumbnail too close to creator-open-letter.d2o-a-note-after-the-pause."
         },
         {
           "id": "creator-open-letter.d0o-reading-edge",
@@ -17190,10 +17130,6 @@
       "proposed": 27,
       "kept": [
         {
-          "id": "series-episode-two-tracks.o-facing-two-readings",
-          "score": 119.31
-        },
-        {
           "id": "series-episode-two-tracks.o-the-broader-reply",
           "score": 119.13
         },
@@ -17204,6 +17140,10 @@
         {
           "id": "series-episode-two-tracks.d2o-tracks-in-parallel",
           "score": 118.31
+        },
+        {
+          "id": "series-episode-two-tracks.d0o-facing-two-readings",
+          "score": 114.14
         },
         {
           "id": "series-episode-two-tracks.d2o-title-on-the-turn",
@@ -17244,12 +17184,16 @@
           "reason": "Identical layer geometry and styling."
         },
         {
+          "id": "series-episode-two-tracks.o-facing-two-readings",
+          "reason": "Fit: second-thread/L/libre-baskerville, 14.2 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "series-episode-two-tracks.o-two-wide-tracks",
           "reason": "Fit: second-thread/L/libre-baskerville, 5.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "series-episode-two-tracks.d2o-facing-two-readings",
-          "reason": "Thumbnail too close to series-episode-two-tracks.o-facing-two-readings."
+          "reason": "Fit: second-thread/L/libre-baskerville, 14.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "series-episode-two-tracks.d0",
@@ -17266,10 +17210,6 @@
         {
           "id": "series-episode-two-tracks.o-tracks-in-parallel",
           "reason": "Thumbnail too close to series-episode-two-tracks.d2o-tracks-in-parallel."
-        },
-        {
-          "id": "series-episode-two-tracks.d0o-facing-two-readings",
-          "reason": "Thumbnail too close to series-episode-two-tracks.o-facing-two-readings."
         },
         {
           "id": "series-episode-two-tracks.d2",
@@ -18406,48 +18346,40 @@
       "proposed": 20,
       "kept": [
         {
-          "id": "appendix-with-room.m1o-source-on-the-fold",
-          "score": 108.84
-        },
-        {
-          "id": "appendix-with-room.o-source-on-the-fold",
-          "score": 108.84
-        },
-        {
-          "id": "appendix-with-room.m1o-reading-edge",
-          "score": 107.75
-        },
-        {
-          "id": "appendix-with-room.o-reading-edge",
-          "score": 107.75
-        },
-        {
           "id": "appendix-with-room.m1o-source-at-the-spine",
-          "score": 106.22
+          "score": 103.24
         },
         {
           "id": "appendix-with-room.o-source-at-the-spine",
-          "score": 106.22
-        },
-        {
-          "id": "appendix-with-room.m1o-indexed-reference",
-          "score": 105.97
-        },
-        {
-          "id": "appendix-with-room.o-indexed-reference",
-          "score": 105.97
+          "score": 103.24
         },
         {
           "id": "appendix-with-room.m1o-inset-page",
-          "score": 105.66
+          "score": 102.61
         },
         {
           "id": "appendix-with-room.o-inset-page",
-          "score": 105.66
+          "score": 102.61
         },
         {
           "id": "appendix-with-room.m1",
-          "score": 102.14
+          "score": 100.94
+        },
+        {
+          "id": "appendix-with-room.m1o-heading-rail",
+          "score": 99.88
+        },
+        {
+          "id": "appendix-with-room.o-heading-rail",
+          "score": 99.88
+        },
+        {
+          "id": "appendix-with-room.m1o-reading-edge",
+          "score": 99.39
+        },
+        {
+          "id": "appendix-with-room.o-reading-edge",
+          "score": 99.39
         }
       ],
       "rejected": [
@@ -18480,11 +18412,19 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "appendix-with-room.m1o-heading-rail",
+          "id": "appendix-with-room.o-source-on-the-fold",
+          "reason": "page-heading collides with evidence-title."
+        },
+        {
+          "id": "appendix-with-room.m1o-source-on-the-fold",
+          "reason": "page-heading collides with evidence-title."
+        },
+        {
+          "id": "appendix-with-room.m1o-indexed-reference",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
-          "id": "appendix-with-room.o-heading-rail",
+          "id": "appendix-with-room.o-indexed-reference",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -19678,24 +19618,28 @@
       "proposed": 23,
       "kept": [
         {
-          "id": "story-before-dawn.d2o-heading-rail",
-          "score": 107.43
+          "id": "story-before-dawn.d2o-timing-in-the-margin",
+          "score": 111.99
+        },
+        {
+          "id": "story-before-dawn.o-heading-rail",
+          "score": 106.81
         },
         {
           "id": "story-before-dawn.d0o-timing-in-the-margin",
-          "score": 103.55
+          "score": 104.39
+        },
+        {
+          "id": "story-before-dawn.d2o-reading-edge",
+          "score": 104.09
         },
         {
           "id": "story-before-dawn.d2o-inset-page",
-          "score": 102.13
+          "score": 102.58
         },
         {
           "id": "story-before-dawn.d2o-read-from-the-foot",
-          "score": 102.09
-        },
-        {
-          "id": "story-before-dawn.o-reading-edge",
-          "score": 98.9
+          "score": 102.31
         }
       ],
       "rejected": [
@@ -19724,27 +19668,27 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "story-before-dawn.d2o-timing-in-the-margin",
+          "id": "story-before-dawn.d2o-heading-rail",
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "story-before-dawn.o-heading-rail",
-          "reason": "Thumbnail too close to story-before-dawn.d2o-heading-rail."
+          "id": "story-before-dawn.d0o-inset-page",
+          "reason": "Fit: main-copy/L/public-sans, 12.4 px overflow, 0 missing glyphs."
         },
         {
-          "id": "story-before-dawn.d2",
-          "reason": "Thumbnail too close to story-before-dawn."
+          "id": "story-before-dawn.d0o-read-from-the-foot",
+          "reason": "Fit: main-copy/L/lora, 32.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "story-before-dawn.d0o-reading-edge",
+          "reason": "Fit: main-copy/L/lora, 23.6 px overflow, 0 missing glyphs."
         },
         {
           "id": "story-before-dawn.o-timing-in-the-margin",
-          "reason": "Thumbnail too close to story-before-dawn.d2o-heading-rail."
+          "reason": "Thumbnail too close to story-before-dawn.d2o-timing-in-the-margin."
         },
         {
-          "id": "story-before-dawn.d0o-heading-rail",
-          "reason": "Thumbnail too close to story-before-dawn.d2o-heading-rail."
-        },
-        {
-          "id": "story-before-dawn.d2o-reading-edge",
+          "id": "story-before-dawn.d2",
           "reason": "Thumbnail too close to story-before-dawn."
         },
         {
@@ -19752,75 +19696,59 @@
           "reason": "Thumbnail too close to story-before-dawn.d2o-read-from-the-foot."
         },
         {
-          "id": "story-before-dawn.o-inset-page",
-          "reason": "Thumbnail too close to story-before-dawn.d2o-inset-page."
+          "id": "story-before-dawn.d0o-heading-rail",
+          "reason": "Thumbnail too close to story-before-dawn.o-heading-rail."
         },
         {
-          "id": "story-before-dawn.d0o-read-from-the-foot",
-          "reason": "Thumbnail too close to story-before-dawn.d2o-read-from-the-foot."
+          "id": "story-before-dawn.o-reading-edge",
+          "reason": "Thumbnail too close to story-before-dawn.d2o-reading-edge."
         },
         {
           "id": "story-before-dawn.d0",
           "reason": "Thumbnail too close to story-before-dawn."
         },
         {
-          "id": "story-before-dawn.d0o-reading-edge",
-          "reason": "Thumbnail too close to story-before-dawn.o-reading-edge."
-        },
-        {
-          "id": "story-before-dawn.d0o-inset-page",
+          "id": "story-before-dawn.o-inset-page",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
     },
     {
       "master": "story-brief-synopsis",
-      "proposed": 59,
+      "proposed": 27,
       "kept": [
-        {
-          "id": "story-brief-synopsis.d2m1o-one-narrow-synopsis",
-          "score": 105.76
-        },
-        {
-          "id": "story-brief-synopsis.d2m1o-inset-overview",
-          "score": 103.22
-        },
-        {
-          "id": "story-brief-synopsis.d2o-inset-overview",
-          "score": 103.22
-        },
         {
           "id": "story-brief-synopsis.d2o-wide-title-card",
           "score": 102.6
         },
         {
-          "id": "story-brief-synopsis.d2m1o-one-paragraph-at-the-foot",
-          "score": 99.8
+          "id": "story-brief-synopsis.d2o-inset-overview",
+          "score": 100.32
         },
         {
           "id": "story-brief-synopsis.d2o-one-paragraph-at-the-foot",
           "score": 99.8
+        },
+        {
+          "id": "story-brief-synopsis.d2o-one-narrow-synopsis",
+          "score": 99.51
+        },
+        {
+          "id": "story-brief-synopsis.d2o-overview-under-the-fold",
+          "score": 97.7
+        },
+        {
+          "id": "story-brief-synopsis.d2o-overview-in-the-margin",
+          "score": 97.68
+        },
+        {
+          "id": "story-brief-synopsis.o-one-narrow-synopsis",
+          "score": 97.65
         }
       ],
       "rejected": [
         {
           "id": "story-brief-synopsis.d1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d0m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m1",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -19836,164 +19764,44 @@
           "reason": "Identical layer geometry and styling."
         },
         {
+          "id": "story-brief-synopsis.d1o-overview-in-the-margin",
+          "reason": "Identical layer geometry and styling."
+        },
+        {
+          "id": "story-brief-synopsis.d1o-overview-under-the-fold",
+          "reason": "Identical layer geometry and styling."
+        },
+        {
           "id": "story-brief-synopsis.d1o-wide-title-card",
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "story-brief-synopsis.d2m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.m0o-inset-overview",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.m0o-one-narrow-synopsis",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.m0o-one-paragraph-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.m0o-wide-title-card",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.m1o-one-narrow-synopsis",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.m1o-wide-title-card",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d0m0o-inset-overview",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d0m0o-one-narrow-synopsis",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d0m0o-one-paragraph-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d0m0o-wide-title-card",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d0m1o-wide-title-card",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m0o-inset-overview",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m0o-one-narrow-synopsis",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m0o-one-paragraph-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m0o-wide-title-card",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m1o-inset-overview",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m1o-one-narrow-synopsis",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m1o-one-paragraph-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d1m1o-wide-title-card",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d2m0o-inset-overview",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d2m0o-one-narrow-synopsis",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d2m0o-one-paragraph-at-the-foot",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d2m0o-wide-title-card",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d2m1o-wide-title-card",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "story-brief-synopsis.d0o-inset-overview",
-          "reason": "Fit: brief-overview/L/libre-baskerville, 5.5 px overflow, 0 missing glyphs."
+          "id": "story-brief-synopsis.d0o-one-narrow-synopsis",
+          "reason": "Fit: brief-overview/L/libre-baskerville, 85.0 px overflow, 0 missing glyphs."
         },
         {
           "id": "story-brief-synopsis.d0o-one-paragraph-at-the-foot",
           "reason": "Fit: brief-overview/L/libre-baskerville, 26.6 px overflow, 0 missing glyphs."
         },
         {
+          "id": "story-brief-synopsis.d0o-overview-in-the-margin",
+          "reason": "Fit: brief-overview/L/libre-baskerville, 15.0 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "story-brief-synopsis.d0o-overview-under-the-fold",
+          "reason": "Fit: brief-overview/L/libre-baskerville, 56.1 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "story-brief-synopsis.d0o-wide-title-card",
           "reason": "Fit: brief-overview/L/libre-baskerville, 6.6 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "story-brief-synopsis.d0m1o-inset-overview",
-          "reason": "Fit: brief-overview/L/libre-baskerville, 5.5 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "story-brief-synopsis.d0m1o-one-paragraph-at-the-foot",
-          "reason": "Fit: brief-overview/L/libre-baskerville, 26.6 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "story-brief-synopsis.d2o-one-narrow-synopsis",
-          "reason": "Thumbnail too close to story-brief-synopsis.d2m1o-one-narrow-synopsis."
-        },
-        {
-          "id": "story-brief-synopsis.o-one-narrow-synopsis",
-          "reason": "Thumbnail too close to story-brief-synopsis.d2m1o-one-narrow-synopsis."
-        },
-        {
-          "id": "story-brief-synopsis.m1o-inset-overview",
-          "reason": "Thumbnail too close to story-brief-synopsis.d2m1o-inset-overview."
-        },
-        {
-          "id": "story-brief-synopsis.o-inset-overview",
-          "reason": "Thumbnail too close to story-brief-synopsis.d2o-inset-overview."
         },
         {
           "id": "story-brief-synopsis.d2",
           "reason": "Thumbnail too close to story-brief-synopsis."
         },
         {
-          "id": "story-brief-synopsis.d2m1",
-          "reason": "Thumbnail too close to story-brief-synopsis."
-        },
-        {
           "id": "story-brief-synopsis.o-wide-title-card",
           "reason": "Thumbnail too close to story-brief-synopsis.d2o-wide-title-card."
-        },
-        {
-          "id": "story-brief-synopsis.m1",
-          "reason": "Thumbnail too close to story-brief-synopsis."
-        },
-        {
-          "id": "story-brief-synopsis.m1o-one-paragraph-at-the-foot",
-          "reason": "Thumbnail too close to story-brief-synopsis.d2m1o-one-paragraph-at-the-foot."
         },
         {
           "id": "story-brief-synopsis.o-one-paragraph-at-the-foot",
@@ -20004,15 +19812,19 @@
           "reason": "Thumbnail too close to story-brief-synopsis."
         },
         {
-          "id": "story-brief-synopsis.d0m1o-one-narrow-synopsis",
-          "reason": "Thumbnail too close to story-brief-synopsis.d2m1o-one-narrow-synopsis."
+          "id": "story-brief-synopsis.o-overview-under-the-fold",
+          "reason": "Thumbnail too close to story-brief-synopsis.d2o-overview-under-the-fold."
         },
         {
-          "id": "story-brief-synopsis.d0o-one-narrow-synopsis",
-          "reason": "Thumbnail too close to story-brief-synopsis.d2m1o-one-narrow-synopsis."
+          "id": "story-brief-synopsis.o-overview-in-the-margin",
+          "reason": "Thumbnail too close to story-brief-synopsis.d2o-overview-in-the-margin."
         },
         {
-          "id": "story-brief-synopsis.d0m1",
+          "id": "story-brief-synopsis.o-inset-overview",
+          "reason": "Thumbnail too close to story-brief-synopsis.d2o-inset-overview."
+        },
+        {
+          "id": "story-brief-synopsis.d0o-inset-overview",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -23783,264 +23595,72 @@
     },
     {
       "master": "wild-the-door-stays-closed",
-      "proposed": 31,
+      "proposed": 7,
       "kept": [
         {
-          "id": "wild-the-door-stays-closed.d2o-above-the-account",
-          "score": 105.43
+          "id": "wild-the-door-stays-closed.o-corner-kept-closed",
+          "score": 97.22
         },
         {
-          "id": "wild-the-door-stays-closed.d2o-corner-kept-closed",
-          "score": 103.04
+          "id": "wild-the-door-stays-closed.o-narrow-withheld-edge",
+          "score": 96.79
         },
         {
-          "id": "wild-the-door-stays-closed.d2o-narrow-withheld-edge",
-          "score": 101.14
+          "id": "wild-the-door-stays-closed.o-withheld-left-of-the-line",
+          "score": 95.53
         },
         {
-          "id": "wild-the-door-stays-closed.d2o-seam-opens-under-the-title",
-          "score": 99.1
+          "id": "wild-the-door-stays-closed.o-seam-opens-under-the-title",
+          "score": 95.41
         },
         {
-          "id": "wild-the-door-stays-closed.d2o-closed-at-the-floor",
-          "score": 98.06
+          "id": "wild-the-door-stays-closed.o-above-the-account",
+          "score": 95.12
         },
         {
           "id": "wild-the-door-stays-closed.o-closing-rectangle-inset",
-          "score": 94.86
+          "score": 93.63
         }
       ],
       "rejected": [
         {
-          "id": "wild-the-door-stays-closed.d1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d1o-above-the-account",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d1o-closed-at-the-floor",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d1o-closing-rectangle-inset",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d1o-corner-kept-closed",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d1o-narrow-withheld-edge",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d1o-seam-opens-under-the-title",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d1o-withheld-left-of-the-line",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d2o-withheld-left-of-the-line",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d0o-closing-rectangle-inset",
-          "reason": "Fit: main-copy/L/public-sans, 6.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-the-door-stays-closed.o-above-the-account",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-above-the-account."
-        },
-        {
-          "id": "wild-the-door-stays-closed.o-corner-kept-closed",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-corner-kept-closed."
-        },
-        {
-          "id": "wild-the-door-stays-closed.o-narrow-withheld-edge",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-narrow-withheld-edge."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d2",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d0o-above-the-account",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-above-the-account."
-        },
-        {
-          "id": "wild-the-door-stays-closed.o-seam-opens-under-the-title",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-seam-opens-under-the-title."
-        },
-        {
           "id": "wild-the-door-stays-closed.o-closed-at-the-floor",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-closed-at-the-floor."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d0o-corner-kept-closed",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-corner-kept-closed."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d0o-narrow-withheld-edge",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-narrow-withheld-edge."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d2o-closing-rectangle-inset",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.o-closing-rectangle-inset."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d0o-seam-opens-under-the-title",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-seam-opens-under-the-title."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d0",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d0o-closed-at-the-floor",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-closed-at-the-floor."
-        },
-        {
-          "id": "wild-the-door-stays-closed.d0o-withheld-left-of-the-line",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.o-withheld-left-of-the-line."
-        },
-        {
-          "id": "wild-the-door-stays-closed.o-withheld-left-of-the-line",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
     },
     {
       "master": "wild-the-room-in-subtitles",
-      "proposed": 31,
+      "proposed": 7,
       "kept": [
         {
-          "id": "wild-the-room-in-subtitles.d2o-two-lines-after-the-cue",
-          "score": 102.99
+          "id": "wild-the-room-in-subtitles.o-the-second-voice-lands-low",
+          "score": 103.77
         },
         {
-          "id": "wild-the-room-in-subtitles.d2o-narrow-band-on-the-right",
-          "score": 99.8
+          "id": "wild-the-room-in-subtitles.o-the-two-voices-meet",
+          "score": 102.98
         },
         {
-          "id": "wild-the-room-in-subtitles.d2o-line-falls-into-the-answer",
-          "score": 99.34
+          "id": "wild-the-room-in-subtitles.o-narrow-band-on-the-right",
+          "score": 101.04
         },
         {
-          "id": "wild-the-room-in-subtitles.d2o-the-two-voices-meet",
-          "score": 98.58
+          "id": "wild-the-room-in-subtitles.o-caption-then-the-room",
+          "score": 99.56
         },
         {
-          "id": "wild-the-room-in-subtitles.d2o-the-second-voice-lands-low",
-          "score": 97.62
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d2o-one-short-exchange",
-          "score": 97.13
+          "id": "wild-the-room-in-subtitles.o-one-short-exchange",
+          "score": 99.2
         }
       ],
       "rejected": [
         {
-          "id": "wild-the-room-in-subtitles.d1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d1o-caption-then-the-room",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d1o-line-falls-into-the-answer",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d1o-narrow-band-on-the-right",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d1o-one-short-exchange",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d1o-the-second-voice-lands-low",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d1o-the-two-voices-meet",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d1o-two-lines-after-the-cue",
-          "reason": "Identical layer geometry and styling."
+          "id": "wild-the-room-in-subtitles.o-line-falls-into-the-answer",
+          "reason": "Thumbnail too close to wild-the-room-in-subtitles."
         },
         {
           "id": "wild-the-room-in-subtitles.o-two-lines-after-the-cue",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-two-lines-after-the-cue."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d2",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.o-line-falls-into-the-answer",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-line-falls-into-the-answer."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d0o-two-lines-after-the-cue",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-two-lines-after-the-cue."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.o-narrow-band-on-the-right",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-narrow-band-on-the-right."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.o-caption-then-the-room",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-caption-then-the-room."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.o-one-short-exchange",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-one-short-exchange."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.o-the-second-voice-lands-low",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-the-second-voice-lands-low."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d0o-line-falls-into-the-answer",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-line-falls-into-the-answer."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.o-the-two-voices-meet",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-the-two-voices-meet."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d0",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d0o-one-short-exchange",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-one-short-exchange."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d0o-narrow-band-on-the-right",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-narrow-band-on-the-right."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d0o-the-second-voice-lands-low",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-the-second-voice-lands-low."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d0o-the-two-voices-meet",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-the-two-voices-meet."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d0o-caption-then-the-room",
-          "reason": "Thumbnail too close to wild-the-room-in-subtitles.d2o-caption-then-the-room."
-        },
-        {
-          "id": "wild-the-room-in-subtitles.d2o-caption-then-the-room",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -38719,74 +38339,34 @@
     },
     {
       "master": "look-light-practical",
-      "proposed": 17,
+      "proposed": 7,
       "kept": [
         {
-          "id": "look-light-practical.m1o-rooms-on-the-left",
-          "score": 115.99
+          "id": "look-light-practical.o-note-between-views",
+          "score": 118.84
+        },
+        {
+          "id": "look-light-practical.o-detail-with-its-note",
+          "score": 118.74
+        },
+        {
+          "id": "look-light-practical.o-one-reading-band",
+          "score": 117.26
+        },
+        {
+          "id": "look-light-practical.o-detail-at-the-foot",
+          "score": 117
         },
         {
           "id": "look-light-practical.o-rooms-on-the-left",
           "score": 115.99
         },
         {
-          "id": "look-light-practical.m1o-one-reading-band",
-          "score": 115.34
-        },
-        {
-          "id": "look-light-practical.o-one-reading-band",
-          "score": 115.34
-        },
-        {
-          "id": "look-light-practical.m1o-answer-then-look",
-          "score": 115.1
-        },
-        {
           "id": "look-light-practical.o-answer-then-look",
           "score": 115.1
-        },
-        {
-          "id": "look-light-practical.m1",
-          "score": 114.09
-        },
-        {
-          "id": "look-light-practical.m1o-read-the-room-first",
-          "score": 113.39
         }
       ],
       "rejected": [
-        {
-          "id": "look-light-practical.m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-light-practical.m0o-answer-then-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-light-practical.m0o-detail-with-its-note",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-light-practical.m0o-one-reading-band",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-light-practical.m0o-read-the-room-first",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-light-practical.m0o-rooms-on-the-left",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-light-practical.o-detail-with-its-note",
-          "reason": "Fit: main-copy/L/public-sans, 27.7 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "look-light-practical.m1o-detail-with-its-note",
-          "reason": "Fit: main-copy/L/public-sans, 27.7 px overflow, 0 missing glyphs."
-        },
         {
           "id": "look-light-practical.o-read-the-room-first",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
@@ -40749,6 +40329,86 @@
       "rejected": [
         {
           "id": "tone-in-close-up.o-tone-bottom-field",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "tone-in-one-action",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "tone-in-one-action.o-read-the-gesture-first",
+          "score": 103.34
+        },
+        {
+          "id": "tone-in-one-action.o-pressure-at-the-edge",
+          "score": 102.05
+        },
+        {
+          "id": "tone-in-one-action.o-hold-the-center",
+          "score": 101.64
+        },
+        {
+          "id": "tone-in-one-action.o-keep-watching-the-right",
+          "score": 101.24
+        },
+        {
+          "id": "tone-in-one-action.o-let-the-line-land",
+          "score": 100.82
+        },
+        {
+          "id": "tone-in-one-action.o-hang-one-beat",
+          "score": 99.61
+        },
+        {
+          "id": "tone-in-one-action.o-line-then-label",
+          "score": 99.28
+        }
+      ],
+      "rejected": [
+        {
+          "id": "tone-in-one-action.o-time-before-we-speak",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "world-how-the-room-works",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "world-how-the-room-works.o-inside-the-night-service",
+          "score": 91.79
+        },
+        {
+          "id": "world-how-the-room-works.o-before-the-counter",
+          "score": 90.8
+        },
+        {
+          "id": "world-how-the-room-works.o-one-room-behind",
+          "score": 89.87
+        },
+        {
+          "id": "world-how-the-room-works.o-turn-at-the-service-door",
+          "score": 89.4
+        },
+        {
+          "id": "world-how-the-room-works.o-short-pass-long-room",
+          "score": 87.65
+        },
+        {
+          "id": "world-how-the-room-works.o-use-the-side-door",
+          "score": 87.64
+        },
+        {
+          "id": "world-how-the-room-works.o-line-for-service",
+          "score": 87.33
+        }
+      ],
+      "rejected": [
+        {
+          "id": "world-how-the-room-works.o-reach-through-the-pass",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]

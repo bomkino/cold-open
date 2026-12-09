@@ -134,8 +134,9 @@ function sortChoices(a, b, beat, genre, answers, preferred, preferredVariant, pi
         : 0;
     return b.result.words - a.result.words ||
         Number(a.result.rest.length > 0) - Number(b.result.rest.length > 0) ||
+        pictureFit ||
         (completed ? a.unfilled - b.unfilled : 0) ||
-        (completed && (preferred || preferredVariant) ? explicit(a) - explicit(b) : 0) || pictureFit || coverPictures ||
+        (completed && (preferred || preferredVariant) ? explicit(a) - explicit(b) : 0) || coverPictures ||
         (completed ? b.specializedCopy - a.specializedCopy : 0) ||
         a.result.distance - b.result.distance ||
         Number(a.layout.beat !== beat) - Number(b.layout.beat !== beat) ||

@@ -1,10 +1,11 @@
+import { patternRules } from '../copyin/rules.ts';
 import type { FontMetrics } from './text-metrics.ts';
 import type { PositionedText } from './types.ts';
 
 export type TextFitBox = Pick<PositionedText, 'w' | 'h' | 'size' | 'lineHeight' | 'letterSpacing'>;
 
 export interface TextFitOptions {
-  balance?: boolean;
+  balance?: boolean | 'body';
 }
 
 export interface TextFitResult {
@@ -174,6 +175,27 @@ function balanceEnding(paragraph: Paragraph, maxWidth: number, append: AppendGra
   if (best) lines.splice(-2, 2, ...best);
 }
 
+function finishBodyEnding(paragraph: Paragraph, maxWidth: number, append: AppendGrapheme): void {
+  const { lines, graphemes } = paragraph;
+  const penultimate = lines.at(-2);
+  const last = lines.at(-1);
+  // A forced break within a word is not a place to move copy.
+  if (!penultimate || !last || graphemes[penultimate.end]?.wrap !== 'space' ||
+      !singleWord.test(lineText(paragraph, last).trim())) return;
+
+  let end = penultimate.end - 1;
+  while (end > penultimate.start && graphemes[end].wrap !== 'space') end--;
+  const next = end + 1;
+  while (end > penultimate.start && graphemes[end - 1].wrap === 'space') end--;
+  const left = { ...penultimate, end, next };
+  if (!/\S[ \t]+\S/u.test(lineText(paragraph, left))) return;
+  const rightWidth = graphemes.slice(next, last.end).reduce(append, { width: 0, lastGlyph: 0 }).width;
+  if (rightWidth > maxWidth + epsilon) return;
+  left.width = graphemes.slice(left.start, left.end).reduce(append, { width: 0, lastGlyph: 0 }).width;
+  if (left.width > maxWidth + epsilon) return;
+  lines.splice(-2, 2, left, { ...last, start: next, width: rightWidth });
+}
+
 /** Measure and wrap source text at its assigned size, leading and tracking. */
 export function fitText(source: string, box: TextFitBox, metrics: FontMetrics, options: TextFitOptions = {}): TextFitResult {
   const { w, h, size, letterSpacing } = box;
@@ -216,7 +238,8 @@ export function fitText(source: string, box: TextFitBox, metrics: FontMetrics, o
   const height = lineCount * lineHeight;
   if (options.balance && !missing.size && height <= h + epsilon &&
       paragraphs.every(({ lines }) => lines.every(({ width }) => width <= w + epsilon))) {
-    for (const paragraph of paragraphs) balanceEnding(paragraph, w, append);
+    const finish = options.balance === 'body' ? finishBodyEnding : balanceEnding;
+    for (const paragraph of paragraphs) finish(paragraph, w, append);
   }
   const lines = paragraphs.flatMap((paragraph) => paragraph.lines.map((line) => lineText(paragraph, line)));
   const lineWidths = paragraphs.flatMap((paragraph) => paragraph.lines.map(({ width }) => Math.max(0, width)));
@@ -233,11 +256,15 @@ export function fitText(source: string, box: TextFitBox, metrics: FontMetrics, o
 }
 
 export function fitPositionedText(
-  box: TextFitBox & Pick<PositionedText, 'text' | 'role'>,
+  box: TextFitBox & Pick<PositionedText, 'text' | 'role'> & Partial<Pick<PositionedText, 'beat'>>,
   metrics: FontMetrics,
   options: TextFitOptions = {},
 ): TextFitResult {
-  const balance = options.balance ?? (box.role === 'display' || box.role === 'title' || box.role === 'quote');
+  const proseRole = box.role === 'body' || (box.role === 'subtitle' && box.beat !== 'page-heading');
+  const prose = options.balance === undefined && proseRole && box.beat !== 'scene-excerpt' &&
+    !box.text.split(hardBreak).some((line) => patternRules.scene.pattern.test(line.trimStart()));
+  const balance = options.balance ?? (prose ? 'body' :
+    box.role === 'display' || box.role === 'title' || box.role === 'quote');
   // Browser and office font engines can draw a slightly wider line than the
   // measured advances. Reserve a narrow edge before locking in line breaks.
   const reserve = Math.max(2, box.w * 0.0125);

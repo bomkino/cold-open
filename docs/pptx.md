@@ -12,6 +12,8 @@ Supply PNG or JPEG bytes in `options.images`, keyed by each image's `asset.src`,
 
 Fonts are referenced by family name. The destination editor supplies the font. It may substitute a family and change line widths and placement. The file preserves regular and bold. Each editor can handle tabs, letter spacing, and edge smoothing differently.
 
+The one-photo deck was also opened in a clean LibreOffice installation without its named fonts. It substituted Instrument Serif and changed several line breaks. The browser PDF keeps the exported page appearance when the reader needs a fixed reference.
+
 | Editor | What the file supplies | Status |
 | --- | --- | --- |
 | PowerPoint | Editable text, shapes, picture crops, a theme, and speaker notes | Desktop behavior unverified |

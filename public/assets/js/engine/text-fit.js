@@ -1,3 +1,4 @@
+import { patternRules } from '../copyin/rules.js';
 const segmenter = new Intl.Segmenter('en', { granularity: 'grapheme' });
 const hardBreak = /\r\n|[\r\n\u2028\u2029]/u;
 const ignorable = /\p{Default_Ignorable_Code_Point}/u;
@@ -111,6 +112,31 @@ function balanceEnding(paragraph, maxWidth, append) {
     if (best)
         lines.splice(-2, 2, ...best);
 }
+function finishBodyEnding(paragraph, maxWidth, append) {
+    const { lines, graphemes } = paragraph;
+    const penultimate = lines.at(-2);
+    const last = lines.at(-1);
+    // A forced break within a word is not a place to move copy.
+    if (!penultimate || !last || graphemes[penultimate.end]?.wrap !== 'space' ||
+        !singleWord.test(lineText(paragraph, last).trim()))
+        return;
+    let end = penultimate.end - 1;
+    while (end > penultimate.start && graphemes[end].wrap !== 'space')
+        end--;
+    const next = end + 1;
+    while (end > penultimate.start && graphemes[end - 1].wrap === 'space')
+        end--;
+    const left = { ...penultimate, end, next };
+    if (!/\S[ \t]+\S/u.test(lineText(paragraph, left)))
+        return;
+    const rightWidth = graphemes.slice(next, last.end).reduce(append, { width: 0, lastGlyph: 0 }).width;
+    if (rightWidth > maxWidth + epsilon)
+        return;
+    left.width = graphemes.slice(left.start, left.end).reduce(append, { width: 0, lastGlyph: 0 }).width;
+    if (left.width > maxWidth + epsilon)
+        return;
+    lines.splice(-2, 2, left, { ...last, start: next, width: rightWidth });
+}
 /** Measure and wrap source text at its assigned size, leading and tracking. */
 export function fitText(source, box, metrics, options = {}) {
     const { w, h, size, letterSpacing } = box;
@@ -154,8 +180,9 @@ export function fitText(source, box, metrics, options = {}) {
     const height = lineCount * lineHeight;
     if (options.balance && !missing.size && height <= h + epsilon &&
         paragraphs.every(({ lines }) => lines.every(({ width }) => width <= w + epsilon))) {
+        const finish = options.balance === 'body' ? finishBodyEnding : balanceEnding;
         for (const paragraph of paragraphs)
-            balanceEnding(paragraph, w, append);
+            finish(paragraph, w, append);
     }
     const lines = paragraphs.flatMap((paragraph) => paragraph.lines.map((line) => lineText(paragraph, line)));
     const lineWidths = paragraphs.flatMap((paragraph) => paragraph.lines.map(({ width }) => Math.max(0, width)));
@@ -171,7 +198,11 @@ export function fitText(source, box, metrics, options = {}) {
     };
 }
 export function fitPositionedText(box, metrics, options = {}) {
-    const balance = options.balance ?? (box.role === 'display' || box.role === 'title' || box.role === 'quote');
+    const proseRole = box.role === 'body' || (box.role === 'subtitle' && box.beat !== 'page-heading');
+    const prose = options.balance === undefined && proseRole && box.beat !== 'scene-excerpt' &&
+        !box.text.split(hardBreak).some((line) => patternRules.scene.pattern.test(line.trimStart()));
+    const balance = options.balance ?? (prose ? 'body' :
+        box.role === 'display' || box.role === 'title' || box.role === 'quote');
     // Browser and office font engines can draw a slightly wider line than the
     // measured advances. Reserve a narrow edge before locking in line breaks.
     const reserve = Math.max(2, box.w * 0.0125);

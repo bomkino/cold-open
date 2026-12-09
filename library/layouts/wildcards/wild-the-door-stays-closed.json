@@ -6,14 +6,14 @@
   "purpose": "End a teaser where a deliberate promise to the viewer begins.",
   "rationale": {
     "beat": "End a teaser where a deliberate promise to the viewer begins.",
-    "why_this_composition": "The last action sits close to its heading on open paper. A separate matte field gives the withheld ending a boundary.",
+    "why_this_composition": "A narrow closure seam follows the last stated action. The paper beyond it stays empty, as it would after a held cut.",
     "use_when": "The writer has chosen an intentional spoiler boundary and can name what the audience already knows at it.",
     "avoid_when": "A full synopsis or funder application may explicitly require the outcome.",
     "pairs_with": [
       "synopsis-continuous",
       "wild-one-object-returns"
     ],
-    "teaches": "Write a precise stopping point and make the intended gap readable as a story choice.",
+    "teaches": "Write one precise stopping point. Leave the unseen action outside the account.",
     "precedent": [
       "codex/ideas/families.md#fourteen-families"
     ]
@@ -34,21 +34,32 @@
     "ending",
     "spoiler-boundary"
   ],
-  "soul": "The withheld part is a finished field without a concealed layer or a missing still.",
+  "soul": "The reading column ends at a seam, with the unwritten beat given only the paper beyond it.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
-      "id": "closed-section",
-      "box": {
-        "x": 133,
-        "y": 0,
-        "w": 59,
-        "h": 108
-      },
+      "id": "closing-seam",
       "shape": "rect",
       "color": "accent",
-      "opacity": 1
+      "box": {
+        "x": 129,
+        "y": 8,
+        "w": 1,
+        "h": 72
+      }
+    },
+    {
+      "type": "shape",
+      "id": "closing-turn",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 117,
+        "y": 79,
+        "w": 13,
+        "h": 1
+      }
     },
     {
       "type": "text",
@@ -58,9 +69,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 114,
-        "h": 25
+        "y": 12,
+        "w": 112,
+        "h": 19
       },
       "align": "left",
       "anchor": "top",
@@ -80,12 +91,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 36,
-        "w": 115,
-        "h": 64
+        "y": 32,
+        "w": 106,
+        "h": 44
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 85,
@@ -96,248 +107,311 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Keep the last action and its heading together. The closed field stays blank and separate from that account.",
+    "rule": "Place the heading and the last stated action on one reading edge. A seam and its short turn delimit the omitted beat without drawing a frame.",
     "arrangements": [
       {
         "id": "closed-at-the-floor",
-        "name": "The account ends beside a closed frame",
-        "why": "Keep the final stated action beside the blank field where a resolving shot would go.",
+        "name": "A seam past the last reading line",
+        "why": "The seam reaches the floor while the paragraph ends inside the account.",
         "layers": [
           {
-            "id": "closed-section",
+            "id": "closing-seam",
             "box": {
-              "x": 119,
-              "y": 34,
-              "w": 65,
-              "h": 59
+              "x": 124,
+              "y": 31,
+              "w": 1,
+              "h": 69
+            }
+          },
+          {
+            "id": "closing-turn",
+            "box": {
+              "x": 112,
+              "y": 99,
+              "w": 13,
+              "h": 1
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 11,
-              "w": 175,
-              "h": 19
+              "y": 10,
+              "w": 110,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 104,
-              "h": 66
-            }
+              "y": 33,
+              "w": 102,
+              "h": 54
+            },
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "above-the-account",
-        "name": "An upper edge stays closed",
-        "why": "Hold a short closed edge above the title, then begin the account immediately underneath it.",
+        "name": "A cut at the entrance",
+        "why": "Begin beneath a short horizontal cut turned toward the empty right-hand paper.",
         "layers": [
           {
-            "id": "closed-section",
+            "id": "closing-seam",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 192,
-              "h": 17
-            }
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 22,
-              "w": 173,
-              "h": 18
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 44,
-              "w": 172,
-              "h": 57
-            }
-          }
-        ]
-      },
-      {
-        "id": "corner-kept-closed",
-        "name": "A closed corner above the action",
-        "why": "Reserve the upper-right corner for the withheld material and give the whole width below it to the action.",
-        "layers": [
-          {
-            "id": "closed-section",
-            "box": {
-              "x": 96,
-              "y": 0,
-              "w": 96,
-              "h": 40
-            }
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
+              "x": 143,
               "y": 8,
-              "w": 81,
-              "h": 30
+              "w": 1,
+              "h": 24
             }
           },
           {
-            "id": "main-copy",
+            "id": "closing-turn",
             "box": {
-              "x": 8,
-              "y": 44,
-              "w": 174,
-              "h": 57
-            }
-          }
-        ]
-      },
-      {
-        "id": "narrow-withheld-edge",
-        "name": "A narrow withheld edge",
-        "why": "Give a longer account a broad reading field and hold a narrow blank edge outside the last line.",
-        "layers": [
-          {
-            "id": "closed-section",
-            "box": {
-              "x": 153,
-              "y": 0,
-              "w": 39,
-              "h": 108
+              "x": 118,
+              "y": 8,
+              "w": 26,
+              "h": 1
             }
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 11,
-              "w": 137,
-              "h": 23
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 39,
-              "w": 138,
-              "h": 62
-            }
-          }
-        ]
-      },
-      {
-        "id": "withheld-left-of-the-line",
-        "name": "The closed door beside the account",
-        "why": "Enter the account beside a closed field when the first thing the reader feels is the boundary.",
-        "layers": [
-          {
-            "id": "closed-section",
-            "box": {
-              "x": 0,
-              "y": 0,
-              "w": 67,
-              "h": 108
-            }
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 78,
-              "y": 10,
-              "w": 106,
-              "h": 22
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 78,
-              "y": 37,
-              "w": 106,
-              "h": 64
-            }
-          }
-        ]
-      },
-      {
-        "id": "seam-opens-under-the-title",
-        "name": "The account meets a low seam",
-        "why": "Give the title a full line, then stop the stated action beside a closed area at its own reading height.",
-        "layers": [
-          {
-            "id": "closed-section",
-            "box": {
-              "x": 129,
-              "y": 32,
-              "w": 63,
-              "h": 76
-            }
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 10,
-              "w": 174,
-              "h": 19
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 36,
-              "w": 113,
-              "h": 64
-            }
-          }
-        ]
-      },
-      {
-        "id": "closing-rectangle-inset",
-        "name": "A short cut after the stated action",
-        "why": "Hold the last stated action together, then mark its stopping point with a short end line directly underneath.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 31,
-              "y": 25,
-              "w": 134,
+              "x": 32,
+              "y": 20,
+              "w": 105,
               "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 31,
-              "y": 44,
-              "w": 132,
-              "h": 29
+              "x": 32,
+              "y": 43,
+              "w": 105,
+              "h": 53
             },
-            "anchor": "bottom"
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "corner-kept-closed",
+        "name": "A cut that stops above the floor",
+        "why": "Hold the last action well inside the page and terminate the seam early.",
+        "layers": [
+          {
+            "id": "closing-seam",
+            "box": {
+              "x": 159,
+              "y": 9,
+              "w": 1,
+              "h": 64
+            }
           },
           {
-            "id": "closed-section",
+            "id": "closing-turn",
             "box": {
-              "x": 31,
-              "y": 77,
-              "w": 44,
+              "x": 143,
+              "y": 72,
+              "w": 17,
               "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 47,
+              "y": 12,
+              "w": 103,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 47,
+              "y": 37,
+              "w": 103,
+              "h": 57
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "narrow-withheld-edge",
+        "name": "A narrow withheld edge",
+        "why": "Let a longer account run on a wider measure alongside a near-trim seam.",
+        "layers": [
+          {
+            "id": "closing-seam",
+            "box": {
+              "x": 176,
+              "y": 14,
+              "w": 1,
+              "h": 74
+            }
+          },
+          {
+            "id": "closing-turn",
+            "box": {
+              "x": 162,
+              "y": 87,
+              "w": 15,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 10,
+              "y": 19,
+              "w": 152,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 10,
+              "y": 46,
+              "w": 129,
+              "h": 48
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "withheld-left-of-the-line",
+        "name": "An account after a closed edge",
+        "why": "Move the reading column beyond the seam and keep the open margin close to the binding.",
+        "layers": [
+          {
+            "id": "closing-seam",
+            "box": {
+              "x": 38,
+              "y": 9,
+              "w": 1,
+              "h": 86
+            }
+          },
+          {
+            "id": "closing-turn",
+            "box": {
+              "x": 38,
+              "y": 94,
+              "w": 12,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 56,
+              "y": 12,
+              "w": 122,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 56,
+              "y": 38,
+              "w": 107,
+              "h": 56
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "seam-opens-under-the-title",
+        "name": "A seam beginning below the heading",
+        "why": "Give the title a full line. Start the closure only when the last stated action begins.",
+        "layers": [
+          {
+            "id": "closing-seam",
+            "box": {
+              "x": 133,
+              "y": 35,
+              "w": 1,
+              "h": 61
+            }
+          },
+          {
+            "id": "closing-turn",
+            "box": {
+              "x": 120,
+              "y": 95,
+              "w": 14,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 12,
+              "w": 156,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 39,
+              "w": 100,
+              "h": 55
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "closing-rectangle-inset",
+        "name": "The cut tucked under the last action",
+        "why": "Hold the last line close to a short closing turn, with a wide pause beyond it.",
+        "layers": [
+          {
+            "id": "closing-seam",
+            "box": {
+              "x": 147,
+              "y": 59,
+              "w": 1,
+              "h": 35
+            }
+          },
+          {
+            "id": "closing-turn",
+            "box": {
+              "x": 135,
+              "y": 93,
+              "w": 13,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 30,
+              "y": 23,
+              "w": 110,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 30,
+              "y": 44,
+              "w": 106,
+              "h": 43
             }
           }
         ]

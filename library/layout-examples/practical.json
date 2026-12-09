@@ -139,10 +139,11 @@
     "sample": "the-pool-at-six",
     "copy": {
       "page-heading": {
-        "text": "The next step"
+        "text": "The ask"
       },
       "main-copy": {
-        "block": "ask"
+        "block": "ask",
+        "text": "We are looking for a short film producer and one pool with an uninterrupted morning of access.\n\nThe next step is a timed rehearsal on the deck with the four performers."
       }
     }
   },
@@ -236,8 +237,7 @@
         "text": "Morning Rota"
       },
       "main-copy": {
-        "block": "comps",
-        "text": "The Empty Changing Room gives us the held distance of a public interior after closing.\nMorning Rota lends its attention to the movements of a shift change.\nBoth are fictional comparisons."
+        "text": "Both references guide how the camera watches a public space at the end of a shift."
       }
     }
   },
@@ -285,7 +285,7 @@
       },
       "main-copy": {
         "block": "facts",
-        "text": "Format: scripted drama series pilot.\nRuntime: 48 minutes.\nGenre: science fiction.\nStage: pilot draft and season outline.\nBudget band: contained science fiction.\nLocations: station observation room, covered public square, and one east ring walkway."
+        "text": "Format: scripted drama series pilot.\nRuntime: 48 minutes.\nGenre: science fiction.\nStage: pilot draft and season outline.\nBudget band: Working range pending.\nLocations: station observation room, covered public square, and one east ring walkway."
       }
     }
   },

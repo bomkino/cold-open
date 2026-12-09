@@ -1,0 +1,557 @@
+{
+  "id": "world-how-the-room-works",
+  "family": "world-look",
+  "name": "How the room works",
+  "beat": "world",
+  "purpose": "Show how people use one place through a specific rule, habit or physical feature.",
+  "rationale": {
+    "beat": "The reader can picture what someone can do in the place and where the place makes it harder.",
+    "why_this_composition": "Cut a small opening where the colored working side meets the reading side, like a window in a door or a gap at a service counter. The passage stays together in a body-face column wide enough to follow the comparison as a sentence.",
+    "use_when": "Use when a place is easier to understand through who can enter, hear, wait or work there than through a wide view.",
+    "avoid_when": "Use a location or blocking page when the reader needs to see several rooms or follow a particular route.",
+    "pairs_with": [
+      "opening-premise-on-the-cut",
+      "tone-in-one-action",
+      "look-location-on-the-way"
+    ],
+    "teaches": "Pick one thing the place lets people do, and name a handle, opening, sign or fixture that makes it possible.",
+    "precedent": [
+      "EG-02",
+      "TD-04"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "world"
+  ],
+  "soul": "You can see a room from the side where someone has to wait.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "working-side",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 55,
+        "h": 108
+      },
+      "color": "accent",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "service-opening",
+      "box": {
+        "x": 50,
+        "y": 47,
+        "w": 6,
+        "h": 8
+      },
+      "color": "paper",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "shared-edge",
+      "box": {
+        "x": 50,
+        "y": 51,
+        "w": 21,
+        "h": 0.4
+      },
+      "color": "accent",
+      "shape": "rect",
+      "intentionalGridBreak": "The four-pixel shared edge can cross the gutter without reading as a third field."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 49,
+        "w": 38,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "World",
+        "example": "World",
+        "caveat": "Use a short label so the working detail has the reading room."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "world",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 77,
+        "y": 21,
+        "w": 74,
+        "h": 64
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 64,
+        "placeholder": "Show how people use one place through one habit, fixture or rule.",
+        "example": "Two kitchens, one long pass, one doorbell that only hears one of them.",
+        "caveat": "Keep the two sides of a comparison in the same passage. Include a physical detail someone could notice there."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Move the shared edge to express how someone enters, waits or reaches across. Keep the observed routine in one readable column.",
+    "arrangements": [
+      {
+        "id": "inside-the-night-service",
+        "name": "Enter below the header",
+        "why": "A broad band acts as the lintel. Let the detail sit directly below it when people find the rule by crossing a threshold.",
+        "layers": [
+          {
+            "id": "working-side",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 27
+            }
+          },
+          {
+            "id": "service-opening",
+            "box": {
+              "x": 51,
+              "y": 22,
+              "w": 10,
+              "h": 6
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 56,
+              "y": 22,
+              "w": 0.4,
+              "h": 19
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 56,
+              "y": 13,
+              "w": 52,
+              "h": 4
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 56,
+              "y": 47,
+              "w": 81,
+              "h": 52
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "reach-through-the-pass",
+        "name": "Reach toward the opening",
+        "why": "Leave the stronger field to the right. The account begins on the left, where the person who needs to reach across stands.",
+        "layers": [
+          {
+            "id": "working-side",
+            "box": {
+              "x": 130,
+              "y": 0,
+              "w": 62,
+              "h": 108
+            }
+          },
+          {
+            "id": "service-opening",
+            "box": {
+              "x": 129,
+              "y": 39,
+              "w": 6,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 112,
+              "y": 43,
+              "w": 23,
+              "h": 0.4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 147,
+              "y": 41,
+              "w": 35,
+              "h": 4
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 16,
+              "w": 84,
+              "h": 55
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "use-the-side-door",
+        "name": "Use a low side entrance",
+        "why": "Bring the color up from the lower left and put the passage on the same level. The unused space above gives the two sides their scale.",
+        "layers": [
+          {
+            "id": "working-side",
+            "box": {
+              "x": 0,
+              "y": 49,
+              "w": 66,
+              "h": 59
+            }
+          },
+          {
+            "id": "service-opening",
+            "box": {
+              "x": 61,
+              "y": 70,
+              "w": 6,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 61,
+              "y": 74,
+              "w": 19,
+              "h": 0.4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 47,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 85,
+              "y": 52,
+              "w": 79,
+              "h": 48
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "before-the-counter",
+        "name": "Read before the counter",
+        "why": "The reader encounters the account first and meets the colored counter lower down. This suits an observation made from outside the work area.",
+        "layers": [
+          {
+            "id": "working-side",
+            "box": {
+              "x": 0,
+              "y": 77,
+              "w": 192,
+              "h": 31
+            }
+          },
+          {
+            "id": "service-opening",
+            "box": {
+              "x": 97,
+              "y": 76,
+              "w": 9,
+              "h": 7
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 101,
+              "y": 62,
+              "w": 0.4,
+              "h": 21
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 101,
+              "y": 89,
+              "w": 52,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 49,
+              "y": 9,
+              "w": 82,
+              "h": 47
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "turn-at-the-service-door",
+        "name": "Turn at the service door",
+        "why": "A tall inset gives the edge the proportions of a door. Place the observation beside it as if someone were explaining how to get in.",
+        "layers": [
+          {
+            "id": "working-side",
+            "box": {
+              "x": 17,
+              "y": 13,
+              "w": 44,
+              "h": 82
+            }
+          },
+          {
+            "id": "service-opening",
+            "box": {
+              "x": 56,
+              "y": 27,
+              "w": 6,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 56,
+              "y": 31,
+              "w": 20,
+              "h": 0.4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 25,
+              "y": 29,
+              "w": 26,
+              "h": 4
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 84,
+              "y": 24,
+              "w": 78,
+              "h": 69
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "one-room-behind",
+        "name": "Find the second room",
+        "why": "Place the working side in the upper right. Bring the written observation underneath it, where the smaller point of contact becomes visible.",
+        "layers": [
+          {
+            "id": "working-side",
+            "box": {
+              "x": 102,
+              "y": 0,
+              "w": 90,
+              "h": 47
+            }
+          },
+          {
+            "id": "service-opening",
+            "box": {
+              "x": 103,
+              "y": 42,
+              "w": 10,
+              "h": 6
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 108,
+              "y": 42,
+              "w": 0.4,
+              "h": 15
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 108,
+              "y": 33,
+              "w": 63,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 55,
+              "y": 62,
+              "w": 85,
+              "h": 39
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "short-pass-long-room",
+        "name": "Cross the short pass",
+        "why": "Put a compact block within the paper field and continue its top edge as a pass. The longer side belongs to the people whose routine the words describe.",
+        "layers": [
+          {
+            "id": "working-side",
+            "box": {
+              "x": 21,
+              "y": 35,
+              "w": 47,
+              "h": 39
+            }
+          },
+          {
+            "id": "service-opening",
+            "box": {
+              "x": 63,
+              "y": 35,
+              "w": 6,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 63,
+              "y": 39,
+              "w": 22,
+              "h": 0.4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 28,
+              "y": 45,
+              "w": 31,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 92,
+              "y": 30,
+              "w": 83,
+              "h": 62
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "line-for-service",
+        "name": "Wait along the service edge",
+        "why": "An inset band makes a low counter. Hold the narrow body measure above it to give the waiting side more space than the working side.",
+        "layers": [
+          {
+            "id": "working-side",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 134,
+              "h": 25
+            }
+          },
+          {
+            "id": "service-opening",
+            "box": {
+              "x": 26,
+              "y": 68,
+              "w": 10,
+              "h": 6
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 31,
+              "y": 58,
+              "w": 0.4,
+              "h": 16
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 31,
+              "y": 79,
+              "w": 60,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 31,
+              "y": 10,
+              "w": 83,
+              "h": 44
+            },
+            "anchor": "top"
+          }
+        ]
+      }
+    ]
+  }
+}

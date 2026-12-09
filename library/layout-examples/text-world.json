@@ -1,0 +1,26 @@
+{
+  "tone-in-one-action": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": {
+        "text": "Tone"
+      },
+      "main-copy": {
+        "block": "raw-tone"
+      }
+    },
+    "pictures": {}
+  },
+  "world-how-the-room-works": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": {
+        "text": "World"
+      },
+      "main-copy": {
+        "block": "raw-world"
+      }
+    },
+    "pictures": {}
+  }
+}

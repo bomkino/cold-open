@@ -36,9 +36,9 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: Pushed cd864f8 with 1,565 kept choices and 175 masters, all five or more. Round 5 passed One-sheet, Animation and Proof at all six scores. People and Spares passed the executive read and had one remaining short word each, now revised. Resolve the precise remaining cover, opener, story, series, look, sound, documentary, festival, facts and wildcard findings through scoped owners.
+- 5.4 and 12.1: The twenty-third cull keeps 1,482 choices across 180 masters with five or more each. The sixth reading cleared Sound, Documentary and Festival and grant, after the earlier passes for Animation, Proof and One-sheet. Covers, Wildcards, Facts and ask, and the remaining exact sequence and type repairs are in the seventh reading. Three small facts and appendix refinements came in after this build froze and are held for the next checkpoint.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
-- 7 and 11: The exact title and one-upload checks passed in cd864f8. A fresh editor found that a lone photo could still share a default cover with an unrelated abstract plate. The current planner ranks layouts by remaining real stills, keeps a larger choice in the menu, and uses unused abstract plates first if needed. The targeted plan and the nine-route browser run passed. The resulting PowerPoint has one picture on the cover and zero on the next four pages. A fresh read identified sparse text-led pages and two later abstract plates as the next practical review targets.
+- 7 and 11: The revised maker’s note, synopsis and story passed native tests in the one-still opening. A complete new 11-page editor replay preserved all supplied words at 390 and 1920 px. World now uses the described place without a picture. The independent test found a character dialogue prompt and a stand-in when a longer tone note exceeded the display budget. Text-led repairs for those passages and the relationship measure are in progress.
 
 ## Phases
 
@@ -62,8 +62,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
-  - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 16/16 · world 20/16 · sound 5/4 · facts 14/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 175 authored masters need their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,452 kept in the twenty-second cull, every master has at least five
+  - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 16/16 · world 22/16 · sound 5/4 · facts 17/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 180 authored masters are in their final family gauntlets.
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,482 kept in the twenty-third cull, every master has at least five
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -73,7 +73,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [x] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 347/240 · [x] finished sample deck picture review
+  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 351/240 · [x] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -235,6 +235,10 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 23:12 UTC · 5.3 · The guarded twenty-second cull kept 1,452 choices from 9,837 proposals, after 1,950,696 text checks. All 175 masters retain five or more. The budget-aware opening also passed the real one-photo browser path.
 
 - 2026-12-09 23:16 UTC · 9 and 11 · The current staged build passed 130 tests, nine routes at four widths, eight raw-paste exports, one actual local picture in the first five OOXML slides and a 24-page selectable-text Pool PDF. All 60 PowerPoint combinations passed fit and native export. Guarded gallery renders cover all 175 masters with zero oversets, sampled contrast misses, or last-word findings.
+
+- 2026-12-09 23:40 UTC · 5.3, 7, 9 and 11 · The twenty-third cull tested 1,935,911 text boxes and retained 1,482 of 9,742 choices. Three new comparisons keep each of three, four or six titles beside its own reason. The staged build passed 134 tests and 193 local links. All nine routes at four widths, eight raw-paste exports and all 60 native PowerPoint combinations passed. The 180 film-styled master captures showed zero oversets and sampled contrast misses and one isolated last word in the existing two-title comparison. Its revised reading measure is in the following checkpoint.
+
+- 2026-12-09 23:41 UTC · 4.4 · Exact twenty-third bank fit passed 2,472,522 measured boxes and 190,194 Chromium boxes without an overset, short final line in a heading or quote, or a line-count difference above one.
 
 ## Blocked
 

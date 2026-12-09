@@ -93,33 +93,29 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "One uninterrupted prose block stays alongside the quiet heading.",
+    "rule": "One uninterrupted paragraph leads with the first sentence and leaves room for the supplied ending.",
     "arrangements": [
       {
         "id": "inset-overview",
         "name": "Inset synopsis",
-        "why": "Use a moderate book-length measure for a short paragraph whose sentences need distinct pauses.",
+        "why": "Start the heading and prose on a common left edge, with a reading measure that places weight on the last sentence.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 36,
-              "y": 13,
-              "w": 105,
-              "h": 17
+              "x": 22,
+              "y": 16,
+              "w": 116,
+              "h": 12
             }
           },
           {
             "id": "brief-overview",
             "box": {
-              "x": 36,
-              "y": 37,
-              "w": 121,
-              "h": 65
+              "x": 22,
+              "y": 30,
+              "w": 105,
+              "h": 75
             }
           }
         ]
@@ -185,10 +181,10 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 38,
-              "y": 8,
-              "w": 116,
-              "h": 16
+              "x": 45,
+              "y": 24,
+              "w": 102,
+              "h": 12
             },
             "align": "center",
             "anchor": "center"
@@ -196,13 +192,63 @@
           {
             "id": "brief-overview",
             "box": {
-              "x": 38,
-              "y": 28,
-              "w": 116,
-              "h": 73
+              "x": 45,
+              "y": 39,
+              "w": 102,
+              "h": 64
             },
             "align": "center",
-            "anchor": "center"
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "overview-in-the-margin",
+        "name": "Marginal heading",
+        "why": "Put the name in the margin so the complete synopsis owns the reading column.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 14,
+              "y": 28,
+              "w": 32,
+              "h": 14
+            }
+          },
+          {
+            "id": "brief-overview",
+            "box": {
+              "x": 57,
+              "y": 25,
+              "w": 114,
+              "h": 72
+            }
+          }
+        ]
+      },
+      {
+        "id": "overview-under-the-fold",
+        "name": "Late opening line",
+        "why": "Start a self-contained paragraph farther down the page after a fast story opening.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 32,
+              "y": 41,
+              "w": 132,
+              "h": 10
+            }
+          },
+          {
+            "id": "brief-overview",
+            "box": {
+              "x": 32,
+              "y": 53,
+              "w": 133,
+              "h": 50
+            }
           }
         ]
       }

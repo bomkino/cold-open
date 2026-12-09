@@ -91,7 +91,7 @@ try {
   await page.keyboard.press('Tab');
   const skip = await page.evaluate(() => document.activeElement?.getAttribute('href'));
   assert.equal(skip,'#main','First keyboard focus must give a way past the navigation.');
-  const writing = 'After the Last Ferry\n\nA driver must answer one last call before the route closes.\n\nWorld: Empty salt flats beyond the stop.\nStory: She parks the bus and walks down the causeway.';
+  const writing = 'After the Last Ferry\n\nA driver must answer one last call before the route closes.\n\nWorld: At high water the landing shortens to one metal step. On dry days the passengers queue on the exposed boards.\nTone: The suspense rides on wet boots up the steps and the last bell before the ferry leaves.\nStory: She parks the bus and walks down the causeway.';
   await page.locator('#start-copy').fill(writing);
   await page.getByRole('button',{name:'Build my deck'}).press('Enter');
   await page.waitForURL((url) => url.pathname === '/build/' && url.searchParams.get('from') === 'home');
@@ -99,7 +99,7 @@ try {
   assert.equal(await page.locator('#source-copy').inputValue(),writing);
   await page.locator('#sort-writing').press('Enter');
   await page.locator('#assignments').waitFor({state:'visible'});
-  assert.equal(await page.locator('#blocks > li').count(),4);
+  assert.equal(await page.locator('#blocks > li').count(),5);
   assert.equal(await page.locator('#blocks select').first().inputValue(),'cover');
   assert.equal(await page.locator('#blocks .assignment-text').first().textContent(),'After the Last Ferry');
   await page.locator('#stills').selectOption('no');
@@ -144,20 +144,20 @@ try {
   await page.locator('#pages img[src^="blob:"]').first().waitFor({state:'visible'});
   const localPictures = await page.locator('#pages img[src^="blob:"]').count();
   assert.equal(localPictures,1,'A local picture should fill one frame in the deck.');
-  const firstFrames = await page.locator('#pages .co-slide').evaluateAll((slides) => slides.slice(0,5).map((slide) => [...slide.querySelectorAll('.co-image')].map((frame) => frame.querySelector('img')?.src)));
-  assert.equal(firstFrames[0].length,1,'One supplied picture needs a single-image cover.');
-  assert.match(firstFrames[0][0],/^blob:/u);
-  assert.ok(firstFrames.slice(1).every((pictures) => pictures.length === 0),'The sparse opening should continue on text-first pages.');
+  const frames = await page.locator('#pages .co-slide').evaluateAll((slides) => slides.map((slide) => [...slide.querySelectorAll('.co-image')].map((frame) => frame.querySelector('img')?.src)));
+  assert.equal(frames[0].length,1,'One supplied picture needs a single-image cover.');
+  assert.match(frames[0][0],/^blob:/u);
+  assert.ok(frames.slice(1).every((pictures) => pictures.length === 0),'The one-photo deck should continue on text-first pages, including tone and world.');
   const localDownload = page.waitForEvent('download');
   await page.locator('#pptx').press('Enter');
   const localDraft = await localDownload;
   const localPath = `${artifact}/one-local-picture.pptx`;
   await localDraft.saveAs(localPath);
-  const localSlidePictures = await Promise.all(firstFrames.map(async (_, index) => {
+  const localSlidePictures = await Promise.all(frames.map(async (_, index) => {
     const { stdout } = await exec('unzip', ['-p', localPath, `ppt/slides/slide${index + 1}.xml`]);
     return [...stdout.matchAll(/<p:pic(?:\s|>)/gu)].length;
   }));
-  assert.deepEqual(localSlidePictures, firstFrames.map(({ length }) => length), 'The sparse PowerPoint must use the same photo sequence as its preview.');
+  assert.deepEqual(localSlidePictures, frames.map(({ length }) => length), 'The sparse PowerPoint must use the same photo sequence as its preview.');
   await page.locator('#preview').scrollIntoViewIfNeeded();
   await page.screenshot({path:`${artifact}/editor-local-sparse.jpg`,type:'jpeg',quality:86,animations:'disabled'});
   observations.push({journey:'A single local upload gets its own cover frame with a text-first opening',localPictures,localSlidePictures});

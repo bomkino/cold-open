@@ -3,17 +3,17 @@
   "family": "facts-ask",
   "name": "The next step",
   "beat": "ask",
-  "purpose": "Give a specific request one reading measure and a nearby heading.",
+  "purpose": "Give the reader the request and room to take in the immediate action.",
   "rationale": {
     "beat": "Use when someone can take a particular next action after reading.",
-    "why_this_composition": "Give the invitation the larger type in a readable measure. The smaller heading and short rule give the request a place in the deck.",
+    "why_this_composition": "The heading indexes a single reading column. Give the request and any immediate action the same left edge so the second paragraph follows the first.",
     "use_when": "Use when someone can take a particular next action after reading.",
     "avoid_when": "Avoid a general request for help that leaves the next decision unexplained.",
     "pairs_with": [
       "facts-readable",
       "contact-last-line"
     ],
-    "teaches": "Keep current commitments distinct from the help you are seeking.",
+    "teaches": "Name the person or resource you need. If you have an immediate action, say what it is in the next paragraph.",
     "precedent": [
       "original"
     ]
@@ -37,7 +37,7 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "The reader sees the action and the person needed to take it in the same reading field.",
+  "soul": "The request reads as a handoff the reader can act on, with room for the next concrete step.",
   "background": "paper",
   "layers": [
     {
@@ -47,28 +47,28 @@
       "role": "caption",
       "color": "ink",
       "box": {
-        "x": 10,
-        "y": 13,
-        "w": 149,
-        "h": 11
+        "x": 38,
+        "y": 19,
+        "w": 100,
+        "h": 9
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
-        "placeholder": "The next step",
-        "example": "The next step",
-        "caveat": "Use the page title to tell the reader what follows."
+        "placeholder": "The ask",
+        "example": "The ask",
+        "caveat": "Name the request briefly so a reader can find it again."
       }
     },
     {
       "type": "shape",
       "id": "ask-guide",
       "box": {
-        "x": 10,
-        "y": 28,
-        "w": 52,
+        "x": 38,
+        "y": 30,
+        "w": 92,
         "h": 1
       },
       "shape": "rect",
@@ -81,54 +81,57 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 10,
-        "y": 34,
-        "w": 133,
-        "h": 62
+        "x": 38,
+        "y": 36,
+        "w": 103,
+        "h": 63
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 130,
-        "placeholder": "Say what you want the reader to do next.",
-        "example": "Read the eleven-page script and talk with us about a one-location shoot.",
+        "placeholder": "Name who or what you need and say what happens next.",
+        "example": "We are looking for a short film producer and one pool with an uninterrupted morning of access.\n\nThe next step is a timed rehearsal on the deck with the four performers.",
         "caveat": "Keep current commitments distinct from the help you are seeking."
       }
     }
   ],
   "axes": {
-    "rule": "Keep the heading with the invitation. Use a measure narrow enough to read as one request.",
+    "rule": "Give the heading and invitation one reading edge or connect them with the same margin rule. Preserve authored paragraph breaks.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "An ask on the shared reading edge",
-        "why": "Connect the request to the facts before it with one left reading edge.",
+        "name": "Ask on the reading edge",
+        "why": "Continue the preceding facts page’s margin and keep the request in a single reading column.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 155,
-              "h": 10
-            }
+              "y": 14,
+              "w": 119,
+              "h": 9
+            },
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
               "y": 31,
-              "w": 129,
-              "h": 64
-            }
+              "w": 105,
+              "h": 68
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
               "x": 8,
-              "y": 25,
-              "w": 86,
+              "y": 24,
+              "w": 98,
               "h": 1
             }
           }
@@ -136,33 +139,36 @@
       },
       {
         "id": "inset-page",
-        "name": "A request in an inset measure",
-        "why": "Let a contained request read like the next conversation instead of a full-page notice.",
+        "name": "An inset invitation",
+        "why": "Set the invitation inward, with room for a second paragraph beneath the main request.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 28,
+              "x": 24,
               "y": 22,
-              "w": 130,
-              "h": 10
-            }
+              "w": 105,
+              "h": 9
+            },
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 28,
-              "y": 42,
-              "w": 122,
-              "h": 58
-            }
+              "x": 24,
+              "y": 39,
+              "w": 100,
+              "h": 63
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 28,
-              "y": 36,
-              "w": 48,
+              "x": 24,
+              "y": 32,
+              "w": 82,
               "h": 1
             }
           }
@@ -170,68 +176,73 @@
       },
       {
         "id": "heading-rail",
-        "name": "The section title beside the request",
-        "why": "Keep the section name visible in the margin beside a longer ask.",
+        "name": "Ask with a margin label",
+        "why": "Let the heading sit on the near side of the rule and the invitation start across it.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 18,
-              "w": 35,
-              "h": 15
-            }
+              "y": 24,
+              "w": 37,
+              "h": 11
+            },
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 53,
-              "y": 19,
-              "w": 131,
-              "h": 78
-            }
+              "y": 23,
+              "w": 107,
+              "h": 76
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 45,
-              "y": 18,
+              "x": 46,
+              "y": 24,
               "w": 1,
-              "h": 47
+              "h": 33
             }
           }
         ]
       },
       {
         "id": "answer-before-heading",
-        "name": "The action begins the page",
-        "why": "Give the invitation the first reading position and let a small section label close the same field.",
+        "name": "An inward reading edge",
+        "why": "Recess the request under the label and use their shared margin to maintain reading order.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 20,
-              "y": 70,
-              "w": 110,
-              "h": 12
-            }
+              "x": 54,
+              "y": 12,
+              "w": 106,
+              "h": 9
+            },
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 20,
-              "y": 12,
-              "w": 128,
-              "h": 47
+              "x": 54,
+              "y": 35,
+              "w": 100,
+              "h": 64
             },
-            "anchor": "bottom"
+            "anchor": "top",
+            "align": "left"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 20,
-              "y": 64,
-              "w": 48,
+              "x": 54,
+              "y": 23,
+              "w": 93,
               "h": 1
             }
           }
@@ -239,33 +250,36 @@
       },
       {
         "id": "invitation-at-the-foot",
-        "name": "An invitation on a lower reading line",
-        "why": "Carry the heading and invitation together onto a lower measure to close a pitch.",
+        "name": "An invitation low on the page",
+        "why": "Hold the quiet above the request. Keep the label and the rule close to the first paragraph.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 31,
-              "y": 40,
-              "w": 116,
-              "h": 10
-            }
+              "y": 41,
+              "w": 100,
+              "h": 8
+            },
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 31,
-              "y": 57,
-              "w": 113,
-              "h": 44
-            }
+              "y": 56,
+              "w": 105,
+              "h": 46
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
               "x": 31,
-              "y": 52,
-              "w": 46,
+              "y": 50,
+              "w": 75,
               "h": 1
             }
           }
@@ -273,103 +287,110 @@
       },
       {
         "id": "proposal-on-the-left-title-on-the-right",
-        "name": "Read the request beside its section label",
-        "why": "Let the ask stand first in the left field. Put the section label immediately beside it for reference.",
+        "name": "An ask opening to the right",
+        "why": "Align the label to the rule from the left so it points into the invitation.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 138,
-              "y": 29,
-              "w": 46,
-              "h": 18
-            }
+              "x": 12,
+              "y": 39,
+              "w": 31,
+              "h": 10
+            },
+            "align": "right"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 19,
-              "w": 122,
-              "h": 79
-            }
+              "x": 55,
+              "y": 37,
+              "w": 107,
+              "h": 65
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 132,
-              "y": 25,
+              "x": 47,
+              "y": 38,
               "w": 1,
-              "h": 35
+              "h": 34
             }
           }
         ]
       },
       {
         "id": "ask-beside-a-date",
-        "name": "A narrow margin beside the request",
-        "why": "Use one narrower measure for a request that includes a real date or access window.",
+        "name": "The ask beside the heading",
+        "why": "Use a small heading at the outer edge and keep the action together opposite.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 24,
-              "y": 26,
-              "w": 42,
-              "h": 16
-            }
+              "x": 29,
+              "y": 11,
+              "w": 37,
+              "h": 11
+            },
+            "align": "right"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 80,
-              "y": 27,
-              "w": 104,
-              "h": 70
-            }
+              "x": 77,
+              "y": 11,
+              "w": 94,
+              "h": 90
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 72,
-              "y": 25,
+              "x": 68,
+              "y": 12,
               "w": 1,
-              "h": 43
+              "h": 36
             }
           }
         ]
       },
       {
         "id": "direct-request-centered",
-        "name": "One short invitation at the center",
-        "why": "Use the center when a short invitation will be read aloud and should hold one field.",
+        "name": "The ask at the middle fold",
+        "why": "Use a short label above a longer line of text and give both the same inset reading edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 27,
+              "x": 47,
               "y": 28,
-              "w": 138,
-              "h": 10
+              "w": 100,
+              "h": 9
             },
-            "align": "center"
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 34,
-              "y": 49,
-              "w": 124,
-              "h": 52
+              "x": 47,
+              "y": 47,
+              "w": 101,
+              "h": 55
             },
-            "align": "center"
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 73,
-              "y": 42,
-              "w": 46,
+              "x": 47,
+              "y": 39,
+              "w": 91,
               "h": 1
             }
           }
@@ -377,34 +398,36 @@
       },
       {
         "id": "actions-near-the-entry",
-        "name": "An immediate action and a closing mark",
-        "why": "Read the request first, then finish at its small section line without moving to the opposite side.",
+        "name": "Actions near the entry",
+        "why": "Put the label and rule at one entry. The full invitation reads from the same point just below.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 31,
-              "y": 71,
-              "w": 144,
-              "h": 15
-            }
+              "x": 27,
+              "y": 17,
+              "w": 30,
+              "h": 9
+            },
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 31,
-              "y": 17,
-              "w": 132,
-              "h": 45
+              "x": 27,
+              "y": 29,
+              "w": 107,
+              "h": 70
             },
-            "anchor": "bottom"
+            "anchor": "top",
+            "align": "left"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 31,
-              "y": 66,
-              "w": 24,
+              "x": 57,
+              "y": 18,
+              "w": 73,
               "h": 1
             }
           }
@@ -412,68 +435,74 @@
       },
       {
         "id": "invitation-at-outer-edge",
-        "name": "An invitation on the outside line",
-        "why": "Use the outside margin when the request follows a story page with an opening-edge measure.",
+        "name": "An invitation in the outer field",
+        "why": "Keep the ask’s heading and text together beside a vertical line, with open space on the near side.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 60,
-              "y": 17,
-              "w": 124,
-              "h": 10
-            }
+              "x": 67,
+              "y": 13,
+              "w": 107,
+              "h": 9
+            },
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 60,
-              "y": 38,
-              "w": 124,
-              "h": 62
-            }
+              "x": 67,
+              "y": 28,
+              "w": 108,
+              "h": 74
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 60,
-              "y": 31,
-              "w": 111,
-              "h": 1
+              "x": 59,
+              "y": 13,
+              "w": 1,
+              "h": 68
             }
           }
         ]
       },
       {
         "id": "ask-holds-low-right",
-        "name": "The invitation arrives as a low note",
-        "why": "Keep a short closing invitation on the lower outside edge with its heading beside it.",
+        "name": "A lower right handoff",
+        "why": "Hold the opening quiet and lead the eye into the lower text with a short shared margin rule.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 67,
-              "y": 43,
-              "w": 117,
-              "h": 12
-            }
+              "x": 69,
+              "y": 41,
+              "w": 105,
+              "h": 9
+            },
+            "align": "left"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 67,
-              "y": 62,
-              "w": 117,
-              "h": 40
-            }
+              "x": 69,
+              "y": 55,
+              "w": 106,
+              "h": 49
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "ask-guide",
             "box": {
-              "x": 59,
-              "y": 59,
+              "x": 61,
+              "y": 41,
               "w": 1,
-              "h": 36
+              "h": 48
             }
           }
         ]

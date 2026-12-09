@@ -6,7 +6,7 @@
   "purpose": "Give one supporting item its own name, intact explanation and source.",
   "rationale": {
     "beat": "Identify a supplementary item that someone may need to check after the main story or ask.",
-    "why_this_composition": "A binding rule separates the section from the named item. The prose runs continuously, with the source in its own line where a reader can find it again.",
+    "why_this_composition": "The section and citation sit beside a binding rule. The named item and full prose share a reading column.",
     "use_when": "Technical notes, access details, or supporting material need a reference page a reader can consult separately.",
     "avoid_when": "The deck’s first explanation of a central point belongs before the appendix.",
     "pairs_with": [
@@ -38,7 +38,7 @@
   "tags": [
     "spares"
   ],
-  "soul": "The supporting material holds together when lifted out to answer a reader’s question.",
+  "soul": "The note still has its name and traceable source when a reader lifts it out of the deck.",
   "background": "paper",
   "layers": [
     {
@@ -48,10 +48,10 @@
       "role": "label",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 12,
-        "w": 33,
-        "h": 13
+        "x": 11,
+        "y": 20,
+        "w": 34,
+        "h": 9
       },
       "align": "left",
       "anchor": "top",
@@ -67,10 +67,10 @@
       "type": "shape",
       "id": "binding-rule",
       "box": {
-        "x": 45,
-        "y": 11,
+        "x": 47,
+        "y": 18,
         "w": 1,
-        "h": 90
+        "h": 62
       },
       "shape": "rect",
       "color": "rule"
@@ -82,10 +82,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 52,
-        "y": 11,
-        "w": 130,
-        "h": 17
+        "x": 54,
+        "y": 17,
+        "w": 113,
+        "h": 18
       },
       "align": "left",
       "anchor": "top",
@@ -104,10 +104,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 52,
-        "y": 32,
-        "w": 130,
-        "h": 57
+        "x": 54,
+        "y": 39,
+        "w": 91,
+        "h": 64
       },
       "align": "left",
       "anchor": "top",
@@ -126,10 +126,10 @@
       "role": "caption",
       "color": "ink-muted",
       "box": {
-        "x": 52,
-        "y": 93,
-        "w": 131,
-        "h": 10
+        "x": 11,
+        "y": 58,
+        "w": 33,
+        "h": 22
       },
       "align": "left",
       "anchor": "top",
@@ -147,265 +147,273 @@
       false,
       true
     ],
-    "rule": "Keep the document name, complete note and source together. Preserve the reading measure for long notes.",
+    "rule": "Keep the item name, note, and citation together. Give prose a reading measure of its own.",
     "arrangements": [
       {
         "id": "reading-edge",
         "name": "Single bound reading edge",
-        "why": "Keep the note on one line of reference from its label to the source.",
+        "why": "Bind the title and the note on the same line as the section and source.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 12,
-              "y": 8,
-              "w": 156,
+              "x": 17,
+              "y": 9,
+              "w": 155,
               "h": 8
-            }
+            },
+            "align": "left"
           },
           {
             "id": "binding-rule",
             "box": {
-              "x": 8,
-              "y": 8,
+              "x": 12,
+              "y": 9,
               "w": 1,
-              "h": 95
+              "h": 83
             }
           },
           {
             "id": "evidence-title",
             "box": {
-              "x": 12,
-              "y": 19,
-              "w": 168,
-              "h": 17
+              "x": 17,
+              "y": 22,
+              "w": 138,
+              "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 12,
-              "y": 39,
-              "w": 155,
-              "h": 52
+              "x": 17,
+              "y": 43,
+              "w": 92,
+              "h": 50
             }
           },
           {
             "id": "evidence-source",
             "box": {
-              "x": 12,
-              "y": 94,
-              "w": 165,
+              "x": 17,
+              "y": 95,
+              "w": 138,
               "h": 10
-            }
+            },
+            "align": "left"
           }
         ]
       },
       {
         "id": "inset-page",
         "name": "Inset reference sheet",
-        "why": "A wider margin suits an appendix page that is consulted on its own.",
+        "why": "Give the paragraph a contained reading field and keep the source close, across the gutter.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 24,
+              "x": 27,
               "y": 8,
-              "w": 152,
+              "w": 143,
               "h": 8
-            }
+            },
+            "align": "left"
           },
           {
             "id": "binding-rule",
             "box": {
-              "x": 24,
-              "y": 24,
-              "w": 147,
+              "x": 27,
+              "y": 21,
+              "w": 130,
               "h": 1
             }
           },
           {
             "id": "evidence-title",
             "box": {
-              "x": 24,
+              "x": 27,
               "y": 26,
-              "w": 149,
-              "h": 16
+              "w": 140,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 24,
+              "x": 27,
               "y": 45,
-              "w": 145,
-              "h": 49
+              "w": 95,
+              "h": 59
             }
           },
           {
             "id": "evidence-source",
             "box": {
-              "x": 24,
-              "y": 96,
-              "w": 151,
-              "h": 9
-            }
+              "x": 128,
+              "y": 45,
+              "w": 38,
+              "h": 32
+            },
+            "align": "left"
           }
         ]
       },
       {
         "id": "heading-rail",
         "name": "Binding at the back edge",
-        "why": "Give the evidence a long left reading field and set the section in the outer margin.",
+        "why": "Keep the item on the left and let the outside rail carry the section and the citation.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 148,
-              "y": 11,
-              "w": 36,
+              "x": 132,
+              "y": 20,
+              "w": 42,
               "h": 9
             },
-            "align": "right"
+            "align": "left"
           },
           {
             "id": "binding-rule",
             "box": {
-              "x": 142,
-              "y": 9,
+              "x": 125,
+              "y": 18,
               "w": 1,
-              "h": 94
+              "h": 65
             }
           },
           {
             "id": "evidence-title",
             "box": {
-              "x": 8,
-              "y": 13,
-              "w": 129,
+              "x": 20,
+              "y": 18,
+              "w": 101,
               "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 35,
-              "w": 129,
-              "h": 55
+              "x": 20,
+              "y": 40,
+              "w": 94,
+              "h": 63
             }
           },
           {
             "id": "evidence-source",
             "box": {
-              "x": 8,
-              "y": 94,
-              "w": 129,
-              "h": 10
-            }
+              "x": 132,
+              "y": 60,
+              "w": 37,
+              "h": 34
+            },
+            "align": "left"
           }
         ]
       },
       {
         "id": "source-at-the-spine",
         "name": "Source in the margin",
-        "why": "Keep the exact citation on the binding side when the reader needs to find it quickly.",
+        "why": "Keep the citation in the binding margin where it stays separate from the explanation.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 12,
-              "w": 40,
+              "x": 11,
+              "y": 10,
+              "w": 41,
               "h": 9
-            }
+            },
+            "align": "left"
           },
           {
             "id": "binding-rule",
             "box": {
-              "x": 50,
+              "x": 53,
               "y": 10,
               "w": 1,
-              "h": 93
+              "h": 88
             }
           },
           {
             "id": "evidence-title",
             "box": {
-              "x": 57,
-              "y": 9,
-              "w": 127,
+              "x": 62,
+              "y": 10,
+              "w": 110,
               "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 57,
-              "y": 31,
-              "w": 127,
-              "h": 72
+              "x": 62,
+              "y": 32,
+              "w": 99,
+              "h": 69
             }
           },
           {
             "id": "evidence-source",
             "box": {
-              "x": 8,
-              "y": 58,
-              "w": 38,
-              "h": 43
-            }
+              "x": 11,
+              "y": 44,
+              "w": 36,
+              "h": 38
+            },
+            "align": "left"
           }
         ]
       },
       {
         "id": "indexed-reference",
         "name": "Source set before the note",
-        "why": "Lead with the named item and source before asking the reader to use the evidence.",
+        "why": "Read the title and source across the top, then follow the shorter explanatory column.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
+              "x": 9,
               "y": 9,
-              "w": 100,
-              "h": 9
-            }
+              "w": 99,
+              "h": 8
+            },
+            "align": "left"
           },
           {
             "id": "binding-rule",
             "box": {
-              "x": 8,
-              "y": 38,
-              "w": 176,
+              "x": 9,
+              "y": 34,
+              "w": 155,
               "h": 1
             }
           },
           {
             "id": "evidence-title",
             "box": {
-              "x": 8,
-              "y": 19,
-              "w": 99,
-              "h": 16
+              "x": 9,
+              "y": 18,
+              "w": 100,
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 21,
-              "y": 44,
-              "w": 151,
-              "h": 58
+              "x": 22,
+              "y": 42,
+              "w": 100,
+              "h": 60
             }
           },
           {
             "id": "evidence-source",
             "box": {
               "x": 113,
-              "y": 16,
-              "w": 71,
-              "h": 16
+              "y": 18,
+              "w": 51,
+              "h": 14
             },
             "align": "right"
           }
@@ -413,54 +421,55 @@
       },
       {
         "id": "source-on-the-fold",
-        "name": "Long note and a foot reference",
-        "why": "Leave a full reading field for a long explanation and keep its source off the text line.",
+        "name": "Note with a foot reference",
+        "why": "Bring the citation back to the note’s own line so a reader can check it after the last sentence.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 50,
+              "x": 29,
+              "y": 11,
+              "w": 39,
               "h": 9
-            }
+            },
+            "align": "left"
           },
           {
             "id": "binding-rule",
             "box": {
-              "x": 8,
-              "y": 93,
-              "w": 176,
+              "x": 66,
+              "y": 86,
+              "w": 99,
               "h": 1
             }
           },
           {
             "id": "evidence-title",
             "box": {
-              "x": 61,
-              "y": 6,
-              "w": 122,
-              "h": 18
+              "x": 66,
+              "y": 8,
+              "w": 115,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 26,
-              "w": 173,
-              "h": 63
+              "x": 66,
+              "y": 27,
+              "w": 95,
+              "h": 57
             }
           },
           {
             "id": "evidence-source",
             "box": {
-              "x": 86,
-              "y": 96,
-              "w": 98,
-              "h": 9
+              "x": 66,
+              "y": 90,
+              "w": 104,
+              "h": 11
             },
-            "align": "right"
+            "align": "left"
           }
         ]
       }

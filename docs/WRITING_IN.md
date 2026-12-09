@@ -16,7 +16,9 @@ Use **Cold open line**, **Cover sound**, or **Cover fact** when the cover needs 
 
 Use **Bio image source** to credit the still beside a filmmaker’s biography and **Proof image source** to identify a test or location reference. Use **Camera change** after **Visual references** to distinguish what the film will do from the work it draws on.
 
-Each choice and recipe page gives a reason. The current data contains 98 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. A continuous **Comparisons** passage can stay in one reading field.
+
+Each choice and recipe page gives a reason. The current data contains 108 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

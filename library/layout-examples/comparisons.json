@@ -1,0 +1,104 @@
+{
+  "comparison-three-choices": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": {
+        "text": "Fictional film references"
+      },
+      "first-reference": {
+        "text": "After Closing"
+      },
+      "first-reference-reason": {
+        "text": "Hold on the empty pool after closing."
+      },
+      "second-reference": {
+        "text": "Morning Rota"
+      },
+      "second-reference-reason": {
+        "text": "Let the change of shift begin in motion."
+      },
+      "third-reference": {
+        "text": "The Fourth Towel"
+      },
+      "third-reference-reason": {
+        "text": "Bring the borrowed towel back into frame."
+      }
+    }
+  },
+  "comparison-four-uses": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": {
+        "text": "Fictional references for the pool"
+      },
+      "first-reference": {
+        "text": "After Closing"
+      },
+      "first-reference-reason": {
+        "text": "Hold on the empty pool after closing."
+      },
+      "second-reference": {
+        "text": "Morning Rota"
+      },
+      "second-reference-reason": {
+        "text": "Let the change of shift begin in motion."
+      },
+      "third-reference": {
+        "text": "The Fourth Towel"
+      },
+      "third-reference-reason": {
+        "text": "Bring the borrowed towel back into frame."
+      },
+      "fourth-reference": {
+        "text": "One Key Still Warm"
+      },
+      "fourth-reference-reason": {
+        "text": "Show who gets in by who carries the key."
+      }
+    }
+  },
+  "comparison-six-register": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": {
+        "text": "Fictional works"
+      },
+      "first-reference": {
+        "text": "After Closing"
+      },
+      "first-reference-reason": {
+        "text": "Hold on the empty pool after closing."
+      },
+      "second-reference": {
+        "text": "Morning Rota"
+      },
+      "second-reference-reason": {
+        "text": "Let the change of shift begin in motion."
+      },
+      "third-reference": {
+        "text": "The Fourth Towel"
+      },
+      "third-reference-reason": {
+        "text": "Bring the borrowed towel back into frame."
+      },
+      "fourth-reference": {
+        "text": "One Key Still Warm"
+      },
+      "fourth-reference-reason": {
+        "text": "Show who gets in by who carries the key."
+      },
+      "fifth-reference": {
+        "text": "A Minute in the Lift"
+      },
+      "fifth-reference-reason": {
+        "text": "Stay in the lift until someone decides."
+      },
+      "sixth-reference": {
+        "text": "Sweep the Shallow End"
+      },
+      "sixth-reference-reason": {
+        "text": "Use the closing routine to say goodbye."
+      }
+    }
+  }
+}

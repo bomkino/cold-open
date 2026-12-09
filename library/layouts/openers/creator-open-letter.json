@@ -3,10 +3,10 @@
   "family": "openers",
   "name": "A note from the maker",
   "beat": "creator-note",
-  "purpose": "A tall prose column starts low after a short opening line.",
+  "purpose": "Present the maker’s voice as a letter with a clear salutation and a single reading edge.",
   "rationale": {
     "beat": "Use when a personal stake helps the reader understand an unusual point of view.",
-    "why_this_composition": "A tall prose column starts low after a short opening line. An empty lower margin gives the last sentence the care of a signature.",
+    "why_this_composition": "A lifted salutation and a standing column share a left edge. The compact measure gives an intimate note more than one breath, with space for the letter to end.",
     "use_when": "Use when a personal stake helps the reader understand an unusual point of view.",
     "avoid_when": "Avoid repeating the synopsis in first person.",
     "pairs_with": [
@@ -44,13 +44,13 @@
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
         "x": 24,
         "y": 14,
         "w": 144,
-        "h": 12
+        "h": 15
       },
       "align": "left",
       "anchor": "top",
@@ -66,11 +66,11 @@
       "type": "text",
       "id": "main-copy",
       "beat": "creator-note",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
         "x": 24,
-        "y": 30,
+        "y": 32,
         "w": 118,
         "h": 65
       },
@@ -102,18 +102,18 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
+              "y": 20,
               "w": 166,
-              "h": 13
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 145,
-              "h": 64
+              "y": 38,
+              "w": 138,
+              "h": 66
             }
           }
         ]
@@ -121,24 +121,25 @@
       {
         "id": "inset-page",
         "name": "Inset reading page",
-        "why": "Move the whole letter inward when the opening of the deck needs a quieter beat.",
+        "why": "Bring a brief letter’s salutation and first sentence together in an inset, shared reading field.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
-            }
+              "x": 34,
+              "y": 20,
+              "w": 150,
+              "h": 19
+            },
+            "anchor": "bottom"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 143,
-              "h": 59
+              "x": 34,
+              "y": 42,
+              "w": 105,
+              "h": 64
             }
           }
         ]
@@ -152,18 +153,18 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "y": 24,
+              "w": 62,
+              "h": 52
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 66,
-              "y": 16,
-              "w": 118,
-              "h": 80
+              "x": 76,
+              "y": 25,
+              "w": 108,
+              "h": 81
             }
           }
         ]
@@ -176,20 +177,20 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 56,
+              "x": 13,
+              "y": 26,
               "w": 168,
-              "h": 11
+              "h": 22
             },
             "anchor": "bottom"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 69,
-              "w": 158,
-              "h": 35
+              "x": 13,
+              "y": 51,
+              "w": 96,
+              "h": 54
             },
             "anchor": "top"
           }
@@ -204,9 +205,9 @@
             "id": "page-heading",
             "box": {
               "x": 66,
-              "y": 12,
+              "y": 9,
               "w": 117,
-              "h": 12
+              "h": 26
             },
             "anchor": "bottom"
           },
@@ -214,9 +215,9 @@
             "id": "main-copy",
             "box": {
               "x": 66,
-              "y": 28,
+              "y": 38,
               "w": 117,
-              "h": 73
+              "h": 67
             }
           }
         ]
@@ -232,16 +233,17 @@
               "x": 46,
               "y": 8,
               "w": 113,
-              "h": 15
-            }
+              "h": 26
+            },
+            "anchor": "bottom"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 46,
-              "y": 27,
-              "w": 108,
-              "h": 77
+              "y": 37,
+              "w": 110,
+              "h": 68
             }
           }
         ]

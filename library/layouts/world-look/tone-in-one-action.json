@@ -1,0 +1,390 @@
+{
+  "id": "tone-in-one-action",
+  "family": "world-look",
+  "name": "Play one ordinary action",
+  "beat": "tone",
+  "purpose": "Let one direction for filming an ordinary act establish how the film feels.",
+  "rationale": {
+    "beat": "A reader should hear the timing or see the behavior that gives a scene its register.",
+    "why_this_composition": "The entire written direction gets the scale of a title, with the section name out at the margin. A single rule gives the eye a short beat before the passage reads in one sweep.",
+    "use_when": "Use when one gesture, silence, reaction or wait is enough to tell someone how to play a scene.",
+    "avoid_when": "Use a scene page if the tone only makes sense once the reader knows the order of several actions.",
+    "pairs_with": [
+      "opening-premise-on-the-cut",
+      "sound-after-picture"
+    ],
+    "teaches": "Name a small thing someone does or hears and say what the camera or edit lets us notice about it.",
+    "precedent": [
+      "EG-03",
+      "TD-01"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "tone"
+  ],
+  "soul": "An ordinary act stays onscreen long enough to give the film its voice.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "timing-mark",
+      "box": {
+        "x": 21,
+        "y": 19,
+        "w": 26,
+        "h": 0.4
+      },
+      "color": "accent",
+      "shape": "rect",
+      "intentionalGridBreak": "A four-pixel timing rule keeps its weight beside the editable display type."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 38,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 1,
+        "placeholder": "Tone",
+        "example": "Tone",
+        "caveat": "The section label tells the reader where they are. The written direction sets the register."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "tone",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 21,
+        "y": 25,
+        "w": 149,
+        "h": 75
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Describe one ordinary action and how long we stay with it.",
+        "example": "Let the silence after a very long policy sentence count as a joke.",
+        "caveat": "Keep the line about how to play the action with the action itself. A list of moods needs a scene to make sense."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the supplied passage whole and let the timing rule move with the entry, pressure or release of the reading.",
+    "arrangements": [
+      {
+        "id": "time-before-we-speak",
+        "name": "Wait for the line",
+        "why": "Put the timing mark high and let the passage enter farther to the right, after a stretch of bare paper.",
+        "layers": [
+          {
+            "id": "timing-mark",
+            "box": {
+              "x": 51,
+              "y": 13,
+              "w": 81,
+              "h": 0.4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 35,
+              "h": 4
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 51,
+              "y": 24,
+              "w": 133,
+              "h": 76
+            }
+          }
+        ]
+      },
+      {
+        "id": "read-the-gesture-first",
+        "name": "Bring the action in at once",
+        "why": "Put the words high and in the middle so the reader hears the direction immediately. The long rule and section label close the page below it.",
+        "layers": [
+          {
+            "id": "timing-mark",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 176,
+              "h": 2
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 146,
+              "y": 95,
+              "w": 38,
+              "h": 4
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 176,
+              "h": 66
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "keep-watching-the-right",
+        "name": "Move the action to the far edge",
+        "why": "Lead the eye past the small label and across a clear half-page before the first line begins.",
+        "layers": [
+          {
+            "id": "timing-mark",
+            "box": {
+              "x": 30,
+              "y": 29,
+              "w": 0.4,
+              "h": 55
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 52,
+              "w": 18,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 35,
+              "y": 12,
+              "w": 149,
+              "h": 85
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "let-the-line-land",
+        "name": "Hold at the foot",
+        "why": "Put the entire direction low on the stage and give the last line a rule of its own. The top stays open for the pause.",
+        "layers": [
+          {
+            "id": "timing-mark",
+            "box": {
+              "x": 35,
+              "y": 98,
+              "w": 149,
+              "h": 0.4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 24,
+              "h": 4
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 35,
+              "y": 10,
+              "w": 149,
+              "h": 83
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "hold-the-center",
+        "name": "Hold a single center",
+        "why": "Center the direction between the narrow mark and the low label when the whole passage should feel like a single title card.",
+        "layers": [
+          {
+            "id": "timing-mark",
+            "box": {
+              "x": 83,
+              "y": 13,
+              "w": 26,
+              "h": 0.4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 83,
+              "y": 94,
+              "w": 26,
+              "h": 5
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 16,
+              "y": 16,
+              "w": 160,
+              "h": 72
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "line-then-label",
+        "name": "Read the line, then the label",
+        "why": "Offset the label from the main passage and bring it in after the rule at the right edge. Useful when the sentence works before it is categorized.",
+        "layers": [
+          {
+            "id": "timing-mark",
+            "box": {
+              "x": 162,
+              "y": 29,
+              "w": 0.4,
+              "h": 51
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 168,
+              "y": 52,
+              "w": 16,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 149,
+              "h": 76
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "pressure-at-the-edge",
+        "name": "Keep the passage beside a long edge",
+        "why": "Start the passage directly after a nearly full-height mark when the duration of an ordinary act makes it uncomfortable.",
+        "layers": [
+          {
+            "id": "timing-mark",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 1,
+              "h": 86
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 25,
+              "y": 91,
+              "w": 36,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 25,
+              "y": 13,
+              "w": 149,
+              "h": 73
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "hang-one-beat",
+        "name": "Give the passage a short lead-in",
+        "why": "Use a small mark at the right as a lead-in, then align the display to its ending when the last phrase carries the turn.",
+        "layers": [
+          {
+            "id": "timing-mark",
+            "box": {
+              "x": 164,
+              "y": 10,
+              "w": 20,
+              "h": 0.4
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 25,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 35,
+              "y": 17,
+              "w": 149,
+              "h": 77
+            },
+            "align": "right"
+          }
+        ]
+      }
+    ]
+  }
+}

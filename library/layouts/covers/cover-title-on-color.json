@@ -3,18 +3,18 @@
   "family": "covers",
   "name": "Title on color",
   "beat": "cover",
-  "purpose": "Let a short title carry a two-field print in the film’s own pigment.",
+  "purpose": "Set the title against an impression picked up from a material in the film.",
   "rationale": {
-    "beat": "Let a short title carry a two-field print in the film’s own pigment.",
-    "why_this_composition": "One corner lifts out of a continuous pigment field. The pigment reappears as lettering on the exposed surface, like pressure transferring an impression from one sheet to the next.",
-    "use_when": "The title feels like a spoken line and the film has a color present in one recurring material, costume or place.",
-    "avoid_when": "The name only works across several pronounced phrase breaks, or an initial scene or object tells more about the project than the abstract color does.",
+    "beat": "Set the title against an impression picked up from a material in the film.",
+    "why_this_composition": "Two concentric impressions suggest the rim left by a physical object. Keep the title free of the mark and let their alignment do the work.",
+    "use_when": "The title can carry the cover and one recurring object or material gives the film a recognizable pigment.",
+    "avoid_when": "A production still or a legible artifact tells the story more clearly than an abstract impression.",
     "pairs_with": [
       "logline-quiet",
       "creator-open-letter",
       "place-before-people"
     ],
-    "teaches": "Choose the pigment from the story. Keep the title intact and use only a credit you can state exactly.",
+    "teaches": "Take the pigment and the idea of an impression from the film’s world. Print the title intact and give only an approved credit.",
     "precedent": [
       "Studio precedents: Color and backgrounds",
       "TD-01: Air as a readable part of the title",
@@ -43,21 +43,58 @@
     "type-only",
     "short-title"
   ],
-  "soul": "The color stays whole along the top and right, then appears again in the letters left by the exposed corner.",
+  "soul": "The film leaves two impressions in the pigment. For the kitchen romance, they read as the rim and well of a plate.",
   "background": "accent",
   "layers": [
     {
       "type": "shape",
-      "id": "reversed-field",
-      "box": {
-        "x": 0,
-        "y": 42,
-        "w": 138,
-        "h": 66
-      },
+      "id": "rim-print",
+      "shape": "ellipse",
       "color": "accent-ink",
-      "shape": "rect",
-      "intentionalGridBreak": "The lower left field meets the outer trim. The original pigment continues across the top and right."
+      "box": {
+        "x": 129,
+        "y": 8,
+        "w": 54,
+        "h": 54
+      },
+      "opacity": 0.86
+    },
+    {
+      "type": "shape",
+      "id": "rim-paper",
+      "shape": "ellipse",
+      "color": "accent",
+      "box": {
+        "x": 130,
+        "y": 9,
+        "w": 52,
+        "h": 52
+      }
+    },
+    {
+      "type": "shape",
+      "id": "well-print",
+      "shape": "ellipse",
+      "color": "accent-ink",
+      "box": {
+        "x": 133,
+        "y": 12,
+        "w": 46,
+        "h": 46
+      },
+      "opacity": 0.5
+    },
+    {
+      "type": "shape",
+      "id": "well-paper",
+      "shape": "ellipse",
+      "color": "accent",
+      "box": {
+        "x": 134,
+        "y": 13,
+        "w": 44,
+        "h": 44
+      }
     },
     {
       "type": "text",
@@ -66,12 +103,12 @@
       "role": "credits",
       "color": "accent-ink",
       "box": {
-        "x": 118,
-        "y": 8,
-        "w": 66,
-        "h": 13
+        "x": 8,
+        "y": 96,
+        "w": 110,
+        "h": 9
       },
-      "align": "right",
+      "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 0,
@@ -87,12 +124,12 @@
       "id": "film-title",
       "beat": "title",
       "role": "display",
-      "color": "accent",
+      "color": "accent-ink",
       "box": {
         "x": 8,
-        "y": 52,
-        "w": 122,
-        "h": 48
+        "y": 66,
+        "w": 176,
+        "h": 28
       },
       "align": "left",
       "anchor": "center",
@@ -101,7 +138,7 @@
         "maxWords": 8,
         "placeholder": "Your film title",
         "example": "The Pool at Six",
-        "caveat": "Use the title as written. Try the spoken-title cover when the name needs several separate phrases."
+        "caveat": "Use the title as written. Try the spoken-title cover when the name needs separate phrases."
       }
     }
   ],
@@ -110,237 +147,367 @@
       false,
       true
     ],
-    "densities": [
-      "lean",
-      "standard"
-    ],
-    "rule": "Keep the whole title inset from the reversed field’s edges. Place an optional credit in the original pigment and use the title’s edge when both share a measure.",
+    "rule": "Title and credit stay on the pigment. Keep all lettering beyond the rim so the impression reads as a separate object.",
     "arrangements": [
       {
         "id": "two-lines-in-one-field",
-        "name": "The name reversed in a center band",
-        "why": "Set the title well inside a band through the center. The optional credit steps out below on the same reading edge.",
+        "name": "A long title under the impression",
+        "why": "Read the title across the lower width, just below the impression’s last edge.",
         "layers": [
           {
-            "id": "reversed-field",
+            "id": "rim-print",
             "box": {
-              "x": 0,
-              "y": 24,
-              "w": 192,
-              "h": 54
+              "x": 88,
+              "y": 4,
+              "w": 59,
+              "h": 59
+            }
+          },
+          {
+            "id": "rim-paper",
+            "box": {
+              "x": 89,
+              "y": 5,
+              "w": 57,
+              "h": 57
+            }
+          },
+          {
+            "id": "well-print",
+            "box": {
+              "x": 92,
+              "y": 8,
+              "w": 51,
+              "h": 51
+            }
+          },
+          {
+            "id": "well-paper",
+            "box": {
+              "x": 93,
+              "y": 9,
+              "w": 49,
+              "h": 49
             }
           },
           {
             "id": "film-title",
             "box": {
-              "x": 16,
-              "y": 31,
-              "w": 168,
-              "h": 40
-            },
-            "align": "left",
-            "anchor": "center"
-          },
-          {
-            "id": "written-credit",
-            "box": {
-              "x": 16,
-              "y": 83,
-              "w": 112,
-              "h": 17
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 8,
+              "y": 64,
+              "w": 176,
+              "h": 30
+            }
           }
         ]
       },
       {
         "id": "opening-line-over-a-credit",
-        "name": "The title reversed high in the field",
-        "why": "A reversed band opens at the top. Leave the broad field beneath empty and hold the optional credit in the left corner.",
+        "name": "A high title and a low impression",
+        "why": "Set the title first and let the mark land below it near the opposite trim.",
         "layers": [
           {
-            "id": "reversed-field",
+            "id": "rim-print",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 192,
-              "h": 52
+              "x": 128,
+              "y": 41,
+              "w": 61,
+              "h": 61
+            }
+          },
+          {
+            "id": "rim-paper",
+            "box": {
+              "x": 129,
+              "y": 42,
+              "w": 59,
+              "h": 59
+            }
+          },
+          {
+            "id": "well-print",
+            "box": {
+              "x": 132,
+              "y": 45,
+              "w": 53,
+              "h": 53
+            }
+          },
+          {
+            "id": "well-paper",
+            "box": {
+              "x": 133,
+              "y": 46,
+              "w": 51,
+              "h": 51
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 10,
               "w": 176,
-              "h": 42
-            },
-            "align": "right",
-            "anchor": "top"
+              "h": 29
+            }
           },
           {
             "id": "written-credit",
             "box": {
               "x": 8,
-              "y": 79,
-              "w": 96,
-              "h": 21
-            },
-            "align": "left",
-            "anchor": "bottom"
+              "y": 94,
+              "w": 100,
+              "h": 11
+            }
           }
         ]
       },
       {
         "id": "name-held-in-the-middle",
-        "name": "The title reversed on one side",
-        "why": "For a short phrase, set the reversed field along the left so the opening pigment retains a clearly separate right field.",
+        "name": "The title beside a small impression",
+        "why": "Use a shallower mark on the far side to give a short name an uninterrupted line.",
         "layers": [
           {
-            "id": "reversed-field",
+            "id": "rim-print",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 119,
-              "h": 108
+              "x": 150,
+              "y": 40,
+              "w": 33,
+              "h": 33
+            }
+          },
+          {
+            "id": "rim-paper",
+            "box": {
+              "x": 151,
+              "y": 41,
+              "w": 31,
+              "h": 31
+            }
+          },
+          {
+            "id": "well-print",
+            "box": {
+              "x": 154,
+              "y": 44,
+              "w": 25,
+              "h": 25
+            }
+          },
+          {
+            "id": "well-paper",
+            "box": {
+              "x": 155,
+              "y": 45,
+              "w": 23,
+              "h": 23
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 14,
-              "w": 103,
-              "h": 79
-            },
-            "align": "left",
-            "anchor": "center"
+              "y": 37,
+              "w": 134,
+              "h": 34
+            }
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 126,
-              "y": 81,
-              "w": 58,
-              "h": 19
-            },
-            "align": "right",
-            "anchor": "bottom"
+              "x": 8,
+              "y": 87,
+              "w": 132,
+              "h": 11
+            }
           }
         ]
       },
       {
         "id": "floating-impression",
-        "name": "The title on a separate impression",
-        "why": "Hold the reversed pigment inside a single inset field with all four sides visible. Keep the margin clear when there is no supplied credit.",
+        "name": "An impression below the last word",
+        "why": "Hold the title and the impression to the same right edge, with the mark a beat beneath it.",
         "layers": [
           {
-            "id": "reversed-field",
+            "id": "rim-print",
             "box": {
-              "x": 23,
-              "y": 13,
-              "w": 146,
-              "h": 77
+              "x": 128,
+              "y": 45,
+              "w": 56,
+              "h": 56
+            }
+          },
+          {
+            "id": "rim-paper",
+            "box": {
+              "x": 129,
+              "y": 46,
+              "w": 54,
+              "h": 54
+            }
+          },
+          {
+            "id": "well-print",
+            "box": {
+              "x": 132,
+              "y": 49,
+              "w": 48,
+              "h": 48
+            }
+          },
+          {
+            "id": "well-paper",
+            "box": {
+              "x": 133,
+              "y": 50,
+              "w": 46,
+              "h": 46
             }
           },
           {
             "id": "film-title",
             "box": {
-              "x": 31,
-              "y": 20,
-              "w": 130,
-              "h": 62
+              "x": 8,
+              "y": 11,
+              "w": 176,
+              "h": 25
             },
-            "align": "center",
-            "anchor": "center"
+            "align": "right"
           },
           {
             "id": "written-credit",
             "box": {
               "x": 8,
-              "y": 93,
-              "w": 176,
-              "h": 7
-            },
-            "align": "center",
-            "anchor": "bottom"
+              "y": 86,
+              "w": 94,
+              "h": 11
+            }
           }
         ]
       },
       {
         "id": "impression-in-the-opening-corner",
-        "name": "The name in a lifted upper corner",
-        "why": "Put the name at the start of the reading path in a reversed corner. Let the uninterrupted field continue down and right toward the optional credit.",
+        "name": "An impression in the opening corner",
+        "why": "Read the mark first, then follow the title beyond it across the lower field.",
         "layers": [
           {
-            "id": "reversed-field",
+            "id": "rim-print",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 134,
-              "h": 63
+              "x": 8,
+              "y": 8,
+              "w": 53,
+              "h": 53
+            }
+          },
+          {
+            "id": "rim-paper",
+            "box": {
+              "x": 9,
+              "y": 9,
+              "w": 51,
+              "h": 51
+            }
+          },
+          {
+            "id": "well-print",
+            "box": {
+              "x": 12,
+              "y": 12,
+              "w": 45,
+              "h": 45
+            }
+          },
+          {
+            "id": "well-paper",
+            "box": {
+              "x": 13,
+              "y": 13,
+              "w": 43,
+              "h": 43
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 118,
-              "h": 48
+              "y": 63,
+              "w": 176,
+              "h": 29
             },
-            "align": "left",
-            "anchor": "center"
+            "align": "right"
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 108,
-              "y": 80,
-              "w": 76,
-              "h": 20
+              "x": 83,
+              "y": 94,
+              "w": 101,
+              "h": 11
             },
-            "align": "right",
-            "anchor": "bottom"
+            "align": "right"
           }
         ]
       },
       {
         "id": "long-register-at-the-foot",
-        "name": "The name on a full-width foot",
-        "why": "Use one continuous lettered strip below a large unbroken pigment field, with room for a long line on the lower edge.",
+        "name": "A low title with room for a credit",
+        "why": "Put any credit high against the open pigment. Let the title finish below the mark.",
         "layers": [
           {
-            "id": "reversed-field",
+            "id": "rim-print",
             "box": {
-              "x": 0,
-              "y": 64,
-              "w": 192,
-              "h": 44
+              "x": 13,
+              "y": 10,
+              "w": 50,
+              "h": 50
+            }
+          },
+          {
+            "id": "rim-paper",
+            "box": {
+              "x": 14,
+              "y": 11,
+              "w": 48,
+              "h": 48
+            }
+          },
+          {
+            "id": "well-print",
+            "box": {
+              "x": 17,
+              "y": 14,
+              "w": 42,
+              "h": 42
+            }
+          },
+          {
+            "id": "well-paper",
+            "box": {
+              "x": 18,
+              "y": 15,
+              "w": 40,
+              "h": 40
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 68,
+              "y": 65,
               "w": 176,
-              "h": 32
+              "h": 35
             },
-            "align": "right",
             "anchor": "bottom"
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 100,
-              "h": 17
+              "x": 89,
+              "y": 9,
+              "w": 95,
+              "h": 11
             },
-            "align": "left",
-            "anchor": "top"
+            "align": "right"
           }
         ]
       }

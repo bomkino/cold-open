@@ -89,6 +89,46 @@ test('keeps the natural wrap if a balanced ending would overflow or the last wor
   assert.deepEqual(fitText('One two later', box, mono, { balance: true }).lines, ['One two', 'later']);
 });
 
+test('moves one whole word beside a body widow without changing explicit line breaks', () => {
+  const text = 'Taps ring on pavement.\r\n\r\nPause.\nEnd.';
+  const body = { ...box, w: 148, h: 120, text, role: 'body' as const };
+  const natural = fitPositionedText(body, mono, { balance: false });
+  const fit = fitPositionedText(body, mono);
+  assert.deepEqual(natural.lines, ['Taps ring on', 'pavement.', '', 'Pause.', 'End.']);
+  assert.deepEqual(fit.lines, ['Taps ring', 'on pavement.', '', 'Pause.', 'End.']);
+  assert.deepEqual(fitPositionedText({ ...body, role: 'subtitle', beat: 'story' }, mono).lines, fit.lines);
+  assert.deepEqual(fitPositionedText({ ...body, role: 'subtitle', beat: 'page-heading' }, mono).lines, natural.lines);
+  assert.deepEqual(fitPositionedText({ ...body, text: 'Taps ring on\npavement.' }, mono).lines,
+    ['Taps ring on', 'pavement.']);
+  assert.deepEqual(fit.lineWidths, [108, 144, 0, 72, 48]);
+  assert.equal(fit.source, text);
+  assert.equal(fit.height, natural.height);
+  assert.equal(fit.fits, true);
+});
+
+test('keeps the natural body wrap when it cannot finish within the box', () => {
+  const body = { ...box, w: 110, role: 'body' as const };
+  const text = 'a b abcde stone.';
+  const fit = fitPositionedText({ ...body, text }, mono);
+  assert.deepEqual(fit.lines, ['a b abcde', 'stone.']);
+  assert.equal(fit.fits, true);
+  const overset = fitPositionedText({ ...body, w: 148, h: 24, text: 'Taps ring on pavement.' }, mono);
+  assert.deepEqual(overset.lines, ['Taps ring on', 'pavement.']);
+  assert.equal(overset.overflowY, 24);
+  assert.deepEqual(fitPositionedText({ ...body, text: 'a b extraordinarily' }, mono).lines,
+    ['a b', 'extraordi', 'narily']);
+  assert.deepEqual(fitPositionedText({ ...body, text: 'One long room' }, mono).lines, ['One long', 'room']);
+});
+
+test('keeps screenplay wraps, dialogue indents and explicit lines intact', () => {
+  const text = 'Taps ring on pavement.\n\n    LUDO\n  I can go.';
+  const body = { ...box, w: 148, h: 144, text, role: 'body' as const };
+  const script = fitPositionedText({ ...body, beat: 'scene-excerpt' }, mono);
+  assert.deepEqual(script.lines, ['Taps ring on', 'pavement.', '', '    LUDO', '  I can go.']);
+  const fountain = fitPositionedText({ ...body, text: 'INT. POOL\n' + text }, mono);
+  assert.deepEqual(fountain.lines, ['INT. POOL', ...script.lines]);
+});
+
 
 test('a measured line close to the edge retains its words after the export reserve wraps it', () => {
   const source = 'the sea.';

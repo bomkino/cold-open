@@ -129,3 +129,22 @@ The twenty-first bank uses isolated Chromium pages. A repeated capture issue led
 Animation, Proof, and One-sheet cleared all six scores. People and Spares had one isolated last word each. The new edits preserve Eli's eyes, keep the format heading with its facts, place each street-hearing passage beside its original still, lead the grant with the proposed result, and use a real close-up of Ludo's watch in the moodboard.
 
 For the whole-bank wall, the matched Course sink, the street hearing, the rising sail, and the proposed valve test each hold a clear physical sequence. The documentary red tab and the Pool image-led one-sheet show what one well-chosen detail can carry.
+
+## Sixth family reading
+
+Independent readers used the twenty-second cull at `7728ee6`, including seeded and low-scored variants and their 1920 px proofs. The other three families retained their completed fifth-round passes.
+
+| Family | Edges / rhythm / type / finish / soul / whole | Executive | Remaining issue at that checkpoint |
+| --- | --- | --- | --- |
+| Covers | 4 / 4 / 4 / 4 / 3 / 3 | Revise | The floating and split title fields read as a rectangle with interchangeable text. |
+| Openers | 4 / 4 / 3 / 4 / 4 / 4 | Yes | The longest maker’s note crossed nearly the whole page. |
+| People | 4 / 4 / 3 / 4 / 4 / 4 | Yes | The Producer column stranded the last word of its responsibility. |
+| Story | 4 / 4 / 4 / 3 / 4 / 4 | Yes | The third-choice caption named Noll while the still showed Mera. |
+| Series | 4 / 3 / 4 / 4 / 4 / 4 | Yes | The consequence started higher than the scene it answered. |
+| World and look | 4 / 4 / 4 / 3 / 5 / 4 | Yes | The two practical lights appeared in the opposite order to the caption. |
+| Sound | 4 / 5 / 4 / 4 / 5 / 4 | Yes | Cleared. |
+| Documentary | 4 / 4 / 4 / 4 / 4 / 4 | Yes | Cleared. |
+| Festival and grant | 4 / 4 / 4 / 4 / 4 / 4 | Yes | Cleared. The work sample showed the camera choice named in its text. |
+| Facts and ask | 4 / 3 / 3 / 3 / 3 / 3 | Revise | The budget needed a truthful status, the comparison needed a clear connection, and the request needed room for the rehearsal. |
+| Spares | 4 / 4 / 3 / 4 / 4 / 4 | Yes | The source appendix carried too wide and left one word to end the paragraph. |
+| Wildcards | 4 / 4 / 3 / 3 / 3 / 3 | Revise | The hard cut read as an empty frame, and the two dialogue statuses needed clear separation. |

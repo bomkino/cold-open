@@ -6,14 +6,14 @@
   "purpose": "Let the first line and its reply carry one change in the scene.",
   "rationale": {
     "beat": "Give the exchange between two characters space to change who has the floor.",
-    "why_this_composition": "Give the two voices a shared surface and close baselines. Keep the note about context or reconstruction in a smaller caption.",
+    "why_this_composition": "Read the account of the exchange first. The opening line stays small and the reply takes a larger measure on the next baseline.",
     "use_when": "Two brief lines from one scene make the change in power, familiarity or obligation audible.",
     "avoid_when": "A fictionalized transcription can make a documentary exchange seem recorded.",
     "pairs_with": [
       "relationships-two-wants",
       "wild-unsent-reply"
     ],
-    "teaches": "Keep the two spoken lines together. Name reconstructed or imagined wording in the scene note.",
+    "teaches": "State who is speaking and say which wording is quoted or imagined before showing the two lines.",
     "precedent": [
       "references/SYNTHESIS.md"
     ]
@@ -39,54 +39,53 @@
     "exchange",
     "words-only"
   ],
-  "soul": "The answer changes who has the floor within one exchange.",
+  "soul": "The scene note identifies the source of each line before the imagined reply takes the floor.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "main-copy",
       "beat": "relationships",
-      "role": "caption",
+      "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 9,
-        "w": 155,
-        "h": 22
+        "x": 18,
+        "y": 12,
+        "w": 118,
+        "h": 32
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 66,
-        "placeholder": "Say what is at stake between the two speakers.",
-        "example": "They have worked the same shift for fifteen years. On the last morning she asks for a favor and for the first time he asks her to say why.",
-        "caveat": "Tie the change in the relationship to the supplied exchange."
+        "placeholder": "Say who is speaking and what changes. Identify any imagined or reconstructed words.",
+        "example": "In rehearsal, he asks for an answer using the script. Her imagined reply asks him to wait outside.",
+        "caveat": "Identify supplied and imagined wording before the reader reaches the exchange."
       }
     },
     {
       "type": "shape",
-      "id": "exchange-surface",
-      "box": {
-        "x": 8,
-        "y": 33,
-        "w": 176,
-        "h": 64
-      },
+      "id": "turn-cue",
       "shape": "rect",
       "color": "accent",
-      "opacity": 1
+      "box": {
+        "x": 29,
+        "y": 76,
+        "w": 8,
+        "h": 1
+      }
     },
     {
       "type": "text",
       "id": "first-line",
       "beat": "dialogue-opening",
       "role": "quote",
-      "color": "accent-ink",
+      "color": "ink",
       "box": {
-        "x": 19,
-        "y": 45,
-        "w": 137,
+        "x": 18,
+        "y": 48,
+        "w": 151,
         "h": 17
       },
       "align": "left",
@@ -103,13 +102,13 @@
       "type": "text",
       "id": "answer-line",
       "beat": "dialogue-reply",
-      "role": "title",
-      "color": "accent-ink",
+      "role": "display",
+      "color": "accent",
       "box": {
-        "x": 28,
-        "y": 66,
-        "w": 140,
-        "h": 17
+        "x": 43,
+        "y": 72,
+        "w": 137,
+        "h": 31
       },
       "align": "left",
       "anchor": "top",
@@ -123,310 +122,307 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Keep both voices together on the accent surface. Give the reply a clear reading position and keep the context note secondary.",
+    "rule": "Put the source note first. Open in ink and use the accent and larger type only when the reply takes the floor.",
     "arrangements": [
       {
         "id": "two-lines-after-the-cue",
-        "name": "A full caption before both voices",
-        "why": "Give a longer scene note space immediately above the shared field for the first line and its answer.",
+        "name": "A high note and a conversation at the foot",
+        "why": "Set the source over a quiet half-page before the voices arrive close together at the foot.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
-              "x": 9,
-              "y": 15,
-              "w": 171,
-              "h": 23
+              "x": 53,
+              "y": 10,
+              "w": 119,
+              "h": 32
             }
           },
           {
-            "id": "exchange-surface",
+            "id": "turn-cue",
             "box": {
-              "x": 0,
-              "y": 44,
-              "w": 192,
-              "h": 50
+              "x": 53,
+              "y": 78,
+              "w": 9,
+              "h": 1
             }
           },
           {
             "id": "first-line",
             "box": {
-              "x": 14,
-              "y": 49,
-              "w": 160,
-              "h": 16
+              "x": 53,
+              "y": 60,
+              "w": 123,
+              "h": 15
             }
           },
           {
             "id": "answer-line",
             "box": {
-              "x": 22,
-              "y": 68,
-              "w": 161,
-              "h": 17
+              "x": 68,
+              "y": 78,
+              "w": 112,
+              "h": 25
             }
           }
         ]
       },
       {
         "id": "line-falls-into-the-answer",
-        "name": "The reply steps toward the other voice",
-        "why": "Move the reply one reading edge toward the second speaker, then place the scene note after the exchange.",
+        "name": "A line across the room and a lower answer",
+        "why": "Hear the first line at the far edge. The reply lands lower on the source edge, carrying the eye back across the room.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
-              "x": 20,
-              "y": 85,
-              "w": 151,
-              "h": 17
+              "x": 13,
+              "y": 13,
+              "w": 119,
+              "h": 31
             }
           },
           {
-            "id": "exchange-surface",
+            "id": "turn-cue",
             "box": {
-              "x": 8,
-              "y": 15,
-              "w": 176,
-              "h": 62
+              "x": 13,
+              "y": 74,
+              "w": 1,
+              "h": 13
             }
           },
           {
             "id": "first-line",
             "box": {
-              "x": 20,
-              "y": 24,
-              "w": 137,
-              "h": 18
-            }
+              "x": 27,
+              "y": 44,
+              "w": 154,
+              "h": 20
+            },
+            "align": "right"
           },
           {
             "id": "answer-line",
             "box": {
-              "x": 48,
-              "y": 46,
-              "w": 124,
-              "h": 19
+              "x": 25,
+              "y": 72,
+              "w": 156,
+              "h": 30
             }
           }
         ]
       },
       {
         "id": "narrow-band-on-the-right",
-        "name": "Both lines in the right field",
-        "why": "Use the side field for the scene note, then stack both voices where they can be read together.",
+        "name": "A source column beside the voices",
+        "why": "Keep an extended account of the source in one quiet column. Let both voices enter across the gutter, and give the reply the lower half.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 20,
-              "w": 64,
-              "h": 70
+              "y": 13,
+              "w": 76,
+              "h": 69
             }
           },
           {
-            "id": "exchange-surface",
+            "id": "turn-cue",
             "box": {
-              "x": 80,
-              "y": 12,
-              "w": 104,
-              "h": 78
+              "x": 92,
+              "y": 73,
+              "w": 1,
+              "h": 13
             }
           },
           {
             "id": "first-line",
             "box": {
-              "x": 89,
-              "y": 25,
-              "w": 87,
-              "h": 18
+              "x": 102,
+              "y": 31,
+              "w": 82,
+              "h": 27
             }
           },
           {
             "id": "answer-line",
             "box": {
-              "x": 89,
-              "y": 48,
-              "w": 87,
-              "h": 22
+              "x": 102,
+              "y": 68,
+              "w": 82,
+              "h": 35
             }
           }
         ]
       },
       {
         "id": "caption-then-the-room",
-        "name": "A caption over one exchange",
-        "why": "Hold the brief note directly over both voices. Keep the answer just below the first line on the same accent field.",
+        "name": "One edge for the account and speakers",
+        "why": "Set the exchange in a quieter inset, with the mark at the first speaker’s edge as the answer moves past it.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
-              "x": 27,
-              "y": 16,
+              "x": 32,
+              "y": 15,
               "w": 126,
-              "h": 16
+              "h": 28
             }
           },
           {
-            "id": "exchange-surface",
+            "id": "turn-cue",
             "box": {
-              "x": 22,
-              "y": 34,
-              "w": 148,
-              "h": 51
+              "x": 32,
+              "y": 77,
+              "w": 8,
+              "h": 1
             }
           },
           {
             "id": "first-line",
             "box": {
-              "x": 33,
-              "y": 44,
-              "w": 124,
-              "h": 16
+              "x": 32,
+              "y": 51,
+              "w": 142,
+              "h": 17
             }
           },
           {
             "id": "answer-line",
             "box": {
-              "x": 43,
-              "y": 61,
-              "w": 117,
-              "h": 16
+              "x": 46,
+              "y": 73,
+              "w": 132,
+              "h": 30
             }
           }
         ]
       },
       {
         "id": "the-two-voices-meet",
-        "name": "An exchange across one reading line",
-        "why": "Read the first speaker on the left and the reply just below it to the right. Keep the scene note as a closing caption.",
+        "name": "The two voices trade edges",
+        "why": "Leave the lines on opposite edges, with the reply coming lower and meeting the end of the first line.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
-              "x": 19,
-              "y": 79,
-              "w": 155,
-              "h": 22
+              "x": 9,
+              "y": 11,
+              "w": 123,
+              "h": 28
             }
           },
           {
-            "id": "exchange-surface",
+            "id": "turn-cue",
             "box": {
-              "x": 8,
-              "y": 34,
-              "w": 176,
-              "h": 41
+              "x": 174,
+              "y": 66,
+              "w": 9,
+              "h": 1
             }
           },
           {
             "id": "first-line",
             "box": {
-              "x": 17,
-              "y": 45,
-              "w": 71,
+              "x": 9,
+              "y": 42,
+              "w": 172,
+              "h": 21
+            }
+          },
+          {
+            "id": "answer-line",
+            "box": {
+              "x": 30,
+              "y": 71,
+              "w": 153,
+              "h": 31
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "the-second-voice-lands-low",
+        "name": "A reply under a longer pause",
+        "why": "Give the first line room to hang. The reply begins at the original source edge after a longer silence.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 21,
+              "y": 9,
+              "w": 140,
+              "h": 26
+            }
+          },
+          {
+            "id": "turn-cue",
+            "box": {
+              "x": 21,
+              "y": 69,
+              "w": 12,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-line",
+            "box": {
+              "x": 41,
+              "y": 44,
+              "w": 135,
               "h": 20
             }
           },
           {
             "id": "answer-line",
             "box": {
-              "x": 93,
-              "y": 48,
-              "w": 83,
-              "h": 19
-            }
-          }
-        ]
-      },
-      {
-        "id": "the-second-voice-lands-low",
-        "name": "Two voices beside a late caption",
-        "why": "Keep the short exchange in the left field and hold the context at the end when it can be read after the reply.",
-        "layers": [
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 122,
-              "y": 39,
-              "w": 62,
-              "h": 54
-            }
-          },
-          {
-            "id": "exchange-surface",
-            "box": {
-              "x": 8,
-              "y": 18,
-              "w": 107,
-              "h": 75
-            }
-          },
-          {
-            "id": "first-line",
-            "box": {
-              "x": 18,
-              "y": 31,
-              "w": 87,
-              "h": 19
-            }
-          },
-          {
-            "id": "answer-line",
-            "box": {
-              "x": 24,
-              "y": 55,
-              "w": 81,
-              "h": 22
+              "x": 21,
+              "y": 74,
+              "w": 158,
+              "h": 29
             }
           }
         ]
       },
       {
         "id": "one-short-exchange",
-        "name": "An inset two-line exchange",
-        "why": "Let a contained conversation occupy the center of the stage, with the note directly beneath it.",
+        "name": "A late reply with a short cue",
+        "why": "Lead with the source note and pause after the first line. Set the reply on the near edge where the eye returns.",
         "layers": [
           {
             "id": "main-copy",
             "box": {
-              "x": 39,
-              "y": 81,
-              "w": 115,
-              "h": 21
+              "x": 38,
+              "y": 11,
+              "w": 127,
+              "h": 28
             }
           },
           {
-            "id": "exchange-surface",
+            "id": "turn-cue",
             "box": {
               "x": 38,
-              "y": 22,
-              "w": 119,
-              "h": 54
+              "y": 68,
+              "w": 9,
+              "h": 1
             }
           },
           {
             "id": "first-line",
             "box": {
-              "x": 47,
-              "y": 29,
-              "w": 104,
+              "x": 53,
+              "y": 45,
+              "w": 127,
               "h": 18
             }
           },
           {
             "id": "answer-line",
             "box": {
-              "x": 54,
-              "y": 51,
-              "w": 97,
-              "h": 19
+              "x": 38,
+              "y": 73,
+              "w": 144,
+              "h": 30
             }
           }
         ]

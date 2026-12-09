@@ -157,7 +157,7 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep each editable passage beside its own still and reserve equal weight for concurrent actions unless one supplies the consequence.",
+    "rule": "Lead with the first still and keep each editable passage beside its own frame, even when the consequence needs more room.",
     "arrangements": [
       {
         "id": "tracks-in-parallel",
@@ -439,8 +439,8 @@
       },
       {
         "id": "facing-two-readings",
-        "name": "Two actions beside their own views",
-        "why": "Start with the shared heading, then put the first passage directly above its view and the second directly below its own.",
+        "name": "The second action enters lower",
+        "why": "Let the first still establish the meeting beneath the heading. Bring the second view in a little later so its action reads as a response.",
         "layers": [
           {
             "id": "page-heading",
@@ -455,27 +455,26 @@
             "id": "first-thread",
             "box": {
               "x": 8,
-              "y": 22,
-              "w": 83,
+              "y": 65,
+              "w": 84,
               "h": 41
-            },
-            "anchor": "bottom"
+            }
           },
           {
             "id": "episode-join",
             "box": {
-              "x": 93,
-              "y": 22,
+              "x": 96,
+              "y": 35,
               "w": 1,
-              "h": 39
+              "h": 67
             }
           },
           {
             "id": "second-thread",
             "box": {
-              "x": 96,
-              "y": 62,
-              "w": 88,
+              "x": 100,
+              "y": 65,
+              "w": 84,
               "h": 42
             }
           },
@@ -483,18 +482,18 @@
             "id": "first-thread-frame",
             "box": {
               "x": 8,
-              "y": 66,
-              "w": 83,
-              "h": 36
+              "y": 22,
+              "w": 84,
+              "h": 40
             }
           },
           {
             "id": "second-thread-frame",
             "box": {
-              "x": 96,
-              "y": 22,
-              "w": 88,
-              "h": 37
+              "x": 100,
+              "y": 35,
+              "w": 84,
+              "h": 27
             }
           }
         ]

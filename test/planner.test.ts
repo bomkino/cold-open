@@ -129,6 +129,42 @@ test('a single supplied still gives the default cover one frame and keeps larger
   checkCopy(plan, source);
 });
 
+test('numbered comparison titles keep their own reasons in a single editable page', () => {
+  const titles = ['The Empty Changing Room', 'Morning Rota', 'The Fourth Towel', 'Second Assembly', 'Visitor at Noon', 'Return Ticket'];
+  const reasons = [
+    'Hold the frame after the room closes.',
+    'Let the shift change begin in motion.',
+    'Give the borrowed towel its own return.',
+    'Show when a shared routine breaks.',
+    'Let an interruption change the sound.',
+    'Follow the route a second time.',
+  ];
+  const ordinals = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'];
+  const compsRecipe = { ...storyRecipe, pages: [{ beat: 'comps', reason: 'Explain the filmmaker’s choices.' }] };
+  const expected = new Map([[3, 'comparison-three-choices'], [4, 'comparison-four-uses'], [6, 'comparison-six-register']]);
+  for (const [count, layout] of expected) {
+    const order = ordinals.slice(0, count);
+    const raw = order.map((ordinal, index) =>
+      `${ordinal} comparison: ${titles[index]}\n\n${ordinal} comparison reason: ${reasons[index]}`,
+    ).join('\n\n');
+    const source = copyIn(raw).blocks;
+    const plan = planDeck(defaults, source, bank, { recipe: compsRecipe });
+    const pages = plan.pages.filter(({ beat }) => beat === 'comps');
+    assert.equal(pages.length, 1);
+    assert.equal(pages[0].layout?.id, layout);
+    for (const [index, ordinal] of order.entries()) {
+      assert.equal(pages[0].copy[`${ordinal}-reference`].text, titles[index]);
+      assert.equal(pages[0].copy[`${ordinal}-reference-reason`].text, reasons[index]);
+    }
+    checkCopy(plan, source);
+  }
+
+  const continuous = copyIn('Comparisons: The Empty Changing Room and Morning Rota both hold on the building after a shift.').blocks;
+  const plan = planDeck(defaults, continuous, bank, { recipe: compsRecipe });
+  assert.ok(plan.pages.some(({ layout }) => layout && !Array.from(expected.values()).includes(layout.id)));
+  checkCopy(plan, continuous);
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;

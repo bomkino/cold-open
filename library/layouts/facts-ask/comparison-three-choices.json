@@ -1,0 +1,866 @@
+{
+  "id": "comparison-three-choices",
+  "family": "facts-ask",
+  "name": "Three works, three choices",
+  "beat": "comps",
+  "purpose": "Give each of three reference works one practical job in the pitch.",
+  "rationale": {
+    "beat": "Show what a reader can learn from each reference.",
+    "why_this_composition": "A narrow title spine and a wider reading line keep each reference with its reason. The small mark stays where the two meet.",
+    "use_when": "A reader can see three distinct decisions in the filmmaker’s references.",
+    "avoid_when": "Use the continuous comparison note when the links come as one passage.",
+    "teaches": "Put each title and its reason in separate fields. Give every reason a different job.",
+    "precedent": [
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "https://www.moma.org/collection/works/4882"
+    ],
+    "pairs_with": [
+      "tone-beside-the-still",
+      "ask-with-room"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask",
+    "copy-gated"
+  ],
+  "soul": "Each title answers to one action a reader can imagine on screen.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Comparisons",
+        "example": "Comparisons",
+        "caveat": "Name the reason readers are looking at these works."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-reference",
+      "beat": "first-reference",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 26,
+        "w": 54,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Name the first reference.",
+        "example": "After Closing",
+        "caveat": "Use the credited title and identify invented works as fictional."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "first-reference-join",
+      "box": {
+        "x": 64,
+        "y": 30,
+        "w": 3,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "first-reference-reason",
+      "beat": "first-reference-reason",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 73,
+        "y": 26,
+        "w": 107,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 29,
+        "placeholder": "State the one choice this work helps explain.",
+        "example": "Hold on the empty pool after closing.",
+        "caveat": "Describe the connection without implying an attachment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-reference",
+      "beat": "second-reference",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 50,
+        "w": 54,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Name the second reference.",
+        "example": "Morning Rota",
+        "caveat": "Use the credited title and identify invented works as fictional."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "second-reference-join",
+      "box": {
+        "x": 64,
+        "y": 54,
+        "w": 3,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "second-reference-reason",
+      "beat": "second-reference-reason",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 73,
+        "y": 50,
+        "w": 107,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 29,
+        "placeholder": "State the one choice this work helps explain.",
+        "example": "Let the change of shift begin in motion.",
+        "caveat": "Describe the connection without implying an attachment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "third-reference",
+      "beat": "third-reference",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 74,
+        "w": 54,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Name the third reference.",
+        "example": "The Fourth Towel",
+        "caveat": "Use the credited title and identify invented works as fictional."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "third-reference-join",
+      "box": {
+        "x": 64,
+        "y": 78,
+        "w": 3,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "third-reference-reason",
+      "beat": "third-reference-reason",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 73,
+        "y": 74,
+        "w": 107,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 29,
+        "placeholder": "State the one choice this work helps explain.",
+        "example": "Bring the borrowed towel back into frame.",
+        "caveat": "Describe the connection without implying an attachment."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep every title beside its own reason in the supplied order.",
+    "arrangements": [
+      {
+        "id": "three-equal-entries",
+        "name": "Three even entries",
+        "why": "Let each title open its own vertical reading column.",
+        "layers": [
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 53,
+              "h": 15
+            }
+          },
+          {
+            "id": "first-reference-reason",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 53,
+              "h": 48
+            }
+          },
+          {
+            "id": "first-reference-join",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 70,
+              "y": 23,
+              "w": 52,
+              "h": 15
+            }
+          },
+          {
+            "id": "second-reference-reason",
+            "box": {
+              "x": 70,
+              "y": 41,
+              "w": 52,
+              "h": 48
+            }
+          },
+          {
+            "id": "second-reference-join",
+            "box": {
+              "x": 70,
+              "y": 39,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-reference",
+            "box": {
+              "x": 131,
+              "y": 23,
+              "w": 53,
+              "h": 15
+            }
+          },
+          {
+            "id": "third-reference-reason",
+            "box": {
+              "x": 131,
+              "y": 41,
+              "w": 53,
+              "h": 48
+            }
+          },
+          {
+            "id": "third-reference-join",
+            "box": {
+              "x": 131,
+              "y": 39,
+              "w": 8,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "strongest-first",
+        "name": "A clear first reference",
+        "why": "Give the first comparison a whole row. Let the second and third carry the argument together below it.",
+        "layers": [
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 54,
+              "h": 21
+            }
+          },
+          {
+            "id": "first-reference-reason",
+            "box": {
+              "x": 73,
+              "y": 20,
+              "w": 111,
+              "h": 21
+            }
+          },
+          {
+            "id": "first-reference-join",
+            "box": {
+              "x": 64,
+              "y": 24,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 8,
+              "y": 52,
+              "w": 81,
+              "h": 14
+            }
+          },
+          {
+            "id": "second-reference-reason",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 81,
+              "h": 31
+            }
+          },
+          {
+            "id": "second-reference-join",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-reference",
+            "box": {
+              "x": 101,
+              "y": 52,
+              "w": 83,
+              "h": 14
+            }
+          },
+          {
+            "id": "third-reference-reason",
+            "box": {
+              "x": 101,
+              "y": 69,
+              "w": 83,
+              "h": 31
+            }
+          },
+          {
+            "id": "third-reference-join",
+            "box": {
+              "x": 101,
+              "y": 67,
+              "w": 8,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-third-that-changes-it",
+        "name": "Third work below the pair",
+        "why": "Read the first two as a pair and give the third an uninterrupted measure below.",
+        "layers": [
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 81,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-reference-reason",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 81,
+              "h": 28
+            }
+          },
+          {
+            "id": "first-reference-join",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 101,
+              "y": 20,
+              "w": 83,
+              "h": 12
+            }
+          },
+          {
+            "id": "second-reference-reason",
+            "box": {
+              "x": 101,
+              "y": 35,
+              "w": 83,
+              "h": 28
+            }
+          },
+          {
+            "id": "second-reference-join",
+            "box": {
+              "x": 101,
+              "y": 33,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-reference",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 54,
+              "h": 22
+            }
+          },
+          {
+            "id": "third-reference-reason",
+            "box": {
+              "x": 73,
+              "y": 76,
+              "w": 111,
+              "h": 22
+            }
+          },
+          {
+            "id": "third-reference-join",
+            "box": {
+              "x": 64,
+              "y": 80,
+              "w": 3,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-deep-reference-ledger",
+        "name": "A narrow reading spine",
+        "why": "Set the three matched entries inside a shared margin. Keep their title-to-copy join fixed.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 23,
+              "y": 7,
+              "w": 145,
+              "h": 9
+            }
+          },
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 23,
+              "y": 27,
+              "w": 49,
+              "h": 18
+            }
+          },
+          {
+            "id": "first-reference-reason",
+            "box": {
+              "x": 83,
+              "y": 27,
+              "w": 86,
+              "h": 18
+            }
+          },
+          {
+            "id": "first-reference-join",
+            "box": {
+              "x": 74,
+              "y": 31,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 23,
+              "y": 48,
+              "w": 49,
+              "h": 18
+            }
+          },
+          {
+            "id": "second-reference-reason",
+            "box": {
+              "x": 83,
+              "y": 48,
+              "w": 86,
+              "h": 18
+            }
+          },
+          {
+            "id": "second-reference-join",
+            "box": {
+              "x": 74,
+              "y": 52,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-reference",
+            "box": {
+              "x": 23,
+              "y": 69,
+              "w": 49,
+              "h": 18
+            }
+          },
+          {
+            "id": "third-reference-reason",
+            "box": {
+              "x": 83,
+              "y": 69,
+              "w": 86,
+              "h": 18
+            }
+          },
+          {
+            "id": "third-reference-join",
+            "box": {
+              "x": 74,
+              "y": 73,
+              "w": 3,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "entries-in-three-turns",
+        "name": "A passage in three turns",
+        "why": "Make successive entries enter farther into the page while keeping each title and argument together.",
+        "layers": [
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 50,
+              "h": 18
+            }
+          },
+          {
+            "id": "first-reference-reason",
+            "box": {
+              "x": 69,
+              "y": 20,
+              "w": 102,
+              "h": 18
+            }
+          },
+          {
+            "id": "first-reference-join",
+            "box": {
+              "x": 60,
+              "y": 24,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 29,
+              "y": 46,
+              "w": 50,
+              "h": 18
+            }
+          },
+          {
+            "id": "second-reference-reason",
+            "box": {
+              "x": 90,
+              "y": 46,
+              "w": 92,
+              "h": 18
+            }
+          },
+          {
+            "id": "second-reference-join",
+            "box": {
+              "x": 81,
+              "y": 50,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-reference",
+            "box": {
+              "x": 49,
+              "y": 74,
+              "w": 50,
+              "h": 20
+            }
+          },
+          {
+            "id": "third-reference-reason",
+            "box": {
+              "x": 110,
+              "y": 74,
+              "w": 74,
+              "h": 20
+            }
+          },
+          {
+            "id": "third-reference-join",
+            "box": {
+              "x": 101,
+              "y": 78,
+              "w": 3,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-title-spine",
+        "name": "Titles follow a lower edge",
+        "why": "Let the reasons follow one stable edge. Put the three titles at a shallower vertical interval for shorter copy.",
+        "layers": [
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 20,
+              "y": 37,
+              "w": 54,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-reference-reason",
+            "box": {
+              "x": 85,
+              "y": 37,
+              "w": 95,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-reference-join",
+            "box": {
+              "x": 76,
+              "y": 41,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 20,
+              "y": 58,
+              "w": 54,
+              "h": 17
+            }
+          },
+          {
+            "id": "second-reference-reason",
+            "box": {
+              "x": 85,
+              "y": 58,
+              "w": 95,
+              "h": 17
+            }
+          },
+          {
+            "id": "second-reference-join",
+            "box": {
+              "x": 76,
+              "y": 62,
+              "w": 3,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-reference",
+            "box": {
+              "x": 20,
+              "y": 79,
+              "w": 54,
+              "h": 17
+            }
+          },
+          {
+            "id": "third-reference-reason",
+            "box": {
+              "x": 85,
+              "y": 79,
+              "w": 95,
+              "h": 17
+            }
+          },
+          {
+            "id": "third-reference-join",
+            "box": {
+              "x": 76,
+              "y": 83,
+              "w": 3,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "left-pair-and-right-reply",
+        "name": "Third work answers two",
+        "why": "Place the two closely related works above one another on the left. Give the third its own field beside their join.",
+        "layers": [
+          {
+            "id": "first-reference",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 80,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-reference-reason",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 80,
+              "h": 25
+            }
+          },
+          {
+            "id": "first-reference-join",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-reference",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 80,
+              "h": 12
+            }
+          },
+          {
+            "id": "second-reference-reason",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 80,
+              "h": 21
+            }
+          },
+          {
+            "id": "second-reference-join",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-reference",
+            "box": {
+              "x": 102,
+              "y": 38,
+              "w": 82,
+              "h": 15
+            }
+          },
+          {
+            "id": "third-reference-reason",
+            "box": {
+              "x": 102,
+              "y": 56,
+              "w": 82,
+              "h": 42
+            }
+          },
+          {
+            "id": "third-reference-join",
+            "box": {
+              "x": 102,
+              "y": 54,
+              "w": 8,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

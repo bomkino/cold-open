@@ -44,13 +44,13 @@
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
+        "y": 8,
         "w": 160,
-        "h": 12
+        "h": 15
       },
       "align": "left",
       "anchor": "top",
@@ -78,7 +78,7 @@
       "type": "text",
       "id": "main-copy",
       "beat": "story",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
         "x": 8,
@@ -116,7 +116,7 @@
               "x": 8,
               "y": 10,
               "w": 166,
-              "h": 13
+              "h": 15
             }
           },
           {
@@ -150,7 +150,7 @@
               "x": 26,
               "y": 15,
               "w": 148,
-              "h": 13
+              "h": 15
             }
           },
           {
@@ -182,26 +182,26 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "y": 22,
+              "w": 44,
+              "h": 48
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 58,
-              "y": 16,
+              "y": 23,
               "w": 126,
-              "h": 80
+              "h": 81
             }
           },
           {
             "id": "story-rule",
             "box": {
               "x": 8,
-              "y": 12,
-              "w": 32,
+              "y": 18,
+              "w": 31,
               "h": 1
             }
           }
@@ -216,9 +216,9 @@
             "id": "page-heading",
             "box": {
               "x": 21,
-              "y": 26,
+              "y": 24,
               "w": 147,
-              "h": 14
+              "h": 15
             }
           },
           {
@@ -245,35 +245,36 @@
       {
         "id": "timing-in-the-margin",
         "name": "One reading measure beside the heading",
-        "why": "Give the whole action a sustained measure and hold time or the section heading at the start of a standing margin.",
+        "why": "Balance the title and the story on either side of a short rule. The story starts from a single left edge at every length.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
+              "x": 9,
+              "y": 19,
               "w": 43,
-              "h": 30
-            }
+              "h": 74
+            },
+            "anchor": "center"
           },
           {
             "id": "story-rule",
             "box": {
-              "x": 56,
-              "y": 15,
+              "x": 55,
+              "y": 43,
               "w": 1,
-              "h": 35
+              "h": 26
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 67,
-              "y": 16,
-              "w": 117,
-              "h": 86
+              "x": 62,
+              "y": 11,
+              "w": 118,
+              "h": 90
             },
-            "anchor": "top"
+            "anchor": "center"
           }
         ]
       }
