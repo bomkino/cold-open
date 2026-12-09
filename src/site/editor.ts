@@ -205,15 +205,16 @@ function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePictur
   const layout = option?.layout ?? page.layout;
   const start = next.index % Math.max(pictures.length, 1);
   const ordered = sampleArt ? [...pictures.slice(start), ...pictures.slice(0, start)] : pictures.filter(({ src }) => !next.used.has(src));
-  const available = [...ordered, ...plates];
+  const standIns = sampleArt ? plates : [...plates.filter(({ src }) => !next.used.has(src)), ...plates.filter(({ src }) => next.used.has(src))];
+  const available = [...ordered, ...standIns];
   const copy = option?.copy ?? page.copy;
   const proof = sampleId ? catalog.sampleDesigns[sampleId]?.pages[page.beat] : undefined;
   const slots = samplePictureSlots(layout, proof, copy);
   const attachments = sampleArt ? assignSampleArt(layout, available, { slots, used: next.used }) : pictureAssignments(layout, available);
   for (const picture of Object.values(attachments)) {
+    if (!sampleArt || !picture.standIn) next.used.add(picture.src);
     if (picture.standIn) continue;
     next.index++;
-    next.used.add(picture.src);
   }
   const slide = getSlide(layout, copy, activeStyle, attachments, beatName(page.beat));
   for (const box of slide.boxes) {
@@ -331,6 +332,7 @@ async function buildDeck(focus = true, shared?: ShareChoices): Promise<void> {
     const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, variants, preferredMasters,
       preferredVariant: preferredMasters ? (beat, pieces) => preferredSampleVariant(design?.pages[beat], pieces) : undefined,
       opening: design?.opening,
+      pictureBudget: preferredMasters ? undefined : answers.hasStills ? localPictures.length : 0,
       paletteIds: catalog.palettes.map(({ id }) => id), pairIds: catalog.pairs.map(({ id }) => id),
       fits: (layout, copy) => getSlide(layout, copy, style).boxes.every((box) => {
         if (box.type !== 'text' || box.placeholder) return true;
@@ -403,7 +405,7 @@ async function choosePictures(): Promise<void> {
   localPictures.forEach(({ asset }) => URL.revokeObjectURL(asset.src));
   localPictures = picked;
   status('picture-status', files.length ? `${picked.length} ${picked.length === 1 ? 'picture' : 'pictures'} ready${picked.length < files.length ? ` · ${files.length - picked.length} could not be opened` : ''}.` : '');
-  if (currentPlan && sampleId === 'the-pool-at-six') await buildDeck(false);
+  if (currentPlan && (sampleId === 'the-pool-at-six' || !choices.size)) await buildDeck(false);
   else if (currentPlan) drawDeck();
 }
 

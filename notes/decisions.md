@@ -27,3 +27,5 @@
 - 2026-12-09 Keep source captions with the picture they describe and let the filmmaker paste them as named fields. A private casting claim carries its availability condition. Show the two actions at the Carbon hearing within the same episode. Use a companion still for the pool valve test, where the distance between the deck and the plant room is what the crew needs to rehearse. (Codex, overnight)
 
 - 2026-12-09 The Tide gallery describes two independent bench views at different tides. The test of an edited matching image stayed in the scratch proofs. The public library keeps the one-pass picture rule. (Codex, overnight)
+
+- 2026-12-09 Track the count of supplied stills when selecting the defaults. A filmmaker with a single photograph gets one visual opening and can choose a paired layout when their evidence calls for it. The planned copy keeps its existing fit and source ranges. (Codex, overnight)

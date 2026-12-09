@@ -8,6 +8,7 @@ import { auditLayout } from './check-library.mjs';
 import { projectFor, selectArt, settled } from './contact-sheet.mjs';
 import { copyCandidates, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
 import { compileLayoutExamples } from './layout-examples.mjs';
+import { captureProof } from './native-proof.mjs';
 import { readJson } from './schema.mjs';
 import { sampleArtSources } from './sample-art.mjs';
 
@@ -96,7 +97,7 @@ async function hashSlides(context, slides) {
         .tile{width:${thumb.w}px;height:${thumb.h}px;overflow:hidden}.co-slide{transform:scale(${thumb.w / batch[0].width});transform-origin:left top}
         </style></head><body>${markup}</body></html>`);
       await settled(page);
-      const png = await page.screenshot();
+      const png = await captureProof(page);
       const samples = await page.evaluate(async ({ png, count, thumb }) => {
         const image = new Image();
         image.src = `data:image/png;base64,${png}`;

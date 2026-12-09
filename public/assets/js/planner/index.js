@@ -116,26 +116,32 @@ function preferredIndex(ids, candidate) {
     const index = ids.indexOf(candidate);
     return index < 0 ? ids.length : index;
 }
-function pictureScore(layout, hasStills) {
-    const pictures = layout.layers.filter(layer => layer.type === 'image').length;
+function countPictureSlots(layout) {
+    return layout.layers.filter(layer => layer.type === 'image').length;
+}
+function pictureScore(pictures, hasStills) {
     return hasStills ? (pictures > 0 ? 0 : 1) : pictures;
 }
-function sortChoices(a, b, beat, genre, answers, preferred, preferredVariant) {
+function sortChoices(a, b, beat, genre, answers, preferred, preferredVariant, pictureBudget) {
     const completed = !a.result.rest.length && !b.result.rest.length;
     const explicit = (candidate) => candidate.layout.id === preferredVariant ? 0
         : candidate.layout.id === preferred ? 1 : candidate.master.id === preferred ? 2 : 3;
     const coverPictures = completed && beat === 'cover' && !answers.hasStills
-        ? pictureScore(a.layout, false) - pictureScore(b.layout, false) : 0;
+        ? a.pictureSlots - b.pictureSlots : 0;
+    const pictureFit = completed && pictureBudget !== undefined
+        ? Math.max(0, a.pictureSlots - pictureBudget) - Math.max(0, b.pictureSlots - pictureBudget) ||
+            pictureScore(a.pictureSlots, pictureBudget > 0) - pictureScore(b.pictureSlots, pictureBudget > 0)
+        : 0;
     return b.result.words - a.result.words ||
         Number(a.result.rest.length > 0) - Number(b.result.rest.length > 0) ||
         (completed ? a.unfilled - b.unfilled : 0) ||
-        (completed && (preferred || preferredVariant) ? explicit(a) - explicit(b) : 0) || coverPictures ||
+        (completed && (preferred || preferredVariant) ? explicit(a) - explicit(b) : 0) || pictureFit || coverPictures ||
         (completed ? b.specializedCopy - a.specializedCopy : 0) ||
         a.result.distance - b.result.distance ||
         Number(a.layout.beat !== beat) - Number(b.layout.beat !== beat) ||
         preferredIndex(genre.masters.ids, a.master.id) - preferredIndex(genre.masters.ids, b.master.id) ||
         preferredIndex(genre.families.ids, a.master.family) - preferredIndex(genre.families.ids, b.master.family) ||
-        pictureScore(a.layout, answers.hasStills) - pictureScore(b.layout, answers.hasStills) ||
+        pictureScore(a.pictureSlots, answers.hasStills) - pictureScore(b.pictureSlots, answers.hasStills) ||
         lexicalOrder(a.layout.id, b.layout.id);
 }
 function sortCandidates(beat, pieces, candidates, genre, answers, options) {
@@ -148,11 +154,11 @@ function sortCandidates(beat, pieces, candidates, genre, answers, options) {
             supplementalPages.get(layer.beat) === beat && Object.hasOwn(result.copy, layer.id)).length;
         const unfilled = candidate.layout.layers.filter((layer) => layer.type === 'text' && layer.teaching.minWords > 0 &&
             layer.beat !== 'title' && layer.beat !== 'page-heading' && layer.role !== 'folio' && !Object.hasOwn(result.copy, layer.id)).length;
-        return { ...candidate, result, specializedCopy, unfilled };
+        return { ...candidate, result, specializedCopy, unfilled, pictureSlots: countPictureSlots(candidate.layout) };
     }).filter(({ master, result, unfilled }) => result.valid && (!master.tags.includes('copy-gated') || unfilled === 0))
-        .sort((a, b) => sortChoices(a, b, beat, genre, answers, preferred, preferredVariant));
+        .sort((a, b) => sortChoices(a, b, beat, genre, answers, preferred, preferredVariant, options.pictureBudget));
 }
-function choicesFor(choices, genre, answers) {
+function choicesFor(choices, genre, answers, pictureBudget) {
     const masters = new Map();
     for (const candidate of choices) {
         if (candidate.result.rest.length)
@@ -163,7 +169,7 @@ function choicesFor(choices, genre, answers) {
             reasonParts.push(genre.masters.reason);
         else if (genre.families.ids.includes(master.family))
             reasonParts.push(genre.families.reason);
-        else if (pictureScore(layout, answers.hasStills) === 0)
+        else if (pictureScore(candidate.pictureSlots, answers.hasStills) === 0)
             reasonParts.push(answersRules.stills[answers.hasStills ? 'yes' : 'no'].reason);
         const selection = { layout, copy: result.copy, reason: reasonParts.join(' ') };
         const group = masters.get(master.id);
@@ -180,7 +186,15 @@ function choicesFor(choices, genre, answers) {
             });
         }
     }
-    return [...masters.values()].slice(0, 3);
+    const groups = [...masters.values()];
+    const selected = groups.slice(0, 3);
+    if (pictureBudget !== undefined && answers.hasStills) {
+        const hasPicturePair = (choice) => [choice.base, ...choice.variants].some((option) => option && countPictureSlots(option.layout) > 1);
+        const manualPair = groups.find(hasPicturePair);
+        if (manualPair && !selected.some(hasPicturePair))
+            selected.push(manualPair);
+    }
+    return selected;
 }
 function retarget(pieces, beat, blocks) {
     return pieces.map(piece => {
@@ -201,6 +215,7 @@ export function planDeck(answers, blocks, layouts, options) {
     const warnings = [];
     const lookup = new Map(blocks.map(block => [block.id, block]));
     const candidates = new Map();
+    let pictureBudget = options.pictureBudget;
     const forBeat = (beat) => {
         if (!candidates.has(beat))
             candidates.set(beat, candidatesFor(beat, layouts, answers, options));
@@ -212,10 +227,11 @@ export function planDeck(answers, blocks, layouts, options) {
         let reason = goal.reason;
         let continuation = false;
         do {
-            let exact = sortCandidates(beat, pieces, forBeat(beat), genre, answers, options);
+            const pageOptions = { ...options, pictureBudget };
+            let exact = sortCandidates(beat, pieces, forBeat(beat), genre, answers, pageOptions);
             if ((!exact.length || (pieces.length && !exact[0].result.words)) && pieces.length && beat !== 'other-notes' && !firstOnly) {
                 const notePieces = retarget(pieces, 'other-notes', lookup);
-                const fallback = sortCandidates('other-notes', notePieces, forBeat('other-notes'), genre, answers, options);
+                const fallback = sortCandidates('other-notes', notePieces, forBeat('other-notes'), genre, answers, pageOptions);
                 if (fallback[0]?.result.words) {
                     beat = 'other-notes';
                     reason = assignmentRules.other;
@@ -236,8 +252,8 @@ export function planDeck(answers, blocks, layouts, options) {
                 return firstOnly ? pieces : [];
             }
             const exactPage = pagePieces(pieces, winner.result.placements);
-            const viable = sortCandidates(beat, exactPage, forBeat(beat), genre, answers, options);
-            const ranked = choicesFor(viable, genre, answers);
+            const viable = sortCandidates(beat, exactPage, forBeat(beat), genre, answers, pageOptions);
+            const ranked = choicesFor(viable, genre, answers, pictureBudget);
             const selected = ranked[0];
             const chosen = viable.find(candidate => candidate.layout.id === selected.layout.id) ?? winner;
             // Alternate layouts must hold these same pieces, so switching choices never moves copy onto another page.
@@ -246,6 +262,8 @@ export function planDeck(answers, blocks, layouts, options) {
                 held: [], layout: selected.layout, masterId: selected.master.id, options: ranked,
                 copy: selected.copy, placements: chosen.result.placements,
             });
+            if (pictureBudget !== undefined)
+                pictureBudget = Math.max(0, pictureBudget - chosen.pictureSlots);
             pieces = winner.result.rest;
             continuation = true;
             if (firstOnly)

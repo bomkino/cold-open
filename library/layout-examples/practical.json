@@ -217,7 +217,7 @@
         "text": "uninterrupted morning"
       },
       "main-copy": {
-        "text": "Test the microbudget estimate against one uninterrupted morning at the pool. If a supervised rehearsal or water work needs a second session, revisit the working band before quoting it."
+        "text": "If a supervised rehearsal or water work needs a second session, revisit the working band before quoting it. Test the microbudget estimate against one uninterrupted morning at the pool."
       }
     }
   },
@@ -532,7 +532,10 @@
         "text": "Schedule"
       },
       "main-copy": {
-        "text": "Outlines: Prepare six episode outlines for the reading room.\nPilot read: Keep the outlines available for reference.\nProduction dates: Still to be set."
+        "text": "Outlines: Prepare six episode outlines for the reading room.\nPilot read: Keep the outlines available for reference."
+      },
+      "schedule-status": {
+        "text": "Production dates still to be set."
       }
     }
   },

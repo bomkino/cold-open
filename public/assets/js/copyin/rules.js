@@ -47,6 +47,7 @@ export const sectionRules = [
     { beat: 'budget', names: ['budget', 'budget range', 'budget band', 'costs', 'estimated costs', 'production budget'], reason: 'The heading identifies production costs.' },
     { beat: 'working-band', page: 'budget', names: ['working budget band', 'working band'], reason: 'The heading states the actual working range or band.' },
     { beat: 'schedule', names: ['schedule', 'production schedule', 'timeline', 'shoot dates', 'production timeline', 'draft date', 'key dates'], reason: 'The heading identifies production dates.' },
+    { beat: 'schedule-status', page: 'schedule', names: ['schedule status', 'production date status'], reason: 'The heading states which production dates are settled.' },
     { beat: 'financing', names: ['financing', 'finance', 'financing plan', 'funding', 'funding plan', 'raised to date'], reason: 'The heading describes the sources or progress of funding.', multiline: true },
     { beat: 'state-headline', page: 'financing', names: ['financing status', 'funding status'], reason: 'The heading names the financial status supplied by the writer.' },
     { beat: 'audience', names: ['audience', 'target audience', 'who it is for', "who it's for", 'distribution', 'distribution plan', 'release plan'], reason: 'The heading identifies the audience or how the project will reach it.', multiline: true },

@@ -5,6 +5,7 @@ import { contrast } from '../src/color/index.ts';
 import { assignSampleArt } from '../src/engine/sample-art.ts';
 import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
 import { applyVariant } from '../src/variants/index.ts';
+import { captureProof } from './native-proof.mjs';
 import { fitSlide, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
 import { compileLayoutExamples } from './layout-examples.mjs';
 import { readJson } from './schema.mjs';
@@ -128,7 +129,7 @@ async function pictureContrast(page, layout, slide) {
     return [{id,points}];
   }), [...ids]);
   const hide = await page.addStyleTag({ content: '.co-copy{visibility:hidden}' });
-  const png = await page.screenshot({animations:'disabled'});
+  const png = await captureProof(page);
   await hide.evaluate((style)=>style.remove());
   const sampled = await page.evaluate(async ({png,regions}) => {
     const image = new Image();
@@ -261,7 +262,7 @@ async function main() {
         try {
           await page.setContent(articleHtml(proof));
           await settled(page);
-          await page.screenshot({ path: file, animations: 'disabled' });
+          await captureProof(page, file);
           const photoContrast = await pictureContrast(page, layout, proof);
           const { overset, bodyWidows } = await page.locator('.co-copy').evaluateAll((slots) => {
             const overset = [];

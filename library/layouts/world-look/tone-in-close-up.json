@@ -105,24 +105,7 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "ratios": [
-      1.2,
-      1.33,
-      1.66
-    ],
-    "emphasis": [
-      "type-led",
-      "picture-led"
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the specific still and the larger reading field in separate columns.",
+    "rule": "Choose a clearly different reading order, picture scale or aperture. Keep the detail visible and the writing on its own surface.",
     "arrangements": [
       {
         "id": "tone-bottom-field",
@@ -156,7 +139,11 @@
               "h": 37
             },
             "aspect": 1.85,
-            "align": "right"
+            "align": "right",
+            "focal": [
+              0.42,
+              0.68
+            ]
           }
         ]
       },
@@ -191,8 +178,215 @@
               "w": 52,
               "h": 54
             },
-            "aspect": 1.0,
-            "align": "right"
+            "aspect": 1,
+            "align": "right",
+            "focal": [
+              0.36,
+              0.62
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wide-detail-before-the-note",
+        "name": "Give the detail a wide first look",
+        "why": "Use a wide view across the material when the location of the object matters. Read the tone beneath it from the same edge.",
+        "layers": [
+          {
+            "id": "tone-detail",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 52
+            },
+            "aspect": 2.39,
+            "anchor": "top",
+            "focal": [
+              0.4,
+              0.66
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 155,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 161,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "detail-as-a-print",
+        "name": "Set the detail beside the tone",
+        "why": "Put a contained picture beside a wider note when the reader needs both the surface of the thing and the direction for how to play it.",
+        "layers": [
+          {
+            "id": "tone-detail",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 68,
+              "h": 64
+            },
+            "aspect": 1.25,
+            "anchor": "top",
+            "focal": [
+              0.44,
+              0.62
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 87,
+              "y": 20,
+              "w": 97,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 87,
+              "y": 40,
+              "w": 97,
+              "h": 61
+            }
+          }
+        ]
+      },
+      {
+        "id": "tone-before-the-crop",
+        "name": "Let the tone lead to the image",
+        "why": "Set the direction first. Drop the detail to the far lower corner when the picture is the quiet answer to the line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 101,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 104,
+              "h": 68
+            }
+          },
+          {
+            "id": "tone-detail",
+            "box": {
+              "x": 119,
+              "y": 46,
+              "w": 73,
+              "h": 62
+            },
+            "aspect": 1.33,
+            "align": "right",
+            "anchor": "bottom",
+            "focal": [
+              0.45,
+              0.64
+            ]
+          }
+        ]
+      },
+      {
+        "id": "portrait-detail",
+        "name": "Inspect a tall slice of the setting",
+        "why": "Choose a portrait crop for a detail whose height matters. Let the description sit in the open field beside it.",
+        "layers": [
+          {
+            "id": "tone-detail",
+            "box": {
+              "x": 122,
+              "y": 0,
+              "w": 70,
+              "h": 108
+            },
+            "aspect": 0.69,
+            "align": "right",
+            "anchor": "top",
+            "focal": [
+              0.41,
+              0.6
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 108,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 106,
+              "h": 61
+            }
+          }
+        ]
+      },
+      {
+        "id": "note-beneath-the-frame",
+        "name": "Keep the note with the small frame",
+        "why": "Inset the still and put the heading and tone directly beneath it when the detail needs a little room on every side.",
+        "layers": [
+          {
+            "id": "tone-detail",
+            "box": {
+              "x": 35,
+              "y": 5,
+              "w": 122,
+              "h": 61
+            },
+            "aspect": 1.66,
+            "align": "left",
+            "anchor": "top",
+            "focal": [
+              0.47,
+              0.61
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 35,
+              "y": 69,
+              "w": 122,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 35,
+              "y": 83,
+              "w": 146,
+              "h": 22
+            }
           }
         ]
       }

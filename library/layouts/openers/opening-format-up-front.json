@@ -55,7 +55,7 @@
         "h": 17
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 0,
         "maxWords": 5,
@@ -73,7 +73,7 @@
       "box": {
         "x": 8,
         "y": 35,
-        "w": 125,
+        "w": 142,
         "h": 67
       },
       "align": "left",
@@ -88,7 +88,7 @@
     }
   ],
   "axes": {
-    "rule": "Read each label and value together from a common left edge.",
+    "rule": "Keep each label with its value and the heading near the first supplied field. Use a shared reading edge wherever the fields read down the page.",
     "arrangements": [
       {
         "id": "format-beside-heading",
@@ -102,14 +102,15 @@
               "y": 24,
               "w": 43,
               "h": 30
-            }
+            },
+            "anchor": "top"
           },
           {
             "id": "format-and-status",
             "box": {
               "x": 61,
               "y": 24,
-              "w": 123,
+              "w": 102,
               "h": 78
             }
           }
@@ -125,17 +126,18 @@
             "box": {
               "x": 26,
               "y": 15,
-              "w": 136,
+              "w": 141,
               "h": 16
-            }
+            },
+            "anchor": "bottom"
           },
           {
             "id": "format-and-status",
             "box": {
               "x": 26,
-              "y": 36,
-              "w": 136,
-              "h": 65
+              "y": 35,
+              "w": 141,
+              "h": 66
             }
           }
         ]
@@ -143,24 +145,25 @@
       {
         "id": "the-format-lands-late",
         "name": "The format lands after a pause",
-        "why": "Let the exact form and current stage arrive at the foot of the page when the deck needs a held introduction before the main story.",
+        "why": "Leave room at the beginning of the page before the heading and its facts come in together.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 174,
-              "h": 16
-            }
+              "y": 42,
+              "w": 176,
+              "h": 13
+            },
+            "anchor": "bottom"
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 60,
-              "y": 40,
-              "w": 124,
-              "h": 64
+              "x": 8,
+              "y": 59,
+              "w": 176,
+              "h": 45
             }
           }
         ]
@@ -168,24 +171,25 @@
       {
         "id": "the-format-gets-first-billing",
         "name": "The form gets first billing",
-        "why": "Put the precise format in one generous field and let the heading act as its quiet classification beside it.",
+        "why": "Keep the heading above a right-hand column that starts where the next page will continue reading.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 113,
-              "y": 81,
-              "w": 72,
-              "h": 21
-            }
+              "x": 66,
+              "y": 8,
+              "w": 118,
+              "h": 16
+            },
+            "anchor": "bottom"
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 101,
-              "h": 91
+              "x": 66,
+              "y": 28,
+              "w": 118,
+              "h": 74
             }
           }
         ]
@@ -193,49 +197,51 @@
       {
         "id": "a-straight-opening-statement",
         "name": "Start with the project format itself",
-        "why": "Give the full form and stage the first reading start and keep the familiar label in the nearby upper margin.",
+        "why": "Give the reader the form immediately. Use the full measure to keep a long location or qualification together.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 136,
-              "y": 11,
-              "w": 48,
-              "h": 31
-            }
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 12
+            },
+            "anchor": "bottom"
           },
           {
             "id": "format-and-status",
             "box": {
               "x": 8,
-              "y": 13,
-              "w": 122,
-              "h": 89
+              "y": 22,
+              "w": 176,
+              "h": 80
             }
           }
         ]
       },
       {
         "id": "field-note-before-the-heading",
-        "name": "Format before its heading",
-        "why": "Keep the whole description in a broad high field and put the small heading below when readers should encounter the specific form first.",
+        "name": "A field note with its heading",
+        "why": "Hold the heading beside the start of the facts on one inset edge. The heading and the complete list arrive as one reading block.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 81,
-              "w": 176,
-              "h": 21
-            }
+              "x": 28,
+              "y": 32,
+              "w": 140,
+              "h": 15
+            },
+            "anchor": "bottom"
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 148,
-              "h": 66
+              "x": 28,
+              "y": 51,
+              "w": 140,
+              "h": 53
             }
           }
         ]
@@ -250,16 +256,17 @@
             "box": {
               "x": 48,
               "y": 8,
-              "w": 123,
-              "h": 17
-            }
+              "w": 102,
+              "h": 16
+            },
+            "anchor": "bottom"
           },
           {
             "id": "format-and-status",
             "box": {
               "x": 48,
               "y": 28,
-              "w": 105,
+              "w": 102,
               "h": 76
             }
           }

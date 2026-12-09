@@ -1,9 +1,9 @@
 {
   "masters": 175,
-  "proposed": 10242,
-  "kept": 1565,
-  "rejected": 8677,
-  "typesChecked": 2047633,
+  "proposed": 9837,
+  "kept": 1452,
+  "rejected": 8385,
+  "typesChecked": 1950696,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -2879,292 +2879,36 @@
     },
     {
       "master": "cover-face-and-reply",
-      "proposed": 71,
+      "proposed": 7,
       "kept": [
         {
-          "id": "cover-face-and-reply.f0m1o-one-chair-wide",
-          "score": 116.39
+          "id": "cover-face-and-reply.o-the-room-around-the-look",
+          "score": 117.65
         },
         {
-          "id": "cover-face-and-reply.f0o-one-chair-wide",
-          "score": 116.39
+          "id": "cover-face-and-reply.o-one-chair-wide",
+          "score": 116.57
         },
         {
-          "id": "cover-face-and-reply.r0f0m1o-one-chair-wide",
-          "score": 116.39
-        },
-        {
-          "id": "cover-face-and-reply.r0f0o-one-chair-wide",
-          "score": 116.39
-        },
-        {
-          "id": "cover-face-and-reply.f0m1o-an-upward-look",
-          "score": 114.77
-        },
-        {
-          "id": "cover-face-and-reply.f0o-an-upward-look",
-          "score": 114.77
-        },
-        {
-          "id": "cover-face-and-reply.f1o-an-upward-look",
-          "score": 114.77
-        },
-        {
-          "id": "cover-face-and-reply.f2m1o-an-upward-look",
-          "score": 114.77
-        },
-        {
-          "id": "cover-face-and-reply.m1o-an-upward-look",
-          "score": 114.77
+          "id": "cover-face-and-reply.o-the-quiet-after-the-look",
+          "score": 114.08
         },
         {
           "id": "cover-face-and-reply.o-an-upward-look",
-          "score": 114.77
+          "score": 112.01
         },
         {
-          "id": "cover-face-and-reply.r0f0m1o-an-upward-look",
-          "score": 114.77
+          "id": "cover-face-and-reply.o-the-person-in-their-room",
+          "score": 110.53
         },
         {
-          "id": "cover-face-and-reply.r0f0o-an-upward-look",
-          "score": 114.77
+          "id": "cover-face-and-reply.o-the-face-enters-at-the-trim",
+          "score": 109.3
         }
       ],
       "rejected": [
         {
-          "id": "cover-face-and-reply.f1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f0m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f1m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f1m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f1o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f2m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.m0o-an-upward-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.m0o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f0m0o-an-upward-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f0m0o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f1m0o-an-upward-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f1m0o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f1m1o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f2m0o-an-upward-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f2m0o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f0m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f0m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0m0o-an-upward-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0m0o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f0m0o-an-upward-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f0m0o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1m0o-an-upward-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1m0o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1m1o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2m0o-an-upward-look",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2m0o-one-chair-wide",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "cover-face-and-reply.f0",
-          "reason": "Fit: film-title/L/libre-baskerville, 100.0 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "cover-face-and-reply.f2",
-          "reason": "Fit: film-title/L/libre-baskerville, 100.0 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "cover-face-and-reply.m1",
-          "reason": "Fit: film-title/L/libre-baskerville, 100.0 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "cover-face-and-reply.f0m1",
-          "reason": "Fit: film-title/L/libre-baskerville, 100.0 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "cover-face-and-reply.f2m1",
-          "reason": "Fit: film-title/L/libre-baskerville, 100.0 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "cover-face-and-reply.f2m1o-one-chair-wide",
-          "reason": "Thumbnail too close to cover-face-and-reply.f0m1o-one-chair-wide."
-        },
-        {
-          "id": "cover-face-and-reply.f2o-one-chair-wide",
-          "reason": "Thumbnail too close to cover-face-and-reply.f0o-one-chair-wide."
-        },
-        {
-          "id": "cover-face-and-reply.m1o-one-chair-wide",
-          "reason": "Thumbnail too close to cover-face-and-reply.f0m1o-one-chair-wide."
-        },
-        {
-          "id": "cover-face-and-reply.o-one-chair-wide",
-          "reason": "Thumbnail too close to cover-face-and-reply.f0o-one-chair-wide."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2m1o-one-chair-wide",
-          "reason": "Thumbnail too close to cover-face-and-reply.r0f0m1o-one-chair-wide."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2o-one-chair-wide",
-          "reason": "Thumbnail too close to cover-face-and-reply.r0f0o-one-chair-wide."
-        },
-        {
-          "id": "cover-face-and-reply.r0m1o-one-chair-wide",
-          "reason": "Thumbnail too close to cover-face-and-reply.r0f0m1o-one-chair-wide."
-        },
-        {
-          "id": "cover-face-and-reply.r0o-one-chair-wide",
-          "reason": "Thumbnail too close to cover-face-and-reply.r0f0o-one-chair-wide."
-        },
-        {
-          "id": "cover-face-and-reply.f1m1o-an-upward-look",
-          "reason": "Thumbnail too close to cover-face-and-reply.f0m1o-an-upward-look."
-        },
-        {
-          "id": "cover-face-and-reply.f2o-an-upward-look",
-          "reason": "Thumbnail too close to cover-face-and-reply.f1o-an-upward-look."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1m1o-an-upward-look",
-          "reason": "Thumbnail too close to cover-face-and-reply.r0f0m1o-an-upward-look."
-        },
-        {
-          "id": "cover-face-and-reply.r0f1o-an-upward-look",
-          "reason": "Thumbnail too close to cover-face-and-reply.r0f0o-an-upward-look."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2m1o-an-upward-look",
-          "reason": "Thumbnail too close to cover-face-and-reply.r0f0m1o-an-upward-look."
-        },
-        {
-          "id": "cover-face-and-reply.r0f2o-an-upward-look",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "cover-face-and-reply.r0m1o-an-upward-look",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "cover-face-and-reply.r0o-an-upward-look",
+          "id": "cover-face-and-reply.o-a-face-across-a-deep-pause",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -6634,6 +6378,10 @@
           "score": 115.85
         },
         {
+          "id": "cover-rule-and-exception.f0e0o-the-rule-ends-at-the-trim",
+          "score": 115.85
+        },
+        {
           "id": "cover-rule-and-exception.e0",
           "score": 113.48
         },
@@ -7130,10 +6878,6 @@
         {
           "id": "cover-rule-and-exception.o-a-column-of-repetition",
           "reason": "Thumbnail too close to cover-rule-and-exception.f0o-a-column-of-repetition."
-        },
-        {
-          "id": "cover-rule-and-exception.f0e0o-the-rule-ends-at-the-trim",
-          "reason": "Thumbnail too close to cover-rule-and-exception.e0o-the-rule-ends-at-the-trim."
         },
         {
           "id": "cover-rule-and-exception.f1e0o-the-rule-ends-at-the-trim",
@@ -9327,47 +9071,39 @@
       "kept": [
         {
           "id": "access-and-limit.m1o-condition-in-a-window",
-          "score": 99.1
+          "score": 100.19
         },
         {
           "id": "access-and-limit.o-condition-in-a-window",
-          "score": 99.1
+          "score": 100.19
         },
         {
           "id": "access-and-limit.m1o-long-permission-narrow-limit",
-          "score": 97.24
+          "score": 96.94
         },
         {
           "id": "access-and-limit.o-long-permission-narrow-limit",
-          "score": 97.24
+          "score": 96.94
         },
         {
           "id": "access-and-limit.m1o-reading-edge",
-          "score": 96.14
-        },
-        {
-          "id": "access-and-limit.o-reading-edge",
-          "score": 96.14
-        },
-        {
-          "id": "access-and-limit.m1o-short-window",
-          "score": 95.4
-        },
-        {
-          "id": "access-and-limit.o-short-window",
-          "score": 95.4
+          "score": 96.65
         },
         {
           "id": "access-and-limit.m1o-heading-rail",
-          "score": 95.33
-        },
-        {
-          "id": "access-and-limit.o-left-limit-right-scope",
-          "score": 94.8
+          "score": 96.3
         },
         {
           "id": "access-and-limit.m1",
-          "score": 94.43
+          "score": 96.07
+        },
+        {
+          "id": "access-and-limit.m1o-short-window",
+          "score": 95.78
+        },
+        {
+          "id": "access-and-limit.m1o-left-limit-right-scope",
+          "score": 95.43
         }
       ],
       "rejected": [
@@ -9416,12 +9152,20 @@
           "reason": "Fit: main-copy/L/work-sans, 27.4 px overflow, 0 missing glyphs."
         },
         {
+          "id": "access-and-limit.o-reading-edge",
+          "reason": "Thumbnail too close to access-and-limit.m1o-reading-edge."
+        },
+        {
           "id": "access-and-limit.o-heading-rail",
           "reason": "Thumbnail too close to access-and-limit.m1o-heading-rail."
         },
         {
-          "id": "access-and-limit.m1o-left-limit-right-scope",
-          "reason": "Thumbnail too close to access-and-limit."
+          "id": "access-and-limit.o-short-window",
+          "reason": "Thumbnail too close to access-and-limit.m1o-short-window."
+        },
+        {
+          "id": "access-and-limit.o-left-limit-right-scope",
+          "reason": "Thumbnail too close to access-and-limit.m1o-left-limit-right-scope."
         },
         {
           "id": "access-and-limit.m1o-inset-page",
@@ -9559,148 +9303,40 @@
     },
     {
       "master": "access-at-the-threshold",
-      "proposed": 35,
+      "proposed": 8,
       "kept": [
         {
-          "id": "access-at-the-threshold.a0o-boundary-image",
-          "score": 111.53
-        },
-        {
-          "id": "access-at-the-threshold.a1o-boundary-image",
-          "score": 111.53
-        },
-        {
           "id": "access-at-the-threshold.o-boundary-image",
-          "score": 111.53
+          "score": 113.81
         },
         {
-          "id": "access-at-the-threshold.r0a0o-boundary-image",
-          "score": 111.53
+          "id": "access-at-the-threshold.o-location-first",
+          "score": 112.84
         },
         {
-          "id": "access-at-the-threshold.r2a0o-boundary-image",
-          "score": 111.53
+          "id": "access-at-the-threshold.o-terms-before-view",
+          "score": 111.94
         },
         {
-          "id": "access-at-the-threshold.r2a1o-boundary-image",
-          "score": 111.53
+          "id": "access-at-the-threshold.o-evidence-below-a-label",
+          "score": 110.17
         },
         {
-          "id": "access-at-the-threshold.r2o-boundary-image",
-          "score": 111.53
+          "id": "access-at-the-threshold.o-approach-in-the-margin",
+          "score": 108.79
         },
         {
-          "id": "access-at-the-threshold.a0",
-          "score": 108.36
+          "id": "access-at-the-threshold.o-condition-on-the-sill",
+          "score": 107.97
         },
         {
-          "id": "access-at-the-threshold.a1",
-          "score": 108.36
-        },
-        {
-          "id": "access-at-the-threshold.r0",
-          "score": 108.36
-        },
-        {
-          "id": "access-at-the-threshold.r2",
-          "score": 108.36
-        },
-        {
-          "id": "access-at-the-threshold.r2a0",
-          "score": 108.36
-        },
-        {
-          "id": "access-at-the-threshold.r2a1",
-          "score": 108.36
-        },
-        {
-          "id": "access-at-the-threshold.a0o-boundary-small-view",
-          "score": 105.84
-        },
-        {
-          "id": "access-at-the-threshold.a1o-boundary-small-view",
-          "score": 105.84
-        },
-        {
-          "id": "access-at-the-threshold.o-boundary-small-view",
-          "score": 105.84
+          "id": "access-at-the-threshold.o-view-and-limits-low",
+          "score": 107.84
         }
       ],
       "rejected": [
         {
-          "id": "access-at-the-threshold.r1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r1a0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r1a1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r1o-boundary-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r1o-boundary-small-view",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r1a0o-boundary-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r1a0o-boundary-small-view",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r1a1o-boundary-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r1a1o-boundary-small-view",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-threshold.r0a1o-boundary-image",
-          "reason": "Thumbnail too close to access-at-the-threshold.r0a0o-boundary-image."
-        },
-        {
-          "id": "access-at-the-threshold.r0o-boundary-image",
-          "reason": "Thumbnail too close to access-at-the-threshold.r0a0o-boundary-image."
-        },
-        {
-          "id": "access-at-the-threshold.r0a0",
-          "reason": "Thumbnail too close to access-at-the-threshold.r0."
-        },
-        {
-          "id": "access-at-the-threshold.r0a1",
-          "reason": "Thumbnail too close to access-at-the-threshold.r0."
-        },
-        {
-          "id": "access-at-the-threshold.r2a0o-boundary-small-view",
-          "reason": "Thumbnail too close to access-at-the-threshold.a0o-boundary-small-view."
-        },
-        {
-          "id": "access-at-the-threshold.r2a1o-boundary-small-view",
-          "reason": "Thumbnail too close to access-at-the-threshold.a1o-boundary-small-view."
-        },
-        {
-          "id": "access-at-the-threshold.r2o-boundary-small-view",
-          "reason": "Thumbnail too close to access-at-the-threshold.o-boundary-small-view."
-        },
-        {
-          "id": "access-at-the-threshold.r0a0o-boundary-small-view",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "access-at-the-threshold.r0a1o-boundary-small-view",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "access-at-the-threshold.r0o-boundary-small-view",
+          "id": "access-at-the-threshold.o-boundary-small-view",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -10723,32 +10359,36 @@
     },
     {
       "master": "budget-decision-threshold",
-      "proposed": 6,
+      "proposed": 7,
       "kept": [
         {
-          "id": "budget-decision-threshold.o-wide-assumption",
-          "score": 104.56
-        },
-        {
-          "id": "budget-decision-threshold.o-cost-driver-low",
-          "score": 103.43
-        },
-        {
           "id": "budget-decision-threshold.o-driver-in-margin",
-          "score": 102.43
-        },
-        {
-          "id": "budget-decision-threshold.o-decision-at-right",
-          "score": 100.37
+          "score": 103.89
         },
         {
           "id": "budget-decision-threshold.o-estimate-in-column",
-          "score": 98.17
+          "score": 102.04
+        },
+        {
+          "id": "budget-decision-threshold.o-decision-at-right",
+          "score": 101.24
+        },
+        {
+          "id": "budget-decision-threshold.o-wide-assumption",
+          "score": 100.75
+        },
+        {
+          "id": "budget-decision-threshold.o-cost-driver-low",
+          "score": 100.25
+        },
+        {
+          "id": "budget-decision-threshold.o-estimate-corner",
+          "score": 98.99
         }
       ],
       "rejected": [
         {
-          "id": "budget-decision-threshold.o-estimate-corner",
+          "id": "budget-decision-threshold.o-budget-decision-after-the-heading",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -11175,41 +10815,41 @@
       "kept": [
         {
           "id": "schedule-sequence.o-reading-edge",
-          "score": 104.11
-        },
-        {
-          "id": "schedule-sequence.o-short-calendar-rail",
-          "score": 102.34
-        },
-        {
-          "id": "schedule-sequence.o-dates-enter-high",
-          "score": 101.27
-        },
-        {
-          "id": "schedule-sequence.o-open-with-milestones",
-          "score": 100.52
-        },
-        {
-          "id": "schedule-sequence.o-heading-rail",
-          "score": 100.31
+          "score": 105.69
         },
         {
           "id": "schedule-sequence.o-inset-page",
-          "score": 99.64
-        },
-        {
-          "id": "schedule-sequence.o-planning-after-the-title",
-          "score": 98.84
+          "score": 101.47
         },
         {
           "id": "schedule-sequence.o-dates-beside-a-practical-edge",
-          "score": 98.36
+          "score": 100.25
+        },
+        {
+          "id": "schedule-sequence.o-planning-after-the-title",
+          "score": 100.22
+        },
+        {
+          "id": "schedule-sequence.o-heading-rail",
+          "score": 99.06
+        },
+        {
+          "id": "schedule-sequence.o-sequence-in-the-center",
+          "score": 98.02
         }
       ],
       "rejected": [
         {
-          "id": "schedule-sequence.o-sequence-in-the-center",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+          "id": "schedule-sequence.o-open-with-milestones",
+          "reason": "Thumbnail too close to schedule-sequence."
+        },
+        {
+          "id": "schedule-sequence.o-dates-enter-high",
+          "reason": "Thumbnail too close to schedule-sequence."
+        },
+        {
+          "id": "schedule-sequence.o-short-calendar-rail",
+          "reason": "Thumbnail too close to schedule-sequence."
         },
         {
           "id": "schedule-sequence.o-milestone-in-the-outer-margin",
@@ -11663,36 +11303,40 @@
     },
     {
       "master": "festival-with-field",
-      "proposed": 7,
+      "proposed": 8,
       "kept": [
         {
-          "id": "festival-with-field.o-top-of-the-form",
-          "score": 102.33
-        },
-        {
           "id": "festival-with-field.o-long-version",
-          "score": 101.33
+          "score": 102.65
         },
         {
-          "id": "festival-with-field.o-reading-edge",
-          "score": 100.08
+          "id": "festival-with-field.o-attachment-and-answer",
+          "score": 100.92
         },
         {
-          "id": "festival-with-field.o-file-at-the-foot",
-          "score": 99.23
+          "id": "festival-with-field.o-split-brief-answer",
+          "score": 95.06
         },
         {
-          "id": "festival-with-field.o-inset-page",
-          "score": 97.78
+          "id": "festival-with-field.o-submission-extract",
+          "score": 94.7
         },
         {
           "id": "festival-with-field.o-heading-rail",
-          "score": 95.8
+          "score": 94.47
+        },
+        {
+          "id": "festival-with-field.o-split-correspondence",
+          "score": 92.1
+        },
+        {
+          "id": "festival-with-field.o-reading-edge",
+          "score": 91.65
         }
       ],
       "rejected": [
         {
-          "id": "festival-with-field.o-submission-extract",
+          "id": "festival-with-field.o-verbatim-letter",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -11782,20 +11426,20 @@
           "score": 107.28
         },
         {
-          "id": "grant-what-changes.o-close-to-the-ask",
-          "score": 103.93
-        },
-        {
-          "id": "grant-what-changes.o-baseline-up-top",
-          "score": 102.63
+          "id": "grant-what-changes.o-offset-evidence",
+          "score": 103.82
         },
         {
           "id": "grant-what-changes.o-upcoming-work-near-ready-work",
-          "score": 102.49
+          "score": 103.67
         },
         {
-          "id": "grant-what-changes.o-baseline-quiet",
-          "score": 101.43
+          "id": "grant-what-changes.o-baseline-up-top",
+          "score": 102.09
+        },
+        {
+          "id": "grant-what-changes.o-close-to-the-ask",
+          "score": 101.01
         }
       ],
       "rejected": [
@@ -11804,8 +11448,8 @@
           "reason": "Thumbnail too close to grant-what-changes."
         },
         {
-          "id": "grant-what-changes.o-offset-evidence",
-          "reason": "Thumbnail too close to grant-what-changes."
+          "id": "grant-what-changes.o-baseline-quiet",
+          "reason": "Thumbnail too close to grant-what-changes.o-question-and-result."
         },
         {
           "id": "grant-what-changes.o-worked-stage-note",
@@ -13375,32 +13019,32 @@
       "kept": [
         {
           "id": "opening-format-up-front.o-a-straight-opening-statement",
-          "score": 107.82
-        },
-        {
-          "id": "opening-format-up-front.o-field-note-before-the-heading",
-          "score": 106.36
+          "score": 109.9
         },
         {
           "id": "opening-format-up-front.o-format-beside-heading",
-          "score": 105.78
+          "score": 105.12
         },
         {
           "id": "opening-format-up-front.o-one-format-card",
-          "score": 104.08
+          "score": 105.11
+        },
+        {
+          "id": "opening-format-up-front.o-field-note-before-the-heading",
+          "score": 101.91
         },
         {
           "id": "opening-format-up-front.o-the-format-in-one-standing-measure",
-          "score": 102.02
+          "score": 101.55
+        },
+        {
+          "id": "opening-format-up-front.o-the-format-lands-late",
+          "score": 101.22
         }
       ],
       "rejected": [
         {
           "id": "opening-format-up-front.o-the-format-gets-first-billing",
-          "reason": "Thumbnail too close to opening-format-up-front.o-field-note-before-the-heading."
-        },
-        {
-          "id": "opening-format-up-front.o-the-format-lands-late",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -14476,6 +14120,10 @@
         {
           "id": "person-at-the-center.o-obligations-before-the-portrait",
           "score": 110.71
+        },
+        {
+          "id": "person-at-the-center.m1",
+          "score": 109.56
         }
       ],
       "rejected": [
@@ -14676,10 +14324,6 @@
           "reason": "Thumbnail too close to person-at-the-center.d2m1o-common-ground."
         },
         {
-          "id": "person-at-the-center.d0o-common-ground",
-          "reason": "Thumbnail too close to person-at-the-center.d2m1o-common-ground."
-        },
-        {
           "id": "person-at-the-center.d2",
           "reason": "Thumbnail too close to person-at-the-center."
         },
@@ -14688,7 +14332,7 @@
           "reason": "Thumbnail too close to person-at-the-center.m1."
         },
         {
-          "id": "person-at-the-center.m1",
+          "id": "person-at-the-center.d0o-common-ground",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -17246,10 +16890,6 @@
       "proposed": 7,
       "kept": [
         {
-          "id": "series-engine-turn.o-rule-opens-the-page",
-          "score": 107.2
-        },
-        {
           "id": "series-engine-turn.o-reading-edge",
           "score": 105.93
         },
@@ -17264,6 +16904,10 @@
         {
           "id": "series-engine-turn.o-heading-rail",
           "score": 99.44
+        },
+        {
+          "id": "series-engine-turn.o-rule-opens-the-page",
+          "score": 97.01
         },
         {
           "id": "series-engine-turn.o-routine-at-the-threshold",
@@ -17546,24 +17190,24 @@
       "proposed": 27,
       "kept": [
         {
-          "id": "series-episode-two-tracks.d2o-title-on-the-turn",
-          "score": 119.88
-        },
-        {
-          "id": "series-episode-two-tracks.d2o-facing-two-readings",
-          "score": 119.34
+          "id": "series-episode-two-tracks.o-facing-two-readings",
+          "score": 119.31
         },
         {
           "id": "series-episode-two-tracks.o-the-broader-reply",
           "score": 119.13
         },
         {
-          "id": "series-episode-two-tracks.d0o-tracks-in-parallel",
-          "score": 118.7
-        },
-        {
           "id": "series-episode-two-tracks.d2o-two-wide-tracks",
           "score": 118.64
+        },
+        {
+          "id": "series-episode-two-tracks.d2o-tracks-in-parallel",
+          "score": 118.31
+        },
+        {
+          "id": "series-episode-two-tracks.d2o-title-on-the-turn",
+          "score": 113.73
         }
       ],
       "rejected": [
@@ -17604,12 +17248,8 @@
           "reason": "Fit: second-thread/L/libre-baskerville, 5.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "series-episode-two-tracks.o-title-on-the-turn",
-          "reason": "Thumbnail too close to series-episode-two-tracks.d2o-title-on-the-turn."
-        },
-        {
-          "id": "series-episode-two-tracks.o-facing-two-readings",
-          "reason": "Thumbnail too close to series-episode-two-tracks.d2o-facing-two-readings."
+          "id": "series-episode-two-tracks.d2o-facing-two-readings",
+          "reason": "Thumbnail too close to series-episode-two-tracks.o-facing-two-readings."
         },
         {
           "id": "series-episode-two-tracks.d0",
@@ -17625,27 +17265,31 @@
         },
         {
           "id": "series-episode-two-tracks.o-tracks-in-parallel",
-          "reason": "Thumbnail too close to series-episode-two-tracks.d0o-tracks-in-parallel."
+          "reason": "Thumbnail too close to series-episode-two-tracks.d2o-tracks-in-parallel."
         },
         {
-          "id": "series-episode-two-tracks.d2o-tracks-in-parallel",
-          "reason": "Thumbnail too close to series-episode-two-tracks.d0o-tracks-in-parallel."
+          "id": "series-episode-two-tracks.d0o-facing-two-readings",
+          "reason": "Thumbnail too close to series-episode-two-tracks.o-facing-two-readings."
         },
         {
           "id": "series-episode-two-tracks.d2",
           "reason": "Thumbnail too close to series-episode-two-tracks."
         },
         {
-          "id": "series-episode-two-tracks.d0o-title-on-the-turn",
+          "id": "series-episode-two-tracks.d0o-two-wide-tracks",
+          "reason": "Thumbnail too close to series-episode-two-tracks.d2o-two-wide-tracks."
+        },
+        {
+          "id": "series-episode-two-tracks.d0o-tracks-in-parallel",
+          "reason": "Thumbnail too close to series-episode-two-tracks.d2o-tracks-in-parallel."
+        },
+        {
+          "id": "series-episode-two-tracks.o-title-on-the-turn",
           "reason": "Thumbnail too close to series-episode-two-tracks.d2o-title-on-the-turn."
         },
         {
-          "id": "series-episode-two-tracks.d0o-facing-two-readings",
-          "reason": "Thumbnail too close to series-episode-two-tracks.d2o-facing-two-readings."
-        },
-        {
-          "id": "series-episode-two-tracks.d0o-two-wide-tracks",
-          "reason": "Thumbnail too close to series-episode-two-tracks.d2o-two-wide-tracks."
+          "id": "series-episode-two-tracks.d0o-title-on-the-turn",
+          "reason": "Thumbnail too close to series-episode-two-tracks.d2o-title-on-the-turn."
         },
         {
           "id": "series-episode-two-tracks.d0o-tracks-on-one-spine",
@@ -18083,11 +17727,11 @@
         },
         {
           "id": "voice-hear-how-it-works.d2a1o-short-listening-line",
-          "score": 111.92
+          "score": 106.17
         },
         {
           "id": "voice-hear-how-it-works.d2m1a1o-short-listening-line",
-          "score": 111.92
+          "score": 106.17
         }
       ],
       "rejected": [
@@ -18149,10 +17793,6 @@
         },
         {
           "id": "voice-hear-how-it-works.m0o-short-listening-line",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "voice-hear-how-it-works.d0a0o-short-listening-line",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -18276,10 +17916,6 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "voice-hear-how-it-works.d0m1a0o-short-listening-line",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "voice-hear-how-it-works.d1m0a0o-listening-columns",
           "reason": "Identical layer geometry and styling."
         },
@@ -18336,6 +17972,14 @@
           "reason": "Fit: rhythm/L/libre-baskerville, 8.3 px overflow, 0 missing glyphs."
         },
         {
+          "id": "voice-hear-how-it-works.o-short-listening-line",
+          "reason": "Fit: main-copy/L/work-sans, 7.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "voice-hear-how-it-works.a1o-short-listening-line",
+          "reason": "Fit: main-copy/L/work-sans, 7.4 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "voice-hear-how-it-works.d0a0",
           "reason": "Fit: rhythm/L/libre-baskerville, 8.3 px overflow, 0 missing glyphs."
         },
@@ -18353,11 +17997,19 @@
         },
         {
           "id": "voice-hear-how-it-works.d0o-short-listening-line",
-          "reason": "Fit: main-copy/L/libre-baskerville, 47.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 47.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "voice-hear-how-it-works.m1o-short-listening-line",
+          "reason": "Fit: main-copy/L/work-sans, 7.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "voice-hear-how-it-works.d0a0o-listening-columns",
           "reason": "Fit: main-copy/L/public-sans, 7.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "voice-hear-how-it-works.d0a0o-short-listening-line",
+          "reason": "Fit: main-copy/L/public-sans, 47.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "voice-hear-how-it-works.d0a1o-listening-columns",
@@ -18365,7 +18017,7 @@
         },
         {
           "id": "voice-hear-how-it-works.d0a1o-short-listening-line",
-          "reason": "Fit: main-copy/L/libre-baskerville, 47.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 47.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "voice-hear-how-it-works.d0m1a0",
@@ -18381,11 +18033,19 @@
         },
         {
           "id": "voice-hear-how-it-works.d0m1o-short-listening-line",
-          "reason": "Fit: main-copy/L/libre-baskerville, 47.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 47.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "voice-hear-how-it-works.m1a1o-short-listening-line",
+          "reason": "Fit: main-copy/L/work-sans, 7.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "voice-hear-how-it-works.d0m1a0o-listening-columns",
           "reason": "Fit: main-copy/L/public-sans, 7.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "voice-hear-how-it-works.d0m1a0o-short-listening-line",
+          "reason": "Fit: main-copy/L/public-sans, 47.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "voice-hear-how-it-works.d0m1a1o-listening-columns",
@@ -18393,7 +18053,7 @@
         },
         {
           "id": "voice-hear-how-it-works.d0m1a1o-short-listening-line",
-          "reason": "Fit: main-copy/L/libre-baskerville, 47.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 47.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "voice-hear-how-it-works.d2",
@@ -18452,22 +18112,6 @@
           "reason": "Thumbnail too close to voice-hear-how-it-works.d2a0o-listening-columns."
         },
         {
-          "id": "voice-hear-how-it-works.a1o-short-listening-line",
-          "reason": "Thumbnail too close to voice-hear-how-it-works.d2a1o-short-listening-line."
-        },
-        {
-          "id": "voice-hear-how-it-works.m1a1o-short-listening-line",
-          "reason": "Thumbnail too close to voice-hear-how-it-works.d2m1a1o-short-listening-line."
-        },
-        {
-          "id": "voice-hear-how-it-works.m1o-short-listening-line",
-          "reason": "Thumbnail too close to voice-hear-how-it-works.d2m1o-short-listening-line."
-        },
-        {
-          "id": "voice-hear-how-it-works.o-short-listening-line",
-          "reason": "Thumbnail too close to voice-hear-how-it-works.d2o-short-listening-line."
-        },
-        {
           "id": "voice-hear-how-it-works.d2m1o-short-listening-line",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
@@ -18503,7 +18147,7 @@
         },
         {
           "id": "voice-score-enters.d2m1o-cue-keeps-the-room-edge",
-          "score": 94.53
+          "score": 96.06
         }
       ],
       "rejected": [
@@ -18645,7 +18289,7 @@
         },
         {
           "id": "voice-score-enters.d0o-cue-keeps-the-room-edge",
-          "reason": "Fit: main-copy/L/public-sans, 19.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 17.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "voice-score-enters.d0m1o-cue-at-the-change",
@@ -18657,7 +18301,7 @@
         },
         {
           "id": "voice-score-enters.d0m1o-cue-keeps-the-room-edge",
-          "reason": "Fit: main-copy/L/public-sans, 19.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 17.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "voice-score-enters.d2o-full-width-cue",
@@ -18696,6 +18340,14 @@
           "reason": "Thumbnail too close to voice-score-enters.d2m1o-cue-beside-the-action."
         },
         {
+          "id": "voice-score-enters.m1o-cue-keeps-the-room-edge",
+          "reason": "Thumbnail too close to voice-score-enters.d2m1o-cue-keeps-the-room-edge."
+        },
+        {
+          "id": "voice-score-enters.o-cue-keeps-the-room-edge",
+          "reason": "Thumbnail too close to voice-score-enters.d2o-cue-keeps-the-room-edge."
+        },
+        {
           "id": "voice-score-enters.m1",
           "reason": "Thumbnail too close to voice-score-enters.d2m1."
         },
@@ -18706,14 +18358,6 @@
         {
           "id": "voice-score-enters.d0o-full-width-cue",
           "reason": "Thumbnail too close to voice-score-enters.d2m1o-full-width-cue."
-        },
-        {
-          "id": "voice-score-enters.m1o-cue-keeps-the-room-edge",
-          "reason": "Thumbnail too close to voice-score-enters.d2m1o-cue-keeps-the-room-edge."
-        },
-        {
-          "id": "voice-score-enters.o-cue-keeps-the-room-edge",
-          "reason": "Thumbnail too close to voice-score-enters.d2o-cue-keeps-the-room-edge."
         },
         {
           "id": "voice-score-enters.d2o-cue-keeps-the-room-edge",
@@ -20134,10 +19778,6 @@
       "proposed": 59,
       "kept": [
         {
-          "id": "story-brief-synopsis.d2o-wide-title-card",
-          "score": 108.34
-        },
-        {
           "id": "story-brief-synopsis.d2m1o-one-narrow-synopsis",
           "score": 105.76
         },
@@ -20150,16 +19790,16 @@
           "score": 103.22
         },
         {
+          "id": "story-brief-synopsis.d2o-wide-title-card",
+          "score": 102.6
+        },
+        {
           "id": "story-brief-synopsis.d2m1o-one-paragraph-at-the-foot",
           "score": 99.8
         },
         {
           "id": "story-brief-synopsis.d2o-one-paragraph-at-the-foot",
           "score": 99.8
-        },
-        {
-          "id": "story-brief-synopsis.d0o-wide-title-card",
-          "score": 98.24
         }
       ],
       "rejected": [
@@ -20308,6 +19948,10 @@
           "reason": "Fit: brief-overview/L/libre-baskerville, 26.6 px overflow, 0 missing glyphs."
         },
         {
+          "id": "story-brief-synopsis.d0o-wide-title-card",
+          "reason": "Fit: brief-overview/L/libre-baskerville, 6.6 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "story-brief-synopsis.d0m1o-inset-overview",
           "reason": "Fit: brief-overview/L/libre-baskerville, 5.5 px overflow, 0 missing glyphs."
         },
@@ -20318,10 +19962,6 @@
         {
           "id": "story-brief-synopsis.d2o-one-narrow-synopsis",
           "reason": "Thumbnail too close to story-brief-synopsis.d2m1o-one-narrow-synopsis."
-        },
-        {
-          "id": "story-brief-synopsis.o-wide-title-card",
-          "reason": "Thumbnail too close to story-brief-synopsis.d2o-wide-title-card."
         },
         {
           "id": "story-brief-synopsis.o-one-narrow-synopsis",
@@ -20342,6 +19982,10 @@
         {
           "id": "story-brief-synopsis.d2m1",
           "reason": "Thumbnail too close to story-brief-synopsis."
+        },
+        {
+          "id": "story-brief-synopsis.o-wide-title-card",
+          "reason": "Thumbnail too close to story-brief-synopsis.d2o-wide-title-card."
         },
         {
           "id": "story-brief-synopsis.m1",
@@ -20611,35 +20255,35 @@
       "kept": [
         {
           "id": "story-ending-revealed.m1o-object-in-closeup",
-          "score": 111.52
+          "score": 113.68
         },
         {
           "id": "story-ending-revealed.o-object-in-closeup",
-          "score": 111.52
+          "score": 113.68
         },
         {
           "id": "story-ending-revealed.r0m1o-object-in-closeup",
-          "score": 111.52
+          "score": 113.68
         },
         {
           "id": "story-ending-revealed.r0o-object-in-closeup",
-          "score": 111.52
+          "score": 113.68
         },
         {
           "id": "story-ending-revealed.r1m1o-object-in-closeup",
-          "score": 111.52
+          "score": 113.68
         },
         {
           "id": "story-ending-revealed.r1o-object-in-closeup",
-          "score": 111.52
+          "score": 113.68
         },
         {
           "id": "story-ending-revealed.r2m1o-object-in-closeup",
-          "score": 111.52
+          "score": 113.68
         },
         {
           "id": "story-ending-revealed.r2o-object-in-closeup",
-          "score": 111.52
+          "score": 113.68
         },
         {
           "id": "story-ending-revealed.m1",
@@ -22067,7 +21711,7 @@
       "kept": [
         {
           "id": "synopsis-direct-sequence.o-closing-action-on-the-standing-edge",
-          "score": 107.46
+          "score": 108.07
         },
         {
           "id": "synopsis-direct-sequence.o-closing-action-on-a-wide-horizon",
@@ -24162,8 +23806,8 @@
           "score": 98.06
         },
         {
-          "id": "wild-the-door-stays-closed.d2o-closing-rectangle-inset",
-          "score": 98.05
+          "id": "wild-the-door-stays-closed.o-closing-rectangle-inset",
+          "score": 94.86
         }
       ],
       "rejected": [
@@ -24204,6 +23848,10 @@
           "reason": "Identical layer geometry and styling."
         },
         {
+          "id": "wild-the-door-stays-closed.d0o-closing-rectangle-inset",
+          "reason": "Fit: main-copy/L/public-sans, 6.2 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-the-door-stays-closed.o-above-the-account",
           "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-above-the-account."
         },
@@ -24228,10 +23876,6 @@
           "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-seam-opens-under-the-title."
         },
         {
-          "id": "wild-the-door-stays-closed.o-closing-rectangle-inset",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-closing-rectangle-inset."
-        },
-        {
           "id": "wild-the-door-stays-closed.o-closed-at-the-floor",
           "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-closed-at-the-floor."
         },
@@ -24244,8 +23888,8 @@
           "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-narrow-withheld-edge."
         },
         {
-          "id": "wild-the-door-stays-closed.d0o-closing-rectangle-inset",
-          "reason": "Thumbnail too close to wild-the-door-stays-closed.d2o-closing-rectangle-inset."
+          "id": "wild-the-door-stays-closed.d2o-closing-rectangle-inset",
+          "reason": "Thumbnail too close to wild-the-door-stays-closed.o-closing-rectangle-inset."
         },
         {
           "id": "wild-the-door-stays-closed.d0o-seam-opens-under-the-title",
@@ -40931,35 +40575,35 @@
       "kept": [
         {
           "id": "tone-beside-the-still.m1o-tone-image-first",
-          "score": 116.56
+          "score": 116.27
         },
         {
           "id": "tone-beside-the-still.o-tone-image-first",
-          "score": 116.56
+          "score": 116.27
         },
         {
           "id": "tone-beside-the-still.r0m1o-tone-image-first",
-          "score": 116.56
+          "score": 116.27
         },
         {
           "id": "tone-beside-the-still.r0o-tone-image-first",
-          "score": 116.56
+          "score": 116.27
         },
         {
           "id": "tone-beside-the-still.r1m1o-tone-image-first",
-          "score": 116.56
+          "score": 116.27
         },
         {
           "id": "tone-beside-the-still.r1o-tone-image-first",
-          "score": 116.56
+          "score": 116.27
         },
         {
           "id": "tone-beside-the-still.r2m1o-tone-image-first",
-          "score": 116.56
+          "score": 116.27
         },
         {
           "id": "tone-beside-the-still.r2o-tone-image-first",
-          "score": 116.56
+          "score": 116.27
         },
         {
           "id": "tone-beside-the-still.m1",
@@ -41075,1300 +40719,36 @@
     },
     {
       "master": "tone-in-close-up",
-      "proposed": 323,
+      "proposed": 7,
       "kept": [
         {
-          "id": "tone-in-close-up.a0e1o-tone-small-image",
-          "score": 108.53
+          "id": "tone-in-close-up.o-note-beneath-the-frame",
+          "score": 118.04
         },
         {
-          "id": "tone-in-close-up.a1e1o-tone-small-image",
-          "score": 108.53
+          "id": "tone-in-close-up.o-wide-detail-before-the-note",
+          "score": 113.4
         },
         {
-          "id": "tone-in-close-up.e1o-tone-small-image",
-          "score": 108.53
+          "id": "tone-in-close-up.o-portrait-detail",
+          "score": 111.64
         },
         {
-          "id": "tone-in-close-up.m1a0e1o-tone-small-image",
-          "score": 108.53
+          "id": "tone-in-close-up.o-tone-before-the-crop",
+          "score": 111.19
         },
         {
-          "id": "tone-in-close-up.m1a1e1o-tone-small-image",
-          "score": 108.53
+          "id": "tone-in-close-up.o-detail-as-a-print",
+          "score": 109.32
         },
         {
-          "id": "tone-in-close-up.m1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r0a0e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r0a1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r0e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r0m1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r1a1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r2a0e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r2a1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r2e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r2m1e1o-tone-small-image",
-          "score": 108.53
-        },
-        {
-          "id": "tone-in-close-up.r0a0o-tone-small-image",
+          "id": "tone-in-close-up.o-tone-small-image",
           "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r0a1o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r0m1o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r0o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r2a0o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r2a1o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r2m1o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.r2o-tone-small-image",
-          "score": 107.53
-        },
-        {
-          "id": "tone-in-close-up.a0e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.a1e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.m1a0e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.m1a1e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.m1e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.r0a1e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.r1e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.r2a0e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.r2m1e0o-tone-small-image",
-          "score": 106.68
-        },
-        {
-          "id": "tone-in-close-up.a0e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.a1e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.m1a0e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.m1a1e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.r0a0e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.r0a1e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.r0m1e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.r2e0o-tone-bottom-field",
-          "score": 103.76
-        },
-        {
-          "id": "tone-in-close-up.a0o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.a1o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.m1a0o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.m1a1o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.r0a0o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.r0a1o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.r1m1o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.r1o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.r2m1o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.r2o-tone-bottom-field",
-          "score": 103.3
-        },
-        {
-          "id": "tone-in-close-up.a0e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.a1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.m1a0e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.m1a1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.m1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r0a0e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r0a1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r0e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r0m1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r2a0e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r2a1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r2e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.r2m1e0",
-          "score": 103.06
-        },
-        {
-          "id": "tone-in-close-up.a0e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.a1e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.m1a0e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.m1a1e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r0a0e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r0a1e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r1e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r1m1e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r2e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1e1o-tone-bottom-field",
-          "score": 102.86
-        },
-        {
-          "id": "tone-in-close-up.a0",
-          "score": 99.73
-        },
-        {
-          "id": "tone-in-close-up.a1",
-          "score": 99.73
-        },
-        {
-          "id": "tone-in-close-up.m1",
-          "score": 99.73
-        },
-        {
-          "id": "tone-in-close-up.m1a0",
-          "score": 99.73
-        },
-        {
-          "id": "tone-in-close-up.m1a1",
-          "score": 99.73
-        },
-        {
-          "id": "tone-in-close-up.r0",
-          "score": 99.73
-        },
-        {
-          "id": "tone-in-close-up.r0a0",
-          "score": 99.73
         }
       ],
       "rejected": [
         {
-          "id": "tone-in-close-up.m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1a0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1a1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1a0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1a0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1a1e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1a1e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a0e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.m0a1e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1e0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1e1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a0e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r0m0a1e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a0e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1m0a1e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a0e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1e0o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1e0o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1e1o-tone-bottom-field",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r2m0a1e1o-tone-small-image",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "tone-in-close-up.r1a0e1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1e1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0e1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a0e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1m1e1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.a0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.a0e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.a1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.a1e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.m1a0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.m1a1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a1e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.m1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.m1e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.e1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1a0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1a1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1m1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r0a0e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.a0e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r0e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a1e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r0m1e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.m1e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1a0e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.a0e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1a1e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a1e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r1m1e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.m1e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r2a1e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a1e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r2e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r1e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1e0o-tone-small-image",
-          "reason": "Thumbnail too close to tone-in-close-up.r1m1a1e0o-tone-small-image."
-        },
-        {
-          "id": "tone-in-close-up.e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.m1e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r0e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1a0e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1a1e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a1e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a1e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1m1e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2a0e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2a1e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a1e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a1e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2m1e0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0e0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.m1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0o-tone-bottom-field."
-        },
-        {
           "id": "tone-in-close-up.o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r0m1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1a0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1a1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2a0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2a1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a0e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.m1e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.m1a0e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r0e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r0m1e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a0e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1a0e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1a1e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a1e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a0e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a0e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r1m1a1e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a1e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2a0e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a0e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2a1e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.a1e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r2m1e1o-tone-bottom-field",
-          "reason": "Thumbnail too close to tone-in-close-up.r2m1a0e1o-tone-bottom-field."
-        },
-        {
-          "id": "tone-in-close-up.r0e1",
-          "reason": "Thumbnail too close to tone-in-close-up.r0a0e1."
-        },
-        {
-          "id": "tone-in-close-up.r0m1e1",
-          "reason": "Thumbnail too close to tone-in-close-up.r0m1a0e1."
-        },
-        {
-          "id": "tone-in-close-up.r0a1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r0m1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2a0",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2a1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2m1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.a0e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.a1e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.m1a0e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.m1a1e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.m1e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r0a0e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r0a1e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r0m1a0e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r0m1a1e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2a0e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2a1e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a0e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2m1a1e1",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "tone-in-close-up.r2m1e1",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]

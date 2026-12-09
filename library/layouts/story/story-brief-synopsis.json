@@ -127,15 +127,15 @@
       {
         "id": "wide-title-card",
         "name": "Wide synopsis card",
-        "why": "Center a compact paragraph when it follows an image-led opener and needs a distinct change of pace.",
+        "why": "Hold a short synopsis and its heading together in one centered field after an image-led opener.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 18,
-              "y": 18,
+              "y": 33,
               "w": 156,
-              "h": 17
+              "h": 14
             },
             "align": "center"
           },
@@ -143,12 +143,12 @@
             "id": "brief-overview",
             "box": {
               "x": 18,
-              "y": 43,
+              "y": 49,
               "w": 156,
-              "h": 51
+              "h": 48
             },
             "align": "center",
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },

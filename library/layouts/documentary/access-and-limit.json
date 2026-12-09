@@ -6,7 +6,7 @@
   "purpose": "State the actual access terms and show the field question that remains.",
   "rationale": {
     "beat": "Keep the scope of access, its conditions and the next field question legible.",
-    "why_this_composition": "The access agreement takes the main reading area. A compact field beside it holds the specific condition, permission or visit that remains open.",
+    "why_this_composition": "Put the operator’s terms and participant choices in the main reading area. A restrained mark sets off the remaining field check.",
     "use_when": "Use when the filmmaker supplies access terms and an explicit limit or pending permission.",
     "avoid_when": "Use a continuous access statement when the limitations have to stay in the agreement sentence.",
     "pairs_with": [
@@ -38,20 +38,20 @@
     "documentary",
     "copy-gated"
   ],
-  "soul": "One compact field marks the next access question while the terms keep the main reading position.",
+  "soul": "A restrained marker keeps the follow-up with the exact terms of access.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
       "id": "limit-rule",
       "box": {
-        "x": 119,
+        "x": 120,
         "y": 34,
-        "w": 65,
-        "h": 21
+        "w": 1,
+        "h": 13
       },
       "shape": "rect",
-      "color": "accent"
+      "color": "rule"
     },
     {
       "type": "text",
@@ -102,15 +102,15 @@
       "id": "access-limit",
       "beat": "access-limits",
       "role": "body",
-      "color": "accent-ink",
+      "color": "ink-muted",
       "box": {
-        "x": 124,
-        "y": 36,
+        "x": 126,
+        "y": 35,
         "w": 55,
-        "h": 17
+        "h": 27
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 27,
@@ -154,9 +154,9 @@
             "id": "limit-rule",
             "box": {
               "x": 123,
-              "y": 26,
-              "w": 61,
-              "h": 25
+              "y": 28,
+              "w": 1,
+              "h": 13
             }
           },
           {
@@ -164,8 +164,8 @@
             "box": {
               "x": 128,
               "y": 28,
-              "w": 51,
-              "h": 21
+              "w": 54,
+              "h": 23
             }
           }
         ]
@@ -197,9 +197,9 @@
             "id": "limit-rule",
             "box": {
               "x": 115,
-              "y": 37,
-              "w": 62,
-              "h": 27
+              "y": 39,
+              "w": 1,
+              "h": 13
             }
           },
           {
@@ -240,18 +240,18 @@
             "id": "limit-rule",
             "box": {
               "x": 49,
-              "y": 54,
-              "w": 98,
-              "h": 21
+              "y": 57,
+              "w": 1,
+              "h": 13
             }
           },
           {
             "id": "access-limit",
             "box": {
               "x": 54,
-              "y": 56,
+              "y": 57,
               "w": 88,
-              "h": 16
+              "h": 23
             }
           }
         ]
@@ -282,19 +282,19 @@
           {
             "id": "limit-rule",
             "box": {
-              "x": 13,
-              "y": 60,
-              "w": 107,
-              "h": 21
+              "x": 14,
+              "y": 63,
+              "w": 1,
+              "h": 13
             }
           },
           {
             "id": "access-limit",
             "box": {
               "x": 19,
-              "y": 62,
+              "y": 63,
               "w": 95,
-              "h": 16
+              "h": 23
             }
           }
         ]
@@ -326,9 +326,9 @@
             "id": "limit-rule",
             "box": {
               "x": 125,
-              "y": 40,
-              "w": 59,
-              "h": 28
+              "y": 42,
+              "w": 1,
+              "h": 13
             }
           },
           {
@@ -336,7 +336,7 @@
             "box": {
               "x": 130,
               "y": 42,
-              "w": 49,
+              "w": 45,
               "h": 24
             }
           }
@@ -369,9 +369,9 @@
             "id": "limit-rule",
             "box": {
               "x": 8,
-              "y": 31,
-              "w": 64,
-              "h": 23
+              "y": 33,
+              "w": 1,
+              "h": 13
             }
           },
           {
@@ -380,7 +380,7 @@
               "x": 13,
               "y": 33,
               "w": 54,
-              "h": 19
+              "h": 23
             }
           }
         ]
@@ -412,9 +412,9 @@
             "id": "limit-rule",
             "box": {
               "x": 121,
-              "y": 43,
-              "w": 63,
-              "h": 25
+              "y": 45,
+              "w": 1,
+              "h": 13
             }
           },
           {
@@ -422,8 +422,8 @@
             "box": {
               "x": 126,
               "y": 45,
-              "w": 53,
-              "h": 21
+              "w": 54,
+              "h": 23
             }
           }
         ]
@@ -454,19 +454,19 @@
           {
             "id": "limit-rule",
             "box": {
-              "x": 8,
-              "y": 68,
-              "w": 124,
-              "h": 21
+              "x": 9,
+              "y": 71,
+              "w": 1,
+              "h": 13
             }
           },
           {
             "id": "access-limit",
             "box": {
               "x": 14,
-              "y": 70,
+              "y": 71,
               "w": 112,
-              "h": 15
+              "h": 23
             }
           }
         ]

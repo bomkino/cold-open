@@ -3,10 +3,10 @@
   "family": "documentary",
   "name": "Where the camera can go",
   "beat": "access",
-  "purpose": "A low landscape aperture stays to the right of a literal boundary line.",
+  "purpose": "Show the observation point and the exact conditions for filming beyond it.",
   "rationale": {
     "beat": "Use when physical access or filming conditions shape the form.",
-    "why_this_composition": "A low landscape aperture stays to the right of a literal boundary line. The accompanying access text remains readable on the left without a picture implying permission.",
+    "why_this_composition": "The permitted observation point and the access terms share one reading area. A short mark sits close to the boundary without implying permission further inside.",
     "use_when": "Use when physical access or filming conditions shape the form.",
     "avoid_when": "Avoid photographs of people who have not agreed to be represented.",
     "pairs_with": [
@@ -37,7 +37,7 @@
   "tags": [
     "documentary"
   ],
-  "soul": "The threshold separates the real filming plan from what the camera can only observe at a distance.",
+  "soul": "The image locates the crew’s allowed distance while the adjacent copy states the terms.",
   "background": "paper",
   "layers": [
     {
@@ -49,11 +49,11 @@
       "box": {
         "x": 8,
         "y": 13,
-        "w": 164,
-        "h": 12
+        "w": 86,
+        "h": 15
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
@@ -66,13 +66,13 @@
       "type": "shape",
       "id": "access-boundary",
       "box": {
-        "x": 99,
-        "y": 33,
+        "x": 94,
+        "y": 31,
         "w": 1,
-        "h": 64
+        "h": 15
       },
       "shape": "rect",
-      "color": "accent"
+      "color": "rule"
     },
     {
       "type": "text",
@@ -82,8 +82,8 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 34,
-        "w": 82,
+        "y": 31,
+        "w": 81,
         "h": 62
       },
       "align": "left",
@@ -100,14 +100,14 @@
       "type": "image",
       "id": "threshold",
       "box": {
-        "x": 108,
-        "y": 35,
-        "w": 76,
-        "h": 54
+        "x": 102,
+        "y": 22,
+        "w": 82,
+        "h": 51
       },
       "aspect": 1.85,
       "align": "center",
-      "anchor": "center",
+      "anchor": "top",
       "fit": "cover",
       "focal": [
         0.5,
@@ -117,47 +117,47 @@
     }
   ],
   "axes": {
-    "ratios": [
-      1.33,
-      1.85,
-      2.39
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Do not use the frame to imply access beyond the stated boundary.",
+    "rule": "Keep the heading and the access terms together. Use each view to locate the crew’s allowed observation point.",
     "arrangements": [
       {
         "id": "boundary-image",
         "name": "Wide evidence view",
-        "why": "Use a wider view when the access boundary is obvious even to a reader who has never seen the place.",
+        "why": "Give the location a generous view beside the exact terms.",
         "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 75,
+              "h": 15
+            }
+          },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 35,
-              "w": 72,
-              "h": 63
+              "y": 29,
+              "w": 75,
+              "h": 66
             }
           },
           {
             "id": "access-boundary",
             "box": {
               "x": 89,
-              "y": 33,
+              "y": 29,
               "w": 1,
-              "h": 66
+              "h": 15
             }
           },
           {
             "id": "threshold",
             "box": {
-              "x": 99,
-              "y": 31,
-              "w": 85,
-              "h": 64
+              "x": 98,
+              "y": 12,
+              "w": 86,
+              "h": 65
             }
           }
         ]
@@ -165,33 +165,300 @@
       {
         "id": "boundary-small-view",
         "name": "Smaller context frame",
-        "why": "A compact frame supports a longer permission description without taking attention off it.",
+        "why": "Give the permission statement a broad measure with a smaller location at its side.",
         "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 111,
+              "h": 15
+            }
+          },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 34,
+              "y": 33,
               "w": 111,
+              "h": 63
+            }
+          },
+          {
+            "id": "access-boundary",
+            "box": {
+              "x": 125,
+              "y": 33,
+              "w": 1,
+              "h": 15
+            }
+          },
+          {
+            "id": "threshold",
+            "box": {
+              "x": 134,
+              "y": 35,
+              "w": 50,
+              "h": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "terms-before-view",
+        "name": "Terms above the observation point",
+        "why": "Read the scope first and place the field view directly after it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 155,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 169,
+              "h": 29
+            }
+          },
+          {
+            "id": "access-boundary",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 17,
+              "h": 1
+            }
+          },
+          {
+            "id": "threshold",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 115,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "location-first",
+        "name": "Observation point beside the reading entry",
+        "why": "Use the wide view on the left and hold the heading and terms together on the right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 110,
+              "y": 15,
+              "w": 74,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 110,
+              "y": 33,
+              "w": 74,
               "h": 62
             }
           },
           {
             "id": "access-boundary",
             "box": {
-              "x": 127,
+              "x": 102,
               "y": 33,
               "w": 1,
-              "h": 64
+              "h": 15
             }
           },
           {
             "id": "threshold",
             "box": {
-              "x": 136,
-              "y": 43,
+              "x": 8,
+              "y": 18,
+              "w": 86,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "condition-on-the-sill",
+        "name": "Condition directly beside the frame",
+        "why": "Keep a close image and group the stated condition against its near edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 92,
+              "y": 24,
+              "w": 92,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 92,
+              "y": 42,
+              "w": 92,
+              "h": 60
+            }
+          },
+          {
+            "id": "access-boundary",
+            "box": {
+              "x": 86,
+              "y": 42,
+              "w": 1,
+              "h": 15
+            }
+          },
+          {
+            "id": "threshold",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 70,
+              "h": 45
+            }
+          }
+        ]
+      },
+      {
+        "id": "evidence-below-a-label",
+        "name": "Evidence and terms on a shared band",
+        "why": "Set the heading above a continuous band of access copy and original location evidence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 12,
+              "w": 154,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 30,
+              "w": 86,
+              "h": 66
+            }
+          },
+          {
+            "id": "access-boundary",
+            "box": {
+              "x": 109,
+              "y": 30,
+              "w": 1,
+              "h": 14
+            }
+          },
+          {
+            "id": "threshold",
+            "box": {
+              "x": 117,
+              "y": 30,
+              "w": 67,
+              "h": 56
+            }
+          }
+        ]
+      },
+      {
+        "id": "approach-in-the-margin",
+        "name": "Terms with the approach in the margin",
+        "why": "Keep the exact permission statement in the larger field and show the approach at the start of the same reading band.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 70,
+              "y": 12,
+              "w": 114,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 70,
+              "y": 30,
+              "w": 114,
+              "h": 70
+            }
+          },
+          {
+            "id": "access-boundary",
+            "box": {
+              "x": 62,
+              "y": 30,
+              "w": 1,
+              "h": 13
+            }
+          },
+          {
+            "id": "threshold",
+            "box": {
+              "x": 8,
+              "y": 32,
               "w": 48,
+              "h": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "view-and-limits-low",
+        "name": "Access briefing in a lower band",
+        "why": "Keep the location, heading and conditions together in a low band for a short briefing.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 92,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 91,
               "h": 48
+            }
+          },
+          {
+            "id": "access-boundary",
+            "box": {
+              "x": 104,
+              "y": 54,
+              "w": 1,
+              "h": 16
+            }
+          },
+          {
+            "id": "threshold",
+            "box": {
+              "x": 111,
+              "y": 45,
+              "w": 73,
+              "h": 55
             }
           }
         ]

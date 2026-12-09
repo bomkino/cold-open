@@ -14,7 +14,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
 - Run ends: 2026-12-10 06:04:02 UTC
 - Hourly recovery heartbeat scheduled in this thread, 20:04 UTC through the cutoff. It reads checkpoints and reports a stale run or the morning report. The active session owns edits and pushes.
-- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. Verified locally at 22:40 UTC.
+- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. Verified locally at 23:09 UTC after reconnection.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
@@ -32,11 +32,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 | 2026-12-09 20:48:16 | Current Codex session | 5.4 and 12.1 | Resumed from compaction. The latest first-five browser proofs and scoped raw-copy fixes were ready. |
 | 2026-12-09 21:20:35 | Current Codex session | 5.4 and 12.1 | The command transport lost the previous cull and local checkpoint process. Pushed `d2c6056`, verified the checkpoint, and restarted both processes. |
 | 2026-12-09 21:40:03 | Current Codex session | 5.4, 6 and 8b | Restored the commands after transport reset. Confirmed worktree and `d2c6056`. Restarted local monitor and assigned the two open variant floors. |
+| 2026-12-09 23:09:39 | Current Codex session | 5.4, 7 and 11 | Restored commands after runtime restart, confirmed cd864f8 and the working repairs, restarted the local heartbeat. |
 
 ## Now
 
-- 5.4 and 12.1: The twenty-first cull has 1,565 retained choices across 175 masters. Round 4 source and reading repairs are integrated. Fresh Chromium pages captured both previously missing image tiles, and the next quality reading uses the new proofs.
-- 11: Phone inspection, visible draft status and live Scrim adjustment passed the route check in ca54067. First-use review found that an unlabeled title and a single upload needed better placement. The revised browser run proved the title in the downloaded cover and counted the local picture once. A fresh first-use visual read is next.
+- 5.4 and 12.1: Pushed cd864f8 with 1,565 kept choices and 175 masters, all five or more. Round 5 passed One-sheet, Animation and Proof at all six scores. People and Spares passed the executive read and had one remaining short word each, now revised. Resolve the precise remaining cover, opener, story, series, look, sound, documentary, festival, facts and wildcard findings through scoped owners.
+- 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
+- 7 and 11: The exact title and one-upload checks passed in cd864f8. A fresh editor found that a lone photo could still share a default cover with an unrelated abstract plate. The current planner ranks layouts by remaining real stills, keeps a larger choice in the menu, and uses unused abstract plates first if needed. The targeted plan and the nine-route browser run passed. The resulting PowerPoint has one picture on the cover and zero on the next four pages. A fresh read identified sparse text-led pages and two later abstract plates as the next practical review targets.
 
 ## Phases
 
@@ -61,7 +63,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 16/16 · world 20/16 · sound 5/4 · facts 14/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 175 authored masters need their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,565 kept in the twenty-first cull, every master has at least five
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,452 kept in the twenty-second cull, every master has at least five
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -227,6 +229,12 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 22:54 UTC · 4.6 and 5.3 · Fresh browser pages capture all seven picture boxes in the flagged moodboard. The twenty-first cull then checked 2,047,633 text boxes, with 1,565 kept choices of 10,242 proposed and 8,677 rejected. Every master has at least five.
 
 - 2026-12-09 22:57 UTC · 7, 9, 11 and 12.0 · The staged build passed 129 tests, including unlabeled title recognition. The browser exported it on page one and used one uploaded picture once. All eight corpus pastes exported. The 60 native PowerPoint decks have 1,430 pages, 2,512 editable text boxes and 1,192 picture frames, with no export or fit failures. [Phone proofs](reviews/site/phone-check.jpg)
+
+- 2026-12-09 23:11 UTC · 4.4, 11 and 13.1 · The cd864f8 bank passed 2,475,642 measured boxes and 190,434 Chromium boxes. A clean clone ran npm ci, 129 tests and the site build and reproduced the committed public files. The current 130-test worktree gives one local still a single-image cover and keeps the next four tested pages text-led. [Phone proof](reviews/site/mobile-one-photo.jpg)
+
+- 2026-12-09 23:12 UTC · 5.3 · The guarded twenty-second cull kept 1,452 choices from 9,837 proposals, after 1,950,696 text checks. All 175 masters retain five or more. The budget-aware opening also passed the real one-photo browser path.
+
+- 2026-12-09 23:16 UTC · 9 and 11 · The current staged build passed 130 tests, nine routes at four widths, eight raw-paste exports, one actual local picture in the first five OOXML slides and a 24-page selectable-text Pool PDF. All 60 PowerPoint combinations passed fit and native export. Guarded gallery renders cover all 175 masters with zero oversets, sampled contrast misses, or last-word findings.
 
 ## Blocked
 

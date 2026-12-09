@@ -162,14 +162,14 @@
       {
         "id": "tracks-in-parallel",
         "name": "Two views above their accounts",
-        "why": "Start with an even pair of frames, then keep the shared heading and both accounts on a common reading line.",
+        "why": "Name the shared scene above its pair of stills, then follow each still into its matching passage.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 49,
-              "w": 176,
+              "x": 16,
+              "y": 8,
+              "w": 160,
               "h": 12
             }
           },
@@ -177,27 +177,27 @@
             "id": "episode-join",
             "box": {
               "x": 93,
-              "y": 8,
+              "y": 23,
               "w": 1,
-              "h": 38
+              "h": 36
             }
           },
           {
             "id": "first-thread-frame",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 83,
-              "h": 38
+              "x": 16,
+              "y": 23,
+              "w": 75,
+              "h": 36
             }
           },
           {
             "id": "second-thread-frame",
             "box": {
               "x": 96,
-              "y": 8,
-              "w": 88,
-              "h": 38
+              "y": 23,
+              "w": 75,
+              "h": 36
             }
           }
         ]
@@ -378,69 +378,69 @@
       },
       {
         "id": "title-on-the-turn",
-        "name": "Name the meeting beneath the tracks",
-        "why": "Read both views and their passages first when the section name describes where the actions meet.",
+        "name": "A shared heading over two matched rows",
+        "why": "Name the meeting first, then put each action on the same leading edge beside its own view.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 90,
-              "w": 176,
-              "h": 13
+              "y": 9,
+              "w": 175,
+              "h": 12
             }
           },
           {
             "id": "first-thread",
             "box": {
               "x": 8,
-              "y": 44,
-              "w": 83,
-              "h": 43
+              "y": 22,
+              "w": 108,
+              "h": 35
             }
           },
           {
             "id": "episode-join",
             "box": {
-              "x": 93,
-              "y": 8,
-              "w": 1,
-              "h": 33
+              "x": 8,
+              "y": 59,
+              "w": 176,
+              "h": 1
             }
           },
           {
             "id": "second-thread",
             "box": {
-              "x": 96,
-              "y": 44,
-              "w": 88,
-              "h": 43
+              "x": 8,
+              "y": 64,
+              "w": 108,
+              "h": 37
             }
           },
           {
             "id": "first-thread-frame",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 83,
-              "h": 33
+              "x": 123,
+              "y": 20,
+              "w": 61,
+              "h": 36
             }
           },
           {
             "id": "second-thread-frame",
             "box": {
-              "x": 96,
-              "y": 8,
-              "w": 88,
-              "h": 33
+              "x": 123,
+              "y": 64,
+              "w": 61,
+              "h": 37
             }
           }
         ]
       },
       {
         "id": "facing-two-readings",
-        "name": "Two passages above their pictures",
-        "why": "Lead with the author’s account of each action when the stills confirm how those actions meet.",
+        "name": "Two actions beside their own views",
+        "why": "Start with the shared heading, then put the first passage directly above its view and the second directly below its own.",
         "layers": [
           {
             "id": "page-heading",
@@ -455,10 +455,11 @@
             "id": "first-thread",
             "box": {
               "x": 8,
-              "y": 23,
+              "y": 22,
               "w": 83,
-              "h": 46
-            }
+              "h": 41
+            },
+            "anchor": "bottom"
           },
           {
             "id": "episode-join",
@@ -466,34 +467,34 @@
               "x": 93,
               "y": 22,
               "w": 1,
-              "h": 41
+              "h": 39
             }
           },
           {
             "id": "second-thread",
             "box": {
               "x": 96,
-              "y": 23,
+              "y": 62,
               "w": 88,
-              "h": 46
+              "h": 42
             }
           },
           {
             "id": "first-thread-frame",
             "box": {
               "x": 8,
-              "y": 72,
+              "y": 66,
               "w": 83,
-              "h": 32
+              "h": 36
             }
           },
           {
             "id": "second-thread-frame",
             "box": {
               "x": 96,
-              "y": 72,
+              "y": 22,
               "w": 88,
-              "h": 32
+              "h": 37
             }
           }
         ]

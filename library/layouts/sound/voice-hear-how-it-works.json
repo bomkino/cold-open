@@ -221,32 +221,32 @@
       {
         "id": "short-listening-line",
         "name": "Hear the first cue, then the last tape",
-        "why": "Establish the source above three short reading lines. The first cue and the sound it leaves behind retain their order on either side.",
+        "why": "Keep the recorder above a compact run of three cues. The space between the cues makes the repeated voice feel regular.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
+              "y": 7,
               "w": 91,
-              "h": 12
+              "h": 11
             }
           },
           {
             "id": "rhythm",
             "box": {
               "x": 8,
-              "y": 33,
+              "y": 25,
               "w": 140,
-              "h": 17
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 52,
-              "w": 132,
+              "y": 41,
+              "w": 106,
               "h": 30
             }
           },
@@ -254,18 +254,18 @@
             "id": "texture",
             "box": {
               "x": 8,
-              "y": 85,
+              "y": 73,
               "w": 88,
-              "h": 21
+              "h": 29
             }
           },
           {
             "id": "listening-detail",
             "box": {
-              "x": 108,
+              "x": 128,
               "y": 0,
-              "w": 84,
-              "h": 31
+              "w": 64,
+              "h": 24
             },
             "aspect": 2.39,
             "align": "right",

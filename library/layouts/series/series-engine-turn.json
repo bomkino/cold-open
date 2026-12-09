@@ -206,24 +206,24 @@
       {
         "id": "rule-opens-the-page",
         "name": "Open with the weekly action",
-        "why": "Put the recurring action high on a full field when the first sentence can introduce the mechanism immediately.",
+        "why": "Lead with the recurring action on a narrower measure. The rest of the mechanism starts on the same edge below it.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 157,
+              "x": 15,
+              "y": 23,
+              "w": 112,
               "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 18,
-              "w": 157,
-              "h": 83
+              "x": 15,
+              "y": 31,
+              "w": 112,
+              "h": 71
             }
           }
         ]

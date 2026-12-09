@@ -309,34 +309,35 @@
       },
       {
         "id": "closing-rectangle-inset",
-        "name": "An inset final field",
-        "why": "Keep the entire revealed account in one measure and let a separate closed field mark its end lower on the page.",
+        "name": "A short cut after the stated action",
+        "why": "Hold the last stated action together, then mark its stopping point with a short end line directly underneath.",
         "layers": [
-          {
-            "id": "closed-section",
-            "box": {
-              "x": 31,
-              "y": 81,
-              "w": 130,
-              "h": 20
-            }
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 31,
-              "y": 13,
+              "y": 25,
               "w": 134,
-              "h": 19
+              "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 31,
-              "y": 37,
+              "y": 44,
               "w": 132,
-              "h": 40
+              "h": 29
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "closed-section",
+            "box": {
+              "x": 31,
+              "y": 77,
+              "w": 44,
+              "h": 1
             }
           }
         ]

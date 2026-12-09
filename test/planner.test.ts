@@ -116,6 +116,19 @@ test('pasted camera choices and picture credits reach their editable slots', () 
   checkCopy(plan, source);
 });
 
+test('a single supplied still gives the default cover one frame and keeps larger choices available', () => {
+  const source = copyIn('Title: What the River Keeps\n\nLogline: A ferry operator makes one last crossing before the route shuts.\n\nStory: She takes the late boat around the old landing. Her brother waits on the shore.').blocks;
+  const plan = planDeck({ ...defaults, hasStills: true }, source, bank, { recipe: recipe('short'), pictureBudget: 1 });
+  const frames = (layout: Layout) => layout.layers.filter(({ type }) => type === 'image').length;
+  const cover = plan.pages[0];
+  assert.equal(cover.beat, 'cover');
+  assert.ok(cover.layout);
+  assert.equal(frames(cover.layout), 1);
+  assert.ok(cover.options.some((option) => [option, ...option.variants].some(({ layout }) => frames(layout) > 1)));
+  assert.ok(plan.pages.slice(1, 5).every(({ layout }) => layout && frames(layout) === 0));
+  checkCopy(plan, source);
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;

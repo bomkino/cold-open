@@ -87,57 +87,36 @@
     }
   ],
   "axes": {
-    "ratios": [
-      1.66
-    ],
-    "focals": [
-      [
-        0.45,
-        0.38
-      ],
-      [
-        0.56,
-        0.43
-      ],
-      [
-        0.62,
-        0.48
-      ]
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the eyeline pointed inward through the title space and let the title settle into one or more full lines. The picture remains fixed near the top.",
+    "rule": "Keep the face on the right and hold the whole eye line. Use the left field for the title. Choose the aperture according to how much of the room belongs in the reply.",
     "arrangements": [
       {
         "id": "an-upward-look",
         "name": "A look up to the title",
-        "why": "Choose a face with a lifted gaze. The name sits above the frame on the side toward which the person looks.",
+        "why": "A broad low frame leaves the title up and to the left. Keep the eyes and the face intact so the title has a glance to answer.",
         "layers": [
           {
             "id": "waiting-face",
             "box": {
               "x": 67,
-              "y": 50,
+              "y": 49,
               "w": 117,
-              "h": 50
+              "h": 51
             },
             "align": "right",
             "anchor": "bottom",
             "aspect": 1.9,
             "focal": [
-              0.55,
-              0.3
+              0.5,
+              0.34
             ]
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 10,
               "w": 176,
-              "h": 38
+              "h": 34
             },
             "align": "left",
             "anchor": "center"
@@ -147,7 +126,7 @@
       {
         "id": "one-chair-wide",
         "name": "The close look across the room",
-        "why": "Use an intimate upright crop and give most of the horizontal space to the unseen seat occupied by the name.",
+        "why": "An upright frame carries the hands and the work along with the expression. Set the name on the far edge of the room the glance opens.",
         "layers": [
           {
             "id": "waiting-face",
@@ -159,18 +138,192 @@
             },
             "align": "right",
             "anchor": "center",
-            "aspect": 0.81
+            "aspect": 0.81,
+            "focal": [
+              0.5,
+              0.4
+            ]
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 20,
+              "y": 22,
               "w": 99,
-              "h": 68
+              "h": 69
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "the-face-enters-at-the-trim",
+        "name": "A working portrait at the edge",
+        "why": "Run the native portrait to the right trim. The full height keeps the expression and the action in the room across from the title.",
+        "layers": [
+          {
+            "id": "waiting-face",
+            "box": {
+              "x": 105,
+              "y": 0,
+              "w": 87,
+              "h": 108
+            },
+            "align": "right",
+            "anchor": "top",
+            "aspect": 0.81,
+            "focal": [
+              0.5,
+              0.4
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 92,
+              "h": 74
             },
             "align": "left",
             "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-person-in-their-room",
+        "name": "The person and the room they share",
+        "why": "A framed view keeps the near shoulder and the kitchen in the same shot. Bring the title close to the eye line in the column beside it.",
+        "layers": [
+          {
+            "id": "waiting-face",
+            "box": {
+              "x": 101,
+              "y": 28,
+              "w": 83,
+              "h": 57
+            },
+            "align": "right",
+            "anchor": "center",
+            "aspect": 1.52,
+            "focal": [
+              0.5,
+              0.36
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 89,
+              "h": 66
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "a-face-across-a-deep-pause",
+        "name": "A face above a long reply",
+        "why": "Hold an intimate frame on the upper right. Leave a clear gap before a long title arrives on a single wide reading field below.",
+        "layers": [
+          {
+            "id": "waiting-face",
+            "box": {
+              "x": 111,
+              "y": 8,
+              "w": 73,
+              "h": 60
+            },
+            "align": "right",
+            "anchor": "top",
+            "aspect": 1.25,
+            "focal": [
+              0.5,
+              0.34
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 176,
+              "h": 27
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "the-room-around-the-look",
+        "name": "A room around the look",
+        "why": "Use a wider shot when the space beside the face matters. Let the reply start at the left of the page, beyond the lower edge of the shot.",
+        "layers": [
+          {
+            "id": "waiting-face",
+            "box": {
+              "x": 41,
+              "y": 9,
+              "w": 143,
+              "h": 53
+            },
+            "align": "right",
+            "anchor": "top",
+            "aspect": 2.39,
+            "focal": [
+              0.5,
+              0.3
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 176,
+              "h": 33
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-quiet-after-the-look",
+        "name": "A close face with room after it",
+        "why": "Let a tall crop bring the face to the right while the title settles into the lower left. Keep the eyes and at least one shoulder to hold the turn.",
+        "layers": [
+          {
+            "id": "waiting-face",
+            "box": {
+              "x": 103,
+              "y": 0,
+              "w": 89,
+              "h": 90
+            },
+            "align": "right",
+            "anchor": "top",
+            "aspect": 1,
+            "focal": [
+              0.5,
+              0.37
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 90,
+              "h": 59
+            },
+            "align": "left",
+            "anchor": "bottom"
           }
         ]
       }

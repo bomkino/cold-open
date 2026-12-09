@@ -103,3 +103,29 @@ Fresh critics used the twentieth cull's native proofs, the 24 seeded choices and
 | Wildcards | 4 / 3 / 4 / 3 / 4 / 3 | Let the closed field be part of the story. Match the two views and keep a quote's credit in its reading field. |
 
 A reused Chromium page dropped two images from one seven-frame proof. With fresh pages for every slide, the same layout, images, type and geometry paint all seven. The audit also removes numbered contacts left over after a smaller family cull.
+
+## Fifth family reading
+
+The twenty-first bank uses isolated Chromium pages. A repeated capture issue led to a raster check in the proof and culling tools. A screenshot must show something other than the slide's paper in unobstructed photo areas. Chromium gets a repaint attempt before a failed capture blocks the receipt. The exact seven-frame World layout now shows its left and right lower pictures.
+
+| Family | Edges / rhythm / type / finish / soul / whole | Executive |
+| --- | --- | --- |
+| Covers | 3 / 4 / 4 / 3 / 4 / 3 | Revise |
+| Openers | 4 / 3 / 4 / 3 / 4 / 3 | Revise |
+| People | 4 / 4 / 3 / 4 / 4 / 4 | Yes |
+| Story | 4 / 3 / 3 / 4 / 4 / 3 | Revise |
+| Series | 4 / 3 / 4 / 3 / 4 / 3 | Revise |
+| Animation | 4 / 4 / 4 / 4 / 5 / 4 | Yes |
+| World and look | 4 / 3 / 4 / 3 / 4 / 3 | Revise |
+| Sound | 4 / 3 / 4 / 4 / 4 / 3 | Revise |
+| Proof of concept | 4 / 4 / 4 / 4 / 4 / 4 | Yes |
+| Documentary | 3 / 3 / 4 / 3 / 4 / 3 | Revise |
+| Festival and grant | 4 / 3 / 4 / 3 / 4 / 3 | Revise |
+| Facts and ask | 3 / 3 / 4 / 3 / 3 / 3 | Revise |
+| One-sheet | 4 / 4 / 4 / 4 / 4 / 4 | Yes |
+| Spares | 4 / 4 / 3 / 4 / 4 / 4 | Yes |
+| Wildcards | 4 / 3 / 4 / 3 / 4 / 3 | Revise |
+
+Animation, Proof, and One-sheet cleared all six scores. People and Spares had one isolated last word each. The new edits preserve Eli's eyes, keep the format heading with its facts, place each street-hearing passage beside its original still, lead the grant with the proposed result, and use a real close-up of Ludo's watch in the moodboard.
+
+For the whole-bank wall, the matched Course sink, the street hearing, the rising sail, and the proposed valve test each hold a clear physical sequence. The documentary red tab and the Pool image-led one-sheet show what one well-chosen detail can carry.

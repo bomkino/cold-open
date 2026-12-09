@@ -6,7 +6,7 @@
   "purpose": "Give a panel a baseline, a specific funded action, and a milestone it will be able to recognize.",
   "rationale": {
     "beat": "Place one concrete thing already in hand alongside the work still to be paid for and what finishing it would make possible.",
-    "why_this_composition": "The completed work and the possible result sit close to their own state labels. A short rule marks the change in status.",
+    "why_this_composition": "The funded outcome has the main reading position. The current stage stays close to its label as a quieter reference point.",
     "use_when": "The grant asks how its money moves the project from its current stage to a specific next stage.",
     "avoid_when": "A grant with its own ordered form needs to keep that order. In-kind conversations and hoped-for access need wording that records where they really stand.",
     "pairs_with": [
@@ -26,7 +26,7 @@
     "milestone",
     "readiness"
   ],
-  "soul": "The completed work earns one quiet field beside the proposed change.",
+  "soul": "The reader can find the funded outcome and the evidence already in hand together.",
   "layers": [
     {
       "type": "text",
@@ -76,8 +76,8 @@
       "type": "text",
       "id": "work-in-hand",
       "beat": "grant-evidence",
-      "role": "stat",
-      "color": "ink",
+      "role": "body",
+      "color": "ink-muted",
       "box": {
         "x": 8,
         "y": 43,
@@ -132,12 +132,12 @@
       "type": "text",
       "id": "main-copy",
       "beat": "grant",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
         "x": 86,
         "y": 44,
-        "w": 90,
+        "w": 88,
         "h": 56
       },
       "align": "left",
@@ -181,9 +181,9 @@
             "id": "work-in-hand",
             "box": {
               "x": 65,
-              "y": 25,
+              "y": 29,
               "w": 103,
-              "h": 15
+              "h": 12
             }
           },
           {
@@ -364,9 +364,9 @@
             "id": "work-in-hand",
             "box": {
               "x": 58,
-              "y": 64,
+              "y": 68,
               "w": 116,
-              "h": 21
+              "h": 17
             }
           },
           {
@@ -393,7 +393,7 @@
               "x": 8,
               "y": 39,
               "w": 144,
-              "h": 20
+              "h": 21
             }
           }
         ]
@@ -453,7 +453,7 @@
             "box": {
               "x": 92,
               "y": 43,
-              "w": 90,
+              "w": 88,
               "h": 59
             }
           }
@@ -461,61 +461,61 @@
       },
       {
         "id": "close-to-the-ask",
-        "name": "Baseline near the question",
-        "why": "State the ready work just beside the title before the funded action crosses the page.",
+        "name": "Outcome at the center of the grant",
+        "why": "Give the result the central reading field and close with the completed stage on a quiet line.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 11,
-              "w": 100,
-              "h": 19
+              "x": 18,
+              "y": 15,
+              "w": 160,
+              "h": 15
             }
           },
           {
             "id": "baseline-label",
             "box": {
-              "x": 116,
-              "y": 12,
-              "w": 68,
+              "x": 33,
+              "y": 79,
+              "w": 21,
               "h": 8
             }
           },
           {
             "id": "work-in-hand",
             "box": {
-              "x": 116,
-              "y": 23,
-              "w": 68,
-              "h": 26
+              "x": 58,
+              "y": 79,
+              "w": 91,
+              "h": 19
             }
           },
           {
             "id": "baseline-rule",
             "box": {
-              "x": 8,
-              "y": 48,
-              "w": 17,
+              "x": 33,
+              "y": 73,
+              "w": 18,
               "h": 1
             }
           },
           {
             "id": "grant-result-label",
             "box": {
-              "x": 8,
-              "y": 53,
-              "w": 155,
+              "x": 33,
+              "y": 33,
+              "w": 146,
               "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 64,
-              "w": 148,
-              "h": 38
+              "x": 33,
+              "y": 43,
+              "w": 138,
+              "h": 27
             }
           }
         ]
@@ -599,7 +599,7 @@
             "id": "baseline-label",
             "box": {
               "x": 8,
-              "y": 28,
+              "y": 30,
               "w": 58,
               "h": 8
             }
@@ -607,17 +607,17 @@
           {
             "id": "work-in-hand",
             "box": {
-              "x": 8,
-              "y": 39,
-              "w": 136,
-              "h": 16
+              "x": 68,
+              "y": 30,
+              "w": 108,
+              "h": 13
             }
           },
           {
             "id": "baseline-rule",
             "box": {
               "x": 8,
-              "y": 58,
+              "y": 46,
               "w": 16,
               "h": 1
             }
@@ -626,7 +626,7 @@
             "id": "grant-result-label",
             "box": {
               "x": 8,
-              "y": 62,
+              "y": 51,
               "w": 171,
               "h": 8
             }
@@ -635,9 +635,9 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 73,
-              "w": 173,
-              "h": 31
+              "y": 62,
+              "w": 163,
+              "h": 40
             }
           }
         ]

@@ -3,17 +3,17 @@
   "family": "facts-ask",
   "name": "Production sequence",
   "beat": "schedule",
-  "purpose": "Present labeled milestones in a single chronological reading field.",
+  "purpose": "Lead with the current timing status and list each known milestone on its own line.",
   "rationale": {
     "beat": "Use when a grounded production outline supports the ask.",
-    "why_this_composition": "The heading sits close to the first milestone. Put each checkpoint on its own line so a date or condition stays with the work it affects.",
+    "why_this_composition": "A timing status gets the first substantial line. A short rule introduces the milestones, which keep each date or condition with the work it affects.",
     "use_when": "Use when a grounded production outline supports the ask.",
     "avoid_when": "Avoid promising dates that depend on permissions or financing.",
     "pairs_with": [
       "budget-bands-readable",
       "ask-with-room"
     ],
-    "teaches": "Write one labeled milestone per line. Keep tentative dates and undated steps clearly identified.",
+    "teaches": "State confirmed or unresolved timing first, then give each known milestone its own line.",
     "precedent": [
       "original"
     ]
@@ -37,20 +37,20 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "The schedule reads as one sequence, with its conditions attached to the right milestones.",
+  "soul": "The reader sees what is still unresolved before reading the planning steps.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "caption",
       "color": "ink",
       "box": {
         "x": 16,
         "y": 12,
         "w": 160,
-        "h": 13
+        "h": 9
       },
       "align": "left",
       "anchor": "top",
@@ -63,16 +63,39 @@
       }
     },
     {
+      "type": "text",
+      "id": "schedule-status",
+      "beat": "schedule-status",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 16,
+        "y": 24,
+        "w": 165,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 10,
+        "placeholder": "Give the current timing status.",
+        "example": "Production dates still to be set.",
+        "caveat": "Say what timing is confirmed and what still depends on financing, access, or permissions."
+      }
+    },
+    {
       "type": "shape",
       "id": "schedule-edge",
       "box": {
-        "x": 8,
-        "y": 28,
-        "w": 1,
-        "h": 54
+        "x": 16,
+        "y": 46,
+        "w": 52,
+        "h": 1
       },
       "shape": "rect",
-      "color": "accent"
+      "color": "rule"
     },
     {
       "type": "text",
@@ -82,9 +105,9 @@
       "color": "ink",
       "box": {
         "x": 16,
-        "y": 30,
-        "w": 163,
-        "h": 66
+        "y": 52,
+        "w": 152,
+        "h": 48
       },
       "align": "left",
       "anchor": "top",
@@ -98,37 +121,46 @@
     }
   ],
   "axes": {
-    "rule": "Keep the heading near the first milestone and maintain one chronological reading edge.",
+    "rule": "Make current timing the first substantial line and keep its milestones nearby.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Milestones under the running heading",
-        "why": "Use the deck’s reading edge for a sequence that should be easy to find in a review.",
+        "name": "Status and milestones on the deck edge",
+        "why": "Use a shared reading edge when the schedule answers a production timing question raised on the preceding page.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 11,
-              "w": 164,
-              "h": 13
+              "y": 10,
+              "w": 166,
+              "h": 9
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 169,
+              "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 166,
-              "h": 64
+              "y": 50,
+              "w": 169,
+              "h": 48
             }
           },
           {
             "id": "schedule-edge",
             "box": {
               "x": 8,
-              "y": 28,
-              "w": 176,
+              "y": 44,
+              "w": 96,
               "h": 1
             }
           }
@@ -136,32 +168,41 @@
       },
       {
         "id": "inset-page",
-        "name": "Milestones in an inset column",
-        "why": "Give an annotated schedule one measure wide enough to keep each date with its action.",
+        "name": "An inset timing note",
+        "why": "Keep a compact status and a short series of milestones together in one reading field.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 30,
               "y": 19,
-              "w": 130,
-              "h": 14
+              "w": 134,
+              "h": 8
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 30,
+              "y": 30,
+              "w": 132,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 30,
-              "y": 42,
-              "w": 130,
-              "h": 57
+              "y": 58,
+              "w": 135,
+              "h": 43
             }
           },
           {
             "id": "schedule-edge",
             "box": {
               "x": 30,
-              "y": 36,
+              "y": 52,
               "w": 55,
               "h": 1
             }
@@ -170,135 +211,171 @@
       },
       {
         "id": "heading-rail",
-        "name": "Schedule label beside the first milestone",
-        "why": "Set the title beside the first checkpoint when readers will cross-reference the whole list.",
+        "name": "Section label beside current timing",
+        "why": "Use the margin to identify the schedule while the timing status and planning steps read in their own column.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 18,
-              "w": 43,
-              "h": 16
+              "y": 20,
+              "w": 36,
+              "h": 10
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 53,
+              "y": 19,
+              "w": 130,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 62,
-              "y": 18,
-              "w": 122,
-              "h": 80
+              "x": 53,
+              "y": 47,
+              "w": 130,
+              "h": 52
             }
           },
           {
             "id": "schedule-edge",
             "box": {
-              "x": 54,
-              "y": 17,
+              "x": 46,
+              "y": 20,
               "w": 1,
-              "h": 57
+              "h": 33
             }
           }
         ]
       },
       {
         "id": "dates-enter-high",
-        "name": "Start the timeline with the title above",
-        "why": "Let the title sit at the beginning of the page and move the dated actions onto their own ruled reading line.",
+        "name": "Status on the first reading edge",
+        "why": "Put the timing statement on the shared edge and move the supporting milestones into an inset sequence.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 159,
-              "h": 13
+              "y": 9,
+              "w": 160,
+              "h": 9
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 169,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 42,
-              "y": 31,
-              "w": 142,
-              "h": 67
+              "x": 34,
+              "y": 52,
+              "w": 148,
+              "h": 49
             }
           },
           {
             "id": "schedule-edge",
             "box": {
               "x": 34,
-              "y": 30,
-              "w": 1,
-              "h": 64
+              "y": 46,
+              "w": 82,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "milestone-in-the-outer-margin",
-        "name": "An outside column for a short sequence",
-        "why": "Use an outside reading line when this page follows a left-heavy production note.",
+        "name": "Timing in the outside column",
+        "why": "Hold the status and milestones in one outside field when a facing page enters on the opposite edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 63,
-              "y": 12,
+              "y": 14,
               "w": 120,
-              "h": 13
+              "h": 9
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 63,
+              "y": 26,
+              "w": 120,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 63,
-              "y": 31,
-              "w": 121,
-              "h": 65
+              "y": 57,
+              "w": 120,
+              "h": 46
             }
           },
           {
             "id": "schedule-edge",
             "box": {
               "x": 55,
-              "y": 30,
+              "y": 50,
               "w": 1,
-              "h": 60
+              "h": 24
             }
           }
         ]
       },
       {
         "id": "planning-after-the-title",
-        "name": "A lower schedule with a closing rule",
-        "why": "Put the heading immediately before the list when the sequence follows a quiet change of section.",
+        "name": "A lower statement of timing",
+        "why": "Keep the status and milestones together in the lower reading field of a quiet section.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 19,
-              "y": 33,
-              "w": 150,
-              "h": 13
+              "x": 22,
+              "y": 34,
+              "w": 151,
+              "h": 9
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 22,
+              "y": 45,
+              "w": 151,
+              "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 19,
-              "y": 51,
+              "x": 22,
+              "y": 72,
               "w": 151,
-              "h": 45
+              "h": 30
             }
           },
           {
             "id": "schedule-edge",
             "box": {
-              "x": 19,
-              "y": 100,
-              "w": 151,
+              "x": 22,
+              "y": 66,
+              "w": 62,
               "h": 1
             }
           }
@@ -306,33 +383,42 @@
       },
       {
         "id": "short-calendar-rail",
-        "name": "A schedule with a short running rule",
-        "why": "Keep the title and all dates on one reading edge when the schedule is a compact reference.",
+        "name": "A short status rule",
+        "why": "Let the timing statement lead into a short, ruled record of the next planning steps.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 165,
-              "h": 13
+              "y": 13,
+              "w": 153,
+              "h": 9
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 155,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 39,
-              "w": 162,
-              "h": 59
+              "y": 54,
+              "w": 154,
+              "h": 49
             }
           },
           {
             "id": "schedule-edge",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 83,
+              "y": 48,
+              "w": 45,
               "h": 1
             }
           }
@@ -340,33 +426,42 @@
       },
       {
         "id": "sequence-in-the-center",
-        "name": "One central field of milestones",
-        "why": "Use a central measure for a short ordered sequence. Left-align individual milestones for easy scanning.",
+        "name": "One central measure for the schedule",
+        "why": "Keep the status and milestones inside a single moderate-width reading field centered on the page.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 46,
-              "y": 25,
-              "w": 113,
-              "h": 13
+              "x": 43,
+              "y": 26,
+              "w": 110,
+              "h": 9
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 43,
+              "y": 38,
+              "w": 111,
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 46,
-              "y": 48,
-              "w": 112,
-              "h": 53
+              "x": 43,
+              "y": 64,
+              "w": 115,
+              "h": 38
             }
           },
           {
             "id": "schedule-edge",
             "box": {
-              "x": 46,
-              "y": 43,
-              "w": 112,
+              "x": 43,
+              "y": 59,
+              "w": 111,
               "h": 1
             }
           }
@@ -374,33 +469,42 @@
       },
       {
         "id": "open-with-milestones",
-        "name": "A schedule before its end rule",
-        "why": "Let the heading and milestones read together and reserve the last edge for the end of the schedule.",
+        "name": "A status line over the planning list",
+        "why": "Keep the current status and near-term planning work together so both can be checked at a glance.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 154,
-              "h": 13
+              "x": 15,
+              "y": 11,
+              "w": 155,
+              "h": 10
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 15,
+              "y": 24,
+              "w": 157,
+              "h": 19
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 29,
-              "w": 148,
-              "h": 62
+              "x": 15,
+              "y": 54,
+              "w": 157,
+              "h": 47
             }
           },
           {
             "id": "schedule-edge",
             "box": {
-              "x": 8,
-              "y": 96,
-              "w": 176,
+              "x": 15,
+              "y": 48,
+              "w": 117,
               "h": 1
             }
           }
@@ -408,34 +512,43 @@
       },
       {
         "id": "dates-beside-a-practical-edge",
-        "name": "A long dated reading field",
-        "why": "Give the milestone list a long left measure and reserve the outer margin for the end of that reading field.",
+        "name": "Timing first, then the checkpoints",
+        "why": "Lead with the material timing status. A short rule starts the checkpoints on the same reading edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 16,
-              "w": 138,
-              "h": 13
+              "w": 140,
+              "h": 9
+            }
+          },
+          {
+            "id": "schedule-status",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 145,
+              "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 35,
+              "y": 57,
               "w": 140,
-              "h": 60
+              "h": 44
             }
           },
           {
             "id": "schedule-edge",
             "box": {
-              "x": 157,
-              "y": 35,
-              "w": 1,
-              "h": 66
+              "x": 8,
+              "y": 51,
+              "w": 57,
+              "h": 1
             }
           }
         ]
