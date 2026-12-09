@@ -159,6 +159,12 @@
             }
           }
         ]
+      },
+      "pilot": {
+        "layout": "pilot-decision",
+        "pictures": {
+          "first-incident": "third-night-lens-beside-the-glass"
+        }
       }
     }
   },
@@ -262,7 +268,7 @@
         "layout": "archive-pair-provenance",
         "pictures": {
           "record-a": "next-master-archive-pair-provenance-record-a",
-          "record-b": "next-master-archive-pair-provenance-record-b"
+          "record-b": "next-master-archive-pair-provenance-record-a"
         }
       },
       "logline": {

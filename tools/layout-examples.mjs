@@ -2,6 +2,8 @@ import { sampleBlocks } from '../src/engine/layout-example.ts';
 import { countWords } from '../src/copyin/index.ts';
 import { jsonFiles, readJson } from './schema.mjs';
 
+const normalizeSpace = (text) => text.trim().replace(/\s+/gu, ' ');
+
 export async function compileLayoutExamples(layouts, samples, images) {
   const files = await jsonFiles('library/layout-examples').catch((error) => {
     if (error.code !== 'ENOENT') throw error;
@@ -16,14 +18,16 @@ export async function compileLayoutExamples(layouts, samples, images) {
     const layout = byLayout.get(id);
     const sample = bySample.get(example.sample);
     if (!layout || !sample) throw new Error(`${file}: ${id} needs a known master and sample.`);
-    const blocks = new Map(sampleBlocks(sample).map((block) => [block.id, block.text]));
+    const blocks = new Map(sampleBlocks(sample).map((block) => [block.id, block]));
     const copy = {};
     let illustrative = false;
     for (const [slot, reference] of Object.entries(example.copy ?? {})) {
       const layer = layout.layers.find((layer) => layer.id === slot && layer.type === 'text');
       const source = reference.block && blocks.get(reference.block);
-      const text = reference.text ?? source;
-      if (!layer || !text || (reference.block && !source?.includes(text))) {
+      const text = reference.text ?? source?.text;
+      const labeledSource = source?.label ? `${source.label}\n${source.text}` : source?.text;
+      const exactWords = labeledSource && text && normalizeSpace(labeledSource).includes(normalizeSpace(text));
+      if (!layer || !text || (reference.block && !exactWords)) {
         throw new Error(`${file}: ${id}/${slot} needs copy from its own sample or a supplied illustration.`);
       }
       const words = countWords(text);

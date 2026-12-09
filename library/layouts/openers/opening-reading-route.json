@@ -6,7 +6,7 @@
   "purpose": "Give a long deck a scannable index with actual page references.",
   "rationale": {
     "beat": "The reader may return to one section after the first pass and needs to know where it begins.",
-    "why_this_composition": "The column stops to the right of a standing title. Each authored line stays in one editable text box so page numbers can be corrected after a reorder.",
+    "why_this_composition": "A short rule joins the label to the destination list. Each section stays on its own line in one editable block so a page reference can be corrected after a reorder.",
     "use_when": "Use on longer documents with a stable page order and a genuine reason to revisit sections.",
     "avoid_when": "For a short deck, start with the premise and omit the index.",
     "pairs_with": [
@@ -33,7 +33,7 @@
     "openers",
     "contents"
   ],
-  "soul": "The title stays still while the index reads down the page at a speed the reader controls.",
+  "soul": "The rule marks the start of the route and stops where the reader can take over.",
   "background": "paper",
   "layers": [
     {
@@ -43,10 +43,10 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 21,
-        "w": 68,
-        "h": 28
+        "x": 24,
+        "y": 19,
+        "w": 144,
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
@@ -62,10 +62,10 @@
       "type": "shape",
       "id": "section-reference",
       "box": {
-        "x": 80,
-        "y": 23,
-        "w": 1,
-        "h": 71
+        "x": 24,
+        "y": 34,
+        "w": 16,
+        "h": 1
       },
       "shape": "rect",
       "color": "rule"
@@ -74,22 +74,22 @@
       "type": "text",
       "id": "resolved-index",
       "beat": "contents",
-      "role": "subtitle",
+      "role": "title",
       "color": "ink",
       "box": {
-        "x": 88,
-        "y": 24,
-        "w": 96,
-        "h": 74
+        "x": 24,
+        "y": 42,
+        "w": 150,
+        "h": 60
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 74,
-        "placeholder": "Give each section its own line and a verified page number.",
+        "placeholder": "List one destination per line. Include page numbers you can verify.",
         "example": "03  The premise\n05  The pilot\n08  The people\n12  The season’s endpoint\n14  The team",
-        "caveat": "Verify page references after every reorder. Omit numbers if the page order remains open."
+        "caveat": "Use the section names the deck actually uses. Verify page references after every reorder. Omit numbers when the order remains open."
       }
     }
   ],
@@ -103,28 +103,28 @@
       false,
       true
     ],
-    "rule": "Keep one section per line and the heading distinct from the source index.",
+    "rule": "Keep the label close to its destination list. Use one section per line and reserve page numbers for a deck with verified pagination.",
     "arrangements": [
       {
         "id": "index-under-heading",
-        "name": "One running index under the heading",
-        "why": "Use the familiar top-to-bottom index when the actual section names need a longer measure.",
+        "name": "A wide index under the heading",
+        "why": "Use a wide shared reading edge for several destinations with long names.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 7,
-              "w": 168,
-              "h": 26
+              "y": 9,
+              "w": 170,
+              "h": 14
             }
           },
           {
             "id": "section-reference",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 176,
+              "y": 24,
+              "w": 28,
               "h": 1
             }
           },
@@ -132,9 +132,9 @@
             "id": "resolved-index",
             "box": {
               "x": 8,
-              "y": 39,
+              "y": 31,
               "w": 176,
-              "h": 64
+              "h": 71
             }
           }
         ]
@@ -142,138 +142,172 @@
       {
         "id": "index-at-foot",
         "name": "An index at the foot",
-        "why": "Let the page act as a section threshold and keep its navigation in a generous lower field with one heading above it.",
+        "why": "Keep a short group of destinations and its label together in the lower field, where a reader can return to the page quickly.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 110,
-              "y": 8,
-              "w": 74,
-              "h": 29
-            },
-            "align": "right"
+              "x": 8,
+              "y": 39,
+              "w": 168,
+              "h": 13
+            }
           },
           {
             "id": "section-reference",
             "box": {
               "x": 8,
-              "y": 42,
-              "w": 176,
+              "y": 53,
+              "w": 24,
               "h": 1
             }
           },
           {
             "id": "resolved-index",
             "box": {
-              "x": 33,
-              "y": 47,
-              "w": 151,
-              "h": 56
+              "x": 8,
+              "y": 60,
+              "w": 176,
+              "h": 43
             }
           }
         ]
       },
       {
         "id": "index-as-a-standing-reference",
-        "name": "Read the route as a standing reference",
-        "why": "Begin the list where a reader looks first and hold the title on the opposite side for someone returning to the deck.",
+        "name": "A standing index in one column",
+        "why": "Hold the label and destinations together on an inset reading edge. The short rule marks the start of the list.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 112,
-              "y": 12,
-              "w": 72,
-              "h": 29
-            },
-            "align": "right"
+              "x": 67,
+              "y": 17,
+              "w": 117,
+              "h": 13
+            }
           },
           {
             "id": "section-reference",
             "box": {
-              "x": 101,
-              "y": 7,
-              "w": 4,
-              "h": 96
+              "x": 67,
+              "y": 31,
+              "w": 16,
+              "h": 1
             }
           },
           {
             "id": "resolved-index",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 86,
-              "h": 93
+              "x": 67,
+              "y": 39,
+              "w": 117,
+              "h": 63
             }
           }
         ]
       },
       {
         "id": "index-under-a-higher-heading",
-        "name": "Keep the route under a higher heading",
-        "why": "Start the list in a long lower field when it needs both actual page numbers and longer section names.",
+        "name": "An index under a running header",
+        "why": "Keep the header in the opening margin. Set the inset list beneath a short common rule.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 9,
+              "x": 8,
               "y": 8,
-              "w": 174,
-              "h": 28
+              "w": 176,
+              "h": 14
             }
           },
           {
             "id": "section-reference",
             "box": {
-              "x": 0,
-              "y": 39,
-              "w": 192,
-              "h": 4
+              "x": 43,
+              "y": 23,
+              "w": 24,
+              "h": 1
             }
           },
           {
             "id": "resolved-index",
             "box": {
-              "x": 53,
-              "y": 48,
-              "w": 131,
-              "h": 56
+              "x": 43,
+              "y": 29,
+              "w": 141,
+              "h": 73
             }
           }
         ]
       },
       {
         "id": "route-before-the-heading",
-        "name": "Read the entries before the heading",
-        "why": "Begin with the actual index lines for quick lookup. Keep the heading in a larger field after the list.",
+        "name": "A reference beside its label",
+        "why": "For a document that readers revisit, align the label and the first destination across a short mark. The index can be read immediately from the main column.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 101,
-              "y": 72,
-              "w": 83,
-              "h": 30
+              "x": 8,
+              "y": 26,
+              "w": 48,
+              "h": 16
             }
           },
           {
             "id": "section-reference",
             "box": {
-              "x": 8,
-              "y": 63,
-              "w": 176,
-              "h": 4
+              "x": 58,
+              "y": 30,
+              "w": 11,
+              "h": 1
             }
           },
           {
             "id": "resolved-index",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 146,
-              "h": 52
+              "x": 76,
+              "y": 26,
+              "w": 108,
+              "h": 76
             }
+          }
+        ]
+      },
+      {
+        "id": "index-at-the-far-edge",
+        "name": "An index that meets the far edge",
+        "why": "Keep a narrow list and its label on the far trim when the preceding page already puts material on the near edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 61,
+              "y": 10,
+              "w": 123,
+              "h": 14
+            },
+            "align": "right"
+          },
+          {
+            "id": "section-reference",
+            "box": {
+              "x": 168,
+              "y": 25,
+              "w": 16,
+              "h": 1
+            }
+          },
+          {
+            "id": "resolved-index",
+            "box": {
+              "x": 61,
+              "y": 32,
+              "w": 123,
+              "h": 70
+            },
+            "align": "right"
           }
         ]
       }

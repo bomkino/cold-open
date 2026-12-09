@@ -1996,12 +1996,12 @@
       "id": "juniper-depth",
       "film": "juniper-and-the-weather-wardrobe",
       "beat": "style-frame",
-      "ratio": 1.33,
+      "ratio": 1.06,
       "layout": "animated-depth-for-a-reason",
       "slot": "depth-key",
       "block": "style-frame",
       "use": "sample",
-      "prompt": "One original fictional photographed cut-paper animation frame at 1.33:1, edge to edge. 65 mm straight overhead in diffused honey window light. Photograph a complete original diagram on unmarked cream card. Separate three charcoal-edged cut-paper planes with small unlettered alignment dots: a near wet indigo sheet, a middle laundry doorway and a far ring of pale sails. Photograph a physical cut-paper animation plate with charcoal tooth, watercolor shadow and translucent tissue. Hold honey, indigo and rust. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 1.06:1 aperture, without borders or text. Make a close reading of the principal image from the same pose and camera. Separate near sheet edge, the working doorway and the slope by overlap and cut paper thickness. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Keep the framing and exposure consistent with the film look."
     },
     {
@@ -4099,24 +4099,24 @@
       "id": "juniper-animated-size-at-a-glance-full-body-scale",
       "film": "juniper-and-the-weather-wardrobe",
       "beat": "style-frame",
-      "ratio": 1.85,
+      "ratio": 1.5,
       "layout": "animated-size-at-a-glance",
       "slot": "full-body-scale",
       "block": "style-frame",
       "use": "sample",
-      "prompt": "One original fictional photographed cut-paper animation frame in a native 1.85:1 landscape frame, edge to edge, at least 1600 pixels on the long edge. 35 mm-equivalent profile at child-height inside the laundromat at first light. Show Juniper head to toe with navy shoes against a dark-blue floor seam and the whole waist-high cream washer. Both heels lift as she tries to open its latch. Cool daylight keeps the washer neutral, with a wool ochre coat, indigo trousers and uneven paper edges. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 1.5:1 aperture, without borders or text. Hold the full crouch and the grounded shoes in a 3:2 scene with the same visible stitched blue hem as the detail. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Keep the framing and exposure consistent with the film look."
     },
     {
       "id": "juniper-animated-size-at-a-glance-reach-detail",
       "film": "juniper-and-the-weather-wardrobe",
       "beat": "style-frame",
-      "ratio": 1.33,
+      "ratio": 0.62,
       "layout": "animated-size-at-a-glance",
       "slot": "reach-detail",
       "block": "style-frame",
       "use": "sample",
-      "prompt": "One original fictional photographed cut-paper animation frame in a native 1.33:1 landscape frame, edge to edge, at least 1600 pixels on the long edge. 50 mm-equivalent at the same washer and in the same first light. Keep the same hand in its ochre sleeve, the cream latch and the little contact gap in profile. One navy shoe toe and the dark-blue floor seam stay visible below. Cool ivory card, muted indigo tissue and clear charcoal texture. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 0.62:1 aperture, without borders or text. Use the same setup as the full view. Isolate the raised fist at the stitched blue hem, keeping her eyes just below it and the doorway on the edge. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Keep the framing and exposure consistent with the film look."
     },
     {
@@ -4575,13 +4575,13 @@
       "id": "tide-archive-blank-card-fold",
       "film": "the-tide-has-a-timetable",
       "beat": "archive",
-      "ratio": 1.33,
+      "ratio": 2.39,
       "layout": "archive-pair-provenance",
       "slot": "record-b",
       "fallbackAsset": "next-master-archive-pair-provenance-record-b",
       "block": "archive",
       "use": "sample",
-      "prompt": "One original fictional illustrative archive mock-up in a native 1.33:1 landscape frame, edge to edge, at least 1600 pixels on the long edge. 90 mm square overhead of the same mock-up and gray backing paper in the same flat winter light. At the upper-left corner, show the faded orange tab, fibers lifting where the fold opened, and the faint grid lines with all cells empty. Leave the worn area in focus and the light neutral. Do not add a date or evidence stamp. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 2.39:1 aperture, without borders or text. Use the same record as the full view. Make a wide close crop of the real source, favoring the one red tab and the part of the fold that bears on the story. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Caption this as an illustrative prop without a source date."
     },
     {
@@ -5024,11 +5024,11 @@
       "id": "master-animated-depth-for-a-reason-depth-key",
       "film": "generic",
       "beat": "style-frame",
-      "ratio": 1.33,
+      "ratio": 1.06,
       "layout": "animated-depth-for-a-reason",
       "slot": "depth-key",
       "use": "master",
-      "prompt": "One original fictional film still at 1.33:1, edge to edge. 65 mm overhead of a complete original three-plane cut-paper diagram in cool daylight. Overlap one dark fence strip, one rust puppet shape and one translucent blue sail plane in ascending depth. Use small unlettered alignment dots and leave the whole rough cream card visible. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 1.06:1 aperture, without borders or text. Make a close reading of the principal image from the same pose and camera. Separate near sheet edge, the working doorway and the slope by overlap and cut paper thickness. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -5057,44 +5057,44 @@
       "id": "master-animated-motion-contact-anticipation",
       "film": "generic",
       "beat": "turnaround",
-      "ratio": 1.33,
+      "ratio": 1.777,
       "layout": "animated-motion-contact",
       "slot": "anticipation",
       "use": "master",
-      "prompt": "One original fictional film still at 1.33:1, edge to edge. Photograph a physical cut-paper plate with a 50 mm-equivalent perspective. In cool afternoon, a small fox-shaped paper puppet with a slate scarf leans back before stepping over a seam in a warm ochre floor. Keep its whole silhouette and both feet inside the frame. Show charcoal tooth and the cut edges. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional film still at 1.777:1, edge to edge. Photograph a physical cut-paper plate with a 50 mm-equivalent perspective. In cool afternoon, a small fox-shaped paper puppet with a slate scarf leans back before stepping over a seam in a warm ochre floor. Keep its whole silhouette and both feet inside the frame. Show charcoal tooth and the cut edges. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
       "notes": "Stand-in for this master slot."
     },
     {
       "id": "master-animated-motion-contact-contact",
       "film": "generic",
       "beat": "turnaround",
-      "ratio": 1.33,
+      "ratio": 1.777,
       "layout": "animated-motion-contact",
       "slot": "contact",
       "use": "master",
-      "prompt": "One original fictional film still at 1.33:1, edge to edge. Photograph a physical cut-paper plate with the same 50 mm-equivalent perspective and floor line. In cool afternoon, a small fox-shaped paper puppet with slate scarf turns across a seam in a warm ochre floor, one foot firmly planted and the other lifted. Hold the whole pose in frame with charcoal tooth and cut edges. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional film still at 1.777:1, edge to edge. Photograph a physical cut-paper plate with the same 50 mm-equivalent perspective and floor line. In cool afternoon, a small fox-shaped paper puppet with slate scarf turns across a seam in a warm ochre floor, one foot firmly planted and the other lifted. Hold the whole pose in frame with charcoal tooth and cut edges. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
       "notes": "Stand-in for this master slot."
     },
     {
       "id": "master-animated-motion-contact-release",
       "film": "generic",
       "beat": "turnaround",
-      "ratio": 1.33,
+      "ratio": 1.777,
       "layout": "animated-motion-contact",
       "slot": "release",
       "use": "master",
-      "prompt": "One original fictional film still at 1.33:1, edge to edge. Photograph a physical cut-paper plate with the same 50 mm-equivalent perspective and floor line. In cool afternoon, a small fox-shaped paper puppet with slate scarf has landed beyond a seam in a warm ochre floor, both feet down and tail still following. Show the whole settling pose, charcoal tooth and cut edges. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional film still at 1.777:1, edge to edge. Photograph a physical cut-paper plate with the same 50 mm-equivalent perspective and floor line. In cool afternoon, a small fox-shaped paper puppet with slate scarf has landed beyond a seam in a warm ochre floor, both feet down and tail still following. Show the whole settling pose, charcoal tooth and cut edges. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
       "notes": "Stand-in for this master slot."
     },
     {
       "id": "master-animated-size-at-a-glance-full-body-scale",
       "film": "generic",
       "beat": "style-frame",
-      "ratio": 1.85,
+      "ratio": 1.5,
       "layout": "animated-size-at-a-glance",
       "slot": "full-body-scale",
       "use": "master",
-      "prompt": "One original fictional photographed cut-paper animation frame in a native 1.85:1 landscape frame, edge to edge, at least 1600 pixels on the long edge. 35 mm-equivalent side view in cool first light inside a small laundromat. A slight child in an ochre coat and navy shoes rises with both heels just above a dark-blue floor seam and tries to lift a cream washer latch. Keep the whole child, the full washer and their shared floor plane visible. The latch barely moves. Hold cool grays and uneven charcoal and tissue edges. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 1.5:1 aperture, without borders or text. Hold the full crouch and the grounded shoes in a 3:2 scene with the same visible stitched blue hem as the detail. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -5123,11 +5123,11 @@
       "id": "master-archive-pair-provenance-record-b",
       "film": "generic",
       "beat": "archive",
-      "ratio": 1.33,
+      "ratio": 2.39,
       "layout": "archive-pair-provenance",
       "slot": "record-b",
       "use": "master",
-      "prompt": "One original fictional production still at 1.33:1, edge to edge. 65 mm overhead in the same cool archive window light. Show a complete fictional contact photograph of the same waterside stair after its bottom four steps have gone below water. Preserve the iron handrail, all four edges of the archive print and one plain colored corner tab. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 2.39:1 aperture, without borders or text. Use the same record as the full view. Make a wide close crop of the real source, favoring the one red tab and the part of the fold that bears on the story. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -6380,11 +6380,11 @@
       "id": "master-animated-size-at-a-glance-reach-detail",
       "film": "generic",
       "beat": "style-frame",
-      "ratio": 1.33,
+      "ratio": 0.62,
       "layout": "animated-size-at-a-glance",
       "slot": "reach-detail",
       "use": "master",
-      "prompt": "One original fictional photographed cut-paper animation frame in a native 1.33:1 landscape frame, edge to edge, at least 1600 pixels on the long edge. From the same low side of the washer at predawn, use a 50 mm-equivalent view of a small cuffed hand lifting the cream washer latch but failing to clear its notch. Include the dark-blue floor seam and the toe of one navy shoe beneath the ochre coat to preserve the reach. Build the latch from matte ivory card and let cool window light make the gap legible in the charcoal texture. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 0.62:1 aperture, without borders or text. Use the same setup as the full view. Isolate the raised fist at the stitched blue hem, keeping her eyes just below it and the doorway on the edge. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -6644,11 +6644,11 @@
       "id": "master-voice-hear-how-it-works-listening-detail",
       "film": "generic",
       "beat": "sound",
-      "ratio": 1.0952380952380953,
+      "ratio": 0.83,
       "layout": "voice-hear-how-it-works",
       "slot": "listening-detail",
       "use": "master",
-      "prompt": "One original fictional illustrative documentary concept still in a native 23:21 landscape frame, edge to edge, at least 1600 pixels on the long edge. 65 mm at bench height just inside a winter ferry cabin. Hold a cream window latch sitting a few millimeters off the strike plate and the bead of rain about to fall from their joint. A short piece of the wet bench and softly moving gray wake ground the repeated tick in the crossing. Flat oyster light, gray aluminum, fine grain and gentle contrast. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional still at the slot’s native 0.83:1 aperture, without borders or text. Hold the recorder, one unmarked counter slot and the underside of the listening table in restrained cool light. The expected edit cue is in the prose. Use physically credible window or task light, with neutral skin or paper and local color.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -6971,6 +6971,48 @@
       "fallbackAsset": "night-reflected-kitchen",
       "prompt": "Original photoreal fictional night-shift still. Native 2.29:1 landscape at least 1600 px long. From the same station side of the work window after the spare projection goes live, hold the ordinary steel return on the near left and the same cobalt orbital edge along the bottom. Only on the right, a reflected kitchenette with a shallow old sink, one dark towel and a single milk-warm bulb begins to appear inside the glass. Maintain cold steel and true navy in the outer field. Localize warmth to the bulb and the physical sink and shelves it reaches. One credible reflection, no face, recognizable place, border, graphic or readable mark.",
       "notes": "The ordinary window and domestic detail must fit together natively. Existing wider composition of the same event may be used as a fitted stand-in."
+    },
+    {
+      "id": "master-pilot-decision-first-incident",
+      "film": "night-shift-at-the-spare-sky",
+      "beat": "pilot",
+      "ratio": 1.66,
+      "layout": "pilot-decision",
+      "slot": "first-incident",
+      "use": "master",
+      "prompt": "Original native 1.66:1 film still from an invented story, at least 1600 pixels long. Show the observable moment an ordinary task turns into the pilot’s new problem. Build the image around a single visible change or a person reacting to it in their work space. Keep the relevant cause or reaction in frame, with physically credible local light, neutral materials, no labels, logos or identifiable real location."
+    },
+    {
+      "id": "sample-night-pilot-decision-first-incident",
+      "film": "night-shift-at-the-spare-sky",
+      "beat": "pilot",
+      "ratio": 1.66,
+      "layout": "pilot-decision",
+      "slot": "first-incident",
+      "use": "sample",
+      "fallbackAsset": "third-night-lens-beside-the-glass",
+      "prompt": "Original native 1.66:1 over-the-shoulder still in the fictional orbital station’s old-file work bay. Cera in a practical pale maintenance coverall holds one hand at the console and looks sideways at the first reflected doorway in the glass. One modest amber kitchenette bulb appears inside the reflection behind her. Keep the rest of her working side clean cobalt and neutral steel with no broad amber wash. Set the head and first reflection in a shared depth, no lettering, logos, or real identifiable person."
+    },
+    {
+      "id": "master-a-testable-scene-proof-approach",
+      "film": "the-pool-at-six",
+      "beat": "proof",
+      "ratio": 2.39,
+      "layout": "a-testable-scene",
+      "slot": "proof-approach",
+      "use": "master",
+      "prompt": "One original fictional scene study at native 2.39:1, at least 1600 pixels wide. Show the passage an actor makes before the detail the test depends on. Use an ordinary eye-height working view with one available light and a readable path across the frame. Keep metal, painted walls and skin in their local colors. No screen graphics, text, brands or identifiable real location."
+    },
+    {
+      "id": "sample-pool-a-testable-scene-proof-approach",
+      "film": "the-pool-at-six",
+      "beat": "proof",
+      "ratio": 2.39,
+      "layout": "a-testable-scene",
+      "slot": "proof-approach",
+      "use": "sample",
+      "fallbackAsset": "third-pool-rehearsal-at-deck-level",
+      "prompt": "One fictional native 2.39:1 dawn rehearsal view from ankle height at the dry side of the Brookstep pool. Follow wet tile and the leading edge of the empty lane toward the door to the plant room. One low work light marks the first turn in the walk. Keep silver daylight in the tile with localized warm light at the fixture only. No swimmer, text, logos, borders, or recognizable location."
     }
   ]
 }

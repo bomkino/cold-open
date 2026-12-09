@@ -3,10 +3,10 @@
   "family": "facts-ask",
   "name": "Why this story now",
   "beat": "why-now",
-  "purpose": "The short first line makes the reader pause in an otherwise plain field.",
+  "purpose": "The reason to make the film now gets the largest type on the page.",
   "rationale": {
     "beat": "Use when a present condition makes the story newly necessary.",
-    "why_this_composition": "The short first line makes the reader pause in an otherwise plain field. A dedicated prose column keeps the claim available for scrutiny.",
+    "why_this_composition": "Give the real change or condition title-sized type so the reader sees the reason before the section label. Keep a deep reading field for the explanation that follows.",
     "use_when": "Use when a present condition makes the story newly necessary.",
     "avoid_when": "Avoid a topical issue the film never actually touches.",
     "pairs_with": [
@@ -37,14 +37,14 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "The page gives one reason enough room to stand on its own.",
+  "soul": "The present condition takes the title line.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "caption",
       "color": "ink",
       "box": {
         "x": 16,
@@ -63,10 +63,22 @@
       }
     },
     {
+      "type": "shape",
+      "id": "timing-rule",
+      "box": {
+        "x": 16,
+        "y": 30,
+        "w": 24,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
       "type": "text",
       "id": "main-copy",
       "beat": "why-now",
-      "role": "body",
+      "role": "title",
       "color": "ink",
       "box": {
         "x": 16,
@@ -90,12 +102,12 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the timing claim and its heading easy to read in either order. Use the rule to separate, introduce, or close the reading field.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "A shared edge places the story’s present condition next to the choices described on adjacent pages.",
+        "name": "Reason on the shared reading edge",
+        "why": "Use a running rule when the timing claim follows a page with the same reading edge. The reason starts on that edge and can take several lines.",
         "layers": [
           {
             "id": "page-heading",
@@ -110,75 +122,103 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "y": 39,
+              "w": 148,
+              "h": 59
+            }
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 176,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Use the inset reading field when the filmmaker has provided a quiet, personal reason.",
+        "name": "A reason held close",
+        "why": "Keep a personal timing argument in an inset column. A short rule at the end gives the reason a clear stopping point.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
+              "x": 32,
+              "y": 26,
+              "w": 120,
               "h": 13
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 32,
+              "y": 44,
+              "w": 122,
+              "h": 47
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 32,
+              "y": 96,
+              "w": 52,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "A margin label beside the reason",
+        "why": "Let a longer reason enter beside the heading. The vertical rule marks where the label ends and the argument begins.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 16,
-              "w": 42,
+              "w": 35,
               "h": 32
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
+              "x": 54,
               "y": 16,
-              "w": 126,
+              "w": 130,
               "h": 80
+            }
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 47,
+              "y": 16,
+              "w": 1,
+              "h": 56
             }
           }
         ]
       },
       {
         "id": "condition-on-first-line",
-        "name": "Present condition before its heading",
-        "why": "Lead with the event or condition when it makes the connection to this moment clear on its own.",
+        "name": "The reason arrives before its label",
+        "why": "Lead with the event or condition when it makes the connection to this moment clear on its own. Place the label after a long rule so it reads as a closing note.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 84,
+              "y": 88,
               "w": 171,
-              "h": 19
+              "h": 14
             }
           },
           {
@@ -186,16 +226,25 @@
             "box": {
               "x": 8,
               "y": 10,
-              "w": 173,
-              "h": 66
+              "w": 166,
+              "h": 65
+            }
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 176,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "with-a-pause-between",
-        "name": "Pause before the argument",
-        "why": "Keep a deliberate beat before a quiet reason for making the film now.",
+        "name": "A pause before the reason",
+        "why": "Give the reader a beat after the heading. A ruled reading line introduces the answer low on the page where the pause is part of the pitch.",
         "layers": [
           {
             "id": "page-heading",
@@ -209,19 +258,27 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 23,
-              "y": 52,
-              "w": 156,
-              "h": 52
-            },
-            "anchor": "center"
+              "x": 36,
+              "y": 49,
+              "w": 148,
+              "h": 50
+            }
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 36,
+              "y": 44,
+              "w": 148,
+              "h": 1
+            }
           }
         ]
       },
       {
         "id": "present-condition-beside-the-label",
-        "name": "Timing in a separate reading field",
-        "why": "Make room for an uninterrupted account of the present condition, with the heading held in its own outside measure.",
+        "name": "The reason beside its section label",
+        "why": "Keep the full argument at the start of the page. The section label sits farther down so it can identify the passage without breaking it up.",
         "layers": [
           {
             "id": "page-heading",
@@ -229,7 +286,7 @@
               "x": 132,
               "y": 41,
               "w": 52,
-              "h": 43
+              "h": 8
             },
             "align": "right"
           },
@@ -238,44 +295,61 @@
             "box": {
               "x": 8,
               "y": 10,
-              "w": 117,
+              "w": 104,
               "h": 91
+            }
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 132,
+              "y": 52,
+              "w": 52,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "condition-and-film-across-the-page",
-        "name": "A centered short reason",
-        "why": "Let a short, personal reason sound like a direct address, with the wording kept intact.",
+        "name": "A short reason in the middle of the page",
+        "why": "Keep a brief, direct timing claim and its heading together in the middle. A short rule gives the title and the reason distinct lines of entry.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 31,
-              "y": 9,
-              "w": 129,
-              "h": 17
+              "x": 28,
+              "y": 24,
+              "w": 136,
+              "h": 10
             },
             "align": "center"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 24,
-              "y": 29,
-              "w": 145,
-              "h": 74
+              "x": 30,
+              "y": 49,
+              "w": 132,
+              "h": 54
             },
-            "align": "center",
-            "anchor": "center"
+            "align": "center"
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 65,
+              "y": 40,
+              "w": 62,
+              "h": 1
+            }
           }
         ]
       },
       {
         "id": "timing-as-a-margin-note",
-        "name": "Timing label in a working margin",
-        "why": "Keep the reader in the present-tense argument and let the section label stay just outside its reading line.",
+        "name": "A label for a long account",
+        "why": "Start with the present-tense argument and keep the label near its midpoint so the reader can move through the reason in one pass.",
         "layers": [
           {
             "id": "page-heading",
@@ -289,26 +363,35 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 69,
-              "y": 9,
-              "w": 114,
-              "h": 94
+              "x": 86,
+              "y": 25,
+              "w": 98,
+              "h": 74
+            }
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 77,
+              "y": 24,
+              "w": 1,
+              "h": 45
             }
           }
         ]
       },
       {
         "id": "finish-with-the-question",
-        "name": "The timing heading closes the thought",
-        "why": "Let the present condition arrive first and the words Why now name its purpose on the far reading edge.",
+        "name": "The reason with a closing section name",
+        "why": "Let the present condition arrive first. The label sits at the end of its own rule and names what the reader has just read.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 98,
-              "y": 81,
+              "y": 86,
               "w": 86,
-              "h": 23
+              "h": 16
             },
             "align": "right"
           },
@@ -319,39 +402,58 @@
               "y": 9,
               "w": 156,
               "h": 67
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 113,
+              "y": 80,
+              "w": 71,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "why-now-at-the-outer-entry",
-        "name": "A right-hand reading area",
-        "why": "A right-hand paragraph sets the timing statement apart when the story pages enter from the opposite edge.",
+        "name": "A reason at the outer edge",
+        "why": "Keep a wide quiet field before a reason that should read as an aside to the preceding story page. Its heading and text still share a single left edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 51,
-              "y": 8,
-              "w": 132,
-              "h": 18
+              "x": 65,
+              "y": 12,
+              "w": 119,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 51,
+              "x": 65,
+              "y": 43,
+              "w": 119,
+              "h": 56
+            }
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 65,
               "y": 33,
-              "w": 132,
-              "h": 70
+              "w": 119,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "wait-before-reading",
-        "name": "An upper heading with a later answer",
-        "why": "The page can hold an upper section name and a lower answer when the change in timing deserves a beat.",
+        "name": "A question with an answer below",
+        "why": "Set a question at the top and hold its answer near the foot of the page. Use it before a decision page where the answer should be the last thing the reader sees.",
         "layers": [
           {
             "id": "page-heading",
@@ -368,9 +470,18 @@
               "x": 39,
               "y": 45,
               "w": 144,
-              "h": 59
+              "h": 46
             },
             "anchor": "bottom"
+          },
+          {
+            "id": "timing-rule",
+            "box": {
+              "x": 39,
+              "y": 96,
+              "w": 144,
+              "h": 1
+            }
           }
         ]
       }

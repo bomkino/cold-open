@@ -6,9 +6,9 @@
   "purpose": "Show how a depth rule gives an animated action meaning.",
   "rationale": {
     "beat": "Show how a depth rule gives an animated action meaning.",
-    "why_this_composition": "A wide finished frame takes most of the upper field. A small contained plane or layer diagram lives in a lower well beside the explanation, separate from the finished shot.",
-    "use_when": "Foreground and background reuse, camera parallax or a crossing action drives a visual idea.",
-    "avoid_when": "A diagram on top of a style frame can hide the staging it is there to explain.",
+    "why_this_composition": "The complete frame establishes the place. A close crop keeps two visible edges of depth in one field beside it.",
+    "use_when": "Use a finished source frame with foreground, middle distance, and background. Bring closer the edges that show what can pass between them.",
+    "avoid_when": "Choose another composition if a crop would remove the visible relationship between the layers.",
     "pairs_with": [
       "style-frame-action",
       "animated-matter-after-force"
@@ -33,7 +33,7 @@
     "staging",
     "depth"
   ],
-  "soul": "The depth drawing stays where a viewer can use it to reread the shot without covering anything.",
+  "soul": "One crop lets the viewer reread a crossing from the near edge to the far slope.",
   "background": "paper",
   "layers": [
     {
@@ -42,7 +42,7 @@
       "box": {
         "x": 8,
         "y": 8,
-        "w": 122,
+        "w": 121,
         "h": 66
       },
       "aspect": 1.85,
@@ -62,10 +62,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 135,
+        "x": 134,
         "y": 8,
-        "w": 49,
-        "h": 23
+        "w": 50,
+        "h": 18
       },
       "align": "left",
       "anchor": "top",
@@ -81,20 +81,20 @@
       "type": "image",
       "id": "depth-key",
       "box": {
-        "x": 139,
-        "y": 34,
-        "w": 45,
-        "h": 37
+        "x": 135,
+        "y": 28,
+        "w": 49,
+        "h": 46
       },
-      "aspect": 1.33,
+      "aspect": 1.06,
       "align": "right",
-      "anchor": "top",
-      "fit": "contain",
+      "anchor": "bottom",
+      "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.71,
+        0.53
       ],
-      "artDirection": "Add your own simple drawing of the relevant depth planes or physical layers."
+      "artDirection": "Crop the same finished scene around an edge in the middle distance and a visible marker behind it. Keep the foreground overlap if it helps explain the depth."
     },
     {
       "type": "text",
@@ -104,9 +104,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 75,
+        "y": 78,
         "w": 176,
-        "h": 27
+        "h": 24
       },
       "align": "left",
       "anchor": "top",
@@ -115,113 +115,279 @@
         "maxWords": 68,
         "placeholder": "Say what crosses between the planes and why it matters.",
         "example": "The wardrobe opens across the whole front plane. The wind leaks through a narrow rear gap and only reaches the child after it has moved the hanging coats.",
-        "caveat": "Mark the key as a staging study and preserve the aspect and legibility of the source drawing."
+        "caveat": "Describe the space visible in the original frame and crop. Any separate study needs its own label."
       }
     }
   ],
   "axes": {
-    "ratios": [
-      1.33,
-      1.66,
-      1.85
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the diagram in its own field and preserve the entire style frame during any aperture change.",
+    "rule": "Preserve the entire finished shot. Keep the detail separate and center its crop on the edges that explain the depth.",
     "arrangements": [
       {
         "id": "picture-and-depth",
-        "name": "Picture and depth side by side",
-        "why": "Compare a large finish frame with a substantial depth study while both remain visible at the same glance.",
+        "name": "The rule above both pictures",
+        "why": "State the depth rule first. Keep the whole frame and its close view together across the lower edge for an immediate comparison.",
         "layers": [
           {
             "id": "style-frame",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 106,
-              "h": 61
+              "y": 39,
+              "w": 113,
+              "h": 62
             },
-            "anchor": "center"
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 119,
-              "y": 8,
-              "w": 65,
-              "h": 16
-            }
+            "anchor": "bottom"
           },
           {
             "id": "depth-key",
             "box": {
-              "x": 119,
-              "y": 26,
-              "w": 65,
-              "h": 43
+              "x": 128,
+              "y": 39,
+              "w": 56,
+              "h": 62
             },
-            "anchor": "center"
+            "align": "left"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 53,
+              "h": 23
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 72,
-              "w": 176,
-              "h": 30
+              "x": 66,
+              "y": 8,
+              "w": 118,
+              "h": 28
             }
           }
         ]
       },
       {
         "id": "diagram-below",
-        "name": "Diagram below the frame",
-        "why": "Let the full frame establish the action before the eye moves down to a compact study and its adjacent brief.",
+        "name": "A close view under the finished frame",
+        "why": "Give the finished picture its own upper field. Let the smaller crop and nearby note explain where the eye crosses into depth.",
         "layers": [
           {
             "id": "style-frame",
             "box": {
               "x": 8,
-              "y": 6,
+              "y": 5,
               "w": 176,
-              "h": 62
+              "h": 54
             },
-            "align": "center",
-            "anchor": "center"
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 69,
-              "y": 70,
-              "w": 115,
-              "h": 15
-            }
+            "align": "center"
           },
           {
             "id": "depth-key",
             "box": {
               "x": 8,
-              "y": 70,
-              "w": 54,
-              "h": 31
+              "y": 63,
+              "w": 45,
+              "h": 37
             },
+            "align": "left",
             "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 62,
+              "y": 62,
+              "w": 122,
+              "h": 15
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 69,
-              "y": 86,
-              "w": 115,
-              "h": 19
+              "x": 62,
+              "y": 79,
+              "w": 122,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "depth-on-the-right",
+        "name": "Two depths beside the note",
+        "why": "Keep the whole frame above its crop in the same column. A separate reading edge lets a longer note stay with both pictures.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 91,
+              "y": 8,
+              "w": 93,
+              "h": 49
+            },
+            "align": "right"
+          },
+          {
+            "id": "depth-key",
+            "box": {
+              "x": 124,
+              "y": 59,
+              "w": 60,
+              "h": 42
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 74,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 74,
+              "h": 72
+            }
+          }
+        ]
+      },
+      {
+        "id": "depth-beside-the-cue",
+        "name": "The close depth runs below the frame",
+        "why": "Let a long foreground edge run down the close view beside both the finished shot and its explanation.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 111,
+              "h": 54
+            }
+          },
+          {
+            "id": "depth-key",
+            "box": {
+              "x": 122,
+              "y": 8,
+              "w": 62,
+              "h": 94
+            },
+            "aspect": 0.93
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 108,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 109,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "depth-in-the-seam",
+        "name": "The note between the depth planes",
+        "why": "Give the original frame a place on the left and the depth crop its own right edge. Put the rule in the interval between them.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 71,
+              "h": 47
+            }
+          },
+          {
+            "id": "depth-key",
+            "box": {
+              "x": 140,
+              "y": 17,
+              "w": 44,
+              "h": 69
+            },
+            "aspect": 0.82,
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 83,
+              "y": 8,
+              "w": 52,
+              "h": 22
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 83,
+              "y": 32,
+              "w": 52,
+              "h": 66
+            }
+          }
+        ]
+      },
+      {
+        "id": "revisit-the-ground",
+        "name": "A later look at the ground plane",
+        "why": "Anchor the complete shot low. Set the closer view above it on the right, where the eye can return to the planes after reading the note.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 103,
+              "h": 65
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "depth-key",
+            "box": {
+              "x": 126,
+              "y": 8,
+              "w": 58,
+              "h": 48
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 112,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 116,
+              "y": 59,
+              "w": 68,
+              "h": 45
             }
           }
         ]

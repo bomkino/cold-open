@@ -6,8 +6,8 @@
   "purpose": "Show the amount of reach or space an action needs in an animated world.",
   "rationale": {
     "beat": "Show the amount of reach or space an action needs in an animated world.",
-    "why_this_composition": "A full frame sets the scale before a tighter view shows exactly where the same gesture meets resistance. Both apertures end at the same lower edge so the reader sees a comparison, then reads the note once.",
-    "use_when": "Use two authored views of one action. The widest shows the whole figure and a known object; the other confirms where contact happens.",
+    "why_this_composition": "The complete frame sets the scale. A taller portrait crop brings the same point of contact closer while keeping its ground in view.",
+    "use_when": "Use a complete source frame and a detail of the same gesture. Put the recognizable object and the whole figure in the first view.",
     "avoid_when": "Different actions, lenses or redesigned props can suggest a size difference the maker never intended.",
     "pairs_with": [
       "animated-motion-contact",
@@ -33,7 +33,7 @@
     "scale",
     "reach"
   ],
-  "soul": "The wider shot teaches the size of the world. The second shot makes the reach felt in a wrist, a foot or a fold.",
+  "soul": "A foot on the ground makes the reach of one hand measurable.",
   "background": "paper",
   "layers": [
     {
@@ -44,9 +44,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 68,
+        "y": 76,
         "w": 52,
-        "h": 34
+        "h": 26
       },
       "align": "left",
       "anchor": "top",
@@ -65,10 +65,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 67,
-        "y": 66,
-        "w": 117,
-        "h": 39
+        "x": 66,
+        "y": 76,
+        "w": 118,
+        "h": 27
       },
       "align": "left",
       "anchor": "top",
@@ -77,160 +77,315 @@
         "maxWords": 61,
         "placeholder": "Name the action that lets the audience judge the size.",
         "example": "The child cannot reach the latch with both feet on the floor. The smallest coat behind the door is the same length as her arm.",
-        "caveat": "Use whole original artwork. Give a numeric dimension only if it was designed or measured."
+        "caveat": "Keep the entire source in the context frame. Give a numeric dimension only if it was designed or measured."
       }
     },
     {
       "type": "image",
       "id": "full-body-scale",
       "box": {
-        "x": 0,
-        "y": 0,
-        "w": 112,
-        "h": 63
+        "x": 26,
+        "y": 25,
+        "w": 76,
+        "h": 45
       },
-      "aspect": 1.85,
-      "align": "right",
+      "aspect": 1.5,
+      "align": "left",
       "anchor": "bottom",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "The whole figure, a familiar object, and the standing plane in one original frame. Include the object that the second image brings close."
+      "artDirection": "Show the complete figure, one recognizable object, and the ground in a single original frame."
     },
     {
       "type": "image",
       "id": "reach-detail",
       "box": {
-        "x": 115,
-        "y": 0,
-        "w": 77,
-        "h": 63
+        "x": 113,
+        "y": 4,
+        "w": 42,
+        "h": 66
       },
-      "aspect": 1.33,
-      "fit": "contain",
+      "aspect": 0.62,
+      "fit": "cover",
       "align": "left",
       "anchor": "bottom",
       "focal": [
-        0.5,
-        0.5
+        0.83,
+        0.51
       ],
-      "artDirection": "A closer original view of the same gesture and the same object. Keep the point of contact visible. Use a crop of the wider original if a second camera view does not exist."
+      "artDirection": "Reuse that frame and crop around the hand or foot that makes contact. Keep the adjacent material and the nearest ground or support legible."
     }
   ],
   "axes": {
-    "ratios": [
-      1.66,
-      1.85,
-      2.39
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "The wider view establishes size and the close view checks contact in the same gesture. Keep both images intact and the source copy outside the frames.",
+    "rule": "Keep the complete source frame and bring its contact point closer with a portrait crop. Keep the reading outside both images.",
     "arrangements": [
       {
         "id": "scale-beside-the-copy",
         "name": "Two views beside the note",
-        "why": "Stack a complete context frame and its close match when readers need the full height for the explanation.",
+        "why": "Move from the original frame down to the longer detail. The note stays on its own edge beside both views.",
         "layers": [
+          {
+            "id": "full-body-scale",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 72,
+              "h": 35
+            }
+          },
+          {
+            "id": "reach-detail",
+            "box": {
+              "x": 20,
+              "y": 45,
+              "w": 45,
+              "h": 55
+            },
+            "anchor": "top"
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 103,
-              "y": 9,
-              "w": 81,
-              "h": 16
+              "x": 89,
+              "y": 8,
+              "w": 95,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 103,
-              "y": 28,
-              "w": 81,
-              "h": 74
+              "x": 89,
+              "y": 29,
+              "w": 95,
+              "h": 70
             }
-          },
-          {
-            "id": "full-body-scale",
-            "box": {
-              "x": 0,
-              "y": 0,
-              "w": 94,
-              "h": 53
-            },
-            "aspect": 1.85,
-            "align": "left",
-            "anchor": "bottom"
-          },
-          {
-            "id": "reach-detail",
-            "box": {
-              "x": 0,
-              "y": 55,
-              "w": 94,
-              "h": 53
-            },
-            "aspect": 1.85,
-            "align": "left",
-            "anchor": "top"
           }
         ]
       },
       {
         "id": "artwork-at-the-edge",
         "name": "Read the action before the cut",
-        "why": "Let the note point out the reach, then compare it with the two views held along the lower edge.",
+        "why": "Introduce the measurement first. Compare the complete frame and the narrow detail when they reach the foot of the page.",
         "layers": [
+          {
+            "id": "full-body-scale",
+            "box": {
+              "x": 12,
+              "y": 63,
+              "w": 88,
+              "h": 45
+            },
+            "align": "right"
+          },
+          {
+            "id": "reach-detail",
+            "box": {
+              "x": 109,
+              "y": 40,
+              "w": 44,
+              "h": 68
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
               "w": 53,
-              "h": 32
+              "h": 28
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 66,
-              "y": 9,
+              "y": 8,
               "w": 118,
-              "h": 38
+              "h": 29
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "note-between-views",
+        "name": "Read across the reachable distance",
+        "why": "Leave the explanation between the complete frame and the hand that meets the material. The detail takes the tallest field.",
+        "layers": [
           {
             "id": "full-body-scale",
             "box": {
-              "x": 0,
-              "y": 50,
-              "w": 112,
-              "h": 58
-            },
-            "aspect": 1.85,
-            "align": "right",
-            "anchor": "bottom"
+              "x": 8,
+              "y": 30,
+              "w": 68,
+              "h": 43
+            }
           },
           {
             "id": "reach-detail",
             "box": {
-              "x": 115,
-              "y": 50,
-              "w": 77,
-              "h": 58
+              "x": 142,
+              "y": 14,
+              "w": 42,
+              "h": 81
             },
-            "aspect": 1.33,
-            "align": "left",
-            "anchor": "bottom"
+            "aspect": 0.53
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 81,
+              "y": 10,
+              "w": 55,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 81,
+              "y": 33,
+              "w": 55,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-under-the-frame",
+        "name": "Follow the reach down the page",
+        "why": "Put the complete gesture high, then bring the contact down to the last line of the note.",
+        "layers": [
+          {
+            "id": "full-body-scale",
+            "box": {
+              "x": 57,
+              "y": 8,
+              "w": 76,
+              "h": 41
+            },
+            "align": "center"
+          },
+          {
+            "id": "reach-detail",
+            "box": {
+              "x": 134,
+              "y": 45,
+              "w": 50,
+              "h": 56
+            },
+            "aspect": 0.71
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 51,
+              "w": 114,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 114,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "close-at-full-height",
+        "name": "A full-height detail",
+        "why": "Give a long pull or reach room to stand beside the original frame and its note.",
+        "layers": [
+          {
+            "id": "full-body-scale",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 108,
+              "h": 52
+            }
+          },
+          {
+            "id": "reach-detail",
+            "box": {
+              "x": 125,
+              "y": 0,
+              "w": 67,
+              "h": 108
+            },
+            "align": "right"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 110,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 111,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "reach-under-the-note",
+        "name": "Read the contact beneath the note",
+        "why": "Give the complete frame a separate window at right. The close view waits lower left beneath the explanation, where the eye returns to check the reach.",
+        "layers": [
+          {
+            "id": "full-body-scale",
+            "box": {
+              "x": 99,
+              "y": 8,
+              "w": 85,
+              "h": 36
+            },
+            "align": "right",
+            "anchor": "top"
+          },
+          {
+            "id": "reach-detail",
+            "box": {
+              "x": 28,
+              "y": 60,
+              "w": 42,
+              "h": 44
+            },
+            "align": "right"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 83,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 84,
+              "h": 34
+            }
           }
         ]
       }

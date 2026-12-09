@@ -14,7 +14,7 @@
       "synopsis-continuous",
       "character-in-relation"
     ],
-    "teaches": "Keep the actual clock language and put the person, exit or thing at risk close to the cut. Use an image in which the condition can be seen.",
+    "teaches": "Keep the actual clock language. Show the person, working object or exit that the deadline puts at risk. Hold on to the action and the space it takes place in.",
     "precedent": [
       "Studio precedents: Color and backgrounds",
       "TD-04: A shared line between type and image",
@@ -103,10 +103,10 @@
       "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.82,
-        0.55
+        0.74,
+        0.36
       ],
-      "artDirection": "Show the person, exit or thing that must change before the deadline. The tall viewport takes a concentrated cut. Keep the subject and the space they have to cross visible."
+      "artDirection": "Show the person, exit or object that must change before the deadline. For a portrait, hold the eye, the gesture and enough of the space to read what is at stake. For an object, choose an actual clock or mechanism that the deadline makes important."
     }
   ],
   "axes": {
@@ -123,7 +123,7 @@
       "lean",
       "standard"
     ],
-    "rule": "Keep the deadline above its name on one edge. The picture can run to the outside edges when the cut leaves the subject visible.",
+    "rule": "Keep the deadline first and the film title second. When the picture runs edge to edge, check that the action survives the crop.",
     "arrangements": [
       {
         "id": "deadline-and-person",
@@ -159,8 +159,8 @@
             },
             "aspect": 0.88,
             "focal": [
-              0.82,
-              0.54
+              0.69,
+              0.35
             ]
           }
         ]
@@ -168,41 +168,45 @@
       {
         "id": "time-image-name",
         "name": "The deadline, then the action",
-        "why": "Read the exact constraint above the full-width scene, then attach the name to what happens inside it.",
+        "why": "Read the timer, hold on a large still of the action, then read the name. The same center line holds the sequence together at different picture ratios.",
         "layers": [
           {
             "id": "deadline",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 4,
               "w": 176,
-              "h": 28
+              "h": 14
             },
-            "align": "right",
+            "align": "center",
             "anchor": "center"
           },
           {
             "id": "person-on-the-clock",
             "box": {
               "x": 8,
-              "y": 40,
+              "y": 21,
               "w": 176,
-              "h": 34
+              "h": 66
             },
-            "align": "right",
-            "anchor": "top",
-            "aspect": 4.5
+            "align": "center",
+            "anchor": "center",
+            "aspect": 1.85,
+            "focal": [
+              0.63,
+              0.35
+            ]
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 78,
+              "y": 88,
               "w": 176,
-              "h": 22
+              "h": 17
             },
-            "align": "right",
-            "anchor": "bottom"
+            "align": "center",
+            "anchor": "center"
           }
         ]
       },
@@ -223,8 +227,8 @@
             "anchor": "center",
             "aspect": 1.18,
             "focal": [
-              0.76,
-              0.53
+              0.69,
+              0.35
             ]
           },
           {

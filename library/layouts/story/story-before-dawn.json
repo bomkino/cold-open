@@ -3,10 +3,10 @@
   "family": "story",
   "name": "Story in sequence",
   "beat": "story",
-  "purpose": "A small rule fixes the top edge and keeps equal treatment for each page of the sequence.",
+  "purpose": "Keep the start of each passage in a consistent place through a sequence of story pages.",
   "rationale": {
     "beat": "Use when source story blocks need to carry over several pages without losing their order.",
-    "why_this_composition": "A small rule fixes the top edge and keeps equal treatment for each page of the sequence. The main copy begins at the next common baseline.",
+    "why_this_composition": "The title and rule lead directly to the first line. Repeated pages put the story on the same reading edge.",
     "use_when": "Use when source story blocks need to carry over several pages without losing their order.",
     "avoid_when": "Avoid printing draft scene labels when the audience needs a prose synopsis.",
     "pairs_with": [
@@ -103,7 +103,7 @@
       "standard",
       "expansive"
     ],
-    "rule": "Continuation copies use this same read origin.",
+    "rule": "Use the same arrangement across continuation pages so the next passage starts where the previous one began.",
     "arrangements": [
       {
         "id": "reading-edge",
@@ -200,7 +200,7 @@
             "id": "story-rule",
             "box": {
               "x": 8,
-              "y": 54,
+              "y": 44,
               "w": 37,
               "h": 1
             }
@@ -209,36 +209,36 @@
       },
       {
         "id": "read-from-the-foot",
-        "name": "Read toward the last light",
-        "why": "Keep the heading high and the account on a generous low measure when the action is one run toward a timed end.",
+        "name": "Story on a lower reading edge",
+        "why": "Start both the heading and the passage lower on the sheet when a sequence needs a quieter entry point.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 163,
-              "h": 16
+              "x": 21,
+              "y": 26,
+              "w": 147,
+              "h": 14
             }
           },
           {
             "id": "story-rule",
             "box": {
-              "x": 0,
-              "y": 31,
-              "w": 192,
-              "h": 3
+              "x": 21,
+              "y": 41,
+              "w": 147,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 21,
-              "y": 40,
-              "w": 151,
-              "h": 63
+              "y": 46,
+              "w": 147,
+              "h": 57
             },
-            "anchor": "bottom"
+            "anchor": "top"
           }
         ]
       },
@@ -251,7 +251,7 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 12,
+              "y": 16,
               "w": 43,
               "h": 30
             }
@@ -260,20 +260,20 @@
             "id": "story-rule",
             "box": {
               "x": 56,
-              "y": 9,
-              "w": 3,
-              "h": 92
+              "y": 15,
+              "w": 1,
+              "h": 80
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 67,
-              "y": 11,
+              "y": 16,
               "w": 117,
-              "h": 92
+              "h": 86
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       }

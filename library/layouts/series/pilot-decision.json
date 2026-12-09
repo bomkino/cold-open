@@ -3,10 +3,10 @@
   "family": "series",
   "name": "The pilot’s decision",
   "beat": "pilot",
-  "purpose": "Give the event that starts a series its own reading field.",
+  "purpose": "Show the one event that turns the opening episode into a story.",
   "rationale": {
     "beat": "Make it clear which incident changes what the characters can do from then on.",
-    "why_this_composition": "A solid spine carries the pilot label. The account of the first decision gets the wide reading field beside it.",
+    "why_this_composition": "The pilot tag opens the account of the incident. One still shows the moment that makes the first episode different.",
     "use_when": "Use when a one-time pilot turn demonstrates what a series can repeat.",
     "avoid_when": "Avoid an episode list that never says what makes the first episode different.",
     "pairs_with": [
@@ -37,35 +37,23 @@
   "tags": [
     "series"
   ],
-  "soul": "The first episode gets a spine of its own, like a script waiting to be opened.",
+  "soul": "The still lets the reader see what the character has just noticed.",
   "background": "paper",
   "layers": [
-    {
-      "type": "shape",
-      "id": "pilot-marker",
-      "box": {
-        "x": 0,
-        "y": 0,
-        "w": 54,
-        "h": 108
-      },
-      "shape": "rect",
-      "color": "ink"
-    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "display",
-      "color": "paper",
+      "role": "label",
+      "color": "ink-muted",
       "box": {
         "x": 8,
-        "y": 12,
-        "w": 38,
-        "h": 84
+        "y": 13,
+        "w": 94,
+        "h": 6
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
@@ -81,13 +69,13 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 62,
-        "y": 12,
-        "w": 122,
-        "h": 84
+        "x": 8,
+        "y": 22,
+        "w": 94,
+        "h": 80
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 148,
@@ -95,6 +83,25 @@
         "example": "The night technician keeps the copy of a neighborhood and pulls the station into a dispute over what counts as a record.",
         "caveat": "Keep later episode details for the series engine or episodes."
       }
+    },
+    {
+      "type": "image",
+      "id": "first-incident",
+      "box": {
+        "x": 108,
+        "y": 17,
+        "w": 84,
+        "h": 85
+      },
+      "aspect": 1.66,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Choose one still of the decision or what sets it off. Keep the cause or the character’s reaction within the frame."
     }
   ],
   "axes": {
@@ -102,143 +109,151 @@
       false,
       true
     ],
-    "rule": "Keep the pilot label against the solid edge and leave the account of the decision on paper.",
+    "rule": "Keep the label and the account together, with one separate still of the incident.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "A pilot label across the top",
-        "why": "Open with a wide section title and leave a broad measure for a detailed first episode.",
+        "name": "Read the pilot before the still",
+        "why": "Let a longer first episode keep the wider reading measure, with the evidence beside it.",
         "layers": [
-          {
-            "id": "pilot-marker",
-            "box": {
-              "x": 0,
-              "y": 0,
-              "w": 192,
-              "h": 30
-            }
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 14
+              "y": 9,
+              "w": 108,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 38,
-              "w": 168,
-              "h": 60
+              "y": 18,
+              "w": 108,
+              "h": 84
             },
+            "anchor": "top"
+          },
+          {
+            "id": "first-incident",
+            "box": {
+              "x": 123,
+              "y": 28,
+              "w": 61,
+              "h": 64
+            },
+            "align": "right",
             "anchor": "top"
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "The pilot label at the foot",
-        "why": "Let the action introduce the page when the first sentence puts the audience directly into the pilot.",
+        "name": "The pilot account beside the discovery",
+        "why": "Keep the account and its label together next to the still that shows what changes.",
         "layers": [
-          {
-            "id": "pilot-marker",
-            "box": {
-              "x": 8,
-              "y": 76,
-              "w": 65,
-              "h": 24
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 16,
-              "y": 81,
-              "w": 49,
-              "h": 14
+              "x": 92,
+              "y": 19,
+              "w": 92,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 168,
-              "h": 59
+              "x": 92,
+              "y": 28,
+              "w": 92,
+              "h": 74
             },
+            "anchor": "top"
+          },
+          {
+            "id": "first-incident",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 77,
+              "h": 66
+            },
+            "align": "left",
             "anchor": "top"
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "An inset pilot label beside the story",
-        "why": "Hold the opening label near the first lines without carrying it to the edge of the page.",
+        "name": "The still follows the decision",
+        "why": "Hold the picture low on the sheet when the reader needs the incident’s setup before seeing it.",
         "layers": [
-          {
-            "id": "pilot-marker",
-            "box": {
-              "x": 8,
-              "y": 12,
-              "w": 57,
-              "h": 43
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 14,
-              "y": 19,
-              "w": 45,
-              "h": 29
+              "x": 12,
+              "y": 22,
+              "w": 96,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 75,
-              "y": 15,
-              "w": 109,
-              "h": 82
+              "x": 12,
+              "y": 31,
+              "w": 96,
+              "h": 71
             }
+          },
+          {
+            "id": "first-incident",
+            "box": {
+              "x": 114,
+              "y": 48,
+              "w": 70,
+              "h": 52
+            },
+            "align": "right",
+            "anchor": "bottom"
           }
         ]
       },
       {
         "id": "decision-below-the-sill",
-        "name": "The pilot label over a lower account",
-        "why": "Hold the section title in a taller field when the first decision belongs near the foot of the page.",
+        "name": "Read beneath the first incident",
+        "why": "Set the still above the account when the image introduces the first event clearly on its own.",
         "layers": [
-          {
-            "id": "pilot-marker",
-            "box": {
-              "x": 0,
-              "y": 0,
-              "w": 192,
-              "h": 47
-            }
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
+              "y": 53,
               "w": 176,
-              "h": 27
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 28,
-              "y": 52,
-              "w": 156,
-              "h": 48
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 40
             }
+          },
+          {
+            "id": "first-incident",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 176,
+              "h": 44
+            },
+            "align": "left",
+            "anchor": "top"
           }
         ]
       }

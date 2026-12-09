@@ -14,7 +14,7 @@
       "submission-in-order",
       "facts-readable"
     ],
-    "teaches": "Check premiere geography and prior screenings alongside the version you actually have. Identify any subtitled or described version still in preparation.",
+    "teaches": "Name the required territory or festival edition, report the screenings that count under its rules, and distinguish finished screening versions from planned ones.",
     "precedent": [
       "codex/PRECEDENTS.md#structure-and-copy"
     ]
@@ -67,9 +67,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 87,
-        "placeholder": "Specify the version you can send, its language and access options, and any screening requirements.",
-        "example": "Screening version is 12 minutes in English. Open-caption and audio-described versions are planned. A sound check with the venue will confirm the last valve turn is audible.",
-        "caveat": "Name the actual availability of each version at submission time. Retain any required application wording."
+        "placeholder": "Give the runtime, language, format, access versions and any screenings the organizer counts.",
+        "example": "12 minutes in English. Open-caption and audio-described versions are planned. UK screening history still needs to be confirmed.",
+        "caveat": "Identify which versions are ready. Give dates, places and online availability for past screenings that count under the organizer’s rules."
       }
     },
     {
@@ -100,10 +100,10 @@
       },
       "teaching": {
         "minWords": 1,
-        "maxWords": 4,
-        "placeholder": "Premiere status",
-        "example": "Premiere status",
-        "caveat": "Use the current premiere field specified by the festival."
+        "maxWords": 6,
+        "placeholder": "Premiere territory or edition",
+        "example": "UK premiere status",
+        "caveat": "Name the territory or festival edition the organizer asks about."
       }
     },
     {
@@ -123,9 +123,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 4,
-        "placeholder": "Enter status",
-        "example": "Available",
-        "caveat": "Confirm the applicable premiere definition and current status before naming it."
+        "placeholder": "State status or uncertainty",
+        "example": "Unconfirmed",
+        "caveat": "Check the organizer’s premiere definition and prior screenings. Mark missing information as unconfirmed."
       }
     }
   ],

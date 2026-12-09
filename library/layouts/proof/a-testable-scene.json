@@ -6,14 +6,14 @@
   "purpose": "Name the scene, show the location or staging constraint, and state what a rehearsal will let the crew check.",
   "rationale": {
     "beat": "Describe a planned scene test with an observable criterion and the practical place or staging condition that affects it.",
-    "why_this_composition": "A full-height frame keeps the scene’s space intact. The proposed action and its test are set off to the side, leaving the reader enough detail to picture the work.",
+    "why_this_composition": "The deck and the plant-room threshold are two views of one listening test. The reader can see where the performers move and where the last valve turn comes from.",
     "use_when": "The proposed short or proof of concept needs to demonstrate a specific choice in blocking, timing, safety, lensing, performance or sound.",
     "avoid_when": "A finished test belongs with its actual evidence. A restated synopsis needs a page that addresses the story directly.",
     "pairs_with": [
       "feature-after-proof",
       "ask-with-room"
     ],
-    "teaches": "Describe what you will do once, where it happens, and what you will look or listen for after the take. Identify a reference as an illustration when it is one.",
+    "teaches": "Name a crew action and the exact result that would make it a success. Credit images beside the view they describe.",
     "precedent": [
       "codex/PRECEDENTS.md#structure-and-copy",
       "codex/PRECEDENTS.md#pictures",
@@ -39,27 +39,46 @@
   "tags": [
     "proof"
   ],
-  "soul": "The reader can see the place where the test succeeds or fails.",
+  "soul": "The reader can see both sides of the pool door and knows which sound the rehearsal must keep audible.",
   "background": "paper",
   "layers": [
     {
       "type": "image",
+      "id": "proof-approach",
+      "box": {
+        "x": 91,
+        "y": 37,
+        "w": 59,
+        "h": 49
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.49,
+        0.56
+      ],
+      "artDirection": "Show where the proposed take begins and enough of the space to read the move. Identify location or staging studies as illustrative."
+    },
+    {
+      "type": "image",
       "id": "proof-frame",
       "box": {
-        "x": 117,
-        "y": 0,
-        "w": 72,
-        "h": 108
+        "x": 154,
+        "y": 31,
+        "w": 30,
+        "h": 55
       },
       "aspect": 0.667,
-      "align": "center",
-      "anchor": "top",
-      "fit": "contain",
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.52,
+        0.53
       ],
-      "artDirection": "Keep the actual staging space intact, including the surface, usable approach and action edge. Use a visibly identified site study until a real test can be shown."
+      "artDirection": "Show the threshold or destination where the crew will judge the test. Keep the point of crossing or the action edge visible."
     },
     {
       "type": "text",
@@ -72,8 +91,8 @@
       "box": {
         "x": 8,
         "y": 12,
-        "w": 100,
-        "h": 10
+        "w": 77,
+        "h": 9
       },
       "teaching": {
         "minWords": 1,
@@ -93,9 +112,9 @@
       "anchor": "top",
       "box": {
         "x": 8,
-        "y": 22,
-        "w": 101,
-        "h": 38
+        "y": 24,
+        "w": 78,
+        "h": 34
       },
       "teaching": {
         "minWords": 1,
@@ -115,16 +134,16 @@
       "anchor": "top",
       "box": {
         "x": 8,
-        "y": 62,
-        "w": 101,
-        "h": 34
+        "y": 61,
+        "w": 76,
+        "h": 40
       },
       "teaching": {
         "minWords": 1,
         "maxWords": 52,
-        "placeholder": "Name what the crew will do and what you should be able to see or hear.",
-        "example": "Run the twelve-minute scene with four performers. Check whether following them from the pool deck to the plant-room threshold preserves the timing and keeps the last valve turn audible.",
-        "caveat": "Keep the test in the future tense and make the criterion something you can observe."
+        "placeholder": "Describe what the crew will do and what they must be able to see or hear.",
+        "example": "Rehearse the crossing from the pool deck to the plant room. Listen from the camera position for the last valve turn as the four performers move through the doorway.",
+        "caveat": "Write a test you can judge from the take. Use the future tense until the crew has run it."
       }
     },
     {
@@ -136,268 +155,367 @@
       "align": "left",
       "anchor": "top",
       "box": {
-        "x": 8,
-        "y": 98,
-        "w": 101,
+        "x": 91,
+        "y": 88,
+        "w": 93,
         "h": 8
       },
       "teaching": {
         "minWords": 1,
-        "maxWords": 7,
-        "placeholder": "Image source",
-        "example": "Illustrative location study",
-        "caveat": "Name the source. Identify plans and scouting images separately from footage of an actual test."
+        "maxWords": 10,
+        "placeholder": "Credit the views",
+        "example": "Illustrative views of the deck and threshold",
+        "caveat": "Say what the pictures show and whether they come from the test, a scout or a staging study."
       }
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "ratios": [
-      0.82,
-      1,
-      1.33
-    ],
-    "rule": "Keep the location and test criterion legible together. Protect the part of the frame that shows how the scene could be staged.",
+    "rule": "Give the reader a visible place to start the action, a point to judge it and a source credit near the pictures.",
     "arrangements": [
       {
         "id": "set-test-above",
-        "name": "Test frame before the proposal",
-        "why": "Let a bounded source frame lead when the location itself explains what needs testing.",
+        "name": "Trace the route before reading the test",
+        "why": "Give the move its own wide register, then set the proposal and success condition below it.",
         "layers": [
+          {
+            "id": "proof-approach",
+            "box": {
+              "x": 8,
+              "y": 0,
+              "w": 128,
+              "h": 56
+            }
+          },
           {
             "id": "proof-frame",
             "box": {
-              "x": 8,
-              "y": 5,
-              "w": 61,
-              "h": 50
+              "x": 141,
+              "y": 0,
+              "w": 43,
+              "h": 56
             },
-            "aspect": 0.667,
-            "align": "left"
+            "aspect": 0.82
           },
           {
             "id": "proof-frame-source",
             "box": {
               "x": 8,
-              "y": 57,
-              "w": 61,
-              "h": 8
+              "y": 58,
+              "w": 128,
+              "h": 7
             }
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 77,
-              "y": 10,
-              "w": 101,
-              "h": 10
+              "x": 8,
+              "y": 67,
+              "w": 81,
+              "h": 7
             }
           },
           {
             "id": "test-scene-name",
             "box": {
-              "x": 77,
-              "y": 23,
-              "w": 106,
-              "h": 38
+              "x": 8,
+              "y": 76,
+              "w": 83,
+              "h": 28
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 40,
-              "y": 69,
-              "w": 144,
-              "h": 34
+              "x": 99,
+              "y": 72,
+              "w": 85,
+              "h": 31
             }
           }
         ]
       },
       {
         "id": "short-proof-photo",
-        "name": "The test beside a compact reference",
-        "why": "Use the reference’s complete height while the proposal keeps its own reading edge.",
+        "name": "Read the proposal above the scouts",
+        "why": "Keep a concise test together near the top and use the smaller views as references underneath.",
         "layers": [
-          {
-            "id": "proof-frame",
-            "box": {
-              "x": 128,
-              "y": 23,
-              "w": 56,
-              "h": 66
-            },
-            "aspect": 0.667,
-            "anchor": "center"
-          },
-          {
-            "id": "proof-frame-source",
-            "box": {
-              "x": 126,
-              "y": 93,
-              "w": 58,
-              "h": 8
-            }
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 12,
-              "w": 108,
-              "h": 10
+              "y": 8,
+              "w": 120,
+              "h": 8
             }
           },
           {
             "id": "test-scene-name",
             "box": {
               "x": 8,
-              "y": 24,
-              "w": 112,
-              "h": 39
+              "y": 17,
+              "w": 169,
+              "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 64,
-              "w": 111,
-              "h": 39
+              "y": 37,
+              "w": 143,
+              "h": 27
+            }
+          },
+          {
+            "id": "proof-approach",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 96,
+              "h": 32
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "proof-frame",
+            "box": {
+              "x": 101,
+              "y": 66,
+              "w": 26,
+              "h": 34
+            },
+            "align": "left"
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 135,
+              "y": 92,
+              "w": 49,
+              "h": 9
             }
           }
         ]
       },
       {
         "id": "threshold-on-the-left",
-        "name": "Location first",
-        "why": "Make the point of entry to the test the point of entry to the slide.",
+        "name": "Start where the test can fail",
+        "why": "Give the crossing point the full height and show the deck separately, so the reader can inspect the doorway first.",
         "layers": [
           {
             "id": "proof-frame",
             "box": {
-              "x": 8,
-              "y": 5,
-              "w": 69,
-              "h": 91
+              "x": 0,
+              "y": 0,
+              "w": 64,
+              "h": 96
+            }
+          },
+          {
+            "id": "proof-approach",
+            "box": {
+              "x": 113,
+              "y": 7,
+              "w": 71,
+              "h": 31
             },
-            "aspect": 0.667
+            "anchor": "top",
+            "align": "right"
           },
           {
             "id": "proof-frame-source",
             "box": {
               "x": 8,
               "y": 98,
-              "w": 69,
+              "w": 59,
               "h": 8
             }
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 85,
-              "y": 9,
-              "w": 99,
-              "h": 10
+              "x": 73,
+              "y": 39,
+              "w": 111,
+              "h": 8
             }
           },
           {
             "id": "test-scene-name",
             "box": {
-              "x": 85,
-              "y": 24,
-              "w": 99,
-              "h": 40
+              "x": 73,
+              "y": 48,
+              "w": 111,
+              "h": 26
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 85,
-              "y": 64,
-              "w": 99,
-              "h": 40
+              "x": 73,
+              "y": 76,
+              "w": 111,
+              "h": 27
             }
           }
         ]
       },
       {
         "id": "criterion-opens-the-page",
-        "name": "Read the test before the site",
-        "why": "Start with what the crew will actually check and leave a large enough scouting view at the right.",
+        "name": "Look for the result first",
+        "why": "Bring the criterion into the upper left. The named scene and the views below it help the reader picture how to judge the take.",
         "layers": [
-          {
-            "id": "proof-frame",
-            "box": {
-              "x": 120,
-              "y": 7,
-              "w": 64,
-              "h": 89
-            },
-            "aspect": 0.667,
-            "align": "right"
-          },
-          {
-            "id": "proof-frame-source",
-            "box": {
-              "x": 120,
-              "y": 98,
-              "w": 64,
-              "h": 8
-            }
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 101,
-              "h": 9
-            }
-          },
-          {
-            "id": "test-scene-name",
-            "box": {
-              "x": 8,
-              "y": 64,
-              "w": 103,
-              "h": 40
+              "y": 9,
+              "w": 87,
+              "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 24,
-              "w": 103,
-              "h": 38
+              "y": 22,
+              "w": 89,
+              "h": 32
+            }
+          },
+          {
+            "id": "test-scene-name",
+            "box": {
+              "x": 103,
+              "y": 19,
+              "w": 81,
+              "h": 32
+            }
+          },
+          {
+            "id": "proof-approach",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 106,
+              "h": 43
+            }
+          },
+          {
+            "id": "proof-frame",
+            "box": {
+              "x": 120,
+              "y": 51,
+              "w": 64,
+              "h": 48
+            },
+            "aspect": 1.25
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 8,
+              "y": 101,
+              "w": 170,
+              "h": 6
             }
           }
         ]
       },
       {
         "id": "scene-and-criterion",
-        "name": "The proposed scene beside its test",
-        "why": "Give a short test name its own position high, with the set detail on the lower right.",
+        "name": "Name the scene, then look for the cue",
+        "why": "Keep the scene title above the point of departure. Put the success condition under the pictured doorway where it will be judged.",
         "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 103,
+              "h": 8
+            }
+          },
+          {
+            "id": "test-scene-name",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 103,
+              "h": 29
+            }
+          },
+          {
+            "id": "proof-approach",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 101,
+              "h": 42
+            }
+          },
           {
             "id": "proof-frame",
             "box": {
-              "x": 117,
-              "y": 29,
-              "w": 67,
-              "h": 68
+              "x": 121,
+              "y": 4,
+              "w": 63,
+              "h": 56
             },
-            "aspect": 0.667,
-            "align": "right"
+            "aspect": 1.09
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 121,
+              "y": 64,
+              "w": 63,
+              "h": 38
+            }
           },
           {
             "id": "proof-frame-source",
             "box": {
-              "x": 117,
-              "y": 99,
+              "x": 8,
+              "y": 93,
+              "w": 101,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "test-at-the-deck-edge",
+        "name": "Start the test on the deck",
+        "why": "Use the large deck view to show where the take begins, then put the criterion beside a small view of the crossing point.",
+        "layers": [
+          {
+            "id": "proof-approach",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 108,
+              "h": 60
+            },
+            "anchor": "top",
+            "aspect": 1.9
+          },
+          {
+            "id": "proof-frame",
+            "box": {
+              "x": 8,
+              "y": 66,
+              "w": 28,
+              "h": 36
+            },
+            "anchor": "top",
+            "align": "left"
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 41,
+              "y": 95,
               "w": 67,
               "h": 8
             }
@@ -405,28 +523,28 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
+              "x": 113,
               "y": 9,
-              "w": 167,
-              "h": 9
+              "w": 71,
+              "h": 8
             }
           },
           {
             "id": "test-scene-name",
             "box": {
-              "x": 8,
-              "y": 22,
-              "w": 107,
-              "h": 38
+              "x": 113,
+              "y": 20,
+              "w": 71,
+              "h": 39
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 62,
-              "w": 101,
-              "h": 41
+              "x": 76,
+              "y": 67,
+              "w": 108,
+              "h": 25
             }
           }
         ]

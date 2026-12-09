@@ -70,9 +70,9 @@
       "color": "ink",
       "box": {
         "x": 24,
-        "y": 34,
-        "w": 126,
-        "h": 62
+        "y": 30,
+        "w": 118,
+        "h": 65
       },
       "align": "left",
       "anchor": "top",
@@ -160,9 +160,9 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
+              "x": 66,
               "y": 16,
-              "w": 126,
+              "w": 118,
               "h": 80
             }
           }
@@ -171,33 +171,34 @@
       {
         "id": "a-note-after-the-pause",
         "name": "A letter low on the page",
-        "why": "Keep the author’s introduction high and let the uninterrupted letter land at the foot when a quiet pause belongs before it.",
+        "why": "Keep the upper page clear before the note. The heading and first line arrive together at the foot on one edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 172,
-              "h": 18
-            }
+              "y": 56,
+              "w": 168,
+              "h": 11
+            },
+            "anchor": "bottom"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 31,
-              "w": 174,
-              "h": 74
+              "y": 69,
+              "w": 158,
+              "h": 35
             },
-            "anchor": "bottom"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "a-note-with-a-standing-heading",
         "name": "A letter beside its standing heading",
-        "why": "Give the writer a sustained reading field while the small heading stays off its far edge.",
+        "why": "Keep the heading on the far edge beside the start of the letter. The separate measure gives the passage an uninterrupted reading column.",
         "layers": [
           {
             "id": "page-heading",
@@ -213,10 +214,10 @@
             "box": {
               "x": 8,
               "y": 11,
-              "w": 123,
+              "w": 126,
               "h": 94
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },
@@ -228,10 +229,10 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 58,
-              "y": 6,
+              "x": 46,
+              "y": 8,
               "w": 113,
-              "h": 17
+              "h": 15
             }
           },
           {

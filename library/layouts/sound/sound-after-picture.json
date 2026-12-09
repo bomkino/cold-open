@@ -3,16 +3,16 @@
   "family": "sound",
   "name": "Sound after the cut",
   "beat": "sound",
-  "purpose": "The small picture ends before the prose field does.",
+  "purpose": "Show how one audible cue carries across a cut.",
   "rationale": {
-    "beat": "Use when a normal sound changes meaning across the film.",
-    "why_this_composition": "The small picture ends before the prose field does. The written sound is allowed to continue into unoccupied paper.",
-    "use_when": "Use when a normal sound changes meaning across the film.",
+    "beat": "Follow a sound from one image into the next and say when the audience stops hearing it.",
+    "why_this_composition": "The cue runs on paper through the edge of a picture of its source. On the pool page the pump line crosses into the plant-room frame and ends only when the valve shuts.",
+    "use_when": "Use when the audience hears a sound before its source appears, or keeps hearing it after the picture changes.",
     "avoid_when": "Avoid suggesting soundtrack rights or implying a waveform is recorded.",
     "pairs_with": [
       "tone-beside-the-still"
     ],
-    "teaches": "Name a track only as a reference unless you have its rights.",
+    "teaches": "Name the sound, the action that carries it across the cut, and the moment it stops.",
     "precedent": [
       "original"
     ]
@@ -36,7 +36,7 @@
   "tags": [
     "sound"
   ],
-  "soul": "The sound line outlasts the frame on the page.",
+  "soul": "The line about the valve crosses the visible picture edge, as the pump does across the cut.",
   "background": "paper",
   "layers": [
     {
@@ -48,7 +48,7 @@
       "box": {
         "x": 8,
         "y": 10,
-        "w": 164,
+        "w": 160,
         "h": 12
       },
       "align": "left",
@@ -65,20 +65,32 @@
       "type": "image",
       "id": "sound-place",
       "box": {
-        "x": 113,
-        "y": 26,
-        "w": 71,
-        "h": 43
+        "x": 58,
+        "y": 19,
+        "w": 134,
+        "h": 72
       },
       "aspect": 2.39,
-      "align": "center",
-      "anchor": "bottom",
+      "align": "left",
+      "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.55,
+        0.38
       ],
-      "artDirection": "An object at rest, or the room where a sound matters."
+      "artDirection": "Show the object or room that makes this sound. Keep the source clear above or beyond the paper edge."
+    },
+    {
+      "type": "shape",
+      "id": "cue-paper",
+      "box": {
+        "x": 0,
+        "y": 62,
+        "w": 118,
+        "h": 42
+      },
+      "shape": "rect",
+      "color": "paper"
     },
     {
       "type": "text",
@@ -88,18 +100,18 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 32,
-        "w": 97,
-        "h": 59
+        "y": 68,
+        "w": 104,
+        "h": 32
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 100,
-        "placeholder": "Describe one sound we hear and what changes when it stops.",
-        "example": "The pump runs steadily until the last swimmer reaches the ladder.",
-        "caveat": "Name a track only as a reference unless you have its rights."
+        "placeholder": "Name the sound that crosses the cut and what finally stops it.",
+        "example": "Hold the pump under the last scene until the valve shuts all the way.",
+        "caveat": "Describe the effect you want to hear. A planned cue still needs testing in the edit."
       }
     }
   ],
@@ -112,73 +124,151 @@
       1.85,
       2.39
     ],
-    "rule": "Keep empty paper after the sound cue and a clear image edge.",
+    "rule": "Keep the sound legible across the frame edge. Leave the source recognizable and the cue on its paper field.",
     "arrangements": [
       {
         "id": "sound-after-wide-cut",
-        "name": "Sound below the picture",
-        "why": "Leave a quiet reading register after a very wide room view.",
+        "name": "Picture first, then the lingering sound",
+        "why": "Start on the room and carry its sound below the lower edge of the frame.",
         "layers": [
           {
             "id": "sound-place",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 4,
               "w": 176,
-              "h": 49
+              "h": 61
             },
-            "aspect": 2.39
+            "aspect": 2.39,
+            "align": "center",
+            "anchor": "top"
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 64,
-              "w": 53,
-              "h": 13
+              "y": 65,
+              "w": 58,
+              "h": 15
+            }
+          },
+          {
+            "id": "cue-paper",
+            "box": {
+              "x": 63,
+              "y": 55,
+              "w": 129,
+              "h": 53
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 69,
-              "y": 63,
-              "w": 115,
-              "h": 37
+              "x": 70,
+              "y": 68,
+              "w": 109,
+              "h": 32
             }
           }
         ]
       },
       {
         "id": "heard-before-seen",
-        "name": "Sound enters before the picture",
-        "why": "Let an actual sound cue establish the scene before the viewer finds its setting.",
+        "name": "Hear the cue before seeing its source",
+        "why": "Start on the paper and let the cue reach into the large frame where its source comes into view.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 12,
-              "w": 169,
+              "w": 125,
               "h": 12
+            }
+          },
+          {
+            "id": "sound-place",
+            "box": {
+              "x": 49,
+              "y": 28,
+              "w": 143,
+              "h": 75
+            },
+            "aspect": 2.39,
+            "align": "left",
+            "anchor": "top",
+            "focal": [
+              0.57,
+              0.32
+            ]
+          },
+          {
+            "id": "cue-paper",
+            "box": {
+              "x": 0,
+              "y": 55,
+              "w": 117,
+              "h": 53
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 31,
-              "w": 117,
-              "h": 65
+              "y": 59,
+              "w": 104,
+              "h": 36
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "sound-in-the-next-room",
+        "name": "Carry the sound out of the room",
+        "why": "Hold the visible source in the left frame and carry its sound onto the open page.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 149,
+              "h": 12
             }
           },
           {
             "id": "sound-place",
             "box": {
-              "x": 135,
-              "y": 49,
-              "w": 49,
-              "h": 40
+              "x": 0,
+              "y": 25,
+              "w": 124,
+              "h": 72
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "top",
+            "focal": [
+              0.55,
+              0.43
+            ]
+          },
+          {
+            "id": "cue-paper",
+            "box": {
+              "x": 71,
+              "y": 70,
+              "w": 121,
+              "h": 38
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 76,
+              "y": 74,
+              "w": 108,
+              "h": 29
             }
           }
         ]

@@ -4,6 +4,7 @@ import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { extname, join, resolve, relative } from 'node:path';
 import { promisify } from 'node:util';
 import { chromium } from 'playwright';
+import { toHex } from '../src/color/index.ts';
 
 const exec = promisify(execFile);
 const artifact = 'build/site-proof';
@@ -121,7 +122,14 @@ try {
   await caseExample.waitFor({state:'visible'});
   assert.match(await caseExample.innerText(), /bus stop/i);
   assert.ok((await caseExample.locator('img').first().getAttribute('src'))?.includes('/the-window-for-exceptions/'));
-  observations.push({journey:'The gallery displays the episode source and an image from the same sample'});
+  const office = JSON.parse(await readFile('library/palettes/office-day.json', 'utf8'));
+  const caseStyle = await caseExample.evaluate((slide) => ({
+    paper: slide.getAttribute('style'),
+    titleFont: getComputedStyle(slide.querySelector('.co-copy[data-role="title"]')).fontFamily,
+  }));
+  assert.ok(caseStyle.paper.includes(`background:${toHex(office.colors.day.paper)}`), 'The gallery should use this sample’s day paper.');
+  assert.match(caseStyle.titleFont, /Space Grotesk/u, 'The gallery should use this sample’s title face.');
+  observations.push({journey:'The gallery displays episode copy, imagery and typographic direction from the same sample',caseStyle});
   await gallery.close();
 
   const sample = await newProof(sampleContext,'featured sample');

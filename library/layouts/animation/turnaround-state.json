@@ -103,10 +103,9 @@
   ],
   "axes": {
     "mirrors": [
-      false,
-      true
+      false
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the first pose left of or above the second and keep text clear of pictures.",
     "arrangements": [
       {
         "id": "two-poses-on-a-stacked-edge",
@@ -152,7 +151,7 @@
       {
         "id": "the-later-pose-steps-down",
         "name": "The later pose steps down",
-        "why": "Keep the pose proportions constant but use a lower entry for the second view when the order needs to stay clear in either orientation.",
+        "why": "Keep the pose proportions constant and step down into the second view to follow the direction of the change.",
         "layers": [
           {
             "id": "view-a",

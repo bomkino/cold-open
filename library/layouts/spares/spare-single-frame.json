@@ -54,10 +54,10 @@
       "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.87,
+        0.54
       ],
-      "artDirection": "A distinct original still from the project, free of typography."
+      "artDirection": "Use one original still without type. Set the crop where the detail that drew you to the shot stays visible."
     }
   ],
   "axes": {
@@ -67,7 +67,7 @@
       1.85,
       2.39
     ],
-    "rule": "Keep a single frame and its original proportion.",
+    "rule": "Give one image room to carry the pause. Hold the detail and its surroundings through each crop.",
     "arrangements": [
       {
         "id": "small-silent-frame",
@@ -100,6 +100,82 @@
               "h": 108
             },
             "aspect": 1.7777777777777777
+          }
+        ]
+      },
+      {
+        "id": "closer-to-the-detail",
+        "name": "A square detail study",
+        "why": "Use a square aperture when one high-contrast detail can hold the page and the frame still shows enough of its surroundings.",
+        "layers": [
+          {
+            "id": "spare-frame",
+            "box": {
+              "x": 54,
+              "y": 9,
+              "w": 84,
+              "h": 90
+            },
+            "aspect": 1
+          }
+        ]
+      },
+      {
+        "id": "hold-the-foreground",
+        "name": "Foreground in a wide held frame",
+        "why": "A long, low aperture gives the foreground enough room to lead the eye to the detail that holds the shot.",
+        "layers": [
+          {
+            "id": "spare-frame",
+            "box": {
+              "x": 7,
+              "y": 35,
+              "w": 178,
+              "h": 73
+            },
+            "aspect": 2.39,
+            "anchor": "bottom",
+            "focal": [
+              0.87,
+              0.6
+            ]
+          }
+        ]
+      },
+      {
+        "id": "frame-after-a-pause",
+        "name": "Picture after an empty upper field",
+        "why": "Use the upper margin as a pause before a complete view enters at the bottom of the page.",
+        "layers": [
+          {
+            "id": "spare-frame",
+            "box": {
+              "x": 18,
+              "y": 25,
+              "w": 156,
+              "h": 83
+            },
+            "aspect": 1.85,
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "frame-on-the-opening-edge",
+        "name": "A frame that enters flush left",
+        "why": "Bring a wide shot in from the opening edge and let the detail and its reflection close the frame on the right.",
+        "layers": [
+          {
+            "id": "spare-frame",
+            "box": {
+              "x": 0,
+              "y": 10,
+              "w": 155,
+              "h": 88
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "top"
           }
         ]
       }

@@ -3,17 +3,17 @@
   "family": "documentary",
   "name": "What consent covers",
   "beat": "ethics",
-  "purpose": "A tall ruled field sits in the middle of the page like a working record.",
+  "purpose": "Set out what a participant is agreeing to, what they can review, and how they can withdraw.",
   "rationale": {
-    "beat": "Use to set out what someone is agreeing to, how they can stop and what happens after editing.",
-    "why_this_composition": "A tall ruled field sits in the middle of the page like a working record. Its surrounding margins keep a consent process from becoming a generic values banner.",
-    "use_when": "Use to set out what someone is agreeing to, how they can stop and what happens after editing.",
+    "beat": "Describe what the crew and participant agree before filming, during editing and before release.",
+    "why_this_composition": "The heading and procedure share a left edge. The narrow measure leaves room to read each step at a glance.",
+    "use_when": "A filmmaker can explain how someone agrees to participate, reviews their appearance and withdraws.",
     "avoid_when": "Avoid claiming a person has accepted a process that is still being designed.",
     "pairs_with": [
       "access-and-limit",
       "witness-voice-in-frame"
     ],
-    "teaches": "Use the process you can follow and describe any limits to withdrawal.",
+    "teaches": "Use short sentences in the order the steps happen. Give the withdrawal deadline and say what changes after it.",
     "precedent": [
       "original"
     ]
@@ -37,17 +37,17 @@
   "tags": [
     "documentary"
   ],
-  "soul": "The words are treated as an operational sequence a participant can understand.",
+  "soul": "The left rule keeps the reader in the same column from first permission through the withdrawal deadline.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
       "id": "consent-before",
       "box": {
-        "x": 15,
-        "y": 10,
+        "x": 13,
+        "y": 16,
         "w": 1,
-        "h": 89
+        "h": 45
       },
       "shape": "rect",
       "color": "rule"
@@ -59,19 +59,19 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 23,
-        "y": 17,
-        "w": 149,
-        "h": 12
+        "x": 21,
+        "y": 16,
+        "w": 111,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
-        "placeholder": "Consent",
+        "placeholder": "What consent covers",
         "example": "Consent",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Use a title a participant can recognize."
       }
     },
     {
@@ -81,19 +81,19 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 23,
-        "y": 39,
-        "w": 137,
-        "h": 57
+        "x": 21,
+        "y": 31,
+        "w": 111,
+        "h": 58
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 143,
-        "placeholder": "Describe the steps from discussion through review and release.",
-        "example": "Discuss anonymity before recording. Share the agreed excerpt when it is cut. Confirm the release before exhibition.",
-        "caveat": "Use the process you can follow and describe any limits to withdrawal."
+        "placeholder": "Say when you ask for consent, what people can review, and when they can withdraw.",
+        "example": "Ask before filming. Give participants a place off camera. Ask again before filming in a different setting. Agree how participants can review how they are identified, and give them a date by which they can withdraw.",
+        "caveat": "Describe the steps you can carry out and explain any limits to withdrawal."
       }
     }
   ],
@@ -103,46 +103,38 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the steps in supplied order and keep one clear reading column.",
+    "rule": "Keep the heading and procedure left aligned on the same measure. Preserve the order of the steps.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "The leading vertical rule marks each new step as the author moves down the page.",
+        "name": "At the reading edge",
+        "why": "Start the process at the high left margin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 14,
+              "x": 15,
               "y": 10,
-              "w": 161,
-              "h": 13
+              "w": 100,
+              "h": 11
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 14,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 15,
+              "y": 26,
+              "w": 100,
+              "h": 71
             }
           },
           {
             "id": "consent-before",
             "box": {
               "x": 8,
-              "y": 30,
+              "y": 10,
               "w": 1,
-              "h": 69
+              "h": 47
             }
           }
         ]
@@ -150,67 +142,135 @@
       {
         "id": "inset-page",
         "name": "Inset reading page",
-        "why": "Give the consent sequence a narrow readable locus for a review copy.",
+        "why": "Set a review copy deeper in the page with the title and copy reading together.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 34,
+              "y": 20,
+              "w": 103,
+              "h": 11
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 34,
+              "y": 35,
+              "w": 103,
+              "h": 62
             }
           },
           {
             "id": "consent-before",
             "box": {
-              "x": 20,
-              "y": 36,
+              "x": 26,
+              "y": 20,
               "w": 1,
-              "h": 62
+              "h": 47
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Consent in a narrower column",
+        "why": "Keep a longer discussion on a restrained measure and leave the surrounding paper open.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "x": 53,
+              "y": 12,
+              "w": 91,
+              "h": 13
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 53,
+              "y": 29,
+              "w": 91,
+              "h": 68
             }
           },
           {
             "id": "consent-before",
             "box": {
-              "x": 51,
-              "y": 16,
+              "x": 44,
+              "y": 12,
               "w": 1,
-              "h": 80
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "at-the-table",
+        "name": "Briefing at the table",
+        "why": "Group the heading and procedure lower on the page for a short crew briefing.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 15,
+              "y": 29,
+              "w": 109,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 15,
+              "y": 45,
+              "w": 109,
+              "h": 59
+            }
+          },
+          {
+            "id": "consent-before",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 1,
+              "h": 46
+            }
+          }
+        ]
+      },
+      {
+        "id": "open-left",
+        "name": "Right-hand briefing",
+        "why": "Leave space as a deck enters a new section while keeping the consent procedure on its own left reading edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 73,
+              "y": 13,
+              "w": 108,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 73,
+              "y": 29,
+              "w": 108,
+              "h": 65
+            }
+          },
+          {
+            "id": "consent-before",
+            "box": {
+              "x": 65,
+              "y": 13,
+              "w": 1,
+              "h": 46
             }
           }
         ]

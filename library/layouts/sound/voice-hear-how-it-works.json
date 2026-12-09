@@ -1,19 +1,19 @@
 {
   "id": "voice-hear-how-it-works",
   "family": "sound",
-  "name": "Music references in words",
+  "name": "How the sound changes",
   "beat": "sound",
-  "purpose": "Define two useful properties of a music reference without promising a track.",
+  "purpose": "Describe the first recurring sound and what the listener hears change at the end.",
   "rationale": {
-    "beat": "Define two useful properties of a music reference without promising a track.",
-    "why_this_composition": "The playable rhythmic instruction enters in display-scale type and stops. The full listening brief starts farther down the page. A close photograph holds one ordinary sound that would still be there in the gap, with the texture note placed beside it.",
-    "use_when": "Use when the applicable reference is a specific instruction for timing, physical texture, or the sound of the room.",
-    "avoid_when": "Use a different layout when the reader needs a recording, a music clearance note, or several unrelated reference tracks.",
+    "beat": "Make a sound reference usable by naming the first thing the audience hears, its timing, and the later change.",
+    "why_this_composition": "The first cue, listening note and final sound sit on successively lower lines. The tape deck holds the room in sight while the same voice returns and a new breath enters under the hiss.",
+    "use_when": "Use when a recurring voice, sound or musical figure sets an expectation that a later sound changes.",
+    "avoid_when": "Give a recording, clearance information or unrelated references space to be read separately.",
     "pairs_with": [
       "voice-score-enters",
       "look-reference-in-words"
     ],
-    "teaches": "Name something a listener can hear: spacing, register, breath, an instrument or the sound of a room.",
+    "teaches": "Describe the sound itself, what repeats and the event that changes what we hear.",
     "precedent": [
       "codex/PRECEDENTS.md#pictures"
     ]
@@ -36,7 +36,7 @@
     "sound",
     "music-reference"
   ],
-  "soul": "The eye has to wait for the second beat while the room remains audible.",
+  "soul": "The regular return of the voice enters high, and the last tape gets the lowest reading line.",
   "background": "paper",
   "layers": [
     {
@@ -47,40 +47,18 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 9,
-        "w": 108,
-        "h": 16
+        "y": 10,
+        "w": 109,
+        "h": 13
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 5,
-        "placeholder": "Music references",
-        "example": "Music references",
-        "caveat": "Use a heading that names the decision the reader can see on this page."
-      }
-    },
-    {
-      "type": "text",
-      "id": "main-copy",
-      "beat": "sound",
-      "role": "subtitle",
-      "color": "ink",
-      "box": {
-        "x": 8,
-        "y": 60,
-        "w": 108,
-        "h": 45
-      },
-      "align": "left",
-      "anchor": "top",
-      "teaching": {
-        "minWords": 1,
-        "maxWords": 67,
-        "placeholder": "Name the musical reference in words and how it changes the scene.",
-        "example": "Listen for the pressure of a slow figure repeated against a second, uneven one. The scene should leave enough space to hear the ferry’s engine work between them.",
-        "caveat": "A reference is a listening aid. Confirm rights separately before using any recording."
+        "placeholder": "Sound and its timing",
+        "example": "Tape and the voice",
+        "caveat": "Name the sounds the reader will listen for."
       }
     },
     {
@@ -91,18 +69,40 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 26,
-        "w": 87,
-        "h": 32
+        "y": 24,
+        "w": 107,
+        "h": 24
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 15,
-        "placeholder": "Describe the useful rhythmic property in a sentence.",
-        "example": "Let the second beat arrive after the body expects it.",
-        "caveat": "Use relative timing unless an actual cue sets the tempo."
+        "placeholder": "Give the first sound a rhythm the crew can follow.",
+        "example": "Give every return of the voice the same distance apart.",
+        "caveat": "Use relative timing until an edit gives you a cue time."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "sound",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 50,
+        "w": 120,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 67,
+        "placeholder": "Describe what repeats and tell us what changes.",
+        "example": "Same first take on the tape every time. New breath at the end, almost under the hiss.",
+        "caveat": "Name recordings as references until their rights are confirmed."
       }
     },
     {
@@ -112,39 +112,39 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 124,
-        "y": 68,
-        "w": 60,
-        "h": 36
+        "x": 8,
+        "y": 86,
+        "w": 109,
+        "h": 20
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 38,
-        "placeholder": "Describe the useful texture or instrument in a sentence.",
-        "example": "Keep the lower strings close enough to hear the bow return.",
-        "caveat": "Name a specific recording as a reference until you have its rights."
+        "placeholder": "Name the new sound and what we can hear underneath it.",
+        "example": "Let the last tape hiss under ordinary traffic until both are part of the rescue record.",
+        "caveat": "Give the mixer an audible detail they can try."
       }
     },
     {
       "type": "image",
       "id": "listening-detail",
       "box": {
-        "x": 123,
-        "y": 0,
-        "w": 69,
-        "h": 63
+        "x": 131,
+        "y": 9,
+        "w": 61,
+        "h": 92
       },
-      "aspect": 1.0952380952380953,
+      "aspect": 0.83,
       "fit": "cover",
       "align": "right",
-      "anchor": "top",
+      "anchor": "center",
       "focal": [
-        0.6,
-        0.54
+        0.56,
+        0.56
       ],
-      "artDirection": "A close view of a real story object or room detail the audience hears between beats. Keep the source small enough to feel close without illustrating a music track."
+      "artDirection": "Show the mechanism or place that makes the recurring sound. Leave enough of the reel, instrument or room to locate what we hear."
     }
   ],
   "axes": {
@@ -161,111 +161,111 @@
       "top",
       "bottom"
     ],
-    "rule": "Put the rhythmic instruction on the first reading line. Keep the brief intact, the texture separate, and the image grounded in an audible detail from the scene.",
+    "rule": "Read the first cue, the note and the final sound down the page. Preserve that sequence and its shared reading edge when it mirrors.",
     "arrangements": [
       {
         "id": "listening-columns",
-        "name": "Hold the image until the second beat",
-        "why": "Keep the image at the bottom of the facing field, so the graphic pause is visible after the large cue.",
+        "name": "Hold the frame for the change",
+        "why": "Set the first cue above a lower register. Hold the recording source beside the note and the sound that changes.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 105,
-              "h": 16
+              "w": 109,
+              "h": 13
             }
           },
           {
             "id": "rhythm",
             "box": {
               "x": 8,
-              "y": 28,
-              "w": 108,
-              "h": 30
+              "y": 21,
+              "w": 165,
+              "h": 24
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 61,
-              "w": 88,
-              "h": 43
+              "x": 75,
+              "y": 47,
+              "w": 109,
+              "h": 35
             }
           },
           {
             "id": "texture",
             "box": {
-              "x": 126,
-              "y": 10,
-              "w": 58,
-              "h": 35
+              "x": 75,
+              "y": 85,
+              "w": 109,
+              "h": 21
             }
           },
           {
             "id": "listening-detail",
             "box": {
-              "x": 123,
-              "y": 49,
-              "w": 69,
-              "h": 59
+              "x": 0,
+              "y": 47,
+              "w": 66,
+              "h": 61
             },
-            "aspect": 1.1694915254237288,
-            "align": "right",
+            "aspect": 1.08,
+            "align": "left",
             "anchor": "bottom"
           }
         ]
       },
       {
         "id": "short-listening-line",
-        "name": "Let the cue come after the frame",
-        "why": "Allow a small listening image to establish the room before the instruction arrives at a lower origin.",
+        "name": "Hear the first cue, then the last tape",
+        "why": "Establish the source above three short reading lines. The first cue and the sound it leaves behind retain their order on either side.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 10,
-              "w": 89,
-              "h": 16
+              "w": 91,
+              "h": 12
             }
           },
           {
             "id": "rhythm",
             "box": {
-              "x": 17,
-              "y": 38,
-              "w": 158,
-              "h": 28
+              "x": 8,
+              "y": 33,
+              "w": 140,
+              "h": 17
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 69,
-              "w": 116,
-              "h": 36
+              "y": 52,
+              "w": 132,
+              "h": 30
             }
           },
           {
             "id": "texture",
             "box": {
-              "x": 131,
-              "y": 69,
-              "w": 53,
-              "h": 36
+              "x": 8,
+              "y": 85,
+              "w": 88,
+              "h": 21
             }
           },
           {
             "id": "listening-detail",
             "box": {
-              "x": 103,
+              "x": 108,
               "y": 0,
-              "w": 89,
-              "h": 34
+              "w": 84,
+              "h": 31
             },
             "aspect": 2.39,
             "align": "right",

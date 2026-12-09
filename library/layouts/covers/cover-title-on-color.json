@@ -106,10 +106,6 @@
     }
   ],
   "axes": {
-    "anchors": [
-      "top",
-      "bottom"
-    ],
     "mirrors": [
       false,
       true
@@ -118,15 +114,12 @@
       "lean",
       "standard"
     ],
-    "backgrounds": [
-      "color"
-    ],
-    "rule": "Keep the whole title inside the reversed field and the optional credit in the original accent. A change of anchor must preserve both contrast pairs.",
+    "rule": "Keep the whole title inset from the reversed field’s edges. Place an optional credit in the original pigment and use the title’s edge when both share a measure.",
     "arrangements": [
       {
         "id": "two-lines-in-one-field",
         "name": "The name reversed in a center band",
-        "why": "Place the title in a colored band through the center. The optional credit sits below the band against the first pigment.",
+        "why": "Set the title well inside a band through the center. The optional credit steps out below on the same reading edge.",
         "layers": [
           {
             "id": "reversed-field",
@@ -134,29 +127,29 @@
               "x": 0,
               "y": 24,
               "w": 192,
-              "h": 56
+              "h": 54
             }
           },
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 26,
-              "w": 176,
-              "h": 51
+              "x": 16,
+              "y": 31,
+              "w": 168,
+              "h": 40
             },
-            "align": "center",
+            "align": "left",
             "anchor": "center"
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 42,
+              "x": 16,
               "y": 83,
-              "w": 108,
+              "w": 112,
               "h": 17
             },
-            "align": "center",
+            "align": "left",
             "anchor": "top"
           }
         ]

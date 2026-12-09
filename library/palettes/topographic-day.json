@@ -1,93 +1,93 @@
 {
   "id": "topographic-day",
   "name": "Topographic day",
-  "purpose": "Natural paper and a reddish terrain line. Keep large areas clear for the journey.",
+  "purpose": "Willow gray in daylight and the green of a shaded slope at night. Use slate-blue survey lines to mark a change in terrain.",
   "genres": [
     "adventure"
   ],
   "colors": {
     "day": {
       "paper": [
-        0.969,
-        0.036,
-        98
+        0.9112,
+        0.0211,
+        134.1
       ],
       "ink": [
-        0.175,
-        0.0368,
-        139
+        0.277,
+        0.0241,
+        164.3
       ],
       "ink-muted": [
-        0.385,
-        0.048,
-        139
+        0.4133,
+        0.0313,
+        171.3
       ],
       "accent": [
-        0.45,
-        0.13,
-        48
+        0.4449,
+        0.0471,
+        256.7
       ],
       "accent-ink": [
-        0.992,
-        0.006,
-        98
+        0.9663,
+        0.0074,
+        260.7
       ],
       "picture-scrim": [
-        0.105,
-        0.024,
-        139
+        0.1672,
+        0.0096,
+        208.8
       ],
       "ink-on-picture": [
-        0.989,
-        0.008,
-        98
+        0.9736,
+        0.0034,
+        174.5
       ],
       "rule": [
-        0.67,
-        0.0486,
-        139
+        0.5891,
+        0.0269,
+        154.7
       ]
     },
     "night": {
       "paper": [
-        0.2,
-        0.046,
-        139
+        0.3148,
+        0.0275,
+        161.2
       ],
       "ink": [
-        0.954,
-        0.022,
-        98
+        0.9514,
+        0.0124,
+        137.8
       ],
       "ink-muted": [
-        0.745,
-        0.045,
-        98
+        0.8064,
+        0.0269,
+        150.7
       ],
       "accent": [
-        0.79,
-        0.13,
-        48
+        0.7872,
+        0.0503,
+        254.1
       ],
       "accent-ink": [
-        0.15,
-        0.016,
-        139
+        0.2413,
+        0.0228,
+        195.7
       ],
       "picture-scrim": [
-        0.105,
-        0.024,
-        139
+        0.1672,
+        0.0096,
+        208.8
       ],
       "ink-on-picture": [
-        0.989,
-        0.008,
-        98
+        0.9736,
+        0.0034,
+        174.5
       ],
       "rule": [
-        0.51,
-        0.061,
-        139
+        0.6483,
+        0.0281,
+        154.2
       ]
     }
   }

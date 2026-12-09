@@ -23,3 +23,47 @@ This reading used the 20:50 bank. Reviewers opened each family's 24 seeded rando
 - Series binds the Window cases to the Window premise, keeps the season and episode chronology, and gives the episode turn room for “name on paper.”
 
 The fixtures compile from `library/layout-examples/`. The browser gallery and contact-sheet tools use the same text and art bindings. Illustrative copy is identified in the gallery. The lower-score sample still contains the literal twelve lowest scores. The random sample rotates through the family's masters so one master with many alternatives cannot obscure the rest.
+
+## Film-specific reading
+
+The 21:44 reading used the next authored examples and corrected regular faces. The samples had no text fit or sampled image contrast failures. The weakest examples still broke their own editorial logic.
+
+| Family | Scores | Executive | What to repair |
+| --- | --- | --- | --- |
+| Covers | 3 / 3 / 4 / 3 / 3 / 3 | Revise | Open the swimmer's deadline portrait to include his eyes. Keep the spoken title's supplied phrase division and give the color seam its own inset. |
+| Openers | 4 / 3 / 3 / 3 / 3 / 3 | Revise | Bring the letter and contents text back to their headings. Reduce or remove marks that divide a single reading column. |
+| Sound | 4 / 3 / 3 / 3 / 3 / 3 | Revise | Keep the first recorded cue before the last one, and make the visible threshold tell the reader when the sound continues. |
+| Story | 4 / 2 / 3 / 3 / 2 / 3 | Revise | Use two views whose specific landmark is recognizable. Put the supplied theme and the opening act above their generic labels. |
+| People | 4 / 2 / 3 / 1 / 2 / 2 | Revise | Show a specific example casting agreement with its real disclosure terms. Give the two paragraphs about a relationship their own reading sequence. |
+| Series | 4 / 2 / 2 / 2 / 2 / 2 | Revise | Keep episode chronology and put the incident before the pilot furniture. Add one picture when the first incident is itself visible. |
+| Animation | 4 / 3 / 3 / 2 / 3 / 3 | Revise | Derive the scale and depth details from the actual full frame. Describe the cloth changing before the character moves. |
+| World and look | 3 / 4 / 4 / 3 / 4 / 4 | Revise | Frame the toll object where it lives. Explain the actual reflection and connect the brass rail to any copy about it. |
+| Documentary | 4 / 3 / 3 / 3 / 4 / 3 | Revise | Show the timetable and a close crop of the same prop. Keep consent text on a comfortable reading edge. |
+| Festival and grant | 4 / 3 / 4 / 3 / 3 / 3 | Revise | Name the premiere and past screening status. Keep the actual submission facts more prominent than the file tabs. |
+| Proof of concept | 3 / 3 / 4 / 3 / 3 / 2 | Revise | State what the rehearsal must demonstrate. Put the pool deck and plant-room threshold on the same test and align their source credit. |
+| One-sheet | 4 / 3 / 3 / 4 / 3 / 3 | Revise | Group the title and premise and give the still a real half-page. Quote the complete request, including who is doing the asking. |
+| Spares | 4 / 4 / 4 / 3 / 4 / 4 | Revise | Render the hand-edit gradient recipe in the example. Keep the booth's illuminated window as the spare image's visual anchor. |
+| Wildcards | 4 / 4 / 4 / 4 / 3 / 4 | Revise | Keep the offscreen reply on the side the character is looking toward. Exclude variants that reverse the relationship. |
+
+Facts and the ask will receive a separate independent reading after the largest title and timing fields are recaptured.
+
+## Third family reading
+
+The eighteenth cull rendered 175 masters and tested 2,333,234 text boxes. It retained 1,780 of 12,136 proposals, at least five per master. Several pages gained alternatives from authored layouts while reversals that changed the story were removed.
+
+Fresh reviewers read updated scoped proofs and compared the remaining variants with the bank's contact sheets. Scores follow the six columns above.
+
+| Family | Scores | Executive | Next change |
+| --- | --- | --- | --- |
+| Covers | 3 / 4 / 4 / 4 / 3 / 4 | Revise | Lift the before-and-after title off the trim. Make the spoken-title options change the relationship between the two phrases. |
+| Openers | 4 / 3 / 3 / 3 / 3 / 3 | Revise | Show Ludo before he enters the pool. Align the script and reduce the rule beside the attributed voice. Keep the direction with its practical example. |
+| Facts and ask | 4 / 2 / 3 / 3 / 2 / 2 | Revise | Separate dates, roles and production facts with line breaks. Show the financing status as a status. Put the ask first and distinguish the two comparison titles by the choices they support. |
+| Story | 4 / 3 / 3 / 3 / 3 / 3 | Revise | Show the last plate in the wide crop. Name the ledger as a filming plan and keep the short heading rails attached to their prose. |
+| Series | 4 / 3 / 3 / 3 / 3 / 3 | Revise | Show two actions inside the street hearing. Give the last word of Episode 2 company and the weekly engine a clear entry. |
+| Documentary | 4 / 3 / 3 / 3 / 4 / 3 | Revise | Bring the shelter back beside the witness. Give permissions and the offer a readable measure and keep the archive note together. |
+| Festival and grant | 4 / 3 / 3 / 4 / 4 / 3 | Revise | Bring the funding result and seam caption to their images. Keep the application rule near the list. |
+| One-sheet | 4 / 2 / 3 / 3 / 3 / 3 | Revise | Bring both paper titles to their premises. Read the facts, ask and reply in that order. |
+| Spares | 4 / 3 / 3 / 2 / 3 / 3 | Revise | Put the setup steps first. Show the two editing zones and give the quote a nearby credit. |
+| Wildcards | 4 / 3 / 4 / 3 / 4 / 3 | Revise | Subordinate the band and note to the actual scene. Identify archive mockups beside the objects. |
+
+The current executive passes apply to the eight sample openings reviewed in [the opening read](../site/openings/review.md). The layout bank needs another reading after these changes.

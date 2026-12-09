@@ -3,17 +3,17 @@
   "family": "documentary",
   "name": "Two archive views",
   "beat": "archive",
-  "purpose": "Put the records or views next to their individual dates and sources before drawing a conclusion.",
+  "purpose": "Show a source in full beside the details a reader needs to examine.",
   "rationale": {
-    "beat": "Compare two actual records, or a whole record and a close view, in a way that lets the reader check what is visible.",
-    "why_this_composition": "The two apertures hold the complete supplied images. Separate source lines follow each image, so the reader knows which details can support the note beneath them.",
-    "use_when": "Two cleared records, or two clearly identified views of one record, give the reader evidence needed to understand the claim.",
+    "beat": "Show where a detail comes from or compare two distinct records with their own provenance.",
+    "why_this_composition": "The first aperture keeps the whole object visible. The second gives a detail room to be examined. Each caption identifies its source and date.",
+    "use_when": "A cleared source and a detail from that source give the reader evidence, or two separately identified records support a comparison.",
     "avoid_when": "Disclose provenance gaps or ask whether the record still belongs on the page if its source or rights cannot be established.",
     "pairs_with": [
       "archive-with-caption",
       "access-and-limit"
     ],
-    "teaches": "Attach a source and a date to each image. Mark an unknown date or a view made for illustration directly on the page.",
+    "teaches": "Keep the whole source visible. Identify the feature and its source directly below the close view. Label illustrative material and unknown dates.",
     "precedent": [
       "codex/PRECEDENTS.md#pictures",
       "codex/PRECEDENTS.md#structure-and-copy"
@@ -38,7 +38,7 @@
   "tags": [
     "documentary"
   ],
-  "soul": "Each date and source stays beside the image to which it belongs.",
+  "soul": "The reader can find a close-up feature on the complete source before reading the claim.",
   "background": "paper",
   "layers": [
     {
@@ -46,19 +46,19 @@
       "id": "record-a",
       "box": {
         "x": 8,
-        "y": 5,
-        "w": 82,
-        "h": 62
+        "y": 13,
+        "w": 72,
+        "h": 54
       },
-      "aspect": 1.33,
+      "aspect": 1.3333333333333333,
       "align": "left",
-      "anchor": "center",
+      "anchor": "bottom",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
-      "artDirection": "Show the first source image in full, including crop, stamps, edges and identifying marks."
+      "artDirection": "Show the first source image in full, retaining its edges, marks and condition."
     },
     {
       "type": "text",
@@ -71,15 +71,15 @@
       "box": {
         "x": 8,
         "y": 69,
-        "w": 49,
+        "w": 46,
         "h": 8
       },
       "teaching": {
         "minWords": 1,
         "maxWords": 7,
-        "placeholder": "Image source",
-        "example": "Timetable mockup",
-        "caveat": "Give the actual collection or owner and identify an illustration as such."
+        "placeholder": "Name the whole record and its source",
+        "example": "Illustrative timetable card",
+        "caveat": "Give the collection or owner. Identify a mockup directly in its caption."
       }
     },
     {
@@ -91,37 +91,37 @@
       "align": "right",
       "anchor": "top",
       "box": {
-        "x": 60,
+        "x": 56,
         "y": 69,
-        "w": 30,
+        "w": 24,
         "h": 8
       },
       "teaching": {
         "minWords": 1,
         "maxWords": 5,
-        "placeholder": "Enter verified date",
-        "example": "Date unverified",
-        "caveat": "Use the date provided by the record owner or collection. Mark uncertainty in the source explicitly."
+        "placeholder": "Source date or unknown",
+        "example": "No source date",
+        "caveat": "Use the date given by the owner or collection. Mark an unknown date."
       }
     },
     {
       "type": "image",
       "id": "record-b",
       "box": {
-        "x": 102,
-        "y": 5,
-        "w": 82,
-        "h": 62
+        "x": 91,
+        "y": 28,
+        "w": 93,
+        "h": 39
       },
-      "aspect": 1.33,
+      "aspect": 2.39,
       "align": "left",
-      "anchor": "center",
-      "fit": "contain",
+      "anchor": "bottom",
+      "fit": "cover",
       "focal": [
         0.5,
-        0.5
+        0.18
       ],
-      "artDirection": "Show the second record or an identified detail. Retain the full supplied scan."
+      "artDirection": "Use a close view of the same source, anchored to an identifiable feature that remains visible in the whole image. For a separate record, identify that source and preserve the context needed to read it."
     },
     {
       "type": "text",
@@ -132,17 +132,17 @@
       "align": "left",
       "anchor": "top",
       "box": {
-        "x": 102,
+        "x": 91,
         "y": 69,
-        "w": 49,
+        "w": 58,
         "h": 8
       },
       "teaching": {
         "minWords": 1,
         "maxWords": 7,
-        "placeholder": "Image source",
-        "example": "Mockup detail",
-        "caveat": "Give the owner or collection and specify when this is a detail from the first record."
+        "placeholder": "Name the feature and its source",
+        "example": "Red tab and fold, same mockup",
+        "caveat": "Say when this is a detail of the first source. Give an independent source for a second record."
       }
     },
     {
@@ -154,17 +154,17 @@
       "align": "right",
       "anchor": "top",
       "box": {
-        "x": 154,
+        "x": 152,
         "y": 69,
-        "w": 30,
+        "w": 32,
         "h": 8
       },
       "teaching": {
         "minWords": 1,
         "maxWords": 5,
-        "placeholder": "Enter verified date",
-        "example": "Date unverified",
-        "caveat": "Use the date provided by the record owner or collection. Mark uncertainty in the source explicitly."
+        "placeholder": "Source date or unknown",
+        "example": "No source date",
+        "caveat": "Use the date given by the owner or collection. Mark an unknown date."
       }
     },
     {
@@ -177,195 +177,46 @@
       "anchor": "top",
       "box": {
         "x": 8,
-        "y": 80,
-        "w": 155,
-        "h": 27
+        "y": 83,
+        "w": 145,
+        "h": 22
       },
       "teaching": {
         "minWords": 1,
         "maxWords": 44,
-        "placeholder": "State what the reader can see and which claims the record can support.",
-        "example": "The whole timetable and its fold appear in these mockup views. Replace both with cleared images and attach the dates supplied by their source.",
-        "caveat": "Identify a reading or change only when it is visible or documented."
+        "placeholder": "Say what the image shows and what the record can establish.",
+        "example": "The red tab and fold identify the same mockup in both views. The film would compare Sunday departures using dated records from the ferry operator.",
+        "caveat": "State which readings are visible in the source and where evidence is still needed."
       }
     }
   ],
   "axes": {
-    "ratios": [
-      1,
-      1.33,
-      1.66
-    ],
     "anchors": [
       "top",
       "bottom"
     ],
-    "rule": "Keep the image order and place the separate source and date next to each uncropped image.",
+    "rule": "Keep the whole source uncropped and the close view on a visible feature. Keep each caption and date next to the view it documents.",
     "arrangements": [
       {
         "id": "record-vertical",
         "name": "Records in reading order",
-        "why": "Read the two artifacts from top to bottom with provenance beside each.",
+        "why": "Stack the whole and detail at the same left edge with source labels alongside.",
         "layers": [
           {
             "id": "record-a",
             "box": {
               "x": 8,
-              "y": 5,
-              "w": 57,
-              "h": 44
+              "y": 6,
+              "w": 53,
+              "h": 40
             }
           },
           {
             "id": "record-a-source",
             "box": {
-              "x": 68,
-              "y": 16,
-              "w": 45,
-              "h": 9
-            }
-          },
-          {
-            "id": "record-a-date",
-            "box": {
-              "x": 68,
-              "y": 27,
-              "w": 45,
-              "h": 8
-            },
-            "align": "left"
-          },
-          {
-            "id": "record-b",
-            "box": {
-              "x": 8,
-              "y": 56,
-              "w": 57,
-              "h": 44
-            }
-          },
-          {
-            "id": "record-b-source",
-            "box": {
-              "x": 68,
-              "y": 67,
-              "w": 45,
-              "h": 9
-            }
-          },
-          {
-            "id": "record-b-date",
-            "box": {
-              "x": 68,
-              "y": 78,
-              "w": 45,
-              "h": 8
-            },
-            "align": "left"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 119,
-              "y": 29,
-              "w": 65,
-              "h": 65
-            }
-          }
-        ]
-      },
-      {
-        "id": "record-baseline",
-        "name": "Records on a shared line",
-        "why": "Align the feet of differently proportioned source images while retaining their own captions.",
-        "layers": [
-          {
-            "id": "record-a",
-            "box": {
-              "x": 8,
-              "y": 10,
-              "w": 79,
-              "h": 55
-            },
-            "anchor": "bottom"
-          },
-          {
-            "id": "record-a-source",
-            "box": {
-              "x": 8,
-              "y": 67,
+              "x": 66,
+              "y": 17,
               "w": 51,
-              "h": 8
-            }
-          },
-          {
-            "id": "record-a-date",
-            "box": {
-              "x": 62,
-              "y": 67,
-              "w": 26,
-              "h": 8
-            }
-          },
-          {
-            "id": "record-b",
-            "box": {
-              "x": 105,
-              "y": 10,
-              "w": 79,
-              "h": 55
-            },
-            "anchor": "bottom"
-          },
-          {
-            "id": "record-b-source",
-            "box": {
-              "x": 105,
-              "y": 67,
-              "w": 51,
-              "h": 8
-            }
-          },
-          {
-            "id": "record-b-date",
-            "box": {
-              "x": 159,
-              "y": 67,
-              "w": 25,
-              "h": 8
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 19,
-              "y": 79,
-              "w": 154,
-              "h": 26
-            }
-          }
-        ]
-      },
-      {
-        "id": "whole-and-detail",
-        "name": "Whole view and inset detail",
-        "why": "A wider whole view gives a close view context and lets both carry their own source information.",
-        "layers": [
-          {
-            "id": "record-a",
-            "box": {
-              "x": 8,
-              "y": 5,
-              "w": 89,
-              "h": 62
-            }
-          },
-          {
-            "id": "record-a-source",
-            "box": {
-              "x": 8,
-              "y": 69,
-              "w": 55,
               "h": 8
             }
           },
@@ -373,35 +224,177 @@
             "id": "record-a-date",
             "box": {
               "x": 66,
-              "y": 69,
-              "w": 30,
+              "y": 27,
+              "w": 41,
               "h": 8
-            }
+            },
+            "align": "left"
           },
           {
             "id": "record-b",
             "box": {
-              "x": 111,
-              "y": 15,
-              "w": 73,
-              "h": 52
+              "x": 8,
+              "y": 59,
+              "w": 58,
+              "h": 25
             }
           },
           {
             "id": "record-b-source",
             "box": {
-              "x": 111,
-              "y": 69,
-              "w": 42,
+              "x": 71,
+              "y": 60,
+              "w": 49,
               "h": 8
             }
           },
           {
             "id": "record-b-date",
             "box": {
-              "x": 155,
-              "y": 69,
-              "w": 29,
+              "x": 71,
+              "y": 70,
+              "w": 41,
+              "h": 8
+            },
+            "align": "left"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 124,
+              "y": 36,
+              "w": 60,
+              "h": 59
+            }
+          }
+        ]
+      },
+      {
+        "id": "record-baseline",
+        "name": "Records on a shared line",
+        "why": "Use a shared caption line below the two pictures and place the note just below.",
+        "layers": [
+          {
+            "id": "record-a",
+            "box": {
+              "x": 17,
+              "y": 10,
+              "w": 73,
+              "h": 55
+            }
+          },
+          {
+            "id": "record-a-source",
+            "box": {
+              "x": 17,
+              "y": 67,
+              "w": 45,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-a-date",
+            "box": {
+              "x": 65,
+              "y": 67,
+              "w": 25,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-b",
+            "box": {
+              "x": 101,
+              "y": 29,
+              "w": 83,
+              "h": 36
+            }
+          },
+          {
+            "id": "record-b-source",
+            "box": {
+              "x": 101,
+              "y": 67,
+              "w": 54,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-b-date",
+            "box": {
+              "x": 157,
+              "y": 67,
+              "w": 27,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 80,
+              "w": 156,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "whole-and-detail",
+        "name": "Whole view and enlarged detail",
+        "why": "Set the complete image beside a wider crop that makes the shared marks easier to see.",
+        "layers": [
+          {
+            "id": "record-a",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 64,
+              "h": 48
+            }
+          },
+          {
+            "id": "record-a-source",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 39,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-a-date",
+            "box": {
+              "x": 49,
+              "y": 68,
+              "w": 23,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-b",
+            "box": {
+              "x": 84,
+              "y": 24,
+              "w": 100,
+              "h": 42
+            }
+          },
+          {
+            "id": "record-b-source",
+            "box": {
+              "x": 84,
+              "y": 68,
+              "w": 62,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-b-date",
+            "box": {
+              "x": 149,
+              "y": 68,
+              "w": 35,
               "h": 8
             }
           },
@@ -409,24 +402,24 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 82,
-              "w": 168,
-              "h": 23
+              "y": 83,
+              "w": 163,
+              "h": 22
             }
           }
         ]
       },
       {
         "id": "second-source-leads",
-        "name": "Second source gets a deeper frame",
-        "why": "Let a source with more material fill the taller field while retaining its place in the sequence.",
+        "name": "Detail begins the comparison",
+        "why": "Raise the larger detail so the shared feature draws the eye before the source note.",
         "layers": [
           {
             "id": "record-a",
             "box": {
               "x": 8,
-              "y": 16,
-              "w": 73,
+              "y": 24,
+              "w": 65,
               "h": 49
             }
           },
@@ -434,7 +427,77 @@
             "id": "record-a-source",
             "box": {
               "x": 8,
-              "y": 67,
+              "y": 75,
+              "w": 40,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-a-date",
+            "box": {
+              "x": 50,
+              "y": 75,
+              "w": 23,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-b",
+            "box": {
+              "x": 84,
+              "y": 11,
+              "w": 100,
+              "h": 42
+            }
+          },
+          {
+            "id": "record-b-source",
+            "box": {
+              "x": 84,
+              "y": 55,
+              "w": 62,
+              "h": 8
+            }
+          },
+          {
+            "id": "record-b-date",
+            "box": {
+              "x": 149,
+              "y": 55,
+              "w": 35,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 84,
+              "y": 73,
+              "w": 100,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "dates-at-entry",
+        "name": "Sources and dates first",
+        "why": "Put provenance at the top when a reader needs to verify both views before examining them.",
+        "layers": [
+          {
+            "id": "record-a",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 71,
+              "h": 54
+            }
+          },
+          {
+            "id": "record-a-source",
+            "box": {
+              "x": 8,
+              "y": 9,
               "w": 42,
               "h": 8
             }
@@ -443,26 +506,26 @@
             "id": "record-a-date",
             "box": {
               "x": 52,
-              "y": 67,
-              "w": 29,
+              "y": 9,
+              "w": 27,
               "h": 8
             }
           },
           {
             "id": "record-b",
             "box": {
-              "x": 96,
-              "y": 5,
-              "w": 88,
-              "h": 62
+              "x": 91,
+              "y": 19,
+              "w": 93,
+              "h": 39
             }
           },
           {
             "id": "record-b-source",
             "box": {
-              "x": 96,
-              "y": 69,
-              "w": 53,
+              "x": 91,
+              "y": 9,
+              "w": 58,
               "h": 8
             }
           },
@@ -470,7 +533,7 @@
             "id": "record-b-date",
             "box": {
               "x": 152,
-              "y": 69,
+              "y": 9,
               "w": 32,
               "h": 8
             }
@@ -478,80 +541,10 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 22,
-              "y": 79,
-              "w": 162,
-              "h": 26
-            }
-          }
-        ]
-      },
-      {
-        "id": "dates-at-entry",
-        "name": "Provenance above both images",
-        "why": "When the dates are crucial to reading the evidence, put both sources and dates above the images.",
-        "layers": [
-          {
-            "id": "record-a",
-            "box": {
-              "x": 8,
-              "y": 15,
-              "w": 81,
-              "h": 57
-            }
-          },
-          {
-            "id": "record-a-source",
-            "box": {
-              "x": 8,
-              "y": 5,
-              "w": 49,
-              "h": 8
-            }
-          },
-          {
-            "id": "record-a-date",
-            "box": {
-              "x": 59,
-              "y": 5,
-              "w": 30,
-              "h": 8
-            }
-          },
-          {
-            "id": "record-b",
-            "box": {
-              "x": 103,
-              "y": 15,
-              "w": 81,
-              "h": 57
-            }
-          },
-          {
-            "id": "record-b-source",
-            "box": {
-              "x": 103,
-              "y": 5,
-              "w": 49,
-              "h": 8
-            }
-          },
-          {
-            "id": "record-b-date",
-            "box": {
-              "x": 154,
-              "y": 5,
-              "w": 30,
-              "h": 8
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 78,
-              "w": 171,
-              "h": 26
+              "x": 91,
+              "y": 70,
+              "w": 93,
+              "h": 33
             }
           }
         ]

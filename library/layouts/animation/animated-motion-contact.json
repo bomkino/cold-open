@@ -1,19 +1,19 @@
 {
   "id": "animated-motion-contact",
   "family": "animation",
-  "name": "The turn in three states",
+  "name": "One movement in three states",
   "beat": "turnaround",
-  "purpose": "Test one physical turn from anticipation through contact to release.",
+  "purpose": "Show what changes across one movement with three consecutive states.",
   "rationale": {
-    "beat": "Test one physical turn from anticipation through contact to release.",
-    "why_this_composition": "Three complete drawings share a baseline. The roomy middle drawing keeps the point of contact legible and the description starts directly below it.",
-    "use_when": "You have three consecutive poses from one movement that solve the same problem of weight or balance.",
-    "avoid_when": "Unrelated poses or cropped feet would make the grounded comparison unreliable.",
+    "beat": "Show what changes across one movement with three consecutive states.",
+    "why_this_composition": "Three uncropped views have the same size and share a baseline. The reader can follow the change against the object or figure that stays still.",
+    "use_when": "You have three consecutive views of one movement with a recognizable point of comparison.",
+    "avoid_when": "An omitted ground line, different figure scale or unrelated action will make the comparison unreliable.",
     "pairs_with": [
       "turnaround-state",
       "animated-depth-for-a-reason"
     ],
-    "teaches": "Keep the object and feet visible at the same scale and name the pose that does the acting.",
+    "teaches": "Keep the standing plane and the moving object in view. Compare three moments in the same movement.",
     "precedent": [
       "codex/PRECEDENTS.md#pictures"
     ]
@@ -32,7 +32,7 @@
     "turnaround",
     "motion-study"
   ],
-  "soul": "The drawing that makes contact earns more lateral space, without lifting off the ground line.",
+  "soul": "The viewer can tell what moved by watching what holds steady across three frames.",
   "background": "paper",
   "layers": [
     {
@@ -40,11 +40,11 @@
       "id": "anticipation",
       "box": {
         "x": 8,
-        "y": 12,
-        "w": 41,
-        "h": 56
+        "y": 18,
+        "w": 56,
+        "h": 33
       },
-      "aspect": 1.33,
+      "aspect": 1.777,
       "align": "left",
       "anchor": "bottom",
       "fit": "contain",
@@ -52,18 +52,18 @@
         0.5,
         1
       ],
-      "artDirection": "The complete first pose before body weight moves."
+      "artDirection": "Show the whole first state just before the action begins. Keep the moving object, the figure or scale reference, and the ground visible."
     },
     {
       "type": "image",
       "id": "contact",
       "box": {
-        "x": 55,
-        "y": 12,
-        "w": 82,
-        "h": 56
+        "x": 68,
+        "y": 18,
+        "w": 56,
+        "h": 33
       },
-      "aspect": 1.33,
+      "aspect": 1.777,
       "align": "center",
       "anchor": "bottom",
       "fit": "contain",
@@ -71,18 +71,18 @@
         0.5,
         1
       ],
-      "artDirection": "The complete turn at the moment weight visibly shifts. Keep the floor line and limbs intact."
+      "artDirection": "Show the same scene as the movement first registers. Keep the reference at the same scale."
     },
     {
       "type": "image",
       "id": "release",
       "box": {
-        "x": 143,
-        "y": 12,
-        "w": 41,
-        "h": 56
+        "x": 128,
+        "y": 18,
+        "w": 56,
+        "h": 33
       },
-      "aspect": 1.33,
+      "aspect": 1.777,
       "align": "right",
       "anchor": "bottom",
       "fit": "contain",
@@ -90,7 +90,7 @@
         0.5,
         1
       ],
-      "artDirection": "The whole figure after the turn and its first settling pose."
+      "artDirection": "Show the next state after the movement has gathered or released. Keep the same anchor and ground visible."
     },
     {
       "type": "text",
@@ -100,8 +100,8 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 73,
-        "w": 43,
+        "y": 58,
+        "w": 56,
         "h": 25
       },
       "align": "left",
@@ -109,8 +109,8 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 5,
-        "placeholder": "Anticipation and release",
-        "example": "Anticipation and release",
+        "placeholder": "Three states of one movement",
+        "example": "Three states of one movement",
         "caveat": "Use a heading that names the decision the reader can see on this page."
       }
     },
@@ -121,147 +121,369 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 55,
-        "y": 72,
-        "w": 129,
-        "h": 30
+        "x": 68,
+        "y": 58,
+        "w": 116,
+        "h": 43
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 65,
-        "placeholder": "Describe the pose that makes the turn feel weighted.",
+        "placeholder": "What starts to move, what holds steady, and what changes in the last frame?",
         "example": "The coat swings first. The boot that stays planted is the only part of her that can tell us how hard the wind is pulling.",
-        "caveat": "Include original or cleared drawings and keep an equal figure scale across the poses."
+        "caveat": "Use original or cleared views from one movement. Keep a familiar reference and its scale consistent across the three states."
       }
     }
   ],
   "axes": {
-    "ratios": [
-      0.8,
-      1,
-      1.33
-    ],
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Preserve the left-to-right states and a common ground line even when the drawings are taller.",
+    "rule": "Read the three complete frames in their original order. Keep their aperture and image scale the same, and leave the common ground or horizon in each frame.",
     "arrangements": [
       {
         "id": "motion-on-one-line",
-        "name": "Motion on one low baseline",
-        "why": "Keep the drawings equally sized for a turn in which each pose supplies evidence of the shifting weight.",
+        "name": "Three frames at the foot of the page",
+        "why": "Let the reader see the cue first. The images fill one low strip so a small movement carries across all three frames.",
         "layers": [
           {
             "id": "anticipation",
             "box": {
-              "x": 8,
-              "y": 19,
-              "w": 55,
-              "h": 51
+              "x": 0,
+              "y": 61,
+              "w": 62,
+              "h": 35
             },
-            "anchor": "bottom",
-            "align": "center"
+            "align": "center",
+            "anchor": "center"
           },
           {
             "id": "contact",
             "box": {
-              "x": 68,
-              "y": 19,
-              "w": 55,
-              "h": 51
+              "x": 65,
+              "y": 61,
+              "w": 62,
+              "h": 35
             },
-            "anchor": "bottom",
-            "align": "center"
+            "align": "center",
+            "anchor": "center"
           },
           {
             "id": "release",
             "box": {
-              "x": 129,
-              "y": 19,
-              "w": 55,
-              "h": 51
+              "x": 130,
+              "y": 61,
+              "w": 62,
+              "h": 35
             },
-            "anchor": "bottom",
-            "align": "center"
+            "align": "center",
+            "anchor": "center"
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 76,
-              "w": 50,
-              "h": 26
+              "y": 12,
+              "w": 57,
+              "h": 27
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 62,
-              "y": 75,
-              "w": 122,
-              "h": 29
+              "x": 69,
+              "y": 13,
+              "w": 115,
+              "h": 43
             }
           }
         ]
       },
       {
         "id": "contact-and-markers",
-        "name": "Large contact and compact bookends",
-        "why": "Give the weight-bearing pose a broad well while the opening and release stay visible as complete drawings at its sides.",
+        "name": "Three steps down the page",
+        "why": "Give each next moment a small drop in reading height. All three frames keep the same scale and the same left-to-right order.",
         "layers": [
           {
             "id": "anticipation",
             "box": {
               "x": 8,
-              "y": 19,
-              "w": 35,
-              "h": 52
+              "y": 8,
+              "w": 56,
+              "h": 32
             },
-            "anchor": "bottom",
-            "align": "center"
+            "align": "center",
+            "anchor": "center"
           },
           {
             "id": "contact",
             "box": {
-              "x": 47,
-              "y": 8,
-              "w": 98,
-              "h": 63
+              "x": 68,
+              "y": 20,
+              "w": 56,
+              "h": 32
             },
-            "anchor": "bottom",
-            "align": "center"
+            "align": "center",
+            "anchor": "center"
           },
           {
             "id": "release",
             "box": {
-              "x": 149,
-              "y": 19,
-              "w": 35,
-              "h": 52
+              "x": 128,
+              "y": 32,
+              "w": 56,
+              "h": 32
             },
-            "anchor": "bottom",
-            "align": "center"
+            "align": "center",
+            "anchor": "center"
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 76,
-              "w": 72,
+              "y": 69,
+              "w": 56,
+              "h": 28
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 68,
+              "y": 69,
+              "w": 116,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "release-below-the-contact",
+        "name": "The release lands on the next line",
+        "why": "Hold the first change beside its setup. Then give the final frame a second line next to the note.",
+        "layers": [
+          {
+            "id": "anticipation",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 65,
+              "h": 37
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 77,
+              "y": 8,
+              "w": 65,
+              "h": 37
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "release",
+            "box": {
+              "x": 119,
+              "y": 64,
+              "w": 65,
+              "h": 37
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 104,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 105,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "motion-down-a-column",
+        "name": "Read the movement from top to bottom",
+        "why": "A vertical contact strip gives each moment the same field. Put the explanation beside the strip so it can stay in view throughout.",
+        "layers": [
+          {
+            "id": "anticipation",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 52,
+              "h": 30
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 52,
+              "h": 30
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "release",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 52,
+              "h": 30
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 69,
+              "y": 12,
+              "w": 115,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 69,
+              "y": 34,
+              "w": 115,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-state-before-the-pair",
+        "name": "The quiet frame before the turn",
+        "why": "Leave the opening state in the first row with the cue. The second and third frames share a lower line for the most direct comparison.",
+        "layers": [
+          {
+            "id": "anticipation",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 86,
+              "h": 49
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 86,
+              "h": 49
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "release",
+            "box": {
+              "x": 98,
+              "y": 54,
+              "w": 86,
+              "h": 49
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 98,
+              "y": 6,
+              "w": 86,
               "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 83,
-              "y": 74,
-              "w": 101,
-              "h": 32
+              "x": 98,
+              "y": 25,
+              "w": 86,
+              "h": 27
+            }
+          }
+        ]
+      },
+      {
+        "id": "motion-between-the-lines",
+        "name": "Three states held between title and note",
+        "why": "Give the sequence its own middle row. Introduce the action at the starting edge and let the explanation start under the final frame.",
+        "layers": [
+          {
+            "id": "anticipation",
+            "box": {
+              "x": 12,
+              "y": 34,
+              "w": 53,
+              "h": 31
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 69,
+              "y": 34,
+              "w": 53,
+              "h": 31
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "release",
+            "box": {
+              "x": 126,
+              "y": 34,
+              "w": 53,
+              "h": 31
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 132,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 54,
+              "y": 69,
+              "w": 125,
+              "h": 33
             }
           }
         ]

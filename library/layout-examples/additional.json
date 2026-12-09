@@ -89,7 +89,10 @@
     "sample": "the-pool-at-six",
     "copy": {
       "main-copy": {
-        "text": "Keep Ludo’s line as written. Compare the open and closed pool-door frames and check that the rail and tiled steps survive each crop. Check that every still and credited line comes from The Pool at Six. Save this page with the editable file so a collaborator can repeat the checks."
+        "text": "Keep Ludo’s line as written. Check that the rail and tiled steps survive the crop in both pool-door frames. Keep the still and dialogue credits with the working file."
+      },
+      "gradient-recipe": {
+        "text": "For text over a still, place a dark-to-transparent gradient between the picture and the type. Put the darker end behind the words. Recheck contrast after changing the crop."
       },
       "export-check": {
         "text": "Remove this handoff page before exporting."
@@ -130,7 +133,7 @@
         "text": "Across the lane"
       },
       "main-copy": {
-        "text": "The frame stays with Mara at the rail when Ludo calls from the water. Hear him ask her to come in before the camera takes her view across the lane."
+        "text": "Mara stays at the rail. Ludo calls from the water to her right, outside the frame. Hear him ask her to come in before cutting to her view across the lane."
       }
     },
     "pictures": {

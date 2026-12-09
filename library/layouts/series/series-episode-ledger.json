@@ -6,7 +6,7 @@
   "purpose": "Scan three episodes and see how their events differ.",
   "rationale": {
     "beat": "The reader wants to compare episode stories with their order intact.",
-    "why_this_composition": "Three equal-height entries share one writing measure. A ruled gutter gives each paragraph its own entry without adding fictitious episode numbers.",
+    "why_this_composition": "Each entry has a ruled start. The lines let the reader find the next supplied episode label without adding numbers to the source.",
     "use_when": "Use when the maker has supplied multiple titled episode summaries for a guide page.",
     "avoid_when": "Choose the single-episode page for a fuller account of one story.",
     "pairs_with": [
@@ -165,32 +165,28 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Give the entries successive reading starts so episode order is clear when the page is mirrored.",
+    "rule": "Keep episode order left to right or top to bottom in every arrangement.",
     "arrangements": [
       {
         "id": "episodes-across",
-        "name": "Three episodes side by side",
-        "why": "Put short episode entries on common lines so the reader can compare the changes from one week to the next.",
+        "name": "Three episodes across the page",
+        "why": "Read three brief entries from left to right, with a slightly wider middle measure.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 166,
-              "h": 16
+              "y": 15,
+              "w": 176,
+              "h": 14
             }
           },
           {
             "id": "entry-one-edge",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 54,
+              "y": 36,
+              "w": 56,
               "h": 1
             }
           },
@@ -198,45 +194,45 @@
             "id": "first-episode",
             "box": {
               "x": 8,
-              "y": 40,
-              "w": 54,
-              "h": 59
+              "y": 41,
+              "w": 56,
+              "h": 60
             }
           },
           {
             "id": "entry-two-edge",
             "box": {
-              "x": 69,
-              "y": 42,
-              "w": 54,
+              "x": 67,
+              "y": 40,
+              "w": 59,
               "h": 1
             }
           },
           {
             "id": "next-episode",
             "box": {
-              "x": 69,
-              "y": 48,
-              "w": 54,
-              "h": 51
+              "x": 67,
+              "y": 45,
+              "w": 59,
+              "h": 56
             }
           },
           {
             "id": "entry-three-edge",
             "box": {
-              "x": 130,
-              "y": 50,
-              "w": 54,
+              "x": 129,
+              "y": 44,
+              "w": 55,
               "h": 1
             }
           },
           {
             "id": "last-episode",
             "box": {
-              "x": 130,
-              "y": 56,
-              "w": 54,
-              "h": 43
+              "x": 129,
+              "y": 49,
+              "w": 55,
+              "h": 52
             }
           }
         ]
@@ -377,6 +373,216 @@
               "y": 80,
               "w": 176,
               "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "episode-guide-in-the-margin",
+        "name": "Episode guide at the outer edge",
+        "why": "Use the left reading edge for three longer entries and let the guide title sit beside the first one.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 132,
+              "y": 17,
+              "w": 52,
+              "h": 23
+            }
+          },
+          {
+            "id": "entry-one-edge",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 111,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 111,
+              "h": 25
+            }
+          },
+          {
+            "id": "entry-two-edge",
+            "box": {
+              "x": 8,
+              "y": 45,
+              "w": 111,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-episode",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 111,
+              "h": 24
+            }
+          },
+          {
+            "id": "entry-three-edge",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 111,
+              "h": 1
+            }
+          },
+          {
+            "id": "last-episode",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 111,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "first-episode-sets-up-the-others",
+        "name": "One episode above the next two",
+        "why": "Start with a wider account of the first episode if its setup makes the next two easier to follow.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 170,
+              "h": 13
+            }
+          },
+          {
+            "id": "entry-one-edge",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 176,
+              "h": 22
+            }
+          },
+          {
+            "id": "entry-two-edge",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 82,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-episode",
+            "box": {
+              "x": 8,
+              "y": 66,
+              "w": 82,
+              "h": 36
+            }
+          },
+          {
+            "id": "entry-three-edge",
+            "box": {
+              "x": 102,
+              "y": 62,
+              "w": 82,
+              "h": 1
+            }
+          },
+          {
+            "id": "last-episode",
+            "box": {
+              "x": 102,
+              "y": 66,
+              "w": 82,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "entries-step-down",
+        "name": "Three successive reading starts",
+        "why": "Indent each entry further down the page when three short episodes build on each other.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 164,
+              "h": 13
+            }
+          },
+          {
+            "id": "entry-one-edge",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 103,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 103,
+              "h": 22
+            }
+          },
+          {
+            "id": "entry-two-edge",
+            "box": {
+              "x": 41,
+              "y": 52,
+              "w": 110,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-episode",
+            "box": {
+              "x": 41,
+              "y": 56,
+              "w": 110,
+              "h": 22
+            }
+          },
+          {
+            "id": "entry-three-edge",
+            "box": {
+              "x": 76,
+              "y": 79,
+              "w": 108,
+              "h": 1
+            }
+          },
+          {
+            "id": "last-episode",
+            "box": {
+              "x": 76,
+              "y": 83,
+              "w": 108,
+              "h": 21
             }
           }
         ]

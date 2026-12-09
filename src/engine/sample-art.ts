@@ -48,15 +48,23 @@ export function assignSampleArt<T extends SamplePicture>(
   pictures: readonly T[],
   { preferred, slots, used = new Set() }: ArtOptions = {},
 ): Record<string, T> {
-  const available = [...new Map(pictures.map((picture) => [picture.src, picture])).values()];
+  const bySource = new Map(pictures.map((picture) => [picture.src, picture]));
+  const available = [...bySource.values()];
   const frames = layout.layers.filter((layer) => layer.type === 'image');
   const reserved = new Set(frames.flatMap(({ id }) => slots?.[id] ?? []));
   const master = layout.id.split('.')[0];
   const assigned: Record<string, T> = {};
   for (const [index, frame] of frames.entries()) {
+    const fixed = bySource.get(slots?.[frame.id] ?? '');
+    if (fixed) {
+      assigned[frame.id] = fixed;
+      const position = available.indexOf(fixed);
+      if (position >= 0) available.splice(position, 1);
+      continue;
+    }
     const beat = frameBeat(frame, layout);
     const priority = (picture: T) => {
-      if (picture.src === slots?.[frame.id] || (index === 0 && picture.src === preferred)) return 0;
+      if (index === 0 && picture.src === preferred) return 0;
       if (reserved.has(picture.src)) return 9;
       if (picture.standIn) return 8;
       const repeated = used.has(picture.src);

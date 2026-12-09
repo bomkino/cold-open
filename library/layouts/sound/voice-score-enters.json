@@ -3,17 +3,17 @@
   "family": "sound",
   "name": "Where the score enters",
   "beat": "sound",
-  "purpose": "Make the composer’s first entrance a decision the reader can locate.",
+  "purpose": "Show which action earns the first composed cue and what that cue changes.",
   "rationale": {
-    "beat": "Make the composer’s first entrance a decision the reader can locate.",
-    "why_this_composition": "The score note holds a narrower measure on the right. The exact entrance arrives lower down in its own shallow strip.",
-    "use_when": "The filmmaker has one proposed point where a composed cue changes what the audience knows.",
+    "beat": "Identify the sound or action that ends the scene’s own rhythm and leaves room for the score.",
+    "why_this_composition": "Read the office at work before the theme enters. The overlap of ringing phones has its own rhythm, so the opening theme waits in a separate field until the ticket printer has finished. Its last mechanical burst sets the point where the music can take over.",
+    "use_when": "Use when the first composed cue takes over from a recognizable action or sound and changes how the audience reads the moment.",
     "avoid_when": "A desired track or composer on its own cannot explain the entrance.",
     "pairs_with": [
       "voice-silence-with-a-floor",
       "sound-after-picture"
     ],
-    "teaches": "Identify the action that cues the score and what it should do that the scene sound cannot do alone.",
+    "teaches": "Name the precise action that lets the score in and the effect the cue has once that action is over.",
     "precedent": [
       "codex/PRECEDENTS.md#pictures"
     ]
@@ -37,7 +37,7 @@
     "score",
     "music"
   ],
-  "soul": "The entry is a text field on a separate piece of paper, with no false waveform or duration.",
+  "soul": "The office keeps the beat until its ticket printer finishes and the opening theme can take over.",
   "background": "paper",
   "layers": [
     {
@@ -69,9 +69,9 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 84,
+        "x": 74,
         "y": 31,
-        "w": 100,
+        "w": 110,
         "h": 42
       },
       "align": "left",
@@ -80,7 +80,7 @@
         "minWords": 1,
         "maxWords": 65,
         "placeholder": "Describe what the cue contributes and when we first hear it.",
-        "example": "A low string figure enters after the second crossing, when the passenger waits in the wrong queue. It should keep moving while she stands still.",
+        "example": "Let the overlapping phones set the pace of the office. When the ticket printer finishes, the opening theme can carry the rhythm into the titles.",
         "caveat": "Describe the intended effect. State composer attachment or recording status only when confirmed."
       }
     },
@@ -90,7 +90,7 @@
       "box": {
         "x": 8,
         "y": 79,
-        "w": 127,
+        "w": 138,
         "h": 18
       },
       "shape": "rect",
@@ -106,7 +106,7 @@
       "box": {
         "x": 12,
         "y": 82,
-        "w": 119,
+        "w": 130,
         "h": 12
       },
       "align": "left",
@@ -115,7 +115,7 @@
         "minWords": 1,
         "maxWords": 22,
         "placeholder": "Name the event where the first cue enters.",
-        "example": "After the door closes on the second crossing.",
+        "example": "As the last ticket clears the printer.",
         "caveat": "Give a clock time only when it comes from an edit."
       }
     }
@@ -158,18 +158,18 @@
           {
             "id": "cue-surface",
             "box": {
-              "x": 114,
+              "x": 119,
               "y": 0,
-              "w": 78,
+              "w": 73,
               "h": 108
             }
           },
           {
             "id": "entry-cue",
             "box": {
-              "x": 123,
+              "x": 122,
               "y": 43,
-              "w": 61,
+              "w": 68,
               "h": 39
             },
             "anchor": "center"
@@ -246,18 +246,18 @@
           {
             "id": "cue-surface",
             "box": {
-              "x": 110,
+              "x": 121,
               "y": 52,
-              "w": 82,
+              "w": 71,
               "h": 34
             }
           },
           {
             "id": "entry-cue",
             "box": {
-              "x": 118,
+              "x": 125,
               "y": 58,
-              "w": 66,
+              "w": 65,
               "h": 22
             },
             "anchor": "center"

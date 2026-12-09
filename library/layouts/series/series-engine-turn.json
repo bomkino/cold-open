@@ -3,10 +3,10 @@
   "family": "series",
   "name": "What resets each week",
   "beat": "series-engine",
-  "purpose": "Give the returning setup and its disruption a single place on the page.",
+  "purpose": "Read the weekly situation and what changes it as one continuous account.",
   "rationale": {
     "beat": "Describe a familiar routine that can produce a new incident each time it returns.",
-    "why_this_composition": "The premise rests in a solid field that reaches an edge of the page. The section title stays outside the field so the words about the returning action are easy to find.",
+    "why_this_composition": "The returning setup starts just below a small label, on a single color field that gives the whole mechanism one reading measure.",
     "use_when": "Use when you can explain both a stable routine and the disruption that returns.",
     "avoid_when": "Avoid mistaking the one-time pilot event for a continuing engine.",
     "pairs_with": [
@@ -37,7 +37,7 @@
   "tags": [
     "series"
   ],
-  "soul": "The repeatable action sets the whole lower field of the page.",
+  "soul": "The same field holds both what the characters do every week and the trouble that keeps changing it.",
   "background": "paper",
   "layers": [
     {
@@ -45,9 +45,9 @@
       "id": "engine-rule",
       "box": {
         "x": 0,
-        "y": 35,
+        "y": 0,
         "w": 192,
-        "h": 73
+        "h": 108
       },
       "shape": "rect",
       "color": "accent"
@@ -56,13 +56,13 @@
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "role": "label",
+      "color": "accent-ink",
       "box": {
-        "x": 8,
-        "y": 10,
-        "w": 176,
-        "h": 16
+        "x": 18,
+        "y": 29,
+        "w": 150,
+        "h": 6
       },
       "align": "left",
       "anchor": "top",
@@ -81,13 +81,13 @@
       "role": "subtitle",
       "color": "accent-ink",
       "box": {
-        "x": 8,
-        "y": 42,
-        "w": 176,
-        "h": 58
+        "x": 18,
+        "y": 38,
+        "w": 150,
+        "h": 64
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 145,
@@ -102,38 +102,38 @@
       false,
       true
     ],
-    "rule": "Keep the repeatable situation within its color field and the heading on the paper beyond it.",
+    "rule": "Keep the label and the main account on the same color field and give the recurring action a continuous measure.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "A premise below the shared edge",
-        "why": "Follow the deck’s reading edge into the color field when the engine needs a longer passage.",
+        "name": "The recurring action at the shared edge",
+        "why": "Start the color field and the account at the deck’s usual reading edge when the mechanism needs more lines.",
         "layers": [
           {
             "id": "engine-rule",
             "box": {
               "x": 0,
-              "y": 36,
+              "y": 14,
               "w": 192,
-              "h": 72
+              "h": 94
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 14,
-              "w": 176,
-              "h": 14
+              "y": 21,
+              "w": 166,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 43,
+              "y": 30,
               "w": 166,
-              "h": 57
+              "h": 70
             },
             "anchor": "top"
           }
@@ -141,137 +141,128 @@
       },
       {
         "id": "inset-page",
-        "name": "The recurring action on an inset field",
-        "why": "Use a shorter reading measure when the mechanism has several distinct steps.",
+        "name": "An inset for the weekly setup",
+        "why": "Leave a border of paper around the whole account when the description is brief.",
         "layers": [
           {
             "id": "engine-rule",
             "box": {
-              "x": 20,
-              "y": 30,
-              "w": 152,
-              "h": 70
+              "x": 16,
+              "y": 17,
+              "w": 160,
+              "h": 84
             }
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 20,
-              "y": 8,
-              "w": 152,
-              "h": 14
+              "x": 24,
+              "y": 23,
+              "w": 144,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 28,
-              "y": 38,
-              "w": 136,
-              "h": 54
+              "x": 24,
+              "y": 32,
+              "w": 144,
+              "h": 63
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "A margin title beside the returning action",
-        "why": "Keep the section title visible beside a narrow, tall account of the recurring action.",
+        "name": "Weekly action in a side field",
+        "why": "Use a tall side field when several details of the routine need to stay together.",
         "layers": [
           {
             "id": "engine-rule",
             "box": {
-              "x": 62,
+              "x": 53,
               "y": 0,
-              "w": 130,
+              "w": 139,
               "h": 108
             }
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
+              "x": 61,
               "y": 14,
-              "w": 46,
-              "h": 34
+              "w": 123,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 70,
-              "y": 12,
-              "w": 114,
-              "h": 84
+              "x": 61,
+              "y": 23,
+              "w": 123,
+              "h": 79
             }
           }
         ]
       },
       {
         "id": "rule-opens-the-page",
-        "name": "The returning action opens the page",
-        "why": "Start with the premise when those sentences can establish the series on their own.",
+        "name": "Open with the weekly action",
+        "why": "Put the recurring action high on a full field when the first sentence can introduce the mechanism immediately.",
         "layers": [
-          {
-            "id": "engine-rule",
-            "box": {
-              "x": 0,
-              "y": 0,
-              "w": 192,
-              "h": 73
-            }
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 82,
-              "w": 176,
-              "h": 17
+              "y": 9,
+              "w": 157,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 57
+              "y": 18,
+              "w": 157,
+              "h": 83
             }
           }
         ]
       },
       {
         "id": "routine-at-the-threshold",
-        "name": "The premise in a tall inset",
-        "why": "Use a tall reading measure when the recurring action needs details the reader should encounter before the section title.",
+        "name": "A tall inset for the routine",
+        "why": "Give the weekly setup a taller, shorter measure when the details need a slower read.",
         "layers": [
           {
             "id": "engine-rule",
             "box": {
               "x": 8,
-              "y": 12,
-              "w": 105,
-              "h": 84
+              "y": 10,
+              "w": 123,
+              "h": 90
             }
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 122,
-              "y": 68,
-              "w": 62,
-              "h": 28
+              "x": 16,
+              "y": 17,
+              "w": 107,
+              "h": 6
             },
-            "anchor": "bottom"
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 16,
-              "y": 18,
-              "w": 89,
-              "h": 72
+              "y": 26,
+              "w": 107,
+              "h": 68
             }
           }
         ]

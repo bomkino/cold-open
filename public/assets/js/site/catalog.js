@@ -67,15 +67,17 @@ function layoutCatalog(catalog, layouts) {
         list.replaceChildren(...filtered.map((layout, index) => {
             const example = catalog.layoutExamples[layout.id];
             const featured = catalog.samples.find(({ id }) => id === example?.sample) ?? exampleProject(catalog, layout, index, deck.value);
+            const style = catalog.sampleDesigns[featured.id]?.style;
+            const genre = catalog.genres.find(({ id }) => id === featured.genre);
+            const palette = catalog.palettes.find(({ id }) => id === (style?.palette ?? genre?.palette.ids[0]));
+            const pair = catalog.pairs.find(({ id }) => id === (style?.pair ?? genre?.pair.ids[0]));
             const { illustrative } = layoutExampleCopy(layout, featured, example);
-            const slide = demoSlide(catalog, layout, index, undefined, undefined, 'night', featured?.id, 'M', example);
+            const slide = demoSlide(catalog, layout, index, palette, pair, style?.mode ?? 'night', featured.id, 'M', example);
             slides.push(slide);
             const article = card(layout.name, slideFrame(slide, true), layout.purpose);
-            if (featured) {
-                const caption = sourceLabel(slide, featured.title, illustrative);
-                if (caption)
-                    article.append(make('p', 'catalog-source', caption));
-            }
+            const caption = sourceLabel(slide, featured.title, illustrative);
+            if (caption)
+                article.append(make('p', 'catalog-source', caption));
             article.append(slotNotes(layout));
             return article;
         }));

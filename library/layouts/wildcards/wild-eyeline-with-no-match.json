@@ -58,7 +58,7 @@
         0.5,
         0.5
       ],
-      "artDirection": "Choose one original frame held on the observer, object or threshold while the other action stays outside it."
+      "artDirection": "Choose one original frame held on an observer looking toward the written reply. Keep the action itself outside the frame."
     },
     {
       "type": "shape",
@@ -114,24 +114,290 @@
         "maxWords": 55,
         "placeholder": "Name what stays outside the frame and what we can know from this side.",
         "example": "The camera holds on the ladder. We hear the lobby door slide shut but find out who used it only when the water settles.",
-        "caveat": "Use a single cleared view and leave speculation identifiable as a proposal."
+        "caveat": "Use a cleared view. Place the reply on the side the observer looks toward and identify any proposed action."
       }
     }
   ],
   "axes": {
     "ratios": [
       1.33,
-      1.66,
       1.85
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "The written offscreen action always remains fully inside the matte surface."
+    "rule": "Place the written reply on the side the observer looks toward. Keep the type inside the solid field.",
+    "arrangements": [
+      {
+        "id": "reply-on-the-cut",
+        "name": "The reply takes the next frame",
+        "why": "Give frame and reply the same horizontal band so the direction of the cut is clear.",
+        "layers": [
+          {
+            "id": "held-view",
+            "box": {
+              "x": 0,
+              "y": 20,
+              "w": 111,
+              "h": 68
+            },
+            "aspect": 1.66,
+            "anchor": "center"
+          },
+          {
+            "id": "offscreen-paper",
+            "box": {
+              "x": 114,
+              "y": 20,
+              "w": 78,
+              "h": 74
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 121,
+              "y": 27,
+              "w": 62,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 121,
+              "y": 43,
+              "w": 62,
+              "h": 44
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-comes-in-low",
+        "name": "The reply enters below the eyeline",
+        "why": "Hold the observer high and let the reply enter at lower right, where a later voice can arrive after the look.",
+        "layers": [
+          {
+            "id": "held-view",
+            "box": {
+              "x": 0,
+              "y": 3,
+              "w": 125,
+              "h": 79
+            },
+            "aspect": 1.66,
+            "anchor": "top"
+          },
+          {
+            "id": "offscreen-paper",
+            "box": {
+              "x": 130,
+              "y": 35,
+              "w": 62,
+              "h": 73
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 136,
+              "y": 40,
+              "w": 47,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 135,
+              "y": 58,
+              "w": 50,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-gets-the-long-measure",
+        "name": "A long reading field for the reply",
+        "why": "Keep the view compact when the sound or inference takes several lines to explain. The eye still points into the written field.",
+        "layers": [
+          {
+            "id": "held-view",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 96,
+              "h": 71
+            },
+            "aspect": 1.66,
+            "anchor": "center"
+          },
+          {
+            "id": "offscreen-paper",
+            "box": {
+              "x": 108,
+              "y": 0,
+              "w": 84,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 115,
+              "y": 14,
+              "w": 68,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 115,
+              "y": 38,
+              "w": 68,
+              "h": 65
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-in-an-inset-field",
+        "name": "The reply at the edge of the shot",
+        "why": "Inset both edges and keep the two fields close so a short reply reads as part of the same shot.",
+        "layers": [
+          {
+            "id": "held-view",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 113,
+              "h": 89
+            },
+            "aspect": 1.66,
+            "anchor": "center"
+          },
+          {
+            "id": "offscreen-paper",
+            "box": {
+              "x": 124,
+              "y": 14,
+              "w": 60,
+              "h": 85
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 129,
+              "y": 24,
+              "w": 48,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 128,
+              "y": 43,
+              "w": 52,
+              "h": 53
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-across-a-pause",
+        "name": "A gap before the reply",
+        "why": "The gap lets a delayed sound arrive after a held look. Place the written field on the far side of the pause.",
+        "layers": [
+          {
+            "id": "held-view",
+            "box": {
+              "x": 0,
+              "y": 11,
+              "w": 94,
+              "h": 86
+            },
+            "aspect": 1.66,
+            "anchor": "center"
+          },
+          {
+            "id": "offscreen-paper",
+            "box": {
+              "x": 112,
+              "y": 33,
+              "w": 80,
+              "h": 73
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 119,
+              "y": 39,
+              "w": 64,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 119,
+              "y": 56,
+              "w": 64,
+              "h": 46
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-while-we-hold",
+        "name": "A full-height reply beside the listener",
+        "why": "Give a portrait crop room for the listener and a full-height matte for the silence, response, and information the cut withholds.",
+        "layers": [
+          {
+            "id": "held-view",
+            "box": {
+              "x": 9,
+              "y": 0,
+              "w": 93,
+              "h": 108
+            },
+            "aspect": 1.08,
+            "focal": [
+              0.43,
+              0.46
+            ]
+          },
+          {
+            "id": "offscreen-paper",
+            "box": {
+              "x": 105,
+              "y": 0,
+              "w": 87,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 112,
+              "y": 27,
+              "w": 72,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 112,
+              "y": 49,
+              "w": 72,
+              "h": 51
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -199,8 +199,8 @@
       },
       {
         "id": "the-first-pause-before-answer",
-        "name": "Late prose beneath the heading",
-        "why": "Leave a deliberate pause after the heading when the previous page ends at the encounter.",
+        "name": "Let the last thought arrive after a line",
+        "why": "Keep the two learned habits together. The next paragraph reveals they are both waiting to be asked.",
         "layers": [
           {
             "id": "page-heading",
@@ -215,11 +215,11 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 32,
-              "w": 144,
-              "h": 65
+              "y": 31,
+              "w": 122,
+              "h": 71
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },

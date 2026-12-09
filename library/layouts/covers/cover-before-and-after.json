@@ -107,20 +107,6 @@
     }
   ],
   "axes": {
-    "focals": [
-      [
-        0.48,
-        0.45
-      ],
-      [
-        0.55,
-        0.48
-      ],
-      [
-        0.6,
-        0.52
-      ]
-    ],
     "densities": [
       "lean",
       "standard"
@@ -133,49 +119,49 @@
       {
         "id": "one-above-the-other",
         "name": "Before and after on two levels",
-        "why": "Use broad frames with matched sightlines. The larger lower image can show how far the change reached.",
+        "why": "Read the first image beside the title, then let the lower frame reveal how far the change reached.",
         "layers": [
           {
             "id": "place-before",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 102,
-              "h": 22
+              "w": 66,
+              "h": 38
             },
             "align": "left",
             "anchor": "top",
-            "aspect": 4.6,
+            "aspect": 1.736842105263158,
             "focal": [
               0.5,
-              0.6
+              0.49
             ]
           },
           {
             "id": "place-after",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 124,
-              "h": 27
+              "x": 48,
+              "y": 50,
+              "w": 136,
+              "h": 50
             },
             "align": "left",
             "anchor": "top",
-            "aspect": 4.6,
+            "aspect": 2.72,
             "focal": [
               0.5,
-              0.6
+              0.48
             ]
           },
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 62,
-              "w": 176,
+              "x": 78,
+              "y": 8,
+              "w": 106,
               "h": 38
             },
-            "anchor": "bottom"
+            "anchor": "center"
           }
         ]
       },
@@ -291,7 +277,7 @@
             "aspect": 1.3333333333333333,
             "anchor": "top",
             "focal": [
-              0.5,
+              0.59,
               0.5
             ]
           },
@@ -351,6 +337,52 @@
               "w": 100,
               "h": 92
             },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "title-in-the-seam",
+        "name": "A title between two close views",
+        "why": "Read the title between near-vertical details of the same place. Match one recognizable line across the gap and let the second crop expose what appears beside it.",
+        "layers": [
+          {
+            "id": "place-before",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 34,
+              "h": 58
+            },
+            "aspect": 0.5862068965517241,
+            "focal": [
+              0.63,
+              0.48
+            ]
+          },
+          {
+            "id": "place-after",
+            "box": {
+              "x": 150,
+              "y": 10,
+              "w": 34,
+              "h": 58
+            },
+            "aspect": 0.5862068965517241,
+            "focal": [
+              0.78,
+              0.48
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 46,
+              "y": 8,
+              "w": 100,
+              "h": 92
+            },
+            "align": "center",
             "anchor": "center"
           }
         ]

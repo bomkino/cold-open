@@ -137,19 +137,18 @@
     }
   },
   "story-return-to-a-place": {
-    "sample": "the-pool-at-six",
+    "sample": "the-second-first-course",
     "copy": {
       "page-heading": {
-        "text": "The pool door before and after the swim"
+        "block": "raw-story-observation"
       },
       "change-in-place": {
-        "block": "story-close",
-        "text": "In the last wide shot all four sit on the wrong side of the locked doors. Ludo's watch has stopped. The bus comes when the bus comes."
+        "block": "raw-story"
       }
     },
     "pictures": {
-      "earlier-view": "next-pool-pool-door-before",
-      "later-view": "detail-pool-pool-door-after"
+      "earlier-view": "next-course-eli",
+      "later-view": "commission-course-eli-at-last-plate"
     }
   },
   "story-theme-cost": {

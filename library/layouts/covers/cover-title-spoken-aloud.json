@@ -6,7 +6,7 @@
   "purpose": "Set a long name at the pace at which someone would say it.",
   "rationale": {
     "beat": "Set a long name at the pace at which someone would say it.",
-    "why_this_composition": "A wide display block is the only mark on the page. Intentional breaks create a different silhouette for each phrase and preserve the full name.",
+    "why_this_composition": "The title is the only mark on the page. The breaks make the length of the phrases visible and carry their cadence into the opening.",
     "use_when": "The name has two or three natural phrases, or repeating the film’s exact name is part of the opening.",
     "avoid_when": "The name is a single brief word, or the break would leave a preposition detached from its phrase.",
     "pairs_with": [
@@ -14,7 +14,7 @@
       "creator-open-letter",
       "spare-single-frame"
     ],
-    "teaches": "Say the title once aloud. Break only where you would pause and keep the title characters in order.",
+    "teaches": "Say the full title aloud. Keep the words in order and give each complete phrase its own line when that is where you pause.",
     "precedent": [
       "Studio precedents: Structure and copy",
       "Original cover concept: A long title spoken aloud"
@@ -52,9 +52,9 @@
       "color": "ink",
       "box": {
         "x": 14,
-        "y": 14,
-        "w": 170,
-        "h": 80
+        "y": 12,
+        "w": 164,
+        "h": 84
       },
       "align": "left",
       "anchor": "center",
@@ -62,8 +62,8 @@
         "minWords": 1,
         "maxWords": 12,
         "placeholder": "Your film title",
-        "example": "Juniper and the\nWeather Wardrobe",
-        "caveat": "Preserve the full title. Add line breaks at the spoken pauses only. Fit may wrap very long lines."
+        "example": "Juniper\nand the Weather Wardrobe",
+        "caveat": "Preserve the full title. Use a line break where you would pause while speaking. A very long phrase may need another line."
       }
     }
   ],
@@ -73,31 +73,20 @@
       "standard",
       "expansive"
     ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "backgrounds": [
-      "color"
-    ],
-    "rule": "Keep a single unbroken reading order. A move to the top or bottom preserves the prepared phrase breaks and leaves an entire quiet end of the page.",
+    "rule": "Keep the exact title in one editable reading order. Hold the spoken breaks while placing the whole title where it belongs in the opening sequence.",
     "arrangements": [
       {
         "id": "centered-phrases",
-        "name": "Phrases on a shared center line",
-        "why": "Keep the cadence of the supplied breaks and give the lines equal room on both sides, useful when the longest phrase comes in the middle.",
+        "name": "A centered title card",
+        "why": "Use a common center when a short first phrase introduces a longer reply. Both phrases hold the same point on the screen.",
         "layers": [
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 10,
               "w": 176,
-              "h": 92
+              "h": 88
             },
             "align": "center",
             "anchor": "center"
@@ -106,16 +95,16 @@
       },
       {
         "id": "long-ending-low",
-        "name": "Phrases that end low in the field",
-        "why": "Start at a tighter left measure and let the complete last phrase land low. Use supplied breaks to preserve the spoken pause.",
+        "name": "A phrase that lands at the foot",
+        "why": "Set an unhurried name after a full field of quiet. Keep the long ending together and give it a firm left edge.",
         "layers": [
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 42,
-              "w": 116,
-              "h": 58
+              "y": 40,
+              "w": 172,
+              "h": 56
             },
             "align": "left",
             "anchor": "bottom"
@@ -124,18 +113,108 @@
       },
       {
         "id": "high-right-spoken-phrases",
-        "name": "Phrases rising to the right edge",
-        "why": "Set a natural series of shorter phrases in the high right field and keep the lower left open after the last cadence.",
+        "name": "An ending on the upper right",
+        "why": "Where the last phrase ends sharply, let the preceding lines end on the same right edge. The pause continues into the empty space below.",
         "layers": [
           {
             "id": "film-title",
             "box": {
-              "x": 55,
-              "y": 8,
-              "w": 129,
-              "h": 55
+              "x": 24,
+              "y": 12,
+              "w": 156,
+              "h": 59
             },
             "align": "right",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "title-enters-at-the-reading-edge",
+        "name": "A title at the reading edge",
+        "why": "Use this opening cue when the next page starts on the same edge. The first spoken phrase sets the point where the reader enters the deck.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 167,
+              "h": 69
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "title-as-a-closing-line",
+        "name": "The title as a closing line",
+        "why": "Place the complete name low and centered when it follows an opening image. The audience reads it as the final line of the preceding beat.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 12,
+              "y": 36,
+              "w": 168,
+              "h": 60
+            },
+            "align": "center",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "title-in-a-narrow-measure",
+        "name": "A narrow measure for short phrases",
+        "why": "For a name with several short clauses, a shorter line holds the phrases together as a single stanza near the center. Give longer phrases a wider setting.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 45,
+              "y": 13,
+              "w": 109,
+              "h": 81
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "title-on-the-far-reading-edge",
+        "name": "A title on the far reading edge",
+        "why": "Let a long final phrase hold the far edge when the page follows a voice or picture established opposite it.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 18,
+              "y": 27,
+              "w": 165,
+              "h": 71
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "name-before-the-first-shot",
+        "name": "The name before the first shot",
+        "why": "Move the centered name toward the opening so each line reads as an introduction. Keep the lower field clear before the deck moves into the scene.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 176,
+              "h": 67
+            },
+            "align": "center",
             "anchor": "top"
           }
         ]

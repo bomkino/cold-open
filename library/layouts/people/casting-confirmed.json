@@ -5,9 +5,9 @@
   "beat": "casting",
   "purpose": "Give the reader the supplied casting status and any limits on public billing.",
   "rationale": {
-    "beat": "A reader needs to know a role’s casting status before they can discuss the project.",
-    "why_this_composition": "One text field keeps the role, its status and credit permission together. The heading identifies the decision without drawing attention to an individual performer.",
-    "use_when": "Use for one casting decision or a connected account of several roles.",
+    "beat": "State the one casting agreement that has already changed the project’s readiness.",
+    "why_this_composition": "The role and confirmed action share one reading edge. The next line records whether that information belongs in private pitches or public billing.",
+    "use_when": "Use when one signed attachment materially changes the pitch and the reader does not need a list of roles still open.",
     "avoid_when": "Use the performance reference page for qualities the filmmaker is still exploring.",
     "pairs_with": [
       "team-credit-column",

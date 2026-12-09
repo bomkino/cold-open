@@ -3,17 +3,17 @@
   "family": "proof",
   "name": "From the short to the feature",
   "beat": "feature-path",
-  "purpose": "A horizontal direction is implied by a short top rule and a broad reading field.",
+  "purpose": "Connect an observable result from the short to the next feature-development decision it can support.",
   "rationale": {
-    "beat": "Use when the proof-of-concept is one step toward a distinct longer story.",
-    "why_this_composition": "A horizontal direction is implied by a short top rule and a broad reading field. All milestones retain their original sequence.",
-    "use_when": "Use when the proof-of-concept is one step toward a distinct longer story.",
+    "beat": "Say what the short must demonstrate and which part of the longer film that evidence makes worth developing.",
+    "why_this_composition": "Keep the test and the next decision in one reading field so their relationship is explicit. If the last valve turn stays audible while the performers move from deck to plant room, the crew can use the pool as a recurring dramatic space and budget the location from a real rehearsal.",
+    "use_when": "The short answers a practical question that affects the longer film’s story, staging or use of a location.",
     "avoid_when": "Avoid implying a financing or production commitment that does not exist.",
     "pairs_with": [
       "a-testable-scene",
       "ask-with-room"
     ],
-    "teaches": "Keep projected steps separate from completed work.",
+    "teaches": "Use an observable result to justify one feature-development step. Distinguish a proposed test from a completed take.",
     "precedent": [
       "original"
     ]
@@ -37,7 +37,7 @@
   "tags": [
     "proof"
   ],
-  "soul": "The line begins at the test and leaves enough room for the next concrete step.",
+  "soul": "The feature’s recurring use of the pool depends on hearing a single valve turn during the crossing.",
   "background": "paper",
   "layers": [
     {
@@ -91,9 +91,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 155,
-        "placeholder": "Describe what the short can prove and what you would do next.",
-        "example": "Test the pool at dawn, use the result to choose the longer story’s location, then budget the sequence.",
-        "caveat": "Keep projected steps separate from completed work."
+        "placeholder": "Say what the short must prove and what you would develop if it does.",
+        "example": "If the final valve turn is audible as the performers cross from deck to plant room, the feature can use both spaces in recurring scenes. Use the rehearsal to plan those scenes and estimate the location needs.",
+        "caveat": "State what the test has shown or what it could show. Name only commitments already in place."
       }
     }
   ],
@@ -102,7 +102,7 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the observable result and the decision it supports in the same reading field.",
     "arrangements": [
       {
         "id": "reading-edge",

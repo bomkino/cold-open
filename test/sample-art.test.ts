@@ -29,6 +29,19 @@ test('an unassigned portrait is chosen by its aperture before a stand-in', () =>
   assert.equal(assignSampleArt(layout, [plate, landscape, photo])[slot], photo);
 });
 
+test('only an explicit whole-and-detail binding can reuse a still within one page', () => {
+  const frame = layout.layers.find((layer) => layer.type === 'image');
+  assert.ok(frame);
+  const detail = { ...frame, id: 'detail' };
+  const comparison = { ...layout, layers: [frame, detail] };
+  const whole = still('record.jpg');
+  const alternate = still('next.jpg');
+  const assets = [whole, alternate];
+  assert.deepEqual(Object.values(assignSampleArt(comparison, assets)), assets);
+  const reused = assignSampleArt(comparison, assets, { slots: { [frame.id]: whole.src, detail: whole.src } });
+  assert.deepEqual(Object.values(reused), [whole, whole]);
+});
+
 test('sample examples draw different source passages for repeated beats and leave optional fields empty', () => {
   const acts: Layout = JSON.parse(readFileSync(new URL('../library/layouts/story/story-act-escalation.json', import.meta.url), 'utf8'));
   const sample: SampleProject = {

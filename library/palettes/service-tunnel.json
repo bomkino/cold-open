@@ -1,93 +1,93 @@
 {
   "id": "service-tunnel",
   "name": "Service tunnel",
-  "purpose": "Blued steel paper and a yellow control lamp. Keep the warning near the choice it changes.",
+  "purpose": "Bare concrete by day and soot-dark walls at night. Use bottle-green enamel to mark the door or switch that changes what happens next.",
   "genres": [
     "thriller"
   ],
   "colors": {
     "day": {
       "paper": [
-        0.948,
-        0.031,
-        248
+        0.8531,
+        0.0122,
+        59.5
       ],
       "ink": [
-        0.175,
-        0.024800000000000003,
-        246
+        0.2576,
+        0.0048,
+        67.6
       ],
       "ink-muted": [
-        0.385,
-        0.048,
-        246
+        0.3876,
+        0.0129,
+        32.6
       ],
       "accent": [
-        0.43,
-        0.1,
-        85
+        0.3858,
+        0.0491,
+        158.4
       ],
       "accent-ink": [
-        0.992,
-        0.006,
-        248
+        0.9601,
+        0.0069,
+        67.7
       ],
       "picture-scrim": [
-        0.105,
-        0.024,
-        246
+        0.1398,
+        0,
+        0
       ],
       "ink-on-picture": [
-        0.989,
-        0.008,
-        248
+        0.9916,
+        0.0017,
+        67.8
       ],
       "rule": [
-        0.67,
-        0.041850000000000005,
-        246
+        0.5402,
+        0.0136,
+        59.4
       ]
     },
     "night": {
       "paper": [
-        0.19,
-        0.031,
-        246
+        0.2895,
+        0.0121,
+        26.3
       ],
       "ink": [
-        0.954,
-        0.022,
-        248
+        0.9293,
+        0.0094,
+        52.1
       ],
       "ink-muted": [
-        0.745,
-        0.045,
-        248
+        0.7874,
+        0.0215,
+        48.4
       ],
       "accent": [
-        0.81,
-        0.1,
-        85
+        0.7944,
+        0.0466,
+        151.1
       ],
       "accent-ink": [
-        0.15,
-        0.016,
-        246
+        0.2303,
+        0.014,
+        154.1
       ],
       "picture-scrim": [
-        0.105,
-        0.024,
-        246
+        0.1398,
+        0,
+        0
       ],
       "ink-on-picture": [
-        0.989,
-        0.008,
-        248
+        0.9916,
+        0.0017,
+        67.8
       ],
       "rule": [
-        0.51,
-        0.046,
-        246
+        0.5732,
+        0.0205,
+        48.3
       ]
     }
   }

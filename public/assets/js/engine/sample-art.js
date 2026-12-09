@@ -21,15 +21,24 @@ export function samplePictureSlots(layout, design, copy) {
 }
 /** Choose fictional sample art. Uploaded pictures keep the filmmaker's file order. */
 export function assignSampleArt(layout, pictures, { preferred, slots, used = new Set() } = {}) {
-    const available = [...new Map(pictures.map((picture) => [picture.src, picture])).values()];
+    const bySource = new Map(pictures.map((picture) => [picture.src, picture]));
+    const available = [...bySource.values()];
     const frames = layout.layers.filter((layer) => layer.type === 'image');
     const reserved = new Set(frames.flatMap(({ id }) => slots?.[id] ?? []));
     const master = layout.id.split('.')[0];
     const assigned = {};
     for (const [index, frame] of frames.entries()) {
+        const fixed = bySource.get(slots?.[frame.id] ?? '');
+        if (fixed) {
+            assigned[frame.id] = fixed;
+            const position = available.indexOf(fixed);
+            if (position >= 0)
+                available.splice(position, 1);
+            continue;
+        }
         const beat = frameBeat(frame, layout);
         const priority = (picture) => {
-            if (picture.src === slots?.[frame.id] || (index === 0 && picture.src === preferred))
+            if (index === 0 && picture.src === preferred)
                 return 0;
             if (reserved.has(picture.src))
                 return 9;

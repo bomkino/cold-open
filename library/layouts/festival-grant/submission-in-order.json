@@ -3,17 +3,17 @@
   "family": "festival-grant",
   "name": "Application in reading order",
   "beat": "festival",
-  "purpose": "The supplied application material fits in one broad field next to a narrow vertical rule.",
+  "purpose": "Preserve the organizer’s order so the reader can check each application question against its answer.",
   "rationale": {
-    "beat": "Use for an application field that includes a limit, deadline or eligibility question.",
-    "why_this_composition": "The supplied application material fits in one broad field next to a narrow vertical rule. It reads like an answer someone might actually mark up.",
-    "use_when": "Use for an application field that includes a limit, deadline or eligibility question.",
+    "beat": "Present original application questions and answers in the organizer’s order.",
+    "why_this_composition": "The section heading starts the reading line. The supplied questions and answers follow in one continuous field.",
+    "use_when": "Several fields need to stay in order, or one answer includes multiple checks.",
     "avoid_when": "Avoid inserting decorative numbering or duplicating official field labels unnecessarily.",
     "pairs_with": [
       "festival-with-field",
       "one-deliverable-in-frame"
     ],
-    "teaches": "Keep the final answer within the organizer’s current word cap.",
+    "teaches": "Use the organizer’s field labels and order. Name the territory or edition and list past screenings when requested. State what is unconfirmed.",
     "precedent": [
       "original"
     ]
@@ -37,7 +37,7 @@
   "tags": [
     "festival-grant"
   ],
-  "soul": "The question can be read and copied exactly as the application presents it.",
+  "soul": "You can check the submission against the organizer’s form in the same order.",
   "background": "paper",
   "layers": [
     {
@@ -47,7 +47,7 @@
         "x": 8,
         "y": 13,
         "w": 1,
-        "h": 81
+        "h": 56
       },
       "shape": "rect",
       "color": "accent"
@@ -62,16 +62,16 @@
         "x": 18,
         "y": 13,
         "w": 158,
-        "h": 12
+        "h": 16
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
-        "placeholder": "Application",
-        "example": "Application",
-        "caveat": "Use the page title to tell the reader what follows."
+        "placeholder": "Name the application section",
+        "example": "Screening history and version",
+        "caveat": "Keep the organizer’s section wording when it is supplied."
       }
     },
     {
@@ -82,18 +82,18 @@
       "color": "ink",
       "box": {
         "x": 18,
-        "y": 36,
-        "w": 159,
-        "h": 59
+        "y": 32,
+        "w": 150,
+        "h": 63
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 151,
-        "placeholder": "Include the original question and keep the answer beneath it.",
-        "example": "Section: previous screenings. Answer: the film has not screened publicly.",
-        "caveat": "Keep the final answer within the organizer’s current word cap."
+        "placeholder": "Copy the organizer’s questions and put each answer beneath its question.",
+        "example": "UK premiere status\nUnconfirmed. Prior public and online screenings still need to be checked.\n\nScreening version\n12 minutes in English. An open-caption version is planned.",
+        "caveat": "Follow the current edition’s order and word cap. List relevant dates and locations, or state which screening history is unconfirmed."
       }
     }
   ],
@@ -104,10 +104,9 @@
       "expansive"
     ],
     "anchors": [
-      "top",
-      "bottom"
+      "top"
     ],
-    "rule": "Keep every answer with its original question and never add a claim.",
+    "rule": "Keep the heading ahead of the original fields. Preserve the organizer’s order and give each answer a clear return.",
     "arrangements": [
       {
         "id": "reading-edge",
@@ -214,32 +213,32 @@
       {
         "id": "submission-leads",
         "name": "Application wording first",
-        "why": "Start with the supplied field if someone is checking the wording against a form.",
+        "why": "Start with the original section label, then keep the linked questions and answers close to it.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 85,
+              "y": 9,
               "w": 171,
-              "h": 18
+              "h": 16
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 174,
-              "h": 68
+              "y": 33,
+              "w": 155,
+              "h": 69
             }
           },
           {
             "id": "application-rule",
             "box": {
               "x": 8,
-              "y": 80,
-              "w": 176,
+              "y": 27,
+              "w": 174,
               "h": 1
             }
           }
@@ -383,29 +382,26 @@
       },
       {
         "id": "short-form-on-one-page",
-        "name": "An application field held in the center",
-        "why": "Give a short submission field a wide reading band and keep the edge away from the application words.",
+        "name": "Inset application field",
+        "why": "Inset the section and answer together with enough measure for several complete fields.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 27,
-              "y": 9,
-              "w": 138,
-              "h": 18
-            },
-            "align": "center"
+              "y": 19,
+              "w": 139,
+              "h": 16
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 22,
-              "y": 32,
-              "w": 149,
-              "h": 63
-            },
-            "align": "center",
-            "anchor": "center"
+              "x": 27,
+              "y": 38,
+              "w": 137,
+              "h": 58
+            }
           },
           {
             "id": "application-rule",
@@ -420,33 +416,32 @@
       },
       {
         "id": "release-the-record",
-        "name": "Complete application above its imprint",
-        "why": "Read the actual order of the supplied form first and leave the administrative label at the lower edge.",
+        "name": "Application with a filing line",
+        "why": "Group the section and answers near the left return and put a filing line after the final answer.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 101,
-              "y": 84,
-              "w": 83,
-              "h": 20
-            },
-            "align": "right"
+              "x": 21,
+              "y": 13,
+              "w": 160,
+              "h": 16
+            }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 21,
-              "y": 9,
+              "y": 32,
               "w": 160,
-              "h": 68
+              "h": 56
             }
           },
           {
             "id": "application-rule",
             "box": {
               "x": 21,
-              "y": 80,
+              "y": 93,
               "w": 160,
               "h": 1
             }

@@ -26,11 +26,11 @@ The expected block texts, labels, and beats are stored beside each sample's raw 
 | Carbon Season | 30 | 386 | 0 | 0 |
 | Juniper and the Weather Wardrobe | 26 | 382 | 0 | 0 |
 | Night Shift at the Spare Sky | 31 | 469 | 0 | 0 |
-| The Pool at Six | 25 | 367 | 0 | 0 |
+| The Pool at Six | 25 | 371 | 0 | 0 |
 | The Second First Course | 26 | 359 | 0 | 0 |
-| The Tide Has a Timetable | 38 | 482 | 0 | 0 |
+| The Tide Has a Timetable | 38 | 483 | 0 | 0 |
 | The Window for Exceptions | 31 | 366 | 0 | 0 |
-| **Total** | **231** | **3,195** | **0** | **0** |
+| **Total** | **231** | **3,200** | **0** | **0** |
 
 ## Share codes
 

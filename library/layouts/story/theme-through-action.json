@@ -3,10 +3,10 @@
   "family": "story",
   "name": "What the choice means",
   "beat": "themes",
-  "purpose": "A long, low text line sits in a bare field.",
+  "purpose": "Let one supplied thought carry the page, with a small tag to identify the subject.",
   "rationale": {
     "beat": "Use when a specific action shows what the film is about beneath the plot.",
-    "why_this_composition": "A long, low text line sits in a bare field. The empty upper half lets a theme arrive after the events that earned it.",
+    "why_this_composition": "The author’s argument sets the scale and measure. A small section tag sits near its first line.",
     "use_when": "Use when a specific action shows what the film is about beneath the plot.",
     "avoid_when": "Avoid a string of abstract words.",
     "pairs_with": [
@@ -36,20 +36,20 @@
   "tags": [
     "story"
   ],
-  "soul": "The page waits to make its point until the reader reaches the lower half.",
+  "soul": "The page gives the author’s argument the room usually given to a title.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "role": "label",
+      "color": "ink-muted",
       "box": {
-        "x": 8,
-        "y": 13,
-        "w": 160,
-        "h": 12
+        "x": 20,
+        "y": 35,
+        "w": 109,
+        "h": 6
       },
       "align": "left",
       "anchor": "top",
@@ -68,10 +68,10 @@
       "role": "quote",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 51,
-        "w": 167,
-        "h": 43
+        "x": 20,
+        "y": 42,
+        "w": 109,
+        "h": 60
       },
       "align": "left",
       "anchor": "top",
@@ -89,7 +89,7 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the section tag close to the first line and let the author’s argument lead.",
     "arrangements": [
       {
         "id": "reading-edge",
@@ -100,18 +100,18 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 13,
+              "w": 151,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 143,
-              "h": 64
+              "y": 21,
+              "w": 151,
+              "h": 80
             }
           }
         ]
@@ -124,44 +124,44 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 31,
+              "y": 29,
+              "w": 126,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 143,
-              "h": 59
+              "x": 31,
+              "y": 37,
+              "w": 126,
+              "h": 65
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Tag in the margin",
+        "why": "Keep the section tag beside the first line so the argument reads as a continuous thought.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
+              "y": 35,
               "w": 42,
-              "h": 32
+              "h": 12
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 54,
+              "y": 31,
+              "w": 130,
+              "h": 71
             }
           }
         ]
@@ -174,50 +174,50 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 13,
-              "w": 176,
-              "h": 15
+              "x": 16,
+              "y": 29,
+              "w": 160,
+              "h": 6
             },
             "align": "center",
-            "anchor": "center"
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 15,
-              "y": 31,
-              "w": 162,
-              "h": 70
+              "x": 16,
+              "y": 37,
+              "w": 160,
+              "h": 65
             },
             "align": "center",
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "theme-in-a-standing-column",
-        "name": "Theme in a standing column",
-        "why": "Keep the complete thought in an upright field beside a brief title when the tone is more reflective than declarative.",
+        "name": "A standing column for the argument",
+        "why": "Give a reflective argument a taller measure and carry its tag at the same reading edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 50,
-              "h": 28
+              "x": 66,
+              "y": 18,
+              "w": 118,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 68,
-              "y": 12,
-              "w": 116,
-              "h": 91
+              "x": 66,
+              "y": 26,
+              "w": 118,
+              "h": 76
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       }

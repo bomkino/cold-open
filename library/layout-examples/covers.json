@@ -282,7 +282,8 @@
     "sample": "juniper-and-the-weather-wardrobe",
     "copy": {
       "film-title": {
-        "block": "raw-title"
+        "block": "raw-title",
+        "text": "Juniper\nand the Weather Wardrobe"
       }
     },
     "pictures": {}

@@ -151,8 +151,8 @@
     {
       "id": "festival",
       "beat": "festival",
-      "text": "Proposed festival program: narrative shorts. Screening version: 12 minutes, English, with open-caption and audio-described versions planned. Premiere status: available. A technical run with the venue will confirm the quiet at the last valve turn is audible.",
-      "words": 36
+      "text": "Proposed festival program: narrative shorts. Screening version: 12 minutes, English, with open-caption and audio-described versions planned. Screening history: No public screenings. Premiere status: World premiere uncommitted. A technical run with the venue will confirm the quiet at the last valve turn is audible.",
+      "words": 43
     },
     {
       "id": "grant",
@@ -161,7 +161,7 @@
       "words": 33
     }
   ],
-  "raw": "Title: The Pool at Six\n\nmaybe begin with the lost and found laid out like evidence. I keep trying to cut that bit with the sock.\n\nOn the last morning of a public pool,\na cleaner has twelve minutes\nto give her brother the swim she owes him.\n\nDirector's note\nMara would sooner keep a bad key than ask anyone for help. I want the first underwater shot to be someone else’s idea.\n\nSynopsis: On Mara’s last shift at Brookstep, Ludo arrives in his trunks. Her brother swims the length and asks her to come in. Rory, the guard, and Penn, the locksmith, join them.\n\nFinal action: Then Mara cuts the pool’s pump.\n\nFacts: Short / 12 minutes / drama / revised script / microbudget / pool and bus stop.\n\nMARA (50s), cleaner. She keeps rolling up her sleeves long after they're dry.\n\nLUDO (50s), brother, wears a stopped watch right through the last scene.\n\nRORY (19), final guard, brought a towel in case.\n\nPENN (40s), has a new lock in the cab; try him asking if anyone wants to go first.\n\nINT. BROOKSTEP POOL - BEFORE DAWN\n\nMara counts four towels on the bench. Ludo sits on the starting block.\n\nLUDO\nI can wait.\n\nMara takes the padlock off the ladder.\n\nRelationships: It's the brother who offers the lesson. Rory and Penn are the two people their pride doesn't work on.\n\nTone: Funny enough to see the ridiculous sock,\nquiet enough to hold on the empty starting block.\n\nWorld: Brookstep never got a new sign. The lockers kept their painted letters.\n\nThemes: Who gets to have a key and who has to surrender one.\n\nSound: Hold the pump under the last scene until the valve shuts all the way.\n\nVisual references: Thin green overhead lights in water. First amber at the bus stop.\n\nWhy now: The neighborhood will be told capacity exists elsewhere. I want to show what else a place can hold.\n\nComps: The Empty Changing Room for distance, Morning Rota for the last working minute. Made-up comparisons.\n\nThe ask: Producer and pool access for a morning. Start with rehearsal before putting a camera in the water.\n\nTeam: Writer and director, short film producer, sound lead with a pool recording plan.\n\nContact: pool-at-six@example.com\n\nFestival: Narrative shorts, captioned version planned, premiere available.\n\nGrant: Cover rehearsal, safety supervision and captions.",
+  "raw": "Title: The Pool at Six\n\nmaybe begin with the lost and found laid out like evidence. I keep trying to cut that bit with the sock.\n\nOn the last morning of a public pool,\na cleaner has twelve minutes\nto give her brother the swim she owes him.\n\nDirector's note\nMara would sooner keep a bad key than ask anyone for help. I want the first underwater shot to be someone else’s idea.\n\nSynopsis: On Mara’s last shift at Brookstep, Ludo arrives in his trunks. Her brother swims the length and asks her to come in. Rory, the guard, and Penn, the locksmith, join them.\n\nFinal action: Then Mara cuts the pool’s pump.\n\nFacts: Short / 12 minutes / drama / revised script / microbudget / pool and bus stop.\n\nMARA (50s), cleaner. She keeps rolling up her sleeves long after they're dry.\n\nLUDO (50s), brother, wears a stopped watch right through the last scene.\n\nRORY (19), final guard, brought a towel in case.\n\nPENN (40s), has a new lock in the cab; try him asking if anyone wants to go first.\n\nINT. BROOKSTEP POOL - BEFORE DAWN\n\nMara counts four towels on the bench. Ludo sits on the starting block.\n\nLUDO\nI can wait.\n\nMara takes the padlock off the ladder.\n\nRelationships: It's the brother who offers the lesson. Rory and Penn are the two people their pride doesn't work on.\n\nTone: Funny enough to see the ridiculous sock,\nquiet enough to hold on the empty starting block.\n\nWorld: Brookstep never got a new sign. The lockers kept their painted letters.\n\nThemes: Who gets to have a key and who has to surrender one.\n\nSound: Hold the pump under the last scene until the valve shuts all the way.\n\nVisual references: Thin green overhead lights in water. First amber at the bus stop.\n\nWhy now: The neighborhood will be told capacity exists elsewhere. I want to show what else a place can hold.\n\nComps: The Empty Changing Room for distance, Morning Rota for the last working minute. Made-up comparisons.\n\nThe ask: Producer and pool access for a morning. Start with rehearsal before putting a camera in the water.\n\nTeam: Writer and director, short film producer, sound lead with a pool recording plan.\n\nContact: pool-at-six@example.com\n\nFestival: Narrative shorts. No public screenings. World premiere uncommitted. Captioned version planned.\n\nGrant: Cover rehearsal, safety supervision and captions.",
   "rawExpected": [
     {
       "id": "raw-title",
@@ -327,8 +327,8 @@
     {
       "id": "raw-festival",
       "beat": "festival",
-      "text": "Narrative shorts, captioned version planned, premiere available.",
-      "words": 7,
+      "text": "Narrative shorts. No public screenings. World premiere uncommitted. Captioned version planned.",
+      "words": 11,
       "label": "Festival"
     },
     {

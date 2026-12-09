@@ -3,17 +3,17 @@
   "family": "spares",
   "name": "Start here before you edit",
   "beat": "other-notes",
-  "purpose": "Give a collaborator the editing checks and make the removable handoff instruction easy to see.",
+  "purpose": "Give a collaborator the editing checks, the hand-edit gradient recipe and the export reminder.",
   "rationale": {
     "beat": "Hand the deck to an editor who will update pictures, check facts, and export a clean copy.",
-    "why_this_composition": "The editing instructions form one readable passage. A contrasting field carries the single action that belongs at export time.",
+    "why_this_composition": "Set project checks and the gradient recipe in their own reading fields so both survive an edit. A contrasting field carries the single action that belongs at export time.",
     "use_when": "This page stays in a working copy shared with a co-editor or filmmaker.",
     "avoid_when": "Move notes into the working file before the deck goes to a producer or programmer.",
     "pairs_with": [
       "spare-blank-grid",
       "notes-for-the-maker"
     ],
-    "teaches": "Keep sources attached. Check type over pictures after changing the crop and remove the working page before export.",
+    "teaches": "Place a dark-to-transparent gradient between the picture and type. Put the darker end behind the words and recheck contrast. Remove the handoff page before export.",
     "precedent": [
       "codex/PRECEDENTS.md#structure-and-copy",
       "codex/PRECEDENTS.md#pictures"
@@ -73,16 +73,38 @@
         "x": 8,
         "y": 33,
         "w": 94,
-        "h": 67
+        "h": 27
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 93,
+        "maxWords": 62,
         "placeholder": "Give the editor the exact stills, facts, credits, and crops to check.",
-        "example": "Replace the sample stills. Check that names, figures, and image credits are correct. For text over a picture, place a dark-to-transparent gradient between the picture and the type. Test the contrast where the picture is lightest. Keep your source notes in the working file.",
+        "example": "Replace the sample stills. Check that names, figures, and image credits are correct. Keep the source notes with the working file.",
         "caveat": "Keep source notes in the working copy and verify the edited deck before export."
+      }
+    },
+    {
+      "type": "text",
+      "id": "gradient-recipe",
+      "beat": "gradient-recipe",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 65,
+        "w": 94,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 42,
+        "placeholder": "For text over a still, place a dark-to-transparent gradient between the picture and the type. Put the darker end behind the words. Recheck contrast after changing the crop.",
+        "example": "For text over a still, place a dark-to-transparent gradient between the picture and the type. Put the darker end behind the words. Recheck contrast after changing the crop.",
+        "caveat": "Test the lightest part of the picture under the words at export size, and adjust the crop or gradient if it hurts legibility."
       }
     },
     {
@@ -150,9 +172,9 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 28,
-              "w": 171,
-              "h": 50
+              "y": 29,
+              "w": 73,
+              "h": 47
             }
           },
           {
@@ -171,6 +193,15 @@
               "y": 84,
               "w": 164,
               "h": 14
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 89,
+              "y": 29,
+              "w": 94,
+              "h": 47
             }
           }
         ]
@@ -194,7 +225,7 @@
             "box": {
               "x": 17,
               "y": 56,
-              "w": 154,
+              "w": 70,
               "h": 47
             }
           },
@@ -214,6 +245,15 @@
               "y": 33,
               "w": 160,
               "h": 15
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 95,
+              "y": 56,
+              "w": 83,
+              "h": 47
             }
           }
         ]
@@ -238,7 +278,7 @@
               "x": 60,
               "y": 32,
               "w": 124,
-              "h": 70
+              "h": 25
             }
           },
           {
@@ -257,6 +297,15 @@
               "y": 38,
               "w": 37,
               "h": 35
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 60,
+              "y": 63,
+              "w": 124,
+              "h": 39
             }
           }
         ]
@@ -280,8 +329,8 @@
             "box": {
               "x": 8,
               "y": 42,
-              "w": 167,
-              "h": 61
+              "w": 76,
+              "h": 57
             }
           },
           {
@@ -300,6 +349,15 @@
               "y": 13,
               "w": 57,
               "h": 19
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 94,
+              "y": 42,
+              "w": 90,
+              "h": 57
             }
           }
         ]
@@ -321,10 +379,10 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 36,
+              "x": 24,
               "y": 46,
-              "w": 145,
-              "h": 57
+              "w": 153,
+              "h": 21
             }
           },
           {
@@ -343,6 +401,15 @@
               "y": 15,
               "w": 64,
               "h": 21
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 54,
+              "y": 71,
+              "w": 123,
+              "h": 31
             }
           }
         ]
@@ -366,8 +433,8 @@
             "box": {
               "x": 8,
               "y": 31,
-              "w": 98,
-              "h": 72
+              "w": 170,
+              "h": 25
             }
           },
           {
@@ -386,6 +453,15 @@
               "y": 76,
               "w": 60,
               "h": 21
+            }
+          },
+          {
+            "id": "gradient-recipe",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 96,
+              "h": 41
             }
           }
         ]

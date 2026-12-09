@@ -44,7 +44,7 @@
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "caption",
       "color": "ink",
       "box": {
         "x": 8,
@@ -66,13 +66,13 @@
       "type": "text",
       "id": "main-copy",
       "beat": "ask",
-      "role": "subtitle",
+      "role": "title",
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 31,
+        "y": 28,
         "w": 171,
-        "h": 31
+        "h": 39
       },
       "align": "left",
       "anchor": "top",
@@ -100,7 +100,7 @@
       "type": "text",
       "id": "next-step",
       "beat": "next-step",
-      "role": "caption",
+      "role": "body",
       "color": "ink",
       "box": {
         "x": 8,
@@ -129,7 +129,7 @@
       false,
       true
     ],
-    "rule": "The secondary action must read below and at a smaller role than the primary request.",
+    "rule": "Give the commitment the larger type and the first reading position. Set the smaller action where the reader can find it on a second pass.",
     "arrangements": [
       {
         "id": "two-asks-sides",
@@ -141,25 +141,25 @@
             "box": {
               "x": 8,
               "y": 31,
-              "w": 105,
+              "w": 116,
               "h": 66
             }
           },
           {
             "id": "ask-rule",
             "box": {
-              "x": 121,
+              "x": 128,
               "y": 33,
               "w": 1,
-              "h": 64
+              "h": 51
             }
           },
           {
             "id": "next-step",
             "box": {
-              "x": 131,
+              "x": 135,
               "y": 42,
-              "w": 53,
+              "w": 49,
               "h": 46
             }
           }
@@ -183,9 +183,9 @@
             "id": "main-copy",
             "box": {
               "x": 25,
-              "y": 34,
-              "w": 142,
-              "h": 29
+              "y": 27,
+              "w": 145,
+              "h": 39
             }
           },
           {
@@ -205,6 +205,226 @@
               "w": 145,
               "h": 21
             }
+          }
+        ]
+      },
+      {
+        "id": "two-asks-on-one-reading-edge",
+        "name": "Two actions on one reading edge",
+        "why": "Keep both actions on one reading edge when the first commitment needs more than a sentence. The heading stays in the margin, and the rule divides only the two actions.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 48,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 64,
+              "y": 16,
+              "w": 120,
+              "h": 46
+            }
+          },
+          {
+            "id": "ask-rule",
+            "box": {
+              "x": 64,
+              "y": 65,
+              "w": 120,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-step",
+            "box": {
+              "x": 64,
+              "y": 74,
+              "w": 112,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-asks-under-a-running-head",
+        "name": "Two decisions under a running head",
+        "why": "Give the heading its own line across the page. The wider request begins at the left edge and the lower action has a shorter reading measure beside it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 176,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 37,
+              "w": 120,
+              "h": 61
+            }
+          },
+          {
+            "id": "ask-rule",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-step",
+            "box": {
+              "x": 135,
+              "y": 51,
+              "w": 49,
+              "h": 44
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-asks-in-a-hand-off",
+        "name": "Read the ask, then take the step",
+        "why": "The primary request reads from the heading down. A lower, ruled handoff makes the first practical action easy to find after the request has been read.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 128,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 131,
+              "h": 46
+            }
+          },
+          {
+            "id": "ask-rule",
+            "box": {
+              "x": 89,
+              "y": 74,
+              "w": 1,
+              "h": 22
+            }
+          },
+          {
+            "id": "next-step",
+            "box": {
+              "x": 98,
+              "y": 75,
+              "w": 86,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-asks-return-to-the-margin",
+        "name": "Take the next step back at the margin",
+        "why": "Keep the decision beside the heading and put the smaller action back on the left below a full-width rule. Use it when the action should be easy to point to in a meeting.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 53,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 65,
+              "y": 15,
+              "w": 119,
+              "h": 54
+            }
+          },
+          {
+            "id": "ask-rule",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-step",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 122,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-asks-at-the-end-of-a-meeting",
+        "name": "A short request with a closing action",
+        "why": "Give a brief spoken request the center of the page. Close with a compact second line that someone can read back at the end of a meeting.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 10,
+              "w": 140,
+              "h": 10
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 30,
+              "y": 25,
+              "w": 132,
+              "h": 46
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "ask-rule",
+            "box": {
+              "x": 71,
+              "y": 75,
+              "w": 50,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-step",
+            "box": {
+              "x": 42,
+              "y": 83,
+              "w": 108,
+              "h": 16
+            },
+            "align": "center",
+            "anchor": "center"
           }
         ]
       }
