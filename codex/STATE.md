@@ -14,7 +14,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
 - Run ends: 2026-12-10 06:04:02 UTC
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
-- Push works: (Phase 0)
+- Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
 - Machine: Node 24.22.3, Python 3.12.14, 4 CPU quota, 16 GiB memory, 29 GiB free. Four helpers at once.
 - Network: GitHub, npm, Google Fonts, Canva SDK docs, and Wikimedia Commons returned HTTP 200.
@@ -27,17 +27,17 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 0.6: Test the overnight branch push.
+- 2.1–2.5: Build the canvas, role tokens and six schemas while Phase 1 and Phase 3 helpers work.
 
 ## Phases
 
-- [ ] **0. Set up and look around** (Sol xhigh)
+- [x] **0. Set up and look around** (Sol xhigh)
   - [x] 0.1 Read and record RUN_START
   - [x] 0.2 Setup report and machine
   - [x] 0.3 Toolchain and scripts
   - [x] 0.4 Browser proven
   - [x] 0.5 Internet tested
-  - [ ] 0.6 Git and push tested
+  - [x] 0.6 Git and push tested
   - [x] 0.7 Helpers tested (which route works, which model answered)
   - [x] 0.8 Image generation tested (tool, time per picture)
 - [ ] **1. Hunt references** (Sol xhigh)
@@ -98,6 +98,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 18:08 UTC · 0.3 · `npm run check`, `npm run site`, `npm run assets` succeeded; first smoke test passed and the asset command is ready to register generators.
 - 2026-12-09 18:08 UTC · 0.4 · Headless Chromium wrote a PNG of the test page, opened and inspected in the workspace.
 - 2026-12-09 18:08 UTC · 0.5 · Verified HTTP 200 from all five service origins.
+
+- 2026-12-09 18:09 UTC · 0.6 · Push succeeded for `944a005` on `codex/overnight-1`.
 
 ## Blocked
 
