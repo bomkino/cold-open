@@ -1,0 +1,100 @@
+{
+  "id": "logline-obstacle",
+  "family": "openers",
+  "name": "The obstacle in frame",
+  "beat": "logline",
+  "purpose": "An unbroken sentence stops at a narrow gutter.",
+  "rationale": {
+    "beat": "Use with one place or object the reader needs to recognize before the scene starts.",
+    "why_this_composition": "An unbroken sentence stops at a narrow gutter. The wide frame facing it puts the physical obstacle within sight.",
+    "use_when": "Use with one place or object the reader needs to recognize before the scene starts.",
+    "avoid_when": "Avoid if the only picture is a portrait without the obstacle.",
+    "pairs_with": [
+      "logline-quiet"
+    ],
+    "teaches": "Keep the whole sentence together, including its stakes.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers"
+  ],
+  "soul": "The copy ends at the same barrier the character has to cross.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "logline",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 14,
+        "w": 77,
+        "h": 73
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 45,
+        "placeholder": "Name the person, the action, and what stops them.",
+        "example": "On the last morning of a pool, its cleaner has twelve minutes to let her brother swim.",
+        "caveat": "Keep the whole sentence together, including its stakes."
+      }
+    },
+    {
+      "type": "image",
+      "id": "obstacle",
+      "box": {
+        "x": 94,
+        "y": 9,
+        "w": 90,
+        "h": 90
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The practical obstacle in its location, with no titles or labels."
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The image remains in the neighboring column group."
+  }
+}

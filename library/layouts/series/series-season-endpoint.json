@@ -1,0 +1,123 @@
+{
+  "id": "series-season-endpoint",
+  "family": "series",
+  "name": "A season with an endpoint",
+  "beat": "episode",
+  "purpose": "Show how a finite run arrives at one irreversible outcome.",
+  "rationale": {
+    "beat": "A limited series accumulates changes toward an ending it cannot walk back.",
+    "why_this_composition": "The earlier action stays high left. The concluding episode starts along a lower line and reads to the full right margin without room for another beat.",
+    "use_when": "Use once an authored season outline has a settled ending.",
+    "avoid_when": "Use the future-seasons page when the author has planned a return after the first endpoint.",
+    "pairs_with": [
+      "series-episode-ledger",
+      "story-ending-revealed"
+    ],
+    "teaches": "Preserve the final outcome and the distinction between what resolves and what stays open.",
+    "precedent": [
+      "FD-05",
+      "FD-11"
+    ]
+  },
+  "deckTypes": [
+    "limited-series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series",
+    "episode"
+  ],
+  "soul": "The second passage occupies the final edge so the season cannot appear to continue by default.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 170,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "The season’s endpoint",
+        "example": "The season’s endpoint",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "accumulation",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 25,
+        "w": 118,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 59,
+        "placeholder": "Summarize the events that make the ending unavoidable.",
+        "example": "Noll brings the original survey, a folded sheet gone soft at the corners. The makers of the new street agreed to build for the families on the autumn count and ignored the ones who returned under the winter arrangements. Mera asks for a hearing on the new street, while the houses still have numbers anyone can change.",
+        "caveat": "Use the real season progression, including any supplied dates."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "final-threshold",
+      "box": {
+        "x": 52,
+        "y": 61,
+        "w": 132,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "irreversible-outcome",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 52,
+        "y": 66,
+        "w": 132,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 66,
+        "placeholder": "Describe the endpoint and what can no longer return to its first state.",
+        "example": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree. When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it. The reservoir begins to fill in the distance. At the end the former neighbors ask someone to read their names once more.",
+        "caveat": "Preserve the actual resolution. Leave any named uncertainty in place."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Keep the final account on the terminal reading edge, even when the buildup expands."
+  }
+}

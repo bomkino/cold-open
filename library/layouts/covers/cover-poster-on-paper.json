@@ -1,0 +1,102 @@
+{
+  "id": "cover-poster-on-paper",
+  "family": "covers",
+  "name": "Poster on paper",
+  "beat": "cover",
+  "purpose": "Let a finished image carry its native composition with an editable title nearby.",
+  "rationale": {
+    "beat": "Let a finished image carry its native composition with an editable title nearby.",
+    "why_this_composition": "The entire portrait key art stays centered in a large paper field. The independent title drops from its lower edge down the same central axis.",
+    "use_when": "One piece of finished vertical key art exists in a clean, unlettered version.",
+    "avoid_when": "The file already contains the project’s name or has a border that the filmmaker expects to trim.",
+    "pairs_with": [
+      "spare-single-frame",
+      "creator-open-letter",
+      "look-contact-pair"
+    ],
+    "teaches": "Use original unlettered art with all four edges intact. Leave the name editable below.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: Poster on paper"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "poster-led",
+    "contained-art",
+    "portrait-format"
+  ],
+  "soul": "The paper is a mat for the art and the type is a line outside the artwork.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "unlettered-poster",
+      "box": {
+        "x": 74,
+        "y": 8,
+        "w": 44,
+        "h": 66
+      },
+      "aspect": 0.6666666666666666,
+      "align": "center",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Place the original portrait key art without its title, logos or billing. Preserve the full composition including the top and bottom edges."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 74,
+        "y": 76,
+        "w": 44,
+        "h": 24
+      },
+      "align": "center",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "Juniper and the\nWeather Wardrobe",
+        "caveat": "Use the official name only. With tall art, a shorter line or two deliberate title lines will sit best."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      0.6,
+      0.6666666666666666,
+      0.75,
+      0.8
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "rule": "Contain the artwork at every ratio. Hold the same center line and reserve the complete title area beneath it."
+  }
+}

@@ -85,6 +85,10 @@
         "availability": {
           "type": "string",
           "minLength": 1
+        },
+        "previewFamily": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "required": [

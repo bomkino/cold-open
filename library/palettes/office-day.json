@@ -1,0 +1,94 @@
+{
+  "id": "office-day",
+  "name": "Office day",
+  "purpose": "Daylight white and an office-supply orange. A quick change reads clearly against a neutral scene.",
+  "genres": [
+    "comedy"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.98,
+        0.015,
+        104
+      ],
+      "ink": [
+        0.175,
+        0.023200000000000002,
+        210
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        210
+      ],
+      "accent": [
+        0.44,
+        0.15,
+        40
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        104
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        210
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        104
+      ],
+      "rule": [
+        0.67,
+        0.02025,
+        210
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.029,
+        210
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        104
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        104
+      ],
+      "accent": [
+        0.8,
+        0.15,
+        40
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        210
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        210
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        104
+      ],
+      "rule": [
+        0.51,
+        0.044,
+        210
+      ]
+    }
+  }
+}

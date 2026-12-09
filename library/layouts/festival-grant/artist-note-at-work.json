@@ -1,0 +1,118 @@
+{
+  "id": "artist-note-at-work",
+  "family": "festival-grant",
+  "name": "Artist statement",
+  "beat": "creator-note",
+  "purpose": "The author’s words fill the upper half and a small contained frame carries one actual working material below.",
+  "rationale": {
+    "beat": "Use when the application asks about practice or point of view across work.",
+    "why_this_composition": "The author’s words fill the upper half and a small contained frame carries one actual working material below. The artist’s method can be read before a project image sets a mood.",
+    "use_when": "Use when the application asks about practice or point of view across work.",
+    "avoid_when": "Avoid using a mood board in place of an artist’s statement.",
+    "pairs_with": [
+      "festival-with-field",
+      "grant-purpose-field"
+    ],
+    "teaches": "Answer the application’s actual question before extending into biography.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "festival-grant"
+  ],
+  "soul": "The page ends on something made by the same hands who wrote the statement.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 11,
+        "w": 170,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Artist statement",
+        "example": "Artist statement",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "creator-note",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 32,
+        "w": 171,
+        "h": 48
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 125,
+        "placeholder": "Connect your practice to one specific choice in the film.",
+        "example": "I keep the setup small enough to watch a room become occupied.",
+        "caveat": "Answer the application’s actual question before extending into biography."
+      }
+    },
+    {
+      "type": "image",
+      "id": "working-material",
+      "box": {
+        "x": 123,
+        "y": 84,
+        "w": 61,
+        "h": 16
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A small contained detail of original production material."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.85,
+      2.39
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Leave the statement its full reading width and treat the image as supporting material."
+  }
+}

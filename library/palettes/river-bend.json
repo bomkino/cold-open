@@ -1,0 +1,94 @@
+{
+  "id": "river-bend",
+  "name": "River bend",
+  "purpose": "Cold blue water with the warmer green of a distant bank. Useful for open terrain and weather.",
+  "genres": [
+    "adventure"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.95,
+        0.035,
+        218
+      ],
+      "ink": [
+        0.175,
+        0.0352,
+        211
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        211
+      ],
+      "accent": [
+        0.41,
+        0.11,
+        144
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        218
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        211
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        218
+      ],
+      "rule": [
+        0.67,
+        0.04725000000000001,
+        211
+      ]
+    },
+    "night": {
+      "paper": [
+        0.21,
+        0.044,
+        211
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        218
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        218
+      ],
+      "accent": [
+        0.75,
+        0.11,
+        144
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        211
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        211
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        218
+      ],
+      "rule": [
+        0.51,
+        0.059,
+        211
+      ]
+    }
+  }
+}

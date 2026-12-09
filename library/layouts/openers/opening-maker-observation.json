@@ -1,0 +1,118 @@
+{
+  "id": "opening-maker-observation",
+  "family": "openers",
+  "name": "What the maker noticed",
+  "beat": "creator-note",
+  "purpose": "Introduce a point of view through one physical observation.",
+  "rationale": {
+    "beat": "A single familiar detail explains why this filmmaker sees the story this way.",
+    "why_this_composition": "The note keeps its full left reading column. A smaller frame shares its top edge so the first observation can be checked in the picture as the thought develops.",
+    "use_when": "Use when a filmmaker can show the particular object, gesture or sightline they describe.",
+    "avoid_when": "Use a signed letter when there is no cleared picture of the observation.",
+    "pairs_with": [
+      "creator-open-letter",
+      "story-theme-cost"
+    ],
+    "teaches": "Describe what you noticed and how it changed your choice about the film.",
+    "precedent": [
+      "FD-01",
+      "PS-07"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers",
+    "creator-note"
+  ],
+  "soul": "The picture sits beside the first sentence like the thing that made the filmmaker stop.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "What the maker noticed",
+        "example": "What the maker noticed",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "observed-detail",
+      "beat": "creator-note",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 99,
+        "h": 59
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 104,
+        "placeholder": "Start with something you noticed. Explain how it tells you where to put the audience.",
+        "example": "The sky on the night shift should qualify as somebody's industrial equipment. Give it the unglamorous problems that follow. A technician brings a warm drink to her console. She knows what her view is supposed to do. Let us sit close enough to see that view knock on a door she's walked past her whole life.",
+        "caveat": "Say what you observed directly. Label a stand-in as a visual reference."
+      }
+    },
+    {
+      "type": "image",
+      "id": "maker-detail",
+      "box": {
+        "x": 113,
+        "y": 31,
+        "w": 71,
+        "h": 58
+      },
+      "aspect": 1.33,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the concrete thing or sightline from the first sentence in the note."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1,
+      1.33,
+      1.66
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the observation close to its frame and the entire note together."
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "animated-size-at-a-glance",
+  "family": "animation",
+  "name": "The action sets scale",
+  "beat": "style-frame",
+  "purpose": "Show the amount of reach or space an action needs in an animated world.",
+  "rationale": {
+    "beat": "Show the amount of reach or space an action needs in an animated world.",
+    "why_this_composition": "A long original view is low in the composition, so that the shared standing line can anchor the page. The explanatory sentence and brief title occupy the open paper above.",
+    "use_when": "One picture can keep a character, an element they use, and a familiar size reference in frame.",
+    "avoid_when": "Perspective in a beauty shot may imply a scale that the design sheet does not establish.",
+    "pairs_with": [
+      "animated-motion-contact",
+      "style-frame-action"
+    ],
+    "teaches": "Say what the scale allows the character to reach, lift or hide behind in the representative action.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "animation",
+    "style-frame",
+    "scale",
+    "reach"
+  ],
+  "soul": "The picture measures the world with a body doing something.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 82,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Scale and reach",
+        "example": "Scale and reach",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "style-frame",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 25,
+        "w": 165,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 61,
+        "placeholder": "Name the action that lets the audience judge the size.",
+        "example": "The child cannot reach the latch with both feet on the floor. The smallest coat behind the door is the same length as her arm.",
+        "caveat": "Use whole original artwork. Give a numeric dimension only if it was designed or measured."
+      }
+    },
+    {
+      "type": "image",
+      "id": "full-body-scale",
+      "box": {
+        "x": 8,
+        "y": 53,
+        "w": 176,
+        "h": 49
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use a full film frame or design sheet showing the figure, object and standing plane together."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Keep the design drawing intact. The scale relation is part of the artwork rather than a new overlay."
+  }
+}

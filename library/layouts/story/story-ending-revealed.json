@@ -1,0 +1,117 @@
+{
+  "id": "story-ending-revealed",
+  "family": "story",
+  "name": "The last action",
+  "beat": "story",
+  "purpose": "Give the ending the time it takes to read the consequences.",
+  "rationale": {
+    "beat": "The reader needs a complete account of what happens after the climax.",
+    "why_this_composition": "The final scene runs to a bottom-aligned ending on a wide reading measure. A much smaller frame looks back at an object the character leaves behind.",
+    "use_when": "Use when a financier or collaborator needs to know how the story ends.",
+    "avoid_when": "For an explicit decision to withhold the ending, choose the withheld-ending page.",
+    "pairs_with": [
+      "story-decision-gap",
+      "story-ending-withheld"
+    ],
+    "teaches": "Keep the actual ending on the page, with one object that changes meaning by the last scene.",
+    "precedent": [
+      "FD-02",
+      "TD-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "The small frame shows the object that stays after the last person has gone.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 115,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "The last action",
+        "example": "The last action",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "outcome",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 101,
+        "h": 58
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 100,
+        "placeholder": "Tell the final action and what it leaves unresolved.",
+        "example": "On the bank, Keir watches the inspector turn his face away from morning. Tirren asks what to put on the incident sheet. Keir gives him his pen and reads the time from the wall clock. She reads her mentor's name aloud in the operations room that once called his death a drill. When the closure crew takes the desk away, she carries out the plant, leaving the tape in its machine.",
+        "caveat": "Give the outcome the writer supplied. Leave an open question open."
+      }
+    },
+    {
+      "type": "image",
+      "id": "what-remains",
+      "box": {
+        "x": 128,
+        "y": 44,
+        "w": 56,
+        "h": 48
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "One recognizable object or place as it appears in the closing scene."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1,
+      1.33,
+      1.66
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the smallest pictured thing aligned with the finish of the scene."
+  }
+}

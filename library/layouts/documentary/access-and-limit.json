@@ -1,0 +1,107 @@
+{
+  "id": "access-and-limit",
+  "family": "documentary",
+  "name": "Access and its limits",
+  "beat": "access",
+  "purpose": "A robust reading field gets the whole left half.",
+  "rationale": {
+    "beat": "Use when participation, permissions or accounts of access are still developing.",
+    "why_this_composition": "A robust reading field gets the whole left half. A narrow empty column sets a visible boundary at its edge that resembles the limit the maker has to state.",
+    "use_when": "Use when participation, permissions or accounts of access are still developing.",
+    "avoid_when": "Avoid treating an invitation or a meeting as permission to film.",
+    "pairs_with": [
+      "ethics-with-space",
+      "place-before-people"
+    ],
+    "teaches": "Distinguish agreements from permissions you have requested.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary"
+  ],
+  "soul": "The stated limit has space beside it instead of a photograph that overclaims it.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Access",
+        "example": "Access",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "limit-rule",
+      "box": {
+        "x": 144,
+        "y": 31,
+        "w": 1,
+        "h": 63
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "access",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 128,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 120,
+        "placeholder": "Say whom you can film, where, and under which conditions.",
+        "example": "The ferry crew has agreed to off-duty conversations. Filming while aboard still needs approval.",
+        "caveat": "Distinguish agreements from permissions you have requested."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

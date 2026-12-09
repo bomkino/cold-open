@@ -1,0 +1,131 @@
+{
+  "id": "look-hold-open-gate",
+  "family": "world-look",
+  "name": "People and the open gate",
+  "beat": "world",
+  "purpose": "Keep a person and a working space legible together in a 1.85 frame.",
+  "rationale": {
+    "beat": "Keep a person and a working space legible together in a 1.85 frame.",
+    "why_this_composition": "A left-hand frame is large enough that someone can be seen working inside it. The explanation starts near the height of their hands, a step off the image edge.",
+    "use_when": "A character’s relationship with the equipment, exit or person behind them is legible in a single shot.",
+    "avoid_when": "A tight reaction or a space with no readable action cannot answer the working relationship.",
+    "pairs_with": [
+      "look-lens-blocking",
+      "character-in-relation"
+    ],
+    "teaches": "Before choosing the frame, identify what must remain visible behind the person.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "world",
+    "hold",
+    "blocking"
+  ],
+  "soul": "The reader can look past the person while the page says what is at hand.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "working-frame",
+      "box": {
+        "x": 8,
+        "y": 17,
+        "w": 114,
+        "h": 76
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Frame somebody using the space. Leave their hands and the thing they act on inside the original image."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 126,
+        "y": 13,
+        "w": 58,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Working space",
+        "example": "Working space",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "world",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 126,
+        "y": 34,
+        "w": 58,
+        "h": 67
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 55,
+        "placeholder": "Name the work the viewer could understand from the frame.",
+        "example": "The attendant can reach the pool ladder without looking. To reach the light switch, she has to turn her back on the water.",
+        "caveat": "If the image is a location or blocking reference, say so in the source record."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.85
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Preserve 1.85 and the supporting room behind the performer in each chosen frame."
+  }
+}

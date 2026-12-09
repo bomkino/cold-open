@@ -1,0 +1,114 @@
+{
+  "id": "outreach-first-room",
+  "family": "documentary",
+  "name": "The first room",
+  "beat": "outreach",
+  "purpose": "A smaller frame anchors one end of the page.",
+  "rationale": {
+    "beat": "Use when you know at least one room the work should reach.",
+    "why_this_composition": "A smaller frame anchors one end of the page. There is room to the other side for the sequence of real prospective screenings.",
+    "use_when": "Use when you know at least one room the work should reach.",
+    "avoid_when": "Avoid using a recognizable venue photo to imply an invitation.",
+    "pairs_with": [
+      "impact-next-person",
+      "ask-with-room"
+    ],
+    "teaches": "State which screening plans are tentative.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary"
+  ],
+  "soul": "The first place is concrete enough to anchor the rest of the plan.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 11,
+        "w": 161,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Outreach",
+        "example": "Outreach",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "outreach",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 100,
+        "h": 60
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 96,
+        "placeholder": "Name one first audience and how you expect to reach it.",
+        "example": "Start with a harbor-side community screening, then offer accessible copies to local groups.",
+        "caveat": "State which screening plans are tentative."
+      }
+    },
+    {
+      "type": "image",
+      "id": "screening-room",
+      "box": {
+        "x": 117,
+        "y": 36,
+        "w": 67,
+        "h": 49
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "An unmarked room ready for a fictional film screening."
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "look-hold-single-threshold",
+  "family": "world-look",
+  "name": "One threshold",
+  "beat": "world",
+  "purpose": "Use an Academy frame for a boundary that one person must cross.",
+  "rationale": {
+    "beat": "Use an Academy frame for a boundary that one person must cross.",
+    "why_this_composition": "A tall central picture is held between two exposed paper edges. Its caption starts at the picture’s left edge and carries the specific rule of entry.",
+    "use_when": "The door, turnstile or counter itself is a complete unit of action and fits inside 1.33.",
+    "avoid_when": "A wide crossing or a second doorway beyond the crop would make the single threshold feel false.",
+    "pairs_with": [
+      "look-location-on-the-way",
+      "cover-room-and-threshold"
+    ],
+    "teaches": "Show both sides of the boundary and name the condition for crossing.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "world",
+    "hold",
+    "threshold"
+  ],
+  "soul": "The reader meets a single opening, at the scale at which a person can use it.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "threshold",
+      "box": {
+        "x": 46,
+        "y": 6,
+        "w": 100,
+        "h": 67
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Frame one complete opening and let both sides stay visible."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "world",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 46,
+        "y": 76,
+        "w": 138,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 51,
+        "placeholder": "Describe who can cross and under what condition.",
+        "example": "Everyone may come through the pool entrance while the clock is working. Only one person knows how to get out when it stops.",
+        "caveat": "Use an original or licensed frame and identify a proposed location as a reference."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "focals": [
+      [
+        0.5,
+        0
+      ],
+      [
+        0.5,
+        1
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the 1.33 composition intact with side paper visible. Move the hold vertically inside its well."
+  }
+}

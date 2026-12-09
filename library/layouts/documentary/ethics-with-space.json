@@ -1,0 +1,94 @@
+{
+  "id": "ethics-with-space",
+  "family": "documentary",
+  "name": "How participation works",
+  "beat": "ethics",
+  "purpose": "An extended prose box and an ordinary left anchor make the process easy to follow.",
+  "rationale": {
+    "beat": "Use for a plan about attribution, participation, withdrawal or archive use.",
+    "why_this_composition": "An extended prose box and an ordinary left anchor make the process easy to follow. The picture is deliberately absent so the page cannot imply consent.",
+    "use_when": "Use for a plan about attribution, participation, withdrawal or archive use.",
+    "avoid_when": "Avoid promises beyond the production process or permissions in place.",
+    "pairs_with": [
+      "access-and-limit"
+    ],
+    "teaches": "Verify local consent requirements outside the deck.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary"
+  ],
+  "soul": "The participant’s choices can be the strongest visual presence without a likeness.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 17,
+        "y": 13,
+        "w": 146,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Ethics",
+        "example": "Ethics",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "ethics",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 17,
+        "y": 34,
+        "w": 151,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 144,
+        "placeholder": "Say how a participant decides what the production may share.",
+        "example": "An off-camera conversation comes before any interview. Subjects can decline names and fixed locations.",
+        "caveat": "Verify local consent requirements outside the deck."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

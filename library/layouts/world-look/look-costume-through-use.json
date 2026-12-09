@@ -1,0 +1,147 @@
+{
+  "id": "look-costume-through-use",
+  "family": "world-look",
+  "name": "Clothes after the work",
+  "beat": "visual",
+  "purpose": "Show costume as changing evidence of what a person has done.",
+  "rationale": {
+    "beat": "Show costume as changing evidence of what a person has done.",
+    "why_this_composition": "A tall full-garment image takes up a narrow vertical field. The second crop sits well to its right at the height of the part that carries wear, leaving the rest for a note.",
+    "use_when": "A hem, seam, pocket or sleeve changes through an action the script follows.",
+    "avoid_when": "A standalone fashion reference gives little evidence about time or use.",
+    "pairs_with": [
+      "look-design-at-arm-length",
+      "character-in-relation"
+    ],
+    "teaches": "Name what the audience learns from a stain, repair, weight or posture.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "costume"
+  ],
+  "soul": "A complete garment and the part a character changes stay visible at once.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "whole-garment",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 65,
+        "h": 94
+      },
+      "aspect": 0.75,
+      "align": "left",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the complete garment, front or three-quarter view, with the hem, fasteners and fit intact."
+    },
+    {
+      "type": "image",
+      "id": "garment-is-changed",
+      "box": {
+        "x": 94,
+        "y": 9,
+        "w": 90,
+        "h": 42
+      },
+      "aspect": 1.85,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Frame the worn or wet edge after a specific action, leaving enough around it to identify the garment."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 94,
+        "y": 51,
+        "w": 90,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "After the work",
+        "example": "After the work",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 94,
+        "y": 67,
+        "w": 90,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 52,
+        "placeholder": "Explain what one visible change in the garment reveals.",
+        "example": "The trousers soak up water from the bottom. We see how long she has been standing on the submerged step before anyone asks.",
+        "caveat": "Call an unworn sample or dress study a reference. A pictured person implies neither casting nor attachment."
+      }
+    }
+  ],
+  "axes": {
+    "focals": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Keep a portrait aperture for the garment and a lateral view of its changed detail."
+  }
+}

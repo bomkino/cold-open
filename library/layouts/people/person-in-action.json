@@ -1,0 +1,118 @@
+{
+  "id": "person-in-action",
+  "family": "people",
+  "name": "A character at work",
+  "beat": "character",
+  "purpose": "Meet the character through the work they know how to do.",
+  "rationale": {
+    "beat": "A practiced action reveals the lead’s competence and a problem it cannot solve.",
+    "why_this_composition": "A full-height working frame keeps hands and tools in view. The profile starts near the lower edge beside it, after the reader has seen the action.",
+    "use_when": "Use when one physical task says more about the person than a neutral headshot.",
+    "avoid_when": "For an unseen character, use a supplied trace of them instead of a substitute likeness.",
+    "pairs_with": [
+      "person-without-a-face",
+      "character-in-relation"
+    ],
+    "teaches": "Name a practiced action and the choice it cannot make for the character.",
+    "precedent": [
+      "FD-01",
+      "PS-07"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "character"
+  ],
+  "soul": "The hands get the first look. The biography arrives where their work ends.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "working-frame",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 77,
+        "h": 108
+      },
+      "aspect": 0.71,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.78,
+        0.52
+      ],
+      "artDirection": "A cleared frame of the character working, with the performer near the right third. Keep the face, working hand and relevant tool in view."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 98,
+        "y": 15,
+        "w": 86,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "A character at work",
+        "example": "A character at work",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "character-profile",
+      "beat": "character",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 98,
+        "y": 41,
+        "w": 78,
+        "h": 52
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 73,
+        "placeholder": "Introduce the person through a task and a decision it cannot solve.",
+        "example": "Nell Serrit, 39, handles permits as if the exact right checkbox can make two strangers agree. She remembers the issue date of every local ordinance and nearly all her neighbors' birthdays. One of those skills has always been permitted at work.",
+        "caveat": "Keep the supplied name and details. The image shows the character or a labeled visual reference."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      0.67,
+      0.71,
+      0.74
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Retain the person’s hands and tool. Keep the profile in its own field."
+  }
+}

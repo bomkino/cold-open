@@ -1,0 +1,284 @@
+{
+  "id": "look-nine-frame-moodboard",
+  "family": "world-look",
+  "name": "The range of a world",
+  "beat": "visual",
+  "purpose": "Choose a reference frame that sets the boundaries for eight other images.",
+  "rationale": {
+    "beat": "Choose a reference frame that sets the boundaries for eight other images.",
+    "why_this_composition": "Two strips of four images hold opposite edges of the taste range. The bigger middle frame and the written boundary keep the extremes in proportion.",
+    "use_when": "You can contrast two real poles such as public and private, or worn and recently repaired.",
+    "avoid_when": "Nine unrelated pictures would make both strips feel interchangeable.",
+    "pairs_with": [
+      "look-color-permission",
+      "look-costume-through-use"
+    ],
+    "teaches": "Choose four distinct examples at each pole and one everyday frame that lets them belong to the same world.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "moodboard",
+    "reference-range"
+  ],
+  "soul": "The middle frame is where both extremes can plausibly happen.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "pole-a-place",
+      "box": {
+        "x": 8,
+        "y": 7,
+        "w": 41,
+        "h": 19
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "First pole, at the scale of a place."
+    },
+    {
+      "type": "image",
+      "id": "pole-a-person",
+      "box": {
+        "x": 53,
+        "y": 7,
+        "w": 41,
+        "h": 19
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "First pole, at a person’s working distance."
+    },
+    {
+      "type": "image",
+      "id": "pole-a-object",
+      "box": {
+        "x": 98,
+        "y": 7,
+        "w": 41,
+        "h": 19
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "First pole, expressed in an object."
+    },
+    {
+      "type": "image",
+      "id": "pole-a-surface",
+      "box": {
+        "x": 143,
+        "y": 7,
+        "w": 41,
+        "h": 19
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "First pole, expressed in a material or surface."
+    },
+    {
+      "type": "image",
+      "id": "shared-world",
+      "box": {
+        "x": 8,
+        "y": 29,
+        "w": 85,
+        "h": 49
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The ordinary, substantial shot that shows what both poles have in common."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 98,
+        "y": 28,
+        "w": 86,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "The range",
+        "example": "The range",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 98,
+        "y": 43,
+        "w": 86,
+        "h": 39
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 50,
+        "placeholder": "Name the two poles and one choice that binds them.",
+        "example": "The pool is civic in the wide shot and improvised at arm’s length. Everything repaired keeps its original color.",
+        "caveat": "Credit borrowed references and use stills you may reproduce in the deck."
+      }
+    },
+    {
+      "type": "image",
+      "id": "pole-b-place",
+      "box": {
+        "x": 8,
+        "y": 83,
+        "w": 41,
+        "h": 19
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Second pole, at the scale of a place."
+    },
+    {
+      "type": "image",
+      "id": "pole-b-person",
+      "box": {
+        "x": 53,
+        "y": 83,
+        "w": 41,
+        "h": 19
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Second pole, at a person’s working distance."
+    },
+    {
+      "type": "image",
+      "id": "pole-b-object",
+      "box": {
+        "x": 98,
+        "y": 83,
+        "w": 41,
+        "h": 19
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Second pole, expressed in an object."
+    },
+    {
+      "type": "image",
+      "id": "pole-b-surface",
+      "box": {
+        "x": 143,
+        "y": 83,
+        "w": 41,
+        "h": 19
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Second pole, expressed in a material or surface."
+    }
+  ],
+  "axes": {
+    "pictureCounts": [
+      9
+    ],
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "focals": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "rule": "Maintain both sets of four and the larger center example. The image order is semantic."
+  }
+}

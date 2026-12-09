@@ -1,0 +1,119 @@
+{
+  "id": "relationships-two-wants",
+  "family": "people",
+  "name": "What each person wants",
+  "beat": "relationships",
+  "purpose": "Two short rules at the margins leave the center available for a single relational paragraph.",
+  "rationale": {
+    "beat": "Use when the relationship is a real engine of decisions and conflict.",
+    "why_this_composition": "Two short rules at the margins leave the center available for a single relational paragraph. The opposing marks hint at a disagreement without drawing imaginary connections.",
+    "use_when": "Use when the relationship is a real engine of decisions and conflict.",
+    "avoid_when": "Avoid if a long cast list would obscure one central relationship.",
+    "pairs_with": [
+      "character-in-relation",
+      "story-before-dawn"
+    ],
+    "teaches": "Name collaborators only with their actual role and status.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people"
+  ],
+  "soul": "Two equal marks leave the power and the imbalance to the words.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "left-rule",
+      "box": {
+        "x": 8,
+        "y": 40,
+        "w": 12,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "shape",
+      "id": "right-rule",
+      "box": {
+        "x": 172,
+        "y": 40,
+        "w": 12,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 22,
+        "y": 12,
+        "w": 148,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Relationships",
+        "example": "Relationships",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "relationships",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 24,
+        "y": 33,
+        "w": 144,
+        "h": 60
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 130,
+        "placeholder": "Name the two people and the difference in what each wants.",
+        "example": "He wants the lesson he missed. She wants to finish a job without asking for help.",
+        "caveat": "Name collaborators only with their actual role and status."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

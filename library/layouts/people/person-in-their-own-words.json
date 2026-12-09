@@ -1,0 +1,110 @@
+{
+  "id": "person-in-their-own-words",
+  "family": "people",
+  "name": "How this person speaks",
+  "beat": "character",
+  "purpose": "Meet a character through a brief line and the action that gives it meaning.",
+  "rationale": {
+    "beat": "Distinct speech reveals something the character profile alone cannot show.",
+    "why_this_composition": "The utterance has a short independent measure and a large role. The complete authored profile stays wider below it, where it can explain the pressure behind the words.",
+    "use_when": "Use when the script supplies a short line attributable to this character.",
+    "avoid_when": "If no line has been written, use the action-led profile with the supplied prose.",
+    "pairs_with": [
+      "person-in-action",
+      "opening-attributed-voice"
+    ],
+    "teaches": "Preserve the exact line and make its speaker explicit.",
+    "precedent": [
+      "FD-14",
+      "TY-01"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "character"
+  ],
+  "soul": "The line sits high enough to be heard first, before the biography tells us why it sounds that way.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "character-line",
+      "beat": "character-utterance",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "w": 131,
+        "h": 39
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 39,
+        "placeholder": "Add one exact line with the speaker’s name.",
+        "example": "“Can somebody turn the light down?”\nIlven, fictional tunnel inspector",
+        "caveat": "Use the exact scripted words and supplied attribution."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "voice-to-profile",
+      "box": {
+        "x": 8,
+        "y": 56,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "speaker-profile",
+      "beat": "character",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 64,
+        "w": 147,
+        "h": 33
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 80,
+        "placeholder": "Give the whole profile and explain what it takes for this character to speak.",
+        "example": "Ilven Marric, 27, the last inspector inside, makes elaborate lunches he almost never finishes. His training taught him to keep his speech regular in an emergency. When Keir finds him, his first complete sentence is a request for somebody to turn the light down.",
+        "caveat": "Keep the character name with the profile. Use quotation marks only for exact speech."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "The utterance and its attribution remain together above the profile."
+  }
+}

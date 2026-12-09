@@ -1,0 +1,95 @@
+{
+  "id": "festival-with-field",
+  "family": "festival-grant",
+  "name": "Festival field",
+  "beat": "festival",
+  "purpose": "The header sits above a single field with enough line length to retain the official prompt and answer together.",
+  "rationale": {
+    "beat": "Use when the organizer expects a specific answer or eligibility note.",
+    "why_this_composition": "The header sits above a single field with enough line length to retain the official prompt and answer together.",
+    "use_when": "Use when the organizer expects a specific answer or eligibility note.",
+    "avoid_when": "Avoid rephrasing a supplied application question until the writer approves it.",
+    "pairs_with": [
+      "grant-purpose-field",
+      "facts-readable"
+    ],
+    "teaches": "Check the organizer’s current wording and limits before submitting.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "festival-grant"
+  ],
+  "soul": "The original question and the answer travel through export together.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Festival submission",
+        "example": "Festival submission",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "festival",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 35,
+        "w": 168,
+        "h": 59
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 154,
+        "placeholder": "Include the actual application field and its answer.",
+        "example": "Premiere status: the film has not screened publicly.",
+        "caveat": "Check the organizer’s current wording and limits before submitting."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

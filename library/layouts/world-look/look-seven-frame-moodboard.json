@@ -1,0 +1,241 @@
+{
+  "id": "look-seven-frame-moodboard",
+  "family": "world-look",
+  "name": "The light changes",
+  "beat": "visual",
+  "purpose": "Place one turning point among six views of changing light.",
+  "rationale": {
+    "beat": "Place one turning point among six views of changing light.",
+    "why_this_composition": "A large center frame shows the moment the light changes its meaning. Two narrow strips carry the three incoming and three outgoing light states.",
+    "use_when": "You have an exact change in exposure, access to light, or practical source that matters to the story.",
+    "avoid_when": "A collection sorted only by brightness cannot establish the direction of a scene.",
+    "pairs_with": [
+      "look-light-practical",
+      "look-color-permission"
+    ],
+    "teaches": "Look for different exposures on the same surface or subject, so the reader can compare the light.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "moodboard",
+    "light"
+  ],
+  "soul": "The small frames tell which way we entered and which way we leave.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "approach-1",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 36,
+        "h": 21
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "First establishing condition before the source begins to change."
+    },
+    {
+      "type": "image",
+      "id": "approach-2",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 36,
+        "h": 20
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A second shot in which a brighter or darker surface first catches attention."
+    },
+    {
+      "type": "image",
+      "id": "approach-3",
+      "box": {
+        "x": 8,
+        "y": 53,
+        "w": 36,
+        "h": 19
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The last light state before the change matters to a character."
+    },
+    {
+      "type": "image",
+      "id": "turning-light",
+      "box": {
+        "x": 49,
+        "y": 9,
+        "w": 94,
+        "h": 52
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Feature the precise change, such as a practical light coming on or a person stepping out of shadow."
+    },
+    {
+      "type": "image",
+      "id": "after-1",
+      "box": {
+        "x": 148,
+        "y": 9,
+        "w": 36,
+        "h": 21
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The new condition immediately after the central frame."
+    },
+    {
+      "type": "image",
+      "id": "after-2",
+      "box": {
+        "x": 148,
+        "y": 31,
+        "w": 36,
+        "h": 20
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The new light falls across another surface or person."
+    },
+    {
+      "type": "image",
+      "id": "after-3",
+      "box": {
+        "x": 148,
+        "y": 53,
+        "w": 36,
+        "h": 19
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The final exposure condition the audience carries out of the scene."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 74,
+        "w": 47,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "A change in light",
+        "example": "A change in light",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 59,
+        "y": 74,
+        "w": 125,
+        "h": 28
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 51,
+        "placeholder": "Name the instant the light changes and what it lets the audience see.",
+        "example": "The door bulb turns the tiles from blue to cream. Only then can we tell that somebody has been there ahead of her.",
+        "caveat": "Call these proposed light states if they come from different tests or source shots."
+      }
+    }
+  ],
+  "axes": {
+    "pictureCounts": [
+      7
+    ],
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Read the earlier strip downward, then cross the center frame to the later strip."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "archive-pair-provenance",
+  "family": "documentary",
+  "name": "Two records, one question",
+  "beat": "archive",
+  "purpose": "Two contained documents share the same top edge but leave enough paper for their relationship below.",
+  "rationale": {
+    "beat": "Use when comparison across two actual records changes how the reader understands a claim.",
+    "why_this_composition": "Two contained documents share the same top edge but leave enough paper for their relationship below. A reader can compare them without cropping out a date or stamp.",
+    "use_when": "Use when comparison across two actual records changes how the reader understands a claim.",
+    "avoid_when": "Avoid combining records with incompatible dates or unverified rights.",
+    "pairs_with": [
+      "archive-with-caption",
+      "access-and-limit"
+    ],
+    "teaches": "A visual difference is evidence only if the date and provenance are known.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary"
+  ],
+  "soul": "The gap between the artifacts is the space of a documented change, rather than an illustration.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "record-a",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 82,
+        "h": 60
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Earlier cleared record shown without cropping."
+    },
+    {
+      "type": "image",
+      "id": "record-b",
+      "box": {
+        "x": 102,
+        "y": 8,
+        "w": 82,
+        "h": 60
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Later cleared record shown without cropping."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "archive",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 75,
+        "w": 164,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 66,
+        "placeholder": "State what differs between the records and each source’s status.",
+        "example": "One timetable ran on both days. The later one omits Sundays. Both dates appear in the source notes.",
+        "caveat": "A visual difference is evidence only if the date and provenance are known."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1,
+      1.33,
+      1.66
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Maintain document order and show both records in full."
+  }
+}

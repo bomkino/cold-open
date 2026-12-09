@@ -1,0 +1,38 @@
+{
+  "id": "gothic-public",
+  "name": "League Gothic / Public Sans",
+  "purpose": "Severe verticals fit a warning or a long file title. The prose stays cool and direct.",
+  "genres": [
+    "horror",
+    "crime"
+  ],
+  "faces": {
+    "display": {
+      "google": "League Gothic",
+      "canva": "League Gothic",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/league-gothic/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Public Sans",
+      "canva": "Public Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/public-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "one-deliverable-in-frame",
+  "family": "festival-grant",
+  "name": "The support item",
+  "beat": "appendix",
+  "purpose": "A contained evidence frame takes most of the width.",
+  "rationale": {
+    "beat": "Use for one optional support item that can be shown in full on a slide.",
+    "why_this_composition": "A contained evidence frame takes most of the width. A compact text strip underneath names what the reader should look for and how it supports the application.",
+    "use_when": "Use for one optional support item that can be shown in full on a slide.",
+    "avoid_when": "Avoid making the picture the only place where the content or status of the item appears.",
+    "pairs_with": [
+      "grant-purpose-field",
+      "previous-work-evidence"
+    ],
+    "teaches": "Describe what the item actually demonstrates.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "festival-grant"
+  ],
+  "soul": "The support item is accompanied by enough information for someone to judge it independently.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "supporting-media",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 64
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "One original support item shown in full, without interface chrome."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "appendix",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 79,
+        "w": 167,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 61,
+        "placeholder": "Give the item title, what it shows, and its current status.",
+        "example": "Location and sound test, completed before the preliminary schedule.",
+        "caveat": "Describe what the item actually demonstrates."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85,
+      2.39
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Contain the support item and leave its description adjacent."
+  }
+}

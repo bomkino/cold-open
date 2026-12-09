@@ -1,0 +1,94 @@
+{
+  "id": "habitat-dust",
+  "name": "Habitat dust",
+  "purpose": "A sand-tinted page and brick oxide. Give science fiction a warm place to stand.",
+  "genres": [
+    "sci-fi"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.947,
+        0.041,
+        73
+      ],
+      "ink": [
+        0.175,
+        0.0352,
+        34
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        34
+      ],
+      "accent": [
+        0.43,
+        0.11,
+        33
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        73
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        34
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        73
+      ],
+      "rule": [
+        0.67,
+        0.05535,
+        34
+      ]
+    },
+    "night": {
+      "paper": [
+        0.2,
+        0.044,
+        34
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        73
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        73
+      ],
+      "accent": [
+        0.75,
+        0.11,
+        33
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        34
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        34
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        73
+      ],
+      "rule": [
+        0.51,
+        0.059,
+        34
+      ]
+    }
+  }
+}

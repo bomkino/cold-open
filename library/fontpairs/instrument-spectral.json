@@ -1,0 +1,38 @@
+{
+  "id": "instrument-spectral",
+  "name": "Instrument Serif / Spectral",
+  "purpose": "Narrow display serifs hold a spare title. The sturdier reading serif lets a quiet scene hold its own.",
+  "genres": [
+    "horror",
+    "drama"
+  ],
+  "faces": {
+    "display": {
+      "google": "Instrument Serif",
+      "canva": "Instrument Serif",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/instrument-serif/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Spectral",
+      "canva": "Spectral",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/spectral/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

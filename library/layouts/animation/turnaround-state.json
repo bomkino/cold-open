@@ -1,0 +1,111 @@
+{
+  "id": "turnaround-state",
+  "family": "animation",
+  "name": "Before and after the movement",
+  "beat": "turnaround",
+  "purpose": "Two contained views share a ground line.",
+  "rationale": {
+    "beat": "Use when the shapes only make sense as a small sequence.",
+    "why_this_composition": "Two contained views share a ground line. The supporting paragraph below explains what changes across the turn.",
+    "use_when": "Use when the shapes only make sense as a small sequence.",
+    "avoid_when": "Avoid two different poses that conceal continuity errors.",
+    "pairs_with": [
+      "style-frame-action",
+      "animation-method-material"
+    ],
+    "teaches": "Keep the intended drawing proportions and avoid a substitute character.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "animation"
+  ],
+  "soul": "A contained ground line honors the movement without cropping its cause.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "view-a",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 82,
+        "h": 56
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The first original pose before the change."
+    },
+    {
+      "type": "image",
+      "id": "view-b",
+      "box": {
+        "x": 102,
+        "y": 10,
+        "w": 82,
+        "h": 56
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The next original pose after the change."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "turnaround",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 73,
+        "w": 166,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 69,
+        "placeholder": "Describe the important change in posture, costume or shape.",
+        "example": "The coat lifts before the body turns, so the wind arrives first.",
+        "caveat": "Keep the intended drawing proportions and avoid a substitute character."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "why-now-line",
+  "family": "facts-ask",
+  "name": "Why this story now",
+  "beat": "why-now",
+  "purpose": "The short first line makes the reader pause in an otherwise plain field.",
+  "rationale": {
+    "beat": "Use when a present condition makes the story newly necessary.",
+    "why_this_composition": "The short first line makes the reader pause in an otherwise plain field. A dedicated prose column keeps the claim available for scrutiny.",
+    "use_when": "Use when a present condition makes the story newly necessary.",
+    "avoid_when": "Avoid a topical issue the film never actually touches.",
+    "pairs_with": [
+      "theme-through-action",
+      "ask-with-room"
+    ],
+    "teaches": "Avoid claims about real policies without evidence.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "The page gives one reason enough room to stand on its own.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 16,
+        "y": 15,
+        "w": 148,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Why now",
+        "example": "Why now",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "why-now",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 16,
+        "y": 36,
+        "w": 144,
+        "h": 53
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 117,
+        "placeholder": "Tie one reason to both the film and the moment it enters.",
+        "example": "Public rooms disappear one timetable at a time. The film spends its last morning inside one.",
+        "caveat": "Avoid claims about real policies without evidence."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

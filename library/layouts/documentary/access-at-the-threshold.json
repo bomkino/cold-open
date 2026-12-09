@@ -1,0 +1,131 @@
+{
+  "id": "access-at-the-threshold",
+  "family": "documentary",
+  "name": "Where the camera can go",
+  "beat": "access",
+  "purpose": "A low landscape aperture stays to the right of a literal boundary line.",
+  "rationale": {
+    "beat": "Use when physical access or filming conditions shape the form.",
+    "why_this_composition": "A low landscape aperture stays to the right of a literal boundary line. The accompanying access text remains readable on the left without a picture implying permission.",
+    "use_when": "Use when physical access or filming conditions shape the form.",
+    "avoid_when": "Avoid photographs of people who have not agreed to be represented.",
+    "pairs_with": [
+      "access-and-limit",
+      "ethics-with-space"
+    ],
+    "teaches": "State what is pending and avoid illustrative faces.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary"
+  ],
+  "soul": "The threshold separates the real filming plan from what the camera can only observe at a distance.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "w": 164,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Access",
+        "example": "Access",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "access-boundary",
+      "box": {
+        "x": 99,
+        "y": 33,
+        "w": 1,
+        "h": 64
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "access",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 82,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 99,
+        "placeholder": "Describe where the camera has permission to go now.",
+        "example": "The route can be filmed from shore. Interviews aboard are still being discussed.",
+        "caveat": "State what is pending and avoid illustrative faces."
+      }
+    },
+    {
+      "type": "image",
+      "id": "threshold",
+      "box": {
+        "x": 108,
+        "y": 35,
+        "w": 76,
+        "h": 54
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A contextual location from the exact distance the crew can currently observe."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.85,
+      2.39
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Do not use the frame to imply access beyond the stated boundary."
+  }
+}

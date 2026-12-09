@@ -1,0 +1,94 @@
+{
+  "id": "flight-deck",
+  "name": "Flight deck",
+  "purpose": "Black-blue steel and a crossing turquoise. Works in stories about speed and a measured route.",
+  "genres": [
+    "action"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.934,
+        0.017,
+        247
+      ],
+      "ink": [
+        0.175,
+        0.036,
+        248
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        248
+      ],
+      "accent": [
+        0.41,
+        0.12,
+        188
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        247
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        248
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        247
+      ],
+      "rule": [
+        0.67,
+        0.02295,
+        248
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.045,
+        248
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        247
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        247
+      ],
+      "accent": [
+        0.78,
+        0.12,
+        188
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        248
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        248
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        247
+      ],
+      "rule": [
+        0.51,
+        0.06,
+        248
+      ]
+    }
+  }
+}

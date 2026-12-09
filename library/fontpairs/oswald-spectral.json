@@ -1,0 +1,38 @@
+{
+  "id": "oswald-spectral",
+  "name": "Oswald / Spectral",
+  "purpose": "A tall title makes room for a record beside it. Spectral sets letters and interview quotations comfortably.",
+  "genres": [
+    "documentary",
+    "period"
+  ],
+  "faces": {
+    "display": {
+      "google": "Oswald",
+      "canva": "Oswald",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/oswald/regular.woff2",
+      "weight": 400,
+      "availability": "Named in Canva’s public typography resources. Free plan and exact weight unverified."
+    },
+    "body": {
+      "google": "Spectral",
+      "canva": "Spectral",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/spectral/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

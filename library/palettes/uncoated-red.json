@@ -1,0 +1,94 @@
+{
+  "id": "uncoated-red",
+  "name": "Uncoated red",
+  "purpose": "An uncoated, slightly pink page with one red cut. Extra space is part of the composition.",
+  "genres": [
+    "experimental"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.943,
+        0.027,
+        25
+      ],
+      "ink": [
+        0.175,
+        0.032,
+        17
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        17
+      ],
+      "accent": [
+        0.43,
+        0.175,
+        28
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        25
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        17
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        25
+      ],
+      "rule": [
+        0.67,
+        0.03645,
+        17
+      ]
+    },
+    "night": {
+      "paper": [
+        0.19,
+        0.04,
+        17
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        25
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        25
+      ],
+      "accent": [
+        0.76,
+        0.175,
+        28
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        17
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        17
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        25
+      ],
+      "rule": [
+        0.51,
+        0.055,
+        17
+      ]
+    }
+  }
+}

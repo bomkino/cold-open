@@ -1,0 +1,94 @@
+{
+  "id": "contact-last-line",
+  "family": "facts-ask",
+  "name": "A way to reach you",
+  "beat": "contact",
+  "purpose": "A single contact area sits where a credit line usually lands.",
+  "rationale": {
+    "beat": "Use when a reader needs to follow up outside the meeting.",
+    "why_this_composition": "A single contact area sits where a credit line usually lands. The page has no ornamental sign-off.",
+    "use_when": "Use when a reader needs to follow up outside the meeting.",
+    "avoid_when": "Avoid private numbers on a deck intended for broad circulation.",
+    "pairs_with": [
+      "ask-with-room"
+    ],
+    "teaches": "Check that it is safe to share and works before you send.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "The last page gives the reader a way back to the project.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 48,
+        "w": 165,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Contact",
+        "example": "Contact",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "contact",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 66,
+        "w": 166,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 40,
+        "placeholder": "Give the contact route you want a reader to use.",
+        "example": "hello@example.com",
+        "caveat": "Check that it is safe to share and works before you send."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

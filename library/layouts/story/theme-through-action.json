@@ -1,0 +1,94 @@
+{
+  "id": "theme-through-action",
+  "family": "story",
+  "name": "What the choice means",
+  "beat": "themes",
+  "purpose": "A long, low text line sits in a bare field.",
+  "rationale": {
+    "beat": "Use when a specific action shows what the film is about beneath the plot.",
+    "why_this_composition": "A long, low text line sits in a bare field. The empty upper half lets a theme arrive after the events that earned it.",
+    "use_when": "Use when a specific action shows what the film is about beneath the plot.",
+    "avoid_when": "Avoid a string of abstract words.",
+    "pairs_with": [
+      "story-before-dawn"
+    ],
+    "teaches": "Keep it tied to what a character actually does.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "The page waits to make its point until the reader reaches the lower half.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Themes",
+        "example": "Themes",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "themes",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 51,
+        "w": 167,
+        "h": 43
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 65,
+        "placeholder": "Connect one action to the question the film asks.",
+        "example": "Letting people use the pool may be a better goodbye than keeping it pristine.",
+        "caveat": "Keep it tied to what a character actually does."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

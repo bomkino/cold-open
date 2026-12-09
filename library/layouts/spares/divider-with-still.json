@@ -1,0 +1,101 @@
+{
+  "id": "divider-with-still",
+  "family": "spares",
+  "name": "A picture before the next section",
+  "beat": "divider",
+  "purpose": "A single still starts high but does not fill the page.",
+  "rationale": {
+    "beat": "Use when a fresh picture can support a change from story into world or people.",
+    "why_this_composition": "A single still starts high but does not fill the page. The small heading hangs from its lower paper edge like a cutaway caption.",
+    "use_when": "Use when a fresh picture can support a change from story into world or people.",
+    "avoid_when": "Avoid using a repeat shot merely to decorate the section title.",
+    "pairs_with": [
+      "place-before-people",
+      "sound-after-picture"
+    ],
+    "teaches": "Use a picture that is absent elsewhere in the deck.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "The eye sees a new place before the section name explains the pause.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "divider-view",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 68
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "An original cutaway that belongs only to the next section."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "divider",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 81,
+        "w": 165,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 13,
+        "placeholder": "Name the section that starts here.",
+        "example": "Look and sound",
+        "caveat": "Use a picture that is absent elsewhere in the deck."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the cutaway ahead of the title and do not overlay the picture."
+  }
+}

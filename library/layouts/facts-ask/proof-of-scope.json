@@ -1,0 +1,123 @@
+{
+  "id": "proof-of-scope",
+  "family": "facts-ask",
+  "name": "Scope by what can be shot",
+  "beat": "facts",
+  "purpose": "Facts and an aperture share a common baseline.",
+  "rationale": {
+    "beat": "Use when a location, cast or format fact is easier to judge alongside an actual still.",
+    "why_this_composition": "Facts and an aperture share a common baseline. A concise column gives actual numbers while a wide contained still puts the location scale in view.",
+    "use_when": "Use when a location, cast or format fact is easier to judge alongside an actual still.",
+    "avoid_when": "Avoid allowing an illustrative image to imply filming has started.",
+    "pairs_with": [
+      "schedule-sequence",
+      "budget-bands-readable"
+    ],
+    "teaches": "Keep intended and confirmed production facts visibly distinct.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "The width of the place gives a concrete reading to otherwise abstract production facts.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "w": 166,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Scope",
+        "example": "Scope",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "facts",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 80,
+        "h": 63
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 91,
+        "placeholder": "Give the production facts that matter to a reader considering this scope.",
+        "example": "One pool, four principal roles, twelve minutes.",
+        "caveat": "Keep intended and confirmed production facts visibly distinct."
+      }
+    },
+    {
+      "type": "image",
+      "id": "scope-place",
+      "box": {
+        "x": 100,
+        "y": 29,
+        "w": 84,
+        "h": 65
+      },
+      "aspect": 1.66,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A place that illustrates the physical size or constraints of the shoot."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "rule": "Keep enough space for all supplied facts next to, not over, the picture."
+  }
+}

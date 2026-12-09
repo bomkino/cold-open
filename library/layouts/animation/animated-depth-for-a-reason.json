@@ -1,0 +1,138 @@
+{
+  "id": "animated-depth-for-a-reason",
+  "family": "animation",
+  "name": "What can pass in front",
+  "beat": "style-frame",
+  "purpose": "Show how a depth rule gives an animated action meaning.",
+  "rationale": {
+    "beat": "Show how a depth rule gives an animated action meaning.",
+    "why_this_composition": "A wide finished frame takes most of the upper field. A small contained plane or layer diagram lives in a lower well beside the explanation, separate from the finished shot.",
+    "use_when": "Foreground and background reuse, camera parallax or a crossing action drives a visual idea.",
+    "avoid_when": "A diagram on top of a style frame can hide the staging it is there to explain.",
+    "pairs_with": [
+      "style-frame-action",
+      "animated-matter-after-force"
+    ],
+    "teaches": "Pick one object that can cross a plane and one that is held behind it. Keep the original composition visible.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "animation",
+    "style-frame",
+    "staging",
+    "depth"
+  ],
+  "soul": "The depth drawing stays where a viewer can use it to reread the shot without covering anything.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "style-frame",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 122,
+        "h": 66
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use the complete original frame in which the depth rule affects an action."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 135,
+        "y": 8,
+        "w": 49,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Depth and action",
+        "example": "Depth and action",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "image",
+      "id": "depth-key",
+      "box": {
+        "x": 139,
+        "y": 34,
+        "w": 45,
+        "h": 37
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Add your own simple drawing of the relevant depth planes or physical layers."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "style-frame",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 75,
+        "w": 176,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 68,
+        "placeholder": "Say what crosses between the planes and why it matters.",
+        "example": "The wardrobe opens across the whole front plane. The wind leaks through a narrow rear gap and only reaches the child after it has moved the hanging coats.",
+        "caveat": "Mark the key as a staging study and preserve the aspect and legibility of the source drawing."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the diagram in its own field and preserve the entire style frame during any aperture change."
+  }
+}

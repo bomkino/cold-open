@@ -1,0 +1,94 @@
+{
+  "id": "court-transcript",
+  "name": "Court transcript",
+  "purpose": "Washed gray and a deep registry blue. Looks at documentary evidence without dramatizing it.",
+  "genres": [
+    "crime"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.955,
+        0.013,
+        253
+      ],
+      "ink": [
+        0.175,
+        0.015,
+        255
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        255
+      ],
+      "accent": [
+        0.44,
+        0.091,
+        267
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        253
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        255
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        253
+      ],
+      "rule": [
+        0.67,
+        0.01755,
+        255
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.015,
+        255
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        253
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        253
+      ],
+      "accent": [
+        0.74,
+        0.091,
+        267
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        255
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        255
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        253
+      ],
+      "rule": [
+        0.51,
+        0.03,
+        255
+      ]
+    }
+  }
+}

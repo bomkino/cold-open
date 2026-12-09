@@ -1,0 +1,177 @@
+{
+  "id": "one-sheet-letter",
+  "family": "one-sheet",
+  "name": "One-sheet as a letter",
+  "beat": "one-sheet",
+  "purpose": "The film title and line of action precede a quiet full-width rule.",
+  "rationale": {
+    "beat": "Use when your writing is stronger than your first available photography.",
+    "why_this_composition": "The film title and line of action precede a quiet full-width rule. Two small editable fields below are enough for the facts and the request.",
+    "use_when": "Use when your writing is stronger than your first available photography.",
+    "avoid_when": "Avoid spending the entire sheet on the reader’s greeting or the writer’s biography.",
+    "pairs_with": [
+      "one-sheet-spine",
+      "one-sheet-image-top"
+    ],
+    "teaches": "Keep it to the title a reader should remember.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "one-sheet"
+  ],
+  "soul": "The sheet reads like a note about a specific film someone can answer in a single minute.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 11,
+        "w": 169,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 12,
+        "placeholder": "Give the film title.",
+        "example": "The Pool at Six",
+        "caveat": "Keep it to the title a reader should remember."
+      }
+    },
+    {
+      "type": "text",
+      "id": "premise",
+      "beat": "logline",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 42,
+        "w": 167,
+        "h": 31
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 88,
+        "placeholder": "Tell what the film is in one sentence.",
+        "example": "A cleaner has twelve minutes for an overdue swim with her brother.",
+        "caveat": "Keep other notes available on companion pages."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "one-sheet-rule",
+      "box": {
+        "x": 8,
+        "y": 77,
+        "w": 175,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "facts",
+      "beat": "facts",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 84,
+        "w": 51,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 14,
+        "placeholder": "Give format and runtime.",
+        "example": "Short drama, 12 minutes",
+        "caveat": "Give current details."
+      }
+    },
+    {
+      "type": "text",
+      "id": "ask",
+      "beat": "ask",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 68,
+        "y": 84,
+        "w": 65,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 20,
+        "placeholder": "Say what you need next.",
+        "example": "Read the script and discuss the location.",
+        "caveat": "Keep the request specific."
+      }
+    },
+    {
+      "type": "text",
+      "id": "contact",
+      "beat": "contact",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 142,
+        "y": 84,
+        "w": 42,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 9,
+        "placeholder": "Give a contact route.",
+        "example": "hello@example.com",
+        "caveat": "Check you can share it."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the credit row on one line of sight."
+  }
+}

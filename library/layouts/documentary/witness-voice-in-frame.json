@@ -1,0 +1,123 @@
+{
+  "id": "witness-voice-in-frame",
+  "family": "documentary",
+  "name": "The subject speaks",
+  "beat": "quote",
+  "purpose": "A contained frame holds the situation without making the speaker into an illustration.",
+  "rationale": {
+    "beat": "Use when one sentence of attributed testimony belongs in the pitch.",
+    "why_this_composition": "A contained frame holds the situation without making the speaker into an illustration. Large editable testimony on paper reads first, with a source line at its foot.",
+    "use_when": "Use when one sentence of attributed testimony belongs in the pitch.",
+    "avoid_when": "Avoid if no speaker has approved a public attribution or the detail could identify them.",
+    "pairs_with": [
+      "access-and-limit",
+      "ethics-with-space"
+    ],
+    "teaches": "Preserve anonymity when the agreement calls for it.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary"
+  ],
+  "soul": "A witness’s sentence gets the same weight as a film title and retains its source.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "context",
+      "box": {
+        "x": 111,
+        "y": 8,
+        "w": 73,
+        "h": 92
+      },
+      "aspect": 0.87,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A consensually shared portrait or a place that gives context without identifying a person."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "quote",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 18,
+        "w": 92,
+        "h": 57
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 43,
+        "placeholder": "Give the speaker’s exact words.",
+        "example": "“The boat comes for us even when the road is flooded.”",
+        "caveat": "Preserve anonymity when the agreement calls for it."
+      }
+    },
+    {
+      "type": "text",
+      "id": "speaker",
+      "beat": "attribution",
+      "role": "credits",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 84,
+        "w": 91,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 14,
+        "placeholder": "Give the speaker’s approved attribution.",
+        "example": "Ferry worker, name withheld",
+        "caveat": "Do not infer an identity the subject did not share."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      0.75,
+      0.87,
+      1.0
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the attribution bound to the testimony and the image out of its reading field."
+  }
+}

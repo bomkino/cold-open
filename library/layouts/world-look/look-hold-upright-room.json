@@ -1,0 +1,131 @@
+{
+  "id": "look-hold-upright-room",
+  "family": "world-look",
+  "name": "What is above the door",
+  "beat": "world",
+  "purpose": "Give a low and a high plane of action equal importance in a 1.66 frame.",
+  "rationale": {
+    "beat": "Give a low and a high plane of action equal importance in a 1.66 frame.",
+    "why_this_composition": "The image meets the top margin and hangs to the right. A low, left-side reading field holds the physical rule and gives the viewer space to look upward again.",
+    "use_when": "A vertical relationship inside a space matters, such as water level below a warning lamp or a stage below a closed window.",
+    "avoid_when": "An image that needs the far left or right to make sense belongs in a wider hold.",
+    "pairs_with": [
+      "look-light-practical",
+      "place-before-people"
+    ],
+    "teaches": "Choose a room where the height alters what a character can see or reach.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "world",
+    "hold",
+    "height"
+  ],
+  "soul": "The body of the slide is low so the room can answer it from above.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "upright-room",
+      "box": {
+        "x": 70,
+        "y": 7,
+        "w": 114,
+        "h": 84
+      },
+      "aspect": 1.66,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use the intended 1.66 view with both the low action and the high feature inside the frame."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 28,
+        "w": 55,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Look up",
+        "example": "Look up",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "world",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 47,
+        "w": 57,
+        "h": 54
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 50,
+        "placeholder": "Describe an obstacle or signal that depends on height.",
+        "example": "The warning bulb hangs higher than the flood mark. From the water, it is the only part of the hallway she can see.",
+        "caveat": "Use a frame whose height was part of the shot, or credit the crop as a study."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Preserve 1.66 and the upper and lower cue. Keep prose at the base of the picture field."
+  }
+}

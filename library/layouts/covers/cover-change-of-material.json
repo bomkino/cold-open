@@ -1,0 +1,131 @@
+{
+  "id": "cover-change-of-material",
+  "family": "covers",
+  "name": "A change of material",
+  "beat": "cover",
+  "purpose": "Let one material or form move from a maker’s study into the world of the film.",
+  "rationale": {
+    "beat": "Let one material or form move from a maker’s study into the world of the film.",
+    "why_this_composition": "A small contained study and a larger final frame share the right edge. The title sits in the open stair of paper from which the comparison is visible.",
+    "use_when": "The small drawing or sample and the large still trace the same recognizable object through production or transformation.",
+    "avoid_when": "The pictures are unrelated, or the process is so subtle that the common object cannot be found in both.",
+    "pairs_with": [
+      "style-frame-action",
+      "look-contact-pair",
+      "tone-beside-the-still"
+    ],
+    "teaches": "Find one edge or contour that persists through the change. Keep the study complete and let the larger still reveal where it ended up.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: A change of material"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "material",
+    "production-process",
+    "two-images",
+    "ordered-images"
+  ],
+  "soul": "The two frames give the reader a single form to follow down the same edge.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "material-study",
+      "box": {
+        "x": 120,
+        "y": 8,
+        "w": 64,
+        "h": 31
+      },
+      "aspect": 1.5,
+      "align": "right",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        1,
+        0.5
+      ],
+      "artDirection": "Use the original drawing, swatch or material study. Preserve its borders and the feature that survives in the completed shot."
+    },
+    {
+      "type": "image",
+      "id": "material-resolved",
+      "box": {
+        "x": 98,
+        "y": 43,
+        "w": 86,
+        "h": 57
+      },
+      "aspect": 1.51,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.58,
+        0.55
+      ],
+      "artDirection": "Show the same feature in the finished environment. Use a crop that makes the material change readable."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 40,
+        "w": 87,
+        "h": 51
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "Juniper and the\nWeather Wardrobe",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "focals": [
+      [
+        0.47,
+        0.42
+      ],
+      [
+        0.58,
+        0.55
+      ],
+      [
+        0.65,
+        0.6
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "pictureCounts": [
+      2
+    ],
+    "rule": "Preserve a shared far edge and the smaller source above the final still. Support ratio shifts only when they preserve the identifiable common feature."
+  }
+}

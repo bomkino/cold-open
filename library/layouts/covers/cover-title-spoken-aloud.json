@@ -1,0 +1,89 @@
+{
+  "id": "cover-title-spoken-aloud",
+  "family": "covers",
+  "name": "A title spoken aloud",
+  "beat": "cover",
+  "purpose": "Set a long name at the pace at which someone would say it.",
+  "rationale": {
+    "beat": "Set a long name at the pace at which someone would say it.",
+    "why_this_composition": "A wide display block is the only mark on the page. Intentional breaks create a different silhouette for each phrase and preserve the full name.",
+    "use_when": "The name has two or three natural phrases, or repeating the film’s exact name is part of the opening.",
+    "avoid_when": "The name is a single brief word, or the break would leave a preposition detached from its phrase.",
+    "pairs_with": [
+      "logline-quiet",
+      "creator-open-letter",
+      "spare-single-frame"
+    ],
+    "teaches": "Say the title once aloud. Break only where you would pause and keep the title characters in order.",
+    "precedent": [
+      "Studio precedents: Structure and copy",
+      "Original cover concept: A long title spoken aloud"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "type-only",
+    "phrase-breaks",
+    "long-title"
+  ],
+  "soul": "The negative space after each line takes the place of an audible pause.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 14,
+        "y": 14,
+        "w": 170,
+        "h": 80
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 12,
+        "placeholder": "Your film title",
+        "example": "Juniper and the\nWeather Wardrobe",
+        "caveat": "Preserve the full title. Add line breaks at the spoken pauses only. Fit may wrap very long lines."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "backgrounds": [
+      "color"
+    ],
+    "rule": "Keep a single unbroken reading order. A move to the top or bottom preserves the prepared phrase breaks and leaves an entire quiet end of the page."
+  }
+}

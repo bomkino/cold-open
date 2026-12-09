@@ -1,0 +1,118 @@
+{
+  "id": "opening-scene-in-progress",
+  "family": "openers",
+  "name": "Enter in the middle of a scene",
+  "beat": "story",
+  "purpose": "Let the reader inhabit the opening before they get its explanation.",
+  "rationale": {
+    "beat": "The first passage of action makes sense as an encounter even before the premise is explained.",
+    "why_this_composition": "The short passage keeps its action and dialogue together in the left field. A wide aperture on the right aligns with the copy’s lower edge, placing the reader at the last visible moment.",
+    "use_when": "Use with an actual opening excerpt that establishes a gesture, contrast or sound.",
+    "avoid_when": "Choose an attributed opener when the image serves a quoted person’s independent testimony.",
+    "pairs_with": [
+      "opening-attributed-voice",
+      "opening-premise-on-the-cut"
+    ],
+    "teaches": "Keep the original opening scene and the sequence of its action and dialogue.",
+    "precedent": [
+      "FD-01",
+      "TD-06"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers",
+    "story"
+  ],
+  "soul": "The picture enters beside the scene’s last line, as a match cut out of the words.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 87,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "The first scene",
+        "example": "The first scene",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "scene-excerpt",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 30,
+        "w": 82,
+        "h": 64
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 98,
+        "placeholder": "Paste the scene heading and a short complete passage of the opening action.",
+        "example": "A red dusk stops changing halfway through a station-wide dim. Cera walks the length of the monitoring room, checks the viewing glass at every chair, and replaces the palette. A second dusk rises below it where the station has nothing to project onto. Light from three narrow windows falls on the corridor floor. One goes out as a door opens.",
+        "caveat": "Use the actual opening passage. Keep any speakers and actions in the supplied order."
+      }
+    },
+    {
+      "type": "image",
+      "id": "next-frame",
+      "box": {
+        "x": 98,
+        "y": 36,
+        "w": 86,
+        "h": 58
+      },
+      "aspect": 1.85,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The first scene’s actual setting and a detail visible by the end of the passage."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the excerpt whole and the image clear of the text, with a shared lower edge."
+  }
+}

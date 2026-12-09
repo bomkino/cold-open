@@ -1,0 +1,114 @@
+{
+  "id": "wild-the-door-stays-closed",
+  "family": "wildcards",
+  "name": "The answer stays behind the door",
+  "beat": "ending",
+  "purpose": "End a teaser where a deliberate promise to the viewer begins.",
+  "rationale": {
+    "beat": "End a teaser where a deliberate promise to the viewer begins.",
+    "why_this_composition": "A wide prose field on the left stops against a solid matte field on the right. The final line ends close to the division, with no picture slot to suggest the withheld reveal.",
+    "use_when": "The writer has chosen an intentional spoiler boundary and can name what the audience already knows at it.",
+    "avoid_when": "A full synopsis or funder application may explicitly require the outcome.",
+    "pairs_with": [
+      "synopsis-continuous",
+      "wild-one-object-returns"
+    ],
+    "teaches": "Write a precise stopping point and make the intended gap readable as a story choice.",
+    "precedent": [
+      "codex/ideas/families.md#fourteen-families"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "wildcards",
+    "ending",
+    "spoiler-boundary"
+  ],
+  "soul": "The withheld part is a finished field without a concealed layer or a missing still.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "closed-section",
+      "box": {
+        "x": 133,
+        "y": 0,
+        "w": 59,
+        "h": 108
+      },
+      "shape": "rect",
+      "color": "accent",
+      "opacity": 1
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 114,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Where we stop",
+        "example": "Where we stop",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "ending",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 42,
+        "w": 113,
+        "h": 59
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 85,
+        "placeholder": "Name the last action we can tell the reader about in this version.",
+        "example": "She slides the key under the service door while the last swimmer is still in the water. In this version of the pitch, that is where we leave her.",
+        "caveat": "Use only when you may withhold the resolution. Give a full ending where the recipient requests one."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The seam between paper and the closed field remains visible. Do not add a picture to the closed field."
+  }
+}

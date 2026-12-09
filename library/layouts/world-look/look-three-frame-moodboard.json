@@ -1,0 +1,164 @@
+{
+  "id": "look-three-frame-moodboard",
+  "family": "world-look",
+  "name": "A scene in three distances",
+  "beat": "visual",
+  "purpose": "Choose how close the audience gets over the course of one scene.",
+  "rationale": {
+    "beat": "Choose how close the audience gets over the course of one scene.",
+    "why_this_composition": "A wide frame sits on the ground line of the text. Two smaller frames above the next column move from a person at work to the thing they touch.",
+    "use_when": "You can supply an establishing frame, a view at working distance, and an object from the same sequence.",
+    "avoid_when": "Three disconnected references would lose the change of distance.",
+    "pairs_with": [
+      "look-hold-wide",
+      "tone-beside-the-still"
+    ],
+    "teaches": "Select each image for what it allows someone to know at that distance.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "moodboard",
+    "lensing"
+  ],
+  "soul": "The spread makes one walk toward the action.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "working-distance",
+      "box": {
+        "x": 127,
+        "y": 10,
+        "w": 57,
+        "h": 32
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Find a film-ratio frame from this scene at the distance of a bystander."
+    },
+    {
+      "type": "image",
+      "id": "touch-distance",
+      "box": {
+        "x": 127,
+        "y": 43,
+        "w": 57,
+        "h": 30
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show a hand, tool or trace from that scene at the distance the character feels it."
+    },
+    {
+      "type": "image",
+      "id": "establishing-distance",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 114,
+        "h": 50
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Open on the entire set or location from the angle the scene begins."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 60,
+        "w": 65,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Distance",
+        "example": "Distance",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 76,
+        "w": 176,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 55,
+        "placeholder": "Describe one reason for moving closer.",
+        "example": "The first frame shows the distance to the water. At the railing we can finally see what she has tied to it.",
+        "caveat": "Use three distinct frames from the same scene or clearly label them as visual studies."
+      }
+    }
+  ],
+  "axes": {
+    "pictureCounts": [
+      3
+    ],
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The establishing frame stays largest and the two near views retain their adjacency."
+  }
+}

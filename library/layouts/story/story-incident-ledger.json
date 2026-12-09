@@ -1,0 +1,225 @@
+{
+  "id": "story-incident-ledger",
+  "family": "story",
+  "name": "When things happened",
+  "beat": "story",
+  "purpose": "Follow a chronology through explicit time labels.",
+  "rationale": {
+    "beat": "A span of story time matters to the way the reader connects the events.",
+    "why_this_composition": "The dates or named times sit in one narrow column, on the same lines as short corresponding accounts. Equal rows carry no claim about how long a gap lasted.",
+    "use_when": "Use when the author supplies actual time markers that distinguish the events.",
+    "avoid_when": "Use the decision page when the order matters but the stated times do not.",
+    "pairs_with": [
+      "story-decision-gap",
+      "synopsis-continuous"
+    ],
+    "teaches": "Keep dates next to their events and preserve the author’s actual order.",
+    "precedent": [
+      "FD-07",
+      "EG-02"
+    ]
+  },
+  "deckTypes": [
+    "feature",
+    "series",
+    "limited-series",
+    "documentary"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "The same space between entries lets the written times carry all the duration.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "When things happened",
+        "example": "When things happened",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-time",
+      "beat": "first-time-label",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 30,
+        "w": 31,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 4,
+        "placeholder": "Time of first event",
+        "example": "First light",
+        "caveat": "Use an actual date or time from the writing."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-event",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 43,
+        "y": 28,
+        "w": 141,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 32,
+        "placeholder": "Give the first event at that time.",
+        "example": "At first light a passenger takes the stairs, another writes her name on a bag, and a deckhand moves the bench away from a drain.",
+        "caveat": "Keep the supplied temporal anchor with its event."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "between-times",
+      "box": {
+        "x": 8,
+        "y": 51,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "second-time",
+      "beat": "second-time-label",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 57,
+        "w": 31,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 4,
+        "placeholder": "Time of next event",
+        "example": "Return run",
+        "caveat": "Use a relative time only when the author provides one."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-event",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 43,
+        "y": 54,
+        "w": 141,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 32,
+        "placeholder": "Give the next event at its stated time.",
+        "example": "On the return run, a passenger waits on the opposite landing long enough for the landing to go into shade.",
+        "caveat": "Keep elapsed time in words only when it is known."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "before-last-time",
+      "box": {
+        "x": 8,
+        "y": 77,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "third-time",
+      "beat": "third-time-label",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 83,
+        "w": 31,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 4,
+        "placeholder": "Time of last event",
+        "example": "Last crossing",
+        "caveat": "Use the same wording the treatment gives the time."
+      }
+    },
+    {
+      "type": "text",
+      "id": "third-event",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 43,
+        "y": 80,
+        "w": 141,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 32,
+        "placeholder": "Give the last event on this page.",
+        "example": "The crew takes the usual route one last time. The rider who normally walks off first stays on the bench until the ramp touches the landing.",
+        "caveat": "Use another page for more dates rather than reducing the type."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Align each time to its event. Keep the order fixed and avoid implying a linear time scale."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "oyster-tide",
+  "name": "Oyster tide",
+  "purpose": "Oyster gray and the rust color of a wet mooring rope. Useful in documenting a cold coast.",
+  "genres": [
+    "documentary"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.953,
+        0.018,
+        235
+      ],
+      "ink": [
+        0.175,
+        0.023200000000000002,
+        237
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        237
+      ],
+      "accent": [
+        0.43,
+        0.106,
+        44
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        235
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        237
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        235
+      ],
+      "rule": [
+        0.67,
+        0.0243,
+        237
+      ]
+    },
+    "night": {
+      "paper": [
+        0.19,
+        0.029,
+        237
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        235
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        235
+      ],
+      "accent": [
+        0.74,
+        0.106,
+        44
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        237
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        237
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        235
+      ],
+      "rule": [
+        0.51,
+        0.044,
+        237
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "feature-after-proof",
+  "family": "proof",
+  "name": "From the short to the feature",
+  "beat": "feature-path",
+  "purpose": "A horizontal direction is implied by a short top rule and a broad reading field.",
+  "rationale": {
+    "beat": "Use when the proof-of-concept is one step toward a distinct longer story.",
+    "why_this_composition": "A horizontal direction is implied by a short top rule and a broad reading field. All milestones retain their original sequence.",
+    "use_when": "Use when the proof-of-concept is one step toward a distinct longer story.",
+    "avoid_when": "Avoid implying a financing or production commitment that does not exist.",
+    "pairs_with": [
+      "a-testable-scene",
+      "ask-with-room"
+    ],
+    "teaches": "Keep projected steps separate from completed work.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "proof"
+  ],
+  "soul": "The line begins at the test and leaves enough room for the next concrete step.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "forward-line",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 80,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 18,
+        "w": 168,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Path to the feature",
+        "example": "Path to the feature",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "feature-path",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 41,
+        "w": 168,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 155,
+        "placeholder": "Describe what the short can prove and what you would do next.",
+        "example": "Test the pool at dawn, use the result to choose the longer story’s location, then budget the sequence.",
+        "caveat": "Keep projected steps separate from completed work."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

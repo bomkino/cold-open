@@ -1,0 +1,140 @@
+{
+  "id": "person-opposed-wants",
+  "family": "people",
+  "name": "What each needs today",
+  "beat": "relationships",
+  "purpose": "Compare two goals that cannot both be met in the same scene.",
+  "rationale": {
+    "beat": "The same decision favors one person and costs the other.",
+    "why_this_composition": "Two equal reading measures face a wide unmarked gutter. Each opens at the same line, which puts the disagreement in the words.",
+    "use_when": "Use when the author has written two distinct positions in the same conflict.",
+    "avoid_when": "For one shared paragraph describing many ties, choose an ensemble page.",
+    "pairs_with": [
+      "person-at-the-center",
+      "story-decision-gap"
+    ],
+    "teaches": "Write each want in the character’s own terms and be concrete about the incompatible action.",
+    "precedent": [
+      "FD-14"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "relationships"
+  ],
+  "soul": "The widths stay equal even when one person has less power in the scene.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "What each needs today",
+        "example": "What each needs today",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "first-start",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 80,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "second-start",
+      "box": {
+        "x": 104,
+        "y": 31,
+        "w": 80,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "first-want",
+      "beat": "relationships",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 38,
+        "w": 80,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 36,
+        "placeholder": "Give the first person’s name and the thing they want right now.",
+        "example": "Mara wants the shutters closed and the keys signed over before the inspection.",
+        "caveat": "Put the person’s actual position in prose unless a line of dialogue was supplied."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-want",
+      "beat": "relationships",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 104,
+        "y": 38,
+        "w": 80,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 36,
+        "placeholder": "Give the other person’s name and the action they want instead.",
+        "example": "Ludo wants the door held open until he has swum one length with his sister.",
+        "caveat": "Make both positions refer to the same action."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Use equal measures and starts. Preserve the order of the two positions."
+  }
+}

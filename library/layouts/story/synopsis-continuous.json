@@ -1,0 +1,100 @@
+{
+  "id": "synopsis-continuous",
+  "family": "story",
+  "name": "Synopsis in one movement",
+  "beat": "synopsis",
+  "purpose": "The heading and a steady left edge make the synopsis easy to pick up.",
+  "rationale": {
+    "beat": "Use when the cause and consequence are clearer as continuous prose.",
+    "why_this_composition": "The heading and a steady left edge make the synopsis easy to pick up. The wider center field lets events move without unnecessary breaks.",
+    "use_when": "Use when the cause and consequence are clearer as continuous prose.",
+    "avoid_when": "Avoid when the audience needs a visual change of place to follow the turn.",
+    "pairs_with": [
+      "logline-quiet",
+      "story-before-dawn"
+    ],
+    "teaches": "Include the ending when the reader needs it to assess the story.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "The text ends in the same open field it entered.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Synopsis",
+        "example": "Synopsis",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "synopsis",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 29,
+        "w": 150,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 148,
+        "placeholder": "Walk through the setup, decision and consequence.",
+        "example": "A single last errand turns into a swim the town was never invited to take.",
+        "caveat": "Include the ending when the reader needs it to assess the story."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep a single column and the plot intact."
+  }
+}

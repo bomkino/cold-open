@@ -1,0 +1,143 @@
+{
+  "id": "look-lens-blocking",
+  "family": "world-look",
+  "name": "Where the camera can stand",
+  "beat": "visual",
+  "purpose": "Show the position a viewing choice gives the audience inside the scene.",
+  "rationale": {
+    "beat": "Show the position a viewing choice gives the audience inside the scene.",
+    "why_this_composition": "Two images share an outer height on either side of a strip of paper the width of a doorway. A full-width text area below says why one is the film’s viewpoint.",
+    "use_when": "You can show two views of the same scene where foreground and distance alter what a witness would know.",
+    "avoid_when": "Changing the subject, light and location along with camera position makes the comparison difficult to read.",
+    "pairs_with": [
+      "look-three-frame-moodboard",
+      "look-hold-open-gate"
+    ],
+    "teaches": "Choose a telltale detail that comes into or falls out of view when the camera moves.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "lensing",
+    "blocking"
+  ],
+  "soul": "The page presents the other place the camera could have stood before it says why we moved.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 111,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Camera position",
+        "example": "Camera position",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "image",
+      "id": "position-one",
+      "box": {
+        "x": 8,
+        "y": 24,
+        "w": 81,
+        "h": 47
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use the first view of the same action before the camera changes position."
+    },
+    {
+      "type": "image",
+      "id": "position-two",
+      "box": {
+        "x": 103,
+        "y": 24,
+        "w": 81,
+        "h": 47
+      },
+      "aspect": 1.66,
+      "align": "right",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use the second view from the new position, with the clue, witness or obstacle clearly placed."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 31,
+        "y": 73,
+        "w": 153,
+        "h": 29
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 70,
+        "placeholder": "Say where the film looks from and what that position lets it see.",
+        "example": "We stay by the steps. Closer to the desk, the electrician would fill the frame and the swimmer in the far lane would disappear behind him.",
+        "caveat": "Use matched blocking tests where possible. Name focal lengths only when they are known."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Treat the two camera positions as a pair with matched apertures and a consistent ground line."
+  }
+}

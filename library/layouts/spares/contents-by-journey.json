@@ -1,0 +1,107 @@
+{
+  "id": "contents-by-journey",
+  "family": "spares",
+  "name": "Contents at a glance",
+  "beat": "contents",
+  "purpose": "The page is a left reading column with a short line marking the start.",
+  "rationale": {
+    "beat": "Use on a longer pitch where people will need to find parts again.",
+    "why_this_composition": "The page is a left reading column with a short line marking the start. It follows page order the deck actually uses.",
+    "use_when": "Use on a longer pitch where people will need to find parts again.",
+    "avoid_when": "Avoid an index that stays stale after you reorder or remove a slide.",
+    "pairs_with": [
+      "logline-quiet",
+      "divider-plain"
+    ],
+    "teaches": "Use page numbers only once you check them against the final deck.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "A short deck can skip the index; a longer one can use actual page names.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Contents",
+        "example": "Contents",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "contents-marker",
+      "box": {
+        "x": 8,
+        "y": 28,
+        "w": 14,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "contents",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 39,
+        "w": 158,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 125,
+        "placeholder": "List the sections in the order they are read.",
+        "example": "Story / People / The look / The ask",
+        "caveat": "Use page numbers only once you check them against the final deck."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

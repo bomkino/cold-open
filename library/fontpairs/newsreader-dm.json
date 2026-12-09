@@ -1,0 +1,38 @@
+{
+  "id": "newsreader-dm",
+  "name": "Newsreader / DM Sans",
+  "purpose": "The display character stays ordinary enough for a remembered room. DM Sans lets the speaker carry its own tone.",
+  "genres": [
+    "coming-of-age",
+    "drama"
+  ],
+  "faces": {
+    "display": {
+      "google": "Newsreader",
+      "canva": "Newsreader",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/newsreader/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "DM Sans",
+      "canva": "DM Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/dm-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "person-ensemble-overlap",
+  "family": "people",
+  "name": "Where the ensemble meets",
+  "beat": "relationships",
+  "purpose": "Understand how several people enter one shared situation.",
+  "rationale": {
+    "beat": "The group matters because its members undertake different actions in the same setting.",
+    "why_this_composition": "One wide still establishes the common place. A single column describes the relationships beneath it so readers can scan the people in the order events introduce them.",
+    "use_when": "Use when a group or shared-place frame and one supplied account of the relationships exist.",
+    "avoid_when": "Use the central-connection page when the story turns on one relationship that needs its own focus.",
+    "pairs_with": [
+      "person-at-the-center",
+      "relationships-two-wants"
+    ],
+    "teaches": "Connect each name to a different action inside the shared event.",
+    "precedent": [
+      "FD-14",
+      "EG-01"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "relationships"
+  ],
+  "soul": "The ensemble shares one pictured place and one reading field, even as each person does something different there.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "shared-situation",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 44
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A cleared group still, or a view of the shared place where the people’s actions overlap. Preserve any visible people in the crop."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 60,
+        "w": 58,
+        "h": 38
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Where the ensemble meets",
+        "example": "Where the ensemble meets",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "ensemble-in-motion",
+      "beat": "relationships",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 72,
+        "y": 61,
+        "w": 112,
+        "h": 37
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 75,
+        "placeholder": "Introduce the group through what each person does in the shared situation.",
+        "example": "Mera, Sella, and Ula each keep records the others have used for years without asking to see. Noll can join their lists once he starts walking the places he has drawn. Nesk is the one person who remembers who first promised that there would be room.",
+        "caveat": "Maintain the order of the supplied account. Show identified people only in cleared images."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.85,
+      2.05,
+      2.39
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Keep a single group frame and the account underneath it. Preserve the people in the crop."
+  }
+}

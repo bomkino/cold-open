@@ -1,0 +1,127 @@
+{
+  "id": "series-future-season-handoff",
+  "family": "series",
+  "name": "What another season inherits",
+  "beat": "future-seasons",
+  "purpose": "Explain how later seasons inherit one unsettled responsibility or condition.",
+  "rationale": {
+    "beat": "The continuing premise changes because someone new has to carry the work, or it moves to a new place.",
+    "why_this_composition": "The future account begins at the far right of a short shared baseline. The left is reserved for the point of origin, at a smaller scale than the work the later season inherits.",
+    "use_when": "Use when proposed later seasons have a specific change in authority, scope or place.",
+    "avoid_when": "Use only the limited-series endpoint when the writing makes no further-series claim.",
+    "pairs_with": [
+      "series-engine-turn",
+      "future-seasons-space"
+    ],
+    "teaches": "Explain the part that carries forward, the part that changes hands, and whether those plans are proposed.",
+    "precedent": [
+      "FD-05",
+      "FD-11"
+    ]
+  },
+  "deckTypes": [
+    "series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series",
+    "future-seasons"
+  ],
+  "soul": "The new material picks up the reading line at the point where it passes out of the original maker’s hands.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 155,
+        "h": 18
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "After the first season",
+        "example": "After the first season",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "handoff-line",
+      "box": {
+        "x": 8,
+        "y": 47,
+        "w": 59,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "point-of-origin",
+      "beat": "continuing-responsibility",
+      "role": "body",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 53,
+        "w": 53,
+        "h": 28
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 34,
+        "placeholder": "Name the first season’s unfinished responsibility.",
+        "example": "The same counter settles problems no other department can sign for.",
+        "caveat": "Keep this point of origin tied to the supplied season."
+      }
+    },
+    {
+      "type": "text",
+      "id": "future-progression",
+      "beat": "future-seasons",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 73,
+        "y": 44,
+        "w": 111,
+        "h": 53
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 82,
+        "placeholder": "Describe where the work goes and who will be making the decisions.",
+        "example": "The second season opens satellite counters in a bowling alley and a public greenhouse, with staff still sharing a printer downtown. A round of elections makes the counter the only piece of government that opens on time. By the third season, Nell trains a replacement who sees all the exceptions as precedent.",
+        "caveat": "Describe planned seasons as proposals unless they are confirmed."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the first-season condition near the origin and the continuing account across the wider field."
+  }
+}

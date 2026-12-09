@@ -1,0 +1,133 @@
+{
+  "id": "person-casting-reference",
+  "family": "people",
+  "name": "Casting references",
+  "beat": "casting",
+  "purpose": "Communicate a performance brief while making attachment status visible.",
+  "rationale": {
+    "beat": "The casting conversation is about qualities the role needs, with no named attachment to announce.",
+    "why_this_composition": "The brief occupies the larger field. A smaller adjacent status line sits at the start of that reading field, where anyone scanning can see the qualification.",
+    "use_when": "Use when casting is still open and the deck needs to give a concrete performance direction.",
+    "avoid_when": "For a confirmed attachment, use the casting status layout and a permissioned credit.",
+    "pairs_with": [
+      "casting-confirmed",
+      "person-in-action"
+    ],
+    "teaches": "State the casting status plainly and describe a playable action instead of borrowing a likeness.",
+    "precedent": [
+      "FD-14",
+      "PS-07"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "casting"
+  ],
+  "soul": "The reader sees the casting status at the same moment as the performance brief.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Casting references",
+        "example": "Casting references",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "casting-disclosure",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 28,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "attachment-status",
+      "beat": "casting-status",
+      "role": "body",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 40,
+        "w": 40,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 13,
+        "placeholder": "Write the current casting status.",
+        "example": "Reference only.\nCasting open.",
+        "caveat": "Use this status only if it is accurate."
+      }
+    },
+    {
+      "type": "text",
+      "id": "performance-brief",
+      "beat": "casting",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 55,
+        "y": 38,
+        "w": 129,
+        "h": 58
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 104,
+        "placeholder": "Describe the role, the playable action, and any reference’s confirmed status.",
+        "example": "The lead needs to keep her voice level when the voice on the line becomes familiar. A casting reference can show how she takes in a change without giving it away before her next line.",
+        "caveat": "Call any named example a reference unless attachment is confirmed."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Let the status travel alongside the brief. Keep the page picture-free."
+  }
+}

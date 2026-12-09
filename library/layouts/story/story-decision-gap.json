@@ -1,0 +1,128 @@
+{
+  "id": "story-decision-gap",
+  "family": "story",
+  "name": "A choice changes the terms",
+  "beat": "story",
+  "purpose": "Follow a decision into its immediate consequence.",
+  "rationale": {
+    "beat": "The story becomes materially different after one person acts.",
+    "why_this_composition": "The scene begins on the left. The consequence begins lower and farther right, with a full column of silence along the cut.",
+    "use_when": "Use for consecutive passages that meet at an identifiable decision.",
+    "avoid_when": "Choose continuous prose for several decisions whose consequences arrive together.",
+    "pairs_with": [
+      "synopsis-continuous",
+      "story-ending-revealed"
+    ],
+    "teaches": "Name the person making the choice and show what it changes for someone else.",
+    "precedent": [
+      "FD-02",
+      "TD-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "The eye crosses the empty column at the same moment the decision changes the room.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "The choice",
+        "example": "The choice",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "choice",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 28,
+        "w": 68,
+        "h": 67
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 74,
+        "placeholder": "Give the scene up to the decision.",
+        "example": "Mara empties the pool's lost property bin on the tiled bench. One sock, loose change, a lunchbox bleached nearly white. She checks each object against a list even though the list ends yesterday. A wet footprint appears beyond the lockers. Ludo, who has started wearing their father's old watch because it still works, is sitting on the starting block in his trunks. The minute hand reaches twelve to six.",
+        "caveat": "End this passage where the character chooses."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "cut",
+      "box": {
+        "x": 94,
+        "y": 30,
+        "w": 1,
+        "h": 66
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "consequence",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 109,
+        "y": 44,
+        "w": 75,
+        "h": 60
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 75,
+        "placeholder": "Continue with the direct consequence.",
+        "example": "Mara gives Ludo one lane and sets the pump's egg timer. He dives before she can pull the rescue ring from the wall. From underwater he looks twelve again, a foot turning in for no reason. He makes the far end with three strokes to spare. When he calls her in, she undoes her belt and stands there comparing the distance from the deck to the water with the distance already gone.",
+        "caveat": "Use the event that follows in the treatment. Keep its actual outcome."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Hold the space around the cut and keep the effect to the right of its cause."
+  }
+}

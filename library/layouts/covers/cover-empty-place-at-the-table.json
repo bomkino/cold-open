@@ -1,0 +1,114 @@
+{
+  "id": "cover-empty-place-at-the-table",
+  "family": "covers",
+  "name": "The empty place at the table",
+  "beat": "cover",
+  "purpose": "Make a visible absence the reader’s first question.",
+  "rationale": {
+    "beat": "Make a visible absence the reader’s first question.",
+    "why_this_composition": "A wide group image runs up to the top and side edges. The name starts in the paper below the open seat, making that omission the visual anchor.",
+    "use_when": "A person is deliberately absent from a group image and their seat, station or position is identifiable around the center of the frame.",
+    "avoid_when": "The vacancy only appears because somebody has been cropped out or there are too many empty spots to establish which one matters.",
+    "pairs_with": [
+      "relationships-two-wants",
+      "team-credit-column",
+      "synopsis-continuous"
+    ],
+    "teaches": "Keep the vacant position and its neighbors in the frame, then align the title below the real gap.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: The empty place at the table"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "absence",
+    "group-still",
+    "full-width"
+  ],
+  "soul": "The name occupies the missing person’s place on the page.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "group-with-gap",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 76
+      },
+      "aspect": 2.526315789473684,
+      "align": "center",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.59
+      ],
+      "artDirection": "Use a composed group still with an unoccupied seat or position near the center. Keep its immediate neighbors visible so the vacancy is unmistakable."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 63,
+        "y": 79,
+        "w": 121,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Second First Course",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      2.39,
+      2.526315789473684
+    ],
+    "focals": [
+      [
+        0.43,
+        0.5
+      ],
+      [
+        0.5,
+        0.59
+      ],
+      [
+        0.58,
+        0.6
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the visible gap above the title start. Choose the focal point by where the seat stays legible, then mirror only if the visual relationship survives."
+  }
+}

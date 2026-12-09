@@ -1,0 +1,38 @@
+{
+  "id": "crimson-space",
+  "name": "Crimson Pro / Space Grotesk",
+  "purpose": "Old-style display texture next to a crisp contemporary reading shape makes imaginary rules feel material.",
+  "genres": [
+    "fantasy",
+    "sci-fi"
+  ],
+  "faces": {
+    "display": {
+      "google": "Crimson Pro",
+      "canva": "Crimson Pro",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/crimson-pro/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Space Grotesk",
+      "canva": "Space Grotesk",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/space-grotesk/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

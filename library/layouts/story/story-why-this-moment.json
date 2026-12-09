@@ -1,0 +1,118 @@
+{
+  "id": "story-why-this-moment",
+  "family": "story",
+  "name": "What changes if we wait",
+  "beat": "why-now",
+  "purpose": "Connect a present condition to the detail this film can observe while it still exists.",
+  "rationale": {
+    "beat": "A closing window for observation gives a story urgency the reader can recognize.",
+    "why_this_composition": "The context leads at reading size in the high left. One smaller present-tense image sits lower right, at the point where the reader can look for the evidence in the frame.",
+    "use_when": "Use when the film can show the specific loss or change named in the text.",
+    "avoid_when": "Use the typeset argument page when the image cannot support the claim.",
+    "pairs_with": [
+      "why-now-line",
+      "opening-maker-observation"
+    ],
+    "teaches": "Tie the urgency to something the project can observe and qualify any wider claim.",
+    "precedent": [
+      "FD-01",
+      "PS-07"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story",
+    "why-now"
+  ],
+  "soul": "The eye reaches the live detail after it has read what time threatens to take away.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "What changes if we wait",
+        "example": "What changes if we wait",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "timely-condition",
+      "beat": "why-now",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 30,
+        "w": 112,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 78,
+        "placeholder": "Name the present condition and what the film can still observe.",
+        "example": "When a small route closes, the map usually improves before a trip does. The interval between the old timetable and the replacement can be measured in mornings, bags, and seats while the people making the trips are still here to count.",
+        "caveat": "Keep the actual timeframe and source any factual assertion."
+      }
+    },
+    {
+      "type": "image",
+      "id": "present-detail",
+      "box": {
+        "x": 128,
+        "y": 53,
+        "w": 56,
+        "h": 45
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A cleared current still of the detail the story may lose. Keep anything needed to identify that detail."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1,
+      1.33,
+      1.66
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the image at the same point after the maker’s statement and clear of the reading field."
+  }
+}

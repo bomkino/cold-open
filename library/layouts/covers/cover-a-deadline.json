@@ -1,0 +1,127 @@
+{
+  "id": "cover-a-deadline",
+  "family": "covers",
+  "name": "A deadline",
+  "beat": "cover",
+  "purpose": "Let the reader meet the film’s time limit before meeting the person on the clock.",
+  "rationale": {
+    "beat": "Let the reader meet the film’s time limit before meeting the person on the clock.",
+    "why_this_composition": "The exact deadline gets the upper part of a strong color field. The title falls into place directly beneath it, with a small picture at the opposite corner.",
+    "use_when": "A clear time, duration or appointment causes the action and is written as a short phrase.",
+    "avoid_when": "The number is a running time, a shooting schedule or a countdown the story never states.",
+    "pairs_with": [
+      "logline-quiet",
+      "synopsis-continuous",
+      "character-in-relation"
+    ],
+    "teaches": "Lift the story’s own time constraint and include its units or appointment wording.",
+    "precedent": [
+      "Studio precedents: Color and backgrounds",
+      "Original cover concept: A deadline"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "deadline",
+    "stated-constraint",
+    "copy-gated"
+  ],
+  "soul": "A named time takes up the air the character was counting on.",
+  "background": "accent",
+  "layers": [
+    {
+      "type": "text",
+      "id": "deadline",
+      "beat": "story-deadline",
+      "role": "display",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 132,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "The story’s actual deadline",
+        "example": "Twelve minutes.",
+        "caveat": "Use the time stated in the story and give its units when needed."
+      }
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "title",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 44,
+        "w": 112,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Window for Exceptions",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    },
+    {
+      "type": "image",
+      "id": "person-on-the-clock",
+      "box": {
+        "x": 126,
+        "y": 62,
+        "w": 58,
+        "h": 38
+      },
+      "aspect": 1.52,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the person, tool or place that has to change before the stated deadline. Keep blank clocks and added countdowns out of the image."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.52,
+      1.85
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "densities": [
+      "lean",
+      "standard"
+    ],
+    "rule": "Hold the deadline and title on one axis with the image in the opposite corner. Keep the sequence intact when mirrored."
+  }
+}

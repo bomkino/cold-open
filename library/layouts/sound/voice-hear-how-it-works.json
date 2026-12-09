@@ -1,0 +1,161 @@
+{
+  "id": "voice-hear-how-it-works",
+  "family": "sound",
+  "name": "Music references in words",
+  "beat": "sound",
+  "purpose": "Define two useful properties of a music reference without promising a track.",
+  "rationale": {
+    "beat": "Define two useful properties of a music reference without promising a track.",
+    "why_this_composition": "A short listening brief starts high and wide. Two lower notes sit on an open baseline, giving rhythm and texture equally readable fields without boxes or bars.",
+    "use_when": "The reader cannot listen while using the deck, or music rights are still unresolved.",
+    "avoid_when": "A track name with no audible instruction gives the editor and composer little to act on.",
+    "pairs_with": [
+      "voice-score-enters",
+      "look-reference-in-words"
+    ],
+    "teaches": "Name something a listener can hear: spacing, register, breath, an instrument or the sound of a room.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "sound",
+    "music-reference",
+    "words-only"
+  ],
+  "soul": "The two auditory instructions are legible even when a file or a link is unavailable.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 160,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Music references",
+        "example": "Music references",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "sound",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 26,
+        "w": 149,
+        "h": 41
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 67,
+        "placeholder": "Name the musical reference in words and how it changes the scene.",
+        "example": "Listen for the pressure of a slow figure repeated against a second, uneven one. The scene should leave enough space to hear the ferry’s engine work between them.",
+        "caveat": "A reference is a listening aid. Confirm rights separately before using any recording."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "comparison-line",
+      "box": {
+        "x": 8,
+        "y": 68,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule",
+      "opacity": 1
+    },
+    {
+      "type": "text",
+      "id": "rhythm",
+      "beat": "music-rhythm",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 73,
+        "w": 80,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 38,
+        "placeholder": "Describe the useful rhythmic property in a sentence.",
+        "example": "Let the second beat arrive after the body expects it.",
+        "caveat": "Use relative timing unless an actual cue sets the tempo."
+      }
+    },
+    {
+      "type": "text",
+      "id": "texture",
+      "beat": "music-texture",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 100,
+        "y": 73,
+        "w": 84,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 38,
+        "placeholder": "Describe the useful texture or instrument in a sentence.",
+        "example": "Keep the lower strings close enough to hear the bow return.",
+        "caveat": "Name a specific recording as a reference until you have its rights."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Place the listening brief above both comparisons. Maintain the two independent notes on one baseline."
+  }
+}

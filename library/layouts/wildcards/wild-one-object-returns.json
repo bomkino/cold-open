@@ -1,0 +1,121 @@
+{
+  "id": "wild-one-object-returns",
+  "family": "wildcards",
+  "name": "An object comes back changed",
+  "beat": "story",
+  "purpose": "Use two sightings of the same object to tell one beat of time.",
+  "rationale": {
+    "beat": "Use two sightings of the same object to tell one beat of time.",
+    "why_this_composition": "The original view sits high and small. Its changed counterpart takes up most of the right side. Beneath both, the story occupies a horizontal field running from the first image.",
+    "use_when": "The same prop or object reappears with a visible change that marks a real action between two scenes.",
+    "avoid_when": "Two similar objects or an invisible change can read as an error in continuity.",
+    "pairs_with": [
+      "look-design-at-arm-length",
+      "story-before-dawn"
+    ],
+    "teaches": "Name the action that changed it or the moment someone realizes it has changed.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "wildcards",
+    "story",
+    "time-lapse",
+    "prop",
+    "continuity"
+  ],
+  "soul": "A small earlier sighting takes on its meaning after the object returns at the larger scale.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "object-first-seen",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 73,
+        "h": 57
+      },
+      "aspect": 1.33,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the specific object in its original state and retain the clue a viewer can recognize later."
+    },
+    {
+      "type": "image",
+      "id": "object-has-returned",
+      "box": {
+        "x": 88,
+        "y": 8,
+        "w": 96,
+        "h": 59
+      },
+      "aspect": 1.85,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the same object after the visible change. Keep its identifying feature in frame."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 68,
+        "w": 166,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 88,
+        "placeholder": "Tell what changes between the two sightings.",
+        "example": "A key hangs over the empty hook at opening time. By the time the last swimmer finds it, the red cord is hanging from the inside of the locker. She knows who has been collecting the keys and where they were put.",
+        "caveat": "Use your own stills or marked staging references for both moments."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Keep the first sighting smaller and earlier in reading order. Keep the matching part of the object in both crops."
+  }
+}

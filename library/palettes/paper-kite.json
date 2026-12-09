@@ -1,0 +1,94 @@
+{
+  "id": "paper-kite",
+  "name": "Paper kite",
+  "purpose": "Clean cream with a primary sky blue. Gives simple forms a clear edge.",
+  "genres": [
+    "family"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.976,
+        0.034,
+        89
+      ],
+      "ink": [
+        0.175,
+        0.032,
+        258
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        258
+      ],
+      "accent": [
+        0.45,
+        0.14,
+        243
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        89
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        258
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        89
+      ],
+      "rule": [
+        0.67,
+        0.0459,
+        258
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.04,
+        258
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        89
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        89
+      ],
+      "accent": [
+        0.82,
+        0.14,
+        243
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        258
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        258
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        89
+      ],
+      "rule": [
+        0.51,
+        0.055,
+        258
+      ]
+    }
+  }
+}

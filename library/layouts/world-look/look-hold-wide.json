@@ -1,0 +1,115 @@
+{
+  "id": "look-hold-wide",
+  "family": "world-look",
+  "name": "Where the eye must travel",
+  "beat": "world",
+  "purpose": "Use a 2.39 scope frame to explain a distance that costs a character time.",
+  "rationale": {
+    "beat": "Use a 2.39 scope frame to explain a distance that costs a character time.",
+    "why_this_composition": "A scope image runs near the top from margin to margin. The written rule aligns with the end of the crossing, so the reading direction follows the effort.",
+    "use_when": "The full lateral distance between two points is the thing a reader needs to understand.",
+    "avoid_when": "An isolated close-up or invented panoramic crop would leave the distance without a visible beginning.",
+    "pairs_with": [
+      "look-three-frame-moodboard",
+      "story-before-dawn"
+    ],
+    "teaches": "Choose a frame with both ends visible and describe what changes before the character can cross.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "world",
+    "hold",
+    "scope"
+  ],
+  "soul": "The page makes the reader cross the shot before reading the cost.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "crossing",
+      "box": {
+        "x": 8,
+        "y": 2,
+        "w": 176,
+        "h": 74
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use a scope frame with the starting point on one side and a clear visible destination on the other."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "world",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 29,
+        "y": 77,
+        "w": 155,
+        "h": 25
+      },
+      "align": "right",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 55,
+        "placeholder": "Name what it takes to cross the frame.",
+        "example": "At slack tide the boat is only ten minutes away. Still, the first person in line has to leave home while the river is dark.",
+        "caveat": "Name the condition pictured rather than claiming a working location or a permission you have yet to secure."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      2.39
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "focals": [
+      [
+        0.5,
+        0.35
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the whole width at 2.39. A mirror needs a supplied frame that actually moves in the other direction."
+  }
+}

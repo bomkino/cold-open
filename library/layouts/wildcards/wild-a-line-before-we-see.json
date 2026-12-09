@@ -1,0 +1,124 @@
+{
+  "id": "wild-a-line-before-we-see",
+  "family": "wildcards",
+  "name": "A line before we see",
+  "beat": "tone",
+  "purpose": "Give a piece of the story the lead before the viewer can put a place to it.",
+  "rationale": {
+    "beat": "Give a piece of the story the lead before the viewer can put a place to it.",
+    "why_this_composition": "A large written cue occupies the upper field. A narrow band of picture against the bottom margin follows the reading note. The band leaves enough room for a single visual disclosure.",
+    "use_when": "One short line or direction will play differently when the viewer finally knows where it comes from.",
+    "avoid_when": "A second long paragraph between cue and picture would flatten the reveal.",
+    "pairs_with": [
+      "cover-sound-arrives-first",
+      "voice-silence-with-a-floor"
+    ],
+    "teaches": "Pick a reveal the frame can make at a glance and keep the source of the line when the script gives it.",
+    "precedent": [
+      "references/SYNTHESIS.md"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "wildcards",
+    "tone",
+    "reveal",
+    "picture-last"
+  ],
+  "soul": "The image waits until the last third, like an answer to a line already spoken.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "opening-cue",
+      "beat": "opening-cue",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 176,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 14,
+        "placeholder": "Use one exact line or physical cue.",
+        "example": "Someone is already in the water",
+        "caveat": "Use supplied screenplay wording or mark a new descriptive line as a note."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "tone",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 45,
+        "y": 33,
+        "w": 139,
+        "h": 28
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 54,
+        "placeholder": "Explain what changes in the line when the frame arrives.",
+        "example": "It sounds like an accusation in the tiled entrance. Only when we see the light under the water does the line begin to sound like relief.",
+        "caveat": "Label the still as a reference if it comes from another source or from a test."
+      }
+    },
+    {
+      "type": "image",
+      "id": "revealing-fragment",
+      "box": {
+        "x": 8,
+        "y": 63,
+        "w": 176,
+        "h": 36
+      },
+      "aspect": 3.45,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.56,
+        0.53
+      ],
+      "artDirection": "Use a clear composed detail from the scene whose source becomes recognizable in a narrow band."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      2.39,
+      2.8,
+      3.45
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Retain a narrow, deliberate aperture and keep the source of the written cue outside the type field."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "cover-what-was-left-behind",
+  "family": "covers",
+  "name": "What was left behind",
+  "beat": "cover",
+  "purpose": "Give a discarded object enough space to open a question.",
+  "rationale": {
+    "beat": "Give a discarded object enough space to open a question.",
+    "why_this_composition": "A small square and a broad title share a bottom line. Empty space above both leaves a trace of the person who carried the object.",
+    "use_when": "One object is present in the writing, can be recognized by its silhouette and suggests a scene without explaining it.",
+    "avoid_when": "A crop disguises the object or the still adds set dressing that changes its meaning.",
+    "pairs_with": [
+      "place-before-people",
+      "character-in-relation",
+      "tone-beside-the-still"
+    ],
+    "teaches": "Frame the complete object in simple light and keep any location detail that makes its presence surprising.",
+    "precedent": [
+      "Studio precedents: Look and taste",
+      "Original cover concept: What was left behind"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "prop",
+    "quiet",
+    "object-led"
+  ],
+  "soul": "The title is sitting where the person who left the object would have stood.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "left-object",
+      "box": {
+        "x": 8,
+        "y": 61,
+        "w": 39,
+        "h": 39
+      },
+      "aspect": 1,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.57
+      ],
+      "artDirection": "Choose one story prop with a clear outline. Leave breathing room around the complete object and avoid other objects of a similar size."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 51,
+        "y": 66,
+        "w": 133,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Pool at Six",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      0.9,
+      1,
+      1.2
+    ],
+    "focals": [
+      [
+        0.46,
+        0.52
+      ],
+      [
+        0.54,
+        0.57
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the object and name aligned on a shared foot. Verify the silhouette remains complete when the crop or orientation changes."
+  }
+}

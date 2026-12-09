@@ -1,0 +1,1059 @@
+{
+  "version": 1,
+  "license": "CC0-1.0",
+  "generator": "tools/asset-generators/plates.mjs",
+  "notes": "All overlays and stills are original procedural images, dedicated to the public domain under CC0 1.0.",
+  "overlayBytes": 3855125,
+  "overlays": [
+    {
+      "id": "bottom-narrow-black-soft",
+      "file": "overlays/bottom-narrow-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "bottom",
+        "coverage": 0.36,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 13604,
+      "sha256": "da1146bb6d29f08bf136c0d8053ae9f85c30735bc5eae0947427395adf98d9ee"
+    },
+    {
+      "id": "bottom-narrow-black-strong",
+      "file": "overlays/bottom-narrow-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "bottom",
+        "coverage": 0.36,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 13688,
+      "sha256": "46ca0d0472fce8d0766ae372e2e741db41f290d77411c23a2dbc9cfa4ec2a2ad"
+    },
+    {
+      "id": "bottom-narrow-white-soft",
+      "file": "overlays/bottom-narrow-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "bottom",
+        "coverage": 0.36,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 15428,
+      "sha256": "f8faaa957e2e3084101bcaf256dedc70e17d5775a3d84ebc07b314ff6e426eec"
+    },
+    {
+      "id": "bottom-narrow-white-strong",
+      "file": "overlays/bottom-narrow-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "bottom",
+        "coverage": 0.36,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 15514,
+      "sha256": "d9672b585405fb471e6146c96ed6519044387840b5a2f12a8e6699c7416ddea3"
+    },
+    {
+      "id": "bottom-deep-black-soft",
+      "file": "overlays/bottom-deep-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "bottom",
+        "coverage": 0.67,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 18437,
+      "sha256": "8cc2ff72b776bc953d66574e6111b30c823e67fba3e002deb02f2dbcf9c41cbe"
+    },
+    {
+      "id": "bottom-deep-black-strong",
+      "file": "overlays/bottom-deep-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "bottom",
+        "coverage": 0.67,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 18507,
+      "sha256": "c6436d4b7226eb9e3dfff39804804cd5732aadcce99c0dc50465d566359c4170"
+    },
+    {
+      "id": "bottom-deep-white-soft",
+      "file": "overlays/bottom-deep-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "bottom",
+        "coverage": 0.67,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 19520,
+      "sha256": "34b640726466ec470ba5787678ff42de0847867894717a6d25dd7dcf5b6c5a89"
+    },
+    {
+      "id": "bottom-deep-white-strong",
+      "file": "overlays/bottom-deep-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "bottom",
+        "coverage": 0.67,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 19742,
+      "sha256": "7270ab14bd599a6ab7fbd8e6c3a46c21608d29394c19738c54907d5122cd09c9"
+    },
+    {
+      "id": "left-black-soft",
+      "file": "overlays/left-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "side",
+        "edge": "left",
+        "coverage": 0.51,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 118653,
+      "sha256": "79b5f6b486a418da4ccbc6b9d147c08d5ff353fe784a8a7ed63f0604f6a4f7b6"
+    },
+    {
+      "id": "left-black-strong",
+      "file": "overlays/left-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "side",
+        "edge": "left",
+        "coverage": 0.51,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 121471,
+      "sha256": "53623d07f9db6797162370f363d515d21e5d3ace4328f71abc4c1201b78cb3ae"
+    },
+    {
+      "id": "left-white-soft",
+      "file": "overlays/left-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "side",
+        "edge": "left",
+        "coverage": 0.51,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 118655,
+      "sha256": "dad7e343a7e5087d1384a8dea4fe104356a70176bc986a3f6b300c29aed543a2"
+    },
+    {
+      "id": "left-white-strong",
+      "file": "overlays/left-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "side",
+        "edge": "left",
+        "coverage": 0.51,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 121473,
+      "sha256": "0ac3faf62b4f20999d431c59c662658f3e3a29b1c16f397a504bf542382cc9bd"
+    },
+    {
+      "id": "right-black-soft",
+      "file": "overlays/right-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "side",
+        "edge": "right",
+        "coverage": 0.51,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 114340,
+      "sha256": "d8ce0c8d76dcc07bb7cda018b150f2c1fbde566a72a73744999cb6e19f0d4a50"
+    },
+    {
+      "id": "right-black-strong",
+      "file": "overlays/right-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "side",
+        "edge": "right",
+        "coverage": 0.51,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 133097,
+      "sha256": "239eeb7ec135b6d27a88df04d3e7c61ae91118e4cee862e98bb2c5004f9aaadc"
+    },
+    {
+      "id": "right-white-soft",
+      "file": "overlays/right-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "side",
+        "edge": "right",
+        "coverage": 0.51,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 114341,
+      "sha256": "0dc746fa44181cc6059d31cde54214052c1ff525462f3d108c75aefe67980d3a"
+    },
+    {
+      "id": "right-white-strong",
+      "file": "overlays/right-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "side",
+        "edge": "right",
+        "coverage": 0.51,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 133099,
+      "sha256": "da463286946826fe5bdc42051b584b067663070a6f610ffdf66a578d8a6f2a16"
+    },
+    {
+      "id": "top-left-black-soft",
+      "file": "overlays/top-left-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "top-left",
+        "coverage": 0.72,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 89585,
+      "sha256": "747e741b09af0a074aa8f345a9df0c4064c4e29de512d047ec35993712e8ed4b"
+    },
+    {
+      "id": "top-left-black-strong",
+      "file": "overlays/top-left-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "top-left",
+        "coverage": 0.72,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 105737,
+      "sha256": "814bda13877f2cd9daed199f852bb2f7e80ffc446140a428e99d2939048a2155"
+    },
+    {
+      "id": "top-left-white-soft",
+      "file": "overlays/top-left-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "top-left",
+        "coverage": 0.72,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 90547,
+      "sha256": "9723dfb8e68be0ad89a7d376deb221092c9116ae3e6772d54ed9befafc6c8f9a"
+    },
+    {
+      "id": "top-left-white-strong",
+      "file": "overlays/top-left-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "top-left",
+        "coverage": 0.72,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 105462,
+      "sha256": "9b183e36b312e3920c74dc8837f847c7501a6d4c6a5316b24d40895faa9216d3"
+    },
+    {
+      "id": "top-right-black-soft",
+      "file": "overlays/top-right-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "top-right",
+        "coverage": 0.72,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 88764,
+      "sha256": "0c72d69ffd1d57b1e89f75f50ac23280c2db284703c650c6e24579baf1e847c5"
+    },
+    {
+      "id": "top-right-black-strong",
+      "file": "overlays/top-right-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "top-right",
+        "coverage": 0.72,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 100686,
+      "sha256": "1f53318634910f03ae4ce80c1053e387b17b8119169b65be796c4d1f17f01105"
+    },
+    {
+      "id": "top-right-white-soft",
+      "file": "overlays/top-right-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "top-right",
+        "coverage": 0.72,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 89691,
+      "sha256": "54c5d7d0841672d9ed4ce5c25a3a610ad3e6896fac7e3554fbac55fced6a2afc"
+    },
+    {
+      "id": "top-right-white-strong",
+      "file": "overlays/top-right-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "top-right",
+        "coverage": 0.72,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 101597,
+      "sha256": "4339481fb0b0b93b9d064d97efe77303ea3348058072865c10412c82ecbdf10e"
+    },
+    {
+      "id": "bottom-left-black-soft",
+      "file": "overlays/bottom-left-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "bottom-left",
+        "coverage": 0.78,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 99294,
+      "sha256": "693120cec51831d29d038f92284e762f0cfefd31072ce35a02335e00fb88e3f2"
+    },
+    {
+      "id": "bottom-left-black-strong",
+      "file": "overlays/bottom-left-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "bottom-left",
+        "coverage": 0.78,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 115601,
+      "sha256": "25f28929e70740f841367220211b5e92bee9bb84cf0cce0c60c44e625b9affc0"
+    },
+    {
+      "id": "bottom-left-white-soft",
+      "file": "overlays/bottom-left-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "bottom-left",
+        "coverage": 0.78,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 100202,
+      "sha256": "9b610b678a18575d4f3a35a1bad1c61c56071ee24b5d51889ba8fa7477c9578d"
+    },
+    {
+      "id": "bottom-left-white-strong",
+      "file": "overlays/bottom-left-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "bottom-left",
+        "coverage": 0.78,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 116472,
+      "sha256": "cd6837abac58688dcf73924ac8a715f343fef23a8fc299d03e667adeb6026d81"
+    },
+    {
+      "id": "bottom-right-black-soft",
+      "file": "overlays/bottom-right-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "bottom-right",
+        "coverage": 0.78,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 98944,
+      "sha256": "f4e76be03cb8f6abb0f8888a0895c8518e86e5ab251f06682f91ddd95eec5ec0"
+    },
+    {
+      "id": "bottom-right-black-strong",
+      "file": "overlays/bottom-right-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "bottom-right",
+        "coverage": 0.78,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 115308,
+      "sha256": "8167d48de803d2de498722e701333a4e494cfa9097736f502fc28c16073f5d97"
+    },
+    {
+      "id": "bottom-right-white-soft",
+      "file": "overlays/bottom-right-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "bottom-right",
+        "coverage": 0.78,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 99792,
+      "sha256": "d7455d059277f7814a3b19d62a273b1d4ab9131252d7b4c5cc67c5ea0af0fdee"
+    },
+    {
+      "id": "bottom-right-white-strong",
+      "file": "overlays/bottom-right-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "corner",
+        "corner": "bottom-right",
+        "coverage": 0.78,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 116139,
+      "sha256": "5a467625ce7c90f7459a036c1d79d59ff3674f012ab964bd07f0f82863fd4e44"
+    },
+    {
+      "id": "vignette-edges-black-soft",
+      "file": "overlays/vignette-edges-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "radial",
+        "coverage": 0.29,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 79684,
+      "sha256": "363dd8facd6693c3eb29b86992299208c1ce89289fb145af7474335a264205e4"
+    },
+    {
+      "id": "vignette-edges-black-strong",
+      "file": "overlays/vignette-edges-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "radial",
+        "coverage": 0.29,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 86067,
+      "sha256": "c6a3a391d94111dbb1d65b3c87bde27afc2b8a3768a87eb03f1a7f1184899691"
+    },
+    {
+      "id": "vignette-edges-white-soft",
+      "file": "overlays/vignette-edges-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "radial",
+        "coverage": 0.29,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 78880,
+      "sha256": "12a2e31cb4883ea2e31fe0a8afe79242aff0e3a32bd5c6271736494d591d6c93"
+    },
+    {
+      "id": "vignette-edges-white-strong",
+      "file": "overlays/vignette-edges-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "radial",
+        "coverage": 0.29,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 84594,
+      "sha256": "59006a2cccf79e1579172774c37f68cf419063f6eac7fdd3410f548abc960298"
+    },
+    {
+      "id": "vignette-deep-black-soft",
+      "file": "overlays/vignette-deep-black-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "radial",
+        "coverage": 0.58,
+        "color": "#000000",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 181315,
+      "sha256": "b0b3e29a417e51f98bb6fb85f27bd3c7b9901d574ee024390d99affecc34baa8"
+    },
+    {
+      "id": "vignette-deep-black-strong",
+      "file": "overlays/vignette-deep-black-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "radial",
+        "coverage": 0.58,
+        "color": "#000000",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 211355,
+      "sha256": "4c656ed300785dfb1e92c8eab9b229c48126f45ea5eb8be2297123a928657822"
+    },
+    {
+      "id": "vignette-deep-white-soft",
+      "file": "overlays/vignette-deep-white-soft.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "radial",
+        "coverage": 0.58,
+        "color": "#ffffff",
+        "strength": 0.46,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 178800,
+      "sha256": "8b3cc70dd785916422110a711548104683d6ce50a59a0f63bfbaa1eaab77d6b0"
+    },
+    {
+      "id": "vignette-deep-white-strong",
+      "file": "overlays/vignette-deep-white-strong.png",
+      "source": "src/scrim/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 0,
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "style": "radial",
+        "coverage": 0.58,
+        "color": "#ffffff",
+        "strength": 0.86,
+        "grain": 0,
+        "dither": true,
+        "seed": 0
+      },
+      "bytes": 211040,
+      "sha256": "493f5f26224c7e7bdb6d97fd122d26d59f53177e7a796bb21ea6ac693026ba75"
+    }
+  ],
+  "stills": [
+    {
+      "id": "carbon-season",
+      "file": "stills/carbon-season.png",
+      "source": "src/backdrop/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 1977,
+      "settings": {
+        "width": 832,
+        "height": 468,
+        "look": "horizon",
+        "seed": 1977,
+        "colors": [
+          "#191311",
+          "#735547",
+          "#e3b581"
+        ],
+        "grain": 0.17
+      },
+      "bytes": 320541,
+      "sha256": "3d3cdb55548505aa656b39d58338deb2de3ab88ac99330b7b34cbc45e36c35fb",
+      "description": "Layered ridges under an amber sky."
+    },
+    {
+      "id": "the-tide-has-a-timetable",
+      "file": "stills/the-tide-has-a-timetable.png",
+      "source": "src/backdrop/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 94,
+      "settings": {
+        "width": 832,
+        "height": 468,
+        "look": "mist",
+        "seed": 94,
+        "colors": [
+          "#14202a",
+          "#4e697b",
+          "#b2b5ad"
+        ],
+        "grain": 0.17
+      },
+      "bytes": 382237,
+      "sha256": "3c1559e412fd66743fbdb567d6d0850334d30b86f1ae152c4197e69c577bcdd6",
+      "description": "Gray winter air low over the inlet."
+    },
+    {
+      "id": "the-window-for-exceptions",
+      "file": "stills/the-window-for-exceptions.png",
+      "source": "src/backdrop/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 38,
+      "settings": {
+        "width": 832,
+        "height": 468,
+        "look": "paper",
+        "seed": 38,
+        "colors": [
+          "#554336",
+          "#a88b6e",
+          "#ecdcc0"
+        ],
+        "grain": 0.17
+      },
+      "bytes": 379145,
+      "sha256": "59fb1331129ff797812e0278ea4d40abafd8cff1b87b3eef4e5f458db203c074",
+      "description": "Warm paper with a soft fold across the bottom."
+    },
+    {
+      "id": "the-pool-at-six",
+      "file": "stills/the-pool-at-six.png",
+      "source": "src/backdrop/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 612,
+      "settings": {
+        "width": 832,
+        "height": 468,
+        "look": "water",
+        "seed": 612,
+        "colors": [
+          "#0f2226",
+          "#31656b",
+          "#b8d8c3"
+        ],
+        "grain": 0.17
+      },
+      "bytes": 376009,
+      "sha256": "1c914f45081c8c60208059a50856514b3245bc371183a3da2192279695364573",
+      "description": "Dim turquoise reflections across a closed pool."
+    },
+    {
+      "id": "night-shift-at-the-spare-sky",
+      "file": "stills/night-shift-at-the-spare-sky.png",
+      "source": "src/backdrop/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 204,
+      "settings": {
+        "width": 832,
+        "height": 468,
+        "look": "scanlines",
+        "seed": 204,
+        "colors": [
+          "#10101b",
+          "#303759",
+          "#a3b2de"
+        ],
+        "grain": 0.17
+      },
+      "bytes": 330100,
+      "sha256": "b144030649eaae327ca8ff6b9ca77e4ed3643e0f74a5a5befc6622c7ebab25af",
+      "description": "Blue light pulsing across a monitor."
+    },
+    {
+      "id": "juniper-and-the-weather-wardrobe",
+      "file": "stills/juniper-and-the-weather-wardrobe.png",
+      "source": "src/backdrop/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 31,
+      "settings": {
+        "width": 832,
+        "height": 468,
+        "look": "gradient-mesh",
+        "seed": 31,
+        "colors": [
+          "#433553",
+          "#9886a8",
+          "#f3d5aa"
+        ],
+        "grain": 0.17
+      },
+      "bytes": 383224,
+      "sha256": "3f537d334d25f7cf7ff6080f578383920dd2587b1d6cd70e385b53201c9cce69",
+      "description": "Lavender and warm light through the folds of a sheet."
+    },
+    {
+      "id": "a-voice-below-the-toll",
+      "file": "stills/a-voice-below-the-toll.png",
+      "source": "src/backdrop/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 428,
+      "settings": {
+        "width": 832,
+        "height": 468,
+        "look": "light-leak",
+        "seed": 428,
+        "colors": [
+          "#130e13",
+          "#633024",
+          "#ef9d59"
+        ],
+        "grain": 0.17
+      },
+      "bytes": 344643,
+      "sha256": "4747f4496bf2ccc09900f328784ca9d4e27dfbad1af4831455989380fa239723",
+      "description": "A strip of amber light receding into a dark tunnel."
+    },
+    {
+      "id": "the-second-first-course",
+      "file": "stills/the-second-first-course.png",
+      "source": "src/backdrop/index.ts",
+      "author": "pitch.dog",
+      "license": "CC0-1.0",
+      "seed": 14,
+      "settings": {
+        "width": 832,
+        "height": 468,
+        "look": "film-base",
+        "seed": 14,
+        "colors": [
+          "#372c29",
+          "#997463",
+          "#f0c39d"
+        ],
+        "grain": 0.17
+      },
+      "bytes": 375519,
+      "sha256": "de9865915e1224417ef5226d4ab90c8682ff15cf9c30d8347d3f2fc8ecd1c421",
+      "description": "Warm light falling across the far wall of the kitchen."
+    }
+  ]
+}

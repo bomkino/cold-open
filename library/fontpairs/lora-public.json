@@ -1,0 +1,39 @@
+{
+  "id": "lora-public",
+  "name": "Lora / Public Sans",
+  "purpose": "The title has the shape of a storybook line. The body stays accessible as the story moves into details.",
+  "genres": [
+    "family",
+    "drama"
+  ],
+  "faces": {
+    "display": {
+      "google": "Lora",
+      "canva": "Lora",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/lora/regular.woff2",
+      "weight": 400,
+      "availability": "Named in Canva’s public typography resources. Free plan and exact weight unverified. The OFL preview has its own internal name.",
+      "previewFamily": "Cold Open Serif B"
+    },
+    "body": {
+      "google": "Public Sans",
+      "canva": "Public Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/public-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

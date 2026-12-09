@@ -1,0 +1,107 @@
+{
+  "id": "casting-confirmed",
+  "family": "people",
+  "name": "Casting status",
+  "beat": "casting",
+  "purpose": "A full-width heading precedes two deliberate degrees of text scale.",
+  "rationale": {
+    "beat": "Use when the casting status affects how a reader can participate.",
+    "why_this_composition": "A full-width heading precedes two deliberate degrees of text scale. The statement area stays entirely on paper so no unconfirmed person appears in the deck.",
+    "use_when": "Use when the casting status affects how a reader can participate.",
+    "avoid_when": "Avoid photographs or details that imply a confirmed role without consent.",
+    "pairs_with": [
+      "team-credit-column",
+      "character-in-relation"
+    ],
+    "teaches": "Label dream casting as a reference and report only confirmed attachment as an attachment.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people"
+  ],
+  "soul": "A casting claim receives a clear, editable reading field of its own.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 19,
+        "w": 167,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Casting status",
+        "example": "Casting status",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "cast-marker",
+      "box": {
+        "x": 8,
+        "y": 36,
+        "w": 19,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "casting",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 45,
+        "w": 163,
+        "h": 49
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 133,
+        "placeholder": "Give the casting status and whether you can name anyone.",
+        "example": "The lead is attached. Supporting roles remain open.",
+        "caveat": "Label dream casting as a reference and report only confirmed attachment as an attachment."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

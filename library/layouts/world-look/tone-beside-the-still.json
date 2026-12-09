@@ -1,0 +1,119 @@
+{
+  "id": "tone-beside-the-still",
+  "family": "world-look",
+  "name": "Tone beside a still",
+  "beat": "tone",
+  "purpose": "One off-center picture holds the atmosphere.",
+  "rationale": {
+    "beat": "Use with a still that shows how the film treats an ordinary action.",
+    "why_this_composition": "One off-center picture holds the atmosphere. The lead text sits below its midline so a reader can compare the tone in words and on screen.",
+    "use_when": "Use with a still that shows how the film treats an ordinary action.",
+    "avoid_when": "Avoid three mood adjectives that give no direction.",
+    "pairs_with": [
+      "place-before-people",
+      "sound-after-picture"
+    ],
+    "teaches": "Avoid naming another film as a substitute for describing your own.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look"
+  ],
+  "soul": "The words catch up with the impression the image creates.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 11,
+        "w": 72,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Tone",
+        "example": "Tone",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "image",
+      "id": "tone-still",
+      "box": {
+        "x": 87,
+        "y": 8,
+        "w": 97,
+        "h": 91
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A close observation whose frame makes the scene feel distinctive."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "tone",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 33,
+        "w": 70,
+        "h": 63
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 70,
+        "placeholder": "Give the tone through one moment a viewer could see.",
+        "example": "Someone tells a joke only after they have finished sweeping.",
+        "caveat": "Avoid naming another film as a substitute for describing your own."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "rule": "Do not cut into the writing column to widen the picture."
+  }
+}

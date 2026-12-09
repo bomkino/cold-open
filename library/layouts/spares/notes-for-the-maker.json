@@ -1,0 +1,107 @@
+{
+  "id": "notes-for-the-maker",
+  "family": "spares",
+  "name": "Your other notes",
+  "beat": "other-notes",
+  "purpose": "A thin boundary beneath the heading marks a simple reading field.",
+  "rationale": {
+    "beat": "Use for material the picker cannot place or the maker wants to revisit before sending.",
+    "why_this_composition": "A thin boundary beneath the heading marks a simple reading field. Continuation pages repeat this grid so long copy stays available.",
+    "use_when": "Use for material the picker cannot place or the maker wants to revisit before sending.",
+    "avoid_when": "Avoid treating unplaced content as discarded or as a finished statement.",
+    "pairs_with": [
+      "ask-with-room"
+    ],
+    "teaches": "Move anything you want to use to the right page before sending.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "Unplaced writing remains visible and editable on its own page.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your other notes",
+        "example": "Your other notes",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "notes-rule",
+      "box": {
+        "x": 8,
+        "y": 24,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "other-notes",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 174,
+        "h": 65
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 190,
+        "placeholder": "Read through the material you haven’t assigned to a page.",
+        "example": "A second idea for the end of the story.",
+        "caveat": "Move anything you want to use to the right page before sending."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Preserve the full authored copy in a single readable flow over continuation pages."
+  }
+}

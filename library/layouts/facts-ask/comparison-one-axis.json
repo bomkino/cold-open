@@ -1,0 +1,107 @@
+{
+  "id": "comparison-one-axis",
+  "family": "facts-ask",
+  "name": "A useful comparison",
+  "beat": "comps",
+  "purpose": "A thin rule divides context from judgment.",
+  "rationale": {
+    "beat": "Use when the comparison clarifies audience, scale or tone.",
+    "why_this_composition": "A thin rule divides context from judgment. The comparison area stays text-led, so a recognizable poster cannot do the writer’s work.",
+    "use_when": "Use when the comparison clarifies audience, scale or tone.",
+    "avoid_when": "Avoid implying affiliation or comparing three different attributes at once.",
+    "pairs_with": [
+      "tone-beside-the-still",
+      "ask-with-room"
+    ],
+    "teaches": "No logos or clips. Check whether a public reference is appropriate before sending.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "Every comparison has to earn its line in words.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 17,
+        "w": 175,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Comparisons",
+        "example": "Comparisons",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "comparison-divider",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "comps",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 43,
+        "w": 152,
+        "h": 51
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 125,
+        "placeholder": "Name the reference and one useful point of comparison.",
+        "example": "One comparison for the tension of a single room. Another for the warmth of the ensemble.",
+        "caveat": "No logos or clips. Check whether a public reference is appropriate before sending."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

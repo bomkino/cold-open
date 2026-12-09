@@ -1,0 +1,94 @@
+{
+  "id": "service-tunnel",
+  "name": "Service tunnel",
+  "purpose": "Blued steel paper and a yellow control lamp. Keep the warning near the choice it changes.",
+  "genres": [
+    "thriller"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.948,
+        0.031,
+        248
+      ],
+      "ink": [
+        0.175,
+        0.024800000000000003,
+        246
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        246
+      ],
+      "accent": [
+        0.43,
+        0.1,
+        85
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        248
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        246
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        248
+      ],
+      "rule": [
+        0.67,
+        0.041850000000000005,
+        246
+      ]
+    },
+    "night": {
+      "paper": [
+        0.19,
+        0.031,
+        246
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        248
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        248
+      ],
+      "accent": [
+        0.81,
+        0.1,
+        85
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        246
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        246
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        248
+      ],
+      "rule": [
+        0.51,
+        0.046,
+        246
+      ]
+    }
+  }
+}

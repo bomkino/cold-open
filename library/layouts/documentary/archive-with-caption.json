@@ -1,0 +1,119 @@
+{
+  "id": "archive-with-caption",
+  "family": "documentary",
+  "name": "What the record shows",
+  "beat": "archive",
+  "purpose": "An image remains entirely inside its aperture and the corresponding record description has a clear adjacent field.",
+  "rationale": {
+    "beat": "Use when a real archive item changes the question the film can answer.",
+    "why_this_composition": "An image remains entirely inside its aperture and the corresponding record description has a clear adjacent field. No part of the artifact is turned into a background texture.",
+    "use_when": "Use when a real archive item changes the question the film can answer.",
+    "avoid_when": "Avoid showing material without a clear permission, attribution or use plan.",
+    "pairs_with": [
+      "access-and-limit",
+      "ethics-with-space"
+    ],
+    "teaches": "Give the source and rights basis before publication.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary"
+  ],
+  "soul": "The record stays legible as evidence beside its caveat.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "archive-item",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 92,
+        "h": 88
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A cleared record shown in full, or a fictional production mockup."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 110,
+        "y": 17,
+        "w": 74,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Archive",
+        "example": "Archive",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "archive",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 110,
+        "y": 37,
+        "w": 74,
+        "h": 59
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 83,
+        "placeholder": "Name the record, what it shows, and its permission status.",
+        "example": "A printed schedule confirms the ferry used to run Sundays. Permission to reproduce it is pending.",
+        "caveat": "Give the source and rights basis before publication."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      1.0,
+      1.33,
+      1.66
+    ],
+    "rule": "Never crop archive content, and preserve its source note."
+  }
+}

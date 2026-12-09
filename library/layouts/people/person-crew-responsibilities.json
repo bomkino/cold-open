@@ -1,0 +1,154 @@
+{
+  "id": "person-crew-responsibilities",
+  "family": "people",
+  "name": "Who owns each decision",
+  "beat": "team",
+  "purpose": "Make three active responsibilities easy to locate.",
+  "rationale": {
+    "beat": "Readers assessing a project need to see which people cover the work now.",
+    "why_this_composition": "One shared ruled field puts three written roles and tasks at like scales, so the eye can compare the responsibilities without reading a résumé first.",
+    "use_when": "Use when the supplied team description can be read as three independent responsibilities.",
+    "avoid_when": "Use the credit-column layout for a longer list or mostly biographical material.",
+    "pairs_with": [
+      "team-credit-column",
+      "person-maker-biography"
+    ],
+    "teaches": "State one current responsibility per role and retain any existing status.",
+    "precedent": [
+      "FD-05",
+      "EG-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "team"
+  ],
+  "soul": "The rails connect the tasks across the page, even when the titles carry different prestige.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Who owns each decision",
+        "example": "Who owns each decision",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "crew-start",
+      "box": {
+        "x": 8,
+        "y": 30,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "first-responsibility",
+      "beat": "team",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 38,
+        "w": 54,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 46,
+        "placeholder": "Give one supplied name or role, followed by an active responsibility.",
+        "example": "Writer and director\nBuilt a script for one location and a clock the actors follow through the entire scene.",
+        "caveat": "Use the confirmed credit and the person’s current contribution."
+      }
+    },
+    {
+      "type": "text",
+      "id": "next-responsibility",
+      "beat": "team",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 69,
+        "y": 38,
+        "w": 53,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 46,
+        "placeholder": "Name the next role and its responsibility.",
+        "example": "Producer\nPlanning a rehearsal with a pool supervisor before the shoot.",
+        "caveat": "Keep the distinction between planned and completed work."
+      }
+    },
+    {
+      "type": "text",
+      "id": "last-responsibility",
+      "beat": "team",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 130,
+        "y": 38,
+        "w": 54,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 46,
+        "placeholder": "Give the third supplied role and responsibility.",
+        "example": "Sound lead\nRecording the pump and the last swim from inside and outside the water.",
+        "caveat": "Leave a role unnamed if the maker has supplied no name."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "All roles keep the same measure and start. Preserve the supplied credit order where it matters."
+  }
+}

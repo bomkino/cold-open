@@ -1,0 +1,112 @@
+{
+  "id": "series-engine-pressure",
+  "family": "series",
+  "name": "What pressures the routine",
+  "beat": "series-engine",
+  "purpose": "Explain what recurs, and what forces it to change.",
+  "rationale": {
+    "beat": "The series can return because the same ordinary job encounters a changing obstacle.",
+    "why_this_composition": "The wide landscape sits above a short baseline on the left. A taller type field on the right carries the thing that keeps spoiling the job.",
+    "use_when": "Use when the writing supplies both a durable routine and a source of fresh disruption.",
+    "avoid_when": "Use a pilot page for the first incident by itself.",
+    "pairs_with": [
+      "series-engine-turn",
+      "pilot-decision"
+    ],
+    "teaches": "Write the recurring job and source of variation in one account, keeping the pilot event as an example.",
+    "precedent": [
+      "FD-05",
+      "FD-11"
+    ]
+  },
+  "deckTypes": [
+    "series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series",
+    "series-engine"
+  ],
+  "soul": "The picture establishes the place the characters return to. The sentence gives them a different reason to be there.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 175,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "What keeps happening",
+        "example": "What keeps happening",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "image",
+      "id": "returning-place",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 86,
+        "h": 56
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "One view of a location the series returns to. Choose a frame that shows how the ongoing work happens."
+    },
+    {
+      "type": "text",
+      "id": "repeatable-premise",
+      "beat": "series-engine",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 109,
+        "y": 32,
+        "w": 75,
+        "h": 64
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 76,
+        "placeholder": "Describe the ordinary task and the condition that makes it produce another episode.",
+        "example": "Each week a routine sky change opens one more reachable part of the missing ring. Cera's crew meets the people who used to live there at different points in their own time. Finding a way to keep an opening means getting somebody on both sides to do one ordinary thing differently. A block of streets can come home one window at a time.",
+        "caveat": "Distinguish the returning mechanism from the pilot’s first instance."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the familiar place fully separate from the explanation of what changes."
+  }
+}

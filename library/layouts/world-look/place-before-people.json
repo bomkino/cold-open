@@ -1,0 +1,97 @@
+{
+  "id": "place-before-people",
+  "family": "world-look",
+  "name": "A place before people",
+  "beat": "world",
+  "purpose": "A wide, low aperture shows the place in one breath.",
+  "rationale": {
+    "beat": "Use when the physical setting changes what a character can do.",
+    "why_this_composition": "A wide, low aperture shows the place in one breath. A narrow caption underneath supplies the rule the camera cannot show.",
+    "use_when": "Use when the physical setting changes what a character can do.",
+    "avoid_when": "Avoid photographs that could be from any version of this story.",
+    "pairs_with": [
+      "tone-beside-the-still",
+      "synopsis-at-the-door"
+    ],
+    "teaches": "Keep world details grounded in the production the story can actually show.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look"
+  ],
+  "soul": "The caption has the space of a subtitle under a scene.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "place",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 66
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "An establishing shot from the viewpoint the film would use."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "world",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 79,
+        "w": 176,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 64,
+        "placeholder": "Name one concrete rule of this place and who it affects.",
+        "example": "The pool opens only when the pressure gauge holds.",
+        "caveat": "Keep world details grounded in the production the story can actually show."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      2.39,
+      1.85,
+      1.66
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The picture remains a single, uninterrupted frame above the prose."
+  }
+}

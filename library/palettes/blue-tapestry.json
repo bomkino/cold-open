@@ -1,0 +1,94 @@
+{
+  "id": "blue-tapestry",
+  "name": "Blue tapestry",
+  "purpose": "Washed flax paper and a deep woven blue. Use old-looking pigments without simulated parchment.",
+  "genres": [
+    "fantasy"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.942,
+        0.035,
+        102
+      ],
+      "ink": [
+        0.175,
+        0.046400000000000004,
+        268
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        268
+      ],
+      "accent": [
+        0.44,
+        0.13,
+        272
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        102
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        268
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        102
+      ],
+      "rule": [
+        0.67,
+        0.04725000000000001,
+        268
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.058,
+        268
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        102
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        102
+      ],
+      "accent": [
+        0.8,
+        0.13,
+        272
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        268
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        268
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        102
+      ],
+      "rule": [
+        0.51,
+        0.07300000000000001,
+        268
+      ]
+    }
+  }
+}

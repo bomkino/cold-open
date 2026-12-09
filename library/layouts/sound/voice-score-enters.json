@@ -1,0 +1,139 @@
+{
+  "id": "voice-score-enters",
+  "family": "sound",
+  "name": "Where the score enters",
+  "beat": "sound",
+  "purpose": "Make the composer’s first entrance a decision the reader can locate.",
+  "rationale": {
+    "beat": "Make the composer’s first entrance a decision the reader can locate.",
+    "why_this_composition": "An empty upper margin turns into a low score strip on the left. The surrounding sound note has a distinctly wider reading field to the right.",
+    "use_when": "The filmmaker has one proposed point where a composed cue changes what the audience knows.",
+    "avoid_when": "A desired track or composer on its own cannot explain the entrance.",
+    "pairs_with": [
+      "voice-silence-with-a-floor",
+      "sound-after-picture"
+    ],
+    "teaches": "Identify the action that cues the score and what it should do that the scene sound cannot do alone.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "sound",
+    "score",
+    "music"
+  ],
+  "soul": "The entry is a text field on a separate piece of paper, with no false waveform or duration.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 11,
+        "w": 160,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Score entrance",
+        "example": "Score entrance",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "sound",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 60,
+        "y": 31,
+        "w": 124,
+        "h": 41
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 65,
+        "placeholder": "Describe what the cue contributes and when we first hear it.",
+        "example": "A low string figure enters after the second crossing, when the passenger waits in the wrong queue. It should keep moving while she stands still.",
+        "caveat": "Describe the intended effect. State composer attachment or recording status only when confirmed."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "cue-surface",
+      "box": {
+        "x": 8,
+        "y": 74,
+        "w": 150,
+        "h": 26
+      },
+      "shape": "rect",
+      "color": "accent",
+      "opacity": 1
+    },
+    {
+      "type": "text",
+      "id": "entry-cue",
+      "beat": "score-cue",
+      "role": "subtitle",
+      "color": "accent-ink",
+      "box": {
+        "x": 12,
+        "y": 78,
+        "w": 141,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 22,
+        "placeholder": "Name the event where the first cue enters.",
+        "example": "After the door closes on the second crossing.",
+        "caveat": "Give a clock time only when it comes from an edit."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The separate cue stays on its accent surface and is read after the explanation."
+  }
+}

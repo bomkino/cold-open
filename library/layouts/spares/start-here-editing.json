@@ -1,0 +1,112 @@
+{
+  "id": "start-here-editing",
+  "family": "spares",
+  "name": "Start here before you edit",
+  "beat": "other-notes",
+  "purpose": "A print-like reading column leaves a clean, empty band at the right for a filmmaker’s own edit notes.",
+  "rationale": {
+    "beat": "Use in your working file when a collaborator will replace stills and revise copy.",
+    "why_this_composition": "A print-like reading column leaves a clean, empty band at the right for a filmmaker’s own edit notes. It functions as a working instruction sheet before a deck leaves the desk.",
+    "use_when": "Use in your working file when a collaborator will replace stills and revise copy.",
+    "avoid_when": "Avoid sending this slide to programmers or producers as part of the pitch.",
+    "pairs_with": [
+      "spare-blank-grid",
+      "notes-for-the-maker"
+    ],
+    "teaches": "Keep your own source notes in the working file.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "The instructions have their own removable page with the size and permission checks in view.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 151,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Start here",
+        "example": "Start here",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "other-notes",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 136,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 155,
+        "placeholder": "Note any layouts, stills or facts a co-editor needs to check.",
+        "example": "Replace the sample stills, check every figure, and take this page out before you send.",
+        "caveat": "Keep your own source notes in the working file."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "notes-edge",
+      "box": {
+        "x": 154,
+        "y": 35,
+        "w": 1,
+        "h": 61
+      },
+      "shape": "rect",
+      "color": "rule"
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep instruction text separate from the blank working margin."
+  }
+}

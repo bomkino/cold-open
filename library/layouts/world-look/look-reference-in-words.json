@@ -1,0 +1,148 @@
+{
+  "id": "look-reference-in-words",
+  "family": "world-look",
+  "name": "A reference you can use",
+  "beat": "visual",
+  "purpose": "Translate a visual influence into one instruction the crew can apply.",
+  "rationale": {
+    "beat": "Translate a visual influence into one instruction the crew can apply.",
+    "why_this_composition": "An accent page holds a small heading and a tall body field at the left. A separate note on the right records where the reference stops applying.",
+    "use_when": "The decisive reference is an approach to looking, and the filmmaker has no image to clear or needs to describe the reference in words.",
+    "avoid_when": "A list of favorite films gives the reader taste without a usable direction.",
+    "pairs_with": [
+      "look-three-frame-moodboard",
+      "look-lens-blocking"
+    ],
+    "teaches": "Name the source and the single choice to study. Record where your own film departs from it.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "visual-reference",
+    "words-only"
+  ],
+  "soul": "The reference has a written limit on the same page as its instruction.",
+  "background": "accent",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 104,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Visual references",
+        "example": "Visual references",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "subtitle",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 107,
+        "h": 67
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 90,
+        "placeholder": "Name the reference and the one visible choice we can take from it.",
+        "example": "In our camera test, the edge of the diving board leaves the person who climbs it hidden until the last step. Use the set to interrupt the view before moving closer.",
+        "caveat": "Credit identifiable work in words and use quotation only when it can be attributed."
+      }
+    },
+    {
+      "type": "text",
+      "id": "departure-heading",
+      "beat": "visual-departure-heading",
+      "role": "title",
+      "color": "accent-ink",
+      "box": {
+        "x": 123,
+        "y": 49,
+        "w": 61,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Our change",
+        "example": "Our change",
+        "caveat": "Name what the finished film makes its own."
+      }
+    },
+    {
+      "type": "text",
+      "id": "departure",
+      "beat": "visual-departure",
+      "role": "body",
+      "color": "accent-ink",
+      "box": {
+        "x": 123,
+        "y": 67,
+        "w": 61,
+        "h": 32
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 45,
+        "placeholder": "Describe where your film makes a different choice.",
+        "example": "After the dive we stay on the steps. The test follows the swimmer underwater.",
+        "caveat": "Use a confirmed creative distinction rather than a claim about another filmmaker’s intent."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the departure separate from the instruction and preserve the accent surface across the page."
+  }
+}

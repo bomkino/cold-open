@@ -1,0 +1,94 @@
+{
+  "id": "field-notes",
+  "name": "Field notes",
+  "purpose": "Dry grass and a muted mineral green. Leaves a real still room for its own color.",
+  "genres": [
+    "documentary"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.962,
+        0.031,
+        102
+      ],
+      "ink": [
+        0.175,
+        0.0216,
+        137
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        137
+      ],
+      "accent": [
+        0.43,
+        0.079,
+        144
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        102
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        137
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        102
+      ],
+      "rule": [
+        0.67,
+        0.041850000000000005,
+        137
+      ]
+    },
+    "night": {
+      "paper": [
+        0.21,
+        0.027,
+        137
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        102
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        102
+      ],
+      "accent": [
+        0.75,
+        0.079,
+        144
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        137
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        137
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        102
+      ],
+      "rule": [
+        0.51,
+        0.041999999999999996,
+        137
+      ]
+    }
+  }
+}

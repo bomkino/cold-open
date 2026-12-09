@@ -1,0 +1,95 @@
+{
+  "id": "press-with-context",
+  "family": "spares",
+  "name": "Press and recognition",
+  "beat": "press",
+  "purpose": "The claim and qualification sit in a single full-size prose field.",
+  "rationale": {
+    "beat": "Use for accurate coverage or recognition that helps the reader place the work.",
+    "why_this_composition": "The claim and qualification sit in a single full-size prose field. No emblem or decorative laurel takes the place of evidence.",
+    "use_when": "Use for accurate coverage or recognition that helps the reader place the work.",
+    "avoid_when": "Avoid implying a selection was an award, a review was a partnership, or a tentative invitation was public.",
+    "pairs_with": [
+      "previous-work-evidence",
+      "appendix-with-room"
+    ],
+    "teaches": "Check official wording and date before you publish a claim.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "Recognition stays legible as exact words with context.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Press and recognition",
+        "example": "Press and recognition",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "press",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 36,
+        "w": 161,
+        "h": 60
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 154,
+        "placeholder": "Name the coverage or recognition and explain what was covered.",
+        "example": "A local program screened the director’s previous short film.",
+        "caveat": "Check official wording and date before you publish a claim."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

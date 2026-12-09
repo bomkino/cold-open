@@ -1,0 +1,118 @@
+{
+  "id": "person-without-a-face",
+  "family": "people",
+  "name": "An unseen character",
+  "beat": "character",
+  "purpose": "Introduce a person who remains offscreen through a trace they leave in the story.",
+  "rationale": {
+    "beat": "Somebody the audience rarely sees shapes the behavior of the people onscreen.",
+    "why_this_composition": "A modest contained image shows a complete artifact. The profile faces the artifact with a larger field than the picture receives.",
+    "use_when": "Use for an absent, unseen or offscreen character with a supplied object, text or trace.",
+    "avoid_when": "Use a working still when seeing the character perform an action is the point.",
+    "pairs_with": [
+      "person-in-action",
+      "story-ending-revealed"
+    ],
+    "teaches": "Name the trace and describe how its owner’s choices still reach the story.",
+    "precedent": [
+      "FD-01",
+      "PS-07"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "character"
+  ],
+  "soul": "The object is allowed to stay small enough to feel like something somebody actually left behind.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 140,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "An unseen character",
+        "example": "An unseen character",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "image",
+      "id": "left-behind",
+      "box": {
+        "x": 8,
+        "y": 37,
+        "w": 63,
+        "h": 61
+      },
+      "aspect": 1,
+      "align": "left",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A supplied belonging, handwritten note or other trace of the absent person. Preserve its full shape and wording."
+    },
+    {
+      "type": "text",
+      "id": "offscreen-profile",
+      "beat": "character",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 84,
+        "y": 43,
+        "w": 100,
+        "h": 54
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 91,
+        "placeholder": "Describe what the absent person did, and how another character encounters that trace.",
+        "example": "Sorel Brettin, the dead mentor, appears only as a warmup on old training tapes. Before every take he asks Keir if she has a cup of tea. Midway through one tape, somebody leaves the room without taking theirs.",
+        "caveat": "Use a real story object or a clearly labeled visual reference. Avoid implying a face or identity."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      0.8,
+      1,
+      1.33
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "The artifact stays contained and subordinate to what it does in the story."
+  }
+}

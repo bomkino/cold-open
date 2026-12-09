@@ -1,0 +1,102 @@
+{
+  "id": "wild-a-missing-seat",
+  "family": "wildcards",
+  "name": "The place kept empty",
+  "beat": "themes",
+  "purpose": "Let an absence be visible in the arrangement the story keeps around it.",
+  "rationale": {
+    "beat": "Let an absence be visible in the arrangement the story keeps around it.",
+    "why_this_composition": "One image is anchored to the lower margin and runs wide enough to keep an occupied place and its neighbor together. The thought above starts at the edge of the unused place.",
+    "use_when": "An empty seat, berth or side of a bed has acquired meaning through a repeated action.",
+    "avoid_when": "A photograph with nobody in it and no visible sign of arrangement can read as a location plate.",
+    "pairs_with": [
+      "cover-empty-place-at-the-table",
+      "theme-through-action"
+    ],
+    "teaches": "Show the space that is kept available and say who does the keeping.",
+    "precedent": [
+      "codex/ideas/families.md#fourteen-families"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "wildcards",
+    "themes",
+    "absence",
+    "aftermath"
+  ],
+  "soul": "The pictured vacancy has an intact edge, with no second asset waiting to load.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "themes",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 65,
+        "y": 8,
+        "w": 119,
+        "h": 37
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 55,
+        "placeholder": "Say what somebody does to keep the place open.",
+        "example": "Every morning she lays out a second towel for the brother who no longer comes. The place stays open even after the pool is sold.",
+        "caveat": "Use a cleared frame or label the image as a visual study. Preserve the distinction between an absent character and an absent actor."
+      }
+    },
+    {
+      "type": "image",
+      "id": "seat-kept",
+      "box": {
+        "x": 8,
+        "y": 46,
+        "w": 176,
+        "h": 55
+      },
+      "aspect": 2.39,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.63,
+        0.58
+      ],
+      "artDirection": "Use one genuine image with the place kept empty and the arrangement that makes the absence meaningful."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the occupied and empty marks in the same frame and leave one written field above."
+  }
+}

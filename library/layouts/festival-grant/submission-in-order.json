@@ -1,0 +1,112 @@
+{
+  "id": "submission-in-order",
+  "family": "festival-grant",
+  "name": "Application in reading order",
+  "beat": "festival",
+  "purpose": "The supplied application material fits in one broad field next to a narrow vertical rule.",
+  "rationale": {
+    "beat": "Use for an application field that includes a limit, deadline or eligibility question.",
+    "why_this_composition": "The supplied application material fits in one broad field next to a narrow vertical rule. It reads like an answer someone might actually mark up.",
+    "use_when": "Use for an application field that includes a limit, deadline or eligibility question.",
+    "avoid_when": "Avoid inserting decorative numbering or duplicating official field labels unnecessarily.",
+    "pairs_with": [
+      "festival-with-field",
+      "one-deliverable-in-frame"
+    ],
+    "teaches": "Keep the final answer within the organizer’s current word cap.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "festival-grant"
+  ],
+  "soul": "The question can be read and copied exactly as the application presents it.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "application-rule",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "w": 1,
+        "h": 81
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 18,
+        "y": 13,
+        "w": 158,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Application",
+        "example": "Application",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "festival",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 18,
+        "y": 36,
+        "w": 159,
+        "h": 59
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 151,
+        "placeholder": "Include the original question and keep the answer beneath it.",
+        "example": "Section: previous screenings. Answer: the film has not screened publicly.",
+        "caveat": "Keep the final answer within the organizer’s current word cap."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep every answer with its original question and never add a claim."
+  }
+}

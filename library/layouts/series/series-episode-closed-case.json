@@ -1,0 +1,113 @@
+{
+  "id": "series-episode-closed-case",
+  "family": "series",
+  "name": "One episode, one closed case",
+  "beat": "episode",
+  "purpose": "Read one episode as a complete unit with a concrete result.",
+  "rationale": {
+    "beat": "This episode can demonstrate the range of the series by following a case through to its own outcome.",
+    "why_this_composition": "One compact body block sits well inside the page, in the same uninterrupted field as the result. A narrow facing frame shows the specific instance that makes this story different.",
+    "use_when": "Use for a self-contained episode with a supplied image of the episode’s particular case, task or place.",
+    "avoid_when": "Choose the parallel-scenes layout when two plot lines need independent reading starts.",
+    "pairs_with": [
+      "series-engine-different-outcomes",
+      "series-episode-ledger"
+    ],
+    "teaches": "Give the initiating case and its result in sequence, then let the series question remain open if the writing does.",
+    "precedent": [
+      "FD-05",
+      "FD-11"
+    ]
+  },
+  "deckTypes": [
+    "series",
+    "limited-series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series",
+    "episode"
+  ],
+  "soul": "The image defines this week’s problem at a smaller scale than the space the ending gets to resolve it.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 176,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "One complete episode",
+        "example": "One complete episode",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "image",
+      "id": "case-detail",
+      "box": {
+        "x": 8,
+        "y": 40,
+        "w": 57,
+        "h": 57
+      },
+      "aspect": 1,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.76,
+        0.53
+      ],
+      "artDirection": "One specific object or place from this episode’s case, framed so it stays recognizable."
+    },
+    {
+      "type": "text",
+      "id": "case-and-outcome",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 77,
+        "y": 33,
+        "w": 107,
+        "h": 64
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 111,
+        "placeholder": "Give the episode label, its task, and what comes of it.",
+        "example": "Episode 1\nAn applicant wants to move the bus stop's painted line out from under a plum tree. Nell sends him to Transportation. His next ticket sends him back to her. She makes him wait while she walks outside and measures the pavement. Her own shoes are in the way when the driver pulls up. She asks him to approve the same fix they have, by now, performed.",
+        "caveat": "Use the episode’s supplied title and preserve its actual outcome."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      0.8,
+      1,
+      1.33
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the full episode copy together and the case image subordinate."
+  }
+}

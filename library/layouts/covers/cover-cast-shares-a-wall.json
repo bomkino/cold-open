@@ -1,0 +1,149 @@
+{
+  "id": "cover-cast-shares-a-wall",
+  "family": "covers",
+  "name": "The cast shares a wall",
+  "beat": "cover",
+  "purpose": "Introduce the ensemble as the subject of the film.",
+  "rationale": {
+    "beat": "Introduce the ensemble as the subject of the film.",
+    "why_this_composition": "Three equal frames sit on one ground line, with enough space below for the name of the thing these people share.",
+    "use_when": "Three principal people have similar importance and comparable head-and-shoulder images are available.",
+    "avoid_when": "A single lead drives the film, or the group includes someone who is only a casting reference.",
+    "pairs_with": [
+      "team-credit-column",
+      "relationships-two-wants",
+      "series-engine-turn"
+    ],
+    "teaches": "Compare head size and eye height across the samples. Choose three people with a real reason to share a wall.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: The cast shares a wall"
+    ]
+  },
+  "deckTypes": [
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "ensemble",
+    "three-images",
+    "equal-weight"
+  ],
+  "soul": "Everyone gets the same physical room before the shared title appears.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "ensemble-first",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 56,
+        "h": 46
+      },
+      "aspect": 1.22,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.42
+      ],
+      "artDirection": "Frame the first member in head and shoulders against a simple background. Use an actual character still or clearly identified concept image."
+    },
+    {
+      "type": "image",
+      "id": "ensemble-second",
+      "box": {
+        "x": 68,
+        "y": 10,
+        "w": 56,
+        "h": 46
+      },
+      "aspect": 1.22,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.42
+      ],
+      "artDirection": "Match the first person’s head scale and eye height. Keep enough room on all sides for the same framing."
+    },
+    {
+      "type": "image",
+      "id": "ensemble-third",
+      "box": {
+        "x": 128,
+        "y": 10,
+        "w": 56,
+        "h": 46
+      },
+      "aspect": 1.22,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.42
+      ],
+      "artDirection": "Match the other two in distance and height so this character enters with the same weight."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 68,
+        "w": 176,
+        "h": 32
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "Night Shift at the Spare Sky",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.1,
+      1.22,
+      1.33
+    ],
+    "focals": [
+      [
+        0.5,
+        0.36
+      ],
+      [
+        0.5,
+        0.42
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "pictureCounts": [
+      3
+    ],
+    "rule": "Keep all portraits at an equal size, ratio and baseline. Change the whole framing together so no one becomes a lead by accident."
+  }
+}

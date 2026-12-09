@@ -1,0 +1,185 @@
+{
+  "id": "one-sheet-image-top",
+  "family": "one-sheet",
+  "name": "Picture-led one-sheet",
+  "beat": "one-sheet",
+  "purpose": "A scope aperture sets the world in the top third.",
+  "rationale": {
+    "beat": "Use when one image tells the audience what kind of film this is.",
+    "why_this_composition": "A scope aperture sets the world in the top third. The editable title and logline share a readable spine underneath, next to one small rail for what the reader can do.",
+    "use_when": "Use when one image tells the audience what kind of film this is.",
+    "avoid_when": "Avoid fitting a whole treatment into this one page. Give the rest a companion page.",
+    "pairs_with": [
+      "one-sheet-spine",
+      "notes-for-the-maker"
+    ],
+    "teaches": "Keep the entire title visible at full width.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "one-sheet"
+  ],
+  "soul": "The central image and the practical ask coexist without turning the sheet into a poster.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "sheet-still",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 38
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "One original establishing still with a recognizably film-specific first detail."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 49,
+        "w": 117,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Use the film title.",
+        "example": "The Pool at Six",
+        "caveat": "Keep the entire title visible at full width."
+      }
+    },
+    {
+      "type": "text",
+      "id": "premise",
+      "beat": "logline",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 69,
+        "w": 117,
+        "h": 29
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 65,
+        "placeholder": "Give the premise in one sentence.",
+        "example": "On the pool’s last morning, its cleaner gives her brother the swim she owes him.",
+        "caveat": "Include what changes and what could be lost."
+      }
+    },
+    {
+      "type": "text",
+      "id": "facts",
+      "beat": "facts",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 135,
+        "y": 51,
+        "w": 49,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 15,
+        "placeholder": "Give the essential format and stage.",
+        "example": "Short drama, 12 minutes",
+        "caveat": "Use current details."
+      }
+    },
+    {
+      "type": "text",
+      "id": "ask",
+      "beat": "ask",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 135,
+        "y": 68,
+        "w": 49,
+        "h": 14
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 16,
+        "placeholder": "Name one next step.",
+        "example": "Read the script",
+        "caveat": "Keep it actionable."
+      }
+    },
+    {
+      "type": "text",
+      "id": "contact",
+      "beat": "contact",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 135,
+        "y": 87,
+        "w": 49,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Give the preferred contact.",
+        "example": "hello@example.com",
+        "caveat": "Use a route safe to publish."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep all non-image fields below the aperture and preserve a clear right rail."
+  }
+}

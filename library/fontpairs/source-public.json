@@ -1,0 +1,38 @@
+{
+  "id": "source-public",
+  "name": "Source Serif 4 / Public Sans",
+  "purpose": "Clear editorial type lets a source line read as a source. Public Sans leaves enough space for names and supporting notes.",
+  "genres": [
+    "documentary",
+    "mystery"
+  ],
+  "faces": {
+    "display": {
+      "google": "Source Serif 4",
+      "canva": "Source Serif 4",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/source-serif-4/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Public Sans",
+      "canva": "Public Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/public-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

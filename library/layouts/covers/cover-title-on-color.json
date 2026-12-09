@@ -1,0 +1,110 @@
+{
+  "id": "cover-title-on-color",
+  "family": "covers",
+  "name": "Title on color",
+  "beat": "cover",
+  "purpose": "Give the name the first and only line of the opening.",
+  "rationale": {
+    "beat": "Give the name the first and only line of the opening.",
+    "why_this_composition": "One uninterrupted story color and a low title leave room for the reader to take a breath. A small opposite credit can mark authorship when a credit exists.",
+    "use_when": "The title is a strong spoken phrase or an image hook would reveal a turn too soon.",
+    "avoid_when": "The title needs natural phrase breaks across several lines, or a supplied place tells the reader more than the color can.",
+    "pairs_with": [
+      "logline-quiet",
+      "creator-open-letter",
+      "place-before-people"
+    ],
+    "teaches": "Choose a story color you can point to in the writing, then make the next page answer the title.",
+    "precedent": [
+      "Studio precedents: Color and backgrounds",
+      "Original cover concept: Title on color"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "title-card",
+    "type-only",
+    "short-title"
+  ],
+  "soul": "The silent upper field gives the name the timing of a line said after a pause.",
+  "background": "accent",
+  "layers": [
+    {
+      "type": "text",
+      "id": "written-credit",
+      "beat": "cover-credit",
+      "role": "credits",
+      "color": "accent-ink",
+      "box": {
+        "x": 118,
+        "y": 8,
+        "w": 66,
+        "h": 13
+      },
+      "align": "right",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 9,
+        "placeholder": "Add a supplied credit if useful",
+        "example": "Written and directed by the filmmaker",
+        "caveat": "Leave blank if a credit has not been confirmed."
+      }
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 58,
+        "w": 176,
+        "h": 42
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Pool at Six",
+        "caveat": "The longest line should read in one breath. Choose the phrase title if the name needs multiple meaningful breaks."
+      }
+    }
+  ],
+  "axes": {
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "densities": [
+      "lean",
+      "standard"
+    ],
+    "backgrounds": [
+      "color"
+    ],
+    "rule": "Let the dark or light accent color occupy the whole stage. Mirror the credit with the title and keep enough open room between them for a two-line fallback."
+  }
+}

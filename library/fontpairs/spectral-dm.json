@@ -1,0 +1,38 @@
+{
+  "id": "spectral-dm",
+  "name": "Spectral / DM Sans",
+  "purpose": "The formal title suggests a story being told. Ordinary body type gives the story’s rules a direct reading.",
+  "genres": [
+    "fantasy",
+    "family"
+  ],
+  "faces": {
+    "display": {
+      "google": "Spectral",
+      "canva": "Spectral",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/spectral/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "DM Sans",
+      "canva": "DM Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/dm-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

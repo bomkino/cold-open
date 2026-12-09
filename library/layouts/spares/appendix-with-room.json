@@ -1,0 +1,95 @@
+{
+  "id": "appendix-with-room",
+  "family": "spares",
+  "name": "Supporting material",
+  "beat": "appendix",
+  "purpose": "A compact title leaves a plain, wide reading space for the support detail.",
+  "rationale": {
+    "beat": "Use for evidence a reader may want after the main story.",
+    "why_this_composition": "A compact title leaves a plain, wide reading space for the support detail. Continuous baseline makes additional material feel deliberate.",
+    "use_when": "Use for evidence a reader may want after the main story.",
+    "avoid_when": "Avoid moving the only copy of a central point into the appendix.",
+    "pairs_with": [
+      "ask-with-room",
+      "notes-for-the-maker"
+    ],
+    "teaches": "Give a source when an item needs one.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "The material carries its own explanation instead of arriving as a loose file.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 16,
+        "y": 12,
+        "w": 164,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Appendix",
+        "example": "Appendix",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "appendix",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 16,
+        "y": 35,
+        "w": 159,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 155,
+        "placeholder": "Say what the extra material is and why it belongs here.",
+        "example": "A location test explains how the pool keeps a continuous ambient sound.",
+        "caveat": "Give a source when an item needs one."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

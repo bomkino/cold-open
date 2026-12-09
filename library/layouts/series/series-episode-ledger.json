@@ -1,0 +1,174 @@
+{
+  "id": "series-episode-ledger",
+  "family": "series",
+  "name": "Three episodes in order",
+  "beat": "episode",
+  "purpose": "Scan three episodes and see how their events differ.",
+  "rationale": {
+    "beat": "The reader wants to compare episode stories with their order intact.",
+    "why_this_composition": "Three equal-height entries share one writing measure. A ruled gutter gives each paragraph its own entry without adding fictitious episode numbers.",
+    "use_when": "Use when the maker has supplied multiple titled episode summaries for a guide page.",
+    "avoid_when": "Choose the single-episode page for a fuller account of one story.",
+    "pairs_with": [
+      "series-episode-two-tracks",
+      "series-season-endpoint"
+    ],
+    "teaches": "Carry each supplied episode label with its entry and preserve episode order.",
+    "precedent": [
+      "FD-05",
+      "FD-07"
+    ]
+  },
+  "deckTypes": [
+    "series",
+    "limited-series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series",
+    "episode"
+  ],
+  "soul": "Every entry has a hard beginning so the reader can put a finger on where the episode changes.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 63,
+        "h": 24
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Episode guide",
+        "example": "Episode guide",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "entry-one-edge",
+      "box": {
+        "x": 79,
+        "y": 11,
+        "w": 105,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "first-episode",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 79,
+        "y": 15,
+        "w": 105,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 29,
+        "placeholder": "Begin with the first supplied episode label and its action.",
+        "example": "Episode 1\nMera makes a private copy of a relocation form after the office counts only one person at a shared address.",
+        "caveat": "Use the author’s numbering and titles."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "entry-two-edge",
+      "box": {
+        "x": 79,
+        "y": 41,
+        "w": 105,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "next-episode",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 79,
+        "y": 45,
+        "w": 105,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 29,
+        "placeholder": "Add the next supplied episode label and its change.",
+        "example": "Episode 2\nMera and Noll find an occupied lane missing from the relocation map and see how residents marked their own doors.",
+        "caveat": "Give this entry a complete turn before the next begins."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "entry-three-edge",
+      "box": {
+        "x": 79,
+        "y": 71,
+        "w": 105,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "last-episode",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 79,
+        "y": 75,
+        "w": 105,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 29,
+        "placeholder": "Give the next supplied episode label and its change.",
+        "example": "Episode 3\nSella’s truck breaks down with a family’s kitchen in it. The freight sheet proves their address is missing from the register.",
+        "caveat": "Continue the list on another page if it needs more room."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "The episode rows retain their sequence, reading measure and title position."
+  }
+}

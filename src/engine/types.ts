@@ -60,6 +60,7 @@ export interface FontFace {
   canva_verified: false;
   license: 'OFL-1.1';
   preview: string;
+  previewFamily?: string;
   weight: number;
   availability: string;
 }

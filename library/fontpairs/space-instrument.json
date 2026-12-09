@@ -1,0 +1,38 @@
+{
+  "id": "space-instrument",
+  "name": "Space Grotesk / Instrument Sans",
+  "purpose": "One geometric title sits well on a blank field. The neutral companion leaves room for detail and visual timing.",
+  "genres": [
+    "experimental",
+    "comedy"
+  ],
+  "faces": {
+    "display": {
+      "google": "Space Grotesk",
+      "canva": "Space Grotesk",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/space-grotesk/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Instrument Sans",
+      "canva": "Instrument Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/instrument-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "style-frame-action",
+  "family": "animation",
+  "name": "One style frame in action",
+  "beat": "style-frame",
+  "purpose": "The picture is contained within an exact frame at the left.",
+  "rationale": {
+    "beat": "Use when style choices change what a character can physically do.",
+    "why_this_composition": "The picture is contained within an exact frame at the left. A neighboring note describes motion the still cannot show.",
+    "use_when": "Use when style choices change what a character can physically do.",
+    "avoid_when": "Avoid cropping an expression or a visible action out of the artwork.",
+    "pairs_with": [
+      "place-before-people"
+    ],
+    "teaches": "Show your own drawings or images you can use in this deck.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "animation"
+  ],
+  "soul": "The motion note answers a held image without turning a still into a storyboard.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "style-frame",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 99,
+        "h": 87
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "One original style frame showing a physical action, kept intact."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 117,
+        "y": 15,
+        "w": 67,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Style frame",
+        "example": "Style frame",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "style-frame",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 117,
+        "y": 34,
+        "w": 67,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 76,
+        "placeholder": "Name a visual rule that makes the action distinctive.",
+        "example": "The child carries a gust as if it is a basketful of wet clothes.",
+        "caveat": "Show your own drawings or images you can use in this deck."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "rule": "Preserve the entire action and keep its explanation beside it."
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "cover-page-from-the-script",
+  "family": "covers",
+  "name": "A page from the script",
+  "beat": "cover",
+  "purpose": "Give the reader a complete small scene before putting a name on the work.",
+  "rationale": {
+    "beat": "Give the reader a complete small scene before putting a name on the work.",
+    "why_this_composition": "A readable block with a slug and a short script extract begins at the top left. The title makes a hard cut into the opposite lower corner.",
+    "use_when": "A short scene contains one clear dramatic move that reads on its own.",
+    "avoid_when": "A page of the script would have to shrink to fit, or its last line only works with missing setup.",
+    "pairs_with": [
+      "story-before-dawn",
+      "logline-quiet",
+      "creator-open-letter"
+    ],
+    "teaches": "Use one complete move from the script, include its original heading, and keep authored line breaks.",
+    "precedent": [
+      "Studio precedents: Structure and copy",
+      "Original cover concept: A page from the script"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "script-excerpt",
+    "type-only",
+    "copy-gated"
+  ],
+  "soul": "A real line of action gets to stop before the film tells the reader its name.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "scene-slug",
+      "beat": "scene-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 94,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 12,
+        "placeholder": "The scene heading from the script",
+        "example": "INT. POOL - BEFORE DAWN",
+        "caveat": "Keep the original location and time wording."
+      }
+    },
+    {
+      "type": "text",
+      "id": "script-moment",
+      "beat": "scene-excerpt",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 18,
+        "w": 88,
+        "h": 48
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 38,
+        "placeholder": "Paste one short script moment",
+        "example": "Mara counts four towels on the bench.\nLudo sits on the starting block.\n\nLUDO\nI can wait.",
+        "caveat": "Keep meaningful line breaks. Choose an excerpt that ends after a clear action or reply."
+      }
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 50,
+        "y": 71,
+        "w": 134,
+        "h": 29
+      },
+      "align": "right",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Pool at Six",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "backgrounds": [
+      "color"
+    ],
+    "rule": "Keep the slug and scene together. Match the title’s position to the open corner while preserving a blank row after the final line."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "divider-plain",
+  "family": "spares",
+  "name": "A clean break",
+  "beat": "divider",
+  "purpose": "The short heading sits at the next section’s left origin.",
+  "rationale": {
+    "beat": "Use at a genuine change in the reader’s task.",
+    "why_this_composition": "The short heading sits at the next section’s left origin. An empty field gives the reader a beat between runs of copy.",
+    "use_when": "Use at a genuine change in the reader’s task.",
+    "avoid_when": "Avoid adding dividers to make a very short deck longer.",
+    "pairs_with": [
+      "place-before-people"
+    ],
+    "teaches": "Keep the divider only when it marks a change in subject.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "The next section can start on this same reading edge.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "divider",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 37,
+        "w": 164,
+        "h": 37
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 12,
+        "placeholder": "Name the next section in a few words.",
+        "example": "The world",
+        "caveat": "Keep the divider only when it marks a change in subject."
+      }
+    }
+  ],
+  "axes": {
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep an open field between sections."
+  }
+}

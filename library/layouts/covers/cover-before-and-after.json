@@ -1,0 +1,133 @@
+{
+  "id": "cover-before-and-after",
+  "family": "covers",
+  "name": "Before and after",
+  "beat": "cover",
+  "purpose": "Show one irreversible change in a place before the premise is stated.",
+  "rationale": {
+    "beat": "Show one irreversible change in a place before the premise is stated.",
+    "why_this_composition": "The two images share a horizon and a cut. The aftermath gets extra width and the title begins just below the seam.",
+    "use_when": "A fixed landmark and eye level appear in both stills, and a change becomes plain without an explanatory paragraph.",
+    "avoid_when": "The same place or event cannot be established across the cut, or both pictures show alternatives rather than time passing.",
+    "pairs_with": [
+      "synopsis-at-the-door",
+      "synopsis-continuous",
+      "place-before-people"
+    ],
+    "teaches": "Match camera height on both sides. Give the physical evidence of the change most of the second shot.",
+    "precedent": [
+      "Studio precedents: Look and taste",
+      "Original cover concept: Before and after"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "split-image",
+    "paired-images",
+    "before-after",
+    "ordered-images"
+  ],
+  "soul": "The gutter is the missing instant in which the place changed.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "place-before",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 39,
+        "h": 58
+      },
+      "aspect": 0.6724137931034483,
+      "align": "right",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.48
+      ],
+      "artDirection": "Use the place before the irreversible change. Keep one landmark and its horizon at the same height as in the next shot."
+    },
+    {
+      "type": "image",
+      "id": "place-after",
+      "box": {
+        "x": 51,
+        "y": 8,
+        "w": 133,
+        "h": 58
+      },
+      "aspect": 2.293103448275862,
+      "align": "left",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.57,
+        0.48
+      ],
+      "artDirection": "Show the same place immediately after the change. Use the extra width to show the extent of it and keep the common landmark visible."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 51,
+        "y": 72,
+        "w": 133,
+        "h": 28
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Tide Has a Timetable",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "focals": [
+      [
+        0.48,
+        0.45
+      ],
+      [
+        0.55,
+        0.48
+      ],
+      [
+        0.6,
+        0.52
+      ]
+    ],
+    "densities": [
+      "lean",
+      "standard"
+    ],
+    "pictureCounts": [
+      2
+    ],
+    "rule": "Keep the two time states and the title order. A focal change can preserve the landmark, but never equalize the image widths or swap which event happens first."
+  }
+}

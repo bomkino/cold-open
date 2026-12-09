@@ -1,0 +1,118 @@
+{
+  "id": "animation-method-material",
+  "family": "animation",
+  "name": "How the image moves",
+  "beat": "animation-method",
+  "purpose": "A large paper field takes clear technical writing.",
+  "rationale": {
+    "beat": "Use when medium and production method tell the reader what kind of motion to expect.",
+    "why_this_composition": "A large paper field takes clear technical writing. A small material detail demonstrates one part of the physical method.",
+    "use_when": "Use when medium and production method tell the reader what kind of motion to expect.",
+    "avoid_when": "Avoid promising assets, speed or software features you have no plan to use.",
+    "pairs_with": [
+      "style-frame-action"
+    ],
+    "teaches": "Separate art direction from the production process you have confirmed.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "animation"
+  ],
+  "soul": "A contained material fragment explains a practical movement choice.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 163,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Animation method",
+        "example": "Animation method",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "animation-method",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 106,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 103,
+        "placeholder": "Say how you will make the motion the scene needs.",
+        "example": "The wind holds its shape with cut paper and breaks apart on hand-drawn lines.",
+        "caveat": "Separate art direction from the production process you have confirmed."
+      }
+    },
+    {
+      "type": "image",
+      "id": "material",
+      "box": {
+        "x": 126,
+        "y": 30,
+        "w": 58,
+        "h": 60
+      },
+      "aspect": 0.95,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A complete sample of a fictional animation material."
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      0.95,
+      1,
+      1.33
+    ],
+    "rule": "Keep enough text width to read the method, and do not crop material evidence."
+  }
+}

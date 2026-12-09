@@ -1,0 +1,118 @@
+{
+  "id": "look-contact-pair",
+  "family": "world-look",
+  "name": "Two views of the same world",
+  "beat": "visual",
+  "purpose": "Matched apertures let the reader compare physical surfaces and light.",
+  "rationale": {
+    "beat": "Use when two concrete examples reveal one visual principle.",
+    "why_this_composition": "Matched apertures let the reader compare physical surfaces and light. The copy below names the exact thing they should notice.",
+    "use_when": "Use when two concrete examples reveal one visual principle.",
+    "avoid_when": "Avoid a matching grade on pictures that have nothing else in common.",
+    "pairs_with": [
+      "place-before-people"
+    ],
+    "teaches": "Do not imply you own or will use either reference image.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look"
+  ],
+  "soul": "Two pictures make the rule visible before the captions put it into words.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "visual-a",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 84,
+        "h": 49
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A first example of the project’s framing or light."
+    },
+    {
+      "type": "image",
+      "id": "visual-b",
+      "box": {
+        "x": 100,
+        "y": 10,
+        "w": 84,
+        "h": 49
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A second example with a useful contrast."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 67,
+        "w": 164,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 88,
+        "placeholder": "Name what both frames show about light, texture, or lens choice.",
+        "example": "Keep the room cool; let human hands pick up the warmth.",
+        "caveat": "Do not imply you own or will use either reference image."
+      }
+    }
+  ],
+  "axes": {
+    "pictureCounts": [
+      2
+    ],
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep different images at the same visual scale."
+  }
+}

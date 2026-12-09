@@ -1,0 +1,116 @@
+{
+  "id": "consent-steps-on-paper",
+  "family": "documentary",
+  "name": "What consent covers",
+  "beat": "ethics",
+  "purpose": "A tall ruled field sits in the middle of the page like a working record.",
+  "rationale": {
+    "beat": "Use to set out what someone is agreeing to, how they can stop and what happens after editing.",
+    "why_this_composition": "A tall ruled field sits in the middle of the page like a working record. Its surrounding margins keep a consent process from becoming a generic values banner.",
+    "use_when": "Use to set out what someone is agreeing to, how they can stop and what happens after editing.",
+    "avoid_when": "Avoid claiming a person has accepted a process that is still being designed.",
+    "pairs_with": [
+      "access-and-limit",
+      "witness-voice-in-frame"
+    ],
+    "teaches": "Use the process you can follow and describe any limits to withdrawal.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary"
+  ],
+  "soul": "The words are treated as an operational sequence a participant can understand.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "consent-before",
+      "box": {
+        "x": 15,
+        "y": 10,
+        "w": 1,
+        "h": 89
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 23,
+        "y": 17,
+        "w": 149,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Consent",
+        "example": "Consent",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "ethics",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 23,
+        "y": 39,
+        "w": 137,
+        "h": 57
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 143,
+        "placeholder": "Describe the steps from discussion through review and release.",
+        "example": "Discuss anonymity before recording. Share the agreed excerpt when it is cut. Confirm the release before exhibition.",
+        "caveat": "Use the process you can follow and describe any limits to withdrawal."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the steps in supplied order and keep one clear reading column."
+  }
+}

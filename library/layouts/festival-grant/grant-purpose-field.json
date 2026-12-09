@@ -1,0 +1,95 @@
+{
+  "id": "grant-purpose-field",
+  "family": "festival-grant",
+  "name": "The grant request",
+  "beat": "grant",
+  "purpose": "A deliberate upper margin leaves room for the fund’s heading.",
+  "rationale": {
+    "beat": "Use when the request needs to explain what support would make possible.",
+    "why_this_composition": "A deliberate upper margin leaves room for the fund’s heading. One broad plate of text holds purpose, use and deliverable in order.",
+    "use_when": "Use when the request needs to explain what support would make possible.",
+    "avoid_when": "Avoid claims about fund eligibility or selection.",
+    "pairs_with": [
+      "festival-with-field",
+      "ask-with-room"
+    ],
+    "teaches": "Use the fund’s exact limits and verify what counts as eligible.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "festival-grant"
+  ],
+  "soul": "The first action the money would make possible stays next to the reason for it.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 15,
+        "w": 165,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Grant application",
+        "example": "Grant application",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "grant",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 41,
+        "w": 164,
+        "h": 53
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 140,
+        "placeholder": "Describe the work the support would let you complete.",
+        "example": "Support would buy a full day on the ferry for a sound test.",
+        "caveat": "Use the fund’s exact limits and verify what counts as eligible."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

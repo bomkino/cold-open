@@ -1,0 +1,141 @@
+{
+  "id": "look-design-at-arm-length",
+  "family": "world-look",
+  "name": "The set within reach",
+  "beat": "visual",
+  "purpose": "Make a production-design choice visible at the scale a performer uses it.",
+  "rationale": {
+    "beat": "Make a production-design choice visible at the scale a performer uses it.",
+    "why_this_composition": "A room frame stands on the left and a square object study lives high to the right. The reading field begins under the object’s inner edge and stretches back toward the room.",
+    "use_when": "One worn, repaired or improvised object tells us as much about the world as the full set.",
+    "avoid_when": "An eye-catching prop without a job can give the reader the wrong idea of the scene.",
+    "pairs_with": [
+      "look-color-permission",
+      "look-costume-through-use"
+    ],
+    "teaches": "Tie paint, hardware or material to a specific touch or repair a performer can make visible.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "production-design"
+  ],
+  "soul": "The material note is read at the distance of the hand, after the room has been seen.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "room-of-the-object",
+      "box": {
+        "x": 8,
+        "y": 24,
+        "w": 108,
+        "h": 46
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Choose a room view with the object in its usual place, even if it is small."
+    },
+    {
+      "type": "image",
+      "id": "material-from-set",
+      "box": {
+        "x": 128,
+        "y": 8,
+        "w": 56,
+        "h": 59
+      },
+      "aspect": 1,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Supply a close detail of the exact material, hardware or repair the story needs."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 117,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Within reach",
+        "example": "Within reach",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 74,
+        "y": 72,
+        "w": 110,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 52,
+        "placeholder": "Name the material or repair and the touch that reveals it.",
+        "example": "The ladder has a new top bolt and a polished rail. Her thumb knows the old dent under the fresh metal.",
+        "caveat": "Label a fabricator’s or scout’s photograph and use it with permission."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1,
+      1.33,
+      1.66
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The room holds the object in context and the square detail must preserve the material clue."
+  }
+}

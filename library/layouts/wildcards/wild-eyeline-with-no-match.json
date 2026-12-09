@@ -1,0 +1,137 @@
+{
+  "id": "wild-eyeline-with-no-match",
+  "family": "wildcards",
+  "name": "The reverse shot stays offscreen",
+  "beat": "visual",
+  "purpose": "Show the viewpoint a scene keeps and explain what the camera cannot turn toward.",
+  "rationale": {
+    "beat": "Show the viewpoint a scene keeps and explain what the camera cannot turn toward.",
+    "why_this_composition": "A single off-center frame aims into a narrow accent surface. The text in that surface names the offscreen action that the frame allows the viewer to hear or infer.",
+    "use_when": "An observer stays visible while the action outside their eyeline needs to remain offscreen.",
+    "avoid_when": "Removing a reverse shot from a scene that needs its evidence can obscure basic geography.",
+    "pairs_with": [
+      "look-lens-blocking",
+      "voice-silence-with-a-floor"
+    ],
+    "teaches": "Specify what the held view lets the reader know, and the action a reverse shot would have shown.",
+    "precedent": [
+      "references/SYNTHESIS.md"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "wildcards",
+    "visual",
+    "offscreen-action",
+    "point-of-view"
+  ],
+  "soul": "The absent reverse angle is replaced by a brief the camera and editor can use.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "held-view",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 119,
+        "h": 108
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Choose one original frame held on the observer, object or threshold while the other action stays outside it."
+    },
+    {
+      "type": "shape",
+      "id": "offscreen-paper",
+      "box": {
+        "x": 123,
+        "y": 0,
+        "w": 69,
+        "h": 108
+      },
+      "shape": "rect",
+      "color": "accent",
+      "opacity": 1
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "accent-ink",
+      "box": {
+        "x": 128,
+        "y": 12,
+        "w": 56,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Offscreen",
+        "example": "Offscreen",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "accent-ink",
+      "box": {
+        "x": 126,
+        "y": 40,
+        "w": 58,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 55,
+        "placeholder": "Name what stays outside the frame and what we can know from this side.",
+        "example": "The camera holds on the ladder. We hear the lobby door slide shut but find out who used it only when the water settles.",
+        "caveat": "Use a single cleared view and leave speculation identifiable as a proposal."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The written offscreen action always remains fully inside the matte surface."
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "id": "person-at-the-center",
+  "family": "people",
+  "name": "One person connects the room",
+  "beat": "relationships",
+  "purpose": "See how several obligations converge on one person.",
+  "rationale": {
+    "beat": "A single character can change a situation because several named people rely on them differently.",
+    "why_this_composition": "One broad profile stands on the left. Two relationship notes share a right-hand reading edge. A vertical rule groups the notes without arrows or an invented hierarchy.",
+    "use_when": "Use when the text names one person as the connection others actually share.",
+    "avoid_when": "Use an ensemble page when the story offers several independent centers.",
+    "pairs_with": [
+      "person-opposed-wants",
+      "person-ensemble-overlap"
+    ],
+    "teaches": "State a real connection for each person and what each needs from the central person.",
+    "precedent": [
+      "FD-14",
+      "EG-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "relationships"
+  ],
+  "soul": "The shared edge shows who holds the room together without drawing relationships the author never named.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "One person connects the room",
+        "example": "One person connects the room",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "shared-connection",
+      "beat": "relationships",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 32,
+        "w": 86,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 74,
+        "placeholder": "Name the person others depend on and what they can decide.",
+        "example": "Mera can put private records on the township’s public list. Other people can give her the evidence, but she has to decide when to use it.",
+        "caveat": "Choose a character whose central position the treatment shows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "shared-edge",
+      "box": {
+        "x": 106,
+        "y": 33,
+        "w": 1,
+        "h": 63
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "first-connection",
+      "beat": "relationships",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 113,
+        "y": 35,
+        "w": 71,
+        "h": 29
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 27,
+        "placeholder": "Identify the first relationship and the obligation it creates.",
+        "example": "Sella brings the freight list. It can put a family in a public record they had a reason to avoid.",
+        "caveat": "Show what the supply of evidence costs this person."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "relation-break",
+      "box": {
+        "x": 113,
+        "y": 65,
+        "w": 71,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "second-connection",
+      "beat": "relationships",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 113,
+        "y": 69,
+        "w": 69,
+        "h": 31
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 28,
+        "placeholder": "Identify a different relationship to the same person.",
+        "example": "Ula delivers the letter in public. Mera hears the recipient confirm the address.",
+        "caveat": "Use a relationship stated in the writing."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "The paired notes share an edge and stay attached to one supplied connection."
+  }
+}

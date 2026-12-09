@@ -1,0 +1,85 @@
+{
+  "id": "logline-quiet",
+  "family": "openers",
+  "name": "One sentence",
+  "beat": "logline",
+  "purpose": "A single line of thought carries the whole page.",
+  "rationale": {
+    "beat": "Use when the premise can travel on one sentence and needs no plot explanation.",
+    "why_this_composition": "A single line of thought carries the whole page. The generous space beneath gives the action time to land.",
+    "use_when": "Use when the premise can travel on one sentence and needs no plot explanation.",
+    "avoid_when": "Avoid when a subgenre needs a visual cue on the opening pages. Use the obstacle still instead.",
+    "pairs_with": [
+      "room-before-title",
+      "synopsis-continuous"
+    ],
+    "teaches": "Leave the ending for the story page.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers"
+  ],
+  "soul": "The reader finishes the sentence before seeing any other beat.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "short-rule",
+      "box": {
+        "x": 8,
+        "y": 19,
+        "w": 10,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "logline",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 28,
+        "w": 168,
+        "h": 48
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 54,
+        "placeholder": "Give the main action and the choice in one sentence.",
+        "example": "A cleaner has twelve minutes to give her brother an overdue swim.",
+        "caveat": "Leave the ending for the story page."
+      }
+    }
+  ],
+  "axes": {
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Hold the complete sentence together. Keep a full open band on one side of it."
+  }
+}

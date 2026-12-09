@@ -1,0 +1,94 @@
+{
+  "id": "lemon-fabric",
+  "name": "Lemon fabric",
+  "purpose": "A yellow accent and ink like a green cutting mat. Best where a physical prop sets the rules.",
+  "genres": [
+    "family"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.97,
+        0.047,
+        105
+      ],
+      "ink": [
+        0.175,
+        0.0344,
+        150
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        150
+      ],
+      "accent": [
+        0.41,
+        0.146,
+        99
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        105
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        150
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        105
+      ],
+      "rule": [
+        0.67,
+        0.06345,
+        150
+      ]
+    },
+    "night": {
+      "paper": [
+        0.2,
+        0.043,
+        150
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        105
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        105
+      ],
+      "accent": [
+        0.83,
+        0.146,
+        99
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        150
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        150
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        105
+      ],
+      "rule": [
+        0.51,
+        0.057999999999999996,
+        150
+      ]
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "person-maker-biography",
+  "family": "people",
+  "name": "The work behind the maker",
+  "beat": "team",
+  "purpose": "Connect a maker’s previous work to a specific responsibility on this project.",
+  "rationale": {
+    "beat": "One short biography can give the reader evidence of how the maker will handle this film.",
+    "why_this_composition": "The bio sits above the baseline in a generous column. A smaller contained image sits across from its ending and represents supplied prior work.",
+    "use_when": "Use when the maker can show a relevant piece of prior work beside a short biography.",
+    "avoid_when": "Choose the crew responsibility page if the decision is about the whole team.",
+    "pairs_with": [
+      "team-credit-column",
+      "previous-work-evidence"
+    ],
+    "teaches": "Identify one past work or skill and say how it informs the current project.",
+    "precedent": [
+      "FD-05",
+      "PS-07"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "team"
+  ],
+  "soul": "The evidence and the last lines of the bio share a landing point.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "The work behind the maker",
+        "example": "The work behind the maker",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "credited-bio",
+      "beat": "team",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 38,
+        "w": 100,
+        "h": 58
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 104,
+        "placeholder": "Start with the credited name and role, then describe relevant work and its link to this project.",
+        "example": "The writer and director tested the pool story as one uninterrupted rehearsal. They used the rehearsal to find the moment a maintenance job becomes time borrowed for somebody else. The film keeps that practical clock inside the scene.",
+        "caveat": "Use confirmed credits and clear any claims about previous work."
+      }
+    },
+    {
+      "type": "image",
+      "id": "prior-work",
+      "box": {
+        "x": 113,
+        "y": 42,
+        "w": 71,
+        "h": 54
+      },
+      "aspect": 1.66,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A cleared still from the relevant work or an owned rehearsal image. Keep any supplied caption and clearance in the source material."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep evidence contained and the full biography together at the lower reading line."
+  }
+}

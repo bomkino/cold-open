@@ -1,0 +1,107 @@
+{
+  "id": "pilot-decision",
+  "family": "series",
+  "name": "The pilot’s decision",
+  "beat": "pilot",
+  "purpose": "The original setup and change occupy one generous field within a shallow frame.",
+  "rationale": {
+    "beat": "Use when a one-time pilot turn demonstrates what a series can repeat.",
+    "why_this_composition": "The original setup and change occupy one generous field within a shallow frame. It has room for the moment that changes how the series can continue.",
+    "use_when": "Use when a one-time pilot turn demonstrates what a series can repeat.",
+    "avoid_when": "Avoid an episode list that never says what makes the first episode different.",
+    "pairs_with": [
+      "series-engine-turn",
+      "episode-open-and-turn"
+    ],
+    "teaches": "Keep later episode details for the series engine or episodes.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series"
+  ],
+  "soul": "A pause before the copy lets the pilot decision arrive from a clear start.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "pilot-marker",
+      "box": {
+        "x": 8,
+        "y": 15,
+        "w": 8,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 20,
+        "w": 165,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Pilot",
+        "example": "Pilot",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "pilot",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 39,
+        "w": 162,
+        "h": 56
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 148,
+        "placeholder": "Describe the pilot’s central choice and the new problem it leaves.",
+        "example": "The night technician keeps the copy of a neighborhood and pulls the station into a dispute over what counts as a record.",
+        "caveat": "Keep later episode details for the series engine or episodes."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

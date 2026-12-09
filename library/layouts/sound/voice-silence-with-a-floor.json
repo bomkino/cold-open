@@ -1,0 +1,103 @@
+{
+  "id": "voice-silence-with-a-floor",
+  "family": "sound",
+  "name": "What stays when the sound stops",
+  "beat": "sound",
+  "purpose": "Show what the audience notices after a sound stops.",
+  "rationale": {
+    "beat": "Show what the audience notices after a sound stops.",
+    "why_this_composition": "One line of editorial scale occupies the top edge; the actual note begins far below, where a sound would be left to start again.",
+    "use_when": "There is one clear cutoff followed by an audible detail that was already present.",
+    "avoid_when": "A blanket promise of silence cannot reveal what remains in the scene.",
+    "pairs_with": [
+      "sound-after-picture",
+      "look-hold-wide"
+    ],
+    "teaches": "Describe what is removed from the mix and what remains in the room.",
+    "precedent": [
+      "codex/ideas/families.md#fourteen-families"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "sound",
+    "silence"
+  ],
+  "soul": "The distance between the two lines leaves a silence the reader can feel.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 11,
+        "w": 158,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "After the cutoff",
+        "example": "After the cutoff",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "sound",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 42,
+        "y": 63,
+        "w": 142,
+        "h": 38
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 60,
+        "placeholder": "Name the sound the reader would notice next.",
+        "example": "The pump stops three strokes before the ladder. In the space it leaves, we hear her heel on the metal and the roof settling.",
+        "caveat": "Use exact duration only if it comes from the scene or an edit."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the center empty. The later note stays separated from the earlier cue."
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "cover-two-people-speaking",
+  "family": "covers",
+  "name": "Two people speaking",
+  "beat": "cover",
+  "purpose": "Reveal the relationship by the distance and timing between two voices.",
+  "rationale": {
+    "beat": "Reveal the relationship by the distance and timing between two voices.",
+    "why_this_composition": "Two unadorned lines sit at opposite sides with a held blank row between them. The title follows the second voice on the same side.",
+    "use_when": "Two exact lines make the exchange understandable and their order matters. The supplied scene gives both speakers context.",
+    "avoid_when": "One speaker is unknown, the lines were paraphrased, or the exchange relies on an unshown visual cue.",
+    "pairs_with": [
+      "relationships-two-wants",
+      "character-in-relation",
+      "story-before-dawn"
+    ],
+    "teaches": "Choose the shortest complete exchange. Preserve the original wording and put each speaker’s name on the same line if needed.",
+    "precedent": [
+      "Studio precedents: Type",
+      "Original cover concept: Two people speaking"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "dialogue",
+    "type-only",
+    "copy-gated"
+  ],
+  "soul": "The reply makes the reader cross the room before reaching the name.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "first-voice",
+      "beat": "dialogue-first",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 110,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 16,
+        "placeholder": "The first person’s exact line",
+        "example": "Can you hold your breath?",
+        "caveat": "Use the script or transcript. Name the speaker when the reader cannot infer who is speaking."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-voice",
+      "beat": "dialogue-second",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 70,
+        "y": 48,
+        "w": 114,
+        "h": 22
+      },
+      "align": "right",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 12,
+        "placeholder": "The second person’s exact reply",
+        "example": "I have been.",
+        "caveat": "Preserve the exact reply. Give it context on the next page if the exchange is ambiguous."
+      }
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 48,
+        "y": 74,
+        "w": 136,
+        "h": 26
+      },
+      "align": "right",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Second First Course",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "backgrounds": [
+      "color"
+    ],
+    "rule": "Keep both independent voices in their authored order and preserve the silent full-width row. Shift only where the reply remains above the title."
+  }
+}

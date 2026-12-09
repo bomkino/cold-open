@@ -1,0 +1,202 @@
+{
+  "id": "look-five-frame-moodboard",
+  "family": "world-look",
+  "name": "One action, five places",
+  "beat": "visual",
+  "purpose": "Give a repeated action a consistent screen distance across five settings.",
+  "rationale": {
+    "beat": "Give a repeated action a consistent screen distance across five settings.",
+    "why_this_composition": "One large reference sets the shot scale. Four smaller frames on a two-by-two panel show what changes when the same action travels.",
+    "use_when": "There is a recurring action such as waiting, serving or crossing, and five images can show how it changes place.",
+    "avoid_when": "A montage of attractive scenes would obscure which action links them.",
+    "pairs_with": [
+      "place-before-people",
+      "look-location-on-the-way"
+    ],
+    "teaches": "Match the size of hands or figures across the five references so the surroundings carry the change.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "moodboard",
+    "coverage"
+  ],
+  "soul": "The largest frame sets the shot the other four have to answer.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "first-location",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 108,
+        "h": 61
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the repeated action in the location that best defines the shot distance."
+    },
+    {
+      "type": "image",
+      "id": "inside-location",
+      "box": {
+        "x": 122,
+        "y": 10,
+        "w": 29,
+        "h": 18
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Find the same action indoors with a different obstacle."
+    },
+    {
+      "type": "image",
+      "id": "next-location",
+      "box": {
+        "x": 155,
+        "y": 10,
+        "w": 29,
+        "h": 18
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Find the action where other people pass close to it."
+    },
+    {
+      "type": "image",
+      "id": "open-location",
+      "box": {
+        "x": 122,
+        "y": 31,
+        "w": 29,
+        "h": 18
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the action in a place with nowhere to hide."
+    },
+    {
+      "type": "image",
+      "id": "last-location",
+      "box": {
+        "x": 155,
+        "y": 31,
+        "w": 29,
+        "h": 18
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the action at its last or most consequential location."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 122,
+        "y": 55,
+        "w": 61,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "A repeated action",
+        "example": "A repeated action",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 75,
+        "w": 176,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 60,
+        "placeholder": "Name the action and the parts of the framing that stay consistent.",
+        "example": "Every waiting figure sits at arm’s length, whether there is a tiled wall behind them or a hundred meters of water.",
+        "caveat": "Label combinations as reference studies when the locations or actions are still proposals."
+      }
+    }
+  ],
+  "axes": {
+    "pictureCounts": [
+      5
+    ],
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Hold the four comparisons together and leave the lead reference larger than all four."
+  }
+}

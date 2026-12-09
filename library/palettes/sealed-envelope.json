@@ -1,0 +1,94 @@
+{
+  "id": "sealed-envelope",
+  "name": "Sealed envelope",
+  "purpose": "Warm envelope wash against blackberry ink. A pale pink mark suggests handling rather than decoration.",
+  "genres": [
+    "mystery"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.955,
+        0.023,
+        68
+      ],
+      "ink": [
+        0.175,
+        0.032,
+        310
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        310
+      ],
+      "accent": [
+        0.47,
+        0.099,
+        330
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        68
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        310
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        68
+      ],
+      "rule": [
+        0.67,
+        0.03105,
+        310
+      ]
+    },
+    "night": {
+      "paper": [
+        0.18,
+        0.04,
+        310
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        68
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        68
+      ],
+      "accent": [
+        0.78,
+        0.099,
+        330
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        310
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        310
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        68
+      ],
+      "rule": [
+        0.51,
+        0.055,
+        310
+      ]
+    }
+  }
+}

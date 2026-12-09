@@ -1,0 +1,94 @@
+{
+  "id": "roadflare",
+  "name": "Road flare",
+  "purpose": "Dry stone and a focused flare red. Give the urgent fact the only bright color.",
+  "genres": [
+    "action"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.962,
+        0.023,
+        80
+      ],
+      "ink": [
+        0.175,
+        0.016,
+        264
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        264
+      ],
+      "accent": [
+        0.44,
+        0.169,
+        26
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        80
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        264
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        80
+      ],
+      "rule": [
+        0.67,
+        0.03105,
+        264
+      ]
+    },
+    "night": {
+      "paper": [
+        0.19,
+        0.02,
+        264
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        80
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        80
+      ],
+      "accent": [
+        0.76,
+        0.169,
+        26
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        264
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        264
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        80
+      ],
+      "rule": [
+        0.51,
+        0.035,
+        264
+      ]
+    }
+  }
+}

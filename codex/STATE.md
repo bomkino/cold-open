@@ -50,21 +50,21 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [ ] **4. Tooling** (Sol xhigh)
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
-  - [ ] 5.1 families and LAYOUT_GUIDE v1
-  - [ ] 5.2 masters: covers _/24 · openers _/10 · story _/16 · people _/16 · world _/16 · sound _/4 · facts _/14 · documentary _/8 · festival _/8 · spares _/8 · wildcards _/10 · new families _ (total _/150)
+  - [x] 5.1 families and LAYOUT_GUIDE v1
+  - [ ] 5.2 masters: covers 24/24 authored · openers _/10 · story _/16 · people _/16 · world _/16 · sound _/4 · facts _/14 · documentary _/8 · festival _/8 · spares _/8 · wildcards _/10 · new families _ (150 authored at this checkpoint; gauntlets underway)
   - [ ] 5.3 variant generator · sameness hash · quality score · cull log · kept _/1,200
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
-  - [ ] 32 palettes · [ ] 24 pairs · [ ] fonts-to-verify.md · [ ] S/M/L tuned · [ ] specimen and palette sheets
+  - [x] 32 palettes · [x] 24 pairs · [x] fonts-to-verify.md · [ ] S/M/L tuned · [ ] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
   - [x] recipes (9 + one-sheet) · [x] genre logic (16/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (over 120) · [x] share code · [x] paste test (found/misplaced/lost)
-- [ ] **8. Scrim and backgrounds** (Sol xhigh)
-  - [ ] Scrim engine · [ ] overlay pack · [ ] background maker (12 looks) · [ ] stand-in stills + manifest
+- [x] **8. Scrim and backgrounds** (Sol xhigh)
+  - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [ ] **8b. Placeholder pictures** (Sol prompter, imagers)
   - [ ] look bibles (8) · [ ] prompts (all slots) · [ ] pictures _/240 (or fallback IMAGE_BATCH.md) · [ ] wired into sample decks
 - [ ] **9. PPTX writer** (Sol xhigh)
-  - [ ] writer + zip · [ ] text, frames, shapes, notes · [ ] verification · [ ] docs/pptx.md
+  - [x] writer + zip · [x] text, frames, shapes, notes · [ ] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
   - [x] SDK types · [x] payloads · [x] Canva limits respected · [x] typecheck + fixtures + docs
 - [ ] **11. Site** (Sol xhigh)
@@ -88,8 +88,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Technical scout: five topic notes handed back; references folding pending.
 - Ideas: family and cover brief handed back in `codex/ideas/families.md`.
 - Writing builder: Phase 7 integrated, 3,840 planner answer combinations checked.
-- PowerPoint builder: OOXML, ZIP and tests, Phase 9.
+- PowerPoint builder: browsers and office fixture verified; full-deck QA and visual parity still underway.
 - Canva builder: typed pure SDK adapter integrated. Runtime unverified.
+
+- Browser editor handed back nine routes and editable files for all eight samples.
+- Two designers delivered further family sets; reviewed evidence and fixes are landing.
+- Variant builder is improving actual composition changes after the first cull.
+- First 19 generated stills in the manifest. Second image batch and complete prompt bank are in progress.
 
 ## Evidence log
 
@@ -124,6 +129,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 18:42 UTC · 4.1b · Parsed all 20 preview TTFs, with 14 tests. Strict line counts match Chromium within one line on 4,280 starter-font cases.
 - 2026-12-09 18:42 UTC · 7 · All 202 annotated raw blocks and 3,046 words matched. All 3,840 answer combinations planned and round-tripped; 4,000 independent seeded codes passed.
 - 2026-12-09 18:42 UTC · 10 · Pinned Canva SDK types and 20 fixture checks. Adapter and queue do not call Canva on their own; runtime remains unverified.
+
+- 2026-12-09 18:44 UTC · 5.1 · The guide explains 15 families and links to sample masters. The bank has 150 authored masters before final visual acceptance.
+- 2026-12-09 18:44 UTC · 6 · 32 two-mode palettes and 24 pairs with 20 preview fonts. Audited minimum intended palette contrast is 5.53:1. Specimen sets pending.
+- 2026-12-09 18:44 UTC · 8 · 40 deterministic full-HD overlays (3,855,125 bytes), 12 background looks, eight stand-in plates. Chromium WebGL2 and Canvas 2D matched the reference raster.
+- 2026-12-09 18:44 UTC · 8b · 19 inspected one-pass generated stills cover all eight sample films. The prompt bank and additional stills are still in progress.
+- 2026-12-09 18:44 UTC · 9 · Native OOXML fixture passes unzip, XML/read-back and LibreOffice raster. The browser downloaded all eight samples as editable files. Full format/style matrix pending.
+- 2026-12-09 18:44 UTC · 11 · All nine routes rendered at four widths with no console errors or external requests. Eight browser exports opened in python-pptx. Home measured 286–401 KB before fonts.
 
 ## Blocked
 

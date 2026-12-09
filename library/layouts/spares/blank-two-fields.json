@@ -1,0 +1,111 @@
+{
+  "id": "blank-two-fields",
+  "family": "spares",
+  "name": "Blank split field",
+  "beat": "spare-grid",
+  "purpose": "Two wide guides establish shared image and copy positions.",
+  "rationale": {
+    "beat": "Use to place an explicitly new text-and-picture page while editing.",
+    "why_this_composition": "Two wide guides establish shared image and copy positions. The left field leaves a broad margin that can carry a later heading.",
+    "use_when": "Use to place an explicitly new text-and-picture page while editing.",
+    "avoid_when": "Avoid leaving unlabeled boxes in the exported prompt deck.",
+    "pairs_with": [
+      "start-here-editing",
+      "spare-single-frame"
+    ],
+    "teaches": "Use the pause where a section turns.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "The geometry is visible enough to guide an edit and simple enough to delete.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "left-top",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 71,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "left-bottom",
+      "box": {
+        "x": 8,
+        "y": 97,
+        "w": 71,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "right-top",
+      "box": {
+        "x": 91,
+        "y": 10,
+        "w": 93,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "right-bottom",
+      "box": {
+        "x": 91,
+        "y": 97,
+        "w": 93,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "gap-guide",
+      "box": {
+        "x": 84,
+        "y": 12,
+        "w": 1,
+        "h": 84
+      },
+      "shape": "rect",
+      "color": "rule"
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep two contrasting fields and leave the gutter clear."
+  }
+}

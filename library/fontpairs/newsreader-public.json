@@ -1,0 +1,38 @@
+{
+  "id": "newsreader-public",
+  "name": "Newsreader / Public Sans",
+  "purpose": "Textured title proportions suit an editorial first impression. Familiar prose proportions give the associated claims room.",
+  "genres": [
+    "drama",
+    "documentary"
+  ],
+  "faces": {
+    "display": {
+      "google": "Newsreader",
+      "canva": "Newsreader",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/newsreader/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Public Sans",
+      "canva": "Public Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/public-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

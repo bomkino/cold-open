@@ -1,0 +1,124 @@
+{
+  "id": "series-episode-two-tracks",
+  "family": "series",
+  "name": "Two stories inside one episode",
+  "beat": "episode",
+  "purpose": "Show how two episode threads affect each other.",
+  "rationale": {
+    "beat": "One episode tracks two actions in parallel that eventually affect one another.",
+    "why_this_composition": "One passage reads down from the upper left. The other enters below the shared divider in the right-hand field. The open corners reserve space for each thread to start in its own terms.",
+    "use_when": "Use when the author describes the two threads separately and their relationship matters by the end.",
+    "avoid_when": "Use a single column for one thread that simply changes location.",
+    "pairs_with": [
+      "episode-open-and-turn",
+      "series-engine-pressure"
+    ],
+    "teaches": "Keep each supplied thread in order and identify where their actions meet.",
+    "precedent": [
+      "FD-05",
+      "FD-11"
+    ]
+  },
+  "deckTypes": [
+    "series",
+    "limited-series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series",
+    "episode"
+  ],
+  "soul": "The divider marks one shared episode while the offset starts keep two stories legible.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 113,
+        "y": 12,
+        "w": 71,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Two episode threads",
+        "example": "Two episode threads",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-thread",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 15,
+        "w": 100,
+        "h": 39
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 54,
+        "placeholder": "Describe the episode’s first authored thread.",
+        "example": "Mera asks for a hearing on the new street while its houses still have numbers anyone can change. The residents carry out chairs to hear her read two versions of the register.",
+        "caveat": "Use the whole first thread through the point where it meets the other."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "episode-join",
+      "box": {
+        "x": 8,
+        "y": 54,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "second-thread",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 76,
+        "y": 62,
+        "w": 105,
+        "h": 40
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 59,
+        "placeholder": "Describe the concurrent thread and how it meets the first.",
+        "example": "Ula brings the forwarding addresses from the post room. When she starts reading aloud, Noll sets down a third list with the unfinished house numbers on it.",
+        "caveat": "Use this slot for an actual second action. Keep the split at the writer’s boundary."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Keep the two reading starts staggered and preserve their sequence."
+  }
+}

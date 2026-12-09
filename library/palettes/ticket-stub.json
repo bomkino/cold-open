@@ -1,0 +1,94 @@
+{
+  "id": "ticket-stub",
+  "name": "Ticket stub",
+  "purpose": "Thin lavender paper and a persimmon detail. Useful for romance with movement and interruption.",
+  "genres": [
+    "romance"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.945,
+        0.024,
+        308
+      ],
+      "ink": [
+        0.175,
+        0.04000000000000001,
+        25
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        25
+      ],
+      "accent": [
+        0.42,
+        0.15,
+        36
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        308
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        25
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        308
+      ],
+      "rule": [
+        0.67,
+        0.032400000000000005,
+        25
+      ]
+    },
+    "night": {
+      "paper": [
+        0.24,
+        0.05,
+        25
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        308
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        308
+      ],
+      "accent": [
+        0.79,
+        0.15,
+        36
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        25
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        25
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        308
+      ],
+      "rule": [
+        0.51,
+        0.065,
+        25
+      ]
+    }
+  }
+}

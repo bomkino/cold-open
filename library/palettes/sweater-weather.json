@@ -1,0 +1,94 @@
+{
+  "id": "sweater-weather",
+  "name": "Sweater weather",
+  "purpose": "Soft red wool against mixed warm-gray daylight. Keeps the distance between a person and a room small.",
+  "genres": [
+    "coming-of-age"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.956,
+        0.028,
+        75
+      ],
+      "ink": [
+        0.175,
+        0.031200000000000002,
+        8
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        8
+      ],
+      "accent": [
+        0.47,
+        0.112,
+        18
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        75
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        8
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        75
+      ],
+      "rule": [
+        0.67,
+        0.0378,
+        8
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.039,
+        8
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        75
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        75
+      ],
+      "accent": [
+        0.77,
+        0.112,
+        18
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        8
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        8
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        75
+      ],
+      "rule": [
+        0.51,
+        0.054,
+        8
+      ]
+    }
+  }
+}

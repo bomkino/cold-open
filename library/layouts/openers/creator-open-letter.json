@@ -1,0 +1,96 @@
+{
+  "id": "creator-open-letter",
+  "family": "openers",
+  "name": "A note from the maker",
+  "beat": "creator-note",
+  "purpose": "A tall prose column starts low after a short opening line.",
+  "rationale": {
+    "beat": "Use when a personal stake helps the reader understand an unusual point of view.",
+    "why_this_composition": "A tall prose column starts low after a short opening line. An empty lower margin gives the last sentence the care of a signature.",
+    "use_when": "Use when a personal stake helps the reader understand an unusual point of view.",
+    "avoid_when": "Avoid repeating the synopsis in first person.",
+    "pairs_with": [
+      "logline-quiet",
+      "synopsis-continuous"
+    ],
+    "teaches": "A specific memory does more than a general statement of intent.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers"
+  ],
+  "soul": "The blank after the maker’s last sentence reads like the end of a letter.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 24,
+        "y": 14,
+        "w": 144,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "A note from the maker",
+        "example": "A note from the maker",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "creator-note",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 24,
+        "y": 34,
+        "w": 126,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 118,
+        "placeholder": "Describe the observation that made you want to tell this story.",
+        "example": "Nobody at this pool says goodbye until the kickboards are put away.",
+        "caveat": "A specific memory does more than a general statement of intent."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "The note is always one reading column with a clear beginning and ending."
+  }
+}

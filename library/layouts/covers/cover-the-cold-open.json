@@ -1,0 +1,132 @@
+{
+  "id": "cover-the-cold-open",
+  "family": "covers",
+  "name": "The cold open",
+  "beat": "cover",
+  "purpose": "Let one in-scene line change the meaning of the picture immediately before the title.",
+  "rationale": {
+    "beat": "Let one in-scene line change the meaning of the picture immediately before the title.",
+    "why_this_composition": "The frame has a quiet full-width line underneath. Empty paper between the line and a modest right-hand title makes a visible cut before the deck turns.",
+    "use_when": "An exact line from an opening scene changes how a reader interprets the still. A recipe with a separate title page can defer the same title slot until the turn.",
+    "avoid_when": "The image already explains the line, or the filmmaker needs invented dialogue to make the timing work.",
+    "pairs_with": [
+      "cover-title-on-color",
+      "logline-quiet",
+      "story-before-dawn",
+      "creator-open-letter"
+    ],
+    "teaches": "Use one verbatim line from the scene. Show the moment before it is understood.",
+    "precedent": [
+      "Studio precedents: Look and taste",
+      "Original cover concept: The cold open"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "cold-open",
+    "scene-line",
+    "copy-gated"
+  ],
+  "soul": "The title arrives across the blank row after the line has changed what the reader saw.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "opening-scene-still",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 53
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.46,
+        0.48
+      ],
+      "artDirection": "Choose the still a viewer would see immediately before hearing the line. Keep its subject readable without revealing the reaction."
+    },
+    {
+      "type": "text",
+      "id": "opening-line",
+      "beat": "scene-line",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 64,
+        "w": 146,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "One exact line from the scene",
+        "example": "I can wait.",
+        "caveat": "Copy the dialogue verbatim. Hold the speaker’s name for the scene page if its absence is clear and deliberate."
+      }
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 66,
+        "y": 83,
+        "w": 118,
+        "h": 17
+      },
+      "align": "right",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Pool at Six",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.85,
+      2.39
+    ],
+    "focals": [
+      [
+        0.4,
+        0.44
+      ],
+      [
+        0.46,
+        0.48
+      ],
+      [
+        0.62,
+        0.5
+      ]
+    ],
+    "rule": "Keep the sequence still, line, silence, title. If the title moves to the next page, retain the blank paper below the line until that page turn."
+  }
+}

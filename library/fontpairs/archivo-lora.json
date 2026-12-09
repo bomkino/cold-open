@@ -1,0 +1,39 @@
+{
+  "id": "archivo-lora",
+  "name": "Archivo Narrow / Lora",
+  "purpose": "Narrow mechanical title shapes make space for a period setting. Lora softens the longer voice.",
+  "genres": [
+    "period",
+    "sci-fi"
+  ],
+  "faces": {
+    "display": {
+      "google": "Archivo Narrow",
+      "canva": "Archivo Narrow",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/archivo-narrow/regular.woff2",
+      "weight": 400,
+      "availability": "Named in Canva’s public typography resources. Free plan and exact weight unverified."
+    },
+    "body": {
+      "google": "Lora",
+      "canva": "Lora",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/lora/regular.woff2",
+      "weight": 400,
+      "availability": "Named in Canva’s public typography resources. Free plan and exact weight unverified. The OFL preview has its own internal name.",
+      "previewFamily": "Cold Open Serif B"
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

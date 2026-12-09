@@ -1,0 +1,123 @@
+{
+  "id": "cover-hand-drawn-route",
+  "family": "covers",
+  "name": "A hand-drawn route",
+  "beat": "cover",
+  "purpose": "Give a journey a legible direction before telling the reader its name.",
+  "rationale": {
+    "beat": "Give a journey a legible direction before telling the reader its name.",
+    "why_this_composition": "A contained drawing occupies the wide upper field. Below it a departure note and a right-aligned title give the eye start and end points.",
+    "use_when": "The filmmaker has an actual map, diagram or route drawing with a readable destination on one edge.",
+    "avoid_when": "A route would have to be invented from place names or the supplied drawing cannot fit at readable size.",
+    "pairs_with": [
+      "place-before-people",
+      "story-before-dawn"
+    ],
+    "teaches": "Use the maker’s route drawing. Preserve the map’s scale claims, labels and key as originally supplied.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: A hand-drawn route"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "journey",
+    "contained-art",
+    "map"
+  ],
+  "soul": "The eye follows the same direction to the title that the subject is taking to reach a place.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "route-drawing",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 61
+      },
+      "aspect": 2.7,
+      "align": "center",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use the complete drawing or map made for this project. Keep any scale, annotations and key visible, with the destination toward the right."
+    },
+    {
+      "type": "text",
+      "id": "departure-place",
+      "beat": "departure",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 81,
+        "w": 39,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 8,
+        "placeholder": "Name the supplied departure point",
+        "example": "First departure from the lower lock",
+        "caveat": "Draw the route from supplied geography. Omit this line if there is no named starting point."
+      }
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 51,
+        "y": 73,
+        "w": 133,
+        "h": 27
+      },
+      "align": "right",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Tide Has a Timetable",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.85,
+      2.39,
+      2.7,
+      3
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "rule": "Preserve the map as supplied and its reading direction. Keep each text anchor near the appropriate end of the route."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "ink-and-moss",
+  "name": "Ink and moss",
+  "purpose": "Leaf-filtered paper with an incised green. An ordinary material makes an unfamiliar world physical.",
+  "genres": [
+    "fantasy"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.955,
+        0.045,
+        113
+      ],
+      "ink": [
+        0.175,
+        0.036,
+        142
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        142
+      ],
+      "accent": [
+        0.41,
+        0.116,
+        132
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        113
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        142
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        113
+      ],
+      "rule": [
+        0.67,
+        0.06075,
+        142
+      ]
+    },
+    "night": {
+      "paper": [
+        0.19,
+        0.045,
+        142
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        113
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        113
+      ],
+      "accent": [
+        0.79,
+        0.116,
+        132
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        142
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        142
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        113
+      ],
+      "rule": [
+        0.51,
+        0.06,
+        142
+      ]
+    }
+  }
+}

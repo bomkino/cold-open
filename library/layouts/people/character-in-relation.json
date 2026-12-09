@@ -1,0 +1,96 @@
+{
+  "id": "character-in-relation",
+  "family": "people",
+  "name": "Character across the table",
+  "beat": "character",
+  "purpose": "The picture and the character’s want have the same vertical center.",
+  "rationale": {
+    "beat": "Use for a person who makes a different choice when someone else enters the story.",
+    "why_this_composition": "The picture and the character’s want have the same vertical center. The intervening paper is room for the reader to hold both.",
+    "use_when": "Use for a person who makes a different choice when someone else enters the story.",
+    "avoid_when": "Avoid dream casting photographs that could imply an attachment.",
+    "pairs_with": [
+      "relationships-two-wants"
+    ],
+    "teaches": "If this is casting inspiration, say so on the page.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people"
+  ],
+  "soul": "The portrait has someone to face without turning the character note into a caption.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "character-picture",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 76,
+        "h": 91
+      },
+      "aspect": 0.81,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "One fictional character in a place where they make a choice."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "character",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 94,
+        "y": 13,
+        "w": 90,
+        "h": 82
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 113,
+        "placeholder": "Describe what this character wants and the choice that tests it.",
+        "example": "The cleaner wants a quiet handover until her brother arrives already dressed to swim.",
+        "caveat": "If this is casting inspiration, say so on the page."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      0.75,
+      0.81,
+      1.0
+    ],
+    "rule": "A character stays separate from the subject’s face and hands."
+  }
+}

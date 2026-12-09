@@ -1,0 +1,159 @@
+{
+  "id": "look-color-permission",
+  "family": "world-look",
+  "name": "When one color is allowed",
+  "beat": "visual",
+  "purpose": "Give a single story event permission to introduce a color.",
+  "rationale": {
+    "beat": "Give a single story event permission to introduce a color.",
+    "why_this_composition": "The two examples end on different baselines. An isolated vertical color field beside the later image records the proposal and gives the two states a common point of comparison.",
+    "use_when": "A color is more useful if it appears once the characters know, see or do something new.",
+    "avoid_when": "Fixed values would imply a locked grade when the relationship between colors is the idea.",
+    "pairs_with": [
+      "look-seven-frame-moodboard",
+      "look-design-at-arm-length"
+    ],
+    "teaches": "Name the surface that introduces the color and whether the color is an on-set choice or a grade choice.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "color-story"
+  ],
+  "soul": "One editable strip can be compared against both images and sampled when the deck is filled.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 115,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "When color enters",
+        "example": "When color enters",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 25,
+        "w": 109,
+        "h": 29
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 50,
+        "placeholder": "Name the color, its first appearance and its job in the story.",
+        "example": "The orange of the lifebuoy is the first warm color we see. It belongs to the pool’s safety equipment long before it belongs to the exit.",
+        "caveat": "The editable accent is a provisional sample. Match it to your source or label it as a proposal."
+      }
+    },
+    {
+      "type": "image",
+      "id": "color-before",
+      "box": {
+        "x": 8,
+        "y": 55,
+        "w": 104,
+        "h": 47
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the story before the designated color is visible."
+    },
+    {
+      "type": "shape",
+      "id": "color-sample",
+      "box": {
+        "x": 118,
+        "y": 29,
+        "w": 6,
+        "h": 67
+      },
+      "shape": "rect",
+      "color": "accent",
+      "opacity": 1
+    },
+    {
+      "type": "image",
+      "id": "color-enters",
+      "box": {
+        "x": 130,
+        "y": 29,
+        "w": 54,
+        "h": 66
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Choose one frame in which the designated color does its intended job."
+    }
+  ],
+  "axes": {
+    "focals": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.65,
+        0.55
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Both the before state and the color event stay legible. The accent is an editable sample."
+  }
+}

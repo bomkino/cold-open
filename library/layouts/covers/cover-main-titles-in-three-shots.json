@@ -1,0 +1,147 @@
+{
+  "id": "cover-main-titles-in-three-shots",
+  "family": "covers",
+  "name": "Main titles in three shots",
+  "beat": "cover",
+  "purpose": "Tell the opening action in three pictures and give the title the timing of a fourth cut.",
+  "rationale": {
+    "beat": "Tell the opening action in three pictures and give the title the timing of a fourth cut.",
+    "why_this_composition": "Each frame steps down as the incident changes. The reader reaches the name where the next image would have been.",
+    "use_when": "Three distinct stills show setup, movement and consequence in a truthful readable order.",
+    "avoid_when": "Two pictures show the same instant, or a decisive cut has to be explained in captions.",
+    "pairs_with": [
+      "synopsis-continuous",
+      "tone-beside-the-still",
+      "look-contact-pair"
+    ],
+    "teaches": "Choose three actual moments. Read them in order without captions before placing the title.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: Main titles in three shots"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "title-sequence",
+    "three-images",
+    "ordered-images"
+  ],
+  "soul": "The name lands one beat later than the third shot.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "setup-shot",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 56,
+        "h": 32
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.45,
+        0.5
+      ],
+      "artDirection": "Show the still moment directly before the action. Choose the detail that will change in the next shot."
+    },
+    {
+      "type": "image",
+      "id": "movement-shot",
+      "box": {
+        "x": 68,
+        "y": 25,
+        "w": 56,
+        "h": 32
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the action as it happens, with a readable gesture and a visual connection to the setup."
+    },
+    {
+      "type": "image",
+      "id": "consequence-shot",
+      "box": {
+        "x": 128,
+        "y": 38,
+        "w": 56,
+        "h": 32
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.55,
+        0.5
+      ],
+      "artDirection": "Show what changed because of the action. Use a different instant and keep one visual link to the preceding shot."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 30,
+        "y": 74,
+        "w": 154,
+        "h": 26
+      },
+      "align": "right",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Second First Course",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "focals": [
+      [
+        0.42,
+        0.47
+      ],
+      [
+        0.58,
+        0.53
+      ]
+    ],
+    "pictureCounts": [
+      3
+    ],
+    "rule": "Retain all three chronological images and the fourth, lower title beat. Keep the title flush with the last frame’s right edge."
+  }
+}

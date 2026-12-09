@@ -1,0 +1,95 @@
+{
+  "id": "episode-open-and-turn",
+  "family": "series",
+  "name": "What happens in one episode",
+  "beat": "episode",
+  "purpose": "A modest opening heading sits above a generous prose area.",
+  "rationale": {
+    "beat": "Use for one identifiable episode and its decision or consequence.",
+    "why_this_composition": "A modest opening heading sits above a generous prose area. The right-hand reserve lets consecutive episode pages build at the same pace.",
+    "use_when": "Use for one identifiable episode and its decision or consequence.",
+    "avoid_when": "Avoid compressing four full episode pitches into one unreadable page.",
+    "pairs_with": [
+      "series-engine-turn",
+      "pilot-decision"
+    ],
+    "teaches": "Keep the supplied episode number or title intact.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series"
+  ],
+  "soul": "Every episode gets the same scale of attention before the next turn.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 22,
+        "w": 168,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Episode",
+        "example": "Episode",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "episode",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 43,
+        "w": 158,
+        "h": 53
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 140,
+        "placeholder": "Describe the opening situation and where the episode leaves it.",
+        "example": "A clerk registers a shop without a street address and discovers someone has been paying for the empty lot.",
+        "caveat": "Keep the supplied episode number or title intact."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

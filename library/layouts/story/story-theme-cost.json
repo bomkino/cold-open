@@ -1,0 +1,118 @@
+{
+  "id": "story-theme-cost",
+  "family": "story",
+  "name": "An idea with a cost",
+  "beat": "themes",
+  "purpose": "Tie a theme to the choice that brings it into view.",
+  "rationale": {
+    "beat": "The story’s recurring idea can be observed in a concrete action.",
+    "why_this_composition": "A wide frame stops partway across the canvas. The theme sits under its far edge and leads the reader back to the same detail with new information.",
+    "use_when": "Use when one actual action is specific enough to carry the idea behind the film.",
+    "avoid_when": "Choose the neutral theme page when the only still restates the mood.",
+    "pairs_with": [
+      "theme-through-action",
+      "story-decision-gap"
+    ],
+    "teaches": "Use what someone does and what it costs them to make the theme legible.",
+    "precedent": [
+      "FD-02",
+      "FD-14"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story",
+    "themes"
+  ],
+  "soul": "The text begins below the action, where a caption would begin, and tells the reader what the action costs instead.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "observed-action",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 132,
+        "h": 60
+      },
+      "aspect": 2.2,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A single action from the treatment with a visible consequence. Keep the person and evidence of the trade in frame."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 137,
+        "y": 14,
+        "w": 47,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "An idea with a cost",
+        "example": "An idea with a cost",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "action-and-meaning",
+      "beat": "themes",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 55,
+        "y": 69,
+        "w": 129,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 62,
+        "placeholder": "Connect the visible choice to what it changes for the character or the group.",
+        "example": "A seat can function as public infrastructure. So can a person who knows that a bag of onions belongs on the uphill side of the landing. The film makes the waiting and improvised work visible.",
+        "caveat": "Say what the scene shows before drawing a larger conclusion."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.85,
+      2.2,
+      2.39
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "The text begins below the visual action and continues into a clear paper field."
+  }
+}

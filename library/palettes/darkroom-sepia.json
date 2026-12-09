@@ -1,0 +1,94 @@
+{
+  "id": "darkroom-sepia",
+  "name": "Darkroom sepia",
+  "purpose": "Old silver print with a warm selenium cast. Readable in archive-heavy projects.",
+  "genres": [
+    "period"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.955,
+        0.03,
+        73
+      ],
+      "ink": [
+        0.175,
+        0.031200000000000002,
+        56
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        56
+      ],
+      "accent": [
+        0.47,
+        0.096,
+        50
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        73
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        56
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        73
+      ],
+      "rule": [
+        0.67,
+        0.0405,
+        56
+      ]
+    },
+    "night": {
+      "paper": [
+        0.17,
+        0.039,
+        56
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        73
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        73
+      ],
+      "accent": [
+        0.76,
+        0.096,
+        50
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        56
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        56
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        73
+      ],
+      "rule": [
+        0.51,
+        0.054,
+        56
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "facts-readable",
+  "family": "facts-ask",
+  "name": "The essential facts",
+  "beat": "facts",
+  "purpose": "One continuous field is easier to scan than a row of unlabeled boxes.",
+  "rationale": {
+    "beat": "Use when the reader needs format, runtime, genre or production status for a decision.",
+    "why_this_composition": "One continuous field is easier to scan than a row of unlabeled boxes. Keep supplied field names next to the values they describe.",
+    "use_when": "Use when the reader needs format, runtime, genre or production status for a decision.",
+    "avoid_when": "Avoid implying that a plan has been confirmed when it is still a proposal.",
+    "pairs_with": [
+      "ask-with-room",
+      "team-credit-column"
+    ],
+    "teaches": "Keep any tentative location, band or attachment labeled as tentative.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "Technical facts get the same reading size as the rest of the pitch.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "The facts",
+        "example": "The facts",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "facts-top",
+      "box": {
+        "x": 8,
+        "y": 26,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "facts",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 146,
+        "h": 58
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 140,
+        "placeholder": "Give the format, runtime, genre and current stage.",
+        "example": "Short drama / 12 minutes / Script complete",
+        "caveat": "Keep any tentative location, band or attachment labeled as tentative."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

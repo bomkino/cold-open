@@ -1,0 +1,113 @@
+{
+  "id": "cover-face-and-reply",
+  "family": "covers",
+  "name": "Face and reply, 1.66:1",
+  "beat": "cover",
+  "purpose": "Make the project name occupy the position of a person we cannot see.",
+  "rationale": {
+    "beat": "Make the project name occupy the position of a person we cannot see.",
+    "why_this_composition": "The face hangs high on the right and looks into a lower left type field. The clean gap gives a glance somewhere to land.",
+    "use_when": "A character looks into the space at the left of frame and the question in their expression opens the film.",
+    "avoid_when": "The sitter looks straight at the camera, out of frame away from the title, or the eyeline belongs to a wider physical action.",
+    "pairs_with": [
+      "character-in-relation",
+      "relationships-two-wants",
+      "creator-open-letter"
+    ],
+    "teaches": "Keep the eyes and their direction visible. Imagine a second chair in the title field when you place the frame.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: Face and reply, 1.66:1"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "european-widescreen",
+    "eyeline",
+    "portrait"
+  ],
+  "soul": "The unoccupied chair is exactly where the film gets its name.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "waiting-face",
+      "box": {
+        "x": 89,
+        "y": 8,
+        "w": 95,
+        "h": 69
+      },
+      "aspect": 1.66,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.56,
+        0.43
+      ],
+      "artDirection": "Use one seated person looking into the left edge. Frame head and shoulders with the eyes clearly visible and avoid cutting into the nose."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 33,
+        "w": 77,
+        "h": 52
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Second\nFirst Course",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66
+    ],
+    "focals": [
+      [
+        0.45,
+        0.38
+      ],
+      [
+        0.56,
+        0.43
+      ],
+      [
+        0.62,
+        0.48
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the eyeline pointed inward through the title space and let the title settle into one or more full lines. The picture remains fixed near the top."
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "story-return-to-a-place",
+  "family": "story",
+  "name": "The same place again",
+  "beat": "story",
+  "purpose": "Show what a story event changes about a place we already know.",
+  "rationale": {
+    "beat": "Two visits to the same location carry different consequences for the character.",
+    "why_this_composition": "Two apertures share a top and an exact ratio. A single prose passage falls under their join and explains which physical change matters.",
+    "use_when": "Use when the maker supplies two views of the same recognizable place at different points in the story.",
+    "avoid_when": "Use the chronological ledger if the comparison has no common pictured landmark.",
+    "pairs_with": [
+      "cover-before-and-after",
+      "story-decision-gap"
+    ],
+    "teaches": "Find one persistent landmark and tell what changed between encounters.",
+    "precedent": [
+      "TD-02",
+      "FD-07"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "The join aligns two views of the landmark so the missing time can be read in the change.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "earlier-view",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 86,
+        "h": 47
+      },
+      "aspect": 1.85,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A cleared earlier view of a place with a stable landmark in the frame."
+    },
+    {
+      "type": "image",
+      "id": "later-view",
+      "box": {
+        "x": 98,
+        "y": 9,
+        "w": 86,
+        "h": 47
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The same place after the story event, with the landmark still visible."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 64,
+        "w": 50,
+        "h": 31
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "The same place again",
+        "example": "The same place again",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "change-in-place",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 67,
+        "y": 65,
+        "w": 117,
+        "h": 40
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 73,
+        "placeholder": "Say what happened between these two views and why the change matters.",
+        "example": "Mara takes the ladder. Rory counts four heads after Penn sets the new lock on a towel. Nobody races. From the plant room the pump gives a soft kick as the timer expires. Mara climbs out, goes downstairs, and closes the valve until the handle seats. In the last wide shot all four sit on the wrong side of the locked doors. Ludo's watch has stopped. The bus comes when the bus comes.",
+        "caveat": "Keep the earlier image first and describe the event in the author’s order."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.05
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Both apertures use the same ratio and a shared baseline. Keep earlier and later in order."
+  }
+}

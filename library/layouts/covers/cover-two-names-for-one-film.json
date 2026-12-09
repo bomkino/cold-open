@@ -1,0 +1,131 @@
+{
+  "id": "cover-two-names-for-one-film",
+  "family": "covers",
+  "name": "Two names for one film",
+  "beat": "cover",
+  "purpose": "Give two official titles equal space around a frame they share.",
+  "rationale": {
+    "beat": "Give two official titles equal space around a frame they share.",
+    "why_this_composition": "One title reads in the upper paper and the other in the lower paper, cut by a panoramic detail. Each has the same size role and a comparably wide measure.",
+    "use_when": "The filmmaker supplied two authoritative titles in distinct languages. Verify both scripts and reading directions with the intended font before choosing this cover.",
+    "avoid_when": "One line is a tagline, a translation was improvised, or a script or right-to-left setting cannot be rendered faithfully.",
+    "pairs_with": [
+      "logline-quiet",
+      "festival-with-field",
+      "creator-open-letter"
+    ],
+    "teaches": "Preserve each original title and its spelling. Check the exported page in both languages.",
+    "precedent": [
+      "Studio precedents: Type",
+      "Original cover concept: Two names for one film"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "bilingual",
+    "two-titles",
+    "copy-gated"
+  ],
+  "soul": "One picture belongs to both names without either name being a subtitle.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Pool at Six",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    },
+    {
+      "type": "image",
+      "id": "shared-still",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 176,
+        "h": 37
+      },
+      "aspect": 4.75,
+      "align": "left",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.51
+      ],
+      "artDirection": "Choose a horizontal piece of the film readable in a very narrow band. Keep the detail in the center of the frame to allow an unusually wide crop."
+    },
+    {
+      "type": "text",
+      "id": "alternate-title",
+      "beat": "title-translation",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 74,
+        "w": 176,
+        "h": 26
+      },
+      "align": "right",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your second official title",
+        "example": "La piscine à six heures",
+        "caveat": "Use the title supplied by the filmmaker. Check all glyphs, accents and text direction before export."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      4,
+      4.3,
+      4.75
+    ],
+    "focals": [
+      [
+        0.5,
+        0.37
+      ],
+      [
+        0.5,
+        0.51
+      ],
+      [
+        0.5,
+        0.64
+      ]
+    ],
+    "rule": "Use the same title role on both sides of a panoramic still. Keep the two high and low title fields intact across focal and aperture changes."
+  }
+}

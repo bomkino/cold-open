@@ -1,0 +1,94 @@
+{
+  "id": "topographic-day",
+  "name": "Topographic day",
+  "purpose": "Natural paper and a reddish terrain line. Keep large areas clear for the journey.",
+  "genres": [
+    "adventure"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.969,
+        0.036,
+        98
+      ],
+      "ink": [
+        0.175,
+        0.0368,
+        139
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        139
+      ],
+      "accent": [
+        0.45,
+        0.13,
+        48
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        98
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        139
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        98
+      ],
+      "rule": [
+        0.67,
+        0.0486,
+        139
+      ]
+    },
+    "night": {
+      "paper": [
+        0.2,
+        0.046,
+        139
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        98
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        98
+      ],
+      "accent": [
+        0.79,
+        0.13,
+        48
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        139
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        139
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        98
+      ],
+      "rule": [
+        0.51,
+        0.061,
+        139
+      ]
+    }
+  }
+}

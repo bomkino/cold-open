@@ -1,0 +1,95 @@
+{
+  "id": "ask-with-room",
+  "family": "facts-ask",
+  "name": "The next step",
+  "beat": "ask",
+  "purpose": "The ask holds the large left field and ends before the far edge.",
+  "rationale": {
+    "beat": "Use when someone can take a particular next action after reading.",
+    "why_this_composition": "The ask holds the large left field and ends before the far edge. The margin acts like time for the reader to decide.",
+    "use_when": "Use when someone can take a particular next action after reading.",
+    "avoid_when": "Avoid a general request for help that leaves the next decision unexplained.",
+    "pairs_with": [
+      "facts-readable",
+      "contact-last-line"
+    ],
+    "teaches": "Keep current commitments distinct from the help you are seeking.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "The final line leaves room for a reply.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "The next step",
+        "example": "The next step",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "ask",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 32,
+        "w": 162,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 130,
+        "placeholder": "Say what you want the reader to do next.",
+        "example": "Read the eleven-page script and talk with us about a one-location shoot.",
+        "caveat": "Keep current commitments distinct from the help you are seeking."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "story-ending-withheld",
+  "family": "story",
+  "name": "What the reader can know",
+  "beat": "story",
+  "purpose": "Describe the end of what can be shared and let the author name the limitation.",
+  "rationale": {
+    "beat": "The writer has explicitly chosen to withhold a final revelation from this audience.",
+    "why_this_composition": "The page stays entirely in type. A quiet side note is held apart from the final shared action, so the note cannot be mistaken for a new scene.",
+    "use_when": "Use when a redacted version of the story still needs the reader to understand its stakes.",
+    "avoid_when": "Give a complete ending when coverage, financing or the application calls for one.",
+    "pairs_with": [
+      "story-ending-revealed",
+      "synopsis-continuous"
+    ],
+    "teaches": "Describe what is at stake and state exactly which outcome the deck leaves out.",
+    "precedent": [
+      "FD-02",
+      "TD-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "The page ends in a statement about the missing fact instead of an empty picture frame.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Before the reveal",
+        "example": "Before the reveal",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "last-shared-action",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 36,
+        "w": 101,
+        "h": 56
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 84,
+        "placeholder": "Give the last action this version of the pitch can share.",
+        "example": "Keir asks Edda to stay beside the last open window in the booth. Rescue lights move along the bank. Their echoes arrive over the handset in a different order than they can be seen outside. Keir gives up the tape and starts counting aloud. The live inspector finally answers her in his own voice. She puts the receiver down only after somebody in the room answers her count.",
+        "caveat": "Check that this passage contains only what the author wants this audience to read."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "editorial-limit",
+      "box": {
+        "x": 123,
+        "y": 58,
+        "w": 29,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "authored-limit",
+      "beat": "disclosure-note",
+      "role": "body",
+      "color": "ink-muted",
+      "box": {
+        "x": 123,
+        "y": 64,
+        "w": 61,
+        "h": 32
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 35,
+        "placeholder": "Add the author’s wording about what is withheld.",
+        "example": "This deck stops before the incident record is read aloud. The full treatment gives its wording.",
+        "caveat": "Use this note only when the writer has asked to withhold that part."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the disclosure separate from the action and adjacent to its ending."
+  }
+}

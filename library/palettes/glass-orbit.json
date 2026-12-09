@@ -1,0 +1,94 @@
+{
+  "id": "glass-orbit",
+  "name": "Glass orbit",
+  "purpose": "A quiet silver plane with a fine cyan change. Credible across technological and human scenes.",
+  "genres": [
+    "sci-fi"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.962,
+        0.02,
+        236
+      ],
+      "ink": [
+        0.175,
+        0.0376,
+        248
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        248
+      ],
+      "accent": [
+        0.42,
+        0.125,
+        214
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        236
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        248
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        236
+      ],
+      "rule": [
+        0.67,
+        0.027000000000000003,
+        248
+      ]
+    },
+    "night": {
+      "paper": [
+        0.17,
+        0.047,
+        248
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        236
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        236
+      ],
+      "accent": [
+        0.8,
+        0.125,
+        214
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        248
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        248
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        236
+      ],
+      "rule": [
+        0.51,
+        0.062,
+        248
+      ]
+    }
+  }
+}

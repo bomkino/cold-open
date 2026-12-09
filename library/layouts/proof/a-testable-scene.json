@@ -1,0 +1,119 @@
+{
+  "id": "a-testable-scene",
+  "family": "proof",
+  "name": "What the short will prove",
+  "beat": "proof",
+  "purpose": "The prospective test sits in the left field.",
+  "rationale": {
+    "beat": "Use when a short proves a concrete production or dramatic hypothesis.",
+    "why_this_composition": "The prospective test sits in the left field. The contained picture on the right shows what a maker could actually test on set.",
+    "use_when": "Use when a short proves a concrete production or dramatic hypothesis.",
+    "avoid_when": "Avoid simply summarizing the feature again.",
+    "pairs_with": [
+      "feature-after-proof",
+      "ask-with-room"
+    ],
+    "teaches": "Do not present a test as evidence before you have made it.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "proof"
+  ],
+  "soul": "Each claim about a possible film sits beside something shootable.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "w": 89,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "The test",
+        "example": "The test",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "proof",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 94,
+        "h": 63
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 93,
+        "placeholder": "Name the scene and what filming it should prove.",
+        "example": "One walk through the closed pool can establish whether the room’s sound tells the story.",
+        "caveat": "Do not present a test as evidence before you have made it."
+      }
+    },
+    {
+      "type": "image",
+      "id": "proof-frame",
+      "box": {
+        "x": 111,
+        "y": 8,
+        "w": 73,
+        "h": 92
+      },
+      "aspect": 0.82,
+      "align": "center",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "One original still or plan for a testable shot."
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      0.82,
+      1,
+      1.33
+    ],
+    "rule": "Hold the proof and the source still apart, in readable fields."
+  }
+}

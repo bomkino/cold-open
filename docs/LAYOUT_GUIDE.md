@@ -1,0 +1,37 @@
+# Cold Open layout guide
+
+Start with a page that gives the reader a reason to turn. Follow a quiet picture with a voice or a decision. Follow a statement with a scene or detail the audience can see. Keep dense material in readable paragraphs and use a continuation when a passage needs more room.
+
+## Choose from the material
+
+- **Cover.** Pick the detail the film actually has. A restrained title card can carry a strong name. A place, object or group needs an original still that earns the frame. Use a text-led cover until you have the picture.
+- **Opening pages.** Give the premise, point of view and early obstacle their own beats. An episode pitch can show the series engine soon after the audience understands the pilot. A documentary can establish access and ethics before moving into story.
+- **Type and images.** Choose S for dense reading, M for a room or a shared screen and L for projection. Keep a face clear of type. Use one grade per deck and a different still for each new idea.
+- **Variants.** Open the original, then compare the variants that fit your copy. A different aperture can protect a subject, a wider measure can hold a longer sentence, and a mirrored frame can put a look or movement in the right direction. Keep the variant when the source material gives it a job.
+- **Before handing over.** Read the deck at thumbnail size and at full width. Check word fit, attribution, status of roles and permission to use every picture. Look at the PowerPoint import on the platform you will use.
+
+## Families
+
+| Family | What the reader needs | Start with |
+|---|---|---|
+| Covers | A title and one thing they can remember about this film. | [Room and threshold](../library/layouts/covers/cover-room-and-threshold.json) when a place has a clear point of entry. |
+| Openers | A voice, premise or fact that makes the rest worth reading. | [One sentence](../library/layouts/openers/logline-quiet.json) when the logline stands on its own. |
+| Story | A clear sequence of choices and consequences. | [Synopsis in one movement](../library/layouts/story/synopsis-continuous.json) for a continuous arc, then [Story in sequence](../library/layouts/story/story-before-dawn.json) for longer passages. |
+| People | Who wants what and why someone else makes it harder. | [Character across the table](../library/layouts/people/character-in-relation.json) for a portrait and the person’s choice. |
+| World and look | Rules of the place, point of view, light and material. | [A place before people](../library/layouts/world-look/place-before-people.json) when one still can establish the world. |
+| Sound | What the audience hears and which change matters. | [Sound after the cut](../library/layouts/sound/sound-after-picture.json) when what you hear outlasts the image. |
+| Facts and ask | Information the reader needs to make a decision. | [The next step](../library/layouts/facts-ask/ask-with-room.json) when there is one thing the reader can do. |
+| Documentary | Who can speak, who has permission and what the records show. | [Access and its limits](../library/layouts/documentary/access-and-limit.json) beside [How participation works](../library/layouts/documentary/ethics-with-space.json). |
+| Festival and grant | The original application request and a complete response. | [Festival field](../library/layouts/festival-grant/festival-with-field.json), including the organizer’s requested wording. |
+| Series | How the pilot and recurring story differ, and how they support each other. | [What resets each week](../library/layouts/series/series-engine-turn.json), followed by an episode that proves it. |
+| Animation | How a designed world moves and what its materials make possible. | [One style frame in action](../library/layouts/animation/style-frame-action.json) and a drawing you have permission to show. |
+| Proof of concept | What you can make now and what it will demonstrate. | [What the short will prove](../library/layouts/proof/a-testable-scene.json) for a scene with a specific test. |
+| One-sheet | A short premise, project facts, the ask and a way to reply. | [Pitch on one page](../library/layouts/one-sheet/one-sheet-spine.json). Keep fuller copy in companion pages. |
+| Spares | Room to edit, an appendix, or a pause between sections. | [Your other notes](../library/layouts/spares/notes-for-the-maker.json) for recoverable copy, and [A clean break](../library/layouts/spares/divider-plain.json) for a real section change. |
+| Wildcards | One deliberate move that makes the reader experience something about the film. | Look for a master whose written reason matches the actual scene or material. Skip it if the source could not support the gesture. |
+
+## Read a master
+
+Each file names a beat, explains the composition, gives a use and an avoid case, suggests neighboring pages, and records what it tries to teach. This is the reason the layout exists. The slot data gives minimum and maximum words, example copy and a caveat. An expansive variant can hold more of the same thought without reducing the type.
+
+To add a master, set its boxes in 10 px grid units, put its layers in reading order, use type and color roles, and verify every scale. A picture cell meets the grid; the aperture inside it keeps the intended film ratio. Set a focal point, and reserve `contain` for records, maps, posters and drawings that lose meaning when cropped. See the [layout schema](../library/schema/layout.schema.json) and [working example](../library/examples/layout.json).

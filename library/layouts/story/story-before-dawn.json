@@ -1,0 +1,108 @@
+{
+  "id": "story-before-dawn",
+  "family": "story",
+  "name": "Story in sequence",
+  "beat": "story",
+  "purpose": "A small rule fixes the top edge and keeps equal treatment for each page of the sequence.",
+  "rationale": {
+    "beat": "Use when source story blocks need to carry over several pages without losing their order.",
+    "why_this_composition": "A small rule fixes the top edge and keeps equal treatment for each page of the sequence. The main copy begins at the next common baseline.",
+    "use_when": "Use when source story blocks need to carry over several pages without losing their order.",
+    "avoid_when": "Avoid printing draft scene labels when the audience needs a prose synopsis.",
+    "pairs_with": [
+      "synopsis-continuous",
+      "character-in-relation"
+    ],
+    "teaches": "Keep character names and intentional reveals where the writer puts them.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "A repeat reader can find the next story line at the exact place they left it.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Story",
+        "example": "Story",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "story-rule",
+      "box": {
+        "x": 8,
+        "y": 24,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 33,
+        "w": 157,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 170,
+        "placeholder": "Tell this part of the story in the order it happens.",
+        "example": "At the bus stop the group starts to notice that its hair is still wet.",
+        "caveat": "Keep character names and intentional reveals where the writer puts them."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Continuation copies use this same read origin."
+  }
+}

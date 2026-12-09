@@ -1,0 +1,123 @@
+{
+  "id": "series-engine-different-outcomes",
+  "family": "series",
+  "name": "One rule, different outcomes",
+  "beat": "series-engine",
+  "purpose": "Test the engine against concrete examples of how episodes can differ.",
+  "rationale": {
+    "beat": "The same on-screen rule can produce sharply different incidents.",
+    "why_this_composition": "The recurring premise spans the upper half. Two narrower passages sit below at the same height so the reader can compare different applications of that exact rule.",
+    "use_when": "Use with a written engine and at least two concrete story examples that use it.",
+    "avoid_when": "For a single demonstration, use the pilot and leave the series claim on its own page.",
+    "pairs_with": [
+      "series-engine-turn",
+      "series-episode-ledger"
+    ],
+    "teaches": "Write the recurring rule once and show two ways it changes a person’s task.",
+    "precedent": [
+      "FD-05",
+      "FD-11"
+    ]
+  },
+  "deckTypes": [
+    "series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series",
+    "series-engine"
+  ],
+  "soul": "One line of reading branches into two outcomes without redrawing the rule.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "shared-rule",
+      "beat": "series-engine",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 165,
+        "h": 41
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 85,
+        "placeholder": "Explain the series rule in one paragraph, including what varies from episode to episode.",
+        "example": "An applicant walks in with one plain request. Nell follows it to the shelf where two departments left each other contradictory instructions. The staff has until closing to get a result somebody can sign for. People in the line remember the city better than the records do, so the queue becomes the only department that can settle it.",
+        "caveat": "Keep the engine in the maker’s words. Keep examples grounded in supplied material."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "branch-origin",
+      "box": {
+        "x": 8,
+        "y": 55,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "example-one",
+      "beat": "engine-example-one",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 64,
+        "w": 83,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 60,
+        "placeholder": "Give the first example from your episode material.",
+        "example": "An applicant wants to move the bus stop’s painted line out from under a plum tree. Different departments send him back to the same counter.",
+        "caveat": "Use a specific example from the episode material."
+      }
+    },
+    {
+      "type": "text",
+      "id": "example-two",
+      "beat": "engine-example-two",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 102,
+        "y": 64,
+        "w": 82,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 60,
+        "placeholder": "Give a second application with a different consequence.",
+        "example": "Lost Property receives a piano. A courier sits down to play it while the staff decide what to call it in the inventory.",
+        "caveat": "Make the departure from the first incident specific."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Retain the premise across the full width. Use the same reading measure for the supplied examples."
+  }
+}

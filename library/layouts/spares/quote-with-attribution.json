@@ -1,0 +1,95 @@
+{
+  "id": "quote-with-attribution",
+  "family": "spares",
+  "name": "A line worth keeping",
+  "beat": "quote",
+  "purpose": "The quotation has an open upper field and a nearby separate credit.",
+  "rationale": {
+    "beat": "Use for a line the writer has supplied and can attribute accurately.",
+    "why_this_composition": "The quotation has an open upper field and a nearby separate credit. The attribution stays next to the exact words.",
+    "use_when": "Use for a line the writer has supplied and can attribute accurately.",
+    "avoid_when": "Avoid enlarging an unverified quote or converting dialogue into someone’s endorsement.",
+    "pairs_with": [
+      "creator-open-letter",
+      "sound-after-picture"
+    ],
+    "teaches": "Use the source’s actual words and punctuation.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "The page gives the source a place next to the line instead of hiding it in notes.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "quote",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 23,
+        "w": 163,
+        "h": 47
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 55,
+        "placeholder": "Give the exact line you want the reader to hear.",
+        "example": "“You’ll have to turn the lights back on.”",
+        "caveat": "Use the source’s actual words and punctuation."
+      }
+    },
+    {
+      "type": "text",
+      "id": "attribution",
+      "beat": "attribution",
+      "role": "credits",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 77,
+        "w": 165,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 15,
+        "placeholder": "Name the speaker or source.",
+        "example": "Dialogue from the screenplay",
+        "caveat": "Show only the attribution you can verify."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "opening-reading-route",
+  "family": "openers",
+  "name": "Find a section again",
+  "beat": "contents",
+  "purpose": "Give a long deck a scannable index with actual page references.",
+  "rationale": {
+    "beat": "The reader may return to one section after the first pass and needs to know where it begins.",
+    "why_this_composition": "The column stops to the right of a standing title. Each authored line stays in one editable text box so page numbers can be corrected after a reorder.",
+    "use_when": "Use on longer documents with a stable page order and a genuine reason to revisit sections.",
+    "avoid_when": "For a short deck, start with the premise and omit the index.",
+    "pairs_with": [
+      "contents-by-journey",
+      "divider-plain"
+    ],
+    "teaches": "Use the exact later section names and verify every page reference before export.",
+    "precedent": [
+      "EG-01",
+      "EG-02"
+    ]
+  },
+  "deckTypes": [
+    "feature",
+    "series",
+    "limited-series",
+    "documentary"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers",
+    "contents"
+  ],
+  "soul": "The title stays still while the index reads down the page at a speed the reader controls.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 21,
+        "w": 68,
+        "h": 28
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 3,
+        "placeholder": "Contents",
+        "example": "Contents",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "section-reference",
+      "box": {
+        "x": 80,
+        "y": 23,
+        "w": 1,
+        "h": 71
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "resolved-index",
+      "beat": "contents",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 88,
+        "y": 24,
+        "w": 96,
+        "h": 74
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 74,
+        "placeholder": "Give each section its own line and a verified page number.",
+        "example": "03  The premise\n05  The pilot\n08  The people\n12  The season’s endpoint\n14  The team",
+        "caveat": "Verify page references after every reorder. Omit numbers if the page order remains open."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep one section per line and the heading distinct from the source index."
+  }
+}

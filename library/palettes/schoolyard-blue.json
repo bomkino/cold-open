@@ -1,0 +1,94 @@
+{
+  "id": "schoolyard-blue",
+  "name": "Schoolyard blue",
+  "purpose": "A clear faded cobalt with peach-tinted paper. A recollection can feel fresh without neon.",
+  "genres": [
+    "coming-of-age"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.95,
+        0.034,
+        57
+      ],
+      "ink": [
+        0.175,
+        0.0416,
+        272
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        272
+      ],
+      "accent": [
+        0.41,
+        0.132,
+        262
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        57
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        272
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        57
+      ],
+      "rule": [
+        0.67,
+        0.0459,
+        272
+      ]
+    },
+    "night": {
+      "paper": [
+        0.18,
+        0.052,
+        272
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        57
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        57
+      ],
+      "accent": [
+        0.79,
+        0.132,
+        262
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        272
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        272
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        57
+      ],
+      "rule": [
+        0.51,
+        0.067,
+        272
+      ]
+    }
+  }
+}

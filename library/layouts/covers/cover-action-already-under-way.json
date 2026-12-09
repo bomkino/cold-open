@@ -1,0 +1,127 @@
+{
+  "id": "cover-action-already-under-way",
+  "family": "covers",
+  "name": "Action already under way",
+  "beat": "cover",
+  "purpose": "Open in the middle of an action and name the film once the eye has found it.",
+  "rationale": {
+    "beat": "Open in the middle of an action and name the film once the eye has found it.",
+    "why_this_composition": "One continuous film frame establishes what is moving and where it might go. The title shares a quiet corner and the whole image carries a single even grade.",
+    "use_when": "Use a decisive landscape still with the action toward one side and a quiet patch of negative space toward the bottom left.",
+    "avoid_when": "A face, a bright detail or the landing point of the action falls under the title. Choose a separate title field if the corner cannot stay clear.",
+    "pairs_with": [
+      "logline-quiet",
+      "synopsis-continuous",
+      "tone-beside-the-still"
+    ],
+    "teaches": "Give the action space in front of it and check the final crop at presentation size.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: Action already under way"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "full-bleed",
+    "action",
+    "title-overlay"
+  ],
+  "soul": "The first gesture continues into the unseen next moment while the letters stay back in the quiet corner.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "decisive-still",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 108
+      },
+      "aspect": 1.7777777777777777,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.56,
+        0.48
+      ],
+      "artDirection": "Choose a wide still with movement toward the center or right and an unoccupied lower left. Keep a face fully clear of the title area."
+    },
+    {
+      "type": "shape",
+      "id": "frame-grade",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 108
+      },
+      "color": "picture-scrim",
+      "shape": "rect",
+      "opacity": 0.58,
+      "intentionalGridBreak": "The grade follows the entire film frame to all four page edges."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink-on-picture",
+      "box": {
+        "x": 8,
+        "y": 65,
+        "w": 134,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "A Voice Below the Toll",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "focals": [
+      [
+        0.44,
+        0.48
+      ],
+      [
+        0.56,
+        0.48
+      ],
+      [
+        0.64,
+        0.48
+      ]
+    ],
+    "backgrounds": [
+      "full-bleed"
+    ],
+    "rule": "Keep the frame and grade full bleed. A changed crop or mirror earns the variant only if the corresponding lower corner stays clear."
+  }
+}

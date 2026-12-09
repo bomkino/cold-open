@@ -1,0 +1,106 @@
+{
+  "id": "opening-premise-on-the-cut",
+  "family": "openers",
+  "name": "A premise after the frame",
+  "beat": "logline",
+  "purpose": "Let a place or action register before the premise explains its stakes.",
+  "rationale": {
+    "beat": "A useful opening frame can establish the story’s physical scale before the logline gives it meaning.",
+    "why_this_composition": "A very wide picture anchors the upper strip. The complete sentence begins in an inset reading field below, separated by a clean cut.",
+    "use_when": "Use when a small action or a threshold reads clearly within a wide frame.",
+    "avoid_when": "Choose the quiet logline when the crop depends on a face or text near an edge.",
+    "pairs_with": [
+      "logline-quiet",
+      "story-decision-gap"
+    ],
+    "teaches": "Keep the premise whole. The image establishes a condition the words depend on.",
+    "precedent": [
+      "FD-01",
+      "TD-09"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers",
+    "logline"
+  ],
+  "soul": "The logline changes how the reader understands the still they have just seen.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "opening-frame",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 67
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.57
+      ],
+      "artDirection": "Show the location just before the key action. Keep the object or doorway visible after a wide crop."
+    },
+    {
+      "type": "text",
+      "id": "whole-premise",
+      "beat": "logline",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 74,
+        "w": 176,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 46,
+        "placeholder": "Give the complete premise, including the obstacle or cost.",
+        "example": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him.",
+        "caveat": "Keep the whole logline together. The image should establish its setting or obstacle."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.85,
+      2.05,
+      2.39
+    ],
+    "focals": [
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.5,
+        0.57
+      ],
+      [
+        0.5,
+        0.65
+      ]
+    ],
+    "rule": "Preserve the image-first reading and keep the premise clear of the frame."
+  }
+}

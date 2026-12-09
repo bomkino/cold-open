@@ -1,0 +1,87 @@
+{
+  "id": "opening-attributed-voice",
+  "family": "openers",
+  "name": "A voice before the story",
+  "beat": "quote",
+  "purpose": "Open with an attributed line that changes the way we read the next page.",
+  "rationale": {
+    "beat": "A speaker’s exact words can establish a point of view before the filmmaker describes it.",
+    "why_this_composition": "The quotation and source travel together in a tall type field. The source stays on its own line, inside the same editable box.",
+    "use_when": "Use only when the text includes the quoted words, attribution and permission for their intended use.",
+    "avoid_when": "Choose a scene opener for uncredited original dialogue, or omit speech that cannot be attributed.",
+    "pairs_with": [
+      "opening-scene-in-progress",
+      "access-and-limit"
+    ],
+    "teaches": "Transcribe the whole line and keep the supplied speaker or source visibly attached.",
+    "precedent": [
+      "FD-01",
+      "TD-06"
+    ]
+  },
+  "deckTypes": [
+    "feature",
+    "documentary",
+    "short",
+    "festival",
+    "series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers",
+    "quote"
+  ],
+  "soul": "The voice gets the whole page, and the speaker is still the final line the reader hears.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "voice-entry",
+      "box": {
+        "x": 23,
+        "y": 18,
+        "w": 29,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "voice-and-source",
+      "beat": "quote",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 23,
+        "y": 28,
+        "w": 137,
+        "h": 56
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 44,
+        "placeholder": "Add the exact quotation. Put the supplied speaker or source on the next line.",
+        "example": "“If you stand still by the rail, you can feel the ferry before you see it.”\nAri, fictional ferry passenger",
+        "caveat": "Keep the attribution with the quote. Clear permission for any real speaker or excerpt."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Hold the line and its attribution in one editable slot at the same reading origin."
+  }
+}

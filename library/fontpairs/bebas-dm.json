@@ -1,0 +1,38 @@
+{
+  "id": "bebas-dm",
+  "name": "Bebas Neue / DM Sans",
+  "purpose": "An emphatic, short masthead makes room for a deadpan next line. Rounded body details do not compete with the title.",
+  "genres": [
+    "comedy",
+    "action"
+  ],
+  "faces": {
+    "display": {
+      "google": "Bebas Neue",
+      "canva": "Bebas Neue",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/bebas-neue/regular.woff2",
+      "weight": 400,
+      "availability": "Named in Canva’s public typography resources. Free plan and exact weight unverified."
+    },
+    "body": {
+      "google": "DM Sans",
+      "canva": "DM Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/dm-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

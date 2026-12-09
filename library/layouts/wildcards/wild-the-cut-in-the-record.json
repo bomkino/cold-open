@@ -1,0 +1,116 @@
+{
+  "id": "wild-the-cut-in-the-record",
+  "family": "wildcards",
+  "name": "A break in the record",
+  "beat": "archive",
+  "purpose": "Show what two surviving pieces of a record can establish around a gap.",
+  "rationale": {
+    "beat": "Show what two surviving pieces of a record can establish around a gap.",
+    "why_this_composition": "Two contained fragments stop short of each other. The gap remains an exposed paper column, and the explanation underneath begins under the first surviving piece.",
+    "use_when": "A production holds real documentation on both sides of an unresolved interval.",
+    "avoid_when": "Redaction and archival gaps are distinct. Do not imply one from the other or add hidden copy behind an object.",
+    "pairs_with": [
+      "archive-with-caption",
+      "access-and-limit"
+    ],
+    "teaches": "Name what is on the record, what is unknown and where the supplied pieces came from.",
+    "precedent": [
+      "references/SYNTHESIS.md"
+    ]
+  },
+  "deckTypes": [
+    "documentary",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "wildcards",
+    "archive",
+    "archive-gap",
+    "record"
+  ],
+  "soul": "There is a visible place for the interval and the pitch keeps its contents unresolved.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "record-before",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 69,
+        "h": 57
+      },
+      "aspect": 1.33,
+      "align": "left",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The actual first cleared record from before the gap. Keep edges and dates visible."
+    },
+    {
+      "type": "image",
+      "id": "record-after",
+      "box": {
+        "x": 115,
+        "y": 8,
+        "w": 69,
+        "h": 57
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The actual second cleared record after the gap. Keep edges and dates visible."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "archive",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 71,
+        "w": 176,
+        "h": 29
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 85,
+        "placeholder": "Describe what the two pieces prove and the point where the record stops.",
+        "example": "The first sheet records departures through spring. The next surviving sheet picks up three months later. For the period between those dates, the film will use only the interviews that describe it.",
+        "caveat": "Clear reproduction rights and use a correctly redacted facsimile when personal information must be withheld. Keep identifying details out of editable copy."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1,
+      1.33,
+      1.66
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Never remove the gap or crop the record itself. Change aspect only to fit the source paper or photograph."
+  }
+}

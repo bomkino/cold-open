@@ -1,0 +1,94 @@
+{
+  "id": "cellar-lime",
+  "name": "Cellar lime",
+  "purpose": "Attic white and a sickly lime undertone. Use it for physical unease in a plain room.",
+  "genres": [
+    "horror"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.965,
+        0.018,
+        85
+      ],
+      "ink": [
+        0.175,
+        0.033600000000000005,
+        113
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        113
+      ],
+      "accent": [
+        0.42,
+        0.13,
+        114
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        85
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        113
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        85
+      ],
+      "rule": [
+        0.67,
+        0.0243,
+        113
+      ]
+    },
+    "night": {
+      "paper": [
+        0.2,
+        0.042,
+        113
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        85
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        85
+      ],
+      "accent": [
+        0.78,
+        0.13,
+        114
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        113
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        113
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        85
+      ],
+      "rule": [
+        0.51,
+        0.057,
+        113
+      ]
+    }
+  }
+}

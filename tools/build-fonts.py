@@ -47,6 +47,13 @@ for family in SOURCES['families']:
         if 'fvar' in font:
             axes = {axis.axisTag: axis.defaultValue for axis in font['fvar'].axes}
             font = instantiateVariableFont(font, axes, inplace=True)
+        if name := family.get('rename'):
+            table = font['name']
+            replaced = {1, 2, 3, 4, 6, 16, 17, 18, 21, 22, 25}
+            table.names = [record for record in table.names if record.nameID not in replaced]
+            postscript = name.replace(' ', '') + '-Regular'
+            for name_id, value in {1: name, 2: 'Regular', 3: postscript, 4: name, 6: postscript}.items():
+                table.setName(value, name_id, 3, 1, 0x409)
         static = io.BytesIO()
         font.save(static)
         raw = static.getvalue()

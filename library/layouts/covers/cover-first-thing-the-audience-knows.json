@@ -1,0 +1,156 @@
+{
+  "id": "cover-first-thing-the-audience-knows",
+  "family": "covers",
+  "name": "The first thing the audience knows",
+  "beat": "cover",
+  "purpose": "Give the reader one verifiable fact that changes how an ordinary image reads.",
+  "rationale": {
+    "beat": "Give the reader one verifiable fact that changes how an ordinary image reads.",
+    "why_this_composition": "The fact gets a wide, quiet field with its source close by. In the lower register a picture tests the claim and the title sits on its near edge.",
+    "use_when": "The deck has a documented fact or an explicit premise and an image that shows what it means in the film.",
+    "avoid_when": "The claim is promotional, its source cannot be given, or the image would be mistaken for corroboration it does not provide.",
+    "pairs_with": [
+      "why-now-line",
+      "access-and-limit",
+      "synopsis-continuous"
+    ],
+    "teaches": "Use one concrete claim and give its provenance beside the line. Describe an atmospheric still as illustrative when that distinction matters.",
+    "precedent": [
+      "Studio precedents: Structure and copy",
+      "Original cover concept: The first thing the audience knows"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "fact-led",
+    "source-needed",
+    "copy-gated"
+  ],
+  "soul": "The reader uses the image to test the idea before reaching the title at its foot.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "first-fact",
+      "beat": "opening-fact",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 163,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 22,
+        "placeholder": "State the exact fact or premise",
+        "example": "At low water the chain lies across the ferry route.",
+        "caveat": "Put the source below for a real-world claim. Use the writer’s wording when it is an explicit premise of the fiction."
+      }
+    },
+    {
+      "type": "text",
+      "id": "fact-source",
+      "beat": "fact-source",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 33,
+        "w": 114,
+        "h": 11
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 14,
+        "placeholder": "Name the supplied source",
+        "example": "From the project’s stated premise",
+        "caveat": "Use a supplied source, date or access qualification when relevant."
+      }
+    },
+    {
+      "type": "image",
+      "id": "fact-in-the-world",
+      "box": {
+        "x": 116,
+        "y": 52,
+        "w": 68,
+        "h": 48
+      },
+      "aspect": 1.5,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.53,
+        0.55
+      ],
+      "artDirection": "Choose the ordinary place or object the fact changes. Keep the physical sign of the fact visible and label illustrative material when needed."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 62,
+        "w": 104,
+        "h": 38
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Tide Has a Timetable",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.5,
+      1.66
+    ],
+    "focals": [
+      [
+        0.47,
+        0.48
+      ],
+      [
+        0.53,
+        0.55
+      ]
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Keep the claim first and its source near it. A change to the picture emphasis must leave an intact and readable title to its left."
+  }
+}

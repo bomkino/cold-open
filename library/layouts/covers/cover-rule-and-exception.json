@@ -1,0 +1,168 @@
+{
+  "id": "cover-rule-and-exception",
+  "family": "covers",
+  "name": "A rule and its exception",
+  "beat": "cover",
+  "purpose": "Teach a repeated action in three beats before giving its exception more space.",
+  "rationale": {
+    "beat": "Teach a repeated action in three beats before giving its exception more space.",
+    "why_this_composition": "Three matched frames hold a level baseline. A fourth climbs well above them as the intended break, and the title sits over the repeated run.",
+    "use_when": "The same action has three visibly comparable instances and a fourth image plainly breaks it.",
+    "avoid_when": "The frames only share a palette, or the one outlier introduces a different project rather than a real exception.",
+    "pairs_with": [
+      "series-engine-turn",
+      "synopsis-continuous",
+      "place-before-people"
+    ],
+    "teaches": "Make the three routine images alike in distance and line of sight. Change the one thing the story breaks.",
+    "precedent": [
+      "Studio precedents: Look and taste",
+      "Original cover concept: A rule and its exception"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "repetition",
+    "exception",
+    "four-images",
+    "ordered-images"
+  ],
+  "soul": "The fourth frame refuses to stay in the row it just taught the reader to expect.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 20,
+        "w": 104,
+        "h": 38
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Window for Exceptions",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    },
+    {
+      "type": "image",
+      "id": "routine-first",
+      "box": {
+        "x": 8,
+        "y": 67,
+        "w": 28,
+        "h": 25
+      },
+      "aspect": 1.12,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the normal action once with the significant object in frame."
+    },
+    {
+      "type": "image",
+      "id": "routine-second",
+      "box": {
+        "x": 40,
+        "y": 67,
+        "w": 28,
+        "h": 25
+      },
+      "aspect": 1.12,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Choose another instance of the same action at the same scale and eye level."
+    },
+    {
+      "type": "image",
+      "id": "routine-third",
+      "box": {
+        "x": 72,
+        "y": 67,
+        "w": 28,
+        "h": 25
+      },
+      "aspect": 1.12,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Complete the repeated action once more and keep its cues recognizable."
+    },
+    {
+      "type": "image",
+      "id": "rule-broken",
+      "box": {
+        "x": 116,
+        "y": 13,
+        "w": 68,
+        "h": 79
+      },
+      "aspect": 0.86,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the one case that visibly changes the established action. Keep the inherited subject and the exception readable together."
+    }
+  ],
+  "axes": {
+    "pictureCounts": [
+      4
+    ],
+    "focals": [
+      [
+        0.44,
+        0.46
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.56,
+        0.54
+      ]
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "rule": "The repeating pictures keep their equal geometry and authored order. The exception always ends the row and breaks upward."
+  }
+}

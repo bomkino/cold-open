@@ -1,0 +1,153 @@
+{
+  "id": "animated-motion-contact",
+  "family": "animation",
+  "name": "The turn in three states",
+  "beat": "turnaround",
+  "purpose": "Test one physical turn from anticipation through contact to release.",
+  "rationale": {
+    "beat": "Test one physical turn from anticipation through contact to release.",
+    "why_this_composition": "Three complete drawings share a baseline. The roomy middle drawing keeps the point of contact legible and the description starts directly below it.",
+    "use_when": "You have three consecutive poses from one movement that solve the same problem of weight or balance.",
+    "avoid_when": "Unrelated poses or cropped feet would make the grounded comparison unreliable.",
+    "pairs_with": [
+      "turnaround-state",
+      "animated-depth-for-a-reason"
+    ],
+    "teaches": "Keep the object and feet visible at the same scale and name the pose that does the acting.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "animation",
+    "turnaround",
+    "motion-study"
+  ],
+  "soul": "The drawing that makes contact earns more lateral space, without lifting off the ground line.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "anticipation",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 41,
+        "h": 56
+      },
+      "aspect": 1.33,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        1
+      ],
+      "artDirection": "The complete first pose before body weight moves."
+    },
+    {
+      "type": "image",
+      "id": "contact",
+      "box": {
+        "x": 55,
+        "y": 12,
+        "w": 82,
+        "h": 56
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        1
+      ],
+      "artDirection": "The complete turn at the moment weight visibly shifts. Keep the floor line and limbs intact."
+    },
+    {
+      "type": "image",
+      "id": "release",
+      "box": {
+        "x": 143,
+        "y": 12,
+        "w": 41,
+        "h": 56
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        1
+      ],
+      "artDirection": "The whole figure after the turn and its first settling pose."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 73,
+        "w": 43,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Anticipation and release",
+        "example": "Anticipation and release",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "turnaround",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 55,
+        "y": 72,
+        "w": 129,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 65,
+        "placeholder": "Describe the pose that makes the turn feel weighted.",
+        "example": "The coat swings first. The boot that stays planted is the only part of her that can tell us how hard the wind is pulling.",
+        "caveat": "Include original or cleared drawings and keep an equal figure scale across the poses."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      0.8,
+      1,
+      1.33
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Preserve the left-to-right states and a common ground line even when the drawings are taller."
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "cover-sound-arrives-first",
+  "family": "covers",
+  "name": "A sound arrives first",
+  "beat": "cover",
+  "purpose": "Give a heard event a full beat to travel before showing a listener.",
+  "rationale": {
+    "beat": "Give a heard event a full beat to travel before showing a listener.",
+    "why_this_composition": "The cue starts on the quiet upper rail. The low scope still arrives after a stretch of paper and the title continues down its edge.",
+    "use_when": "A written sound cue matters to someone in the frame, and holding back the source is part of the scene.",
+    "avoid_when": "You can see the thing making the sound immediately, or the cue only lists music loudness or genre.",
+    "pairs_with": [
+      "sound-after-picture",
+      "character-in-relation",
+      "tone-beside-the-still"
+    ],
+    "teaches": "Choose the listener or a room that has changed once the sound is heard. Use the supplied cue in the writer’s words.",
+    "precedent": [
+      "Studio precedents: Look and taste",
+      "Original cover concept: A sound arrives first"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "sound-cue",
+    "scope",
+    "copy-gated"
+  ],
+  "soul": "The eye crosses the paper in the time it takes the sound to reach the listener.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "heard-cue",
+      "beat": "sound-cue",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 144,
+        "h": 18
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 12,
+        "placeholder": "Use the actual sound cue",
+        "example": "The pump stops mid-breath.",
+        "caveat": "Use a sound in this scene. Keep it as short as the original event permits."
+      }
+    },
+    {
+      "type": "image",
+      "id": "listening-still",
+      "box": {
+        "x": 42,
+        "y": 36,
+        "w": 142,
+        "h": 38
+      },
+      "aspect": 2.39,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.55,
+        0.46
+      ],
+      "artDirection": "Use the listener’s face or an empty room that responds to the sound. Keep the source outside the frame if the scene withholds it."
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 50,
+        "y": 75,
+        "w": 134,
+        "h": 25
+      },
+      "align": "right",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "A Voice Below the Toll",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      2.39
+    ],
+    "focals": [
+      [
+        0.43,
+        0.42
+      ],
+      [
+        0.55,
+        0.46
+      ],
+      [
+        0.66,
+        0.52
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep at least one blank row before the listener frame and carry the same far alignment through the title. A different focal point still keeps the source of the sound out of view."
+  }
+}

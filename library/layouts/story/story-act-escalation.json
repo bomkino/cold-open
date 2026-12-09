@@ -1,0 +1,171 @@
+{
+  "id": "story-act-escalation",
+  "family": "story",
+  "name": "A choice in each act",
+  "beat": "story",
+  "purpose": "Track the decisions that change the direction of three acts.",
+  "rationale": {
+    "beat": "Three marked acts progress from a limited task to a cost the lead accepts.",
+    "why_this_composition": "Three prose columns start at successively lower positions. The shorter last column leaves the ending room to settle.",
+    "use_when": "Use for an outline with three authored act breaks and a different choice in each.",
+    "avoid_when": "Choose the continuous story when the writing has no such breaks.",
+    "pairs_with": [
+      "story-decision-gap",
+      "story-ending-revealed"
+    ],
+    "teaches": "Start each act with its existing heading and keep the action that changes it.",
+    "precedent": [
+      "FD-02",
+      "EG-06"
+    ]
+  },
+  "deckTypes": [
+    "feature",
+    "short",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "Each act starts further down the sheet, so the reader has to enter the next one again.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 146,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Three acts",
+        "example": "Three acts",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "first-cut",
+      "box": {
+        "x": 8,
+        "y": 27,
+        "w": 53,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "second-cut",
+      "box": {
+        "x": 69,
+        "y": 35,
+        "w": 53,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "third-cut",
+      "box": {
+        "x": 130,
+        "y": 43,
+        "w": 54,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "act-one",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 55,
+        "h": 68
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 42,
+        "placeholder": "Start with the first supplied act heading. Show the choice that commits the lead.",
+        "example": "Act I\nJuniper races the storm across the courtyard with one clear corner of the laundry line left to save. She folds a wet sheet in half, feels something kick, and folds again.",
+        "caveat": "Use the actual opening and break."
+      }
+    },
+    {
+      "type": "text",
+      "id": "act-two",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 69,
+        "y": 39,
+        "w": 57,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 43,
+        "placeholder": "Start with the second supplied act heading. Show the decision that changes the plan.",
+        "example": "Act II\nThe sheet stands up in a washer and swims along the row of machines. By the time Juniper reaches the wardrobe where Orra puts unclaimed clothes, the wind has a scarf, a sleeve, and affection for seven sleeping people.",
+        "caveat": "Keep the acts and events in their supplied order."
+      }
+    },
+    {
+      "type": "text",
+      "id": "act-three",
+      "beat": "story",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 130,
+        "y": 47,
+        "w": 54,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 35,
+        "placeholder": "Start with the last supplied act heading. Keep what follows the final choice.",
+        "example": "Act III\nThe factory windsocks stored in Orra's cupboard have all dried stiff. Juniper asks the people who came for a lost garment to lend one edge of it instead.",
+        "caveat": "Retain the ending or the writer’s stated decision to withhold it."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "rule": "Maintain the three starts in sequence and fit each supplied act whole."
+  }
+}

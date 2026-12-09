@@ -1,0 +1,70 @@
+{
+  "id": "spare-blank-grid",
+  "family": "spares",
+  "name": "Blank grid",
+  "beat": "spare-grid",
+  "purpose": "Two low-contrast guides establish the outer reading edges.",
+  "rationale": {
+    "beat": "Use after the pitch for adding a purpose-built extra slide during editing.",
+    "why_this_composition": "Two low-contrast guides establish the outer reading edges. No invented heading or box label interferes with an edit.",
+    "use_when": "Use after the pitch for adding a purpose-built extra slide during editing.",
+    "avoid_when": "Avoid sending a blank grid as part of a pitch.",
+    "pairs_with": [
+      "divider-plain"
+    ],
+    "teaches": "Use the pause where a section turns.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "The crop-free paper is ready for work without mistaking an empty frame for a broken asset.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "template-top",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "shape",
+      "id": "template-bottom",
+      "box": {
+        "x": 8,
+        "y": 100,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    }
+  ],
+  "axes": {
+    "rule": "Keep the two guide edges on the common page margins."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "sound-after-picture",
+  "family": "sound",
+  "name": "Sound after the cut",
+  "beat": "sound",
+  "purpose": "The small picture ends before the prose field does.",
+  "rationale": {
+    "beat": "Use when a normal sound changes meaning across the film.",
+    "why_this_composition": "The small picture ends before the prose field does. The written sound is allowed to continue into unoccupied paper.",
+    "use_when": "Use when a normal sound changes meaning across the film.",
+    "avoid_when": "Avoid suggesting soundtrack rights or implying a waveform is recorded.",
+    "pairs_with": [
+      "tone-beside-the-still"
+    ],
+    "teaches": "Name a track only as a reference unless you have its rights.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "sound"
+  ],
+  "soul": "The sound line outlasts the frame on the page.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 164,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Sound",
+        "example": "Sound",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "image",
+      "id": "sound-place",
+      "box": {
+        "x": 113,
+        "y": 26,
+        "w": 71,
+        "h": 43
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "An object at rest, or the room where a sound matters."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "sound",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 32,
+        "w": 97,
+        "h": 59
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 100,
+        "placeholder": "Describe one sound we hear and what changes when it stops.",
+        "example": "The pump runs steadily until the last swimmer reaches the ladder.",
+        "caveat": "Name a track only as a reference unless you have its rights."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      1.85,
+      2.39
+    ],
+    "rule": "Keep empty paper after the sound cue and a clear image edge."
+  }
+}

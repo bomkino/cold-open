@@ -1,0 +1,94 @@
+{
+  "id": "future-seasons-space",
+  "family": "series",
+  "name": "Room for future seasons",
+  "beat": "future-seasons",
+  "purpose": "Text starts on a broad upper field with empty space at the bottom.",
+  "rationale": {
+    "beat": "Use when the pitch names a different conflict the same story engine could sustain.",
+    "why_this_composition": "Text starts on a broad upper field with empty space at the bottom. The design makes room for what remains open in the idea.",
+    "use_when": "Use when the pitch names a different conflict the same story engine could sustain.",
+    "avoid_when": "Avoid promising seasons that are neither planned nor commissioned.",
+    "pairs_with": [
+      "series-engine-turn"
+    ],
+    "teaches": "Describe a direction, not a commission or commitment.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series"
+  ],
+  "soul": "The unused lower third leaves the ending open without withholding a sentence.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 165,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Future seasons",
+        "example": "Future seasons",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "future-seasons",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 26,
+        "w": 160,
+        "h": 66
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 146,
+        "placeholder": "Show what a later season can put under pressure.",
+        "example": "A new team reads the files the original clerks left in an unlocked cabinet.",
+        "caveat": "Describe a direction, not a commission or commitment."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

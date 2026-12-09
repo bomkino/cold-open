@@ -1,0 +1,107 @@
+{
+  "id": "audience-next-to-story",
+  "family": "facts-ask",
+  "name": "Audience in context",
+  "beat": "audience",
+  "purpose": "The copy sits in a broad upper field.",
+  "rationale": {
+    "beat": "Use when a viewer’s needs or interests connect directly to the work.",
+    "why_this_composition": "The copy sits in a broad upper field. A small, differently sized supporting area below provides a quiet contrast after the main claim.",
+    "use_when": "Use when a viewer’s needs or interests connect directly to the work.",
+    "avoid_when": "Avoid “for everyone” or a sales forecast that has no basis.",
+    "pairs_with": [
+      "why-now-line",
+      "ask-with-room"
+    ],
+    "teaches": "Separate intended audiences from guaranteed distribution.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "The page leaves space to imagine an actual person entering the room.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Audience",
+        "example": "Audience",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "audience",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 28,
+        "w": 163,
+        "h": 54
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 134,
+        "placeholder": "Describe the people likely to come and what the story offers them.",
+        "example": "For viewers who remember the public rooms that taught them to belong to a town.",
+        "caveat": "Separate intended audiences from guaranteed distribution."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "audience-mark",
+      "box": {
+        "x": 8,
+        "y": 89,
+        "w": 12,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

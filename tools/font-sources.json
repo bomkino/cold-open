@@ -1,10 +1,127 @@
 {
   "revision": "1179807583d55291a13604e30b6affd988d08bb4",
   "families": [
-    {"id":"barlow-condensed","directory":"barlowcondensed","regular":"BarlowCondensed-Regular.ttf","subset":true},
-    {"id":"dm-sans","directory":"dmsans","regular":"DMSans[opsz,wght].ttf","subset":true},
-    {"id":"ibm-plex-mono","directory":"ibmplexmono","regular":"IBMPlexMono-Regular.ttf","subset":false},
-    {"id":"instrument-serif","directory":"instrumentserif","regular":"InstrumentSerif-Regular.ttf","subset":true},
-    {"id":"work-sans","directory":"worksans","regular":"WorkSans[wght].ttf","subset":true}
+    {
+      "id": "anton",
+      "directory": "anton",
+      "regular": "Anton-Regular.ttf",
+      "subset": true
+    },
+    {
+      "id": "archivo-narrow",
+      "directory": "archivonarrow",
+      "regular": "ArchivoNarrow[wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "barlow-condensed",
+      "directory": "barlowcondensed",
+      "regular": "BarlowCondensed-Regular.ttf",
+      "subset": true
+    },
+    {
+      "id": "bebas-neue",
+      "directory": "bebasneue",
+      "regular": "BebasNeue-Regular.ttf",
+      "subset": true
+    },
+    {
+      "id": "crimson-pro",
+      "directory": "crimsonpro",
+      "regular": "CrimsonPro[wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "dm-sans",
+      "directory": "dmsans",
+      "regular": "DMSans[opsz,wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "ibm-plex-mono",
+      "directory": "ibmplexmono",
+      "regular": "IBMPlexMono-Regular.ttf",
+      "subset": false
+    },
+    {
+      "id": "instrument-sans",
+      "directory": "instrumentsans",
+      "regular": "InstrumentSans[wdth,wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "instrument-serif",
+      "directory": "instrumentserif",
+      "regular": "InstrumentSerif-Regular.ttf",
+      "subset": true
+    },
+    {
+      "id": "league-gothic",
+      "directory": "leaguegothic",
+      "regular": "LeagueGothic[wdth].ttf",
+      "subset": true
+    },
+    {
+      "id": "league-spartan",
+      "directory": "leaguespartan",
+      "regular": "LeagueSpartan[wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "libre-baskerville",
+      "directory": "librebaskerville",
+      "regular": "LibreBaskerville[wght].ttf",
+      "subset": true,
+      "rename": "Cold Open Serif A"
+    },
+    {
+      "id": "lora",
+      "directory": "lora",
+      "regular": "Lora[wght].ttf",
+      "subset": true,
+      "rename": "Cold Open Serif B"
+    },
+    {
+      "id": "newsreader",
+      "directory": "newsreader",
+      "regular": "Newsreader[opsz,wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "oswald",
+      "directory": "oswald",
+      "regular": "Oswald[wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "public-sans",
+      "directory": "publicsans",
+      "regular": "PublicSans[wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "source-serif-4",
+      "directory": "sourceserif4",
+      "regular": "SourceSerif4[opsz,wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "space-grotesk",
+      "directory": "spacegrotesk",
+      "regular": "SpaceGrotesk[wght].ttf",
+      "subset": true
+    },
+    {
+      "id": "spectral",
+      "directory": "spectral",
+      "regular": "Spectral-Regular.ttf",
+      "subset": true
+    },
+    {
+      "id": "work-sans",
+      "directory": "worksans",
+      "regular": "WorkSans[wght].ttf",
+      "subset": true
+    }
   ]
 }

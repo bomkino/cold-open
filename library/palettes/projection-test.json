@@ -1,0 +1,94 @@
+{
+  "id": "projection-test",
+  "name": "Projection test",
+  "purpose": "Nearly black, nearly white, and one optical violet. The spot tells the reader when the page has changed.",
+  "genres": [
+    "experimental"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.97,
+        0.007,
+        265
+      ],
+      "ink": [
+        0.175,
+        0.015,
+        270
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        270
+      ],
+      "accent": [
+        0.45,
+        0.154,
+        291
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        265
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        270
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        265
+      ],
+      "rule": [
+        0.67,
+        0.00945,
+        270
+      ]
+    },
+    "night": {
+      "paper": [
+        0.18,
+        0.016,
+        270
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        265
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        265
+      ],
+      "accent": [
+        0.78,
+        0.154,
+        291
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        270
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        270
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        265
+      ],
+      "rule": [
+        0.51,
+        0.031,
+        270
+      ]
+    }
+  }
+}

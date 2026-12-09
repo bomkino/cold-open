@@ -1,0 +1,127 @@
+{
+  "id": "wild-unsent-reply",
+  "family": "wildcards",
+  "name": "What they almost say",
+  "beat": "quote",
+  "purpose": "Give one unsent reply the position a delivered line would have occupied.",
+  "rationale": {
+    "beat": "Give one unsent reply the position a delivered line would have occupied.",
+    "why_this_composition": "A short contextual note stays at the upper left. The much heavier reply waits near the opposite margin, right aligned, with its attribution still visible below it.",
+    "use_when": "The writer supplies one line from a draft, letter or scene that matters because it goes unheard.",
+    "avoid_when": "An unattributed voice in factual material can be mistaken for a statement made on record.",
+    "pairs_with": [
+      "cover-title-spoken-aloud",
+      "quote-with-attribution"
+    ],
+    "teaches": "Quote the written line as supplied and identify its status in the credit.",
+    "precedent": [
+      "references/SYNTHESIS.md"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "wildcards",
+    "quote",
+    "unspoken",
+    "words-only"
+  ],
+  "soul": "One reply has the force of a conversation and the page provides no second speaker.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "reply-context",
+      "beat": "quote-context",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 89,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 48,
+        "placeholder": "Explain who could have heard it and why they did not.",
+        "example": "He tries the first line into the station log before reaching for the erase key.",
+        "caveat": "Use the explanation from the scene or supplied document."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "quote",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 16,
+        "y": 36,
+        "w": 168,
+        "h": 48
+      },
+      "align": "right",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 23,
+        "placeholder": "Set the exact unsent line here.",
+        "example": "I kept the light on so you could see the way back.",
+        "caveat": "Quote only text from the screenplay or material cleared for this use."
+      }
+    },
+    {
+      "type": "text",
+      "id": "quote-credit",
+      "beat": "quote-credit",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 65,
+        "y": 89,
+        "w": 119,
+        "h": 10
+      },
+      "align": "right",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 16,
+        "placeholder": "Credit the speaker and the unsent source.",
+        "example": "Maintenance log, unsent entry",
+        "caveat": "Keep the source’s actual status visible."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the context and reply on opposite margins and preserve the attribution with the reply."
+  }
+}

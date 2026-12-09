@@ -1,0 +1,125 @@
+{
+  "id": "cover-piece-of-the-record",
+  "family": "covers",
+  "name": "A piece of the record, 1.33:1",
+  "beat": "cover",
+  "purpose": "Let the reader see a complete artifact and understand what it can establish.",
+  "rationale": {
+    "beat": "Let the reader see a complete artifact and understand what it can establish.",
+    "why_this_composition": "A compact Academy-ratio object and its source sit together high in the center. The project title opens a separate and wider register below.",
+    "use_when": "One bounded image visibly carries the premise and its source or status can be stated accurately.",
+    "avoid_when": "The crop removes a meaningful corner or a stand-in could be mistaken for an authenticated artifact.",
+    "pairs_with": [
+      "access-and-limit",
+      "quote-with-attribution"
+    ],
+    "teaches": "Keep the full image. Put the source beside it and explain an illustration or reconstruction as such.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: A piece of the record, 1.33:1"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "limited-series",
+    "documentary",
+    "lookbook",
+    "festival",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "academy",
+    "source-needed",
+    "archive"
+  ],
+  "soul": "The object gets enough quiet to be examined before the title tells the reader what to call the story.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "archival-object",
+      "box": {
+        "x": 61,
+        "y": 8,
+        "w": 70,
+        "h": 54
+      },
+      "aspect": 1.33,
+      "align": "center",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Add a complete photograph, document or original reconstruction. Keep edges, marks and wear that explain what the object is."
+    },
+    {
+      "type": "text",
+      "id": "item-source",
+      "beat": "archive-source",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 61,
+        "y": 64,
+        "w": 70,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 14,
+        "placeholder": "Identify the object and source",
+        "example": "Maintenance log kept by the night crew",
+        "caveat": "Identify a recreation as such. Use a supplied credit or permission status when it matters."
+      }
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 74,
+        "w": 176,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "Carbon Season",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "densities": [
+      "lean",
+      "standard"
+    ],
+    "rule": "Keep the source immediately below the bounded image. A mirror may move the title to the other corner while leaving the source next to its object."
+  }
+}

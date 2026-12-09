@@ -1,0 +1,118 @@
+{
+  "id": "synopsis-at-the-door",
+  "family": "story",
+  "name": "Synopsis at the threshold",
+  "beat": "synopsis",
+  "purpose": "A vertical frame hangs on the page edge.",
+  "rationale": {
+    "beat": "Use when the physical transition in the story is visible in a still.",
+    "why_this_composition": "A vertical frame hangs on the page edge. The prose occupies the wide paper field beside it and gets the full height of a scene.",
+    "use_when": "Use when the physical transition in the story is visible in a still.",
+    "avoid_when": "Avoid literal illustration paragraph by paragraph.",
+    "pairs_with": [
+      "synopsis-continuous"
+    ],
+    "teaches": "Preserve the actual order of events in the treatment.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story"
+  ],
+  "soul": "The gap beside the doorway holds the uncertain moment between setup and consequence.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "threshold",
+      "box": {
+        "x": 130,
+        "y": 0,
+        "w": 62,
+        "h": 108
+      },
+      "aspect": 0.67,
+      "align": "right",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "An uninterrupted doorway or window used at a story turn."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 13,
+        "w": 109,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Synopsis",
+        "example": "Synopsis",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "synopsis",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 32,
+        "w": 111,
+        "h": 66
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 116,
+        "placeholder": "Describe what changes after the first important decision.",
+        "example": "Mara opens the chain and gives the others enough time for one lap.",
+        "caveat": "Preserve the actual order of events in the treatment."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      0.56,
+      0.67,
+      0.75
+    ],
+    "rule": "Keep the image outside the prose field even when mirrored."
+  }
+}

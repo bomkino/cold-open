@@ -1,0 +1,107 @@
+{
+  "id": "schedule-sequence",
+  "family": "facts-ask",
+  "name": "Production sequence",
+  "beat": "schedule",
+  "purpose": "A running text column keeps actual milestones in order.",
+  "rationale": {
+    "beat": "Use when a grounded production outline supports the ask.",
+    "why_this_composition": "A running text column keeps actual milestones in order. A short vertical edge lines up dates with actions without inventing elapsed time.",
+    "use_when": "Use when a grounded production outline supports the ask.",
+    "avoid_when": "Avoid promising dates that depend on permissions or financing.",
+    "pairs_with": [
+      "budget-bands-readable",
+      "ask-with-room"
+    ],
+    "teaches": "State whether dates are targets or confirmed.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "Readers can distinguish what has happened from what must happen next.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 17,
+        "y": 13,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Schedule",
+        "example": "Schedule",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "schedule-edge",
+      "box": {
+        "x": 8,
+        "y": 32,
+        "w": 1,
+        "h": 62
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "schedule",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 17,
+        "y": 33,
+        "w": 159,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 152,
+        "placeholder": "List the next three production stages and what they depend on.",
+        "example": "Confirm the location, test the water light, then lock a four-day shoot.",
+        "caveat": "State whether dates are targets or confirmed."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

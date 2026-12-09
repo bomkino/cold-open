@@ -1,0 +1,134 @@
+{
+  "id": "asks-two-decisions",
+  "family": "facts-ask",
+  "name": "Primary ask and a smaller next step",
+  "beat": "ask",
+  "purpose": "A short first request owns the upper area.",
+  "rationale": {
+    "beat": "Use only when the writer actually has a primary ask and a smaller next step.",
+    "why_this_composition": "A short first request owns the upper area. Longer copy can explain the first decision before a second field gives an attainable follow-up.",
+    "use_when": "Use only when the writer actually has a primary ask and a smaller next step.",
+    "avoid_when": "Avoid inserting a second ask to fill an empty field.",
+    "pairs_with": [
+      "facts-readable",
+      "contact-last-line"
+    ],
+    "teaches": "Keep the ask specific and grounded in the current stage.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "The reader can take a smaller concrete step without mistaking it for the whole ask.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "The ask",
+        "example": "The ask",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "ask",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 171,
+        "h": 31
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 74,
+        "placeholder": "State the primary action you want.",
+        "example": "We are looking for a producer who can help secure the location.",
+        "caveat": "Keep the ask specific and grounded in the current stage."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "ask-rule",
+      "box": {
+        "x": 8,
+        "y": 70,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "next-step",
+      "beat": "next-step",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 78,
+        "w": 161,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 48,
+        "placeholder": "Give the smaller step a reader could take this week.",
+        "example": "Read the script and set up a location call.",
+        "caveat": "Leave this absent when the primary ask is sufficient."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "The secondary action must read below and at a smaller role than the primary request."
+  }
+}

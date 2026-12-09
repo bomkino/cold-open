@@ -1,0 +1,143 @@
+{
+  "id": "look-location-on-the-way",
+  "family": "world-look",
+  "name": "What the route costs",
+  "beat": "world",
+  "purpose": "Show a scouted approach and a destination as two separate decisions.",
+  "rationale": {
+    "beat": "Show a scouted approach and a destination as two separate decisions.",
+    "why_this_composition": "The starting frame is low and open. The destination is held high to the right while a brief written turn at the lower right names the route’s limitation.",
+    "use_when": "A performer, visitor or camera cannot simply arrive at the place where the scene begins.",
+    "avoid_when": "Two picturesque views with no practical relationship create a route the reader cannot follow.",
+    "pairs_with": [
+      "look-hold-single-threshold",
+      "look-five-frame-moodboard"
+    ],
+    "teaches": "Name an access condition, time of day, bottleneck or walk that changes the scene.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "world",
+    "locations",
+    "access"
+  ],
+  "soul": "Distance is built by moving upward from the near bank to the far place.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 20,
+        "w": 84,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "The route in",
+        "example": "The route in",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "image",
+      "id": "approach",
+      "box": {
+        "x": 8,
+        "y": 37,
+        "w": 92,
+        "h": 62
+      },
+      "aspect": 1.85,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Start with the approach as a first-time visitor or crew member would encounter it."
+    },
+    {
+      "type": "image",
+      "id": "destination",
+      "box": {
+        "x": 106,
+        "y": 8,
+        "w": 78,
+        "h": 47
+      },
+      "aspect": 1.66,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the arrival from the same journey, with the useful access point visible."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "world",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 105,
+        "y": 58,
+        "w": 79,
+        "h": 44
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 55,
+        "placeholder": "Name the condition that makes the approach matter.",
+        "example": "Before the gangway can meet the boat, passengers wait on the mud side of the rail. At the last crossing this queue forms in the dark.",
+        "caveat": "A scout image establishes a candidate. State access, permission or availability only when confirmed."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.66,
+      1.85,
+      2.39
+    ],
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The route still reads from the lower starting frame toward the higher arrival frame."
+  }
+}

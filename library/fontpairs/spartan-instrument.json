@@ -1,0 +1,38 @@
+{
+  "id": "spartan-instrument",
+  "name": "League Spartan / Instrument Sans",
+  "purpose": "Generous headline apertures make single words expressive. The more modest detail in Instrument Sans keeps the body quiet.",
+  "genres": [
+    "family",
+    "experimental"
+  ],
+  "faces": {
+    "display": {
+      "google": "League Spartan",
+      "canva": "League Spartan",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/league-spartan/regular.woff2",
+      "weight": 400,
+      "availability": "Named in Canva’s public typography resources. Free plan and exact weight unverified."
+    },
+    "body": {
+      "google": "Instrument Sans",
+      "canva": "Instrument Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/instrument-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

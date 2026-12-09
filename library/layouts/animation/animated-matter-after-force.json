@@ -1,0 +1,138 @@
+{
+  "id": "animated-matter-after-force",
+  "family": "animation",
+  "name": "The material under force",
+  "beat": "animation-method",
+  "purpose": "Compare an original material sample to what it does under one force.",
+  "rationale": {
+    "beat": "Compare an original material sample to what it does under one force.",
+    "why_this_composition": "The finished motion study is wide and low. A sheet beside the heading holds the raw sample at a smaller scale; a tall left column explains one change from sample to shot.",
+    "use_when": "The process can be demonstrated with a physical or digital swatch and a separate movement test.",
+    "avoid_when": "A polished rendered texture and an unrelated prototype cannot establish a believable material rule.",
+    "pairs_with": [
+      "animation-method-material",
+      "animated-depth-for-a-reason"
+    ],
+    "teaches": "Say where the texture tears, stretches, crumples or leads motion and how the production makes that visible.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "animation",
+    "animation-method",
+    "motion-material",
+    "production-method"
+  ],
+  "soul": "The construction piece has its own slot before the viewer reaches the result.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 86,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Material under force",
+        "example": "Material under force",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "animation-method",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 30,
+        "w": 75,
+        "h": 72
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 83,
+        "placeholder": "Name the material and how you will make one change visible.",
+        "example": "Painted tracing paper holds together when the wind is folded. When it catches on a nail, swap the edge for three hand-drawn threads before the main sheet moves.",
+        "caveat": "Call an unfinished test a test. Describe the process available to this production."
+      }
+    },
+    {
+      "type": "image",
+      "id": "raw-sample",
+      "box": {
+        "x": 94,
+        "y": 8,
+        "w": 41,
+        "h": 40
+      },
+      "aspect": 1,
+      "align": "left",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use one whole paper, paint, fabric or digital sample from your own test."
+    },
+    {
+      "type": "image",
+      "id": "movement-test",
+      "box": {
+        "x": 91,
+        "y": 50,
+        "w": 93,
+        "h": 51
+      },
+      "aspect": 1.85,
+      "align": "right",
+      "anchor": "bottom",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show an original test frame where the force changes the material."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1,
+      1.33,
+      1.85
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The sample stays distinct from the larger tested action. Keep both complete in each format."
+  }
+}

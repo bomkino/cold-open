@@ -1,0 +1,72 @@
+{
+  "id": "spare-single-frame",
+  "family": "spares",
+  "name": "Single spare still",
+  "beat": "spare-image",
+  "purpose": "A broad exact aperture carries one image.",
+  "rationale": {
+    "beat": "Use when the film warrants one additional view and the picture can be read at full size.",
+    "why_this_composition": "A broad exact aperture carries one image. There is no other copy on the page to turn an extra picture into a claim.",
+    "use_when": "Use when the film warrants one additional view and the picture can be read at full size.",
+    "avoid_when": "Avoid repeating the same shot from the base deck.",
+    "pairs_with": [
+      "divider-plain",
+      "place-before-people"
+    ],
+    "teaches": "Use the pause where a section turns.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "spares"
+  ],
+  "soul": "The spare carries its own cut instead of getting crowded into another page.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "spare-frame",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 176,
+        "h": 92
+      },
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A distinct original still from the project, free of typography."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85,
+      2.39
+    ],
+    "rule": "Keep a single frame and its original proportion."
+  }
+}

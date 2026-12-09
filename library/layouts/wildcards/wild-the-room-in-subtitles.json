@@ -1,0 +1,137 @@
+{
+  "id": "wild-the-room-in-subtitles",
+  "family": "wildcards",
+  "name": "Who answers whom",
+  "beat": "relationships",
+  "purpose": "Give the exchange between two characters space to change who has the floor.",
+  "rationale": {
+    "beat": "Give the exchange between two characters space to change who has the floor.",
+    "why_this_composition": "The relation is stated high in a grounded editorial width. Two supplied lines then read on independent left and right baselines in the bottom half, the reply arriving on the lower one.",
+    "use_when": "Two brief lines from one scene make the change in power, familiarity or obligation audible.",
+    "avoid_when": "A fictionalized transcription can make a documentary exchange seem recorded.",
+    "pairs_with": [
+      "relationships-two-wants",
+      "wild-unsent-reply"
+    ],
+    "teaches": "Choose an exchange that reads with the silence left between the lines and preserve the speakers’ words.",
+    "precedent": [
+      "references/SYNTHESIS.md"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "wildcards",
+    "relationships",
+    "dialogue",
+    "exchange",
+    "words-only"
+  ],
+  "soul": "The reaction is a line lower and has to be read as a new turn of the same exchange.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "relationships",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 153,
+        "h": 37
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 66,
+        "placeholder": "Say what is at stake between the two speakers.",
+        "example": "They have worked the same shift for fifteen years. On the last morning she asks for a favor and for the first time he asks her to say why.",
+        "caveat": "Tie the change in the relationship to the supplied exchange."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "exchange-surface",
+      "box": {
+        "x": 0,
+        "y": 46,
+        "w": 192,
+        "h": 62
+      },
+      "shape": "rect",
+      "color": "accent",
+      "opacity": 1
+    },
+    {
+      "type": "text",
+      "id": "first-line",
+      "beat": "dialogue-opening",
+      "role": "quote",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 51,
+        "w": 132,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 20,
+        "placeholder": "Set the first line as spoken.",
+        "example": "Will you leave the light on?",
+        "caveat": "Use exact script or verified transcript wording."
+      }
+    },
+    {
+      "type": "text",
+      "id": "answer-line",
+      "beat": "dialogue-reply",
+      "role": "quote",
+      "color": "accent-ink",
+      "box": {
+        "x": 49,
+        "y": 76,
+        "w": 135,
+        "h": 25
+      },
+      "align": "right",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 22,
+        "placeholder": "Use the answer exactly as the second speaker gives it.",
+        "example": "Tell me who is coming.",
+        "caveat": "If the words are a reconstruction, identify them in the deck."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "The accent surface holds both lines. The second line stays lower even when reading edges are mirrored."
+  }
+}

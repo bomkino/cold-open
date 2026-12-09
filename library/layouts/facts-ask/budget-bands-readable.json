@@ -1,0 +1,107 @@
+{
+  "id": "budget-bands-readable",
+  "family": "facts-ask",
+  "name": "Budget in plain sight",
+  "beat": "budget",
+  "purpose": "A quiet ledger rule supports a simple text list of actual categories and bands.",
+  "rationale": {
+    "beat": "Use when the reader needs order of magnitude or the parts of the total.",
+    "why_this_composition": "A quiet ledger rule supports a simple text list of actual categories and bands. The geometry is editable and makes no proportional claim on its own.",
+    "use_when": "Use when the reader needs order of magnitude or the parts of the total.",
+    "avoid_when": "Avoid unsupported precision and distinguish working estimates from approved commitments.",
+    "pairs_with": [
+      "schedule-sequence",
+      "financing-with-status"
+    ],
+    "teaches": "Include assumptions next to the estimates they affect.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask"
+  ],
+  "soul": "The work is described first, without a made-up visualization taking its place.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Budget",
+        "example": "Budget",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "ledger-rule",
+      "box": {
+        "x": 8,
+        "y": 30,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "budget",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 41,
+        "w": 164,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 143,
+        "placeholder": "State your working budget band and the important cost drivers.",
+        "example": "One location and night work drive the current estimate.",
+        "caveat": "Include assumptions next to the estimates they affect."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

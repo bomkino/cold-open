@@ -1,0 +1,102 @@
+{
+  "id": "story-brief-synopsis",
+  "family": "story",
+  "name": "The story in one breath",
+  "beat": "synopsis",
+  "purpose": "Bridge a distinctive logline to a synopsis without making the reader wait for the main verb.",
+  "rationale": {
+    "beat": "A short summary can already name the lead, the event, and the changed condition.",
+    "why_this_composition": "The heading sits in a narrow left field. A larger piece of type starts on the same line and crosses the page once, without an image or a second reading start.",
+    "use_when": "Use for a complete short synopsis before characters or the longer treatment.",
+    "avoid_when": "Choose a body-text story page if the supplied summary needs more than one paragraph.",
+    "pairs_with": [
+      "logline-obstacle",
+      "synopsis-continuous"
+    ],
+    "teaches": "Use a full account of the setup and change, with room for the writer’s final beat.",
+    "precedent": [
+      "TD-01",
+      "TY-01"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story",
+    "synopsis"
+  ],
+  "soul": "A short synopsis gets an uninterrupted run at the scale of a line of film titles.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 29,
+        "w": 34,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 2,
+        "placeholder": "Synopsis",
+        "example": "Synopsis",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "brief-overview",
+      "beat": "synopsis",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 48,
+        "y": 29,
+        "w": 136,
+        "h": 67
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 57,
+        "placeholder": "Tell the whole story in one concentrated paragraph.",
+        "example": "Ren comes back to a closing hotel for one wedding. Eli has planned dinner for its former staff on the same night. When the two guest lists overlap, they cook one service, bite by bite, from kitchens joined by a narrow pass.",
+        "caveat": "Retain the supplied ending or explicit withholding choice."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "One uninterrupted prose block stays alongside the quiet heading."
+  }
+}

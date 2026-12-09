@@ -1,0 +1,142 @@
+{
+  "id": "look-light-practical",
+  "family": "world-look",
+  "name": "The light we can reach",
+  "beat": "visual",
+  "purpose": "Explain how one on-set practical changes what a character can see.",
+  "rationale": {
+    "beat": "Explain how one on-set practical changes what a character can see.",
+    "why_this_composition": "The upper right holds the whole room. The source occupies a low separate frame, with a brief on the left lining up between the two.",
+    "use_when": "A lamp, open door, phone screen or window is visible within an otherwise dark scene.",
+    "avoid_when": "A generated reference can establish intention only. It cannot prove exposure or electrical load.",
+    "pairs_with": [
+      "look-seven-frame-moodboard",
+      "look-hold-upright-room"
+    ],
+    "teaches": "Identify the practical, where it reaches, and what a person can do with it.",
+    "precedent": [
+      "codex/PRECEDENTS.md#pictures"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "visual",
+    "light",
+    "practical"
+  ],
+  "soul": "The source and the light it casts have separate frames.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "room-with-source",
+      "box": {
+        "x": 94,
+        "y": 8,
+        "w": 90,
+        "h": 53
+      },
+      "aspect": 1.85,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the whole room and where the visible light falls."
+    },
+    {
+      "type": "image",
+      "id": "practical-detail",
+      "box": {
+        "x": 123,
+        "y": 62,
+        "w": 61,
+        "h": 39
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Find a separate view of the source within reach of a character."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 28,
+        "w": 77,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "A practical light",
+        "example": "A practical light",
+        "caveat": "Use a heading that names the decision the reader can see on this page."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "visual",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 44,
+        "w": 77,
+        "h": 52
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 68,
+        "placeholder": "Describe what the visible light source allows us or the character to see.",
+        "example": "The open service door throws a warm stripe as far as the second lane. The swimmer can find the ladder from there, but we can still lose her face in the rest of the pool.",
+        "caveat": "Say whether a still is a reference, a scout photograph or your own lighting test."
+      }
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.33,
+      1.66,
+      1.85
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the room visually dominant and the practical close to it in the same vertical stack."
+  }
+}

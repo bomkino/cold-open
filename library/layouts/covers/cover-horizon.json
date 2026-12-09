@@ -1,0 +1,113 @@
+{
+  "id": "cover-horizon",
+  "family": "covers",
+  "name": "Horizon, 2.39:1",
+  "beat": "cover",
+  "purpose": "Make the distance from a small subject to the horizon part of the premise.",
+  "rationale": {
+    "beat": "Make the distance from a small subject to the horizon part of the premise.",
+    "why_this_composition": "A deep upper matte holds the title above a broad scope frame. The lower edge stays lean so the ground in the image sets the apparent scale.",
+    "use_when": "The camera can see the person, doorway or vehicle and the landscape around it in a single continuous level frame.",
+    "avoid_when": "The location depends on a vertical feature outside the crop or the actor’s eyes are the important detail.",
+    "pairs_with": [
+      "place-before-people",
+      "tone-beside-the-still",
+      "logline-quiet"
+    ],
+    "teaches": "Use a wide still with a visible landmark at a human scale.",
+    "precedent": [
+      "Studio precedents: Pictures",
+      "Original cover concept: Horizon, 2.39:1"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "scope",
+    "letterbox",
+    "landscape"
+  ],
+  "soul": "The name is above the horizon and the character is visibly below it.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 16,
+        "y": 8,
+        "w": 168,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Your film title",
+        "example": "The Tide Has a Timetable",
+        "caveat": "Use the title as it appears on the script or project file."
+      }
+    },
+    {
+      "type": "image",
+      "id": "scope-horizon",
+      "box": {
+        "x": 16,
+        "y": 34,
+        "w": 160,
+        "h": 66
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "artDirection": "Use a distant figure or structure to establish scale. Keep enough foreground and lateral space for a widescreen crop."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      2.39
+    ],
+    "focals": [
+      [
+        0.4,
+        0.42
+      ],
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.6,
+        0.6
+      ]
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the scope composition and the title rail above it. A focal variant can reveal more ground or sky only while the small point of scale survives."
+  }
+}

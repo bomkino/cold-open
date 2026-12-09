@@ -1,0 +1,111 @@
+{
+  "id": "opening-directing-one-choice",
+  "family": "openers",
+  "name": "How the film puts us there",
+  "beat": "creator-note",
+  "purpose": "Give a director room to make one formal choice intelligible.",
+  "rationale": {
+    "beat": "A formal decision belongs near the front when it changes what an audience can know or feel.",
+    "why_this_composition": "The statement sits at the lower left. A quiet right-hand label rises above its first line, so the presentation draws the eye to why the choice matters before it looks like a list of techniques.",
+    "use_when": "Use when the maker can tie one concrete formal choice to a consequence for the viewer.",
+    "avoid_when": "Use the observation page when the explanation begins with a visible object that can be shown.",
+    "pairs_with": [
+      "opening-maker-observation",
+      "tone-beside-the-still"
+    ],
+    "teaches": "Describe one choice about the form, where the audience encounters it, and what happens as a result.",
+    "precedent": [
+      "FD-01",
+      "TY-01"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers",
+    "creator-note"
+  ],
+  "soul": "The first-person statement occupies the place where the next frame would cut in.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 129,
+        "y": 14,
+        "w": 55,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Direction",
+        "example": "Direction",
+        "caveat": "Use this title only when it describes the page."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "directing-axis",
+      "box": {
+        "x": 8,
+        "y": 48,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "formal-choice",
+      "beat": "creator-note",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 56,
+        "w": 132,
+        "h": 43
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 82,
+        "placeholder": "Name one choice about form and what the audience can perceive because of it.",
+        "example": "A person who spends a career keeping her voice level is a good person to put in a room where the voice itself becomes suspect. I want the audience to recognize a lie first in how gently someone says their name. The tunnel is old enough to remember what the operations room chose to forget.",
+        "caveat": "Describe what this film will do in a scene. Keep claims about the viewer grounded in that choice."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the single formal choice alongside the quiet heading and below the full-width start."
+  }
+}

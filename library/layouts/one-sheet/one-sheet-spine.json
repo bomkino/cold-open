@@ -1,0 +1,168 @@
+{
+  "id": "one-sheet-spine",
+  "family": "one-sheet",
+  "name": "Pitch on one page",
+  "beat": "one-sheet",
+  "purpose": "The title and premise run down a broad left spine.",
+  "rationale": {
+    "beat": "Use when someone needs to understand and share the film from a single page.",
+    "why_this_composition": "The title and premise run down a broad left spine. Format and the next step have their own right rail, where a reader who already knows the film can find them.",
+    "use_when": "Use when someone needs to understand and share the film from a single page.",
+    "avoid_when": "Avoid cutting important authored detail to fit. Preserve it in companion slides or choose a longer recipe.",
+    "pairs_with": [
+      "notes-for-the-maker"
+    ],
+    "teaches": "Keep the first line clear of the format rail.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "one-sheet"
+  ],
+  "soul": "A reader can go straight from the concise premise to the next action.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 120,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Add the film title.",
+        "example": "The Pool at Six",
+        "caveat": "Keep the first line clear of the format rail."
+      }
+    },
+    {
+      "type": "text",
+      "id": "premise",
+      "beat": "logline",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 39,
+        "w": 108,
+        "h": 53
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 73,
+        "placeholder": "Give the central action and stakes.",
+        "example": "A cleaner has twelve minutes to give her brother the swim she owes him.",
+        "caveat": "Keep this at one beat."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "rail",
+      "box": {
+        "x": 127,
+        "y": 12,
+        "w": 1,
+        "h": 82
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "facts",
+      "beat": "facts",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 136,
+        "y": 17,
+        "w": 48,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 22,
+        "placeholder": "Give format, runtime and stage.",
+        "example": "Short drama / 12 minutes",
+        "caveat": "Use current details only."
+      }
+    },
+    {
+      "type": "text",
+      "id": "ask",
+      "beat": "ask",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 136,
+        "y": 51,
+        "w": 48,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 23,
+        "placeholder": "Say what you need next.",
+        "example": "A producer for a one-location shoot",
+        "caveat": "Give the reader one clear step."
+      }
+    },
+    {
+      "type": "text",
+      "id": "contact",
+      "beat": "contact",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 136,
+        "y": 83,
+        "w": 48,
+        "h": 14
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 9,
+        "placeholder": "Give a contact route.",
+        "example": "hello@example.com",
+        "caveat": "Use details you can share."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the premise in the wide spine and the three decision fields in the rail."
+  }
+}

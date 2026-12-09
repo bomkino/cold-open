@@ -1,0 +1,107 @@
+{
+  "id": "series-engine-turn",
+  "family": "series",
+  "name": "What resets each week",
+  "beat": "series-engine",
+  "purpose": "A thin line continues after the main paragraph, making room for the recurring setup without drawing a circular diagram.",
+  "rationale": {
+    "beat": "Use when you can explain both a stable routine and the disruption that returns.",
+    "why_this_composition": "A thin line continues after the main paragraph, making room for the recurring setup without drawing a circular diagram.",
+    "use_when": "Use when you can explain both a stable routine and the disruption that returns.",
+    "avoid_when": "Avoid mistaking the one-time pilot event for a continuing engine.",
+    "pairs_with": [
+      "episode-open-and-turn",
+      "future-seasons-space"
+    ],
+    "teaches": "Separate recurring action from what happens only in the pilot.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series"
+  ],
+  "soul": "The end of the page points back to its beginning without repeating the premise.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 160,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Series engine",
+        "example": "Series engine",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "series-engine",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 36,
+        "w": 151,
+        "h": 57
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 145,
+        "placeholder": "Name the weekly setup and how the next incident changes it.",
+        "example": "Each applicant needs a rule changed. Each clerk has a reason to leave the rule alone.",
+        "caveat": "Separate recurring action from what happens only in the pilot."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "engine-rule",
+      "box": {
+        "x": 8,
+        "y": 96,
+        "w": 176,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}

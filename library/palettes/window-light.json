@@ -1,0 +1,94 @@
+{
+  "id": "window-light",
+  "name": "Window light",
+  "purpose": "Soft plaster and the blue of an empty window. Tone stays close to the actor.",
+  "genres": [
+    "drama"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.96,
+        0.027,
+        87
+      ],
+      "ink": [
+        0.175,
+        0.020000000000000004,
+        240
+      ],
+      "ink-muted": [
+        0.385,
+        0.048,
+        240
+      ],
+      "accent": [
+        0.4,
+        0.11,
+        54
+      ],
+      "accent-ink": [
+        0.992,
+        0.006,
+        87
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        240
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        87
+      ],
+      "rule": [
+        0.67,
+        0.03645,
+        240
+      ]
+    },
+    "night": {
+      "paper": [
+        0.23,
+        0.025,
+        240
+      ],
+      "ink": [
+        0.954,
+        0.022,
+        87
+      ],
+      "ink-muted": [
+        0.745,
+        0.045,
+        87
+      ],
+      "accent": [
+        0.76,
+        0.11,
+        54
+      ],
+      "accent-ink": [
+        0.15,
+        0.016,
+        240
+      ],
+      "picture-scrim": [
+        0.105,
+        0.024,
+        240
+      ],
+      "ink-on-picture": [
+        0.989,
+        0.008,
+        87
+      ],
+      "rule": [
+        0.51,
+        0.04,
+        240
+      ]
+    }
+  }
+}

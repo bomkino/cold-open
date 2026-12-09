@@ -1,0 +1,95 @@
+{
+  "id": "previous-work-evidence",
+  "family": "festival-grant",
+  "name": "Earlier work in context",
+  "beat": "previous-work",
+  "purpose": "The project name and relevance stay adjacent in one text field.",
+  "rationale": {
+    "beat": "Use when a selected prior work supports the new proposal.",
+    "why_this_composition": "The project name and relevance stay adjacent in one text field. No borrowed image distracts from the specific evidence a reader is evaluating.",
+    "use_when": "Use when a selected prior work supports the new proposal.",
+    "avoid_when": "Avoid a long list of badges, citations or unverified credits.",
+    "pairs_with": [
+      "grant-purpose-field",
+      "team-credit-column"
+    ],
+    "teaches": "Include only credits and links you can share publicly.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "festival-grant"
+  ],
+  "soul": "A credit has space for a description of the actual work it supports.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 175,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Previous work",
+        "example": "Previous work",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "previous-work",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 155,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 145,
+        "placeholder": "Name one relevant earlier work and your role in it.",
+        "example": "The director made a short that follows a single room from opening to closing.",
+        "caveat": "Include only credits and links you can share publicly."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Preserve the reading order and keep text clear of pictures."
+  }
+}
