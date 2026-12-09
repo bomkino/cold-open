@@ -38,6 +38,25 @@ export function focalCrop(asset: Pick<ImageAsset, 'width' | 'height'>, aperture:
   return { x, y, w, h };
 }
 
+
+/** Resolve the target rectangle and source pixels once for every exporter. */
+export function placeImage(
+  asset: Pick<ImageAsset, 'width' | 'height'>,
+  aperture: Rect,
+  focus: readonly [number, number],
+  fit: ImageLayer['fit'],
+): { target: Rect; source: Rect } {
+  const { x, y, w, h } = aperture;
+  if (fit === 'cover') return { target: { x, y, w, h }, source: focalCrop(asset, aperture, focus) };
+  const scale = Math.min(w / asset.width, h / asset.height);
+  const width = asset.width * scale;
+  const height = asset.height * scale;
+  return {
+    target: { x: x + (w - width) * focus[0], y: y + (h - height) * focus[1], w: width, h: height },
+    source: { x: 0, y: 0, w: asset.width, h: asset.height },
+  };
+}
+
 function includes(outer: Rect, inner: Rect): boolean {
   return inner.x >= outer.x && inner.y >= outer.y && inner.x + inner.w <= outer.x + outer.w &&
     inner.y + inner.h <= outer.y + outer.h;
@@ -70,7 +89,7 @@ export function resolve(options: ResolveOptions): Slide {
     const surface = lastSurfaces.findLast((candidate) => includes(candidate, rect));
     return {
       ...rect, type: 'text', id: layer.id, beat: layer.beat, text, sourceIds: copy?.sourceIds ?? [], role: layer.role,
-      font: face.google, canvaFont: face.canva, fontWeight: face.weight, fontFile: face.preview,
+      font: face.previewFamily ?? face.google, canvaFont: face.canva, fontWeight: face.weight, fontFile: face.preview,
       ...scale.roles[layer.role], align: layer.align, anchor: layer.anchor, color: color(layer.color),
       background: surface?.color ?? (layer.color === 'ink-on-picture' ? color('picture-scrim') : background),
       teaching: layer.teaching, placeholder: !copy?.text,

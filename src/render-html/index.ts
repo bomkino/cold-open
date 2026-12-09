@@ -1,4 +1,4 @@
-import { focalCrop } from '../engine/resolve.ts';
+import { placeImage } from '../engine/resolve.ts';
 import type { PositionedBox, PositionedImage, PositionedText, Rect, Slide } from '../engine/types.ts';
 
 export interface HtmlOptions {
@@ -30,7 +30,7 @@ export const slideStyles = `
 .co-copy[data-explicit-lines]>div{white-space:pre;overflow-wrap:normal}
 .co-image{overflow:hidden}
 .co-image>img{position:absolute;max-width:none;display:block}
-.co-image-missing{background:radial-gradient(ellipse at 76% 42%,#536867 0,#344b49 42%,#172929 100%)}
+.co-image-missing{background:#283636}
 `;
 
 export function fontStyles(slides: readonly Slide[], options: HtmlOptions = {}): string {
@@ -52,17 +52,10 @@ function imageMarkup(box: PositionedImage, options: HtmlOptions): string {
   if (!asset) {
     return `<div class="co-layer co-image co-image-missing" data-layer="${escapeHtml(box.id)}" style="${position}" role="img" aria-label="${escapeHtml(box.artDirection)}"></div>`;
   }
-  let inner: Rect;
-  if (box.fit === 'cover') {
-    const crop = focalCrop(asset, box, focal);
-    const scale = box.w / crop.w;
-    inner = { x: -crop.x * scale, y: -crop.y * scale, w: asset.width * scale, h: asset.height * scale };
-  } else {
-    const scale = Math.min(box.w / asset.width, box.h / asset.height);
-    const w = asset.width * scale;
-    const h = asset.height * scale;
-    inner = { x: (box.w - w) * focal[0], y: (box.h - h) * focal[1], w, h };
-  }
+  const { target, source } = placeImage(asset, box, focal, box.fit);
+  const scale = target.w / source.w;
+  const inner = { x: target.x - box.x - source.x * scale, y: target.y - box.y - source.y * scale,
+    w: asset.width * scale, h: asset.height * scale };
   const src = options.assetUrl?.(asset.src) ?? asset.src;
   return `<div class="co-layer co-image" data-layer="${escapeHtml(box.id)}" style="${position}"><img src="${escapeHtml(src)}" alt="${escapeHtml(asset.alt)}" style="${geometry(inner)}" decoding="async"></div>`;
 }
@@ -79,9 +72,9 @@ function layerMarkup(box: PositionedBox, options: HtmlOptions): string {
     `font-family:${cssString(box.font)},system-ui,sans-serif`, `font-size:${px(box.size)}`, `font-weight:${box.fontWeight}`,
     `letter-spacing:${box.letterSpacing}em`, `line-height:${box.lineHeight}`, `text-align:${box.align}`,
   ].join(';');
-  const visible = box.lines?.join('\n') ?? box.text;
+  const visible = box.lines ? box.lines.map((line) => escapeHtml(line || '\u200b')).join('\n') : escapeHtml(box.text);
   const title = options.teaching ? ` title="${escapeHtml(`${box.teaching.minWords}–${box.teaching.maxWords} words. Example: ${box.teaching.example}. ${box.teaching.caveat}`)}"` : '';
-  return `<div ${tag}${title}${box.lines ? ' data-explicit-lines' : ''} data-role="${box.role}" style="${escapeHtml(style)}"><div>${escapeHtml(visible)}</div></div>`;
+  return `<div ${tag}${title}${box.lines ? ' data-explicit-lines' : ''} data-role="${box.role}" style="${escapeHtml(style)}"><div>${visible}</div></div>`;
 }
 
 export function renderSlide(slide: Slide, options: HtmlOptions = {}): string {

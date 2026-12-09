@@ -1,0 +1,106 @@
+{
+  "id": "documentary",
+  "name": "Documentary",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Name the film before introducing its subjects."
+    },
+    {
+      "beat": "logline",
+      "reason": "Give the reader the central real-world situation."
+    },
+    {
+      "beat": "access",
+      "reason": "Show who and what the filmmaker can actually observe."
+    },
+    {
+      "beat": "ethics",
+      "reason": "Explain consent and the responsibility to people on screen."
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Make the filmmaker’s relationship to the material clear.",
+      "optional": true
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Describe the planned encounter and its stakes."
+    },
+    {
+      "beat": "story",
+      "reason": "Give the structure with enough room for what real events may do.",
+      "optional": true
+    },
+    {
+      "beat": "character",
+      "reason": "Introduce participants by their perspective and role.",
+      "optional": true
+    },
+    {
+      "beat": "archive",
+      "reason": "Describe which existing records the film needs.",
+      "optional": true
+    },
+    {
+      "beat": "world",
+      "reason": "Describe the places we will be allowed to see.",
+      "optional": true
+    },
+    {
+      "beat": "visual",
+      "reason": "Explain how the planned approach puts the viewer there.",
+      "optional": true
+    },
+    {
+      "beat": "sound",
+      "reason": "Describe what must be captured on location or made audible from records.",
+      "optional": true
+    },
+    {
+      "beat": "impact",
+      "reason": "State which audiences or conversations the film hopes to reach.",
+      "optional": true
+    },
+    {
+      "beat": "facts",
+      "reason": "Put type, length, and production status together."
+    },
+    {
+      "beat": "ask",
+      "reason": "Connect the support requested to what can be filmed."
+    },
+    {
+      "beat": "team",
+      "reason": "Name the roles that carry access, direction, and editing.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Give the reader a way to discuss the project privately.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "outreach",
+      "reason": "Keep plans for local relationships and screenings available."
+    },
+    {
+      "beat": "quote",
+      "reason": "Make room for a participant’s own words with permission."
+    },
+    {
+      "beat": "why-now",
+      "reason": "Give any deadlines imposed by the subject or available access."
+    },
+    {
+      "beat": "grant",
+      "reason": "Show how an award would support the fieldwork or edit."
+    },
+    {
+      "beat": "budget",
+      "reason": "Outline the cost of getting the access and coverage described."
+    }
+  ]
+}

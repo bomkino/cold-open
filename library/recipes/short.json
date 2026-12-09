@@ -1,0 +1,88 @@
+{
+  "id": "short",
+  "name": "Short film",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Open on the film title."
+    },
+    {
+      "beat": "logline",
+      "reason": "Make the central action and its stakes clear in one line."
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Connect the central choice to the filmmaker’s point of view.",
+      "optional": true
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Show the whole short before unpacking its sequence."
+    },
+    {
+      "beat": "story",
+      "reason": "Follow the decisive action through to its outcome.",
+      "optional": true
+    },
+    {
+      "beat": "character",
+      "reason": "Introduce the people whose choices shape the short.",
+      "optional": true
+    },
+    {
+      "beat": "tone",
+      "reason": "Give the reader a sense of the register in which the action plays.",
+      "optional": true
+    },
+    {
+      "beat": "visual",
+      "reason": "Describe the frames that establish the film’s scale.",
+      "optional": true
+    },
+    {
+      "beat": "sound",
+      "reason": "Identify the sound that carries us between moments.",
+      "optional": true
+    },
+    {
+      "beat": "facts",
+      "reason": "Put runtime, stage, and format where a reader can find them."
+    },
+    {
+      "beat": "ask",
+      "reason": "Name the help needed to take the next step."
+    },
+    {
+      "beat": "team",
+      "reason": "Show who can deliver the short.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Give the reader a way to follow up.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "festival",
+      "reason": "Keep premiere and submission details ready for a programming conversation."
+    },
+    {
+      "beat": "grant",
+      "reason": "State what the requested support would make possible."
+    },
+    {
+      "beat": "comps",
+      "reason": "File references that clarify tone or scale."
+    },
+    {
+      "beat": "relationships",
+      "reason": "Show what one person asks of another when it matters."
+    },
+    {
+      "beat": "appendix",
+      "reason": "Keep additional material on hand for a second read."
+    }
+  ]
+}

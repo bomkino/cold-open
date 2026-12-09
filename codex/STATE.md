@@ -27,7 +27,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 2.2 and 4.2: Render the grid and real type specimens through the HTML renderer.
+- 5.3 and 5.4: Cull materially different variants with the full font set and render the bank for review.
 
 ## Phases
 
@@ -40,15 +40,15 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 0.6 Git and push tested
   - [x] 0.7 Helpers tested (which route works, which model answered)
   - [x] 0.8 Image generation tested (tool, time per picture)
-- [ ] **1. Hunt references** (Sol xhigh)
-  - [ ] film-decks (15) · [ ] title-design (12) · [ ] editorial-grids (8) · [ ] template-products (10) · [ ] open-tech (10) · [ ] color-and-gradients (10) · [ ] type-pairs (15) · [ ] placeholder-stills (10) · [ ] canva-apps (6)
-  - [ ] links checked · [ ] SYNTHESIS.md
+- [x] **1. Hunt references** (Sol xhigh)
+  - [x] film-decks (15) · [x] title-design (12) · [x] editorial-grids (8) · [x] template-products (10) · [x] open-tech (10) · [x] color-and-gradients (10) · [x] type-pairs (15) · [x] placeholder-stills (10) · [x] canva-apps (6)
+  - [x] links checked · [x] SYNTHESIS.md
 - [ ] **2. Foundations** (Sol xhigh)
-  - [x] 2.1 canvas · [ ] 2.2 grid · [x] 2.3 type roles and scales · [x] 2.4 color roles · [x] 2.5 schemas · [x] 2.6 decision records · [x] 2.7 starter palettes and pairs · [ ] 2.8 schema critique answered
+  - [x] 2.1 canvas · [x] 2.2 grid · [x] 2.3 type roles and scales · [x] 2.4 color roles · [x] 2.5 schemas · [x] 2.6 decision records · [x] 2.7 starter palettes and pairs · [x] 2.8 schema critique answered
 - [x] **3. Sample projects** (Sol xhigh)
   - [x] short · [x] feature · [x] series · [x] documentary · [x] limited series · [x] animated · [x] rom-com · [x] sci-fi pilot · [x] raw writing for all eight · [x] lean and expansive story pages
 - [ ] **4. Tooling** (Sol xhigh)
-  - [x] 4.1 engine · [ ] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
+  - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [ ] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters: covers _/24 · openers _/10 · story _/16 · people _/16 · world _/16 · sound _/4 · facts _/14 · documentary _/8 · festival _/8 · spares _/8 · wildcards _/10 · new families _ (total _/150)
@@ -57,16 +57,16 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
   - [ ] 32 palettes · [ ] 24 pairs · [ ] fonts-to-verify.md · [ ] S/M/L tuned · [ ] specimen and palette sheets
-- [ ] **7. Writing in** (Sol builders, Astra ideas)
-  - [ ] recipes (9 + one-sheet) · [ ] genre logic (_/16) · [ ] Copy In · [ ] length-aware choice · [ ] planner · [ ] rules (_/120) · [ ] share code · [ ] paste test (found/misplaced/lost)
+- [x] **7. Writing in** (Sol builders, Astra ideas)
+  - [x] recipes (9 + one-sheet) · [x] genre logic (16/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (over 120) · [x] share code · [x] paste test (found/misplaced/lost)
 - [ ] **8. Scrim and backgrounds** (Sol xhigh)
   - [ ] Scrim engine · [ ] overlay pack · [ ] background maker (12 looks) · [ ] stand-in stills + manifest
 - [ ] **8b. Placeholder pictures** (Sol prompter, imagers)
   - [ ] look bibles (8) · [ ] prompts (all slots) · [ ] pictures _/240 (or fallback IMAGE_BATCH.md) · [ ] wired into sample decks
 - [ ] **9. PPTX writer** (Sol xhigh)
   - [ ] writer + zip · [ ] text, frames, shapes, notes · [ ] verification · [ ] docs/pptx.md
-- [ ] **10. Canva adapter, code only** (Sol xhigh)
-  - [ ] SDK types · [ ] payloads · [ ] Canva limits respected · [ ] typecheck + fixtures + docs
+- [x] **10. Canva adapter, code only** (Sol xhigh)
+  - [x] SDK types · [x] payloads · [x] Canva limits respected · [x] typecheck + fixtures + docs
 - [ ] **11. Site** (Sol xhigh)
   - [ ] home · [ ] picker · [ ] layouts · [ ] palettes and type · [ ] Scrim · [ ] backgrounds · [ ] learn · [ ] about and license · [ ] 4 widths reviewed · [ ] linkcheck
 - [ ] **12. Polish** (Astra critique, Sol execution)
@@ -82,14 +82,14 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 *Which subagent is building what, the folders it owns, when it started.*
 
 - Sample builder: eight projects integrated. Phase 3 handed back.
-- Text fit builder: TrueType metrics and line breaking, Phase 4.1b.
+- Text fit builder: measured lines and Source Serif contextual-positioning repair integrated.
 - Cover designer: 24 cover concepts, Phase 5.2.
-- Design scout: film decks, title design, editorial grids and template products, Phase 1.
+- References: both scouts integrated. The public reference index has 115 entries and 14 synthesis moves.
 - Technical scout: five topic notes handed back; references folding pending.
 - Ideas: family and cover brief handed back in `codex/ideas/families.md`.
-- Writing builder: Copy In, planner, recipes and share code, Phase 7.
+- Writing builder: Phase 7 integrated, 3,840 planner answer combinations checked.
 - PowerPoint builder: OOXML, ZIP and tests, Phase 9.
-- Canva builder: pure SDK payload adapter and tests, Phase 10.
+- Canva builder: typed pure SDK adapter integrated. Runtime unverified.
 
 ## Evidence log
 
@@ -118,9 +118,18 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 18:17 UTC · 3 · Eight fictional projects, 214 original deck blocks, 202 expected paste occurrences, 3,046 payload words, and lean/expansive story pages. Raw inputs reconstruct exactly. Schema and sample tests passed.
 - 2026-12-09 18:17 UTC · 4.2 · HTML renderer shares the engine crop, keeps all text selectable, sanitizes copy and supports native-canvas PDF print. Renderer tests passed.
 
+- 2026-12-09 18:42 UTC · 1 · 115 public precedents across nine topics, checked by both scouts. `references/SYNTHESIS.md` connects them to design and export choices.
+- 2026-12-09 18:42 UTC · 2.2 · `codex/reviews/foundations/contact.jpg` shows the actual grid and all three sizes.
+- 2026-12-09 18:42 UTC · 2.8 · Independent Astra review answered. Shared placement now resolves both displayed rectangles and source crops for all renderers.
+- 2026-12-09 18:42 UTC · 4.1b · Parsed all 20 preview TTFs, with 14 tests. Strict line counts match Chromium within one line on 4,280 starter-font cases.
+- 2026-12-09 18:42 UTC · 7 · All 202 annotated raw blocks and 3,046 words matched. All 3,840 answer combinations planned and round-tripped; 4,000 independent seeded codes passed.
+- 2026-12-09 18:42 UTC · 10 · Pinned Canva SDK types and 20 fixture checks. Adapter and queue do not call Canva on their own; runtime remains unverified.
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
+
+- The first perceptual cull kept 194 of 1,684 proposals. Most rejections were repeated geometry or thumbnails. Strengthen actual composition axes, then rerun against the full bank. Do not count candidates as accepted.
 
 ## Left over
 

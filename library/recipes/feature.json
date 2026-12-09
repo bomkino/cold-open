@@ -1,0 +1,106 @@
+{
+  "id": "feature",
+  "name": "Feature film",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Let the title establish the film’s identity."
+    },
+    {
+      "beat": "logline",
+      "reason": "State the central action and how much it could cost."
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Make the filmmaker’s connection to the story concrete.",
+      "optional": true
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Tell the reader where the story begins and where it ends."
+    },
+    {
+      "beat": "story",
+      "reason": "Show how the feature builds and changes its pressure."
+    },
+    {
+      "beat": "character",
+      "reason": "Follow the people who determine the outcome."
+    },
+    {
+      "beat": "relationships",
+      "reason": "Explain the history or obligation underneath the central conflict.",
+      "optional": true
+    },
+    {
+      "beat": "world",
+      "reason": "Describe the place in terms that shape the action.",
+      "optional": true
+    },
+    {
+      "beat": "tone",
+      "reason": "Set expectations for the way the story plays.",
+      "optional": true
+    },
+    {
+      "beat": "visual",
+      "reason": "Choose the visual ideas that can carry the film.",
+      "optional": true
+    },
+    {
+      "beat": "sound",
+      "reason": "Name the audible ideas the script alone cannot show.",
+      "optional": true
+    },
+    {
+      "beat": "why-now",
+      "reason": "Connect the story to a present concern.",
+      "optional": true
+    },
+    {
+      "beat": "facts",
+      "reason": "Collect format, runtime, and development stage."
+    },
+    {
+      "beat": "comps",
+      "reason": "Place tone and ambition in the context of other films.",
+      "optional": true
+    },
+    {
+      "beat": "ask",
+      "reason": "Name the partnership or decision needed next."
+    },
+    {
+      "beat": "team",
+      "reason": "Introduce the people who are making it.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Give a direct route back to the filmmakers.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "casting",
+      "reason": "Show what each casting reference would bring."
+    },
+    {
+      "beat": "budget",
+      "reason": "Make the production assumptions available for a follow-up."
+    },
+    {
+      "beat": "financing",
+      "reason": "Describe the financing already in place and the remaining gap."
+    },
+    {
+      "beat": "schedule",
+      "reason": "Show which decisions depend on dates."
+    },
+    {
+      "beat": "audience",
+      "reason": "Explain who might seek out this film and where."
+    }
+  ]
+}

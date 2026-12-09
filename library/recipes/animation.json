@@ -1,0 +1,95 @@
+{
+  "id": "animation",
+  "name": "Animation",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Identify the project and establish its shape at a glance."
+    },
+    {
+      "beat": "logline",
+      "reason": "State the central action in the physical terms of the film."
+    },
+    {
+      "beat": "style-frame",
+      "reason": "Show the intended world in one representative frame."
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Give the reader the story before the production method."
+    },
+    {
+      "beat": "character",
+      "reason": "Describe who moves through this world and how."
+    },
+    {
+      "beat": "turnaround",
+      "reason": "Test whether key designs hold from more than one viewpoint.",
+      "optional": true
+    },
+    {
+      "beat": "world",
+      "reason": "Explain the material rules of the animated world."
+    },
+    {
+      "beat": "animation-method",
+      "reason": "Explain the medium and the limits of its production.",
+      "optional": true
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Connect the method to an idea the filmmaker cares about.",
+      "optional": true
+    },
+    {
+      "beat": "visual",
+      "reason": "Show how palette, light, and repeated shapes support the story.",
+      "optional": true
+    },
+    {
+      "beat": "sound",
+      "reason": "Describe the real or invented sources of sound in the film.",
+      "optional": true
+    },
+    {
+      "beat": "facts",
+      "reason": "State length, technique, stage, and intended format."
+    },
+    {
+      "beat": "ask",
+      "reason": "Name the test or development support the project needs."
+    },
+    {
+      "beat": "team",
+      "reason": "Show which production and design roles are already covered.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Give the reader a route back to the team.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "story",
+      "reason": "Make a sequence available for a closer read."
+    },
+    {
+      "beat": "schedule",
+      "reason": "Set out the lead time for a test or production pass."
+    },
+    {
+      "beat": "budget",
+      "reason": "Show how technique affects the cost."
+    },
+    {
+      "beat": "previous-work",
+      "reason": "Point to handmade tests or relevant prior work."
+    },
+    {
+      "beat": "casting",
+      "reason": "File voice casting references or attachments."
+    }
+  ]
+}

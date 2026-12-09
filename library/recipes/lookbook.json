@@ -1,0 +1,69 @@
+{
+  "id": "lookbook",
+  "name": "Lookbook",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Open with the project title and its intended visual world."
+    },
+    {
+      "beat": "logline",
+      "reason": "Give the images a short statement of the film’s action."
+    },
+    {
+      "beat": "visual",
+      "reason": "Establish the frames, light, and texture the production needs."
+    },
+    {
+      "beat": "world",
+      "reason": "Make the locations and materials specific."
+    },
+    {
+      "beat": "tone",
+      "reason": "Describe the feeling that should hold from frame to frame."
+    },
+    {
+      "beat": "character",
+      "reason": "Show which details must read on a person.",
+      "optional": true
+    },
+    {
+      "beat": "style-frame",
+      "reason": "Isolate the frame that best represents the approach.",
+      "optional": true
+    },
+    {
+      "beat": "sound",
+      "reason": "Explain an audible reference that changes how the pictures read.",
+      "optional": true
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Give a short reason for the visual choices.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Make further visual discussion easy.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "synopsis",
+      "reason": "Keep a short account of the story available."
+    },
+    {
+      "beat": "comps",
+      "reason": "File references that establish the visual vocabulary."
+    },
+    {
+      "beat": "quote",
+      "reason": "Pair a relevant line of text with a visual idea."
+    },
+    {
+      "beat": "appendix",
+      "reason": "Keep detail studies behind the core sequence."
+    }
+  ]
+}

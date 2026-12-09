@@ -1,0 +1,16 @@
+# Design moves from the references
+
+1. Open with a specific artifact, line, or action from the film. One strong period detail can carry a cover into a clearly labeled pitch. [FD-01, TD-06](README.md)
+2. Give a short, distinctive title an uninterrupted line of air. Test its last word and rhythm at thumbnail size first. [TD-01, TD-09](README.md)
+3. Let a recurring detail change from page to page. Use one chapter break when the underlying story or treatment actually turns. [FD-02, TD-02](README.md)
+4. Keep the pilot, the season’s changes, and the returning engine in separate slots. A filmmaker can correct one mapping while looking at the others. [FD-05, FD-11](README.md)
+5. Put an explicit time label next to a jump in the story. Keep those labels in the authored content and in the export. [FD-07](README.md)
+6. Give readers the same question for two characters in conflict. Use comparable positions and let the answers explain the difference. [FD-14](README.md)
+7. Derive rows, reading starts, and image edges from one canvas. Use a consistent margin so a quiet image or a long text page still belongs to the same deck. [EG-01, EG-02, EG-06](README.md)
+8. Give the reader a wider field or a continuation when copy grows. Keep the preview next to the layout choice and show export beside the preview. [TP-06, TP-07, CA-02](README.md)
+9. Keep one native editable text box per slot plus separate notes. Read text back after writing the office file and compare it with the engine input. [OT-07, OT-09](README.md)
+10. Match the actual family and weight on lookup. Keep Canva queue timing out of pure page assembly and leave editor behavior unverified. [OT-10, OT-12](README.md)
+11. Hold opacity beneath the text, then ease into the image. Interpolate in OKLab and sample the composited foreground/background pair before shipping. [CG-01, CG-03, CG-04, CG-09](README.md)
+12. Test a strong, compact display face next to a steady reading face on an actual synopsis. Give theatrical billing a distinct role and a minimum size. [TY-01, TY-02, TY-17, TD-14](README.md)
+13. Use the filmmaker’s own stills for claims about people or places. Let a cleared rail, wood, or other texture serve as visual direction while it awaits a real still. [PS-07, PS-08](README.md)
+14. Make the connection from pasted copy to a page visible and correctable. Offer the options that fit the current slot and image count. [CA-01, CA-02, CA-05](README.md)

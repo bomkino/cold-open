@@ -1,0 +1,227 @@
+import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import test from 'node:test';
+import { copyIn, copyInRuleCount, countWords } from '../src/copyin/index.ts';
+import { createShareCodec } from '../src/code/index.ts';
+import { resolve } from '../src/engine/index.ts';
+import { fitPositionedText } from '../src/engine/text-fit.ts';
+import { readFontMetrics } from '../src/engine/text-metrics.ts';
+import type { CanvasTokens, DeckRecipe, FontPair, GridTokens, Layout, Mode, Palette, RoleTokens, SampleProject, Scale, SlotLayer, TypeRole } from '../src/engine/types.ts';
+import { answerRuleCount, genreRuleCount, genres, planDeck } from '../src/planner/index.ts';
+import { renderSlide } from '../src/render-html/index.ts';
+import type { DeckPlan, PlanBlock, PlannerAnswers } from '../src/planner/index.ts';
+
+function read<T>(path: string): T {
+  return JSON.parse(readFileSync(new URL(`../library/${path}`, import.meta.url), 'utf8')) as T;
+}
+
+function collection<T>(path: string): T[] {
+  const directory = new URL(`../library/${path}/`, import.meta.url);
+  return readdirSync(directory, { recursive: true })
+    .map(file => file.toString()).filter(file => file.endsWith('.json')).sort()
+    .map(file => read<T>(`${path}/${file}`));
+}
+
+const recipes = collection<DeckRecipe>('recipes');
+const bank = collection<Layout>('layouts');
+const scales = new Map(collection<Scale>('scales').map(scale => [scale.id, scale]));
+const palettes = collection<Palette>('palettes');
+const pairs = collection<FontPair>('fontpairs');
+const paletteIds = palettes.map(palette => palette.id);
+const pairIds = pairs.map(pair => pair.id);
+const canvas = read<CanvasTokens>('tokens/canvas.json');
+const grid = read<GridTokens>('tokens/grid.json');
+const typeRoles = read<Record<TypeRole, RoleTokens>>('tokens/type-roles.json');
+const starter = read<Layout>('examples/layout.json');
+
+const defaults: PlannerAnswers = {
+  deckType: 'short', genre: 'drama', hasStills: false, hasCast: false, length: 'lean', room: 'pitch-meeting',
+};
+
+const recipe = (id: DeckRecipe['id']) => {
+  const output = recipes.find(recipe => recipe.id === id);
+  assert.ok(output);
+  return output;
+};
+
+const fixture = (id: string, maxWords: number, beat = 'story'): Layout => {
+  const source = starter.layers.find((layer): layer is SlotLayer => layer.type === 'text');
+  assert.ok(source);
+  return {
+    ...starter, id, beat, deckTypes: recipes.map(recipe => recipe.id),
+    layers: [{ ...source, beat, teaching: { ...source.teaching, minWords: 1, maxWords } }],
+  };
+};
+
+const storyRecipe: DeckRecipe = {
+  id: 'short', name: 'Test story', pages: [{ beat: 'story', reason: 'Test page.' }], spares: [],
+};
+
+const textBlock = (id: string, text: string): PlanBlock => ({ id, beat: 'story', text, words: countWords(text) });
+
+function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
+  for (const block of blocks) {
+    const original = block.contextualLabel && block.label ? `${block.label}\n${block.text}` : block.text;
+    const parts = plan.pages.flatMap(page => [...page.placements, ...page.held]).filter(p => p.sourceId === block.id).sort((a, b) => a.start - b.start);
+    let end = 0;
+    const reconstructed: string[] = [];
+    for (const part of parts) {
+      assert.equal(part.start, end, `Missing or repeated copy in ${block.id}`);
+      reconstructed.push(part.text);
+      end += part.text.length;
+    }
+    assert.equal(reconstructed.join(''), original);
+  }
+}
+
+test('ten recipes and sixteen genre profiles contain reasoned rules', () => {
+  assert.equal(recipes.length, 10);
+  assert.equal(genres.length, 16);
+  assert.equal(new Set(recipes.map(recipe => recipe.id)).size, recipes.length);
+  assert.equal(new Set(genres.map(genre => genre.id)).size, genres.length);
+  for (const recipe of recipes) {
+    assert.equal(new Set(recipe.pages.map(page => page.beat)).size, recipe.pages.length);
+    for (const page of [...recipe.pages, ...recipe.spares]) assert.ok(page.reason.length > 10);
+  }
+  for (const genre of genres) {
+    assert.ok(genre.add.length && genre.remove.length && genre.pacing.length);
+    for (const rule of [...genre.add, ...genre.remove, ...genre.pacing, genre.families, genre.masters, genre.palette, genre.pair]) {
+      assert.ok(rule.reason.length > 10);
+    }
+  }
+  assert.ok(copyInRuleCount + genreRuleCount + answerRuleCount >= 120);
+});
+
+test('all answers plan, resolve, and round-trip against the layout library', () => {
+  const codec = createShareCodec({
+    libraryVersion: 1, deckTypes: recipes.map(recipe => recipe.id), genres: genres.map(genre => genre.id),
+    palettes: paletteIds, pairs: pairIds, masters: bank.map(layout => ({ id: layout.id })),
+  });
+  const lengths = ['lean', 'expansive'] as const;
+  const rooms = ['pitch-meeting', 'email', 'festival-portal'] as const;
+  let checked = 0;
+  for (const recipe of recipes) for (const genre of genres) for (const length of lengths)
+    for (const hasStills of [true, false]) for (const hasCast of [true, false]) for (const room of rooms) {
+      const answers = { deckType: recipe.id, genre: genre.id, length, hasStills, hasCast, room };
+      const mode: Mode = checked % 2 === 0 ? 'day' : 'night';
+      const plan = planDeck(answers, [], bank, { recipe, mode, paletteIds, pairIds });
+      const description = JSON.stringify(answers);
+      assert.deepEqual(plan.warnings, [], description);
+      assert.ok(plan.pages.length);
+      assert.equal(plan.pages[0].beat, recipe.id === 'one-sheet' ? 'one-sheet' : 'cover');
+      const palette = palettes.find(palette => palette.id === plan.palette);
+      const fontPair = pairs.find(pair => pair.id === plan.pair);
+      const size = (['S', 'M', 'L'] as const)[Math.floor(checked / 2) % 3];
+      const scale = scales.get(size);
+      assert.ok(palette && fontPair && scale);
+      const pages = plan.pages.map(page => {
+        assert.ok(page.layout && page.masterId && page.reason && page.options.length, `${description}/${page.beat}`);
+        assert.ok(page.options.length <= 3);
+        const slide = resolve({ canvas, grid, typeRoles, scale, palette, fontPair, mode, layout: page.layout, copy: page.copy });
+        assert.equal(slide.width, canvas.width);
+        assert.ok(slide.boxes.length > 0);
+        assert.ok(renderSlide(slide).includes(`data-layout="${page.layout.id}"`));
+        return { masterId: page.masterId };
+      });
+      const share = { libraryVersion: 1, deckType: recipe.id, genre: genre.id, palette: palette.id, pair: fontPair.id, size, mode, pages };
+      assert.deepEqual(codec.decode(codec.encode(share)), share);
+      checked++;
+    }
+  assert.equal(checked, 3840);
+});
+
+test('each sample plans with the words and contextual labels intact', () => {
+  for (const sample of collection<SampleProject>('samples')) {
+    const blocks = copyIn(sample.raw).blocks;
+    const plan = planDeck({ ...defaults, deckType: sample.deckType, genre: sample.genre }, blocks, bank, { recipe: recipe(sample.deckType) });
+    assert.deepEqual(plan.warnings, [], sample.id);
+    assert.ok(plan.pages.every(page => page.layout && page.held.length === 0), sample.id);
+    checkCopy(plan, blocks);
+    assert.ok(plan.pages.flatMap(page => page.placements).length >= blocks.length, sample.id);
+  }
+});
+
+test('all pasted samples still fit when the planner checks real fonts at every size', () => {
+  const starters = ['barlow-work', 'instrument-dm'].map(id => read<FontPair>(`fontpairs/${id}.json`));
+  const palette = read<Palette>('palettes/pool-light.json');
+  const metrics = new Map(starters.flatMap(pair => Object.values(pair.faces).map(face => {
+    const path = face.preview.replace(/\.woff2$/, '.ttf');
+    const font = readFontMetrics(readFileSync(new URL(`../${path}`, import.meta.url)));
+    return [face.preview, font] as const;
+  })));
+  for (const sample of collection<SampleProject>('samples')) for (const fontPair of starters) for (const scale of scales.values()) {
+    const blocks = copyIn(sample.raw).blocks;
+    const answers = { ...defaults, deckType: sample.deckType, genre: sample.genre };
+    const mode = 'night';
+    const fits: NonNullable<Parameters<typeof planDeck>[3]['fits']> = (layout, copy) =>
+      resolve({ layout, copy, mode, canvas, grid, typeRoles, fontPair, palette, scale }).boxes.every(box => {
+        if (box.type !== 'text' || box.placeholder) return true;
+        const font = metrics.get(box.fontFile);
+        assert.ok(font);
+        return fitPositionedText(box, font).fits;
+      });
+    const output = planDeck(answers, blocks, bank, { recipe: recipe(sample.deckType), mode, fits });
+    const context = `${sample.id}/${fontPair.id}/${scale.id}`;
+    assert.deepEqual(output.warnings, [], context);
+    for (const page of output.pages) {
+      assert.ok(page.layout && page.held.length === 0, context);
+      assert.ok(fits(page.layout, page.copy), context);
+    }
+    checkCopy(output, blocks);
+  }
+});
+
+test('genre choices move the comic voice to page two and put documentary care before story', () => {
+  const comedy = planDeck({ ...defaults, genre: 'comedy' }, [], bank, { recipe: recipe('short') });
+  const documentary = planDeck({ ...defaults, genre: 'documentary', deckType: 'documentary' }, [], bank, { recipe: recipe('documentary') });
+  assert.deepEqual(comedy.pages.slice(0, 3).map(page => page.beat), ['cover', 'tone', 'logline']);
+  assert.deepEqual(documentary.pages.slice(0, 4).map(page => page.beat), ['cover', 'logline', 'access', 'ethics']);
+});
+
+test('length-aware options surface a larger variant and fit the same words across choices', () => {
+  const base = fixture('bed', 5);
+  const wide = fixture('bed.wide', 14);
+  const other = ['other', 'reserve', 'later', 'spare'].map(id => fixture(id, 14));
+  const blocks = [textBlock('story', 'Rain falls on the only road, and the women wait until it stops.')];
+  const plan = planDeck(defaults, blocks, [base, ...other], { recipe: storyRecipe, variants: { [base.id]: [wide] } });
+  const storyPages = plan.pages.filter(page => page.beat === 'story');
+  assert.equal(storyPages.length, 1);
+  const page = storyPages[0];
+  assert.equal(page.options.length, 3);
+  assert.equal(page.layout?.id, wide.id);
+  assert.equal(page.options[0].master.id, base.id);
+  assert.equal(page.options[0].base, undefined);
+  assert.equal(page.options[0].variants[0].layout.id, wide.id);
+  for (const option of page.options) assert.equal(Object.values(option.copy)[0].text, blocks[0].text);
+  checkCopy(plan, blocks);
+});
+
+test('physical fitting splits copy at the same type size and holds a word that cannot fit', () => {
+  const layout = fixture('same-size', 35);
+  const text = 'One lamp stays on.\n\nAnother goes out before the street can see through both windows.';
+  const blocks = [textBlock('story', text), textBlock('long', 'OneUnbreakablyLongWord'.repeat(8))];
+  const maxLength = 33;
+  const plan = planDeck(defaults, blocks, [layout], {
+    recipe: storyRecipe, fits: (_layout, copy) => Object.values(copy).every(value => value.text.length <= maxLength),
+  });
+  assert.ok(plan.pages.length >= 3);
+  assert.ok(plan.pages.some(page => page.reason.includes('same type size')));
+  assert.ok(plan.pages.some(page => page.held.some(part => part.sourceId === 'long')));
+  assert.ok(plan.pages.every(page => Object.values(page.copy).every(value => value.text.length <= maxLength)));
+  checkCopy(plan, blocks);
+});
+
+test('one sheet uses matched slots and moves excess writing into an appendix page', () => {
+  const text = 'Title: Tide Mark\nLogline: Two friends try to bring their last boat into the bay.\n\nStory: A current divides the embankment.';
+  const blocks = copyIn(text).blocks;
+  const plan = planDeck({ ...defaults, deckType: 'one-sheet' }, blocks, bank, { recipe: recipe('one-sheet') });
+  assert.deepEqual(plan.pages.map(page => page.beat), ['one-sheet', 'other-notes']);
+  assert.equal(plan.pages[0].placements.length, 2);
+  assert.equal(plan.pages[1].placements.length, 1);
+  assert.equal(plan.pages.flatMap(page => page.held).length, 0);
+  assert.equal(plan.warnings.length, 1);
+  for (const block of blocks) {
+    const placed = plan.pages.flatMap(page => page.placements).filter(part => part.sourceId === block.id).map(part => part.text).join('');
+    assert.ok(placed.endsWith(block.text), block.beat);
+  }
+});

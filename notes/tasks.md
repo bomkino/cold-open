@@ -24,5 +24,7 @@
 
 ## Log
 
+- 2026-12-09 Overnight run checkpoints are in `codex/STATE.md`. The setup, schema, eight sample films, public references and writing pipeline are committed. Browser export and the bank review are in progress.
+
 - 2026-12-09 17:50 `CODEX_BRIEF.md` and `codex/` (state, precedents, review sheet) written for a 12-hour unattended Codex run.
 - 2026-12-09 16:05 Notes filled. No templates yet; waiting on Kay's brief.

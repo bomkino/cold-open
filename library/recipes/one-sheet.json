@@ -1,0 +1,24 @@
+{
+  "id": "one-sheet",
+  "name": "One-sheet",
+  "pages": [
+    {
+      "beat": "one-sheet",
+      "reason": "Put the title, premise, practical details, and next step on one page."
+    }
+  ],
+  "spares": [
+    {
+      "beat": "other-notes",
+      "reason": "Keep material that does not fit the sheet in the editable deck."
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Extend the pitch if a reader needs more than a line."
+    },
+    {
+      "beat": "team",
+      "reason": "Give the filmmakers a separate page when more space is needed."
+    }
+  ]
+}

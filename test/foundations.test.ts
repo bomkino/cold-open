@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { contrast, toHex } from '../src/color/index.ts';
 import { deriveGrid } from '../src/engine/grid.ts';
-import { focalCrop, frameAperture } from '../src/engine/resolve.ts';
+import { focalCrop, frameAperture, placeImage } from '../src/engine/resolve.ts';
 
 const canvas = { width: 1920, height: 1080 };
 const grid = { step: 10, margin: 80, gutter: 40, columns: 12, baseline: 20 };
@@ -31,4 +31,12 @@ test('neutral palette endpoints and WCAG contrast are stable', () => {
   assert.equal(toHex([1, 0, 0]), '#ffffff');
   assert.equal(contrast('#000000', '#ffffff'), 21);
   assert.equal(contrast('#ffffff', '#ffffff'), 1);
+});
+
+
+test('contain keeps the layer aperture anchored and places the full asymmetric source within it', () => {
+  const aperture = frameAperture({ x: 200, y: 100, w: 900, h: 600 }, { aspect: 1, align: 'right', anchor: 'bottom' });
+  const placed = placeImage({ width: 210, height: 300 }, aperture, [1, 1], 'contain');
+  assert.deepEqual(placed.target, { x: 680, y: 100, w: 420, h: 600 });
+  assert.deepEqual(placed.source, { x: 0, y: 0, w: 210, h: 300 });
 });

@@ -1,0 +1,82 @@
+{
+  "id": "festival",
+  "name": "Festival or grant application",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Introduce the project with a title a reader can find again."
+    },
+    {
+      "beat": "facts",
+      "reason": "Put format, duration, and status where a reviewer can check them."
+    },
+    {
+      "beat": "logline",
+      "reason": "Give the reader the film’s short premise."
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Answer the synopsis field with a complete account of the project."
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Give the filmmaker’s reason for pursuing this material."
+    },
+    {
+      "beat": "festival",
+      "reason": "Make premiere and programming information easy to check.",
+      "optional": true
+    },
+    {
+      "beat": "grant",
+      "reason": "Describe how the support would be used.",
+      "optional": true
+    },
+    {
+      "beat": "previous-work",
+      "reason": "Name experience or samples that inform the application.",
+      "optional": true
+    },
+    {
+      "beat": "audience",
+      "reason": "Connect the film to the people it is meant to reach.",
+      "optional": true
+    },
+    {
+      "beat": "ask",
+      "reason": "State the request in a line."
+    },
+    {
+      "beat": "team",
+      "reason": "Show who will do the work.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Give the responsible applicant’s point of contact.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "budget",
+      "reason": "Keep a breakdown for applications that ask for it."
+    },
+    {
+      "beat": "schedule",
+      "reason": "Show key milestones for a time-limited award."
+    },
+    {
+      "beat": "access",
+      "reason": "Explain any permissions on which the work depends."
+    },
+    {
+      "beat": "ethics",
+      "reason": "Describe any duty-of-care commitments relevant to the application."
+    },
+    {
+      "beat": "press",
+      "reason": "Make verifiable prior selections or coverage available."
+    }
+  ]
+}

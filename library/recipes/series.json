@@ -1,0 +1,105 @@
+{
+  "id": "series",
+  "name": "Returning series",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Introduce the series by name."
+    },
+    {
+      "beat": "logline",
+      "reason": "State the ongoing predicament in a short pitch."
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Explain why this is the creator’s story to tell.",
+      "optional": true
+    },
+    {
+      "beat": "series-engine",
+      "reason": "Show what keeps generating new episodes."
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Give an overview of the setting, premise, and leads."
+    },
+    {
+      "beat": "pilot",
+      "reason": "Show the first episode’s own progression.",
+      "optional": true
+    },
+    {
+      "beat": "character",
+      "reason": "Identify the people whose choices can sustain multiple episodes."
+    },
+    {
+      "beat": "relationships",
+      "reason": "Make the recurring sources of friction and care legible.",
+      "optional": true
+    },
+    {
+      "beat": "episode",
+      "reason": "Demonstrate how two or more episodes differ."
+    },
+    {
+      "beat": "future-seasons",
+      "reason": "Show which changes keep the engine alive after season one.",
+      "optional": true
+    },
+    {
+      "beat": "world",
+      "reason": "Make the recurring locations and rules clear.",
+      "optional": true
+    },
+    {
+      "beat": "tone",
+      "reason": "Establish what range an episode can hold.",
+      "optional": true
+    },
+    {
+      "beat": "visual",
+      "reason": "Describe the recurring frame and its variations.",
+      "optional": true
+    },
+    {
+      "beat": "facts",
+      "reason": "Specify duration, episode format, and development stage."
+    },
+    {
+      "beat": "ask",
+      "reason": "Name the next collaboration the series needs."
+    },
+    {
+      "beat": "team",
+      "reason": "Describe the group that can develop the series.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Give interested readers a way to reach the creator.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "sound",
+      "reason": "Describe the series’ recurring sound or score."
+    },
+    {
+      "beat": "story",
+      "reason": "Keep additional arcs available for a development conversation."
+    },
+    {
+      "beat": "comps",
+      "reason": "Contextualize the series’ audience and episode tone."
+    },
+    {
+      "beat": "why-now",
+      "reason": "Support the case for telling the series now."
+    },
+    {
+      "beat": "casting",
+      "reason": "File attached performers or clearly identified casting references."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "limited-series",
+  "name": "Limited series",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Open with the title of the limited run."
+    },
+    {
+      "beat": "logline",
+      "reason": "State the problem and what puts a limit on the story."
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Make the beginning and ending of the complete run clear."
+    },
+    {
+      "beat": "episode",
+      "reason": "Show why each installment has its own job in the finite arc."
+    },
+    {
+      "beat": "story",
+      "reason": "Trace escalation and resolution across the whole run.",
+      "optional": true
+    },
+    {
+      "beat": "pilot",
+      "reason": "Show the first episode as a story in its own right.",
+      "optional": true
+    },
+    {
+      "beat": "character",
+      "reason": "Describe the people whose positions shift before the ending."
+    },
+    {
+      "beat": "relationships",
+      "reason": "Show which commitments can break and which survive.",
+      "optional": true
+    },
+    {
+      "beat": "world",
+      "reason": "Explain the place and period that constrain the story.",
+      "optional": true
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Give a personal reason for the chosen scope.",
+      "optional": true
+    },
+    {
+      "beat": "tone",
+      "reason": "Set the range of feeling across the run.",
+      "optional": true
+    },
+    {
+      "beat": "facts",
+      "reason": "State the planned count, format, and development stage."
+    },
+    {
+      "beat": "ask",
+      "reason": "Describe the next piece of development or production support."
+    },
+    {
+      "beat": "team",
+      "reason": "Show who can build the full run of the series.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Give a reader a way to continue the conversation.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "visual",
+      "reason": "Describe how the framing changes across the episodes."
+    },
+    {
+      "beat": "sound",
+      "reason": "Bring recurring sounds or period detail into the pitch."
+    },
+    {
+      "beat": "why-now",
+      "reason": "Explain why the closure matters to a reader today."
+    },
+    {
+      "beat": "budget",
+      "reason": "Keep the implications of a finite episode count available."
+    },
+    {
+      "beat": "press",
+      "reason": "Record any relevant public recognition."
+    }
+  ]
+}

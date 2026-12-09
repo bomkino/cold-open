@@ -1,0 +1,19 @@
+# Canva apps and review
+
+**Show Kay CA-02, CA-03 and CA-05.** The Auto Layout example makes presets relevant to the current page. The brand-template reference app shows a preview before apply. The checklist explains what Canva expects distinct apps to do well.
+
+Give Cold Open a film-specific first action. Show which beats the planner found and where excess writing goes before adding any pages. Keep an editable text box per role and a separate picture element per slot. Give the user a confirmed page count and a clear way to recover from an incomplete build. In the narrow app panel, stack the controls and reserve a grid for layout options.
+
+Canva explicitly rules out copycat apps and asks reviewers to check core behavior, permissions, links, theme coverage and API support in the advertised design types. The published guidelines flag surprising or destructive edits, hidden unsupported states and horizontal overflow. A rejected public submission needs a new version and comes with feedback. Published documentation and demos were checked. Canva app behavior and free-plan access are unverified.
+
+| Id | What it is | What to take from it | Source | Seen | Use |
+|---|---|---|---|---|---|
+| CA-01 | Canva Magic Design for Presentations, native feature | Keep the quick jump from a rough idea to an editable first pass, with the writer's beat map visible before building the pages. | [Canva AI presentation maker](https://www.canva.com/create/ai-presentations/) | 2026-12-09 | Study only |
+| CA-02 | Auto Layout app example in Canva's design editing guide | Show only presets that fit the actual number of pictures, preview the rearrangement and apply the page edit as one action. | [Canva Design Editing API guidelines](https://www.canva.dev/docs/apps/design-guidelines/design-editing-api/) | 2026-12-09 | Study only |
+| CA-03 | Canva brand template app example | Preview the template and its fields before applying it so a writer can see what page geometry and text slots will change. | [Canva brand template example](https://www.canva.dev/docs/apps/feature-examples/brand-templates.md) | 2026-12-09 | Study only |
+| CA-04 | Canva Bulk Create intent navigation example | Keep choosing a source and committing a multi-page build distinct steps so the user understands when pages will be added. | [Canva intent navigation example](https://www.canva.dev/docs/apps/feature-examples/intent-navigation.md) | 2026-12-09 | Study only |
+| CA-05 | Canva public app submission checklist | Demonstrate the distinct film beat and fit workflow and exercise every control, scope, theme and advertised design type before a future review. | [Canva submission checklist](https://www.canva.dev/docs/apps/submission-checklist.md) | 2026-12-09 | Study only |
+| CA-06 | Canva app review process | Keep review evidence attached to each submitted version because feedback on a rejection requires a changed version for resubmission. | [Canva review process](https://www.canva.dev/docs/apps/app-review-process.md) | 2026-12-09 | Study only |
+| CA-07 | Canva app panel layout | Put the major compose and export controls in a single vertical flow within the roughly 350 px desktop panel, using multiple columns for visual choices only. | [Canva app layout](https://www.canva.dev/docs/apps/design-guidelines/layout.md) | 2026-12-09 | Study only |
+| CA-08 | Canva feature support guidelines | Check supported operations against fixed presentation and flexible doc contexts and surface incompatible actions before a user tries them. | [Canva feature support](https://www.canva.dev/docs/apps/design-guidelines/feature-support.md) | 2026-12-09 | Study only |
+| CA-09 | Canva loading guidelines | Use a determinate progress bar when the number of successful page additions and the total page count are known. | [Canva loading guidance](https://www.canva.dev/docs/apps/design-guidelines/loading.md) | 2026-12-09 | Study only |

@@ -1,0 +1,77 @@
+{
+  "id": "proof-of-concept",
+  "name": "Proof-of-concept short",
+  "pages": [
+    {
+      "beat": "cover",
+      "reason": "Name the test film before explaining its role."
+    },
+    {
+      "beat": "logline",
+      "reason": "Make the short work as a story in its own right."
+    },
+    {
+      "beat": "proof",
+      "reason": "Name what this shoot must actually demonstrate."
+    },
+    {
+      "beat": "synopsis",
+      "reason": "Give the reader the contained story the team will film."
+    },
+    {
+      "beat": "feature-path",
+      "reason": "Show which part of the larger project this test opens up."
+    },
+    {
+      "beat": "character",
+      "reason": "Identify the people this scene depends on.",
+      "optional": true
+    },
+    {
+      "beat": "visual",
+      "reason": "Explain what uncertainty the camera test addresses.",
+      "optional": true
+    },
+    {
+      "beat": "sound",
+      "reason": "Name the audible element the test must get right.",
+      "optional": true
+    },
+    {
+      "beat": "facts",
+      "reason": "Describe length, format, schedule status, and scale."
+    },
+    {
+      "beat": "ask",
+      "reason": "Ask for the specific access, support, or team role the test needs."
+    },
+    {
+      "beat": "team",
+      "reason": "Show who will take responsibility for each result.",
+      "optional": true
+    },
+    {
+      "beat": "contact",
+      "reason": "Give a practical way to discuss the test shoot.",
+      "optional": true
+    }
+  ],
+  "spares": [
+    {
+      "beat": "schedule",
+      "reason": "Make the smallest workable shoot and edit schedule visible."
+    },
+    {
+      "beat": "budget",
+      "reason": "Keep the cost of the specific test available."
+    },
+    {
+      "beat": "creator-note",
+      "reason": "Describe why the team is testing this part of the project."
+    },
+    {
+      "beat": "style-frame",
+      "reason": "Capture the visual decision the test should settle."
+    }
+  ]
+}

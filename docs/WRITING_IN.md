@@ -1,0 +1,35 @@
+# Writing in
+
+Paste the writing as it is. Copy In recognizes pitch fields, Markdown headings, character cards, numbered episodes, and Fountain scenes. A paste from a document uses the clipboard’s plain text, including its line breaks. An explicit field is stronger evidence than an unlabeled short line. Each block shows the reason for its placement and can be moved.
+
+The source stays intact. Each block has an exact character range and an optional source heading range. Together with the recorded separators and Markdown markers, the ranges reconstruct the paste. The deck uses the supplied body text and meaningful heading details such as episode numbers. Generic field labels remain in the source record. Unplaced material goes into Your other notes.
+
+## Planning pages
+
+The ten recipes in [library/recipes](../library/recipes/) set the order before the genre, room, and answers make changes. A genre can move an existing page, ask for an extra page, or remove an empty optional page. Supplied material stays with the plan. For example, comedy gives its tone page the first turn after the cover. Documentary puts access and consent before the story. The one-sheet starts with one summary page and keeps overflow after it.
+
+The planner uses the slot budgets to compare layouts. It tries additional capacity and continuation pages at the same type size when copy runs long. Layout options for a page all carry the same passages, with a separate mapping for each choice. When the application supplies a physical fit check, each proposed slot assignment also has to pass that check. A word that still cannot fit remains available in the plan and gets a warning.
+
+Each choice and recipe page gives a reason. The current data contains 58 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+
+## Paste test
+
+The expected block texts, labels, and beats are stored beside each sample's raw paste. The test checks the exact block sequence, each source range, and reconstruction of the complete paste.
+
+| Sample | Blocks matched | Body words retained | Misplaced | Lost words |
+| --- | ---: | ---: | ---: | ---: |
+| A Voice Below the Toll | 23 | 379 | 0 | 0 |
+| Carbon Season | 28 | 380 | 0 | 0 |
+| Juniper and the Weather Wardrobe | 24 | 368 | 0 | 0 |
+| Night Shift at the Spare Sky | 27 | 457 | 0 | 0 |
+| The Pool at Six | 24 | 361 | 0 | 0 |
+| The Second First Course | 23 | 355 | 0 | 0 |
+| The Tide Has a Timetable | 27 | 409 | 0 | 0 |
+| The Window for Exceptions | 26 | 337 | 0 | 0 |
+| **Total** | **202** | **3,046** | **0** | **0** |
+
+## Share codes
+
+A `CO1-` code carries the library version, deck type, genre, palette, font pair, size, mode, and each page’s layout and variant. Share the code to pass on those choices. The pasted writing and pictures stay in your own copy. The payload is case-insensitive and avoids common lookalikes. A checksum checks for transcription errors, and a catalog signature checks that the code opens against the matching library.
+
+The codec tests 4,000 seeded combinations. The planner tests all 3,840 combinations of the six answers against the layout library, renders the planned pages as HTML, and round-trips those choices through the codec. The eight pasted projects also fit with actual font metrics at all three sizes and both starter font pairs.
