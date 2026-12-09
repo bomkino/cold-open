@@ -29,3 +29,5 @@ node tools/verify-pptx-contact-sheet.mjs
 ```
 
 The verification uses `unzip`, python-pptx, LibreOffice, `pdftoppm`, and Playwright. Set `CHROMIUM_PATH` to a local Chromium executable when using a system installation. The fixture checks native editable text and notes, XML and package integrity, PNG and JPEG pictures, crop and contain geometry, and determinism. The contact sheet compares the HTML and LibreOffice renders at the same slide size.
+
+Run `node tools/verify-pptx-matrix.mjs` to plan and export all ten deck types with two palette and mode combinations at each of the three sizes. The check uses the sample raw writing, the bundled font metrics, and CC0 pictures from the library. It compares the complete export bytes across Chromium and Node and checks editable text runs and speaker notes against the plan. It saves the report, HTML previews, and decks under `build/pptx-matrix/`. The five-page comparison of *The Pool at Six* uses the bundled fonts in both renderers and includes a full-size side-by-side PNG.

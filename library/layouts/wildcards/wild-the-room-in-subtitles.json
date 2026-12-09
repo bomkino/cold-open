@@ -132,6 +132,10 @@
       false,
       true
     ],
-    "rule": "The accent surface holds both lines. The second line stays lower even when reading edges are mirrored."
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "The accent surface holds both lines. The second line stays lower if the reading edges are mirrored or the type aligns to the opposite side of its field."
   }
 }

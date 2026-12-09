@@ -1,0 +1,94 @@
+{
+  "id": "cut-paper",
+  "name": "Cut paper",
+  "purpose": "Strong red-orange ink against painted violet-black. The one bright shape can lead an original frame.",
+  "genres": [
+    "animation"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.97,
+        0.04,
+        98
+      ],
+      "ink": [
+        0.18,
+        0.024,
+        294
+      ],
+      "ink-muted": [
+        0.4,
+        0.035,
+        294
+      ],
+      "accent": [
+        0.45,
+        0.15,
+        51
+      ],
+      "accent-ink": [
+        0.985,
+        0.009,
+        98
+      ],
+      "picture-scrim": [
+        0.1,
+        0.02,
+        294
+      ],
+      "ink-on-picture": [
+        0.985,
+        0.008,
+        98
+      ],
+      "rule": [
+        0.69,
+        0.05,
+        294
+      ]
+    },
+    "night": {
+      "paper": [
+        0.18,
+        0.046,
+        294
+      ],
+      "ink": [
+        0.951,
+        0.025,
+        98
+      ],
+      "ink-muted": [
+        0.74,
+        0.04,
+        98
+      ],
+      "accent": [
+        0.79,
+        0.15,
+        51
+      ],
+      "accent-ink": [
+        0.16,
+        0.018,
+        294
+      ],
+      "picture-scrim": [
+        0.1,
+        0.02,
+        294
+      ],
+      "ink-on-picture": [
+        0.985,
+        0.008,
+        98
+      ],
+      "rule": [
+        0.52,
+        0.05,
+        294
+      ]
+    }
+  }
+}

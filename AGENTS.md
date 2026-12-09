@@ -35,8 +35,8 @@ No calls on the look yet. Kay, 9 Dec: "This will be open source. CC0." Full reco
 
 The first thread writes these, and keeps this section true:
 
-- Build everything: no build yet. `public/` is served as is (Cloudflare Pages project `cold-open-templates`, deploys on push to `main`, no build command).
-- Check (below): none yet. Write it with the first templates page.
+- Build the site with `npm run site`. `public/` is served as is and Cloudflare Pages deploys the live site from `main`.
+- Check the application and library with `npm run check`, links with `node tools/linkcheck.mjs`, and render a proof with `npm run render`. Run `npm run assets` to rebuild the generated asset files.
 
 ## Working here
 

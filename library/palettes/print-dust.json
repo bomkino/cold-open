@@ -1,0 +1,94 @@
+{
+  "id": "print-dust",
+  "name": "Print dust",
+  "purpose": "Chalk off-white and dry brown ink. An ocher detail can read against the space of a photographed place.",
+  "genres": [
+    "festival-arthouse"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.95,
+        0.042,
+        86
+      ],
+      "ink": [
+        0.18,
+        0.024,
+        65
+      ],
+      "ink-muted": [
+        0.4,
+        0.035,
+        65
+      ],
+      "accent": [
+        0.45,
+        0.115,
+        70
+      ],
+      "accent-ink": [
+        0.985,
+        0.009,
+        86
+      ],
+      "picture-scrim": [
+        0.1,
+        0.02,
+        65
+      ],
+      "ink-on-picture": [
+        0.985,
+        0.008,
+        86
+      ],
+      "rule": [
+        0.69,
+        0.05,
+        65
+      ]
+    },
+    "night": {
+      "paper": [
+        0.2,
+        0.033,
+        65
+      ],
+      "ink": [
+        0.951,
+        0.025,
+        86
+      ],
+      "ink-muted": [
+        0.74,
+        0.04,
+        86
+      ],
+      "accent": [
+        0.79,
+        0.115,
+        70
+      ],
+      "accent-ink": [
+        0.16,
+        0.018,
+        65
+      ],
+      "picture-scrim": [
+        0.1,
+        0.02,
+        65
+      ],
+      "ink-on-picture": [
+        0.985,
+        0.008,
+        86
+      ],
+      "rule": [
+        0.52,
+        0.05,
+        65
+      ]
+    }
+  }
+}

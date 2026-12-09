@@ -191,6 +191,26 @@ export const genres: readonly GenreProfile[] = [
     palette: { ids: ['projection-test', 'monitor-room'], reason: 'A restricted palette leaves the page structure visible.' },
     pair: { ids: ['instrument-dm', 'barlow-work'], reason: 'Contrasting voices make an intentional alternation easy to read.' },
   },
+  {
+    id: 'animation', name: 'Animation',
+    add: [{ beat: 'style-frame', after: 'logline', reason: 'Show a pose or frame that demonstrates what the medium does to the story.' }],
+    remove: [{ beat: 'casting', reason: 'Keep unsupplied voice casting details out of the navigation.' }],
+    pacing: [{ beat: 'animation-method', after: 'style-frame', reason: 'Pair the visible result with the filmmaker’s physical production method.' }],
+    families: { ids: ['animation', 'world-look'], reason: 'Preserve original poses and let the differences between frames show motion.' },
+    masters: { ids: ['style-frame-action', 'animation-method-material'], reason: 'A single frame and one process detail can demonstrate a form.' },
+    palette: { ids: ['cut-paper', 'painted-cels'], reason: 'Paper or painted color gives an original drawing a readable surface.' },
+    pair: { ids: ['spartan-spectral', 'barlow-work'], reason: 'Strong silhouette and a clear reading face serve short process notes.' },
+  },
+  {
+    id: 'festival-arthouse', name: 'Festival and arthouse',
+    add: [{ beat: 'creator-note', after: 'logline', reason: 'Place the maker’s position beside the premise, so readers can understand how the film sees it.' }],
+    remove: [{ beat: 'comps', reason: 'Keep unsupplied comparisons out of the opening reading sequence.' }],
+    pacing: [{ beat: 'sound', after: 'visual', reason: 'Give one formal choice time to register before the practical details.' }],
+    families: { ids: ['openers', 'wildcards', 'festival-grant'], reason: 'Give the distinctive experience and application answers their own room.' },
+    masters: { ids: ['creator-open-letter', 'sound-after-picture'], reason: 'A plain first-person statement and a listening page support a specific point of view.' },
+    palette: { ids: ['far-row', 'print-dust'], reason: 'A controlled range of colors leaves space for the original grade.' },
+    pair: { ids: ['newsreader-spectral', 'instrument-dm'], reason: 'Serif titles and durable prose read with the steadiness of an exhibition note.' },
+  },
 ];
 
 export const genreRuleCount = genres.reduce((total, genre) => total + genre.add.length + genre.remove.length + genre.pacing.length + 4, 0);

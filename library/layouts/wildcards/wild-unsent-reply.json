@@ -71,15 +71,15 @@
       "color": "ink",
       "box": {
         "x": 16,
-        "y": 36,
+        "y": 40,
         "w": 168,
-        "h": 48
+        "h": 51
       },
       "align": "right",
       "anchor": "bottom",
       "teaching": {
         "minWords": 1,
-        "maxWords": 23,
+        "maxWords": 16,
         "placeholder": "Set the exact unsent line here.",
         "example": "I kept the light on so you could see the way back.",
         "caveat": "Quote only text from the screenplay or material cleared for this use."
@@ -93,7 +93,7 @@
       "color": "ink-muted",
       "box": {
         "x": 65,
-        "y": 89,
+        "y": 92,
         "w": 119,
         "h": 10
       },

@@ -538,10 +538,95 @@
         "rule": {
           "type": "string",
           "minLength": 1
+        },
+        "arrangements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/arrangement"
+          },
+          "minItems": 1
         }
       },
       "required": [
         "rule"
+      ],
+      "additionalProperties": false
+    },
+    "arrangementLayer": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "box": {
+          "$ref": "#/$defs/rect"
+        },
+        "align": {
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        },
+        "anchor": {
+          "enum": [
+            "top",
+            "center",
+            "bottom"
+          ]
+        },
+        "aspect": {
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 5
+        },
+        "focal": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "arrangement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1
+        },
+        "layers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/arrangementLayer"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "why",
+        "layers"
       ],
       "additionalProperties": false
     }

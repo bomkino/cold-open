@@ -32,4 +32,4 @@ The expected block texts, labels, and beats are stored beside each sample's raw 
 
 A `CO1-` code carries the library version, deck type, genre, palette, font pair, size, mode, and each page’s layout and variant. Share the code to pass on those choices. The pasted writing and pictures stay in your own copy. The payload is case-insensitive and avoids common lookalikes. A checksum checks for transcription errors, and a catalog signature checks that the code opens against the matching library.
 
-The codec tests 4,000 seeded combinations. The planner tests all 3,840 combinations of the six answers against the layout library, renders the planned pages as HTML, and round-trips those choices through the codec. The eight pasted projects also fit with actual font metrics at all three sizes and both starter font pairs.
+The codec tests 4,000 seeded combinations. The planner tests all 4,320 combinations of the six answers against the layout library, renders the planned pages as HTML, and round-trips those choices through the codec. The eight pasted projects also fit with actual font metrics at all three sizes and both starter font pairs.

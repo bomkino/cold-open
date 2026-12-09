@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Make a background from your deck’s palette. Save its seed to recreate it later.">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>Backgrounds · Cold Open</title>
+  <script type="module" src="/assets/js/site/image-tools.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="wordmark" href="/" aria-label="Cold Open home"><img src="/assets/mark.svg" width="29" height="29" alt=""> Cold Open</a>
+      <nav aria-label="Main navigation">
+        <a href="/layouts/">Layouts</a><a href="/palettes/">Palettes</a><a href="/type/">Type</a>
+        <details class="nav-tools"><summary>Tools</summary><div><a href="/scrim/">Scrim</a><a href="/backgrounds/" aria-current="page">Backgrounds</a></div></details>
+        <a href="/learn/">Learn</a>
+      </nav>
+      <a class="nav-action" href="/build/">Build a deck <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+  <main id="main" class="inner"><div class="wrap page-intro"><p class="eyebrow">PICTURE TOOLS</p><h1>Backgrounds</h1><p class="intro-copy">Make a background from your deck’s palette. Save its seed to recreate it later.</p></div>
+  <section class="wrap image-tool" data-tool="backgrounds" aria-label="Backgrounds maker">
+    <form id="tool-form" class="tool-controls">
+      <label class="field" for="palette">Palette<select id="palette" name="palette"></select></label><label class="field" for="mode">Light or dark<select id="mode" name="mode"></select></label><label class="field" for="style">Look<select id="style" name="style"></select></label><label class="field" for="seed">Seed<input id="seed" type="number" min="0" max="4294967295" value="62" required></label>
+      <div class="tool-actions"><button type="button" id="save-image" class="button button-amber">Download background ↓</button></div>
+      <p id="tool-status" class="muted" role="status"></p>
+    </form>
+    <div id="tool-output" class="tool-output"><canvas id="tool-canvas" width="960" height="540" role="img" aria-label="Backgrounds preview"></canvas></div>
+  </section></main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="/"><img src="/assets/mark.svg" width="26" height="26" alt=""> Cold Open</a>
+      <p>Free tools for film and TV pitches.</p>
+      <div><a href="/about/">About</a><a href="/about/#license">CC0 1.0</a></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -12,10 +12,12 @@
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "test": "node --test 'test/**/*.test.*'",
-    "check": "npm run typecheck && npm test",
+    "check": "npm run typecheck && npm test && node tools/schema.mjs && node tools/check-library.mjs && node tools/privacy-sweep.mjs",
     "render": "node tools/render.mjs",
     "site": "npm run build && node tools/build-site.mjs",
-    "assets": "node tools/assets.mjs"
+    "assets": "node tools/assets.mjs",
+    "variants": "node tools/variant-bank.mjs",
+    "contacts": "node tools/contact-sheet.mjs"
   },
   "devDependencies": {
     "@canva/asset": "2.4.0",

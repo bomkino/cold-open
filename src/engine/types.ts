@@ -128,7 +128,24 @@ export interface Rationale {
   precedent: string[];
 }
 
+export interface ArrangementLayer {
+  id: string;
+  box?: Rect;
+  align?: HorizontalAlign;
+  anchor?: VerticalAnchor;
+  aspect?: number;
+  focal?: readonly [x: number, y: number];
+}
+
+export interface Arrangement {
+  id: string;
+  name: string;
+  why: string;
+  layers: ArrangementLayer[];
+}
+
 export interface VariantAxes {
+  arrangements?: Arrangement[];
   ratios?: number[];
   focals?: Array<readonly [x: number, y: number]>;
   densities?: Array<'lean' | 'standard' | 'expansive'>;

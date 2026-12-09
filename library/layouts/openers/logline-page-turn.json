@@ -1,0 +1,89 @@
+{
+  "id": "logline-page-turn",
+  "family": "openers",
+  "name": "The line that buys another page",
+  "beat": "logline",
+  "purpose": "The central sentence takes display scale over a short, settled width.",
+  "rationale": {
+    "beat": "Use when the premise has a clear action and reads aloud as a complete thought.",
+    "why_this_composition": "The central sentence takes display scale over a short, settled width. A small accent rule fixes the opening without competing with the first word.",
+    "use_when": "Use when the premise has a clear action and reads aloud as a complete thought.",
+    "avoid_when": "Avoid a long logline with three secondary conflicts. Use the wider reading master or split supplied story into another page.",
+    "pairs_with": [
+      "cover-at-the-waterline",
+      "synopsis-continuous"
+    ],
+    "teaches": "Keep the action and the stakes in the same sentence.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers"
+  ],
+  "soul": "A development reader sees the whole premise on the contact sheet before deciding to turn.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "small-rule",
+      "box": {
+        "x": 10,
+        "y": 19,
+        "w": 14,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "logline",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 10,
+        "y": 29,
+        "w": 156,
+        "h": 69
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 48,
+        "placeholder": "Give one sentence about a person, an action and what is at stake.",
+        "example": "A cleaner has twelve minutes to give her brother the swim she owes him.",
+        "caveat": "Keep the action and the stakes in the same sentence."
+      }
+    }
+  ],
+  "axes": {
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the premise in one field with no other body copy."
+  }
+}

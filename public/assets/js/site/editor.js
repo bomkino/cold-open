@@ -1,0 +1,524 @@
+import { createShareCodec } from '../code/index.js';
+import { toHex } from '../color/index.js';
+import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.js';
+import { resolve } from '../engine/index.js';
+import { fitPositionedText } from '../engine/text-fit.js';
+import { readFontMetrics } from '../engine/text-metrics.js';
+import { planDeck } from '../planner/index.js';
+import { renderSlide } from '../render-html/index.js';
+import { applyVariant } from '../variants/index.js';
+import { takeDraft } from './draft.js';
+import { availablePlates, byId, colorRoles, download, getCatalog, getLayouts, humanize, make, pictureAssignments, readData, sampleAssets, selectOptions, setFonts, slideFrame } from './shared.js';
+const source = byId('source-copy');
+const settings = byId('settings-form');
+const buildButton = settings.querySelector('button[type=submit]');
+const picturesInput = byId('pictures');
+const pptxButton = byId('pptx');
+const beats = [...new Set(['cover', 'logline', 'synopsis', ...namedBeats, 'other-notes'])];
+const names = new Map([['cover', 'Title / cover'], ['logline', 'Logline'], ['other-notes', 'Your other notes'], ['why-now', 'Why now'], ['comps', 'Comparisons'], ['creator-note', 'Filmmaker’s note']]);
+const beatName = (id) => names.get(id) ?? humanize(id);
+const val = (id) => byId(id).value;
+const set = (id, value) => { byId(id).value = value; };
+const expose = (id, visible) => { byId(id).hidden = !visible; };
+const choices = new Map();
+const metrics = new Map();
+let catalog;
+let layouts;
+let variants;
+let codec;
+let result;
+let currentPlan;
+let displayedSlides = [];
+let localPictures = [];
+let sampleId;
+let planRequest = 0;
+let imageRequest = 0;
+let deckTitle = 'Cold Open deck';
+function status(id, message) { byId(id).textContent = message; }
+function alert(message) {
+    status('editor-alert', message);
+    expose('editor-alert', Boolean(message));
+}
+function select(id, options, value) {
+    selectOptions(byId(id), options, value);
+}
+function clearPreview() {
+    planRequest++;
+    currentPlan = undefined;
+    displayedSlides = [];
+    choices.clear();
+    expose('preview', false);
+    expose('share-panel', false);
+    status('export-status', '');
+    buildButton.disabled = false;
+    buildButton.firstChild.textContent = 'Preview my deck ';
+    byId('pages').replaceChildren();
+    byId('print-deck').replaceChildren();
+}
+function setSource(text, id) {
+    source.value = text;
+    source.setCustomValidity('');
+    sampleId = id;
+    clearPreview();
+}
+function readWriting(focus = true) {
+    if (!source.value.trim()) {
+        source.setCustomValidity('Paste a few words to start.');
+        source.reportValidity();
+        return;
+    }
+    alert('');
+    clearPreview();
+    result = copyIn(source.value);
+    const options = beats.map((id) => ({ id, name: beatName(id) }));
+    const rows = result.blocks.map((block, index) => {
+        const row = make('li', 'assignment');
+        const text = make('p', 'assignment-text', block.text);
+        const target = make('div', 'assignment-target');
+        const control = make('label', 'field', `Section ${index + 1} goes to`);
+        const menu = make('select');
+        const confidence = Math.round(block.confidence * 100);
+        selectOptions(menu, options, block.beat);
+        const reason = make('p', undefined, `${confidence}% confidence. ${block.reason}`);
+        menu.addEventListener('change', () => {
+            if (result)
+                result = reclassifyBlock(result, block.id, menu.value);
+            reason.textContent = 'Assigned by you.';
+            clearPreview();
+        });
+        control.append(menu);
+        target.append(control, reason);
+        row.append(text, target);
+        return row;
+    });
+    byId('blocks').replaceChildren(...rows);
+    status('assignment-count', `${rows.length} ${rows.length === 1 ? 'section' : 'sections'}`);
+    expose('assignments', true);
+    expose('deck-settings', true);
+    if (focus)
+        byId('assignments-title').focus();
+}
+function applyGenreDefaults() {
+    const hints = catalog.genres.find(({ id }) => id === val('genre'));
+    const palette = hints?.palette?.ids.find((id) => catalog.palettes.some((choice) => choice.id === id));
+    const pair = hints?.pair?.ids.find((id) => catalog.pairs.some((choice) => choice.id === id));
+    if (palette)
+        set('palette', palette);
+    if (pair)
+        set('pair', pair);
+}
+function useSample(id, focus) {
+    const sample = catalog.samples.find((project) => project.id === id);
+    if (!sample)
+        return;
+    const writing = id === 'the-pool-at-six' ? sample.raw.replace(/^THE POOL AT SIX(?=\r?\n)/, `Title: ${sample.title}`) : sample.raw;
+    setSource(writing, sample.id);
+    set('deck-type', sample.deckType);
+    set('genre', sample.genre);
+    set('stills', 'yes');
+    syncPicturesField();
+    applyGenreDefaults();
+    if (id === 'the-pool-at-six') {
+        set('size', 'L');
+        set('mode', 'night');
+        if (catalog.palettes.find(({ id: value }) => value === 'pool-light'))
+            set('palette', 'pool-light');
+        if (catalog.pairs.find(({ id: value }) => value === 'instrument-dm'))
+            set('pair', 'instrument-dm');
+    }
+    readWriting(focus);
+}
+function currentStyle() {
+    return {
+        palette: catalog.palettes.find(({ id }) => id === val('palette')),
+        pair: catalog.pairs.find(({ id }) => id === val('pair')),
+        scale: catalog.scales.find(({ id }) => id === val('size')),
+        mode: val('mode'),
+    };
+}
+function getAnswers() {
+    return { deckType: val('deck-type'), genre: val('genre'), length: val('length'),
+        hasStills: val('stills') === 'yes', hasCast: val('cast') === 'yes', room: val('room') };
+}
+async function loadMetrics(style) {
+    const entries = await Promise.all(Object.values(style.pair.faces).map(async (face) => {
+        const key = face.preview;
+        const source = `/${key.replace(/\.woff2$/, '.ttf')}`;
+        if (!metrics.has(source)) {
+            metrics.set(source, fetch(source).then(async (response) => {
+                if (!response.ok)
+                    return undefined;
+                return readFontMetrics(new Uint8Array(await response.arrayBuffer()));
+            }).catch(() => undefined));
+        }
+        return [key, await metrics.get(source)];
+    }));
+    return new Map(entries);
+}
+let activeMetrics = new Map();
+let activeStyle;
+function getSlide(layout, copy, style, pictures, title) {
+    return resolve({ layout, copy, pictures, title, palette: style.palette, fontPair: style.pair, scale: style.scale, mode: style.mode,
+        canvas: catalog.canvas, grid: catalog.grid, typeRoles: catalog.typeRoles });
+}
+function choicesFor(master) {
+    return [...(master.base ? [master.base] : []), ...master.variants];
+}
+function slideFor(page, pictures, plates, next, useProof) {
+    if (!page.layout)
+        return undefined;
+    const selected = choices.get(page.id);
+    const master = page.options.find((option) => option.master.id === selected?.master);
+    const option = master && choicesFor(master).find(({ layout }) => layout.id === selected?.layout);
+    const layout = option?.layout ?? page.layout;
+    const start = next.index % Math.max(pictures.length, 1);
+    const available = [...pictures.slice(start), ...pictures.slice(0, start), ...plates];
+    const art = useProof ? catalog.sampleProofs[page.beat]?.picture : undefined;
+    const attachments = pictureAssignments(layout, available, art, useProof);
+    next.index += Object.values(attachments).filter((picture) => !picture.standIn).length;
+    const slide = getSlide(layout, option?.copy ?? page.copy, activeStyle, attachments, beatName(page.beat));
+    for (const box of slide.boxes) {
+        if (box.type !== 'text')
+            continue;
+        const font = activeMetrics.get(box.fontFile);
+        if (font) {
+            const result = fitPositionedText(box, font);
+            if (!result.missingCodePoints.length)
+                box.lines = result.lines;
+        }
+    }
+    return slide;
+}
+function choiceField(label, options, value, action) {
+    const field = make('label', 'field', label);
+    const menu = make('select');
+    field.append(menu);
+    selectOptions(menu, options, value);
+    menu.addEventListener('change', () => action(menu.value));
+    return field;
+}
+function drawDeck(refocus) {
+    if (!currentPlan)
+        return;
+    const film = catalog.samples.find(({ genre }) => genre === val('genre')) ?? catalog.samples.find(({ deckType }) => deckType === val('deck-type'));
+    const plates = availablePlates(catalog, sampleId ?? film?.id ?? 'the-pool-at-six');
+    const wantsStills = val('stills') === 'yes';
+    const usingLocal = wantsStills && localPictures.length > 0;
+    const pictures = usingLocal ? localPictures.map(({ asset }) => asset) : wantsStills && sampleId ? sampleAssets(catalog, sampleId) : [];
+    const next = { index: 0 };
+    const slideRows = currentPlan.pages.map((page, index) => {
+        const slide = slideFor(page, pictures, plates, next, sampleId === 'the-pool-at-six' && wantsStills && !usingLocal);
+        const row = make('li', 'deck-page');
+        const ui = make('div', 'deck-page-details');
+        const description = make('div');
+        description.append(make('p', 'page-number', `PAGE ${String(index + 1).padStart(2, '0')}`), make('h3', undefined, beatName(page.beat)), make('p', 'page-reason', page.reason));
+        ui.append(description);
+        if (slide) {
+            const figure = make('figure');
+            figure.append(slideFrame(slide, true));
+            if (slide.boxes.some((box) => box.type === 'image' && box.asset?.src.startsWith('/assets/plates/'))) {
+                figure.append(make('figcaption', 'preview-note', 'Abstract picture stand-in. Replace it with a still when you have one.'));
+            }
+            row.append(figure);
+        }
+        if (page.held.length) {
+            const warning = make('div', 'global-alert', 'This writing still needs a layout that fits.');
+            warning.append(...page.held.map(({ text }) => make('p', 'assignment-text', text)));
+            row.append(warning);
+        }
+        if (page.options.length) {
+            const current = choices.get(page.id);
+            const master = page.options.find((option) => option.master.id === current?.master) ?? page.options[0];
+            const alternatives = choicesFor(master);
+            const indexLabel = `page ${index + 1}`;
+            const layoutField = choiceField(`Layout for ${indexLabel}`, page.options.map((option) => ({ id: option.master.id, name: option.master.name })), master.master.id, (id) => {
+                const pick = page.options.find((option) => option.master.id === id);
+                choices.set(page.id, { master: id, layout: pick.layout.id });
+                drawDeck({ index, field: 0 });
+            });
+            ui.append(layoutField);
+            if (alternatives.length > 1) {
+                const variant = alternatives.map(({ layout }) => ({ id: layout.id, name: layout.id === master.master.id ? 'Original' : layout.name }));
+                const preferred = current?.layout ?? master.layout.id;
+                ui.append(choiceField(`Variant for ${indexLabel}`, variant, preferred, (id) => {
+                    choices.set(page.id, { master: master.master.id, layout: id });
+                    drawDeck({ index, field: 1 });
+                }));
+            }
+            const selected = alternatives.find(({ layout }) => layout.id === (current?.layout ?? master.layout.id)) ?? master;
+            ui.append(make('p', 'choice-reason', selected.reason));
+        }
+        row.append(ui);
+        return { row, slide };
+    });
+    displayedSlides = slideRows.flatMap(({ slide }) => slide ? [slide] : []);
+    setFonts(displayedSlides);
+    byId('pages').replaceChildren(...slideRows.map(({ row }) => row));
+    byId('print-deck').innerHTML = displayedSlides.map((slide) => renderSlide(slide)).join('');
+    const hasHeldCopy = currentPlan.pages.some((page) => page.held.length > 0);
+    const missing = slideRows.length - displayedSlides.length;
+    status('preview-status', `${displayedSlides.length} ${displayedSlides.length === 1 ? 'page' : 'pages'}${missing ? ` · ${missing} without a layout` : ''}`);
+    pptxButton.disabled = hasHeldCopy || !displayedSlides.length;
+    byId('print').disabled = pptxButton.disabled;
+    byId('share').disabled = !displayedSlides.length;
+    status('export-status', hasHeldCopy ? 'Change the type size or the assignment to give every section a page before export.' : '');
+    if (refocus)
+        slideRows[refocus.index].row.querySelectorAll('select')[refocus.field]?.focus({ preventScroll: true });
+}
+async function buildDeck(focus = true, shared) {
+    if (!result?.blocks.length)
+        return;
+    const request = ++planRequest;
+    const style = currentStyle();
+    const answers = getAnswers();
+    const recipe = catalog.recipes.find(({ id }) => id === answers.deckType);
+    buildButton.disabled = true;
+    buildButton.firstChild.textContent = 'Making the preview… ';
+    if (currentPlan) {
+        pptxButton.disabled = true;
+        byId('print').disabled = true;
+        status('export-status', 'Updating the preview…');
+    }
+    alert('');
+    try {
+        const fonts = await loadMetrics(style);
+        if (request !== planRequest)
+            return;
+        const preferredMasters = sampleId === 'the-pool-at-six' && answers.hasStills && !localPictures.length
+            ? Object.fromEntries(Object.entries(catalog.sampleProofs).map(([beat, proof]) => [beat, proof.layout])) : undefined;
+        const available = preferredMasters ? layouts : layouts.filter(({ id }) => id !== 'cover-at-the-waterline');
+        const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, variants, preferredMasters,
+            paletteIds: catalog.palettes.map(({ id }) => id), pairIds: catalog.pairs.map(({ id }) => id),
+            fits: (layout, copy) => getSlide(layout, copy, style).boxes.every((box) => {
+                if (box.type !== 'text' || box.placeholder)
+                    return true;
+                const font = fonts.get(box.fontFile);
+                return !font || !fitPositionedText(box, font, { balance: false }).overflow;
+            }),
+        });
+        if (request !== planRequest)
+            return;
+        currentPlan = plan;
+        activeStyle = style;
+        activeMetrics = fonts;
+        choices.clear();
+        let applied = 0;
+        if (shared) {
+            for (const [index, page] of plan.pages.entries()) {
+                const choice = shared.pages[index];
+                const match = page.options.find(({ master }) => master.id === choice?.masterId);
+                const layout = match && choicesFor(match).find(({ layout }) => layout.id === (choice.variantId ?? choice.masterId));
+                if (layout) {
+                    choices.set(page.id, { master: choice.masterId, layout: layout.layout.id });
+                    applied++;
+                }
+            }
+        }
+        deckTitle = result.blocks.find(({ beat }) => beat === 'cover')?.text ?? 'Cold Open deck';
+        drawDeck();
+        expose('preview', true);
+        if (shared)
+            status('share-status', `Applied ${applied} of ${shared.pages.length} page choices that fit this writing.`);
+        if (focus)
+            byId('preview-title').focus();
+    }
+    catch (error) {
+        expose('preview', false);
+        alert(error instanceof Error ? error.message : 'The deck could not be planned.');
+    }
+    finally {
+        if (request === planRequest) {
+            buildButton.disabled = false;
+            buildButton.firstChild.textContent = 'Preview my deck ';
+        }
+    }
+}
+function syncPicturesField() { expose('pictures-field', val('stills') === 'yes'); }
+async function localImage(file) {
+    const original = URL.createObjectURL(file);
+    try {
+        const image = new Image();
+        image.src = original;
+        await image.decode();
+        const ratio = Math.min(1, 1920 / Math.max(image.naturalWidth, image.naturalHeight));
+        const canvas = make('canvas');
+        canvas.width = Math.max(1, Math.round(image.naturalWidth * ratio));
+        canvas.height = Math.max(1, Math.round(image.naturalHeight * ratio));
+        canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
+        const mime = file.type === 'image/jpeg' ? 'image/jpeg' : 'image/png';
+        const blob = await new Promise((resolve, reject) => canvas.toBlob((value) => value ? resolve(value) : reject(new Error('Could not read the picture.')), mime, 0.9));
+        const bytes = new Uint8Array(await blob.arrayBuffer());
+        return { asset: { src: URL.createObjectURL(blob), width: canvas.width, height: canvas.height, alt: file.name }, contents: { mime, bytes } };
+    }
+    finally {
+        URL.revokeObjectURL(original);
+    }
+}
+async function choosePictures() {
+    const request = ++imageRequest;
+    const files = [...picturesInput.files ?? []];
+    if (files.length)
+        status('picture-status', 'Reading pictures…');
+    const loaded = await Promise.allSettled(files.map(localImage));
+    const picked = loaded.flatMap((result) => result.status === 'fulfilled' ? [result.value] : []);
+    if (request !== imageRequest) {
+        picked.forEach(({ asset }) => URL.revokeObjectURL(asset.src));
+        return;
+    }
+    localPictures.forEach(({ asset }) => URL.revokeObjectURL(asset.src));
+    localPictures = picked;
+    status('picture-status', files.length ? `${picked.length} ${picked.length === 1 ? 'picture' : 'pictures'} ready${picked.length < files.length ? ` · ${files.length - picked.length} could not be opened` : ''}.` : '');
+    if (currentPlan && sampleId === 'the-pool-at-six')
+        await buildDeck(false);
+    else if (currentPlan)
+        drawDeck();
+}
+async function resolveLibraryImage(src) {
+    const url = new URL(src, window.location.origin);
+    if (url.origin !== window.location.origin)
+        throw new Error('Picture must come from this browser or the Cold Open library.');
+    const response = await fetch(url);
+    if (!response.ok)
+        throw new Error('A picture from the library could not be loaded.');
+    const blob = await response.blob();
+    if (blob.type === 'image/png' || blob.type === 'image/jpeg')
+        return { mime: blob.type, bytes: new Uint8Array(await blob.arrayBuffer()) };
+    const encoded = await localImage(new File([blob], 'Cold Open picture', { type: blob.type }));
+    URL.revokeObjectURL(encoded.asset.src);
+    return encoded.contents;
+}
+async function exportPptx() {
+    if (!displayedSlides.length || pptxButton.disabled)
+        return;
+    pptxButton.disabled = true;
+    status('export-status', 'Preparing PowerPoint…');
+    const style = activeStyle;
+    const slides = displayedSlides;
+    const title = deckTitle;
+    const generation = planRequest;
+    const owned = new Map(localPictures.map(({ asset, contents }) => [asset.src, contents]));
+    const file = title.normalize('NFKD').replace(/[^a-z\d\s-]/gi, '').toLowerCase().trim().replace(/\s+/g, '-').slice(0, 64) || 'cold-open-deck';
+    try {
+        const { renderPptx } = await import('../render-pptx/index.js');
+        const colors = Object.fromEntries(colorRoles.map((role) => [role, toHex(style.palette.colors[style.mode][role])]));
+        const { display, body } = style.pair.faces;
+        const bytes = await renderPptx(slides, { title, theme: { name: style.palette.name, colors, fonts: { display: display.canva, body: body.canva } }, resolveImage: (src) => owned.get(src) ?? resolveLibraryImage(src) });
+        download(bytes, `${file}.pptx`, 'application/vnd.openxmlformats-officedocument.presentationml.presentation');
+        status('export-status', `${slides.length} ${slides.length === 1 ? 'page' : 'pages'} downloaded.`);
+    }
+    catch (error) {
+        status('export-status', error instanceof Error ? error.message : 'The PowerPoint could not be downloaded.');
+    }
+    finally {
+        if (displayedSlides === slides && generation === planRequest)
+            pptxButton.disabled = false;
+    }
+}
+function getShareCode() {
+    if (!currentPlan)
+        return;
+    expose('share-panel', true);
+    const input = byId('share-code');
+    try {
+        input.value = codec.encode({ libraryVersion: 1, deckType: val('deck-type'),
+            genre: val('genre'), palette: activeStyle.palette.id, pair: activeStyle.pair.id, size: activeStyle.scale.id, mode: activeStyle.mode,
+            pages: currentPlan.pages.flatMap((page) => {
+                const choice = choices.get(page.id) ?? (page.masterId && page.layout ? { master: page.masterId, layout: page.layout.id } : undefined);
+                return choice ? [{ masterId: choice.master, variantId: choice.master === choice.layout ? undefined : choice.layout }] : [];
+            }), });
+        status('share-status', 'Select and copy the code to share these settings.');
+        input.focus();
+        input.select();
+    }
+    catch (error) {
+        status('share-status', error instanceof Error ? error.message : 'Could not make a share code.');
+    }
+}
+function applyShareCode() {
+    try {
+        const settings = codec.decode(byId('share-code').value);
+        set('deck-type', settings.deckType);
+        set('genre', settings.genre);
+        set('palette', settings.palette);
+        set('pair', settings.pair);
+        set('size', settings.size);
+        set('mode', settings.mode);
+        void buildDeck(false, settings);
+    }
+    catch (error) {
+        status('share-status', error instanceof Error ? error.message : 'Could not read the share code.');
+    }
+}
+async function initialize() {
+    const [library, bank, index] = await Promise.all([getCatalog(), getLayouts(), readData('variants')]);
+    catalog = library;
+    layouts = bank;
+    const { canvas, grid } = catalog;
+    const stage = { x: 0, y: 0, w: canvas.width / grid.step, h: canvas.height / grid.step };
+    variants = Object.fromEntries(layouts.filter(({ id }) => index[id]?.length).map((master) => [
+        master.id, index[master.id].map((choice) => applyVariant(master, choice, stage)),
+    ]));
+    codec = createShareCodec({ libraryVersion: 1, deckTypes: catalog.recipes.map(({ id }) => id), genres: catalog.genres.map(({ id }) => id),
+        palettes: catalog.palettes.map(({ id }) => id), pairs: catalog.pairs.map(({ id }) => id),
+        masters: layouts.map(({ id }) => ({ id, variants: variants[id]?.map(({ id }) => id) })),
+    });
+    select('deck-type', catalog.recipes, 'short');
+    select('genre', catalog.genres, 'drama');
+    select('length', [{ id: 'lean', name: 'Lean' }, { id: 'expansive', name: 'Expansive' }]);
+    select('room', [{ id: 'pitch-meeting', name: 'Pitch meeting' }, { id: 'email', name: 'Email' }, { id: 'festival-portal', name: 'Festival portal' }]);
+    const booleans = [{ id: 'no', name: 'No' }, { id: 'yes', name: 'Yes' }];
+    select('stills', booleans);
+    select('cast', booleans);
+    select('palette', catalog.palettes, 'pool-light');
+    select('pair', catalog.pairs, 'instrument-dm');
+    select('size', catalog.scales.map(({ id }) => ({ id, name: { S: 'Small', M: 'Medium', L: 'Large' }[id] })), 'M');
+    select('mode', [{ id: 'night', name: 'Night' }, { id: 'day', name: 'Day' }]);
+    expose('share', true);
+    byId('sort-writing').disabled = false;
+    byId('load-sample').disabled = false;
+    byId('writing-form').addEventListener('submit', (event) => { event.preventDefault(); readWriting(); });
+    byId('load-sample').addEventListener('click', () => useSample('the-pool-at-six', true));
+    source.addEventListener('input', () => {
+        source.setCustomValidity('');
+        sampleId = undefined;
+        result = undefined;
+        expose('assignments', false);
+        expose('deck-settings', false);
+        clearPreview();
+    });
+    settings.addEventListener('submit', (event) => { event.preventDefault(); void buildDeck(); });
+    settings.addEventListener('change', (event) => {
+        if (event.target === picturesInput)
+            return;
+        if (event.target.id === 'stills')
+            syncPicturesField();
+        if (event.target.id === 'genre')
+            applyGenreDefaults();
+        if (currentPlan)
+            void buildDeck(false);
+    });
+    picturesInput.addEventListener('change', () => { void choosePictures(); });
+    pptxButton.addEventListener('click', () => { void exportPptx(); });
+    byId('print').addEventListener('click', async () => {
+        await document.fonts.ready;
+        await Promise.allSettled([...byId('print-deck').querySelectorAll('img')].map((image) => image.decode()));
+        window.print();
+    });
+    byId('share').addEventListener('click', getShareCode);
+    byId('apply-code').addEventListener('click', applyShareCode);
+    const url = new URL(window.location.href);
+    const example = url.searchParams.get('sample');
+    if (example) {
+        useSample(example, false);
+        if (url.searchParams.get('view') === 'deck')
+            await buildDeck(true);
+    }
+    else if (url.searchParams.get('from') === 'home') {
+        const draft = takeDraft();
+        if (draft) {
+            setSource(draft);
+            readWriting();
+        }
+    }
+}
+void initialize().catch((error) => alert(error instanceof Error ? error.message : 'The deck builder could not start.'));

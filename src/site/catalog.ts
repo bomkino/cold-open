@@ -1,0 +1,141 @@
+import { toHex } from '../color/index.ts';
+import type { Layout, Slide, SlotLayer } from '../engine/index.ts';
+import { byId, colorRoles, demoSlide, getCatalog, getLayouts, humanize, make, selectOptions, setFonts, slideFrame } from './shared.ts';
+import type { Catalog } from './shared.ts';
+
+const root = document.querySelector<HTMLElement>('[data-catalog]')!;
+const list = byId('catalog-list');
+const count = byId('catalog-count');
+
+function card(title: string, visual: HTMLElement, purpose: string): HTMLElement {
+  const article = make('article', 'catalog-card');
+  article.append(visual, make('h2', undefined, title), make('p', undefined, purpose));
+  return article;
+}
+
+function slotNotes(layout: Layout): HTMLDetailsElement {
+  const details = make('details');
+  details.append(make('summary', undefined, 'Word budgets and notes'), make('p', undefined, layout.rationale.use_when), make('p', undefined, layout.rationale.avoid_when));
+  const slots = layout.layers.filter((layer): layer is SlotLayer => layer.type === 'text' && layer.teaching.maxWords > 0);
+  if (slots.length) {
+    const notes = make('ul');
+    for (const slot of slots) {
+      const { minWords, maxWords, placeholder, example, caveat } = slot.teaching;
+      const item = make('li');
+      const budget = maxWords === minWords ? `${maxWords} ${maxWords === 1 ? 'word' : 'words'}` : `${minWords}–${maxWords} words`;
+      item.append(make('strong', undefined, `${placeholder} · ${budget}. `), `For example, “${example}” ${caveat}`);
+      notes.append(item);
+    }
+    details.append(notes);
+  }
+  for (const layer of layout.layers) if (layer.type === 'image') details.append(make('p', undefined, layer.artDirection));
+  return details;
+}
+
+const familySamples: Readonly<Record<string, readonly string[]>> = {
+  animation: ['juniper-and-the-weather-wardrobe'],
+  documentary: ['the-tide-has-a-timetable'],
+  series: ['night-shift-at-the-spare-sky', 'carbon-season', 'the-window-for-exceptions'],
+  people: ['the-second-first-course', 'carbon-season', 'the-window-for-exceptions', 'a-voice-below-the-toll'],
+  sound: ['a-voice-below-the-toll', 'the-tide-has-a-timetable', 'the-second-first-course'],
+  'world-look': ['juniper-and-the-weather-wardrobe', 'a-voice-below-the-toll', 'the-window-for-exceptions', 'carbon-season', 'the-pool-at-six'],
+  proof: ['a-voice-below-the-toll', 'the-tide-has-a-timetable', 'night-shift-at-the-spare-sky'],
+};
+
+function exampleProject(catalog: Catalog, layout: Layout, index: number, filter: string) {
+  const configured = (familySamples[layout.family] ?? []).flatMap((id) => catalog.samples.filter((sample) => sample.id === id));
+  const byFormat = catalog.samples.filter(({ deckType }) => filter === 'all' ? layout.deckTypes.includes(deckType) : deckType === filter);
+  const matching = configured.filter(({ deckType }) => deckType === filter);
+  const choices = matching.length ? matching : configured.length ? configured : byFormat.length ? byFormat : catalog.samples;
+  return choices[index % choices.length];
+}
+
+function sourceLabel(slide: Slide, title: string): string {
+  const photos = slide.boxes.filter((box) => box.type === 'image' && box.asset);
+  const abstract = photos.filter((box) => box.type === 'image' && box.asset?.src.startsWith('/assets/plates/')).length;
+  if (!photos.length) return '';
+  if (abstract === photos.length) return `${title} · Abstract stand-ins`;
+  return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract stand-ins' : ''}`;
+}
+
+function layoutCatalog(catalog: Catalog, layouts: Layout[]): void {
+  const family = byId<HTMLSelectElement>('family-filter');
+  const deck = byId<HTMLSelectElement>('deck-filter');
+  selectOptions(family, [{ id: 'all', name: 'All families' }, ...Array.from(new Set(layouts.map(({ family }) => family))).sort().map((id) => ({ id, name: humanize(id) }))]);
+  selectOptions(deck, [{ id: 'all', name: 'All deck types' }, ...catalog.recipes]);
+  const show = () => {
+    const slides: Slide[] = [];
+    const filtered = layouts.filter((layout) => (family.value === 'all' || layout.family === family.value) &&
+      (deck.value === 'all' || layout.deckTypes.some((id) => id === deck.value)));
+    list.replaceChildren(...filtered.map((layout, index) => {
+      const featured = exampleProject(catalog, layout, index, deck.value);
+      const slide = demoSlide(catalog, layout, index, undefined, undefined, 'night', featured?.id);
+      slides.push(slide);
+      const article = card(layout.name, slideFrame(slide, true), layout.purpose);
+      if (featured) {
+        const caption = sourceLabel(slide, featured.title);
+        if (caption) article.append(make('p', 'catalog-source', caption));
+      }
+      article.append(slotNotes(layout));
+      return article;
+    }));
+    setFonts(slides);
+    count.textContent = `${filtered.length} ${filtered.length === 1 ? 'layout' : 'layouts'}`;
+  };
+  family.addEventListener('change', show);
+  deck.addEventListener('change', show);
+  show();
+}
+
+function styleCatalog(catalog: Catalog, layouts: Layout[]): void {
+  const slides: Slide[] = [];
+  const type = root.dataset.catalog === 'type';
+  const sample = type ? 'one-sheet-letter' : 'cover-room-and-threshold';
+  const layout = layouts.find(({ id }) => id === sample) ?? layouts[0];
+  if (type) {
+    list.replaceChildren(...catalog.pairs.map((pair) => {
+      const slide = demoSlide(catalog, layout, 0, undefined, pair, 'day', 'the-pool-at-six', 'L');
+      slides.push(slide);
+      const article = card(pair.name, slideFrame(slide, true), pair.purpose);
+      article.classList.add('type-card');
+      const specimen = make('p', 'type-reading-sample', 'Short drama  /  12 minutes  /  Revised script');
+      specimen.style.fontFamily = `"${pair.faces.body.google}", sans-serif`;
+      specimen.style.fontWeight = String(pair.faces.body.weight);
+      article.append(specimen);
+      return article;
+    }));
+    count.textContent = `${catalog.pairs.length} font pairs`;
+  } else {
+    list.replaceChildren(...catalog.palettes.map((palette) => {
+      const frames = make('div', 'palette-frames');
+      for (const mode of ['day', 'night'] as const) {
+        const slide = demoSlide(catalog, layout, 0, palette, undefined, mode);
+        slides.push(slide);
+        const modeFigure = make('figure');
+        modeFigure.append(slideFrame(slide, true), make('figcaption', undefined, humanize(mode)));
+        frames.append(modeFigure);
+      }
+      const article = card(palette.name, frames, palette.purpose);
+      const swatches = make('div', 'swatches');
+      swatches.setAttribute('aria-hidden', 'true');
+      for (const role of colorRoles) {
+        const chip = make('span');
+        chip.style.background = toHex(palette.colors.day[role]);
+        chip.title = `${humanize(role)} ${toHex(palette.colors.day[role])}`;
+        swatches.append(chip);
+      }
+      article.append(swatches);
+      return article;
+    }));
+    count.textContent = `${catalog.palettes.length} palettes`;
+  }
+  setFonts(slides);
+}
+
+void Promise.all([getCatalog(), getLayouts()]).then(([catalog, layouts]) => {
+  if (root.dataset.catalog === 'layouts') layoutCatalog(catalog, layouts);
+  else styleCatalog(catalog, layouts);
+}).catch((error) => {
+  count.className = 'global-alert';
+  count.textContent = error instanceof Error ? error.message : 'Could not show the library.';
+});

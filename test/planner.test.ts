@@ -74,9 +74,9 @@ function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   }
 }
 
-test('ten recipes and sixteen genre profiles contain reasoned rules', () => {
+test('ten recipes and eighteen genre profiles contain reasoned rules', () => {
   assert.equal(recipes.length, 10);
-  assert.equal(genres.length, 16);
+  assert.equal(genres.length, 18);
   assert.equal(new Set(recipes.map(recipe => recipe.id)).size, recipes.length);
   assert.equal(new Set(genres.map(genre => genre.id)).size, genres.length);
   for (const recipe of recipes) {
@@ -127,7 +127,7 @@ test('all answers plan, resolve, and round-trip against the layout library', () 
       assert.deepEqual(codec.decode(codec.encode(share)), share);
       checked++;
     }
-  assert.equal(checked, 3840);
+  assert.equal(checked, 4320);
 });
 
 test('each sample plans with the words and contextual labels intact', () => {

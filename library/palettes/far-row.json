@@ -1,0 +1,94 @@
+{
+  "id": "far-row",
+  "name": "Far row",
+  "purpose": "A silver-lavender field and a dark black-cherry curtain. Let a held image carry the expression.",
+  "genres": [
+    "festival-arthouse"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.94,
+        0.024,
+        308
+      ],
+      "ink": [
+        0.18,
+        0.024,
+        340
+      ],
+      "ink-muted": [
+        0.4,
+        0.035,
+        340
+      ],
+      "accent": [
+        0.45,
+        0.08,
+        352
+      ],
+      "accent-ink": [
+        0.985,
+        0.009,
+        308
+      ],
+      "picture-scrim": [
+        0.1,
+        0.02,
+        340
+      ],
+      "ink-on-picture": [
+        0.985,
+        0.008,
+        308
+      ],
+      "rule": [
+        0.69,
+        0.05,
+        340
+      ]
+    },
+    "night": {
+      "paper": [
+        0.16,
+        0.034,
+        340
+      ],
+      "ink": [
+        0.951,
+        0.025,
+        308
+      ],
+      "ink-muted": [
+        0.74,
+        0.04,
+        308
+      ],
+      "accent": [
+        0.79,
+        0.08,
+        352
+      ],
+      "accent-ink": [
+        0.16,
+        0.018,
+        340
+      ],
+      "picture-scrim": [
+        0.1,
+        0.02,
+        340
+      ],
+      "ink-on-picture": [
+        0.985,
+        0.008,
+        308
+      ],
+      "rule": [
+        0.52,
+        0.05,
+        340
+      ]
+    }
+  }
+}

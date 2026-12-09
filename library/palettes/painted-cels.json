@@ -1,0 +1,94 @@
+{
+  "id": "painted-cels",
+  "name": "Painted cels",
+  "purpose": "Turquoise pigment and the very light paper behind an isolated color. Good for comparing two poses on one level.",
+  "genres": [
+    "animation"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.96,
+        0.02,
+        191
+      ],
+      "ink": [
+        0.18,
+        0.024,
+        212
+      ],
+      "ink-muted": [
+        0.4,
+        0.035,
+        212
+      ],
+      "accent": [
+        0.45,
+        0.16,
+        169
+      ],
+      "accent-ink": [
+        0.985,
+        0.009,
+        191
+      ],
+      "picture-scrim": [
+        0.1,
+        0.02,
+        212
+      ],
+      "ink-on-picture": [
+        0.985,
+        0.008,
+        191
+      ],
+      "rule": [
+        0.69,
+        0.05,
+        212
+      ]
+    },
+    "night": {
+      "paper": [
+        0.22,
+        0.035,
+        212
+      ],
+      "ink": [
+        0.951,
+        0.025,
+        191
+      ],
+      "ink-muted": [
+        0.74,
+        0.04,
+        191
+      ],
+      "accent": [
+        0.79,
+        0.16,
+        169
+      ],
+      "accent-ink": [
+        0.16,
+        0.018,
+        212
+      ],
+      "picture-scrim": [
+        0.1,
+        0.02,
+        212
+      ],
+      "ink-on-picture": [
+        0.985,
+        0.008,
+        191
+      ],
+      "rule": [
+        0.52,
+        0.05,
+        212
+      ]
+    }
+  }
+}

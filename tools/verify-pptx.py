@@ -76,6 +76,8 @@ def read_deck(path):
 
     presentation = Presentation(path)
     runs = []
+    notes_lines = []
+    picture_counts = []
     images = set()
     for slide in presentation.slides:
         runs.append([
@@ -87,12 +89,22 @@ def read_deck(path):
         check(notes is not None, f"No editable speaker notes placeholder for {slide.name}.")
         if runs[-1]:
             check(bool(notes.text.strip()), f"No instructions in the speaker notes for {slide.name}.")
-        for shape in slide.shapes:
-            if shape.shape_type == MSO_SHAPE_TYPE.PICTURE and shape.image.sha1 not in images:
-                with Image.open(BytesIO(shape.image.blob)) as image:
+        notes_lines.append([paragraph.text for paragraph in notes.paragraphs])
+        pictures = [shape.image for shape in slide.shapes if shape.shape_type == MSO_SHAPE_TYPE.PICTURE]
+        picture_counts.append(len(pictures))
+        for picture in pictures:
+            if picture.sha1 not in images:
+                with Image.open(BytesIO(picture.blob)) as image:
                     image.verify()
-                images.add(shape.image.sha1)
-    return runs
+                images.add(picture.sha1)
+    return runs, notes_lines, picture_counts
+
+
+def compare(expected, actual, label):
+    check(len(expected) == len(actual), f"{label} slide counts differ.")
+    for index, (expected_page, actual_page) in enumerate(zip(expected, actual), start=1):
+        check(expected_page == actual_page,
+              f"{label} differ on slide {index}. Expected {expected_page!r}, read {actual_page!r}.")
 
 
 def render_deck(path, destination):
@@ -122,10 +134,15 @@ def main():
     args = parser.parse_args()
 
     parts, xml_parts = verify_package(args.path)
-    runs = read_deck(args.path)
+    runs, notes, pictures = read_deck(args.path)
     if args.expect:
         expected = json.loads(args.expect.read_text(encoding="utf-8"))
-        check(runs == expected, f"Text runs differ. Expected {expected!r}, read {runs!r}.")
+        if isinstance(expected, dict):
+            compare(expected["runs"], runs, "Text runs")
+            compare(expected["notes"], notes, "Speaker notes")
+            compare(expected["pictures"], pictures, "Picture counts")
+        else:
+            compare(expected, runs, "Text runs")
     if args.render:
         check(render_deck(args.path, args.render) == len(runs), "The raster page count differs from the slide count.")
     print(f"{args.path.name}: {parts} ZIP parts, {xml_parts} XML parts, {len(runs)} slides, "

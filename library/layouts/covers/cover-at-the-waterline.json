@@ -1,0 +1,110 @@
+{
+  "id": "cover-at-the-waterline",
+  "family": "covers",
+  "name": "Title at the waterline",
+  "beat": "cover",
+  "purpose": "A full-width frame reveals the place from the level of the action.",
+  "rationale": {
+    "beat": "Use when an actual still has a dark clear lower corner and the setting itself is the hook.",
+    "why_this_composition": "A full-width frame reveals the place from the level of the action. The title sits low on a known quiet patch of the picture, where it reads as part of a title card.",
+    "use_when": "Use when an actual still has a dark clear lower corner and the setting itself is the hook.",
+    "avoid_when": "Avoid if a foreground face, bright clothing, water glare or a second light enters the title area. Use Room before title for those pictures.",
+    "pairs_with": [
+      "logline-page-turn",
+      "tone-in-close-up"
+    ],
+    "teaches": "Keep editable letters on the dark edge and recheck with your final picture.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "covers"
+  ],
+  "soul": "The film name sits at the height the camera watches the story.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "opening-waterline",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 108
+      },
+      "aspect": 1.7777777777777777,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A quiet wide view from the level of the action, with the bright subject in the far right third."
+    },
+    {
+      "type": "shape",
+      "id": "soft-global-scrim",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 108
+      },
+      "shape": "rect",
+      "color": "picture-scrim",
+      "opacity": 0.22
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "display",
+      "color": "ink-on-picture",
+      "box": {
+        "x": 11,
+        "y": 66,
+        "w": 126,
+        "h": 31
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 11,
+        "placeholder": "Give the film title at the level of the scene.",
+        "example": "The Pool at Six",
+        "caveat": "Keep editable letters on the dark edge and recheck with your final picture."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "standard",
+      "expansive"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the title within the clear lower-left field. Use the original aperture when the dark corner only exists in one crop."
+  }
+}

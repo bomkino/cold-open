@@ -1,17 +1,63 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Cold Open</title>
-<style>
-  html,body{height:100%;margin:0}
-  body{display:grid;place-items:center;background:#f4f1ea;color:#1a1a1a;font:400 1rem/1.5 ui-sans-serif,system-ui,-apple-system,sans-serif}
-  main{text-align:center;padding:2rem}
-  h1{font-weight:500;font-size:clamp(1.75rem,4vw,2.75rem);letter-spacing:-0.01em;margin:0 0 .5rem}
-  p{margin:0;opacity:.6}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Turn your treatment, notes, or script into an editable film or TV pitch deck.">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>Cold Open · Film and TV pitch decks</title>
+  <script type="module" src="/assets/js/site/home.js"></script>
 </head>
-<body><main><h1>Cold Open</h1><p>In the works at pitch.dog.</p></main></body>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="wordmark" href="/" aria-label="Cold Open home"><img src="/assets/mark.svg" width="29" height="29" alt=""> Cold Open</a>
+      <nav aria-label="Main navigation">
+        <a href="/layouts/">Layouts</a><a href="/palettes/">Palettes</a><a href="/type/">Type</a>
+        <details class="nav-tools"><summary>Tools</summary><div><a href="/scrim/">Scrim</a><a href="/backgrounds/">Backgrounds</a></div></details>
+        <a href="/learn/">Learn</a>
+      </nav>
+      <a class="nav-action" href="/build/">Build a deck <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+  <main id="main" class="home">
+  <section class="wrap hero" aria-labelledby="title">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="amber-dot" aria-hidden="true"></span> FILM &amp; TV PITCH DECKS</p>
+      <h1 id="title">From writing<br>to <em>pitch deck.</em></h1>
+      <p class="hero-summary">Paste a treatment, a script or a page of notes. Get a deck you can make your own.</p>
+      <form id="start-form" class="start-form" action="/build/">
+        <label for="start-copy">Paste your writing</label>
+        <textarea id="start-copy" rows="3" placeholder="A logline, a treatment, or whatever you have so far…" required></textarea>
+        <div class="start-actions"><button class="button button-amber" type="submit">Build my deck <span aria-hidden="true">→</span></button><a href="/build/?sample=the-pool-at-six">Try the sample <span aria-hidden="true">↗</span></a></div>
+      </form>
+      <p class="privacy-line"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M5 10.5h14v10H5z"/></svg> Your writing stays in this browser.</p>
+    </div>
+    <figure class="hero-film">
+      <a class="hero-still" href="/build/?sample=the-pool-at-six&amp;view=deck" aria-label="Open The Pool at Six sample deck"><img class="hero-photo" src="/assets/stills/the-pool-at-six/pool-empty.jpg" alt="An empty tiled swimming pool before dawn, with the utility door casting warm light on the water." width="1672" height="941" fetchpriority="high"><span class="still-title" aria-hidden="true">The Pool<br><i>at Six</i></span></a>
+      <figcaption><span>THE POOL AT SIX <span class="caption-middle">/ SHORT FILM</span></span><a href="#sample">View sample deck <span aria-hidden="true">↗</span></a></figcaption>
+    </figure>
+  </section>
+  <section id="sample" class="sample-band" aria-labelledby="sample-title">
+    <div class="wrap">
+      <div class="sample-heading"><div><p class="eyebrow">SAMPLE DECK</p><h2 id="sample-title">The Pool at Six</h2></div><a href="/build/?sample=the-pool-at-six&amp;view=deck" class="button button-outline">Open the full deck <span aria-hidden="true">→</span></a></div>
+      <p class="sample-summary">On the last morning of a public pool, a cleaner has twelve minutes to give her brother the swim she owes him.</p>
+      <div class="sample-grid"><style>@font-face{font-family:"Instrument Serif";src:url("/fonts/instrument-serif/regular.woff2");font-weight:400;font-display:swap}</style><figure><div class="slide-frame"><article class="co-slide" data-layout="cover-at-the-waterline" aria-label="Title at the waterline" style="width:1920px;height:1080px;background:#0b1f18"><div class="co-layer co-image" data-layer="opening-waterline" style="left:0px;top:0px;width:1920px;height:1080px"><img src="/assets/stills/the-pool-at-six/pool-empty.jpg" alt="An empty tiled swimming pool before dawn, with the utility door casting warm light on the water." style="left:0px;top:-0.28708px;width:1920px;height:1080.57416px" decoding="async"></div><div class="co-layer" data-layer="soft-global-scrim" style="left:0px;top:0px;width:1920px;height:1080px;background:#030705;opacity:0.22" aria-hidden="true"></div><div class="co-layer co-copy" data-layer="film-title" data-explicit-lines data-role="display" style="left:110px;top:660px;width:1260px;height:310px;justify-content:flex-end;color:#fcf9f2;font-family:&quot;Instrument Serif&quot;,system-ui,sans-serif;font-size:124px;font-weight:400;letter-spacing:-0.035em;line-height:1;text-align:left"><div>The Pool at Six</div></div></article></div><figcaption>Cover</figcaption></figure><figure><div class="slide-frame"><article class="co-slide" data-layout="logline-page-turn" aria-label="The line that buys another page" style="width:1920px;height:1080px;background:#0b1f18"><div class="co-layer" data-layer="small-rule" style="left:100px;top:190px;width:140px;height:10px;background:#4bd0be;opacity:1" aria-hidden="true"></div><div class="co-layer co-copy" data-layer="main-copy" data-explicit-lines data-role="display" style="left:100px;top:290px;width:1560px;height:690px;justify-content:flex-start;color:#f4eede;font-family:&quot;Instrument Serif&quot;,system-ui,sans-serif;font-size:124px;font-weight:400;letter-spacing:-0.035em;line-height:1;text-align:left"><div>On the last morning of a public pool, a
+cleaner has twelve minutes to give her
+brother the swim she owes him.</div></div></article></div><figcaption>Logline</figcaption></figure><figure><div class="slide-frame"><article class="co-slide" data-layout="tone-in-close-up" aria-label="Hold one small detail" style="width:1920px;height:1080px;background:#0b1f18"><div class="co-layer co-copy" data-layer="page-heading" data-explicit-lines data-role="title" style="left:80px;top:100px;width:1690px;height:120px;justify-content:flex-start;color:#f4eede;font-family:&quot;Instrument Serif&quot;,system-ui,sans-serif;font-size:68px;font-weight:400;letter-spacing:-0.03em;line-height:1.08;text-align:left"><div>Tone</div></div><div class="co-layer co-copy" data-layer="main-copy" data-explicit-lines data-role="quote" style="left:80px;top:330px;width:910px;height:650px;justify-content:flex-start;color:#f4eede;font-family:&quot;Instrument Serif&quot;,system-ui,sans-serif;font-size:62px;font-weight:400;letter-spacing:-0.025em;line-height:1.12;text-align:left"><div>Funny enough to see the ridiculous sock, quiet
+enough to hold on the empty starting block.</div></div><div class="co-layer co-image" data-layer="tone-detail" style="left:1050px;top:275.83333px;width:790px;height:658.33333px"><img src="/assets/stills/the-pool-at-six/pool-ladder.jpg" alt="The curve of a wet steel ladder breaking the dark pool water." style="left:-189.87425px;top:0px;width:1169.74849px;height:658.33333px" decoding="async"></div></article></div><figcaption>Tone</figcaption></figure></div>
+    </div>
+  </section></main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="/"><img src="/assets/mark.svg" width="26" height="26" alt=""> Cold Open</a>
+      <p>Free tools for film and TV pitches.</p>
+      <div><a href="/about/">About</a><a href="/about/#license">CC0 1.0</a></div>
+    </div>
+  </footer>
+</body>
 </html>

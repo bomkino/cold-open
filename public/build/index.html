@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Paste your writing, review which pages it goes to and download an editable deck.">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>Build a deck · Cold Open</title>
+  <script type="module" src="/assets/js/site/editor.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="wordmark" href="/" aria-label="Cold Open home"><img src="/assets/mark.svg" width="29" height="29" alt=""> Cold Open</a>
+      <nav aria-label="Main navigation">
+        <a href="/layouts/">Layouts</a><a href="/palettes/">Palettes</a><a href="/type/">Type</a>
+        <details class="nav-tools"><summary>Tools</summary><div><a href="/scrim/">Scrim</a><a href="/backgrounds/">Backgrounds</a></div></details>
+        <a href="/learn/">Learn</a>
+      </nav>
+      <a class="nav-action" href="/build/" aria-current="page">Build a deck <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+  <main id="main" class="inner">
+  <div class="wrap page-intro"><p class="eyebrow">DECK BUILDER</p><h1>Build a deck</h1><p class="intro-copy">Start with the writing you have. You can change where it goes before you make the deck.</p></div>
+  <div class="wrap editor">
+    <div id="editor-alert" class="global-alert" role="alert" hidden></div>
+    <section id="writing" class="editor-step" aria-labelledby="writing-title">
+      <div class="step-heading"><span class="step-number" aria-hidden="true">01</span><div><h2 id="writing-title">Your writing</h2><p>Paste plain text, Markdown or Fountain.</p></div></div>
+      <form id="writing-form" class="editor-body">
+        <label for="source-copy" class="visually-hidden">Paste your writing</label><textarea id="source-copy" rows="8" placeholder="Paste your writing…" required></textarea>
+        <div class="form-actions"><button class="button button-amber" id="sort-writing" type="submit" disabled>Sort my writing <span aria-hidden="true">→</span></button><button class="button link-button" id="load-sample" type="button" disabled>Use sample writing</button></div>
+        <p class="privacy-line">Your writing and pictures stay in this browser.</p>
+      </form>
+    </section>
+    <section id="assignments" class="editor-step" aria-labelledby="assignments-title" hidden>
+      <div class="step-heading"><span class="step-number" aria-hidden="true">02</span><div><h2 id="assignments-title" tabindex="-1">Review the assignments</h2><p>Change a section’s destination using its menu.</p></div><p id="assignment-count" class="step-status" role="status"></p></div>
+      <div class="editor-body"><ol id="blocks" class="assignments"></ol><a class="button button-dark" href="#deck-settings">Choose deck settings <span aria-hidden="true">→</span></a></div>
+    </section>
+    <section id="deck-settings" class="editor-step" aria-labelledby="settings-title" hidden>
+      <div class="step-heading"><span class="step-number" aria-hidden="true">03</span><div><h2 id="settings-title">Shape the deck</h2><p>Choose who will read it and how it should look.</p></div></div>
+      <form id="settings-form" class="editor-body">
+        <fieldset><legend>Structure</legend><div class="field-grid"><label class="field" for="deck-type">Deck type<select id="deck-type" name="deck-type"></select></label><label class="field" for="genre">Genre<select id="genre" name="genre"></select></label><label class="field" for="length">Length<select id="length" name="length"></select></label><label class="field" for="room">Where it will be read<select id="room" name="room"></select></label><label class="field" for="stills">Do you have stills?<select id="stills" name="stills"></select></label><label class="field" for="cast">Do you have cast attached?<select id="cast" name="cast"></select></label></div></fieldset>
+        <fieldset><legend>Appearance</legend><div class="field-grid"><label class="field" for="palette">Palette<select id="palette" name="palette"></select></label><label class="field field-pair" for="pair">Font pair<select id="pair" name="pair"></select></label><label class="field" for="size">Type size<select id="size" name="size"></select></label><label class="field" for="mode">Light or dark<select id="mode" name="mode"></select></label></div></fieldset>
+        <div id="pictures-field" class="local-pictures" hidden><label for="pictures">Add stills</label><p id="picture-help">Choose PNG, JPEG or WebP files. The builder places them into picture frames in file order.</p><input id="pictures" type="file" accept="image/png,image/jpeg,image/webp" multiple aria-describedby="picture-help"><p id="picture-status" role="status"></p></div>
+        <button class="button button-amber" type="submit">Preview my deck <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+    <section id="preview" class="editor-step" aria-labelledby="preview-title" hidden>
+      <div class="step-heading"><span class="step-number" aria-hidden="true">04</span><div><h2 id="preview-title" tabindex="-1">Deck preview</h2><p>Choose a layout on any page, then download the deck.</p></div><p id="preview-status" class="step-status" role="status"></p></div>
+      <div class="editor-body">
+        <div class="output-bar"><button id="pptx" class="button button-amber" type="button">Download PowerPoint <span aria-hidden="true">↓</span></button><button id="print" class="button button-dark" type="button">Print / save PDF</button><button id="share" class="button link-button" type="button" hidden>Get a share code</button><span id="export-status" role="status"></span></div>
+        <details id="import-guide" class="guide"><summary>Import the PowerPoint into Canva</summary><ol><li>Download the PowerPoint file above.</li><li>From your Canva home page, choose <strong>Upload</strong> and select the file.</li><li>Open the imported presentation. Check line breaks and fonts before you send it.</li></ol><p>Canva import and free-plan font availability are unverified. A Cold Open Canva app is in development.</p></details>
+        <div id="share-panel" class="share-panel" hidden><label class="field" for="share-code">Share code<input id="share-code" type="text" spellcheck="false" autocomplete="off"></label><button type="button" class="button button-dark" id="apply-code">Apply code</button><p>A code shares layout and styling choices. It leaves your writing and pictures in this browser.</p><p id="share-status" role="status"></p></div>
+        <ol id="pages" class="deck-pages" aria-label="Deck pages"></ol>
+      </div>
+    </section>
+    <noscript><p>Enable JavaScript to build a deck in your browser.</p></noscript>
+  </div><div id="print-deck" aria-hidden="true"></div><style id="deck-fonts"></style></main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="/"><img src="/assets/mark.svg" width="26" height="26" alt=""> Cold Open</a>
+      <p>Free tools for film and TV pitches.</p>
+      <div><a href="/about/">About</a><a href="/about/#license">CC0 1.0</a></div>
+    </div>
+  </footer>
+</body>
+</html>

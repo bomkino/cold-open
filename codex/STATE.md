@@ -24,10 +24,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 | Started (UTC) | Model and effort | Resumed at task | Note |
 |---|---|---|---|
 | 2026-12-09 18:04:02 | Current Codex session (exact runtime settings unverified) | 0.1 | Setup complete from the previous session; began at brief revision `3f5d113`. |
+| 2026-12-09 18:51:54 | Current Codex session | 5.3 | Shell transport reconnected. Confirmed the same worktree and checkpoint `71ad6ff`. |
 
 ## Now
 
-- 5.3 and 5.4: Cull materially different variants with the full font set and render the bank for review.
+- 5.3 and 5.4: Add specifically authored arrangements, cull geometry, and review the bank. Continue same-film still batches and integrated visual review.
 
 ## Phases
 
@@ -56,19 +57,19 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
-  - [x] 32 palettes · [x] 24 pairs · [x] fonts-to-verify.md · [ ] S/M/L tuned · [ ] specimen and palette sheets
+  - [x] 36 palettes · [x] 26 pairs · [x] fonts-to-verify.md · [ ] S/M/L tuned · [ ] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
-  - [x] recipes (9 + one-sheet) · [x] genre logic (16/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (over 120) · [x] share code · [x] paste test (found/misplaced/lost)
+  - [x] recipes (9 + one-sheet) · [x] genre logic (18/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (over 120) · [x] share code · [x] paste test (found/misplaced/lost)
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [ ] **8b. Placeholder pictures** (Sol prompter, imagers)
   - [ ] look bibles (8) · [ ] prompts (all slots) · [ ] pictures _/240 (or fallback IMAGE_BATCH.md) · [ ] wired into sample decks
-- [ ] **9. PPTX writer** (Sol xhigh)
-  - [x] writer + zip · [x] text, frames, shapes, notes · [ ] verification · [x] docs/pptx.md
+- [x] **9. PPTX writer** (Sol xhigh)
+  - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
   - [x] SDK types · [x] payloads · [x] Canva limits respected · [x] typecheck + fixtures + docs
 - [ ] **11. Site** (Sol xhigh)
-  - [ ] home · [ ] picker · [ ] layouts · [ ] palettes and type · [ ] Scrim · [ ] backgrounds · [ ] learn · [ ] about and license · [ ] 4 widths reviewed · [ ] linkcheck
+  - [x] home · [x] picker · [x] layouts · [x] palettes and type · [x] Scrim · [x] backgrounds · [x] learn · [x] about and license · [x] 4 widths reviewed · [x] linkcheck
 - [ ] **12. Polish** (Astra critique, Sol execution)
   - [ ] paste flow · [ ] weakest 30 masters · [ ] type · [ ] palettes and plates · [ ] copy · [ ] site · [ ] master contact sheet
 - [ ] **13. QA and audit** (Sol, Astra blind audit)
@@ -94,7 +95,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Browser editor handed back nine routes and editable files for all eight samples.
 - Two designers delivered further family sets; reviewed evidence and fixes are landing.
 - Variant builder is improving actual composition changes after the first cull.
-- First 19 generated stills in the manifest. Second image batch and complete prompt bank are in progress.
+- 40 generated stills in the manifest. Second image batch and complete prompt bank are in progress.
 
 ## Evidence log
 
@@ -137,11 +138,18 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 18:44 UTC · 9 · Native OOXML fixture passes unzip, XML/read-back and LibreOffice raster. The browser downloaded all eight samples as editable files. Full format/style matrix pending.
 - 2026-12-09 18:44 UTC · 11 · All nine routes rendered at four widths with no console errors or external requests. Eight browser exports opened in python-pptx. Home measured 286–401 KB before fonts.
 
+- 2026-12-09 18:57 UTC · 5.3 · 431 accepted choices after browser-render perceptual cull and 323,549 text-fit checks. `codex/reviews/bank/cull.json` records each decision.
+- 2026-12-09 18:57 UTC · 6.1–6.2 · 36 palettes, 26 pairs, and 18 genres including animation and festival work. All minimum palette contrast checks passed at 5.53:1.
+- 2026-12-09 18:57 UTC · 7 · The expanded library runs the 4,320 answer combinations and 4,000 seeded code tests.
+- 2026-12-09 18:57 UTC · 8b · Catalog covers eight look bibles and hundreds of authored native-ratio prompts. 40 verified images added so far. One-pass asset batches continue.
+- 2026-12-09 18:57 UTC · 9 · All 60 style/deck combinations pass ZIP, XML and independent exact text/notes read-back. 1,431 slides. Browser and Node outputs match byte-for-byte. LibreOffice comparison recorded.
+- 2026-12-09 18:57 UTC · 11 · Critic fixes addressing cover, logline, Tone, editorial imagery, mobile pair selector and actual type specimens have live browser and PPTX evidence. Second critique pending.
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The first perceptual cull kept 194 of 1,684 proposals. Most rejections were repeated geometry or thumbnails. Strengthen actual composition axes, then rerun against the full bank. Do not count candidates as accepted.
+- The first perceptual cull kept 194 of 1,684 proposals. A second kept 431 of 3,565, filtering identical boxes, near-matching actual thumbnails and failing copy. The 1,200 target remains open. Authors are adding distinct arrangements to the existing masters and keeping the shared cull criteria.
 
 ## Left over
 

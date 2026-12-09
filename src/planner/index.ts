@@ -26,6 +26,7 @@ export interface PlannerOptions {
   paletteIds?: readonly string[];
   pairIds?: readonly string[];
   fits?: FitCheck;
+  preferredMasters?: Readonly<Record<string, string>>;
 }
 
 export interface PlanBlock extends SampleBlock {
@@ -164,6 +165,7 @@ function candidatesFor(
     (!options.mode || layout.modes.includes(options.mode));
   return layouts.flatMap(master => {
     if (!offered.includes(master.beat) || !allowed(master)) return [];
+    if (master.tags.includes('source-needed') && options.preferredMasters?.[beat] !== master.id) return [];
     const variants = options.variants?.[master.id] ?? [];
     return [master, ...variants.filter(variant => variant.beat === master.beat && allowed(variant))].map(layout => ({ master, layout }));
   });
@@ -179,9 +181,18 @@ function pictureScore(layout: Layout, hasStills: boolean): number {
   return hasStills ? (pictures > 0 ? 0 : 1) : pictures;
 }
 
-function sortChoices(a: FittedCandidate, b: FittedCandidate, beat: string, genre: GenreProfile, answers: PlannerAnswers): number {
+function sortChoices(
+  a: FittedCandidate, b: FittedCandidate, beat: string, genre: GenreProfile,
+  answers: PlannerAnswers, preferred?: string,
+): number {
+  const completed = !a.result.rest.length && !b.result.rest.length;
+  const explicit = (candidate: FittedCandidate) => candidate.master.id === preferred
+    ? (candidate.layout.id === preferred ? 0 : 1) : 2;
+  const coverPictures = completed && beat === 'cover' && !answers.hasStills
+    ? pictureScore(a.layout, false) - pictureScore(b.layout, false) : 0;
   return b.result.words - a.result.words ||
     Number(a.result.rest.length > 0) - Number(b.result.rest.length > 0) ||
+    (completed && preferred ? explicit(a) - explicit(b) : 0) || coverPictures ||
     a.result.distance - b.result.distance ||
     Number(a.layout.beat !== beat) - Number(b.layout.beat !== beat) ||
     preferredIndex(genre.masters.ids, a.master.id) - preferredIndex(genre.masters.ids, b.master.id) ||
@@ -195,9 +206,13 @@ function sortCandidates(
   genre: GenreProfile, answers: PlannerAnswers, options: PlannerOptions,
 ): FittedCandidate[] {
   const density = answersRules.length[answers.length].density;
+  const preferred = options.preferredMasters?.[beat];
   return candidates.map(candidate => ({
     ...candidate, result: allocate(candidate.layout, pieces, beat, density, options.fits),
-  })).filter(candidate => candidate.result.valid).sort((a, b) => sortChoices(a, b, beat, genre, answers));
+  })).filter(({ master, layout, result }) => result.valid && (!master.tags.includes('copy-gated') ||
+    layout.layers.every((layer) => layer.type !== 'text' || layer.teaching.minWords === 0 ||
+      layer.beat === 'title' || layer.beat === 'page-heading' || layer.role === 'folio' || Object.hasOwn(result.copy, layer.id))))
+    .sort((a, b) => sortChoices(a, b, beat, genre, answers, preferred));
 }
 
 function choicesFor(choices: FittedCandidate[], genre: GenreProfile, answers: PlannerAnswers): MasterChoice[] {

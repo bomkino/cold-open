@@ -1,0 +1,130 @@
+import { countWords } from '../copyin/index.js';
+import { slotAliases } from './rules.js';
+const fallbackSlots = new Set(['body', 'copy', 'text']);
+export function slotsFor(layout) {
+    return layout.layers.filter((layer) => layer.type === 'text' && layer.teaching.maxWords >= 1);
+}
+function canUse(slot, piece, goalBeat, layoutBeat) {
+    // A page marked as a story can also serve an explicit pilot summary.
+    if (piece.beat === slot.beat || slotAliases[piece.beat]?.includes(slot.beat))
+        return true;
+    if (goalBeat === 'one-sheet')
+        return false;
+    if (piece.beat !== goalBeat)
+        return false;
+    return slot.beat === layoutBeat || fallbackSlots.has(slot.beat);
+}
+function nextCut(text, capacity) {
+    let end = text.length;
+    let paragraphBreak = 0;
+    let sentenceBreak = 0;
+    let previous = 0;
+    let index = 0;
+    const threshold = Math.ceil(capacity * 0.65);
+    for (const match of text.matchAll(/\S+/gu)) {
+        if (index >= threshold && previous) {
+            const gap = text.slice(previous, match.index);
+            const sentence = /[.!?][)'”"’\]]?$/u.test(text.slice(Math.max(0, previous - 3), previous));
+            if (/(?:\r\n|[\r\n\u2028\u2029])[ \t]*(?:\r\n|[\r\n\u2028\u2029])/u.test(gap))
+                paragraphBreak = match.index;
+            else if (sentence)
+                sentenceBreak = match.index;
+        }
+        if (index === capacity) {
+            end = match.index;
+            break;
+        }
+        index++;
+        previous = match.index + match[0].length;
+    }
+    return { end, natural: paragraphBreak || sentenceBreak };
+}
+function slotLimit(text, wordCapacity, accepts) {
+    if (wordCapacity <= 0)
+        return 0;
+    const largest = nextCut(text, wordCapacity);
+    if (accepts(text.slice(0, largest.end))) {
+        if (largest.end === text.length || !largest.natural)
+            return largest.end;
+        if (accepts(text.slice(0, largest.natural)))
+            return largest.natural;
+        return largest.end;
+    }
+    let low = 1;
+    let high = Math.min(wordCapacity, countWords(text));
+    let best = 0;
+    while (low <= high) {
+        const middle = Math.floor((low + high) / 2);
+        const cut = nextCut(text, middle);
+        if (accepts(text.slice(0, cut.end))) {
+            best = cut.natural && accepts(text.slice(0, cut.natural)) ? cut.natural : cut.end;
+            low = middle + 1;
+        }
+        else {
+            high = middle - 1;
+        }
+    }
+    return best;
+}
+/** Place as much copy as this layout can carry without changing typography. */
+export function allocate(layout, input, beat, density, fits) {
+    const copy = {};
+    const placements = [];
+    let rest = [...input];
+    let words = 0;
+    let distance = 0;
+    let filledSlots = 0;
+    for (const slot of slotsFor(layout)) {
+        let occupied = 0;
+        let slotText = '';
+        let sourceIds = [];
+        // If there is a dedicated slot for a beat, leave that copy for its own slot.
+        const exact = rest.some(piece => piece.beat === slot.beat || slotAliases[piece.beat]?.includes(slot.beat));
+        for (const piece of rest) {
+            if (!canUse(slot, piece, beat, layout.beat))
+                continue;
+            if (exact && piece.beat !== slot.beat && !slotAliases[piece.beat]?.includes(slot.beat))
+                continue;
+            const separator = slotText ? '\n\n' : '';
+            const nextIds = sourceIds.includes(piece.sourceId) ? sourceIds : [...sourceIds, piece.sourceId];
+            const accepts = (prefix) => !fits || fits(layout, {
+                ...copy,
+                [slot.id]: { text: slotText + separator + prefix.trimEnd(), sourceIds: nextIds },
+            });
+            const cut = slotLimit(piece.text, slot.teaching.maxWords - occupied, accepts);
+            if (!cut)
+                break;
+            const text = piece.text.slice(0, cut);
+            const used = countWords(text);
+            slotText += separator + text.trimEnd();
+            occupied += used;
+            sourceIds = nextIds;
+            placements.push({ sourceId: piece.sourceId, slotId: slot.id, start: piece.start, end: piece.start + cut, text });
+            rest = cut === piece.text.length ? rest.filter(remaining => remaining !== piece) : rest.map(remaining => remaining === piece
+                ? { ...remaining, start: remaining.start + cut, text: remaining.text.slice(cut) }
+                : remaining);
+            if (cut < piece.text.length || occupied >= slot.teaching.maxWords)
+                break;
+        }
+        if (!slotText)
+            continue;
+        copy[slot.id] = { text: slotText, sourceIds };
+        words += occupied;
+        const underMinimum = Math.max(0, slot.teaching.minWords - occupied) / slot.teaching.maxWords;
+        distance += Math.abs(occupied / slot.teaching.maxWords - density) + underMinimum;
+        filledSlots++;
+    }
+    return { copy, placements, rest, words, distance: filledSlots ? distance / filledSlots : 0, valid: !fits || fits(layout, copy) };
+}
+/** Aggregate the exact prefixes chosen for this page before offering substitute layouts. */
+export function pagePieces(input, placements) {
+    const ends = new Map();
+    for (const part of placements)
+        ends.set(part.sourceId, Math.max(ends.get(part.sourceId) ?? 0, part.end));
+    return input.flatMap(piece => {
+        const end = ends.get(piece.sourceId);
+        if (end === undefined)
+            return [];
+        return [{ ...piece, text: piece.text.slice(0, end - piece.start) }];
+    });
+}

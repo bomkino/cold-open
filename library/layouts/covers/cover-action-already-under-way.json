@@ -6,7 +6,7 @@
   "purpose": "Open in the middle of an action and name the film once the eye has found it.",
   "rationale": {
     "beat": "Open in the middle of an action and name the film once the eye has found it.",
-    "why_this_composition": "One continuous film frame establishes what is moving and where it might go. The title shares a quiet corner and the whole image carries a single even grade.",
+    "why_this_composition": "The title sits in a clear upper corner while movement continues below it. A reader can watch the scene through the rest of the frame.",
     "use_when": "Use a decisive landscape still with the action toward one side and a quiet patch of negative space toward the bottom left.",
     "avoid_when": "A face, a bright detail or the landing point of the action falls under the title. Choose a separate title field if the corner cannot stay clear.",
     "pairs_with": [
@@ -41,7 +41,7 @@
     "action",
     "title-overlay"
   ],
-  "soul": "The first gesture continues into the unseen next moment while the letters stay back in the quiet corner.",
+  "soul": "The title stays above the active area and the reader follows the movement underneath.",
   "background": "paper",
   "layers": [
     {
@@ -84,19 +84,19 @@
       "role": "display",
       "color": "ink-on-picture",
       "box": {
-        "x": 8,
-        "y": 65,
-        "w": 134,
-        "h": 35
+        "x": 9,
+        "y": 8,
+        "w": 128,
+        "h": 27
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
         "placeholder": "Your film title",
         "example": "A Voice Below the Toll",
-        "caveat": "Use the title as it appears on the script or project file."
+        "caveat": "Keep the top corner clear. Leave the movement an open path in the lower field."
       }
     }
   ],

@@ -1,0 +1,127 @@
+{
+  "id": "tone-in-close-up",
+  "family": "world-look",
+  "name": "Hold one small detail",
+  "beat": "tone",
+  "purpose": "A close still lands on the right at about the size a reader would inspect it.",
+  "rationale": {
+    "beat": "Use when an object or gesture explains tension, humor or tenderness better than another wide view.",
+    "why_this_composition": "A close still lands on the right at about the size a reader would inspect it. The treatment of that detail appears in a substantial text field to its left.",
+    "use_when": "Use when an object or gesture explains tension, humor or tenderness better than another wide view.",
+    "avoid_when": "Avoid reusing an establishing shot or naming a color without action.",
+    "pairs_with": [
+      "cover-at-the-waterline",
+      "sound-after-picture"
+    ],
+    "teaches": "Give the reader something they could film, rather than several mood adjectives.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look"
+  ],
+  "soul": "The picture holds the physical detail while the rendered words give it timing.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 169,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Tone",
+        "example": "Tone",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "tone",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 33,
+        "w": 91,
+        "h": 65
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 51,
+        "placeholder": "Describe how the film handles one action or detail.",
+        "example": "The room is cold. The warmth belongs to the people who stop pretending they came to finish a job.",
+        "caveat": "Give the reader something they could film, rather than several mood adjectives."
+      }
+    },
+    {
+      "type": "image",
+      "id": "tone-detail",
+      "box": {
+        "x": 105,
+        "y": 23,
+        "w": 79,
+        "h": 75
+      },
+      "aspect": 1.2,
+      "align": "center",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "A close view of one tactile detail, distinct from the establishing shot."
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "ratios": [
+      1.2,
+      1.33,
+      1.66
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the specific still and the larger reading field in separate columns."
+  }
+}
