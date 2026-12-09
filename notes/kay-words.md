@@ -1,7 +1,13 @@
-# [Project]: Kay's words
+# Cold Open: Kay's words
 
 *The studio's messages, word for word, dated, oldest first. Em, Jen and Kay often write as one, so "Kay" here means the studio. Paste each one as it arrives, including the ones that come in while you're busy, and mark a client's relayed words as theirs. In a Claude Code Project the coordinator passes them on word for word, and the thread that receives them saves them here. The studio's own words win over any summary of them.*
 
-## [YYYY-MM-DD HH:MM]
+*This repo is public: a line that names a private project or client is left out and marked […].*
 
-> [The message, as sent.]
+## 2026-12-09 15:19
+
+> Two. Cold Open.
+>
+> This is a new project we are working on where we will give away free Canva Templates to people. […]
+>
+> This will be open source. CC0.

@@ -1,32 +1,36 @@
-# [Project]: handover
+# Cold Open: handover
 
 *Read me first, every session and after every compaction. Keep it short and current: replace stale lines rather than adding below them. Point at files and commits by path rather than restating them. Write "verified" only against a check you ran in this session. Dates come from `date`. The files in this folder win over any chat summary.*
 
+*Written 9 Dec 2026. This repo is public: anything private about this project stays in the studio's private notes, never here.*
+
 ## The project
 
-- [Who the client is, what we're making, the voice, the deadline.]
-- From the client, or still to ask: [the brief, content and assets, budget, who signs off, what this replaces; for a site, the domain and who owns the hosting].
-- Repo: [name, under bomkino]. Where it shows: [address, file or folder] ([private until the client says go]). On the drive: [folder].
-- Learnings to read with this: [repo and route, for example "bomkino/website-learnings, SKILL.md"].
+- pitch.dog's own open-source project: free Canva templates for anyone, under CC0 1.0. No client, no deadline. What and the rules: `AGENTS.md`.
+- Still to ask Kay: what exactly we're giving away (kinds, for whom, how many at launch, by when); whether it starts fresh or grows out of earlier free-template work of ours (a guess; nobody has said so); whether the name and the site address stand (`later.md`).
+- Repo: `bomkino/cold-open` (public, CC0 1.0). Where it shows: https://cold-open-templates.pages.dev (placeholder, noindex). On the drive: no home yet.
+- Not found yet: a Codex Cloud environment, and any Figma or Framer files.
 
 ## Where things stand
 
-- Last landed: [commit, date].
+- Last landed: this notes fill, 9 Dec 2026. Before it, the starter, the placeholder page and the CC0 `LICENSE`.
+- No templates yet, and the brief is thin.
 - Now, next and blocked: in `tasks.md`, so they live in one place.
 
 ## Rules that must survive
 
-- [Locked words, exactly as written.]
-- [Sensitivities: what never appears.]
-- [Approved renders, with the file or commit.]
+- Public repo: nothing private, in files or commit messages (`AGENTS.md`).
+- Everything released is CC0 1.0.
 
 ## Verified
 
-- [YYYY-MM-DD] [What]: [how, and the result].
+- 2026-12-09: GitHub reports the repo public with licence `CC0-1.0` (`gh api`).
+- 2026-12-09: https://cold-open-templates.pages.dev answers 200 with the placeholder, `<meta name="robots" content="noindex">` and `X-Robots-Tag: noindex` (curl). The first deploy, queued earlier in the day, has gone live.
 
 ## Only a person can check
 
-- [Real iPhone, by ear, Kay's eye]: [what].
+- Kay: the brief, the name, and when it goes public.
+- Each template in a free Canva account, by hand.
 
 ## Read next
 
