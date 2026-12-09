@@ -220,6 +220,184 @@
       "standard",
       "expansive"
     ],
-    "rule": "Align each time to its event. Keep the order fixed and avoid implying a linear time scale."
+    "rule": "Align each time to its event. Keep the order fixed and avoid implying a linear time scale.",
+    "arrangements": [
+      {
+        "id": "three-time-posts",
+        "name": "Three times across the page",
+        "why": "Set three compact moments on a common line when the writer’s timed events are easier to compare side by side.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 163,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-time",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 52,
+              "h": 16
+            }
+          },
+          {
+            "id": "first-event",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 52,
+              "h": 51
+            }
+          },
+          {
+            "id": "between-times",
+            "box": {
+              "x": 64,
+              "y": 31,
+              "w": 1,
+              "h": 70
+            }
+          },
+          {
+            "id": "second-time",
+            "box": {
+              "x": 70,
+              "y": 31,
+              "w": 52,
+              "h": 16
+            }
+          },
+          {
+            "id": "second-event",
+            "box": {
+              "x": 70,
+              "y": 50,
+              "w": 52,
+              "h": 51
+            }
+          },
+          {
+            "id": "before-last-time",
+            "box": {
+              "x": 126,
+              "y": 31,
+              "w": 1,
+              "h": 70
+            }
+          },
+          {
+            "id": "third-time",
+            "box": {
+              "x": 132,
+              "y": 31,
+              "w": 52,
+              "h": 16
+            }
+          },
+          {
+            "id": "third-event",
+            "box": {
+              "x": 132,
+              "y": 50,
+              "w": 52,
+              "h": 51
+            }
+          }
+        ]
+      },
+      {
+        "id": "time-above-event",
+        "name": "Times above their events",
+        "why": "Keep each time attached to the beginning of its event when the event needs the full width of an entry.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 40,
+              "h": 28
+            }
+          },
+          {
+            "id": "first-time",
+            "box": {
+              "x": 53,
+              "y": 5,
+              "w": 131,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-event",
+            "box": {
+              "x": 53,
+              "y": 17,
+              "w": 131,
+              "h": 22
+            }
+          },
+          {
+            "id": "between-times",
+            "box": {
+              "x": 53,
+              "y": 40,
+              "w": 131,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-time",
+            "box": {
+              "x": 53,
+              "y": 41,
+              "w": 131,
+              "h": 12
+            }
+          },
+          {
+            "id": "second-event",
+            "box": {
+              "x": 53,
+              "y": 53,
+              "w": 131,
+              "h": 20
+            }
+          },
+          {
+            "id": "before-last-time",
+            "box": {
+              "x": 53,
+              "y": 74,
+              "w": 131,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-time",
+            "box": {
+              "x": 53,
+              "y": 75,
+              "w": 131,
+              "h": 12
+            }
+          },
+          {
+            "id": "third-event",
+            "box": {
+              "x": 53,
+              "y": 87,
+              "w": 131,
+              "h": 20
+            }
+          }
+        ]
+      }
+    ]
   }
 }

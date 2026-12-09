@@ -17,7 +17,10 @@
     "site": "npm run build && node tools/build-site.mjs",
     "assets": "node tools/assets.mjs",
     "variants": "node tools/variant-bank.mjs",
-    "contacts": "node tools/contact-sheet.mjs"
+    "contacts": "node tools/contact-sheet.mjs",
+    "specimens": "node tools/review-specimens.mjs",
+    "fit": "node tools/fit.mjs",
+    "verify-site": "node tools/verify-site.mjs"
   },
   "devDependencies": {
     "@canva/asset": "2.4.0",

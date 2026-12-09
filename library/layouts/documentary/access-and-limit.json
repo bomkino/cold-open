@@ -102,6 +102,110 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures."
+    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "arrangements": [
+      {
+        "id": "reading-edge",
+        "name": "Shared reading edge",
+        "why": "Place the status directly on the deck’s usual left edge so a reviewer can find it again.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 14,
+              "y": 10,
+              "w": 161,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 33,
+              "w": 132,
+              "h": 64
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 1,
+              "h": 69
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-page",
+        "name": "Inset reading page",
+        "why": "Use an inset reading field for a more personal description of access.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 15,
+              "w": 148,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 38,
+              "w": 132,
+              "h": 59
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 20,
+              "y": 36,
+              "w": 1,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-rail",
+        "name": "Heading in the margin",
+        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 42,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 58,
+              "y": 16,
+              "w": 126,
+              "h": 80
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 51,
+              "y": 16,
+              "w": 1,
+              "h": 80
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -126,6 +126,76 @@
       "top",
       "bottom"
     ],
-    "rule": "Do not use the frame to imply access beyond the stated boundary."
+    "rule": "Do not use the frame to imply access beyond the stated boundary.",
+    "arrangements": [
+      {
+        "id": "boundary-image",
+        "name": "Wide evidence view",
+        "why": "Use a wider view when the access boundary is obvious even to a reader who has never seen the place.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 72,
+              "h": 63
+            }
+          },
+          {
+            "id": "access-boundary",
+            "box": {
+              "x": 89,
+              "y": 33,
+              "w": 1,
+              "h": 66
+            }
+          },
+          {
+            "id": "threshold",
+            "box": {
+              "x": 99,
+              "y": 31,
+              "w": 85,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "boundary-small-view",
+        "name": "Smaller context frame",
+        "why": "A compact frame supports a longer permission description without taking attention off it.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 111,
+              "h": 62
+            }
+          },
+          {
+            "id": "access-boundary",
+            "box": {
+              "x": 127,
+              "y": 33,
+              "w": 1,
+              "h": 64
+            }
+          },
+          {
+            "id": "threshold",
+            "box": {
+              "x": 136,
+              "y": 43,
+              "w": 48,
+              "h": 48
+            }
+          }
+        ]
+      }
+    ]
   }
 }

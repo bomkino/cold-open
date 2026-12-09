@@ -113,6 +113,76 @@
       false,
       true
     ],
-    "rule": "Keep different images at the same visual scale."
+    "rule": "Keep different images at the same visual scale.",
+    "arrangements": [
+      {
+        "id": "contact-stacked",
+        "name": "Two views from one place",
+        "why": "Stack both views at the same scale when they share a vertical detail such as a lamp or window.",
+        "layers": [
+          {
+            "id": "visual-a",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 86,
+              "h": 43
+            }
+          },
+          {
+            "id": "visual-b",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 86,
+              "h": 43
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 104,
+              "y": 23,
+              "w": 80,
+              "h": 69
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-below-note",
+        "name": "Two views follow one rule",
+        "why": "Put an exact visual rule first and compare the related pictures beneath it.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 166,
+              "h": 30
+            }
+          },
+          {
+            "id": "visual-a",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 82,
+              "h": 53
+            }
+          },
+          {
+            "id": "visual-b",
+            "box": {
+              "x": 102,
+              "y": 46,
+              "w": 82,
+              "h": 53
+            }
+          }
+        ]
+      }
+    ]
   }
 }

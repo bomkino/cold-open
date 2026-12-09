@@ -9,13 +9,14 @@
 - pitch.dog's own open-source project: free Canva templates for anyone, under CC0 1.0. No client, no deadline. What and the rules: `AGENTS.md`.
 - Still to ask Kay: what exactly we're giving away (kinds, for whom, how many at launch, by when); whether it starts fresh or grows out of earlier free-template work of ours (a guess; nobody has said so); whether the name and the site address stand (`later.md`).
 - Repo: `bomkino/cold-open` (public, CC0 1.0). Where it shows: https://cold-open-templates.pages.dev (placeholder, noindex). On the drive: no home yet.
-- Not found yet: a Codex Cloud environment, and any Figma or Framer files.
+- The overnight checkout is in Codex Cloud. Design, exports and reference evidence live with the branch.
 
 ## Where things stand
 
-- Last landed: `CODEX_BRIEF.md` and `codex/`, the brief for a 12-hour unattended Codex run (9 Dec 2026). Codex works on `codex/overnight-1`, tracks itself in `codex/STATE.md` and reports in `codex/MORNING.md`. Before it: this notes fill, 9 Dec 2026. Before it, the starter, the placeholder page and the CC0 `LICENSE`.
-- No templates yet. Working scope (for Kay to confirm): the builder from the 5 Dec study, one open layout library with HTML, PPTX and Canva renderers.
-- Now, next and blocked: in `tasks.md`, so they live in one place.
+- Overnight work is on `codex/overnight-1`. The current task and evidence live in `codex/STATE.md`.
+- Paste, beat assignment, fit, editable PowerPoint and PDF all run in the browser. The site build is in `public/`; the current public Pages placeholder stays on `main`.
+- Verified during the run: a full 60-case native PowerPoint QA matrix, all nine site routes at four widths, and full master fit across all 26 pairs and three sizes. Refresh these after bank and art changes.
+- Current work: family layout review and variant checks, opening-page polish, and same-film placeholder art. User direction prioritizes layout while image batches continue in parallel.
 
 ## Rules that must survive
 

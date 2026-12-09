@@ -65,6 +65,58 @@
     }
   ],
   "axes": {
-    "rule": "Keep the two guide edges on the common page margins."
+    "rule": "Keep the two guide edges on the common page margins.",
+    "arrangements": [
+      {
+        "id": "reading-field-guides",
+        "name": "A narrow reading guide",
+        "why": "Mark only the useful beginning and ending of a reading area for extra material.",
+        "layers": [
+          {
+            "id": "template-top",
+            "box": {
+              "x": 23,
+              "y": 12,
+              "w": 145,
+              "h": 1
+            }
+          },
+          {
+            "id": "template-bottom",
+            "box": {
+              "x": 23,
+              "y": 97,
+              "w": 145,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "image-field-guides",
+        "name": "A tall picture guide",
+        "why": "Give a future portrait or document a clear top and bottom without a stock placeholder.",
+        "layers": [
+          {
+            "id": "template-top",
+            "box": {
+              "x": 48,
+              "y": 9,
+              "w": 96,
+              "h": 1
+            }
+          },
+          {
+            "id": "template-bottom",
+            "box": {
+              "x": 48,
+              "y": 101,
+              "w": 96,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
   }
 }

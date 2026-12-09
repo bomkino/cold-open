@@ -49,7 +49,7 @@
       "box": {
         "x": 8,
         "y": 8,
-        "w": 110,
+        "w": 96,
         "h": 92
       },
       "aspect": 1.85,
@@ -69,10 +69,10 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 124,
-        "y": 34,
-        "w": 60,
-        "h": 60
+        "x": 112,
+        "y": 28,
+        "w": 72,
+        "h": 67
       },
       "align": "left",
       "anchor": "center",
@@ -107,6 +107,95 @@
       false,
       true
     ],
-    "rule": "Keep the threshold next to the title gutter. Protect the relevant floor line when shifting the focal position. A mirror needs a shot that can leave the other way."
+    "rule": "Keep the threshold next to the title gutter. Protect the relevant floor line when shifting the focal position. A mirror needs a shot that can leave the other way.",
+    "arrangements": [
+      {
+        "id": "name-at-the-doorstep",
+        "name": "The title below the threshold",
+        "why": "Choose the doorway along the lower right of a wide shot. Continue the eye downward to the title just outside it.",
+        "layers": [
+          {
+            "id": "room-threshold",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 51
+            },
+            "align": "right",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 48,
+              "y": 62,
+              "w": 136,
+              "h": 38
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "enter-through-the-near-edge",
+        "name": "The title before entering the room",
+        "why": "Use a subject moving into the picture from the near left edge. Move from the name through the doorway into the room.",
+        "layers": [
+          {
+            "id": "room-threshold",
+            "box": {
+              "x": 90,
+              "y": 8,
+              "w": 94,
+              "h": 92
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 76,
+              "h": 57
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "turn-at-the-landing",
+        "name": "The threshold above a low landing",
+        "why": "Place the title low and across from a high, inset frame when the doorway leads into a stairwell, hall or space below it.",
+        "layers": [
+          {
+            "id": "room-threshold",
+            "box": {
+              "x": 44,
+              "y": 8,
+              "w": 140,
+              "h": 50
+            },
+            "align": "right",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 38
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

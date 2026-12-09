@@ -105,6 +105,80 @@
       false,
       true
     ],
-    "rule": "The utterance and its attribution remain together above the profile."
+    "rule": "The utterance and its attribution remain together above the profile.",
+    "arrangements": [
+      {
+        "id": "voice-beside-action",
+        "name": "Voice beside the profile",
+        "why": "Keep the line in sight while the profile explains what brings the character to say it.",
+        "layers": [
+          {
+            "id": "character-line",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 84,
+              "h": 79
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "voice-to-profile",
+            "box": {
+              "x": 96,
+              "y": 13,
+              "w": 1,
+              "h": 82
+            }
+          },
+          {
+            "id": "speaker-profile",
+            "box": {
+              "x": 106,
+              "y": 15,
+              "w": 78,
+              "h": 80
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "voice-like-a-scene",
+        "name": "The line falls out of the air",
+        "why": "Begin with one held line, then carry the reader into the profile at a second inset origin.",
+        "layers": [
+          {
+            "id": "character-line",
+            "box": {
+              "x": 24,
+              "y": 8,
+              "w": 145,
+              "h": 37
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "voice-to-profile",
+            "box": {
+              "x": 69,
+              "y": 48,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "speaker-profile",
+            "box": {
+              "x": 33,
+              "y": 56,
+              "w": 126,
+              "h": 43
+            }
+          }
+        ]
+      }
+    ]
   }
 }

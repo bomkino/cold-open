@@ -122,6 +122,94 @@
       false,
       true
     ],
-    "rule": "Keep the first-season condition near the origin and the continuing account across the wider field."
+    "rule": "Keep the first-season condition near the origin and the continuing account across the wider field.",
+    "arrangements": [
+      {
+        "id": "inheritance-and-return",
+        "name": "The first condition above the return",
+        "why": "Read the unresolved condition first, then give the future season its own wide measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 155,
+              "h": 17
+            }
+          },
+          {
+            "id": "point-of-origin",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 162,
+              "h": 22
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "future-progression",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 166,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "handoff-as-margin-note",
+        "name": "An origin in the margin",
+        "why": "Keep the later season at the main reading origin and leave the first season’s condition visible beside it for reference.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 174,
+              "h": 18
+            }
+          },
+          {
+            "id": "future-progression",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 114,
+              "h": 69
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 134,
+              "y": 33,
+              "w": 50,
+              "h": 1
+            }
+          },
+          {
+            "id": "point-of-origin",
+            "box": {
+              "x": 134,
+              "y": 39,
+              "w": 50,
+              "h": 38
+            }
+          }
+        ]
+      }
+    ]
   }
 }

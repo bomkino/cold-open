@@ -1,6 +1,7 @@
 import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { basename } from 'node:path';
 import { chromium } from 'playwright';
+import { contrast } from '../src/color/index.ts';
 import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
 import { applyVariant } from '../src/variants/index.ts';
 import { fitSlide, loadFaces, loadLibrary, makeSlide, sampleCopy } from './library.mjs';
@@ -42,7 +43,7 @@ export function selectArt(layout, sample, pictures, standIns) {
   }));
 }
 
-async function routeAssets(page) {
+export async function routeAssets(page) {
   await page.route(`${origin}/**`, async (route) => {
     const path = decodeURIComponent(new URL(route.request().url()).pathname).slice(1);
     if (!/^(?:library|fonts|build\/renders)\/[\w.-]+(?:\/[\w.-]+)*$/u.test(path) || path.includes('..') ||
@@ -52,16 +53,50 @@ async function routeAssets(page) {
   });
 }
 
-async function settled(page) {
+export async function settled(page) {
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map((image) => image.decode()));
   });
 }
 
-function articleHtml(slide) {
+export function articleHtml(slide) {
   const url = (path) => `${origin}/${path}`;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>html,body{margin:0}${slideStyles}${fontStyles([slide], { fontUrl: url })}</style></head><body>${renderSlide(slide, {assetUrl: url})}</body></html>`;
+}
+
+async function pictureContrast(page, layout, slide) {
+  const ids = new Set(layout.layers.filter((layer) => layer.type === 'text' && layer.color === 'ink-on-picture').map(({id})=>id));
+  if (!ids.size) return [];
+  const regions = await page.locator('.co-copy').evaluateAll((elements, wanted) => elements.flatMap((element) => {
+    const id = element.getAttribute('data-layer');
+    if (!wanted.includes(id)) return [];
+    const range = document.createRange();
+    range.selectNodeContents(element.firstElementChild);
+    const points = [...range.getClientRects()].flatMap((rect) => rect.width < 2 ? [] : [0.15,0.32,0.5,0.68,0.85].flatMap((x)=>([0.26,0.52,0.76].map((y)=>[
+      Math.round(rect.left+rect.width*x),Math.round(rect.top+rect.height*y),
+    ]))));
+    return [{id,points}];
+  }), [...ids]);
+  const hide = await page.addStyleTag({ content: '.co-copy{visibility:hidden}' });
+  const png = await page.screenshot({animations:'disabled'});
+  await hide.evaluate((style)=>style.remove());
+  const sampled = await page.evaluate(async ({png,regions}) => {
+    const image = new Image();
+    image.src = `data:image/png;base64,${png}`;
+    await image.decode();
+    const canvas=document.createElement('canvas');canvas.width=image.naturalWidth;canvas.height=image.naturalHeight;
+    const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(image,0,0);
+    return regions.map(({id,points})=>({id,colors:points.filter(([x,y])=>x>=0&&y>=0&&x<canvas.width&&y<canvas.height)
+      .map(([x,y])=>'#'+[...ctx.getImageData(x,y,1,1).data].slice(0,3).map((v)=>v.toString(16).padStart(2,'0')).join(''))}));
+  },{png:png.toString('base64'),regions});
+  return sampled.flatMap(({id,colors})=>{
+    const box=slide.boxes.find((item)=>item.id===id);
+    if (!box || box.type!=='text' || !colors.length) return [];
+    const minimum=(box.size>=32||box.fontWeight>=700&&box.size>=24)?3:4.5;
+    const ratio=Math.min(...colors.map((background)=>contrast(box.color,background)));
+    return [{id,ratio,minimum,samples:colors.length}];
+  });
 }
 
 export async function contactSheet(page, rows, target, { tileWidth = 480, columns = 3, quality = 82 } = {}) {
@@ -89,6 +124,7 @@ export async function contactSheet(page, rows, target, { tileWidth = 480, column
 
 async function main() {
   const argument = process.argv[2];
+  const familySelection = argument === 'variants' ? process.argv[3] : undefined;
   const library = await loadLibrary();
   const metrics = await loadFaces(library.pairs);
   const manifest = await readJson('library/images/manifest.json');
@@ -99,17 +135,29 @@ async function main() {
   const scale = library.scales.find((item) => item.id === 'M');
   const defaultPair = library.pairs.find((item) => item.id === 'instrument-dm');
   const contrastPair = library.pairs.find((item) => item.id === 'barlow-work');
-  const matches = argument && argument !== 'variants' ? library.layouts.filter((layout) => layout.family === argument || layout.id === argument) : library.layouts;
+  const selection = familySelection ?? (argument === 'variants' ? undefined : argument);
+  const matches = selection ? library.layouts.filter((layout) => layout.family === selection || layout.id === selection) : library.layouts;
   if (!matches.length) throw new Error(`No masters match ${argument}.`);
   const stage = { x: 0, y: 0, w: library.canvas.width / library.grid.step, h: library.canvas.height / library.grid.step };
   let layouts = matches;
   if (argument === 'variants') {
     const bank = await readJson('library/variant-index.json');
     const entries = matches.flatMap((layout) => (bank[layout.id] ?? []).map((variant) => applyVariant(layout, variant, stage)));
-    const sampleSize = Math.min(entries.length, 100);
-    layouts = Array.from({ length: sampleSize }, (_, i) => entries[Math.floor(i * entries.length / sampleSize)]);
+    const audit = familySelection ? await readJson('codex/reviews/bank/cull.json') : undefined;
+    const scores = new Map(audit?.audit.flatMap(({ kept }) => kept.map(({ id, score }) => [id, score])));
+    const weakest = familySelection ? [...entries].sort((a, b) => (scores.get(a.id) ?? Infinity) - (scores.get(b.id) ?? Infinity) || a.id.localeCompare(b.id)).slice(0, 12) : [];
+    const weakestIds = new Set(weakest.map(({ id }) => id));
+    const random = entries.filter(({ id }) => !weakestIds.has(id));
+    let seed = 0x434f4c44;
+    for (let i = random.length - 1; i > 0; i--) {
+      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+      const k = seed % (i + 1);
+      [random[i], random[k]] = [random[k], random[i]];
+    }
+    layouts = [...random.slice(0, familySelection ? 24 : 100), ...weakest];
+    if (!layouts.length) throw new Error('There are no kept variants in this selection.');
   }
-  const section = argument ?? 'masters';
+  const section = familySelection ? `variants-${familySelection}` : argument ?? 'masters';
   const root = `build/renders/bank/${section}`;
   const output = `codex/reviews/bank/${section}`;
   await Promise.all([mkdir(root, { recursive: true }), mkdir(output, { recursive: true })]);
@@ -132,12 +180,13 @@ async function main() {
         await page.setContent(articleHtml(rendered.slide));
         await settled(page);
         await page.screenshot({ path: file, animations: 'disabled' });
+        const photoContrast = await pictureContrast(page, layout, rendered.slide);
         const overset = await page.locator('.co-copy').evaluateAll((slots) => slots.flatMap((slot) => {
           const box = slot.getBoundingClientRect();
           const content = slot.firstElementChild;
           return content.scrollWidth > slot.clientWidth + 1 || content.getBoundingClientRect().height > box.height + 1 ? [slot.getAttribute('data-layer')] : [];
         }));
-        findings.push({ layout: layout.id, mode, film: sample.id, overset,
+        findings.push({ layout: layout.id, mode, film: sample.id, overset, photoContrast,
           measured: rendered.fit.filter((item) => !item.fits).map(({ id, overflowX, overflowY }) => ({ id, overflowX, overflowY })),
           pictures: Object.values(art).map((asset) => asset?.file ?? null) });
         images.push({ id: `${layout.id} / ${mode}`, file });
@@ -149,6 +198,7 @@ async function main() {
     }
     await writeFile(`${root}/review-data.json`, `${JSON.stringify(findings, null, 2)}\n`);
     console.log(`${findings.filter((item) => item.overset.length || item.measured.length).length}/${findings.length} proofs reported text fit findings.`);
+    console.log(`${findings.flatMap((item)=>item.photoContrast).filter(({ratio,minimum})=>ratio<minimum).length} picture text regions missed contrast.`);
   } finally {
     await browser.close();
   }

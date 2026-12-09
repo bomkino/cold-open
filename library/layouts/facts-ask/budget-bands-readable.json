@@ -102,6 +102,110 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures."
+    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "arrangements": [
+      {
+        "id": "reading-edge",
+        "name": "Shared reading edge",
+        "why": "Align real budget assumptions with the column a producer will already have been reading.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 166,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 132,
+              "h": 64
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 165,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-page",
+        "name": "Inset reading page",
+        "why": "A narrower budget field makes line breaks easier to review when the copy is a list.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 15,
+              "w": 148,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 38,
+              "w": 132,
+              "h": 59
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 26,
+              "y": 32,
+              "w": 149,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-rail",
+        "name": "Heading in the margin",
+        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 42,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 58,
+              "y": 16,
+              "w": 126,
+              "h": 80
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 37,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
   }
 }

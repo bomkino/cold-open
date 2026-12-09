@@ -116,6 +116,84 @@
       false,
       true
     ],
-    "rule": "Keep evidence contained and the full biography together at the lower reading line."
+    "rule": "Keep evidence contained and the full biography together at the lower reading line.",
+    "arrangements": [
+      {
+        "id": "work-first",
+        "name": "The work comes first",
+        "why": "Show the visual evidence before the biography when the prior work can speak for itself.",
+        "layers": [
+          {
+            "id": "prior-work",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 49
+            },
+            "aspect": 2.05,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 52,
+              "h": 31
+            }
+          },
+          {
+            "id": "credited-bio",
+            "box": {
+              "x": 68,
+              "y": 62,
+              "w": 116,
+              "h": 41
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "credit-with-evidence",
+        "name": "The credit beside its evidence",
+        "why": "Use a compact artifact or portrait still alongside the full bio when the reader needs a longer account of the maker’s work.",
+        "layers": [
+          {
+            "id": "prior-work",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 67,
+              "h": 71
+            },
+            "aspect": 1.2,
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 86,
+              "y": 9,
+              "w": 98,
+              "h": 20
+            }
+          },
+          {
+            "id": "credited-bio",
+            "box": {
+              "x": 86,
+              "y": 33,
+              "w": 98,
+              "h": 66
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

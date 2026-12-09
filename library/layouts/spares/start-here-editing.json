@@ -107,6 +107,110 @@
       false,
       true
     ],
-    "rule": "Keep instruction text separate from the blank working margin."
+    "rule": "Keep instruction text separate from the blank working margin.",
+    "arrangements": [
+      {
+        "id": "reading-edge",
+        "name": "Shared reading edge",
+        "why": "Make the instructions read like an editable page with their own working edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 14,
+              "y": 10,
+              "w": 161,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 33,
+              "w": 132,
+              "h": 64
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 1,
+              "h": 69
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-page",
+        "name": "Inset reading page",
+        "why": "Bring the instructions into an inset where a maker can hold the page by itself.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 15,
+              "w": 148,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 38,
+              "w": 132,
+              "h": 59
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 20,
+              "y": 36,
+              "w": 1,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-rail",
+        "name": "Heading in the margin",
+        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 42,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 58,
+              "y": 16,
+              "w": 126,
+              "h": 80
+            }
+          },
+          {
+            "id": "notes-edge",
+            "box": {
+              "x": 51,
+              "y": 16,
+              "w": 1,
+              "h": 80
+            }
+          }
+        ]
+      }
+    ]
   }
 }

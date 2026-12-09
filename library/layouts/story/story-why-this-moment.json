@@ -113,6 +113,82 @@
       false,
       true
     ],
-    "rule": "Keep the image at the same point after the maker’s statement and clear of the reading field."
+    "rule": "Keep the image at the same point after the maker’s statement and clear of the reading field.",
+    "arrangements": [
+      {
+        "id": "evidence-first",
+        "name": "Evidence first",
+        "why": "Let a current picture establish what could disappear before the text describes why the timing matters.",
+        "layers": [
+          {
+            "id": "present-detail",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 83,
+              "h": 90
+            },
+            "aspect": 1,
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 102,
+              "y": 13,
+              "w": 82,
+              "h": 20
+            }
+          },
+          {
+            "id": "timely-condition",
+            "box": {
+              "x": 102,
+              "y": 38,
+              "w": 82,
+              "h": 63
+            }
+          }
+        ]
+      },
+      {
+        "id": "change-below-frame",
+        "name": "Context below an establishing frame",
+        "why": "Use a wider view when the scale of the place matters to the present-tense claim.",
+        "layers": [
+          {
+            "id": "present-detail",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 43
+            },
+            "aspect": 2.39,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 49,
+              "h": 34
+            }
+          },
+          {
+            "id": "timely-condition",
+            "box": {
+              "x": 64,
+              "y": 57,
+              "w": 120,
+              "h": 46
+            }
+          }
+        ]
+      }
+    ]
   }
 }

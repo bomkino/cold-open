@@ -109,6 +109,65 @@
       false,
       true
     ],
-    "rule": "Keep the visible gap above the title start. Choose the focal point by where the seat stays legible, then mirror only if the visual relationship survives."
+    "rule": "Keep the visible gap above the title start. Choose the focal point by where the seat stays legible, then mirror only if the visual relationship survives.",
+    "arrangements": [
+      {
+        "id": "unoccupied-place-named-first",
+        "name": "The name marks the seat above",
+        "why": "Give the title an upper paper rail that points down toward a real gap near the left or middle of the image.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 50,
+              "y": 8,
+              "w": 134,
+              "h": 23
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "group-with-gap",
+            "box": {
+              "x": 0,
+              "y": 34,
+              "w": 192,
+              "h": 74
+            },
+            "anchor": "top",
+            "aspect": 2.5945945945945947
+          }
+        ]
+      },
+      {
+        "id": "vacant-place-at-the-edge",
+        "name": "The name beside the vacant place",
+        "why": "Use a composition where the vacant position is at the edge of the group. Place the name near that opening on the same level.",
+        "layers": [
+          {
+            "id": "group-with-gap",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 113,
+              "h": 92
+            },
+            "align": "right",
+            "anchor": "center",
+            "aspect": 1.66
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 128,
+              "y": 26,
+              "w": 56,
+              "h": 57
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

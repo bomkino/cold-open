@@ -113,6 +113,84 @@
       false,
       true
     ],
-    "rule": "The text begins below the visual action and continues into a clear paper field."
+    "rule": "The text begins below the visual action and continues into a clear paper field.",
+    "arrangements": [
+      {
+        "id": "beneath-the-action",
+        "name": "Read under the action",
+        "why": "Keep an uninterrupted wide frame when the whole event explains the cost of the decision.",
+        "layers": [
+          {
+            "id": "observed-action",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 48
+            },
+            "aspect": 2.39,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 51,
+              "h": 31
+            }
+          },
+          {
+            "id": "action-and-meaning",
+            "box": {
+              "x": 65,
+              "y": 65,
+              "w": 119,
+              "h": 36
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "around-the-visible-detail",
+        "name": "Read beside one detail",
+        "why": "Use a tall view for an action whose physical consequence is clear in a narrow frame.",
+        "layers": [
+          {
+            "id": "observed-action",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 82,
+              "h": 108
+            },
+            "aspect": 0.76,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 94,
+              "y": 15,
+              "w": 90,
+              "h": 18
+            }
+          },
+          {
+            "id": "action-and-meaning",
+            "box": {
+              "x": 94,
+              "y": 39,
+              "w": 90,
+              "h": 58
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

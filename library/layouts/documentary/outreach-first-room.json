@@ -109,6 +109,68 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures."
+    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "arrangements": [
+      {
+        "id": "venue-band",
+        "name": "An empty room above the plan",
+        "why": "Give the room and the actual plan their own registers, like an exterior and the explanation that follows.",
+        "layers": [
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 52
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 66,
+              "w": 66,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 81,
+              "y": 66,
+              "w": 103,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "specific-room",
+        "name": "A close view of the room",
+        "why": "A limited detail can relate a long outreach plan to one room without using a large generic interior.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 118,
+              "h": 63
+            }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 137,
+              "y": 48,
+              "w": 47,
+              "h": 43
+            }
+          }
+        ]
+      }
+    ]
   }
 }

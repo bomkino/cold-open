@@ -126,6 +126,131 @@
         0.64
       ]
     ],
-    "rule": "Use the same title role on both sides of a panoramic still. Keep the two high and low title fields intact across focal and aperture changes."
+    "rule": "Use the same title role on both sides of a panoramic still. Keep the two high and low title fields intact across focal and aperture changes.",
+    "arrangements": [
+      {
+        "id": "titles-facing-through-a-slice",
+        "name": "Two names facing across a tall picture",
+        "why": "Give both language versions equal height beside an upright detail. Use the shared central image to connect the distinct reading starts.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 71,
+              "h": 72
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "shared-still",
+            "box": {
+              "x": 84,
+              "y": 8,
+              "w": 24,
+              "h": 92
+            },
+            "align": "center",
+            "anchor": "center",
+            "aspect": 0.26
+          },
+          {
+            "id": "alternate-title",
+            "box": {
+              "x": 113,
+              "y": 18,
+              "w": 71,
+              "h": 72
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "two-names-over-one-image",
+        "name": "Two names together above the image",
+        "why": "Read both versions as equal headings across the same top rail before seeing the full-width scene they share.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 84,
+              "h": 50
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "alternate-title",
+            "box": {
+              "x": 100,
+              "y": 8,
+              "w": 84,
+              "h": 50
+            },
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "shared-still",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 38
+            },
+            "align": "center",
+            "anchor": "bottom",
+            "aspect": 4.6
+          }
+        ]
+      },
+      {
+        "id": "equal-names-beside-the-detail",
+        "name": "Two names on a single reading rail",
+        "why": "Stack both versions beside a taller picture. Use the same width, line space and alignment for the two names.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 94,
+              "h": 42
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "alternate-title",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 94,
+              "h": 42
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "shared-still",
+            "box": {
+              "x": 108,
+              "y": 9,
+              "w": 76,
+              "h": 90
+            },
+            "align": "right",
+            "anchor": "center",
+            "aspect": 0.85
+          }
+        ]
+      }
+    ]
   }
 }

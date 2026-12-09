@@ -238,5 +238,8 @@ export function fitPositionedText(
   options: TextFitOptions = {},
 ): TextFitResult {
   const balance = options.balance ?? (box.role === 'display' || box.role === 'title' || box.role === 'quote');
-  return fitText(box.text, box, metrics, { balance });
+  // Browser and office font engines can draw a slightly wider line than the
+  // measured advances. Reserve a narrow edge before locking in line breaks.
+  const reserve = Math.max(2, box.w * 0.0125);
+  return fitText(box.text, { ...box, w: Math.max(1, box.w - reserve) }, metrics, { balance });
 }

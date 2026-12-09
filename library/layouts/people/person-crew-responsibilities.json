@@ -149,6 +149,112 @@
       "standard",
       "expansive"
     ],
-    "rule": "All roles keep the same measure and start. Preserve the supplied credit order where it matters."
+    "rule": "All roles keep the same measure and start. Preserve the supplied credit order where it matters.",
+    "arrangements": [
+      {
+        "id": "work-in-order",
+        "name": "Responsibilities in production order",
+        "why": "Read each role and its contribution in a wide row when readers need to follow how work passes from one role to another.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 45,
+              "h": 34
+            }
+          },
+          {
+            "id": "crew-start",
+            "box": {
+              "x": 56,
+              "y": 8,
+              "w": 128,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-responsibility",
+            "box": {
+              "x": 56,
+              "y": 12,
+              "w": 128,
+              "h": 25
+            }
+          },
+          {
+            "id": "next-responsibility",
+            "box": {
+              "x": 56,
+              "y": 42,
+              "w": 128,
+              "h": 25
+            }
+          },
+          {
+            "id": "last-responsibility",
+            "box": {
+              "x": 56,
+              "y": 72,
+              "w": 128,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "production-lead-then-team",
+        "name": "Lead responsibility above two others",
+        "why": "Use the wide first row when one confirmed role sets the context for the next two specific contributions.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 165,
+              "h": 16
+            }
+          },
+          {
+            "id": "first-responsibility",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 170,
+              "h": 29
+            }
+          },
+          {
+            "id": "crew-start",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-responsibility",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 82,
+              "h": 38
+            }
+          },
+          {
+            "id": "last-responsibility",
+            "box": {
+              "x": 102,
+              "y": 62,
+              "w": 82,
+              "h": 38
+            }
+          }
+        ]
+      }
+    ]
   }
 }

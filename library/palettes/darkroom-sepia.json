@@ -1,36 +1,36 @@
 {
   "id": "darkroom-sepia",
-  "name": "Darkroom sepia",
-  "purpose": "Old silver print with a warm selenium cast. Readable in archive-heavy projects.",
+  "name": "Tinted silver print",
+  "purpose": "Cool paper and neutral dark silver tones with a restrained plum accent. The treatment distinguishes an interpreted image from the warmth of an untouched period object.",
   "genres": [
     "period"
   ],
   "colors": {
     "day": {
       "paper": [
-        0.955,
-        0.03,
-        73
+        0.963,
+        0.009,
+        250
       ],
       "ink": [
-        0.175,
-        0.031200000000000002,
-        56
+        0.172,
+        0.016,
+        272
       ],
       "ink-muted": [
-        0.385,
-        0.048,
-        56
+        0.384,
+        0.035,
+        276
       ],
       "accent": [
-        0.47,
-        0.096,
-        50
+        0.458,
+        0.115,
+        321
       ],
       "accent-ink": [
-        0.992,
-        0.006,
-        73
+        0.985,
+        0.012,
+        250
       ],
       "picture-scrim": [
         0.105,
@@ -44,35 +44,35 @@
       ],
       "rule": [
         0.67,
-        0.0405,
-        56
+        0.053,
+        274
       ]
     },
     "night": {
       "paper": [
-        0.17,
-        0.039,
-        56
+        0.185,
+        0.024,
+        272
       ],
       "ink": [
         0.954,
-        0.022,
-        73
+        0.016,
+        246
       ],
       "ink-muted": [
-        0.745,
-        0.045,
-        73
+        0.746,
+        0.039,
+        250
       ],
       "accent": [
-        0.76,
-        0.096,
-        50
+        0.785,
+        0.118,
+        323
       ],
       "accent-ink": [
         0.15,
-        0.016,
-        56
+        0.024,
+        272
       ],
       "picture-scrim": [
         0.105,
@@ -85,9 +85,9 @@
         73
       ],
       "rule": [
-        0.51,
-        0.054,
-        56
+        0.53,
+        0.051,
+        286
       ]
     }
   }

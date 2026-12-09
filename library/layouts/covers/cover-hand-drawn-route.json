@@ -118,6 +118,88 @@
       "type-led",
       "picture-led"
     ],
-    "rule": "Preserve the map as supplied and its reading direction. Keep each text anchor near the appropriate end of the route."
+    "rule": "Preserve the map as supplied and its reading direction. Keep each text anchor near the appropriate end of the route.",
+    "arrangements": [
+      {
+        "id": "route-bookended",
+        "name": "Departure above, arrival below",
+        "why": "Read the departure at the top, follow the whole drawing, and reach the title at the destination end below.",
+        "layers": [
+          {
+            "id": "departure-place",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 82,
+              "h": 10
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "route-drawing",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 176,
+              "h": 38
+            },
+            "align": "left",
+            "anchor": "center",
+            "aspect": 3.75
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 46,
+              "y": 62,
+              "w": 138,
+              "h": 38
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "tall-route-and-arrival",
+        "name": "The destination alongside a tall route",
+        "why": "Use a portrait route whose destination sits high or low. Keep its written departure next to the drawing and put the title on the side near the arrival.",
+        "layers": [
+          {
+            "id": "route-drawing",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 76,
+              "h": 79
+            },
+            "align": "left",
+            "anchor": "center",
+            "aspect": 0.94
+          },
+          {
+            "id": "departure-place",
+            "box": {
+              "x": 8,
+              "y": 89,
+              "w": 76,
+              "h": 11
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 92,
+              "y": 26,
+              "w": 92,
+              "h": 58
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

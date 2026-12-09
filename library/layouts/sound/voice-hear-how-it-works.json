@@ -156,6 +156,112 @@
       "top",
       "bottom"
     ],
-    "rule": "Place the listening brief above both comparisons. Maintain the two independent notes on one baseline."
+    "rule": "Place the listening brief above both comparisons. Maintain the two independent notes on one baseline.",
+    "arrangements": [
+      {
+        "id": "listening-columns",
+        "name": "Brief and two listening notes",
+        "why": "Leave the listening brief at the far left and stack the separate rhythm and texture notes beside it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 112,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 86,
+              "h": 66
+            }
+          },
+          {
+            "id": "comparison-line",
+            "box": {
+              "x": 99,
+              "y": 33,
+              "w": 1,
+              "h": 67
+            }
+          },
+          {
+            "id": "rhythm",
+            "box": {
+              "x": 105,
+              "y": 35,
+              "w": 79,
+              "h": 28
+            }
+          },
+          {
+            "id": "texture",
+            "box": {
+              "x": 105,
+              "y": 70,
+              "w": 79,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "short-listening-line",
+        "name": "Broad brief and matched notes",
+        "why": "Hold the briefing paragraph low enough to lead straight into two matched comparison fields after a quiet top margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 132,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 27,
+              "y": 37,
+              "w": 157,
+              "h": 32
+            }
+          },
+          {
+            "id": "comparison-line",
+            "box": {
+              "x": 27,
+              "y": 72,
+              "w": 157,
+              "h": 1
+            }
+          },
+          {
+            "id": "rhythm",
+            "box": {
+              "x": 27,
+              "y": 77,
+              "w": 74,
+              "h": 26
+            }
+          },
+          {
+            "id": "texture",
+            "box": {
+              "x": 109,
+              "y": 77,
+              "w": 75,
+              "h": 26
+            }
+          }
+        ]
+      }
+    ]
   }
 }

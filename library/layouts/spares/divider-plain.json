@@ -67,6 +67,40 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep an open field between sections."
+    "rule": "Keep an open field between sections.",
+    "arrangements": [
+      {
+        "id": "divider-low",
+        "name": "Section at the foot",
+        "why": "A quiet lower title gives the previous section time to end before the next word appears.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 167,
+              "h": 35
+            }
+          }
+        ]
+      },
+      {
+        "id": "divider-first-edge",
+        "name": "Section at the first line",
+        "why": "Use the normal reading edge when the divider also needs to introduce a new section directly.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 173,
+              "h": 41
+            }
+          }
+        ]
+      }
+    ]
   }
 }

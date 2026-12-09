@@ -84,6 +84,62 @@
     "backgrounds": [
       "color"
     ],
-    "rule": "Keep a single unbroken reading order. A move to the top or bottom preserves the prepared phrase breaks and leaves an entire quiet end of the page."
+    "rule": "Keep a single unbroken reading order. A move to the top or bottom preserves the prepared phrase breaks and leaves an entire quiet end of the page.",
+    "arrangements": [
+      {
+        "id": "centered-phrases",
+        "name": "Phrases on a shared center line",
+        "why": "Keep the cadence of the supplied breaks and give the lines equal room on both sides, useful when the longest phrase comes in the middle.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 92
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "long-ending-low",
+        "name": "Phrases that end low in the field",
+        "why": "Start at a tighter left measure and let the complete last phrase land low. Use supplied breaks to preserve the spoken pause.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 116,
+              "h": 58
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "high-right-spoken-phrases",
+        "name": "Phrases rising to the right edge",
+        "why": "Set a natural series of shorter phrases in the high right field and keep the lower left open after the last cadence.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 55,
+              "y": 8,
+              "w": 129,
+              "h": 55
+            },
+            "align": "right",
+            "anchor": "top"
+          }
+        ]
+      }
+    ]
   }
 }

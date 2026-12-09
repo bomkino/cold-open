@@ -114,6 +114,82 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep a single group frame and the account underneath it. Preserve the people in the crop."
+    "rule": "Keep a single group frame and the account underneath it. Preserve the people in the crop.",
+    "arrangements": [
+      {
+        "id": "shared-place-beside-cast",
+        "name": "The shared place beside the cast",
+        "why": "Keep a group or a location visible while reading how different people use it, with space for an uninterrupted account.",
+        "layers": [
+          {
+            "id": "shared-situation",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 87,
+              "h": 80
+            },
+            "aspect": 1.5,
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 104,
+              "y": 14,
+              "w": 80,
+              "h": 25
+            }
+          },
+          {
+            "id": "ensemble-in-motion",
+            "box": {
+              "x": 104,
+              "y": 43,
+              "w": 80,
+              "h": 55
+            }
+          }
+        ]
+      },
+      {
+        "id": "actions-before-the-place",
+        "name": "First the people, then their place",
+        "why": "Put the account above a wide still when readers should identify the people’s different tasks before they look for them.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 53,
+              "h": 26
+            }
+          },
+          {
+            "id": "ensemble-in-motion",
+            "box": {
+              "x": 69,
+              "y": 10,
+              "w": 115,
+              "h": 36
+            }
+          },
+          {
+            "id": "shared-situation",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 176,
+              "h": 50
+            },
+            "aspect": 2.39,
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

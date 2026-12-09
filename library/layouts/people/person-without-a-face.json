@@ -113,6 +113,84 @@
       false,
       true
     ],
-    "rule": "The artifact stays contained and subordinate to what it does in the story."
+    "rule": "The artifact stays contained and subordinate to what it does in the story.",
+    "arrangements": [
+      {
+        "id": "small-trace-above",
+        "name": "A trace above the profile",
+        "why": "Give a contained note or token time to register before explaining who left it behind.",
+        "layers": [
+          {
+            "id": "left-behind",
+            "box": {
+              "x": 60,
+              "y": 6,
+              "w": 72,
+              "h": 45
+            },
+            "aspect": 1.33,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 51,
+              "h": 29
+            }
+          },
+          {
+            "id": "offscreen-profile",
+            "box": {
+              "x": 67,
+              "y": 56,
+              "w": 117,
+              "h": 45
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "footnote-object",
+        "name": "The object as a footnote",
+        "why": "Place the artifact at the end when the object only gains meaning through the unseen person’s actions.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 169,
+              "h": 16
+            }
+          },
+          {
+            "id": "offscreen-profile",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 148,
+              "h": 40
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "left-behind",
+            "box": {
+              "x": 116,
+              "y": 68,
+              "w": 68,
+              "h": 34
+            },
+            "aspect": 1.5,
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

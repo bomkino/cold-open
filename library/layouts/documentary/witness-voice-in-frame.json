@@ -118,6 +118,77 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the attribution bound to the testimony and the image out of its reading field."
+    "rule": "Keep the attribution bound to the testimony and the image out of its reading field.",
+    "arrangements": [
+      {
+        "id": "testimony-low",
+        "name": "Words below the place",
+        "why": "A witness’s account can follow an intact picture, with its source held on the same lower edge.",
+        "layers": [
+          {
+            "id": "context",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 49
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 171,
+              "h": 24
+            }
+          },
+          {
+            "id": "speaker",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 164,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "voice-led",
+        "name": "The line holds more space",
+        "why": "Give an extended piece of testimony a broad reading field and keep the image subordinate.",
+        "layers": [
+          {
+            "id": "context",
+            "box": {
+              "x": 132,
+              "y": 10,
+              "w": 52,
+              "h": 70
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 113,
+              "h": 61
+            }
+          },
+          {
+            "id": "speaker",
+            "box": {
+              "x": 8,
+              "y": 86,
+              "w": 110,
+              "h": 13
+            }
+          }
+        ]
+      }
+    ]
   }
 }

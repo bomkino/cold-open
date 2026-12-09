@@ -46,7 +46,7 @@ export function page({ path, title, description, body, script }) {
 }
 
 function intro(label, title, description) {
-  return `<div class="wrap page-intro"><p class="eyebrow">${label}</p><h1>${title}</h1><p class="intro-copy">${description}</p></div>`;
+  return `<div class="wrap page-intro">${label ? `<p class="eyebrow">${label}</p>` : ''}<h1>${title}</h1><p class="intro-copy">${description}</p></div>`;
 }
 
 export function home({ hero, sampleMarkup }) {
@@ -83,11 +83,11 @@ const fieldSet = (caption, fields) => `<fieldset><legend>${caption}</legend><div
 
 export function editor() {
   return page({ path: '/build/', title: 'Build a deck', description: 'Paste your writing, review which pages it goes to and download an editable deck.', script: 'editor', body: `
-  ${intro('DECK BUILDER', 'Build a deck', 'Start with the writing you have. You can change where it goes before you make the deck.')}
+  ${intro('', 'Build a deck', 'Start with the writing you have. You can change where it goes before you make the deck.')}
   <div class="wrap editor">
     <div id="editor-alert" class="global-alert" role="alert" hidden></div>
     <section id="writing" class="editor-step" aria-labelledby="writing-title">
-      <div class="step-heading"><span class="step-number" aria-hidden="true">01</span><div><h2 id="writing-title">Your writing</h2><p>Paste plain text, Markdown or Fountain.</p></div></div>
+      <div class="step-heading"><div><h2 id="writing-title">Your writing</h2><p>Paste plain text, Markdown or Fountain.</p></div></div>
       <form id="writing-form" class="editor-body">
         <label for="source-copy" class="visually-hidden">Paste your writing</label><textarea id="source-copy" rows="8" placeholder="Paste your writing…" required></textarea>
         <div class="form-actions"><button class="button button-amber" id="sort-writing" type="submit" disabled>Sort my writing ${right}</button><button class="button link-button" id="load-sample" type="button" disabled>Use sample writing</button></div>
@@ -95,11 +95,11 @@ export function editor() {
       </form>
     </section>
     <section id="assignments" class="editor-step" aria-labelledby="assignments-title" hidden>
-      <div class="step-heading"><span class="step-number" aria-hidden="true">02</span><div><h2 id="assignments-title" tabindex="-1">Review the assignments</h2><p>Change a section’s destination using its menu.</p></div><p id="assignment-count" class="step-status" role="status"></p></div>
+      <div class="step-heading"><div><h2 id="assignments-title" tabindex="-1">Review the assignments</h2><p>Change a section’s destination using its menu.</p></div><p id="assignment-count" class="step-status" role="status"></p></div>
       <div class="editor-body"><ol id="blocks" class="assignments"></ol><a class="button button-dark" href="#deck-settings">Choose deck settings ${right}</a></div>
     </section>
     <section id="deck-settings" class="editor-step" aria-labelledby="settings-title" hidden>
-      <div class="step-heading"><span class="step-number" aria-hidden="true">03</span><div><h2 id="settings-title">Shape the deck</h2><p>Choose who will read it and how it should look.</p></div></div>
+      <div class="step-heading"><div><h2 id="settings-title">Shape the deck</h2><p>Choose who will read it and how it should look.</p></div></div>
       <form id="settings-form" class="editor-body">
         ${fieldSet('Structure', [select('deck-type', 'Deck type'), select('genre', 'Genre'), select('length', 'Length'), select('room', 'Where it will be read'), select('stills', 'Do you have stills?'), select('cast', 'Do you have cast attached?')])}
         ${fieldSet('Appearance', [select('palette', 'Palette'), select('pair', 'Font pair'), select('size', 'Type size'), select('mode', 'Light or dark')])}
@@ -108,7 +108,7 @@ export function editor() {
       </form>
     </section>
     <section id="preview" class="editor-step" aria-labelledby="preview-title" hidden>
-      <div class="step-heading"><span class="step-number" aria-hidden="true">04</span><div><h2 id="preview-title" tabindex="-1">Deck preview</h2><p>Choose a layout on any page, then download the deck.</p></div><p id="preview-status" class="step-status" role="status"></p></div>
+      <div class="step-heading"><div><h2 id="preview-title" tabindex="-1">Deck preview</h2><p>Choose a layout on any page, then download the deck.</p></div><p id="preview-status" class="step-status" role="status"></p></div>
       <div class="editor-body">
         <div class="output-bar"><button id="pptx" class="button button-amber" type="button">Download PowerPoint <span aria-hidden="true">↓</span></button><button id="print" class="button button-dark" type="button">Print / save PDF</button><button id="share" class="button link-button" type="button" hidden>Get a share code</button><span id="export-status" role="status"></span></div>
         <details id="import-guide" class="guide"><summary>Import the PowerPoint into Canva</summary><ol><li>Download the PowerPoint file above.</li><li>From your Canva home page, choose <strong>Upload</strong> and select the file.</li><li>Open the imported presentation. Check line breaks and fonts before you send it.</li></ol><p>Canva import and free-plan font availability are unverified. A Cold Open Canva app is in development.</p></details>

@@ -148,6 +148,124 @@
       "standard",
       "expansive"
     ],
-    "rule": "Preserve the left-to-right states and a common ground line even when the drawings are taller."
+    "rule": "Preserve the left-to-right states and a common ground line even when the drawings are taller.",
+    "arrangements": [
+      {
+        "id": "motion-on-one-line",
+        "name": "Motion on one low baseline",
+        "why": "Keep the drawings equally sized for a turn in which each pose supplies evidence of the shifting weight.",
+        "layers": [
+          {
+            "id": "anticipation",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 55,
+              "h": 51
+            },
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 68,
+              "y": 19,
+              "w": 55,
+              "h": 51
+            },
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "release",
+            "box": {
+              "x": 129,
+              "y": 19,
+              "w": 55,
+              "h": 51
+            },
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 50,
+              "h": 26
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 62,
+              "y": 75,
+              "w": 122,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-and-markers",
+        "name": "Large contact and compact bookends",
+        "why": "Give the weight-bearing pose a broad well while the opening and release stay visible as complete drawings at its sides.",
+        "layers": [
+          {
+            "id": "anticipation",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 35,
+              "h": 52
+            },
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 47,
+              "y": 8,
+              "w": 98,
+              "h": 63
+            },
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "release",
+            "box": {
+              "x": 149,
+              "y": 19,
+              "w": 35,
+              "h": 52
+            },
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 72,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 83,
+              "y": 74,
+              "w": 101,
+              "h": 32
+            }
+          }
+        ]
+      }
+    ]
   }
 }

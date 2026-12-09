@@ -109,11 +109,14 @@ const imageData = await collectAssets('library/images', 'assets/stills', samples
 const plates = await collectAssets('library/plates/stills', 'assets/plates', samples, 'library/plates/manifest.json');
 const poolPictures = imageData[project.id] ?? plates[project.id] ?? [];
 const hero = poolPictures.find(({ src }) => src.endsWith('/pool-empty.jpg')) ?? poolPictures[0];
-const ladder = poolPictures.find(({ src }) => src.endsWith('/pool-ladder.jpg'));
+const poolStill = (id) => poolPictures.find(({ src }) => src.endsWith(`/${id}.jpg`));
+const tonePicture = poolStill('detail-pool-sock-and-block') ?? poolStill('pool-ladder');
 const proof = [
   { beat: 'cover', label: 'Cover', candidates: ['cover-at-the-waterline', 'cover-room-and-threshold'], picture: hero },
   { beat: 'logline', label: 'Logline', candidates: ['logline-page-turn', 'logline-quiet'] },
-  { beat: 'tone', label: 'Tone', candidates: ['tone-in-close-up', 'tone-beside-the-still'], picture: ladder },
+  { beat: 'creator-note', candidates: ['creator-first-underwater', 'creator-open-letter'], picture: poolStill('pool-last-length') },
+  { beat: 'synopsis', candidates: ['synopsis-direct-sequence', 'synopsis-continuous'] },
+  { beat: 'tone', label: 'Tone', candidates: ['tone-in-close-up', 'tone-beside-the-still'], picture: tonePicture },
 ];
 const sampleProofs = {};
 const palette = palettes.find((entry) => entry.id === 'pool-light') ?? palettes[0];
@@ -125,6 +128,7 @@ for (const { beat, label, candidates, picture } of proof) {
   const layout = candidates.map((id) => layouts.find((entry) => entry.id === id)).find(Boolean);
   if (!layout) continue;
   sampleProofs[beat] = { layout: layout.id, picture: picture?.src };
+  if (!label) continue;
   const copy = Object.fromEntries(layout.layers.filter((layer) => layer.type === 'text').map((layer) => {
     const key = layer.beat === 'title' ? 'cover' : layer.beat;
     const text = project.rawExpected.find((block) => block.beat === key && block.words <= layer.teaching.maxWords)?.text;

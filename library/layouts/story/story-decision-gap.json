@@ -123,6 +123,94 @@
       "standard",
       "expansive"
     ],
-    "rule": "Hold the space around the cut and keep the effect to the right of its cause."
+    "rule": "Hold the space around the cut and keep the effect to the right of its cause.",
+    "arrangements": [
+      {
+        "id": "step-down",
+        "name": "Step down the page",
+        "why": "Give each scene a wide measure when the consequence needs to be read immediately after the choice.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 150,
+              "h": 15
+            }
+          },
+          {
+            "id": "choice",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 141,
+              "h": 34
+            }
+          },
+          {
+            "id": "cut",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "consequence",
+            "box": {
+              "x": 43,
+              "y": 66,
+              "w": 141,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "shared-column",
+        "name": "Two entries on one spine",
+        "why": "Keep the heading in the left margin so two consecutive passages read as one sustained sequence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 34,
+              "h": 24
+            }
+          },
+          {
+            "id": "choice",
+            "box": {
+              "x": 49,
+              "y": 10,
+              "w": 135,
+              "h": 36
+            }
+          },
+          {
+            "id": "cut",
+            "box": {
+              "x": 49,
+              "y": 51,
+              "w": 135,
+              "h": 1
+            }
+          },
+          {
+            "id": "consequence",
+            "box": {
+              "x": 49,
+              "y": 57,
+              "w": 135,
+              "h": 42
+            }
+          }
+        ]
+      }
+    ]
   }
 }

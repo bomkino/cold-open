@@ -34,7 +34,7 @@ const sampleFor = {
   'one-sheet': 'the-second-first-course',
 };
 const preferredMasters = {
-  cover: 'cover-at-the-waterline', logline: 'logline-page-turn', tone: 'tone-in-close-up',
+  cover: 'cover-at-the-waterline', logline: 'logline-page-turn', 'creator-note': 'creator-first-underwater', synopsis: 'synopsis-direct-sequence', tone: 'tone-in-close-up',
 };
 
 const [library, stills, plates, variantIndex] = await Promise.all([
@@ -72,7 +72,9 @@ const fallback = new Map(await Promise.all(plates.stills.map(async (entry) => [
 
 function picturesFor(layout, beat, sampleId, position) {
   const source = images.filter(({ film }) => film === sampleId);
-  const beatMatches = source.filter((item) => item.beat === beat);
+  const poolProof = sampleId === 'the-pool-at-six' ? { cover: 'pool-empty', 'creator-note': 'pool-last-length', tone: 'detail-pool-sock-and-block' }[beat] : undefined;
+  const featured = source.find((item) => item.id === poolProof);
+  const beatMatches = [...(featured ? [featured] : []), ...source.filter((item) => item.beat === beat && item !== featured)];
   const others = source.filter((item) => item.beat !== beat && item.beat !== 'cover');
   const fallbackPicture = fallback.get(sampleId);
   assert.ok(fallbackPicture, `No licensed fallback picture for ${sampleId}.`);

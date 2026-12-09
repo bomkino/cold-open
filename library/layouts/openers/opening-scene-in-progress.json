@@ -113,6 +113,83 @@
       false,
       true
     ],
-    "rule": "Keep the excerpt whole and the image clear of the text, with a shared lower edge."
+    "rule": "Keep the excerpt whole and the image clear of the text, with a shared lower edge.",
+    "arrangements": [
+      {
+        "id": "scene-above-the-cut",
+        "name": "Scene above the cut",
+        "why": "Keep the scene passage in one wide reading block before letting a compact still carry its final visible action.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 168,
+              "h": 15
+            }
+          },
+          {
+            "id": "scene-excerpt",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 150,
+              "h": 38
+            }
+          },
+          {
+            "id": "next-frame",
+            "box": {
+              "x": 72,
+              "y": 66,
+              "w": 112,
+              "h": 36
+            },
+            "aspect": 2.39,
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "scene-on-the-page-edge",
+        "name": "Scene beside the frame it reaches",
+        "why": "Use a full-height location view on the right when the scene leads to a vertical reveal, such as an entrance or window.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 97,
+              "h": 17
+            }
+          },
+          {
+            "id": "scene-excerpt",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 95,
+              "h": 68
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "next-frame",
+            "box": {
+              "x": 113,
+              "y": 0,
+              "w": 79,
+              "h": 108
+            },
+            "aspect": 0.73,
+            "align": "right",
+            "anchor": "top"
+          }
+        ]
+      }
+    ]
   }
 }

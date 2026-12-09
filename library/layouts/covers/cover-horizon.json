@@ -108,6 +108,94 @@
       false,
       true
     ],
-    "rule": "Preserve the scope composition and the title rail above it. A focal variant can reveal more ground or sky only while the small point of scale survives."
+    "rule": "Preserve the scope composition and the title rail above it. A focal variant can reveal more ground or sky only while the small point of scale survives.",
+    "arrangements": [
+      {
+        "id": "horizon-before-name",
+        "name": "The view before the name",
+        "why": "Establish the full width of the landscape first. Follow it with a low, broad type area at the left edge.",
+        "layers": [
+          {
+            "id": "scope-horizon",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 59
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 71,
+              "w": 176,
+              "h": 29
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "horizon-crosses-through",
+        "name": "The horizon crosses the page",
+        "why": "Let the scope still run edge to edge in the middle of the stage when the landscape needs uninterrupted lateral space.",
+        "layers": [
+          {
+            "id": "scope-horizon",
+            "box": {
+              "x": 0,
+              "y": 49,
+              "w": 192,
+              "h": 59
+            },
+            "align": "center",
+            "anchor": "center",
+            "aspect": 3.2542372881355934
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 38
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "distance-off-to-one-side",
+        "name": "A distant frame beside the name",
+        "why": "Give a distant subject an inset field on the right. A tall title area lets the name stay large in the opposite half.",
+        "layers": [
+          {
+            "id": "scope-horizon",
+            "box": {
+              "x": 98,
+              "y": 8,
+              "w": 86,
+              "h": 92
+            },
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 83,
+              "h": 72
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

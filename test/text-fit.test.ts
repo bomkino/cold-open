@@ -66,7 +66,7 @@ test('reports missing glyphs and a cluster too wide for the box', () => {
 
 test('balances title, display and quote lines without moving words across explicit breaks', () => {
   const source = 'One two it\n\nSee the sea.\n';
-  const wide = { ...box, w: 96, h: 144, text: source };
+  const wide = { ...box, w: 98, h: 144, text: source };
   const natural = fitText(source, wide, mono);
   assert.deepEqual(natural.lines, ['One two', 'it', '', 'See the', 'sea.', '']);
   for (const role of ['title', 'display', 'quote'] as const) {
@@ -87,4 +87,15 @@ test('keeps the natural wrap if a balanced ending would overflow or the last wor
   assert.deepEqual(fitText('One two it', { ...box, h: 24 }, mono, { balance: true }).lines, ['One two', 'it']);
   assert.deepEqual(fitText('a abcde it', box, mono, { balance: true }).lines, ['a abcde', 'it']);
   assert.deepEqual(fitText('One two later', box, mono, { balance: true }).lines, ['One two', 'later']);
+});
+
+
+test('a measured line close to the edge retains its words after the export reserve wraps it', () => {
+  const source = 'the sea.';
+  const tightBox = { ...box, w: 96, h: 60, text: source, role: 'body' as const };
+  assert.deepEqual(fitText(source, tightBox, mono).lines, [source]);
+  const placed = fitPositionedText(tightBox, mono);
+  assert.deepEqual(placed.lines, ['the', 'sea.']);
+  assert.equal(placed.fits, true);
+  assert.equal(placed.source, source);
 });

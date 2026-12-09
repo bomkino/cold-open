@@ -130,6 +130,88 @@
       false,
       true
     ],
-    "rule": "Keep at least one blank row before the listener frame and carry the same far alignment through the title. A different focal point still keeps the source of the sound out of view."
+    "rule": "Keep at least one blank row before the listener frame and carry the same far alignment through the title. A different focal point still keeps the source of the sound out of view.",
+    "arrangements": [
+      {
+        "id": "cue-across-open-air",
+        "name": "The sound crosses to the listener",
+        "why": "Let the cue begin high on the left. Its listener occupies the right side and the title settles on the original cue’s rail.",
+        "layers": [
+          {
+            "id": "heard-cue",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 84,
+              "h": 19
+            }
+          },
+          {
+            "id": "listening-still",
+            "box": {
+              "x": 98,
+              "y": 21,
+              "w": 86,
+              "h": 79
+            },
+            "align": "right",
+            "anchor": "center",
+            "aspect": 1.25
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 84,
+              "h": 59
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "listener-in-the-middle",
+        "name": "The listener in the middle of the page",
+        "why": "Read the cue first, hold an empty band of air, and encounter a wide, level view of the listener before the name.",
+        "layers": [
+          {
+            "id": "heard-cue",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 18
+            },
+            "align": "center",
+            "anchor": "top"
+          },
+          {
+            "id": "listening-still",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 176,
+              "h": 28
+            },
+            "align": "center",
+            "anchor": "top",
+            "aspect": 4.9
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 38
+            },
+            "align": "center",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

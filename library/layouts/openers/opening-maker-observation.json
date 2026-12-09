@@ -113,6 +113,83 @@
       false,
       true
     ],
-    "rule": "Keep the observation close to its frame and the entire note together."
+    "rule": "Keep the observation close to its frame and the entire note together.",
+    "arrangements": [
+      {
+        "id": "picture-above-letter",
+        "name": "Observation above the letter",
+        "why": "Show the detail first when its scale or position explains why the filmmaker saw the story this way.",
+        "layers": [
+          {
+            "id": "maker-detail",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 43
+            },
+            "aspect": 2.05,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 51,
+              "h": 32
+            }
+          },
+          {
+            "id": "observed-detail",
+            "box": {
+              "x": 66,
+              "y": 54,
+              "w": 118,
+              "h": 48
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrow-observation",
+        "name": "The observation stays beside the words",
+        "why": "Use a narrow frame for a nearby object or vertical sightline the reader can keep in view while reading.",
+        "layers": [
+          {
+            "id": "maker-detail",
+            "box": {
+              "x": 111,
+              "y": 0,
+              "w": 81,
+              "h": 108
+            },
+            "aspect": 0.75,
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 91,
+              "h": 18
+            }
+          },
+          {
+            "id": "observed-detail",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 92,
+              "h": 66
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

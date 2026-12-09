@@ -111,6 +111,78 @@
       "top",
       "bottom"
     ],
-    "rule": "Maintain document order and show both records in full."
+    "rule": "Maintain document order and show both records in full.",
+    "arrangements": [
+      {
+        "id": "record-vertical",
+        "name": "Records in reading order",
+        "why": "Stack two long records in their sequence and keep provenance in its own full-height reading area.",
+        "layers": [
+          {
+            "id": "record-a",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 87,
+              "h": 42
+            }
+          },
+          {
+            "id": "record-b",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 87,
+              "h": 43
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 107,
+              "y": 22,
+              "w": 77,
+              "h": 67
+            }
+          }
+        ]
+      },
+      {
+        "id": "record-baseline",
+        "name": "Records on a shared line",
+        "why": "Give the image bottoms a common line so differences in paper format do not distort the comparison.",
+        "layers": [
+          {
+            "id": "record-a",
+            "box": {
+              "x": 11,
+              "y": 14,
+              "w": 78,
+              "h": 48
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "record-b",
+            "box": {
+              "x": 103,
+              "y": 14,
+              "w": 78,
+              "h": 48
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 23,
+              "y": 70,
+              "w": 149,
+              "h": 30
+            }
+          }
+        ]
+      }
+    ]
   }
 }

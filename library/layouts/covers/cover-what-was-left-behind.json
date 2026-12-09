@@ -106,6 +106,95 @@
       false,
       true
     ],
-    "rule": "Keep the object and name aligned on a shared foot. Verify the silhouette remains complete when the crop or orientation changes."
+    "rule": "Keep the object and name aligned on a shared foot. Verify the silhouette remains complete when the crop or orientation changes.",
+    "arrangements": [
+      {
+        "id": "an-object-high-in-the-room",
+        "name": "The lone object above the name",
+        "why": "Let a small recognizable prop sit above the name on the left. The open right side suggests space its owner has already crossed.",
+        "layers": [
+          {
+            "id": "left-object",
+            "box": {
+              "x": 16,
+              "y": 8,
+              "w": 42,
+              "h": 42
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 16,
+              "y": 56,
+              "w": 168,
+              "h": 44
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "trace-in-a-far-corner",
+        "name": "The object on the far side of the room",
+        "why": "Give the object its complete outline in a larger square. Leave the project title across the gap at the same ground line.",
+        "layers": [
+          {
+            "id": "left-object",
+            "box": {
+              "x": 123,
+              "y": 39,
+              "w": 61,
+              "h": 61
+            },
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 108,
+              "h": 67
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "found-at-the-center",
+        "name": "The object suspended in the center",
+        "why": "Place a single recognizable object on the center line. Let the title answer it from below with the same quiet space on either side.",
+        "layers": [
+          {
+            "id": "left-object",
+            "box": {
+              "x": 75,
+              "y": 18,
+              "w": 42,
+              "h": 42
+            },
+            "align": "center",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 66,
+              "w": 176,
+              "h": 34
+            },
+            "align": "center",
+            "anchor": "top"
+          }
+        ]
+      }
+    ]
   }
 }

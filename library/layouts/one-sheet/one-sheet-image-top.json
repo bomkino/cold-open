@@ -180,6 +180,131 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep all non-image fields below the aperture and preserve a clear right rail."
+    "rule": "Keep all non-image fields below the aperture and preserve a clear right rail.",
+    "arrangements": [
+      {
+        "id": "poster-at-the-side",
+        "name": "Picture beside the title",
+        "why": "Give a mostly vertical composition room to establish the film, with a lower rail for the practical fields.",
+        "layers": [
+          {
+            "id": "sheet-still",
+            "box": {
+              "x": 109,
+              "y": 8,
+              "w": 75,
+              "h": 49
+            },
+            "aspect": 1.33
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 91,
+              "h": 17
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 94,
+              "h": 38
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 111,
+              "y": 63,
+              "w": 73,
+              "h": 12
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 111,
+              "y": 77,
+              "w": 73,
+              "h": 11
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 111,
+              "y": 91,
+              "w": 73,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "image-later",
+        "name": "A title before its frame",
+        "why": "Start by naming the film, then use a shallower still and keep the pitch in two clear reading fields.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 171,
+              "h": 15
+            }
+          },
+          {
+            "id": "sheet-still",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 176,
+              "h": 29
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 111,
+              "h": 36
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 131,
+              "y": 60,
+              "w": 53,
+              "h": 13
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 131,
+              "y": 75,
+              "w": 53,
+              "h": 12
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 131,
+              "y": 90,
+              "w": 53,
+              "h": 11
+            }
+          }
+        ]
+      }
+    ]
   }
 }

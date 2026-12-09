@@ -128,8 +128,7 @@ function applyGenreDefaults(): void {
 function useSample(id: string, focus: boolean): void {
   const sample = catalog.samples.find((project) => project.id === id);
   if (!sample) return;
-  const writing = id === 'the-pool-at-six' ? sample.raw.replace(/^THE POOL AT SIX(?=\r?\n)/, `Title: ${sample.title}`) : sample.raw;
-  setSource(writing, sample.id);
+  setSource(sample.raw, sample.id);
   set('deck-type', sample.deckType);
   set('genre', sample.genre);
   set('stills', 'yes');

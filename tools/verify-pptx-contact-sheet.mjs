@@ -38,6 +38,7 @@ try {
     const rendered = await readFile(join(images, files[index]));
     rows.push({ html: screenshot.toString('base64'), pptx: rendered.toString('base64') });
   }
+  const slideWidth = Math.ceil((await slides.first().boundingBox()).width);
   await page.setViewportSize({ width: 1512, height: 960 });
   await page.setContent(`<!doctype html><html lang="en"><meta charset="utf-8">
 <title>PowerPoint export comparison</title>
@@ -53,6 +54,10 @@ ${rows.map((row, index) => `<img src="data:image/png;base64,${row.html}" alt="HT
 <img src="data:image/png;base64,${row.pptx}" alt="LibreOffice slide ${index + 1}">`).join('')}
 </main></html>`);
   await page.screenshot({ path: join(images, `${name}-contact.png`), fullPage: true });
+  if (process.argv.includes('--full-size')) {
+    await page.setViewportSize({ width: slideWidth * 2 + 62, height: 960 });
+    await page.screenshot({ path: join(images, `${name}-full-size.png`), fullPage: true });
+  }
 } finally {
   await browser.close();
 }

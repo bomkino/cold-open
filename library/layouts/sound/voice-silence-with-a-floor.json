@@ -98,6 +98,61 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the center empty. The later note stays separated from the earlier cue."
+    "rule": "Keep the center empty. The later note stays separated from the earlier cue.",
+    "arrangements": [
+      {
+        "id": "silence-across",
+        "name": "Silence across the center",
+        "why": "Let a cut at the left leave a lateral gap before sound resumes in the right side of the room.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 83,
+              "h": 40
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 96,
+              "y": 45,
+              "w": 88,
+              "h": 56
+            }
+          }
+        ]
+      },
+      {
+        "id": "silence-to-the-edge",
+        "name": "Silence down to the lower edge",
+        "why": "Start the cutoff at the upper margin and let the remaining sound nearly reach the floor of the canvas.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 26
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 20,
+              "y": 63,
+              "w": 152,
+              "h": 37
+            },
+            "anchor": "bottom",
+            "align": "center"
+          }
+        ]
+      }
+    ]
   }
 }

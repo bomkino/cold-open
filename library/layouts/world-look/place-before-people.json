@@ -92,6 +92,61 @@
       "top",
       "bottom"
     ],
-    "rule": "The picture remains a single, uninterrupted frame above the prose."
+    "rule": "The picture remains a single, uninterrupted frame above the prose.",
+    "arrangements": [
+      {
+        "id": "location-in-the-margin",
+        "name": "Setting in a wide margin",
+        "why": "Pair one tall statement of the place’s rule with a wide scene beside it.",
+        "layers": [
+          {
+            "id": "place",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 109,
+              "h": 91
+            },
+            "aspect": 1.66
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 127,
+              "y": 27,
+              "w": 57,
+              "h": 65
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "world-before-caption",
+        "name": "A shallower place view",
+        "why": "A broad, shallow horizon allows a longer concrete rule to sit beneath it.",
+        "layers": [
+          {
+            "id": "place",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 176,
+              "h": 59
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 12,
+              "y": 75,
+              "w": 154,
+              "h": 28
+            }
+          }
+        ]
+      }
+    ]
   }
 }

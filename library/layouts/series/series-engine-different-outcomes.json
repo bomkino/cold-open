@@ -118,6 +118,95 @@
       "standard",
       "expansive"
     ],
-    "rule": "Retain the premise across the full width. Use the same reading measure for the supplied examples."
+    "rule": "Retain the premise across the full width. Use the same reading measure for the supplied examples.",
+    "arrangements": [
+      {
+        "id": "examples-as-entries",
+        "name": "One rule alongside two examples",
+        "why": "Set the two applications in a stacked comparison beside the premise when each example needs a whole paragraph.",
+        "layers": [
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 87,
+              "h": 88
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "branch-origin",
+            "box": {
+              "x": 96,
+              "y": 10,
+              "w": 1,
+              "h": 90
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 105,
+              "y": 13,
+              "w": 79,
+              "h": 41
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 105,
+              "y": 58,
+              "w": 79,
+              "h": 41
+            }
+          }
+        ]
+      },
+      {
+        "id": "return-to-the-rule",
+        "name": "Two examples above the rule",
+        "why": "Lead with two supplied incidents when the reader can recognize their shared mechanism after reading them.",
+        "layers": [
+          {
+            "id": "example-one",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 83,
+              "h": 39
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 102,
+              "y": 10,
+              "w": 82,
+              "h": 39
+            }
+          },
+          {
+            "id": "branch-origin",
+            "box": {
+              "x": 8,
+              "y": 52,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 166,
+              "h": 44
+            }
+          }
+        ]
+      }
+    ]
   }
 }

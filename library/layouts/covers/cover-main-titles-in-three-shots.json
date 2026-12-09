@@ -142,6 +142,164 @@
     "pictureCounts": [
       3
     ],
-    "rule": "Retain all three chronological images and the fourth, lower title beat. Keep the title flush with the last frame’s right edge."
+    "rule": "Retain all three chronological images and the fourth, lower title beat. Keep the title flush with the last frame’s right edge.",
+    "arrangements": [
+      {
+        "id": "three-downward-cuts",
+        "name": "Three cuts down one rail",
+        "why": "Keep three clear phases on a single vertical rail. Read straight down the incident before the name takes the empty field beside it.",
+        "layers": [
+          {
+            "id": "setup-shot",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 76,
+              "h": 28
+            },
+            "anchor": "top",
+            "aspect": 2.7
+          },
+          {
+            "id": "movement-shot",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 76,
+              "h": 28
+            },
+            "anchor": "top",
+            "aspect": 2.7
+          },
+          {
+            "id": "consequence-shot",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 76,
+              "h": 28
+            },
+            "anchor": "top",
+            "aspect": 2.7
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 91,
+              "y": 20,
+              "w": 93,
+              "h": 72
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "hold-then-cut-quickly",
+        "name": "Hold the setup, then cut twice",
+        "why": "Give the setup a long first look, with two quicker, equally sized shots on a second rail.",
+        "layers": [
+          {
+            "id": "setup-shot",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 110,
+              "h": 57
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 1.93
+          },
+          {
+            "id": "movement-shot",
+            "box": {
+              "x": 124,
+              "y": 8,
+              "w": 60,
+              "h": 27
+            },
+            "align": "right",
+            "anchor": "top",
+            "aspect": 2.22
+          },
+          {
+            "id": "consequence-shot",
+            "box": {
+              "x": 124,
+              "y": 39,
+              "w": 60,
+              "h": 27
+            },
+            "align": "right",
+            "anchor": "top",
+            "aspect": 2.22
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 71,
+              "w": 176,
+              "h": 29
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "equal-three-cuts",
+        "name": "Three cuts across the middle",
+        "why": "Give all three moments the same duration across an uninterrupted center row. The name makes the final cut below them.",
+        "layers": [
+          {
+            "id": "setup-shot",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 56,
+              "h": 37
+            },
+            "anchor": "center",
+            "aspect": 1.52
+          },
+          {
+            "id": "movement-shot",
+            "box": {
+              "x": 68,
+              "y": 28,
+              "w": 56,
+              "h": 37
+            },
+            "anchor": "center",
+            "aspect": 1.52
+          },
+          {
+            "id": "consequence-shot",
+            "box": {
+              "x": 128,
+              "y": 28,
+              "w": 56,
+              "h": 37
+            },
+            "anchor": "center",
+            "aspect": 1.52
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 176,
+              "h": 30
+            },
+            "align": "center",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

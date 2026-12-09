@@ -118,6 +118,94 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the final account on the terminal reading edge, even when the buildup expands."
+    "rule": "Keep the final account on the terminal reading edge, even when the buildup expands.",
+    "arrangements": [
+      {
+        "id": "accumulation-to-closure",
+        "name": "Endpoint in a running account",
+        "why": "Follow two full passages vertically when the reason for the final action needs the whole preceding account.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 45,
+              "h": 37
+            }
+          },
+          {
+            "id": "accumulation",
+            "box": {
+              "x": 61,
+              "y": 9,
+              "w": 123,
+              "h": 42
+            }
+          },
+          {
+            "id": "final-threshold",
+            "box": {
+              "x": 61,
+              "y": 55,
+              "w": 123,
+              "h": 1
+            }
+          },
+          {
+            "id": "irreversible-outcome",
+            "box": {
+              "x": 61,
+              "y": 60,
+              "w": 123,
+              "h": 44
+            }
+          }
+        ]
+      },
+      {
+        "id": "before-and-after-endpoint",
+        "name": "Two sides of a finite season",
+        "why": "Compare what accumulates and what cannot be reversed when both pieces need their own equally sized reading space.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 175,
+              "h": 17
+            }
+          },
+          {
+            "id": "accumulation",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 81,
+              "h": 65
+            }
+          },
+          {
+            "id": "final-threshold",
+            "box": {
+              "x": 96,
+              "y": 31,
+              "w": 1,
+              "h": 70
+            }
+          },
+          {
+            "id": "irreversible-outcome",
+            "box": {
+              "x": 104,
+              "y": 33,
+              "w": 80,
+              "h": 65
+            }
+          }
+        ]
+      }
+    ]
   }
 }

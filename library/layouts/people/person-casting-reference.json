@@ -128,6 +128,94 @@
       false,
       true
     ],
-    "rule": "Let the status travel alongside the brief. Keep the page picture-free."
+    "rule": "Let the status travel alongside the brief. Keep the page picture-free.",
+    "arrangements": [
+      {
+        "id": "status-before-brief",
+        "name": "Status before the brief",
+        "why": "Put attachment status on its own line for readers who need to know what is open before considering the performance direction.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 167,
+              "h": 16
+            }
+          },
+          {
+            "id": "casting-disclosure",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "attachment-status",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 171,
+              "h": 18
+            }
+          },
+          {
+            "id": "performance-brief",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 162,
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "status-rail",
+        "name": "Status at the edge",
+        "why": "Give the performance description a stronger opening while keeping its short qualification visible in a dedicated right margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 119,
+              "h": 17
+            }
+          },
+          {
+            "id": "performance-brief",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 118,
+              "h": 66
+            }
+          },
+          {
+            "id": "casting-disclosure",
+            "box": {
+              "x": 138,
+              "y": 34,
+              "w": 46,
+              "h": 1
+            }
+          },
+          {
+            "id": "attachment-status",
+            "box": {
+              "x": 138,
+              "y": 39,
+              "w": 46,
+              "h": 23
+            }
+          }
+        ]
+      }
+    ]
   }
 }

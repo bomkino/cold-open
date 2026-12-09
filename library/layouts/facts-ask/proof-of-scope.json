@@ -118,6 +118,77 @@
       "type-led",
       "picture-led"
     ],
-    "rule": "Keep enough space for all supplied facts next to, not over, the picture."
+    "rule": "Keep enough space for all supplied facts next to, not over, the picture.",
+    "arrangements": [
+      {
+        "id": "scope-above-place",
+        "name": "Facts above the still",
+        "why": "Use a few exact production facts first, then let the frame show the scale of the place.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 154,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 170,
+              "h": 22
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 176,
+              "h": 45
+            },
+            "aspect": 2.39
+          }
+        ]
+      },
+      {
+        "id": "larger-location",
+        "name": "A larger location view",
+        "why": "A visible access or shooting limit can justify a larger contained view and a narrow facts column.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 79,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 72,
+              "h": 65
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 92,
+              "y": 11,
+              "w": 92,
+              "h": 88
+            }
+          }
+        ]
+      }
+    ]
   }
 }

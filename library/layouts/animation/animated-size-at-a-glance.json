@@ -115,6 +115,80 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the design drawing intact. The scale relation is part of the artwork rather than a new overlay."
+    "rule": "Keep the design drawing intact. The scale relation is part of the artwork rather than a new overlay.",
+    "arrangements": [
+      {
+        "id": "scale-beside-the-copy",
+        "name": "Scale beside the note",
+        "why": "Place the measured frame beside the note when readers need to keep looking back to one gesture or body position.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 63,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 62,
+              "h": 70
+            }
+          },
+          {
+            "id": "full-body-scale",
+            "box": {
+              "x": 76,
+              "y": 9,
+              "w": 108,
+              "h": 90
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "artwork-at-the-edge",
+        "name": "Artwork along the lower edge",
+        "why": "Give the drawing a continuous ground line from the middle of the page to the bottom edge, with the note on one shorter measure above.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 117,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 50,
+              "y": 25,
+              "w": 134,
+              "h": 27
+            }
+          },
+          {
+            "id": "full-body-scale",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 176,
+              "h": 54
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

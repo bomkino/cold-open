@@ -134,6 +134,96 @@
       "top",
       "bottom"
     ],
-    "rule": "The separate cue stays on its accent surface and is read after the explanation."
+    "rule": "The separate cue stays on its accent surface and is read after the explanation.",
+    "arrangements": [
+      {
+        "id": "cue-beside-the-action",
+        "name": "Cue beside the action",
+        "why": "Keep the score note on the left while a full-height side field makes the named entrance easy to find again.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 96,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 97,
+              "h": 71
+            }
+          },
+          {
+            "id": "cue-surface",
+            "box": {
+              "x": 114,
+              "y": 0,
+              "w": 78,
+              "h": 108
+            }
+          },
+          {
+            "id": "entry-cue",
+            "box": {
+              "x": 123,
+              "y": 43,
+              "w": 61,
+              "h": 39
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "full-width-cue",
+        "name": "Full-width cue beneath the note",
+        "why": "Give the upcoming cue an uninterrupted horizontal field after the note, like an entrance that arrives at the final cut.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 106,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 25,
+              "y": 28,
+              "w": 138,
+              "h": 43
+            }
+          },
+          {
+            "id": "cue-surface",
+            "box": {
+              "x": 0,
+              "y": 76,
+              "w": 192,
+              "h": 32
+            }
+          },
+          {
+            "id": "entry-cue",
+            "box": {
+              "x": 16,
+              "y": 82,
+              "w": 162,
+              "h": 20
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

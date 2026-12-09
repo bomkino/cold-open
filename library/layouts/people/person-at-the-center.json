@@ -162,6 +162,130 @@
       false,
       true
     ],
-    "rule": "The paired notes share an edge and stay attached to one supplied connection."
+    "rule": "The paired notes share an edge and stay attached to one supplied connection.",
+    "arrangements": [
+      {
+        "id": "common-ground",
+        "name": "The common ground",
+        "why": "State the central decision above the others so readers can compare the two obligations together below it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 168,
+              "h": 15
+            }
+          },
+          {
+            "id": "shared-connection",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 176,
+              "h": 31
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-connection",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 81,
+              "h": 33
+            }
+          },
+          {
+            "id": "relation-break",
+            "box": {
+              "x": 94,
+              "y": 67,
+              "w": 1,
+              "h": 33
+            }
+          },
+          {
+            "id": "second-connection",
+            "box": {
+              "x": 103,
+              "y": 67,
+              "w": 81,
+              "h": 33
+            }
+          }
+        ]
+      },
+      {
+        "id": "ties-in-sequence",
+        "name": "Read the ties in sequence",
+        "why": "Use a fixed left title and three full entries when the context of each obligation matters as much as the central decision.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 43,
+              "h": 29
+            }
+          },
+          {
+            "id": "shared-connection",
+            "box": {
+              "x": 58,
+              "y": 9,
+              "w": 126,
+              "h": 40
+            }
+          },
+          {
+            "id": "shared-edge",
+            "box": {
+              "x": 58,
+              "y": 51,
+              "w": 126,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-connection",
+            "box": {
+              "x": 58,
+              "y": 55,
+              "w": 126,
+              "h": 20
+            }
+          },
+          {
+            "id": "relation-break",
+            "box": {
+              "x": 58,
+              "y": 77,
+              "w": 126,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-connection",
+            "box": {
+              "x": 58,
+              "y": 81,
+              "w": 126,
+              "h": 21
+            }
+          }
+        ]
+      }
+    ]
   }
 }

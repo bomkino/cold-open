@@ -114,6 +114,77 @@
       1.66,
       1.85
     ],
-    "rule": "Do not cut into the writing column to widen the picture."
+    "rule": "Do not cut into the writing column to widen the picture.",
+    "arrangements": [
+      {
+        "id": "tone-close-detail",
+        "name": "A smaller close-up",
+        "why": "Keep a close physical detail legible beside a longer account of tonal shifts.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 168,
+              "h": 12
+            }
+          },
+          {
+            "id": "tone-still",
+            "box": {
+              "x": 126,
+              "y": 29,
+              "w": 58,
+              "h": 60
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 106,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "tone-image-first",
+        "name": "The image gives the first clue",
+        "why": "Use a shallow frame before two short lines about how an action plays.",
+        "layers": [
+          {
+            "id": "tone-still",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 50
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 62,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 75,
+              "y": 64,
+              "w": 109,
+              "h": 36
+            }
+          }
+        ]
+      }
+    ]
   }
 }

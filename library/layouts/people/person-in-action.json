@@ -113,6 +113,92 @@
       false,
       true
     ],
-    "rule": "Retain the person’s hands and tool. Keep the profile in its own field."
+    "rule": "Retain the person’s hands and tool. Keep the profile in its own field.",
+    "arrangements": [
+      {
+        "id": "wider-gesture",
+        "name": "A wider view of the work",
+        "why": "Keep the hands, tool and working surface in one landscape view when the relationship between them matters.",
+        "layers": [
+          {
+            "id": "working-frame",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 46
+            },
+            "aspect": 2.39,
+            "align": "center",
+            "anchor": "center",
+            "focal": [
+              0.68,
+              0.64
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 51,
+              "h": 27
+            }
+          },
+          {
+            "id": "character-profile",
+            "box": {
+              "x": 66,
+              "y": 62,
+              "w": 118,
+              "h": 39
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "task-beside-profile",
+        "name": "The task beside the profile",
+        "why": "Let the reader meet the character in words while a wider aperture shows the workspace around the action.",
+        "layers": [
+          {
+            "id": "working-frame",
+            "box": {
+              "x": 110,
+              "y": 8,
+              "w": 74,
+              "h": 91
+            },
+            "aspect": 1.33,
+            "align": "right",
+            "anchor": "bottom",
+            "focal": [
+              0.7,
+              0.56
+            ]
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 94,
+              "h": 18
+            }
+          },
+          {
+            "id": "character-profile",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 94,
+              "h": 64
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

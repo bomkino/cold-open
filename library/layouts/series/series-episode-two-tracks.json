@@ -119,6 +119,94 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the two reading starts staggered and preserve their sequence."
+    "rule": "Keep the two reading starts staggered and preserve their sequence.",
+    "arrangements": [
+      {
+        "id": "tracks-in-parallel",
+        "name": "The threads in parallel",
+        "why": "Align the two concurrent actions for easy comparison when the reader already knows the episode’s timeline.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 165,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-thread",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 81,
+              "h": 65
+            }
+          },
+          {
+            "id": "episode-join",
+            "box": {
+              "x": 95,
+              "y": 32,
+              "w": 1,
+              "h": 68
+            }
+          },
+          {
+            "id": "second-thread",
+            "box": {
+              "x": 104,
+              "y": 34,
+              "w": 80,
+              "h": 65
+            }
+          }
+        ]
+      },
+      {
+        "id": "tracks-on-one-spine",
+        "name": "One thread then the other",
+        "why": "Keep two wide passages on one reading edge when each thread has its own path into the shared ending.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 46,
+              "h": 33
+            }
+          },
+          {
+            "id": "first-thread",
+            "box": {
+              "x": 60,
+              "y": 10,
+              "w": 124,
+              "h": 40
+            }
+          },
+          {
+            "id": "episode-join",
+            "box": {
+              "x": 60,
+              "y": 54,
+              "w": 124,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-thread",
+            "box": {
+              "x": 60,
+              "y": 59,
+              "w": 124,
+              "h": 43
+            }
+          }
+        ]
+      }
+    ]
   }
 }

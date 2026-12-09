@@ -91,6 +91,83 @@
       "standard",
       "expansive"
     ],
-    "rule": "The note is always one reading column with a clear beginning and ending."
+    "rule": "The note is always one reading column with a clear beginning and ending.",
+    "arrangements": [
+      {
+        "id": "reading-edge",
+        "name": "Shared reading edge",
+        "why": "Read the maker’s short personal note from the same edge as the logline.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 166,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 145,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-page",
+        "name": "Inset reading page",
+        "why": "Move the whole letter inward when the opening of the deck needs a quieter beat.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 15,
+              "w": 148,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 38,
+              "w": 145,
+              "h": 59
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-rail",
+        "name": "Heading in the margin",
+        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 42,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 58,
+              "y": 16,
+              "w": 126,
+              "h": 80
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -108,6 +108,68 @@
       false,
       true
     ],
-    "rule": "Keep the eyeline pointed inward through the title space and let the title settle into one or more full lines. The picture remains fixed near the top."
+    "rule": "Keep the eyeline pointed inward through the title space and let the title settle into one or more full lines. The picture remains fixed near the top.",
+    "arrangements": [
+      {
+        "id": "an-upward-look",
+        "name": "A look up to the title",
+        "why": "Choose a face with a lifted gaze. The name sits above the frame on the side toward which the person looks.",
+        "layers": [
+          {
+            "id": "waiting-face",
+            "box": {
+              "x": 67,
+              "y": 50,
+              "w": 117,
+              "h": 50
+            },
+            "align": "right",
+            "anchor": "bottom",
+            "aspect": 1.9
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 38
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "one-chair-wide",
+        "name": "The close look across the room",
+        "why": "Use an intimate upright crop and give most of the horizontal space to the unseen seat occupied by the name.",
+        "layers": [
+          {
+            "id": "waiting-face",
+            "box": {
+              "x": 113,
+              "y": 8,
+              "w": 71,
+              "h": 92
+            },
+            "align": "right",
+            "anchor": "center",
+            "aspect": 0.81
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 99,
+              "h": 68
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

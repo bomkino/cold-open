@@ -1,0 +1,118 @@
+import assert from 'node:assert/strict';
+import { execFile } from 'node:child_process';
+import { mkdir, stat, writeFile } from 'node:fs/promises';
+import { extname, join, resolve, relative } from 'node:path';
+import { promisify } from 'node:util';
+import { chromium } from 'playwright';
+
+const exec = promisify(execFile);
+const artifact = 'build/site-proof';
+const root = resolve('public');
+const origin = 'http://cold-open-site.test';
+const routes = ['/', '/build/', '/layouts/', '/palettes/', '/type/', '/scrim/', '/backgrounds/', '/learn/', '/about/'];
+const screenSizes = [{width:390,height:844},{width:768,height:1024},{width:1280,height:860},{width:1920,height:1080}];
+const type = {
+  '.html':'text/html; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.css':'text/css; charset=utf-8',
+  '.json':'application/json', '.woff2':'font/woff2', '.ttf':'font/ttf', '.png':'image/png', '.jpg':'image/jpeg',
+  '.svg':'image/svg+xml', '.txt':'text/plain; charset=utf-8',
+};
+const failures = [];
+const observations = [];
+const keep = new Set(['/', '/build/', '/layouts/', '/type/', '/scrim/']);
+await mkdir(artifact, { recursive: true });
+const browser = await chromium.launch({headless:true});
+
+async function newProof(context, name) {
+  const page = await context.newPage();
+  page.on('pageerror', (error) => failures.push(`${name}: ${error.message}`));
+  page.on('console', (message) => { if (message.type() === 'error') failures.push(`${name}: ${message.text()}`); });
+  page.on('response', (response) => { if (response.status() >= 400) failures.push(`${name}: ${response.status()} ${new URL(response.url()).pathname}`); });
+  await page.route('**/*', async (route) => {
+    const url = new URL(route.request().url());
+    if (url.origin !== origin) {
+      failures.push(`${name}: requested ${url.origin}`);
+      await route.abort();
+      return;
+    }
+    let file = resolve(root, decodeURIComponent(url.pathname).replace(/^\/+/, ''));
+    const fromRoot = relative(root, file);
+    if (fromRoot.startsWith('..')) {
+      await route.fulfill({status:404});
+      return;
+    }
+    if ((await stat(file).catch(()=>undefined))?.isDirectory()) file = join(file,'index.html');
+    if (!(await stat(file).catch(()=>undefined))?.isFile()) await route.fulfill({status:404});
+    else await route.fulfill({path:file,contentType:type[extname(file)]});
+  });
+  return page;
+}
+
+try {
+  for (const viewport of screenSizes) {
+    const context = await browser.newContext({viewport,reducedMotion:'reduce'});
+    for (const path of routes) {
+      const name = `${path === '/' ? 'home' : path.slice(1,-1)}-${viewport.width}`;
+      const page = await newProof(context, name);
+      const transfer = [];
+      page.on('response', (response) => {
+        if (path === '/' && response.request().resourceType() !== 'font') transfer.push(response.body().then((body) => body.byteLength));
+      });
+      try {
+        await page.goto(origin+path, {waitUntil:'networkidle'});
+        await page.evaluate(()=>document.fonts.ready.then(()=>undefined));
+        const inspection = await page.evaluate(() => ({
+          title:document.title,
+          noindex:document.querySelector('meta[name=robots]')?.content.includes('noindex'),
+          headings:document.querySelectorAll('main h1').length,
+          overflow:document.documentElement.scrollWidth > innerWidth + 1,
+          reduced:matchMedia('(prefers-reduced-motion: reduce)').matches,
+        }));
+        assert.equal(inspection.noindex,true,`${name} must be noindex.`);
+        assert.equal(inspection.headings,1,`${name} needs one main heading.`);
+        assert.equal(inspection.overflow,false,`${name} overflows horizontally.`);
+        assert.equal(inspection.reduced,true);
+        const bytes = transfer.length ? (await Promise.all(transfer)).reduce((sum,value)=>sum+value,0) : undefined;
+        if (bytes) assert.ok(bytes < 1_000_000,`${name} weighs ${bytes} bytes before fonts.`);
+        observations.push({path,viewport,...inspection,bytesBeforeFonts:bytes});
+        if (keep.has(path)) await page.screenshot({path:`${artifact}/${name}.jpg`,type:'jpeg',quality:85,animations:'disabled'});
+      } finally {
+        await page.close();
+      }
+    }
+    await context.close();
+  }
+
+  const context = await browser.newContext({viewport:{width:390,height:844},acceptDownloads:true,reducedMotion:'reduce'});
+  const page = await newProof(context,'paste to PowerPoint');
+  await page.goto(origin+'/',{waitUntil:'networkidle'});
+  await page.keyboard.press('Tab');
+  const skip = await page.evaluate(() => document.activeElement?.getAttribute('href'));
+  assert.equal(skip,'#main','First keyboard focus must give a way past the navigation.');
+  const writing = 'Title: After the Last Ferry\nLogline: A driver must answer one last call before the route closes.\nWorld: Empty salt flats beyond the stop.\nStory: She parks the bus and walks down the causeway.';
+  await page.locator('#start-copy').fill(writing);
+  await page.getByRole('button',{name:'Build my deck'}).press('Enter');
+  await page.waitForURL((url) => url.pathname === '/build/' && url.searchParams.get('from') === 'home');
+  await page.waitForFunction((expected) => document.querySelector('#source-copy')?.value === expected, writing, {timeout:10_000});
+  assert.equal(await page.locator('#source-copy').inputValue(),writing);
+  await page.locator('#sort-writing').press('Enter');
+  await page.locator('#assignments').waitFor({state:'visible'});
+  assert.equal(await page.locator('#blocks > li').count(),4);
+  await page.locator('#stills').selectOption('no');
+  await page.getByRole('button',{name:/preview my deck/i}).press('Enter');
+  await page.locator('#preview').waitFor({state:'visible'});
+  const count = await page.locator('#pages .co-slide').count();
+  assert.ok(count >= 4,`The preview only has ${count} pages.`);
+  const waiting = page.waitForEvent('download');
+  await page.locator('#pptx').press('Enter');
+  const deck = await waiting;
+  await deck.saveAs(`${artifact}/paste-from-home.pptx`);
+  await exec('unzip',['-tqq',`${artifact}/paste-from-home.pptx`]);
+  await page.screenshot({path:`${artifact}/editor-mobile-journey.jpg`,type:'jpeg',quality:86,animations:'disabled'});
+  observations.push({journey:'Keyboard access, home paste, assignment scan, preview and native download',slides:count});
+  await context.close();
+} finally {
+  await browser.close();
+  await writeFile(`${artifact}/report.json`,`${JSON.stringify({observations,failures},null,2)}\n`);
+}
+assert.deepEqual(failures,[]);
+console.log(`${routes.length} routes × ${screenSizes.length} viewports and the keyboard-to-PPTX journey verified.`);

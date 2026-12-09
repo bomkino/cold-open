@@ -96,6 +96,61 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the cutaway ahead of the title and do not overlay the picture."
+    "rule": "Keep the cutaway ahead of the title and do not overlay the picture.",
+    "arrangements": [
+      {
+        "id": "divider-picture-right",
+        "name": "A place beside the next section",
+        "why": "A narrower crop makes a visible cue for a section that needs a longer title.",
+        "layers": [
+          {
+            "id": "divider-view",
+            "box": {
+              "x": 91,
+              "y": 8,
+              "w": 93,
+              "h": 91
+            },
+            "aspect": 1.66
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 73,
+              "h": 45
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "divider-shallow",
+        "name": "A cutaway before reading",
+        "why": "A shallow aperture holds a brief view before the reader turns to the next job.",
+        "layers": [
+          {
+            "id": "divider-view",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 56
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 171,
+              "h": 32
+            }
+          }
+        ]
+      }
+    ]
   }
 }

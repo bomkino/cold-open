@@ -151,6 +151,103 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the claim first and its source near it. A change to the picture emphasis must leave an intact and readable title to its left."
+    "rule": "Keep the claim first and its source near it. A change to the picture emphasis must leave an intact and readable title to its left.",
+    "arrangements": [
+      {
+        "id": "claim-and-evidence",
+        "name": "The fact beside the evidence",
+        "why": "Put the fact and its source on one rail, with the illustration across from them. Step down from its source to the title on the same rail.",
+        "layers": [
+          {
+            "id": "first-fact",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 86,
+              "h": 31
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "fact-source",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 86,
+              "h": 11
+            }
+          },
+          {
+            "id": "fact-in-the-world",
+            "box": {
+              "x": 102,
+              "y": 8,
+              "w": 82,
+              "h": 92
+            },
+            "anchor": "center",
+            "aspect": 0.89
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 90,
+              "h": 45
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "claim-then-wide-proof",
+        "name": "The fact above a full-width image",
+        "why": "Give the claim and source the first two lines. A wide image shows where to look for its consequence before the title lands below.",
+        "layers": [
+          {
+            "id": "first-fact",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 19
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "fact-source",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 176,
+              "h": 7
+            }
+          },
+          {
+            "id": "fact-in-the-world",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 176,
+              "h": 33
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 4.7
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 176,
+              "h": 26
+            },
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

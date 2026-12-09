@@ -97,6 +97,62 @@
       false,
       true
     ],
-    "rule": "Keep the complete authored format on the same reading line and apart from page navigation."
+    "rule": "Keep the complete authored format on the same reading line and apart from page navigation.",
+    "arrangements": [
+      {
+        "id": "format-beside-heading",
+        "name": "Format beside a standing heading",
+        "why": "Keep the heading visible as the reader looks for the form and stage of the project in a separate text field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 46,
+              "h": 23
+            }
+          },
+          {
+            "id": "format-and-status",
+            "box": {
+              "x": 60,
+              "y": 26,
+              "w": 124,
+              "h": 62
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "one-format-card",
+        "name": "One centered format card",
+        "why": "Use a centered reading field when the form itself is the first question the reader needs answered.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 17,
+              "w": 158,
+              "h": 17
+            },
+            "align": "center"
+          },
+          {
+            "id": "format-and-status",
+            "box": {
+              "x": 17,
+              "y": 39,
+              "w": 158,
+              "h": 55
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

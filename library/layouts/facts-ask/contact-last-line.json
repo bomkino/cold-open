@@ -89,6 +89,58 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures."
+    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "arrangements": [
+      {
+        "id": "contact-at-desk",
+        "name": "Contact on the reading edge",
+        "why": "Place short follow-up details next to the point where the reader starts a new section.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 140,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 172,
+              "h": 35
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-as-credit",
+        "name": "Contact at the foot",
+        "why": "Use the normal credits area for a discreet address on a deck that ends on a strong image or claim.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 59,
+              "w": 154,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 79,
+              "w": 155,
+              "h": 20
+            }
+          }
+        ]
+      }
+    ]
   }
 }

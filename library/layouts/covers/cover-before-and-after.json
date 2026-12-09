@@ -128,6 +128,130 @@
     "pictureCounts": [
       2
     ],
-    "rule": "Keep the two time states and the title order. A focal change can preserve the landmark, but never equalize the image widths or swap which event happens first."
+    "rule": "Keep the two time states and the title order. A focal change can preserve the landmark, but never equalize the image widths or swap which event happens first.",
+    "arrangements": [
+      {
+        "id": "one-above-the-other",
+        "name": "Before and after on two levels",
+        "why": "Use broad frames with matched sightlines. The larger lower image can show how far the change reached.",
+        "layers": [
+          {
+            "id": "place-before",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 110,
+              "h": 22
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 5
+          },
+          {
+            "id": "place-after",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 135,
+              "h": 27
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 5
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 38
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "equal-evidence",
+        "name": "A matched pair of equal frames",
+        "why": "Give both moments the same scale when the viewer must find a small change in a fixed field.",
+        "layers": [
+          {
+            "id": "place-before",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 86,
+              "h": 56
+            },
+            "align": "left",
+            "anchor": "bottom",
+            "aspect": 1.54
+          },
+          {
+            "id": "place-after",
+            "box": {
+              "x": 98,
+              "y": 42,
+              "w": 86,
+              "h": 56
+            },
+            "align": "right",
+            "anchor": "bottom",
+            "aspect": 1.54
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 28
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "space-across-the-cut",
+        "name": "A wide gap between the moments",
+        "why": "Use distance between two images to imply a longer unseen interval. Keep the same landmark in both.",
+        "layers": [
+          {
+            "id": "place-before",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 58,
+              "h": 50
+            },
+            "align": "left",
+            "aspect": 1.16
+          },
+          {
+            "id": "place-after",
+            "box": {
+              "x": 96,
+              "y": 18,
+              "w": 88,
+              "h": 42
+            },
+            "align": "right",
+            "aspect": 2.09
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 48,
+              "y": 62,
+              "w": 136,
+              "h": 38
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -82,6 +82,61 @@
       false,
       true
     ],
-    "rule": "Hold the line and its attribution in one editable slot at the same reading origin."
+    "rule": "Hold the line and its attribution in one editable slot at the same reading origin.",
+    "arrangements": [
+      {
+        "id": "centered-testimony",
+        "name": "A held voice at center",
+        "why": "Use a centered field for a short attributed quotation that needs a formal pause before the next page.",
+        "layers": [
+          {
+            "id": "voice-entry",
+            "box": {
+              "x": 82,
+              "y": 23,
+              "w": 28,
+              "h": 1
+            }
+          },
+          {
+            "id": "voice-and-source",
+            "box": {
+              "x": 17,
+              "y": 30,
+              "w": 158,
+              "h": 58
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "voice-near-the-exit",
+        "name": "A voice just before the cut",
+        "why": "Move the entire line and its source to a compact lower field when the next page needs to continue the sound or thought.",
+        "layers": [
+          {
+            "id": "voice-entry",
+            "box": {
+              "x": 42,
+              "y": 42,
+              "w": 112,
+              "h": 1
+            }
+          },
+          {
+            "id": "voice-and-source",
+            "box": {
+              "x": 42,
+              "y": 49,
+              "w": 112,
+              "h": 53
+            },
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

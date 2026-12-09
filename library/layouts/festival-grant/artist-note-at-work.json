@@ -113,6 +113,69 @@
       false,
       true
     ],
-    "rule": "Leave the statement its full reading width and treat the image as supporting material."
+    "rule": "Leave the statement its full reading width and treat the image as supporting material.",
+    "arrangements": [
+      {
+        "id": "work-beside-letter",
+        "name": "A working object beside the note",
+        "why": "A single tool or working material belongs next to the exact decision it helped make.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 107,
+              "h": 61
+            }
+          },
+          {
+            "id": "working-material",
+            "box": {
+              "x": 126,
+              "y": 34,
+              "w": 58,
+              "h": 58
+            },
+            "aspect": 1
+          }
+        ]
+      },
+      {
+        "id": "working-object-first",
+        "name": "The work introduces the maker",
+        "why": "An image of the actual work can begin the statement before its process is described.",
+        "layers": [
+          {
+            "id": "working-material",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 41
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 164,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 168,
+              "h": 31
+            }
+          }
+        ]
+      }
+    ]
   }
 }

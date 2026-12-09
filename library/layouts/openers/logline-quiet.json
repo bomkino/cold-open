@@ -80,6 +80,58 @@
       "top",
       "bottom"
     ],
-    "rule": "Hold the complete sentence together. Keep a full open band on one side of it."
+    "rule": "Hold the complete sentence together. Keep a full open band on one side of it.",
+    "arrangements": [
+      {
+        "id": "quiet-opening-low",
+        "name": "Words below silence",
+        "why": "Allow the empty upper field to act as a pause after an image-led cover.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 18,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 168,
+              "h": 54
+            }
+          }
+        ]
+      },
+      {
+        "id": "slower-first-line",
+        "name": "A narrower sentence",
+        "why": "A narrower line can slow the reading of a short central action.",
+        "layers": [
+          {
+            "id": "short-rule",
+            "box": {
+              "x": 21,
+              "y": 19,
+              "w": 10,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 21,
+              "y": 32,
+              "w": 143,
+              "h": 60
+            }
+          }
+        ]
+      }
+    ]
   }
 }

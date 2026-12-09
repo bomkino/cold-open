@@ -114,6 +114,68 @@
       1,
       1.33
     ],
-    "rule": "Hold the proof and the source still apart, in readable fields."
+    "rule": "Hold the proof and the source still apart, in readable fields.",
+    "arrangements": [
+      {
+        "id": "set-test-above",
+        "name": "Test frame above the proposal",
+        "why": "One clear frame begins the page when it describes a staging risk on sight.",
+        "layers": [
+          {
+            "id": "proof-frame",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 47
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 164,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 167,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "short-proof-photo",
+        "name": "Small proof image",
+        "why": "Use the view as a bounded reference alongside a longer description of the actual test.",
+        "layers": [
+          {
+            "id": "proof-frame",
+            "box": {
+              "x": 132,
+              "y": 32,
+              "w": 52,
+              "h": 60
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 112,
+              "h": 63
+            }
+          }
+        ]
+      }
+    ]
   }
 }

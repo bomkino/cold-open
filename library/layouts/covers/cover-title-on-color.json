@@ -105,6 +105,94 @@
     "backgrounds": [
       "color"
     ],
-    "rule": "Let the dark or light accent color occupy the whole stage. Mirror the credit with the title and keep enough open room between them for a two-line fallback."
+    "rule": "Let the dark or light accent color occupy the whole stage. Mirror the credit with the title and keep enough open room between them for a two-line fallback.",
+    "arrangements": [
+      {
+        "id": "two-lines-in-one-field",
+        "name": "The name with its credit close by",
+        "why": "Use the middle of the color field for a compact title and its optional credit. Keep the rest of the stage free.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 12,
+              "y": 18,
+              "w": 168,
+              "h": 51
+            },
+            "align": "center",
+            "anchor": "bottom"
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 46,
+              "y": 73,
+              "w": 100,
+              "h": 12
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "opening-line-over-a-credit",
+        "name": "The name opens high in the field",
+        "why": "Start with the title high and to the right as if spoken first. Give the optional credit a separate low-left corner.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 15,
+              "y": 8,
+              "w": 169,
+              "h": 44
+            },
+            "align": "right",
+            "anchor": "top"
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 84,
+              "h": 22
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "name-held-in-the-middle",
+        "name": "The credit above a centered name",
+        "why": "Keep a small credit in the corner and choose a low, centered title field when the title has a clear cadence on one line.",
+        "layers": [
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 112,
+              "h": 13
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 176,
+              "h": 59
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -97,6 +97,61 @@
       false,
       true
     ],
-    "rule": "One uninterrupted prose block stays alongside the quiet heading."
+    "rule": "One uninterrupted prose block stays alongside the quiet heading.",
+    "arrangements": [
+      {
+        "id": "inset-overview",
+        "name": "Inset synopsis",
+        "why": "Use a moderate book-length measure for a short paragraph whose sentences need distinct pauses.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 36,
+              "y": 13,
+              "w": 105,
+              "h": 17
+            }
+          },
+          {
+            "id": "brief-overview",
+            "box": {
+              "x": 36,
+              "y": 37,
+              "w": 121,
+              "h": 65
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-title-card",
+        "name": "Wide synopsis card",
+        "why": "Center a compact paragraph when it follows an image-led opener and needs a distinct change of pace.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 18,
+              "w": 156,
+              "h": 17
+            },
+            "align": "center"
+          },
+          {
+            "id": "brief-overview",
+            "box": {
+              "x": 18,
+              "y": 43,
+              "w": 156,
+              "h": 51
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

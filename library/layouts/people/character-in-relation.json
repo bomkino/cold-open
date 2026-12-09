@@ -91,6 +91,58 @@
       0.81,
       1.0
     ],
-    "rule": "A character stays separate from the subject’s face and hands."
+    "rule": "A character stays separate from the subject’s face and hands.",
+    "arrangements": [
+      {
+        "id": "statement-before-face",
+        "name": "The want before the portrait",
+        "why": "Begin with the character’s own position, then let the portrait give that sentence a particular body and place.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 99,
+              "h": 82
+            }
+          },
+          {
+            "id": "character-picture",
+            "box": {
+              "x": 119,
+              "y": 8,
+              "w": 65,
+              "h": 91
+            }
+          }
+        ]
+      },
+      {
+        "id": "unbroken-portrait",
+        "name": "A large contained portrait",
+        "why": "Keep a complete lead portrait apart from a concise account of what the person wants.",
+        "layers": [
+          {
+            "id": "character-picture",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 91,
+              "h": 91
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 111,
+              "y": 13,
+              "w": 73,
+              "h": 82
+            }
+          }
+        ]
+      }
+    ]
   }
 }

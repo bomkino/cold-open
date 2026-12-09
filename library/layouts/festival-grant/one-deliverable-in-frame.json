@@ -93,6 +93,61 @@
       "top",
       "bottom"
     ],
-    "rule": "Contain the support item and leave its description adjacent."
+    "rule": "Contain the support item and leave its description adjacent.",
+    "arrangements": [
+      {
+        "id": "support-side-reading",
+        "name": "Evidence beside its description",
+        "why": "A tall object or schedule can stay whole when the exact explanation has its own column.",
+        "layers": [
+          {
+            "id": "supporting-media",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 112,
+              "h": 92
+            },
+            "aspect": 1.33
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 130,
+              "y": 39,
+              "w": 54,
+              "h": 49
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "support-reading-first",
+        "name": "Description before evidence",
+        "why": "A short explanation can help a reviewer read a technical artifact before studying its detail.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 15,
+              "y": 11,
+              "w": 163,
+              "h": 18
+            }
+          },
+          {
+            "id": "supporting-media",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 176,
+              "h": 67
+            },
+            "aspect": 1.85
+          }
+        ]
+      }
+    ]
   }
 }

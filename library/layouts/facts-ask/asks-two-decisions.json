@@ -129,6 +129,85 @@
       false,
       true
     ],
-    "rule": "The secondary action must read below and at a smaller role than the primary request."
+    "rule": "The secondary action must read below and at a smaller role than the primary request.",
+    "arrangements": [
+      {
+        "id": "two-asks-sides",
+        "name": "One decision beside the other",
+        "why": "Put the requested commitment in a larger left field and make the second action easy to compare.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 105,
+              "h": 66
+            }
+          },
+          {
+            "id": "ask-rule",
+            "box": {
+              "x": 121,
+              "y": 33,
+              "w": 1,
+              "h": 64
+            }
+          },
+          {
+            "id": "next-step",
+            "box": {
+              "x": 131,
+              "y": 42,
+              "w": 53,
+              "h": 46
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-asks-conversation",
+        "name": "A more personal reading field",
+        "why": "Draw the reader inward when the first request is brief and the smaller reply needs one careful line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 25,
+              "y": 13,
+              "w": 148,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 25,
+              "y": 34,
+              "w": 142,
+              "h": 29
+            }
+          },
+          {
+            "id": "ask-rule",
+            "box": {
+              "x": 25,
+              "y": 68,
+              "w": 143,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-step",
+            "box": {
+              "x": 25,
+              "y": 77,
+              "w": 145,
+              "h": 21
+            }
+          }
+        ]
+      }
+    ]
   }
 }

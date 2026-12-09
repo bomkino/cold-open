@@ -113,6 +113,77 @@
       0.67,
       0.75
     ],
-    "rule": "Keep the image outside the prose field even when mirrored."
+    "rule": "Keep the image outside the prose field even when mirrored.",
+    "arrangements": [
+      {
+        "id": "story-across-threshold",
+        "name": "Place before synopsis",
+        "why": "A broad top view can put the physical turn in context before someone starts reading.",
+        "layers": [
+          {
+            "id": "threshold",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 40
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 161,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 173,
+              "h": 31
+            }
+          }
+        ]
+      },
+      {
+        "id": "door-as-detail",
+        "name": "Story foreground",
+        "why": "A narrow fragment of the threshold lets a long synopsis keep its usual reading measure.",
+        "layers": [
+          {
+            "id": "threshold",
+            "box": {
+              "x": 144,
+              "y": 5,
+              "w": 48,
+              "h": 103
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 124,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 126,
+              "h": 63
+            }
+          }
+        ]
+      }
+    ]
   }
 }

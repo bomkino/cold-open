@@ -122,6 +122,126 @@
       "lean",
       "standard"
     ],
-    "rule": "Hold the deadline and title on one axis with the image in the opposite corner. Keep the sequence intact when mirrored."
+    "rule": "Hold the deadline and title on one axis with the image in the opposite corner. Keep the sequence intact when mirrored.",
+    "arrangements": [
+      {
+        "id": "deadline-and-person",
+        "name": "The deadline beside the person",
+        "why": "Hold the urgent wording and title in a narrow shared column. Give the person or tool that must respond its own tall frame.",
+        "layers": [
+          {
+            "id": "deadline",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 88,
+              "h": 46
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 88,
+              "h": 29
+            }
+          },
+          {
+            "id": "person-on-the-clock",
+            "box": {
+              "x": 104,
+              "y": 8,
+              "w": 80,
+              "h": 92
+            },
+            "aspect": 0.88
+          }
+        ]
+      },
+      {
+        "id": "time-image-name",
+        "name": "The deadline, then the action",
+        "why": "Read the exact constraint above the full-width scene, then attach the name to what happens inside it.",
+        "layers": [
+          {
+            "id": "deadline",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 28
+            },
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "person-on-the-clock",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 176,
+              "h": 34
+            },
+            "align": "right",
+            "anchor": "top",
+            "aspect": 4.5
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 176,
+              "h": 22
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "time-against-object",
+        "name": "The deadline beyond the object",
+        "why": "Divide the deck between the object that faces the deadline and the two lines that explain its stakes.",
+        "layers": [
+          {
+            "id": "person-on-the-clock",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 78,
+              "h": 92
+            },
+            "align": "left",
+            "anchor": "center",
+            "aspect": 1.18
+          },
+          {
+            "id": "deadline",
+            "box": {
+              "x": 94,
+              "y": 8,
+              "w": 90,
+              "h": 48
+            },
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 94,
+              "y": 60,
+              "w": 90,
+              "h": 32
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      }
+    ]
   }
 }

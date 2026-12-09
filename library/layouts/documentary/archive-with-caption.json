@@ -114,6 +114,76 @@
       1.33,
       1.66
     ],
-    "rule": "Never crop archive content, and preserve its source note."
+    "rule": "Never crop archive content, and preserve its source note.",
+    "arrangements": [
+      {
+        "id": "fit-sized-record",
+        "name": "Larger artifact",
+        "why": "Make a wide artifact the dominant evidence and give its source a short reading column beside it.",
+        "layers": [
+          {
+            "id": "archive-item",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 108,
+              "h": 92
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 124,
+              "y": 17,
+              "w": 60,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 124,
+              "y": 38,
+              "w": 60,
+              "h": 57
+            }
+          }
+        ]
+      },
+      {
+        "id": "record-and-source-below",
+        "name": "Source below the artifact",
+        "why": "A wide source line makes it easier to keep wording about permission together.",
+        "layers": [
+          {
+            "id": "archive-item",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 56
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 56,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 71,
+              "y": 69,
+              "w": 113,
+              "h": 30
+            }
+          }
+        ]
+      }
+    ]
   }
 }

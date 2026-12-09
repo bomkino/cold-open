@@ -120,7 +120,7 @@ h1,h2,h3 {
   white-space: nowrap;
 }
 
-.eyebrow,.step-number,.step-status,.hero-film figcaption,.preview-note,.catalog-card .catalog-source {
+.eyebrow,.step-status,.hero-film figcaption,.preview-note,.catalog-card .catalog-source {
   margin-top: .5rem;
   color: var(--muted);
   font-size: .79rem;
@@ -591,14 +591,8 @@ textarea::placeholder {
 
 .step-heading {
   display: grid;
-  grid-template-columns: 1.7rem 1fr;
   align-content: start;
   gap: .32rem .5rem;
-}
-
-.step-number {
-  padding-top: .22rem;
-  color: var(--muted);
 }
 
 .step-heading h2,.reading-list h2 {
@@ -610,10 +604,6 @@ textarea::placeholder {
   color: var(--muted);
   font-size: .9rem;
   margin-top: .47rem;
-}
-
-.step-heading .step-status {
-  grid-column: 2;
 }
 
 .editor-body {

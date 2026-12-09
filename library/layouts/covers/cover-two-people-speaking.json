@@ -124,6 +124,122 @@
     "backgrounds": [
       "color"
     ],
-    "rule": "Keep both independent voices in their authored order and preserve the silent full-width row. Shift only where the reply remains above the title."
+    "rule": "Keep both independent voices in their authored order and preserve the silent full-width row. Shift only where the reply remains above the title.",
+    "arrangements": [
+      {
+        "id": "a-small-reply",
+        "name": "Two voices down one side",
+        "why": "Set the reply farther in from the first line, like someone quietly answering from the same side of a room. Leave a wide field for the title.",
+        "layers": [
+          {
+            "id": "first-voice",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 125,
+              "h": 26
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-voice",
+            "box": {
+              "x": 28,
+              "y": 38,
+              "w": 125,
+              "h": 25
+            },
+            "align": "left"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 176,
+              "h": 32
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "a-reply-over-distance",
+        "name": "Two voices face across the upper field",
+        "why": "Give the first line and reply separate columns with a held pause between them. Place their shared project name on the center line below.",
+        "layers": [
+          {
+            "id": "first-voice",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 83,
+              "h": 30
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-voice",
+            "box": {
+              "x": 101,
+              "y": 28,
+              "w": 83,
+              "h": 29
+            },
+            "align": "right"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 176,
+              "h": 35
+            },
+            "align": "center",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "a-voice-from-the-far-end",
+        "name": "A reply in the other half of the room",
+        "why": "Let the first voice cross above a deep empty middle. Keep the reply and title on the same narrow right-hand axis.",
+        "layers": [
+          {
+            "id": "first-voice",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 73,
+              "h": 41
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-voice",
+            "box": {
+              "x": 87,
+              "y": 21,
+              "w": 97,
+              "h": 26
+            },
+            "align": "left"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 87,
+              "y": 50,
+              "w": 97,
+              "h": 50
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -106,6 +106,112 @@
       false,
       true
     ],
-    "rule": "Keep two contrasting fields and leave the gutter clear."
+    "rule": "Keep two contrasting fields and leave the gutter clear.",
+    "arrangements": [
+      {
+        "id": "equal-edit-fields",
+        "name": "Two equal working fields",
+        "why": "Use equal guides when two images or two statements need the same reading weight.",
+        "layers": [
+          {
+            "id": "left-top",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 82,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-bottom",
+            "box": {
+              "x": 8,
+              "y": 97,
+              "w": 82,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-top",
+            "box": {
+              "x": 102,
+              "y": 10,
+              "w": 82,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-bottom",
+            "box": {
+              "x": 102,
+              "y": 97,
+              "w": 82,
+              "h": 1
+            }
+          },
+          {
+            "id": "gap-guide",
+            "box": {
+              "x": 96,
+              "y": 12,
+              "w": 1,
+              "h": 84
+            }
+          }
+        ]
+      },
+      {
+        "id": "larger-left-work",
+        "name": "More space in the first field",
+        "why": "Use a wider opening area for a picture or statement and a narrower place for the response.",
+        "layers": [
+          {
+            "id": "left-top",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 104,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-bottom",
+            "box": {
+              "x": 8,
+              "y": 97,
+              "w": 104,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-top",
+            "box": {
+              "x": 125,
+              "y": 10,
+              "w": 59,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-bottom",
+            "box": {
+              "x": 125,
+              "y": 97,
+              "w": 59,
+              "h": 1
+            }
+          },
+          {
+            "id": "gap-guide",
+            "box": {
+              "x": 118,
+              "y": 12,
+              "w": 1,
+              "h": 84
+            }
+          }
+        ]
+      }
+    ]
   }
 }

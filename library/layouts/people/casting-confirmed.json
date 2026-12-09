@@ -102,6 +102,110 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures."
+    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "arrangements": [
+      {
+        "id": "reading-edge",
+        "name": "Shared reading edge",
+        "why": "State attachment and status from the same edge as the production facts.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 166,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 132,
+              "h": 64
+            }
+          },
+          {
+            "id": "cast-marker",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 18,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-page",
+        "name": "Inset reading page",
+        "why": "Use the inset choice when status needs a qualification no photograph can explain.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 15,
+              "w": 148,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 38,
+              "w": 132,
+              "h": 59
+            }
+          },
+          {
+            "id": "cast-marker",
+            "box": {
+              "x": 26,
+              "y": 31,
+              "w": 26,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-rail",
+        "name": "Heading in the margin",
+        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 42,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 58,
+              "y": 16,
+              "w": 126,
+              "h": 80
+            }
+          },
+          {
+            "id": "cast-marker",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 20,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
   }
 }

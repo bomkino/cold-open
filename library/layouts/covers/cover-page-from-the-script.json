@@ -123,6 +123,116 @@
     "backgrounds": [
       "color"
     ],
-    "rule": "Keep the slug and scene together. Match the title’s position to the open corner while preserving a blank row after the final line."
+    "rule": "Keep the slug and scene together. Match the title’s position to the open corner while preserving a blank row after the final line.",
+    "arrangements": [
+      {
+        "id": "scene-and-title-on-one-axis",
+        "name": "The excerpt across from the name",
+        "why": "Keep the script reading down the left field while a large title occupies the separate right half.",
+        "layers": [
+          {
+            "id": "scene-slug",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 89,
+              "h": 9
+            }
+          },
+          {
+            "id": "script-moment",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 89,
+              "h": 67
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 105,
+              "y": 21,
+              "w": 79,
+              "h": 70
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "full-scene-before-cut",
+        "name": "The excerpt above the cut",
+        "why": "Give the scene a wider center field. Begin the title on the far left below it to make the transition visible.",
+        "layers": [
+          {
+            "id": "scene-slug",
+            "box": {
+              "x": 53,
+              "y": 8,
+              "w": 105,
+              "h": 9
+            }
+          },
+          {
+            "id": "script-moment",
+            "box": {
+              "x": 53,
+              "y": 19,
+              "w": 105,
+              "h": 50
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 176,
+              "h": 26
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "two-reading-speeds",
+        "name": "The name opposite the reading start",
+        "why": "Separate the script from the title with a broad gutter. Let a reader leave a paced excerpt and find the name beside the last line.",
+        "layers": [
+          {
+            "id": "scene-slug",
+            "box": {
+              "x": 92,
+              "y": 8,
+              "w": 92,
+              "h": 9
+            }
+          },
+          {
+            "id": "script-moment",
+            "box": {
+              "x": 92,
+              "y": 19,
+              "w": 92,
+              "h": 72
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 78,
+              "h": 61
+            },
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

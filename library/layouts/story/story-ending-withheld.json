@@ -127,6 +127,94 @@
       false,
       true
     ],
-    "rule": "Keep the disclosure separate from the action and adjacent to its ending."
+    "rule": "Keep the disclosure separate from the action and adjacent to its ending.",
+    "arrangements": [
+      {
+        "id": "note-after",
+        "name": "Disclosure after the action",
+        "why": "Let readers reach the last shared scene before encountering the author’s explanation of what is withheld.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 8,
+              "w": 155,
+              "h": 16
+            }
+          },
+          {
+            "id": "last-shared-action",
+            "box": {
+              "x": 18,
+              "y": 30,
+              "w": 150,
+              "h": 42
+            }
+          },
+          {
+            "id": "editorial-limit",
+            "box": {
+              "x": 18,
+              "y": 76,
+              "w": 156,
+              "h": 1
+            }
+          },
+          {
+            "id": "authored-limit",
+            "box": {
+              "x": 18,
+              "y": 81,
+              "w": 153,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "note-in-margin",
+        "name": "Disclosure in the margin",
+        "why": "Make the viewing limitation visible at the start for a room that expects a complete treatment.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 60,
+              "h": 17
+            }
+          },
+          {
+            "id": "last-shared-action",
+            "box": {
+              "x": 76,
+              "y": 30,
+              "w": 108,
+              "h": 65
+            }
+          },
+          {
+            "id": "editorial-limit",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "authored-limit",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 54,
+              "h": 36
+            }
+          }
+        ]
+      }
+    ]
   }
 }

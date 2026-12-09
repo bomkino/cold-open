@@ -50,7 +50,7 @@
         "x": 8,
         "y": 11,
         "w": 169,
-        "h": 23
+        "h": 29
       },
       "align": "left",
       "anchor": "top",
@@ -172,6 +172,103 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the credit row on one line of sight."
+    "rule": "Keep the credit row on one line of sight.",
+    "arrangements": [
+      {
+        "id": "title-inset",
+        "name": "A letter with a clear margin",
+        "why": "Give short writing and the closing credit line the same deliberate inset.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 20,
+              "y": 11,
+              "w": 151,
+              "h": 29
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 20,
+              "y": 42,
+              "w": 150,
+              "h": 31
+            }
+          },
+          {
+            "id": "one-sheet-rule",
+            "box": {
+              "x": 20,
+              "y": 77,
+              "w": 151,
+              "h": 1
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 20,
+              "y": 84,
+              "w": 45,
+              "h": 15
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 74,
+              "y": 84,
+              "w": 54,
+              "h": 15
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 138,
+              "y": 84,
+              "w": 33,
+              "h": 15
+            }
+          }
+        ]
+      },
+      {
+        "id": "early-title-late-note",
+        "name": "A note that sets its own pace",
+        "why": "Give more distance between the title and the premise while keeping the reply information together.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 174,
+              "h": 29
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 168,
+              "h": 26
+            }
+          },
+          {
+            "id": "one-sheet-rule",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 174,
+              "h": 1
+            }
+          }
+        ]
+      }
+    ]
   }
 }

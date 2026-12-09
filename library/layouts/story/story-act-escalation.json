@@ -166,6 +166,148 @@
       "standard",
       "expansive"
     ],
-    "rule": "Maintain the three starts in sequence and fit each supplied act whole."
+    "rule": "Maintain the three starts in sequence and fit each supplied act whole.",
+    "arrangements": [
+      {
+        "id": "level-acts",
+        "name": "One start for all three acts",
+        "why": "Give three concise act summaries a common starting line when readers need to compare their weight.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 148,
+              "h": 16
+            }
+          },
+          {
+            "id": "first-cut",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-cut",
+            "box": {
+              "x": 69,
+              "y": 39,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-cut",
+            "box": {
+              "x": 130,
+              "y": 39,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "act-one",
+            "box": {
+              "x": 8,
+              "y": 44,
+              "w": 55,
+              "h": 57
+            }
+          },
+          {
+            "id": "act-two",
+            "box": {
+              "x": 69,
+              "y": 44,
+              "w": 56,
+              "h": 57
+            }
+          },
+          {
+            "id": "act-three",
+            "box": {
+              "x": 130,
+              "y": 44,
+              "w": 54,
+              "h": 57
+            }
+          }
+        ]
+      },
+      {
+        "id": "running-acts",
+        "name": "Acts in a running order",
+        "why": "Use a wide reading column when readers need to follow the whole act outline from top to bottom.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 43,
+              "h": 27
+            }
+          },
+          {
+            "id": "first-cut",
+            "box": {
+              "x": 53,
+              "y": 7,
+              "w": 131,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-cut",
+            "box": {
+              "x": 53,
+              "y": 40,
+              "w": 131,
+              "h": 1
+            }
+          },
+          {
+            "id": "third-cut",
+            "box": {
+              "x": 53,
+              "y": 73,
+              "w": 131,
+              "h": 1
+            }
+          },
+          {
+            "id": "act-one",
+            "box": {
+              "x": 53,
+              "y": 10,
+              "w": 131,
+              "h": 29
+            }
+          },
+          {
+            "id": "act-two",
+            "box": {
+              "x": 53,
+              "y": 43,
+              "w": 131,
+              "h": 29
+            }
+          },
+          {
+            "id": "act-three",
+            "box": {
+              "x": 53,
+              "y": 76,
+              "w": 131,
+              "h": 29
+            }
+          }
+        ]
+      }
+    ]
   }
 }

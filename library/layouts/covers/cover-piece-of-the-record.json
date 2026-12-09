@@ -120,6 +120,123 @@
       "lean",
       "standard"
     ],
-    "rule": "Keep the source immediately below the bounded image. A mirror may move the title to the other corner while leaving the source next to its object."
+    "rule": "Keep the source immediately below the bounded image. A mirror may move the title to the other corner while leaving the source next to its object.",
+    "arrangements": [
+      {
+        "id": "source-next-to-title",
+        "name": "The source beside the title",
+        "why": "Keep the artifact and its provenance in the same left column. The title can take several lines in the independent right column.",
+        "layers": [
+          {
+            "id": "archival-object",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 86,
+              "h": 73
+            },
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "item-source",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 86,
+              "h": 17
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 102,
+              "y": 22,
+              "w": 82,
+              "h": 66
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "title-introduces-artifact",
+        "name": "The record below the title",
+        "why": "Begin with the project name and give the artifact a lower examination field with its source directly underneath.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 27
+            },
+            "align": "center",
+            "anchor": "top"
+          },
+          {
+            "id": "archival-object",
+            "box": {
+              "x": 60,
+              "y": 39,
+              "w": 72,
+              "h": 49
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "item-source",
+            "box": {
+              "x": 60,
+              "y": 90,
+              "w": 72,
+              "h": 10
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "artifact-in-the-upper-right",
+        "name": "The record held apart",
+        "why": "Keep the source tucked under its artifact in the upper right. A broad lower title lets the two reading distances share the page.",
+        "layers": [
+          {
+            "id": "archival-object",
+            "box": {
+              "x": 84,
+              "y": 8,
+              "w": 100,
+              "h": 45
+            },
+            "align": "right",
+            "anchor": "top"
+          },
+          {
+            "id": "item-source",
+            "box": {
+              "x": 98,
+              "y": 55,
+              "w": 86,
+              "h": 6
+            },
+            "align": "right"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 38
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

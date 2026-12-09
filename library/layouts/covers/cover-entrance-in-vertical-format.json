@@ -116,6 +116,128 @@
       "type-led",
       "picture-led"
     ],
-    "rule": "Match the tall pair’s bottom line and keep the native shape. A different upright ratio must come from newly supplied images at that ratio."
+    "rule": "Match the tall pair’s bottom line and keep the native shape. A different upright ratio must come from newly supplied images at that ratio.",
+    "arrangements": [
+      {
+        "id": "space-between-doors",
+        "name": "Two tall frames with the title between them",
+        "why": "Put the name in the gap between the approach and the entrance it promises. Preserve both vertical frames on the same ground line.",
+        "layers": [
+          {
+            "id": "vertical-entry",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 36,
+              "h": 92
+            },
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "vertical-destination",
+            "box": {
+              "x": 148,
+              "y": 8,
+              "w": 36,
+              "h": 92
+            },
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 50,
+              "y": 23,
+              "w": 92,
+              "h": 61
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "title-over-double-frame",
+        "name": "The title above the two tall frames",
+        "why": "Lead with the film name and give the lower half of the page to the approach and destination in their native format.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 27
+            },
+            "align": "center",
+            "anchor": "top"
+          },
+          {
+            "id": "vertical-entry",
+            "box": {
+              "x": 58,
+              "y": 38,
+              "w": 38,
+              "h": 62
+            },
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "vertical-destination",
+            "box": {
+              "x": 96,
+              "y": 38,
+              "w": 38,
+              "h": 62
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "entry-to-exit",
+        "name": "Tall frames on a diagonal",
+        "why": "Give the approach a head start and set its destination lower on the opposite side. Read through the name while moving between them.",
+        "layers": [
+          {
+            "id": "vertical-entry",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 35,
+              "h": 65
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "vertical-destination",
+            "box": {
+              "x": 149,
+              "y": 35,
+              "w": 35,
+              "h": 65
+            },
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 49,
+              "y": 27,
+              "w": 94,
+              "h": 60
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

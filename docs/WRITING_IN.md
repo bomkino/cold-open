@@ -26,7 +26,7 @@ The expected block texts, labels, and beats are stored beside each sample's raw 
 | The Second First Course | 23 | 355 | 0 | 0 |
 | The Tide Has a Timetable | 27 | 409 | 0 | 0 |
 | The Window for Exceptions | 26 | 337 | 0 | 0 |
-| **Total** | **202** | **3,046** | **0** | **0** |
+| **Total** | **202** | **3,045** | **0** | **0** |
 
 ## Share codes
 

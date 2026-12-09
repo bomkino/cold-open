@@ -103,6 +103,77 @@
       false,
       true
     ],
-    "rule": "Keep one section per line and the heading distinct from the source index."
+    "rule": "Keep one section per line and the heading distinct from the source index.",
+    "arrangements": [
+      {
+        "id": "index-under-heading",
+        "name": "One running index under the heading",
+        "why": "Use the familiar top-to-bottom index when the actual section names need a longer measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 168,
+              "h": 26
+            }
+          },
+          {
+            "id": "section-reference",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "resolved-index",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 176,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "index-at-foot",
+        "name": "An index at the foot",
+        "why": "Let the page act as a section threshold and keep its navigation in a generous lower field with one heading above it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 110,
+              "y": 8,
+              "w": 74,
+              "h": 29
+            },
+            "align": "right"
+          },
+          {
+            "id": "section-reference",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "resolved-index",
+            "box": {
+              "x": 33,
+              "y": 47,
+              "w": 151,
+              "h": 56
+            }
+          }
+        ]
+      }
+    ]
   }
 }

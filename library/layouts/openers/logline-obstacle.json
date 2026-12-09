@@ -47,9 +47,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 14,
+        "y": 10,
         "w": 77,
-        "h": 73
+        "h": 84
       },
       "align": "left",
       "anchor": "center",
@@ -95,6 +95,61 @@
       "top",
       "bottom"
     ],
-    "rule": "The image remains in the neighboring column group."
+    "rule": "The image remains in the neighboring column group.",
+    "arrangements": [
+      {
+        "id": "frame-then-premise",
+        "name": "See the obstacle first",
+        "why": "Show the condition in a wide frame before the full sentence says why it matters.",
+        "layers": [
+          {
+            "id": "obstacle",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 52
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 164,
+              "h": 34
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "closer-obstacle",
+        "name": "A smaller obstacle",
+        "why": "A concrete detail can let the long premise keep more width without becoming a second story beat.",
+        "layers": [
+          {
+            "id": "obstacle",
+            "box": {
+              "x": 128,
+              "y": 27,
+              "w": 56,
+              "h": 56
+            },
+            "aspect": 1.33
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 109,
+              "h": 84
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -108,6 +108,84 @@
       false,
       true
     ],
-    "rule": "Keep the full episode copy together and the case image subordinate."
+    "rule": "Keep the full episode copy together and the case image subordinate.",
+    "arrangements": [
+      {
+        "id": "evidence-before-case",
+        "name": "First the case detail",
+        "why": "Let a full-width still establish the episode’s particular object or problem before the reader gets its outcome.",
+        "layers": [
+          {
+            "id": "case-detail",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 41
+            },
+            "aspect": 2.05,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 49,
+              "h": 33
+            }
+          },
+          {
+            "id": "case-and-outcome",
+            "box": {
+              "x": 64,
+              "y": 54,
+              "w": 120,
+              "h": 48
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "case-ends-at-image",
+        "name": "The case ends at the image",
+        "why": "Follow the case in order and then look back at the small object or location that made this incident distinct.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 164,
+              "h": 16
+            }
+          },
+          {
+            "id": "case-and-outcome",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 148,
+              "h": 36
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "case-detail",
+            "box": {
+              "x": 118,
+              "y": 66,
+              "w": 66,
+              "h": 35
+            },
+            "aspect": 1.66,
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

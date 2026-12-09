@@ -133,6 +133,101 @@
       "top",
       "bottom"
     ],
-    "rule": "The sample stays distinct from the larger tested action. Keep both complete in each format."
+    "rule": "The sample stays distinct from the larger tested action. Keep both complete in each format.",
+    "arrangements": [
+      {
+        "id": "test-on-one-line",
+        "name": "Sample and movement on one line",
+        "why": "Show the starting material beside the largest movement image so the change registers before the production note.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 138,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 170,
+              "h": 32
+            }
+          },
+          {
+            "id": "raw-sample",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 53,
+              "h": 42
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "movement-test",
+            "box": {
+              "x": 67,
+              "y": 26,
+              "w": 117,
+              "h": 43
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "sample-on-the-brief",
+        "name": "Sample beside the method",
+        "why": "Keep the raw study above the method line and give the tested result a separate right side of the slide.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 81,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 80,
+              "h": 48
+            }
+          },
+          {
+            "id": "raw-sample",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 55,
+              "h": 28
+            },
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "movement-test",
+            "box": {
+              "x": 93,
+              "y": 13,
+              "w": 91,
+              "h": 81
+            },
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

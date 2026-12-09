@@ -122,6 +122,60 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the specific still and the larger reading field in separate columns."
+    "rule": "Keep the specific still and the larger reading field in separate columns.",
+    "arrangements": [
+      {
+        "id": "tone-bottom-field",
+        "name": "Hold before a detail",
+        "why": "Let the brief account arrive above a wider patch of photographed material.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 173,
+              "h": 28
+            }
+          },
+          {
+            "id": "tone-detail",
+            "box": {
+              "x": 100,
+              "y": 63,
+              "w": 84,
+              "h": 37
+            },
+            "aspect": 1.85
+          }
+        ]
+      },
+      {
+        "id": "tone-small-image",
+        "name": "Words carry the timing",
+        "why": "Choose a crop that leaves more space for how the moment plays rather than repeating the main view.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 112,
+              "h": 64
+            }
+          },
+          {
+            "id": "tone-detail",
+            "box": {
+              "x": 132,
+              "y": 35,
+              "w": 52,
+              "h": 54
+            },
+            "aspect": 1.0
+          }
+        ]
+      }
+    ]
   }
 }

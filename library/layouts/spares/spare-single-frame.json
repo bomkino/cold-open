@@ -67,6 +67,42 @@
       1.85,
       2.39
     ],
-    "rule": "Keep a single frame and its original proportion."
+    "rule": "Keep a single frame and its original proportion.",
+    "arrangements": [
+      {
+        "id": "small-silent-frame",
+        "name": "A small silent frame",
+        "why": "Hold a modest picture on a wide neutral field when its detail already carries the story.",
+        "layers": [
+          {
+            "id": "spare-frame",
+            "box": {
+              "x": 31,
+              "y": 19,
+              "w": 130,
+              "h": 70
+            },
+            "aspect": 1.85
+          }
+        ]
+      },
+      {
+        "id": "photo-to-the-edge",
+        "name": "Frame to the page edge",
+        "why": "Let a picture that can survive a wider crop reach the edges without adding labels or marks.",
+        "layers": [
+          {
+            "id": "spare-frame",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 108
+            },
+            "aspect": 1.7777777777777777
+          }
+        ]
+      }
+    ]
   }
 }

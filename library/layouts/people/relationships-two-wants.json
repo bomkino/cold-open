@@ -114,6 +114,85 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures."
+    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "arrangements": [
+      {
+        "id": "two-edges",
+        "name": "Two positions on an edge",
+        "why": "Hold the prose between two oppositely placed marks when both people keep returning to one conflict.",
+        "layers": [
+          {
+            "id": "left-rule",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 18,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-rule",
+            "box": {
+              "x": 166,
+              "y": 78,
+              "w": 18,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 33,
+              "y": 31,
+              "w": 126,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "room-for-an-answer",
+        "name": "The relationship in one field",
+        "why": "A short relationship description can read on a broad opening edge without pretending an unsupplied split into quotes.",
+        "layers": [
+          {
+            "id": "left-rule",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 20,
+              "h": 1
+            }
+          },
+          {
+            "id": "right-rule",
+            "box": {
+              "x": 164,
+              "y": 97,
+              "w": 20,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 168,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 174,
+              "h": 54
+            }
+          }
+        ]
+      }
+    ]
   }
 }

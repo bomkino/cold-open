@@ -1,0 +1,152 @@
+{
+  "id": "synopsis-direct-sequence",
+  "family": "story",
+  "name": "A direct synopsis",
+  "beat": "synopsis",
+  "purpose": "Give action and consequence a short, readable column.",
+  "rationale": {
+    "beat": "Follow the writer through the short sequence of decisions and see who remains at the end.",
+    "why_this_composition": "One substantial measure holds the opening and ending within the same reading field. A strong upper heading uses the same edge so there is no jump between labels and copy.",
+    "use_when": "Use for a short synopsis with a clear turn and no more than one change of place.",
+    "avoid_when": "Use the continuous synopsis or continuation pages for a long treatment, an album of stills, or multiple plot lines.",
+    "pairs_with": [
+      "creator-first-underwater",
+      "tone-in-close-up"
+    ],
+    "teaches": "Name the people who arrive and make the consequence of the last choice clear.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story",
+    "short-synopsis"
+  ],
+  "soul": "A single, substantial reading column gives the choice and the result equal weight.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 22,
+        "y": 14,
+        "w": 150,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Synopsis",
+        "example": "Synopsis",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "synopsis",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 22,
+        "y": 36,
+        "w": 116,
+        "h": 62
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 102,
+        "placeholder": "Give the central decision and what changes for the people in the scene.",
+        "example": "Rory and Penn join the last swim. All four are still in the pool when Mara cuts the pump.",
+        "caveat": "Make the link from the choice to the consequence clear and keep the actual character names."
+      }
+    }
+  ],
+  "axes": {
+    "densities": [
+      "lean",
+      "expansive"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the heading and continuous reading measure on a clear, common edge.",
+    "arrangements": [
+      {
+        "id": "left-spine",
+        "name": "Opening reading edge",
+        "why": "The early page aligns with the first title and the final ask when the deck uses a common left spine.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 162,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 112,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "wider-account",
+        "name": "Wider reading measure",
+        "why": "A longer synopsis needs a slightly wider line when the reader is on a small screen.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 15,
+              "y": 13,
+              "w": 160,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 15,
+              "y": 34,
+              "w": 147,
+              "h": 63
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

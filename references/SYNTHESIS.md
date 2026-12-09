@@ -14,3 +14,4 @@
 12. Test a strong, compact display face next to a steady reading face on an actual synopsis. Give theatrical billing a distinct role and a minimum size. [TY-01, TY-02, TY-17, TD-14](README.md)
 13. Use the filmmaker’s own stills for claims about people or places. Let a cleared rail, wood, or other texture serve as visual direction while it awaits a real still. [PS-07, PS-08](README.md)
 14. Make the connection from pasted copy to a page visible and correctable. Offer the options that fit the current slot and image count. [CA-01, CA-02, CA-05](README.md)
+15. Judge the neutral surfaces and faces before the accent. A warm lamp can stay warm where it falls while white tiles and nearby gray materials retain a believable baseline. [CG-12](README.md)

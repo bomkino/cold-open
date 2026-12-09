@@ -169,6 +169,148 @@
       false,
       true
     ],
-    "rule": "The episode rows retain their sequence, reading measure and title position."
+    "rule": "The episode rows retain their sequence, reading measure and title position.",
+    "arrangements": [
+      {
+        "id": "episodes-across",
+        "name": "Three episodes side by side",
+        "why": "Put short episode entries on common lines so the reader can compare the changes from one week to the next.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 166,
+              "h": 16
+            }
+          },
+          {
+            "id": "entry-one-edge",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 54,
+              "h": 59
+            }
+          },
+          {
+            "id": "entry-two-edge",
+            "box": {
+              "x": 69,
+              "y": 34,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-episode",
+            "box": {
+              "x": 69,
+              "y": 40,
+              "w": 54,
+              "h": 59
+            }
+          },
+          {
+            "id": "entry-three-edge",
+            "box": {
+              "x": 130,
+              "y": 34,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "last-episode",
+            "box": {
+              "x": 130,
+              "y": 40,
+              "w": 54,
+              "h": 59
+            }
+          }
+        ]
+      },
+      {
+        "id": "episode-list-indented",
+        "name": "Outline under one title",
+        "why": "Run all the entries down one common edge under the heading when the deck needs a quick chronological guide.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 158,
+              "h": 15
+            }
+          },
+          {
+            "id": "entry-one-edge",
+            "box": {
+              "x": 30,
+              "y": 21,
+              "w": 154,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode",
+            "box": {
+              "x": 30,
+              "y": 24,
+              "w": 154,
+              "h": 22
+            }
+          },
+          {
+            "id": "entry-two-edge",
+            "box": {
+              "x": 30,
+              "y": 48,
+              "w": 154,
+              "h": 1
+            }
+          },
+          {
+            "id": "next-episode",
+            "box": {
+              "x": 30,
+              "y": 51,
+              "w": 154,
+              "h": 22
+            }
+          },
+          {
+            "id": "entry-three-edge",
+            "box": {
+              "x": 30,
+              "y": 75,
+              "w": 154,
+              "h": 1
+            }
+          },
+          {
+            "id": "last-episode",
+            "box": {
+              "x": 30,
+              "y": 78,
+              "w": 154,
+              "h": 25
+            }
+          }
+        ]
+      }
+    ]
   }
 }

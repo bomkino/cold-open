@@ -126,6 +126,131 @@
     "pictureCounts": [
       2
     ],
-    "rule": "Preserve a shared far edge and the smaller source above the final still. Support ratio shifts only when they preserve the identifiable common feature."
+    "rule": "Preserve a shared far edge and the smaller source above the final still. Support ratio shifts only when they preserve the identifiable common feature.",
+    "arrangements": [
+      {
+        "id": "study-to-scene",
+        "name": "The study beside the scene",
+        "why": "Read the small contained source from left to right into the larger scene. Keep the relevant contour at a similar height across the two frames.",
+        "layers": [
+          {
+            "id": "material-study",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 44,
+              "h": 36
+            },
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "material-resolved",
+            "box": {
+              "x": 58,
+              "y": 8,
+              "w": 126,
+              "h": 52
+            },
+            "align": "left",
+            "anchor": "bottom",
+            "aspect": 2.39
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 38
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "source-over-title",
+        "name": "The name under its source",
+        "why": "Put the study directly above the wording, while the finished scene occupies a separate full-height opening beside them.",
+        "layers": [
+          {
+            "id": "material-study",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 83,
+              "h": 27
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 83,
+              "h": 62
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "material-resolved",
+            "box": {
+              "x": 96,
+              "y": 8,
+              "w": 88,
+              "h": 92
+            },
+            "align": "right",
+            "anchor": "center",
+            "aspect": 0.96
+          }
+        ]
+      },
+      {
+        "id": "material-under-magnification",
+        "name": "The detail beneath the result",
+        "why": "Begin with the finished scene and set the source below it, where the reader can inspect how the same feature was made.",
+        "layers": [
+          {
+            "id": "material-resolved",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 51
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 3.45
+          },
+          {
+            "id": "material-study",
+            "box": {
+              "x": 132,
+              "y": 67,
+              "w": 52,
+              "h": 33
+            },
+            "align": "right",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 118,
+              "h": 39
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

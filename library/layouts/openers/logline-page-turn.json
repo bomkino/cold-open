@@ -6,7 +6,7 @@
   "purpose": "The central sentence takes display scale over a short, settled width.",
   "rationale": {
     "beat": "Use when the premise has a clear action and reads aloud as a complete thought.",
-    "why_this_composition": "The central sentence takes display scale over a short, settled width. A small accent rule fixes the opening without competing with the first word.",
+    "why_this_composition": "A larger reading role uses a deliberate measure so the premise can occupy three or four readable lines. A small rule fixes the opening without taking attention from the sentence.",
     "use_when": "Use when the premise has a clear action and reads aloud as a complete thought.",
     "avoid_when": "Avoid a long logline with three secondary conflicts. Use the wider reading master or split supplied story into another page.",
     "pairs_with": [
@@ -56,13 +56,13 @@
       "type": "text",
       "id": "main-copy",
       "beat": "logline",
-      "role": "display",
+      "role": "title",
       "color": "ink",
       "box": {
         "x": 10,
-        "y": 29,
-        "w": 156,
-        "h": 69
+        "y": 28,
+        "w": 128,
+        "h": 70
       },
       "align": "left",
       "anchor": "top",
@@ -84,6 +84,58 @@
       false,
       true
     ],
-    "rule": "Keep the premise in one field with no other body copy."
+    "rule": "Keep the premise in one field with no other body copy.",
+    "arrangements": [
+      {
+        "id": "premise-low",
+        "name": "Premise after a pause",
+        "why": "Start lower in the page when the preceding cover sets a strong image and the sentence should feel delayed.",
+        "layers": [
+          {
+            "id": "small-rule",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 22,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 145,
+              "h": 56
+            }
+          }
+        ]
+      },
+      {
+        "id": "premise-letter",
+        "name": "Premise in a reading field",
+        "why": "Use a deeper measure for a short premise that can take three or four steady lines.",
+        "layers": [
+          {
+            "id": "small-rule",
+            "box": {
+              "x": 29,
+              "y": 18,
+              "w": 13,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 29,
+              "y": 28,
+              "w": 117,
+              "h": 72
+            }
+          }
+        ]
+      }
+    ]
   }
 }

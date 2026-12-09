@@ -127,6 +127,127 @@
         0.5
       ]
     ],
-    "rule": "Keep the sequence still, line, silence, title. If the title moves to the next page, retain the blank paper below the line until that page turn."
+    "rule": "Keep the sequence still, line, silence, title. If the title moves to the next page, retain the blank paper below the line until that page turn.",
+    "arrangements": [
+      {
+        "id": "line-spoken-across-the-room",
+        "name": "The line across from the still",
+        "why": "Keep the scene large on the left. Let the line hang alone at eye level in the next field and hold the title low underneath.",
+        "layers": [
+          {
+            "id": "opening-scene-still",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 99,
+              "h": 92
+            },
+            "align": "right",
+            "anchor": "center",
+            "aspect": 1.37
+          },
+          {
+            "id": "opening-line",
+            "box": {
+              "x": 113,
+              "y": 28,
+              "w": 71,
+              "h": 29
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 113,
+              "y": 66,
+              "w": 71,
+              "h": 34
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "cut-after-a-full-width-still",
+        "name": "A full-width still before the line",
+        "why": "Begin with a large edge-to-edge frame. Read the precise line in its own paper band, pause, then meet the editable title below on the same axis.",
+        "layers": [
+          {
+            "id": "opening-scene-still",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 61
+            },
+            "align": "center",
+            "anchor": "top",
+            "aspect": 3.14
+          },
+          {
+            "id": "opening-line",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 176,
+              "h": 15
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 176,
+              "h": 17
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "quiet-opening-to-the-right",
+        "name": "The title under a quiet inset scene",
+        "why": "Give a small original opening scene a protected right field. Enlarge the silence around its line and use the free lower-left field for the name.",
+        "layers": [
+          {
+            "id": "opening-scene-still",
+            "box": {
+              "x": 51,
+              "y": 8,
+              "w": 133,
+              "h": 53
+            },
+            "align": "right",
+            "anchor": "top",
+            "aspect": 2.39
+          },
+          {
+            "id": "opening-line",
+            "box": {
+              "x": 51,
+              "y": 64,
+              "w": 133,
+              "h": 13
+            },
+            "align": "right"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 176,
+              "h": 18
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

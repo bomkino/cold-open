@@ -132,6 +132,106 @@
       "standard",
       "expansive"
     ],
-    "rule": "Both apertures use the same ratio and a shared baseline. Keep earlier and later in order."
+    "rule": "Both apertures use the same ratio and a shared baseline. Keep earlier and later in order.",
+    "arrangements": [
+      {
+        "id": "stacked-views",
+        "name": "Two views on the same vertical",
+        "why": "Hold the same sightline in a stack when the written change is easiest to read beside both images.",
+        "layers": [
+          {
+            "id": "earlier-view",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 79,
+              "h": 43
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "later-view",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 79,
+              "h": 43
+            },
+            "aspect": 1.85,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 97,
+              "y": 12,
+              "w": 87,
+              "h": 19
+            }
+          },
+          {
+            "id": "change-in-place",
+            "box": {
+              "x": 97,
+              "y": 37,
+              "w": 87,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "return-in-two-details",
+        "name": "Two details across the same place",
+        "why": "Give the visitor’s account first when the proof is a pair of vertical details, such as the same doorway before and after use.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 72,
+              "h": 22
+            }
+          },
+          {
+            "id": "change-in-place",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 73,
+              "h": 61
+            }
+          },
+          {
+            "id": "earlier-view",
+            "box": {
+              "x": 88,
+              "y": 26,
+              "w": 45,
+              "h": 62
+            },
+            "aspect": 0.75,
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "later-view",
+            "box": {
+              "x": 139,
+              "y": 26,
+              "w": 45,
+              "h": 62
+            },
+            "aspect": 0.75,
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -107,6 +107,82 @@
       false,
       true
     ],
-    "rule": "Keep the familiar place fully separate from the explanation of what changes."
+    "rule": "Keep the familiar place fully separate from the explanation of what changes.",
+    "arrangements": [
+      {
+        "id": "routine-as-establishment",
+        "name": "Open on the recurring place",
+        "why": "Start with the place viewers will return to before the text explains why an ordinary task keeps making new stories.",
+        "layers": [
+          {
+            "id": "returning-place",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 44
+            },
+            "aspect": 2.39,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 55,
+              "h": 33
+            }
+          },
+          {
+            "id": "repeatable-premise",
+            "box": {
+              "x": 70,
+              "y": 58,
+              "w": 114,
+              "h": 44
+            }
+          }
+        ]
+      },
+      {
+        "id": "recurring-action-leads",
+        "name": "The recurring action leads",
+        "why": "Give the writing the width it needs when a specific view of the workplace only matters after it has been described.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 172,
+              "h": 16
+            }
+          },
+          {
+            "id": "repeatable-premise",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 108,
+              "h": 63
+            }
+          },
+          {
+            "id": "returning-place",
+            "box": {
+              "x": 124,
+              "y": 35,
+              "w": 60,
+              "h": 66
+            },
+            "aspect": 1,
+            "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -49,7 +49,7 @@
         "x": 8,
         "y": 9,
         "w": 120,
-        "h": 22
+        "h": 30
       },
       "align": "left",
       "anchor": "top",
@@ -163,6 +163,112 @@
     }
   ],
   "axes": {
-    "rule": "Keep the premise in the wide spine and the three decision fields in the rail."
+    "rule": "Keep the premise in the wide spine and the three decision fields in the rail.",
+    "arrangements": [
+      {
+        "id": "contact-rail",
+        "name": "Rail leads with the response",
+        "why": "Use an earlier ask near the facts when the sheet needs to lead to one practical decision.",
+        "layers": [
+          {
+            "id": "facts",
+            "box": {
+              "x": 136,
+              "y": 18,
+              "w": 48,
+              "h": 20
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 136,
+              "y": 45,
+              "w": 48,
+              "h": 23
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 136,
+              "y": 79,
+              "w": 48,
+              "h": 15
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 112,
+              "h": 52
+            }
+          }
+        ]
+      },
+      {
+        "id": "generous-premise",
+        "name": "More room for the premise",
+        "why": "Give a longer logline a larger reading measure and let the practical rail stay compact.",
+        "layers": [
+          {
+            "id": "rail",
+            "box": {
+              "x": 136,
+              "y": 11,
+              "w": 1,
+              "h": 86
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 119,
+              "h": 31
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 119,
+              "h": 52
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 146,
+              "y": 16,
+              "w": 38,
+              "h": 24
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 146,
+              "y": 49,
+              "w": 38,
+              "h": 23
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 146,
+              "y": 83,
+              "w": 38,
+              "h": 13
+            }
+          }
+        ]
+      }
+    ]
   }
 }

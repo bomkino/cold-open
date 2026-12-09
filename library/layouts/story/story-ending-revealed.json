@@ -112,6 +112,84 @@
       false,
       true
     ],
-    "rule": "Keep the smallest pictured thing aligned with the finish of the scene."
+    "rule": "Keep the smallest pictured thing aligned with the finish of the scene.",
+    "arrangements": [
+      {
+        "id": "closing-shot",
+        "name": "Last words, then the shot",
+        "why": "Put the ending above the picture when the final shot rewards the reader only after the outcome is known.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 167,
+              "h": 15
+            }
+          },
+          {
+            "id": "outcome",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 154,
+              "h": 36
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "what-remains",
+            "box": {
+              "x": 68,
+              "y": 65,
+              "w": 116,
+              "h": 39
+            },
+            "aspect": 2.39,
+            "align": "right",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "object-in-closeup",
+        "name": "Stay with the object",
+        "why": "Leave the final object in view while the reader follows a longer account of the last action.",
+        "layers": [
+          {
+            "id": "what-remains",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 67,
+              "h": 108
+            },
+            "aspect": 0.62,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 78,
+              "y": 10,
+              "w": 106,
+              "h": 16
+            }
+          },
+          {
+            "id": "outcome",
+            "box": {
+              "x": 78,
+              "y": 32,
+              "w": 106,
+              "h": 67
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -1,0 +1,182 @@
+{
+  "id": "creator-first-underwater",
+  "family": "openers",
+  "name": "The first underwater shot",
+  "beat": "creator-note",
+  "purpose": "Put the maker’s observation beside the first consequential point of view.",
+  "rationale": {
+    "beat": "Make the reader understand the maker’s reason for placing the camera with someone other than the lead.",
+    "why_this_composition": "A wide, low picture makes the proposed point of view physical. The editable note stays in its own broad reading field where the filmmaker can speak plainly.",
+    "use_when": "Use a short observation about a camera position or way of seeing that matters to this project.",
+    "avoid_when": "Give a longer personal statement the full reading field of the letter page.",
+    "pairs_with": [
+      "logline-page-turn",
+      "synopsis-direct-sequence"
+    ],
+    "teaches": "Show one particular choice and say why its viewpoint matters.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "openers",
+    "point-of-view"
+  ],
+  "soul": "Wet proof of a decision about whose gaze opens the film.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 12,
+        "w": 168,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "A note from the maker",
+        "example": "A note from the maker",
+        "caveat": "Use the page title to tell the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "creator-note",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 36,
+        "w": 96,
+        "h": 61
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 42,
+        "placeholder": "Describe the observation that changed where you put the camera.",
+        "example": "Mara would sooner keep a bad key than ask anyone for help. I want the first underwater shot to be someone else’s idea.",
+        "caveat": "Keep the note grounded in the film you plan to make."
+      }
+    },
+    {
+      "type": "image",
+      "id": "camera-point-of-view",
+      "box": {
+        "x": 115,
+        "y": 27,
+        "w": 69,
+        "h": 69
+      },
+      "aspect": 1.33,
+      "align": "right",
+      "anchor": "center",
+      "fit": "cover",
+      "focal": [
+        0.45,
+        0.5
+      ],
+      "artDirection": "A low, original view that illustrates the maker’s camera choice."
+    }
+  ],
+  "axes": {
+    "ratios": [
+      1.2,
+      1.33,
+      1.66
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "emphasis": [
+      "type-led",
+      "picture-led"
+    ],
+    "anchors": [
+      "top",
+      "bottom"
+    ],
+    "rule": "Keep the note and the chosen point of view together in separate reading fields.",
+    "arrangements": [
+      {
+        "id": "wide-water",
+        "name": "Large camera field",
+        "why": "A wider original still can establish the chosen point of view without a caption.",
+        "layers": [
+          {
+            "id": "camera-point-of-view",
+            "box": {
+              "x": 95,
+              "y": 31,
+              "w": 89,
+              "h": 58
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 76,
+              "h": 63
+            }
+          }
+        ]
+      },
+      {
+        "id": "edge-study",
+        "name": "Small camera study",
+        "why": "A close crop can act like an observation rather than a second cover.",
+        "layers": [
+          {
+            "id": "camera-point-of-view",
+            "box": {
+              "x": 133,
+              "y": 35,
+              "w": 51,
+              "h": 52
+            },
+            "aspect": 1
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 113,
+              "h": 60
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

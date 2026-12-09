@@ -163,6 +163,134 @@
       "type-led",
       "picture-led"
     ],
-    "rule": "The repeating pictures keep their equal geometry and authored order. The exception always ends the row and breaks upward."
+    "rule": "The repeating pictures keep their equal geometry and authored order. The exception always ends the row and breaks upward.",
+    "arrangements": [
+      {
+        "id": "a-column-of-repetition",
+        "name": "The rule repeats down one side",
+        "why": "Set the repeated action in three matched frames down a rail. Across the gutter the exception interrupts the reading with a larger aperture.",
+        "layers": [
+          {
+            "id": "routine-first",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 55,
+              "h": 28
+            },
+            "anchor": "top",
+            "aspect": 1.96
+          },
+          {
+            "id": "routine-second",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 55,
+              "h": 28
+            },
+            "anchor": "top",
+            "aspect": 1.96
+          },
+          {
+            "id": "routine-third",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 55,
+              "h": 28
+            },
+            "anchor": "top",
+            "aspect": 1.96
+          },
+          {
+            "id": "rule-broken",
+            "box": {
+              "x": 71,
+              "y": 8,
+              "w": 113,
+              "h": 39
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 2.8
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 71,
+              "y": 50,
+              "w": 113,
+              "h": 50
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "interruptions-below-the-line",
+        "name": "The exception falls out of the row",
+        "why": "Read the familiar action across the top first. Its exception drops to the lower right while the title takes the remaining lower field.",
+        "layers": [
+          {
+            "id": "routine-first",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 56,
+              "h": 29
+            },
+            "anchor": "top",
+            "aspect": 1.93
+          },
+          {
+            "id": "routine-second",
+            "box": {
+              "x": 68,
+              "y": 8,
+              "w": 56,
+              "h": 29
+            },
+            "anchor": "top",
+            "aspect": 1.93
+          },
+          {
+            "id": "routine-third",
+            "box": {
+              "x": 128,
+              "y": 8,
+              "w": 56,
+              "h": 29
+            },
+            "anchor": "top",
+            "aspect": 1.93
+          },
+          {
+            "id": "rule-broken",
+            "box": {
+              "x": 93,
+              "y": 41,
+              "w": 91,
+              "h": 59
+            },
+            "align": "right",
+            "anchor": "bottom",
+            "aspect": 1.54
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 79,
+              "h": 51
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

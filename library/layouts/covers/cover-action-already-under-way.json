@@ -122,6 +122,62 @@
     "backgrounds": [
       "full-bleed"
     ],
-    "rule": "Keep the frame and grade full bleed. A changed crop or mirror earns the variant only if the corresponding lower corner stays clear."
+    "rule": "Keep the frame and grade full bleed. A changed crop or mirror earns the variant only if the corresponding lower corner stays clear.",
+    "arrangements": [
+      {
+        "id": "open-sky",
+        "name": "Title in open sky",
+        "why": "Use a broad, quiet band above the action, where centered lettering leaves both sides of the motion available.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 38
+            },
+            "align": "center",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "side-of-frame",
+        "name": "Title clear of the action",
+        "why": "Use the left third when the subject stays to the right all the way from takeoff to landing.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 73,
+              "h": 51
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "opposite-floor",
+        "name": "Title on the quiet floor",
+        "why": "Use a wide low title when the moving subject and its destination both stay in the upper half.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 152,
+              "h": 38
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      }
+    ]
   }
 }

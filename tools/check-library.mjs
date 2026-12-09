@@ -75,6 +75,15 @@ export async function auditManifests({ images = true, fonts = true } = {}) {
   return issues;
 }
 
+export function auditTypeScales(scales, typeRoles) {
+  const issues = [];
+  for (const scale of scales) for (const [role, tokens] of Object.entries(typeRoles)) {
+    const size = scale.roles[role]?.size;
+    if (size === undefined || size < tokens.minimum) issues.push(`${scale.id}/${role} misses its type floor (${tokens.minimum}px).`);
+  }
+  return issues;
+}
+
 export async function checkLibrary() {
   const library = await loadLibrary();
   deriveGrid(library.canvas, library.grid);
@@ -87,10 +96,7 @@ export async function checkLibrary() {
     ids.add(layout.id);
     issues.push(...auditLayout(layout, library.canvas, library.grid).map((issue) => `${layout.id}: ${issue}`));
   }
-  for (const scale of library.scales) for (const [role, tokens] of Object.entries(library.typeRoles)) {
-    const size = scale.roles[role]?.size;
-    if (size === undefined || size < tokens.minimum) issues.push(`${scale.id}/${role} misses its type floor (${tokens.minimum}px).`);
-  }
+  issues.push(...auditTypeScales(library.scales, library.typeRoles));
   if (issues.length) console.error(issues.join('\n'));
   console.log(`${library.layouts.length} masters, ${library.palettes.length} palettes, ${library.pairs.length} font pairs. Minimum palette contrast ${minimum.toFixed(2)}:1.`);
   return issues;

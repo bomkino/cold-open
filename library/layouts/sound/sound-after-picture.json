@@ -112,6 +112,77 @@
       1.85,
       2.39
     ],
-    "rule": "Keep empty paper after the sound cue and a clear image edge."
+    "rule": "Keep empty paper after the sound cue and a clear image edge.",
+    "arrangements": [
+      {
+        "id": "sound-after-wide-cut",
+        "name": "Sound below the picture",
+        "why": "Leave a quiet reading register after a very wide room view.",
+        "layers": [
+          {
+            "id": "sound-place",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 49
+            },
+            "aspect": 2.39
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 53,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 69,
+              "y": 63,
+              "w": 115,
+              "h": 37
+            }
+          }
+        ]
+      },
+      {
+        "id": "heard-before-seen",
+        "name": "Sound enters before the picture",
+        "why": "Let an actual sound cue establish the scene before the viewer finds its setting.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 169,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 117,
+              "h": 65
+            }
+          },
+          {
+            "id": "sound-place",
+            "box": {
+              "x": 135,
+              "y": 49,
+              "w": 49,
+              "h": 40
+            }
+          }
+        ]
+      }
+    ]
   }
 }

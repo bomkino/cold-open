@@ -133,6 +133,99 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the diagram in its own field and preserve the entire style frame during any aperture change."
+    "rule": "Keep the diagram in its own field and preserve the entire style frame during any aperture change.",
+    "arrangements": [
+      {
+        "id": "picture-and-depth",
+        "name": "Picture and depth side by side",
+        "why": "Compare a large finish frame with a substantial depth study while both remain visible at the same glance.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 106,
+              "h": 61
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 119,
+              "y": 8,
+              "w": 65,
+              "h": 16
+            }
+          },
+          {
+            "id": "depth-key",
+            "box": {
+              "x": 119,
+              "y": 26,
+              "w": 65,
+              "h": 43
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 176,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "diagram-below",
+        "name": "Diagram below the frame",
+        "why": "Let the full frame establish the action before the eye moves down to a compact study and its adjacent brief.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 62
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 69,
+              "y": 70,
+              "w": 115,
+              "h": 15
+            }
+          },
+          {
+            "id": "depth-key",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 54,
+              "h": 31
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 69,
+              "y": 86,
+              "w": 115,
+              "h": 19
+            }
+          }
+        ]
+      }
+    ]
   }
 }

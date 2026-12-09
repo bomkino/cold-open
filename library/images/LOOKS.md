@@ -2,6 +2,10 @@
 
 Match across a sequence with the camera position, exposure and wardrobe described below. Prompts and slot assignments live in [prompts.json](prompts.json).
 
+## Prompt and selection
+
+Describe a moment already happening. Give a person a reason to look toward someone, finish a task, or turn away. Set the camera at a believable height and leave part of the scene outside the frame. Choose one dominant light source and keep detail in its falloff. A distinct object or material can carry the accent. Use neutral whites and grays, believable skin, and local warmth where the light actually falls. Review the brightest surfaces and the face at full size. Replace a frame with a fresh generation if the whole image has an amber or yellow cast.
+
 ## The Pool at Six
 
 Present day, late fall. One predawn shift through the first bus. A municipal indoor pool in its last hours. Worn ivory tile, an old pump room and a narrow bus shelter just outside.

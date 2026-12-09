@@ -90,6 +90,58 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures."
+    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "arrangements": [
+      {
+        "id": "source-kept-near",
+        "name": "Source directly beneath",
+        "why": "Read the line and its attribution in one glance when its wording is brief.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 20,
+              "y": 20,
+              "w": 154,
+              "h": 42
+            }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 20,
+              "y": 68,
+              "w": 157,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "quotation-low",
+        "name": "Quotation after quiet",
+        "why": "A line can arrive near the bottom, with its source immediately beneath it in the same field.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 169,
+              "h": 41
+            }
+          },
+          {
+            "id": "attribution",
+            "box": {
+              "x": 8,
+              "y": 88,
+              "w": 166,
+              "h": 12
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -28,7 +28,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.3 and 5.4: Add specifically authored arrangements, cull geometry, and review the bank. Continue same-film still batches and integrated visual review.
+- 5.4: Review the master bank and kept variants. Fill the remaining family counts and re-run the cull after the current fit changes. Layout has priority. Image batches run in parallel.
 
 ## Phases
 
@@ -44,20 +44,20 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **1. Hunt references** (Sol xhigh)
   - [x] film-decks (15) · [x] title-design (12) · [x] editorial-grids (8) · [x] template-products (10) · [x] open-tech (10) · [x] color-and-gradients (10) · [x] type-pairs (15) · [x] placeholder-stills (10) · [x] canva-apps (6)
   - [x] links checked · [x] SYNTHESIS.md
-- [ ] **2. Foundations** (Sol xhigh)
+- [x] **2. Foundations** (Sol xhigh)
   - [x] 2.1 canvas · [x] 2.2 grid · [x] 2.3 type roles and scales · [x] 2.4 color roles · [x] 2.5 schemas · [x] 2.6 decision records · [x] 2.7 starter palettes and pairs · [x] 2.8 schema critique answered
 - [x] **3. Sample projects** (Sol xhigh)
   - [x] short · [x] feature · [x] series · [x] documentary · [x] limited series · [x] animated · [x] rom-com · [x] sci-fi pilot · [x] raw writing for all eight · [x] lean and expansive story pages
 - [ ] **4. Tooling** (Sol xhigh)
-  - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [ ] 4.4 fit · [ ] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [ ] 4.6 contact sheet · [ ] failing fixtures
+  - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters: covers 24/24 authored · openers _/10 · story _/16 · people _/16 · world _/16 · sound _/4 · facts _/14 · documentary _/8 · festival _/8 · spares _/8 · wildcards _/10 · new families _ (150 authored at this checkpoint; gauntlets underway)
-  - [ ] 5.3 variant generator · sameness hash · quality score · cull log · kept _/1,200
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,383 kept in the latest complete cull
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
-  - [x] 36 palettes · [x] 26 pairs · [x] fonts-to-verify.md · [ ] S/M/L tuned · [ ] specimen and palette sheets
+  - [x] 36 palettes · [x] 26 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [ ] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
   - [x] recipes (9 + one-sheet) · [x] genre logic (18/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (over 120) · [x] share code · [x] paste test (found/misplaced/lost)
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
@@ -95,7 +95,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Browser editor handed back nine routes and editable files for all eight samples.
 - Two designers delivered further family sets; reviewed evidence and fixes are landing.
 - Variant builder is improving actual composition changes after the first cull.
-- 40 generated stills in the manifest. Second image batch and complete prompt bank are in progress.
+- 53 generated stills in the manifest. Second image batch and complete prompt bank are in progress.
 
 ## Evidence log
 
@@ -145,11 +145,19 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 18:57 UTC · 9 · All 60 style/deck combinations pass ZIP, XML and independent exact text/notes read-back. 1,431 slides. Browser and Node outputs match byte-for-byte. LibreOffice comparison recorded.
 - 2026-12-09 18:57 UTC · 11 · Critic fixes addressing cover, logline, Tone, editorial imagery, mobile pair selector and actual type specimens have live browser and PPTX evidence. Second critique pending.
 
+- 2026-12-09 19:23 UTC · 4.4 · Full fit audit measured 176,124 boxes across current masters, sample copy, all 26 font pairs and S/M/L, comparing 13,548 Chromium boxes. No overset, short display endings or line count differences above one.
+- 2026-12-09 19:23 UTC · 4.6 · The contact tool rendered 310 full-size proofs and authored 480 px sheets. Five browser-only width findings revealed the need for an empirically measured reading-width reserve, now covered by a test.
+- 2026-12-09 19:23 UTC · 5.3 · 304 authored arrangements were included in the third cull. Out of 8,417 proposals, 1,383 kept after comparing real thumbnail pixels and checking 972,526 text boxes. Individual variant minimum is still open.
+- 2026-12-09 19:23 UTC · 6.4 · Completed 216 full-size palette specimens and 26 type specimens. All fit. One near-neighbor palette was given a distinct cooler silver-and-plum idea and needs proof refresh.
+- 2026-12-09 19:23 UTC · 7 · The sample synopsis now names the other two characters before the cut. The corpus still preserves every block exactly and has 3,045 words across 202 annotated blocks.
+- 2026-12-09 19:23 UTC · 8b · The current art manifest includes 53 individually reviewed stills. New direction uses clean neutral materials, an action already underway and warmth localized to an actual light source.
+- 2026-12-09 19:23 UTC · 11 · A reproducible browser harness checked all nine routes at four widths, with a mobile keyboard path from the home form to a valid PPTX. The first-five visual review is continuing.
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The first perceptual cull kept 194 of 1,684 proposals. A second kept 431 of 3,565, filtering identical boxes, near-matching actual thumbnails and failing copy. The 1,200 target remains open. Authors are adding distinct arrangements to the existing masters and keeping the shared cull criteria.
+- The 1,383-choice cull cleared the bank-wide count. Some individual masters still have fewer than five options. Follow the current design and visual audit before treating the whole bank as cleared.
 
 ## Left over
 

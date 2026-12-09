@@ -46,7 +46,7 @@
         "x": 0,
         "y": 0,
         "w": 192,
-        "h": 67
+        "h": 60
       },
       "aspect": 2.39,
       "align": "left",
@@ -66,9 +66,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 74,
+        "y": 64,
         "w": 176,
-        "h": 30
+        "h": 40
       },
       "align": "left",
       "anchor": "top",
@@ -101,6 +101,67 @@
         0.65
       ]
     ],
-    "rule": "Preserve the image-first reading and keep the premise clear of the frame."
+    "rule": "Preserve the image-first reading and keep the premise clear of the frame.",
+    "arrangements": [
+      {
+        "id": "matted-establishing-frame",
+        "name": "An establishing frame above a centered premise",
+        "why": "Keep a matted picture separate from the centered sentence when the landscape needs uninterrupted edges.",
+        "layers": [
+          {
+            "id": "opening-frame",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 56
+            },
+            "aspect": 1.85,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "whole-premise",
+            "box": {
+              "x": 14,
+              "y": 70,
+              "w": 164,
+              "h": 33
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "premise-looks-right",
+        "name": "From the frame into the sentence",
+        "why": "Use a vertical frame to establish one important place or object before the reader reaches the complete premise.",
+        "layers": [
+          {
+            "id": "opening-frame",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 88,
+              "h": 108
+            },
+            "aspect": 0.82,
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "whole-premise",
+            "box": {
+              "x": 100,
+              "y": 16,
+              "w": 84,
+              "h": 78
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -144,6 +144,110 @@
     "pictureCounts": [
       3
     ],
-    "rule": "Keep all portraits at an equal size, ratio and baseline. Change the whole framing together so no one becomes a lead by accident."
+    "rule": "Keep all portraits at an equal size, ratio and baseline. Change the whole framing together so no one becomes a lead by accident.",
+    "arrangements": [
+      {
+        "id": "cast-after-the-name",
+        "name": "The group below the name",
+        "why": "Open with the name of the family or institution and introduce the three people as equals immediately underneath.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 32
+            },
+            "align": "center",
+            "anchor": "bottom"
+          },
+          {
+            "id": "ensemble-first",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 56,
+              "h": 52
+            },
+            "anchor": "bottom",
+            "aspect": 1.09
+          },
+          {
+            "id": "ensemble-second",
+            "box": {
+              "x": 68,
+              "y": 48,
+              "w": 56,
+              "h": 52
+            },
+            "anchor": "bottom",
+            "aspect": 1.09
+          },
+          {
+            "id": "ensemble-third",
+            "box": {
+              "x": 128,
+              "y": 48,
+              "w": 56,
+              "h": 52
+            },
+            "anchor": "bottom",
+            "aspect": 1.09
+          }
+        ]
+      },
+      {
+        "id": "equal-portraits-in-a-column",
+        "name": "The group on a portrait rail",
+        "why": "Use three equally sized head-and-shoulders crops when the people can share a lateral sightline and the project name needs multiple lines.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 117,
+              "h": 68
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "ensemble-first",
+            "box": {
+              "x": 132,
+              "y": 8,
+              "w": 52,
+              "h": 28
+            },
+            "anchor": "top",
+            "aspect": 1.75
+          },
+          {
+            "id": "ensemble-second",
+            "box": {
+              "x": 132,
+              "y": 40,
+              "w": 52,
+              "h": 28
+            },
+            "anchor": "center",
+            "aspect": 1.75
+          },
+          {
+            "id": "ensemble-third",
+            "box": {
+              "x": 132,
+              "y": 72,
+              "w": 52,
+              "h": 28
+            },
+            "anchor": "bottom",
+            "aspect": 1.75
+          }
+        ]
+      }
+    ]
   }
 }
