@@ -94,7 +94,10 @@
         "text": "Archive"
       },
       "main-copy": {
-        "text": "Illustrative timetable card. The film would compare Sunday departures using dated records from the ferry operator."
+        "text": "The film would compare Sunday departures using dated records from the ferry operator."
+      },
+      "record-source": {
+        "text": "Illustrative timetable card."
       }
     },
     "pictures": {
@@ -270,7 +273,7 @@
         "block": "raw-consent-action"
       },
       "main-copy": {
-        "block": "raw-consent"
+        "text": "Offer a camera-free seat.\nAsk permission before recording a conversation.\nAgree when each person can withdraw."
       }
     }
   },
@@ -302,7 +305,7 @@
       },
       "main-copy": {
         "block": "festival",
-        "text": "Screening version: 12 minutes, English, with open-caption and audio-described versions planned. Screening history: No public screenings."
+        "text": "Screening version: 12 minutes, English, with open-caption and audio-described versions planned. Screening history: No public screenings."
       }
     }
   },
@@ -318,7 +321,7 @@
       },
       "main-copy": {
         "block": "festival",
-        "text": "12 minutes, English, with open-caption and audio-described versions planned."
+        "text": "12 minutes, English, with open-caption and audio-described versions planned."
       }
     }
   },
@@ -396,7 +399,7 @@
       }
     },
     "pictures": {
-      "supporting-media": "third-juniper-caught-fold"
+      "supporting-media": "commission-juniper-tissue-edge-under-force"
     }
   },
   "one-sheet-image-top": {
@@ -513,6 +516,9 @@
       "main-copy": {
         "block": "facts",
         "text": "Locations: a municipal pool, its plant room, and the bus stop outside."
+      },
+      "scope-caption": {
+        "text": "Plant room threshold, illustrative"
       }
     },
     "pictures": {
@@ -538,7 +544,7 @@
       },
       "main-copy": {
         "block": "festival",
-        "text": "Proposed festival program: narrative shorts.\nScreening version: 12 minutes, English, with open-caption and audio-described versions planned.\nScreening history: No public screenings.\nPremiere status: World premiere uncommitted.\nA technical run with the venue will confirm the quiet at the last valve turn is audible."
+        "text": "Proposed festival program: narrative shorts.\nScreening version: 12 minutes, English, with open-caption and audio-described versions planned.\nScreening history: No public screenings.\nPremiere status: World premiere uncommitted.\nA technical run with the venue will confirm the quiet at the last valve turn is audible."
       }
     }
   },

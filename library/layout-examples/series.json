@@ -76,7 +76,8 @@
         "text": "What happens every week"
       },
       "main-copy": {
-        "block": "series-engine"
+        "block": "series-engine",
+        "text": "An applicant walks in with one plain request.\n\nNell follows it to the shelf where two departments left each other contradictory instructions. The staff has until closing to get a result somebody can sign for. People in the line remember the city better than the records do, so the queue becomes the only department that can settle it."
       }
     }
   },

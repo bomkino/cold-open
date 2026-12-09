@@ -3,10 +3,10 @@
   "family": "documentary",
   "name": "What the record shows",
   "beat": "archive",
-  "purpose": "An image remains entirely inside its aperture and the corresponding record description has a clear adjacent field.",
+  "purpose": "Show a complete archive item with its source and the claim it supports.",
   "rationale": {
     "beat": "Use when a real archive item changes the question the film can answer.",
-    "why_this_composition": "An image remains entirely inside its aperture and the corresponding record description has a clear adjacent field. No part of the artifact is turned into a background texture.",
+    "why_this_composition": "The item stays in full. A source caption sits against its edge, and the claim reads beside the evidence.",
     "use_when": "Use when a real archive item changes the question the film can answer.",
     "avoid_when": "Avoid showing material without a clear permission, attribution or use plan.",
     "pairs_with": [
@@ -45,19 +45,42 @@
       "id": "archive-item",
       "box": {
         "x": 8,
-        "y": 10,
+        "y": 15,
         "w": 92,
-        "h": 88
+        "h": 70
       },
       "aspect": 1.33,
-      "align": "center",
-      "anchor": "center",
+      "align": "left",
+      "anchor": "bottom",
       "fit": "contain",
       "focal": [
-        0.5,
-        0.5
+        0,
+        1
       ],
       "artDirection": "A cleared record shown in full, or a fictional production mockup."
+    },
+    {
+      "type": "text",
+      "id": "record-source",
+      "beat": "record-a-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 87,
+        "w": 92,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 10,
+        "placeholder": "Source or mockup credit",
+        "example": "Illustrative timetable card",
+        "caveat": "Identify the real owner or collection. Label a production mockup on the page."
+      }
     },
     {
       "type": "text",
@@ -66,10 +89,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 110,
-        "y": 17,
-        "w": 74,
-        "h": 12
+        "x": 109,
+        "y": 19,
+        "w": 75,
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
@@ -88,10 +111,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 110,
-        "y": 37,
-        "w": 74,
-        "h": 59
+        "x": 109,
+        "y": 35,
+        "w": 75,
+        "h": 57
       },
       "align": "left",
       "anchor": "top",
@@ -109,77 +132,177 @@
       false,
       true
     ],
-    "ratios": [
-      1.0,
-      1.33,
-      1.66
-    ],
-    "rule": "Never crop archive content, and preserve its source note.",
+    "rule": "Preserve the complete item and keep the source credit at its visible edge and the claim beside it.",
     "arrangements": [
       {
         "id": "fit-sized-record",
-        "name": "Larger artifact",
-        "why": "Make a wide artifact the dominant evidence and give its source a short reading column beside it.",
+        "name": "Larger record with a neighboring claim",
+        "why": "Give the item room and place its credit at the foot and the usable claim beside it.",
         "layers": [
           {
             "id": "archive-item",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 108,
-              "h": 92
+              "w": 104,
+              "h": 79
+            }
+          },
+          {
+            "id": "record-source",
+            "box": {
+              "x": 8,
+              "y": 89,
+              "w": 104,
+              "h": 13
             }
           },
           {
             "id": "page-heading",
             "box": {
-              "x": 124,
+              "x": 121,
               "y": 17,
-              "w": 60,
-              "h": 13
+              "w": 63,
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 124,
-              "y": 38,
-              "w": 60,
-              "h": 57
+              "x": 121,
+              "y": 34,
+              "w": 63,
+              "h": 64
             }
           }
         ]
       },
       {
         "id": "record-and-source-below",
-        "name": "Source below the artifact",
-        "why": "A wide source line makes it easier to keep wording about permission together.",
+        "name": "Record and claim on one return",
+        "why": "Set the credit and what the record can establish directly below the complete item.",
         "layers": [
           {
             "id": "archive-item",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 56
+              "y": 22,
+              "w": 72,
+              "h": 55
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "record-source",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 72,
+              "h": 9
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 69,
-              "w": 56,
-              "h": 12
+              "y": 8,
+              "w": 158,
+              "h": 11
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 71,
-              "y": 69,
-              "w": 113,
-              "h": 30
+              "x": 8,
+              "y": 90,
+              "w": 168,
+              "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-record",
+        "name": "An inset record with a companion claim",
+        "why": "Give the whole item a comfortable inset and keep the credit and adjacent reading area clear.",
+        "layers": [
+          {
+            "id": "archive-item",
+            "box": {
+              "x": 23,
+              "y": 13,
+              "w": 90,
+              "h": 68
+            }
+          },
+          {
+            "id": "record-source",
+            "box": {
+              "x": 23,
+              "y": 83,
+              "w": 90,
+              "h": 15
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 122,
+              "y": 18,
+              "w": 62,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 122,
+              "y": 34,
+              "w": 62,
+              "h": 61
+            }
+          }
+        ]
+      },
+      {
+        "id": "record-at-the-entry",
+        "name": "The record begins the reading",
+        "why": "Keep the source tight to the first image. Align its interpretation with the upper portion of the artifact.",
+        "layers": [
+          {
+            "id": "archive-item",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 92,
+              "h": 70
+            }
+          },
+          {
+            "id": "record-source",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 92,
+              "h": 17
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 109,
+              "y": 12,
+              "w": 73,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 109,
+              "y": 29,
+              "w": 73,
+              "h": 65
             }
           }
         ]

@@ -64,7 +64,7 @@
       "box": {
         "x": 8,
         "y": 25,
-        "w": 118,
+        "w": 123,
         "h": 35
       },
       "align": "left",
@@ -192,7 +192,7 @@
               "x": 96,
               "y": 31,
               "w": 1,
-              "h": 70
+              "h": 41
             }
           },
           {
@@ -232,21 +232,21 @@
           {
             "id": "final-threshold",
             "box": {
-              "x": 76,
-              "y": 0,
-              "w": 4,
-              "h": 108
+              "x": 78,
+              "y": 34,
+              "w": 1,
+              "h": 40
             }
           },
           {
             "id": "irreversible-outcome",
             "box": {
               "x": 87,
-              "y": 13,
+              "y": 35,
               "w": 97,
-              "h": 90
+              "h": 68
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },
@@ -276,19 +276,19 @@
           {
             "id": "final-threshold",
             "box": {
-              "x": 0,
-              "y": 60,
-              "w": 192,
-              "h": 4
+              "x": 8,
+              "y": 59,
+              "w": 149,
+              "h": 1
             }
           },
           {
             "id": "irreversible-outcome",
             "box": {
               "x": 8,
-              "y": 70,
+              "y": 65,
               "w": 176,
-              "h": 34
+              "h": 39
             }
           }
         ]
@@ -320,20 +320,20 @@
             "id": "final-threshold",
             "box": {
               "x": 105,
-              "y": 7,
-              "w": 4,
-              "h": 98
+              "y": 30,
+              "w": 1,
+              "h": 40
             }
           },
           {
             "id": "irreversible-outcome",
             "box": {
               "x": 117,
-              "y": 34,
+              "y": 28,
               "w": 67,
-              "h": 69
+              "h": 75
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       }

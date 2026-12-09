@@ -182,7 +182,8 @@ function slideFor(page, pictures, plates, next, sampleArt) {
     const option = master && choicesFor(master).find(({ layout }) => layout.id === selected?.layout);
     const layout = option?.layout ?? page.layout;
     const start = next.index % Math.max(pictures.length, 1);
-    const available = [...pictures.slice(start), ...pictures.slice(0, start), ...plates];
+    const ordered = sampleArt ? [...pictures.slice(start), ...pictures.slice(0, start)] : pictures.filter(({ src }) => !next.used.has(src));
+    const available = [...ordered, ...plates];
     const copy = option?.copy ?? page.copy;
     const proof = sampleId ? catalog.sampleDesigns[sampleId]?.pages[page.beat] : undefined;
     const slots = samplePictureSlots(layout, proof, copy);

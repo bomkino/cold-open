@@ -105,34 +105,34 @@
     "arrangements": [
       {
         "id": "closed-at-the-floor",
-        "name": "The page closes at its base",
-        "why": "Read the full stated action as one account before reaching the low closed field.",
+        "name": "The account ends beside a closed frame",
+        "why": "Keep the final stated action beside the blank field where a resolving shot would go.",
         "layers": [
           {
             "id": "closed-section",
             "box": {
-              "x": 0,
-              "y": 80,
-              "w": 192,
-              "h": 28
+              "x": 119,
+              "y": 34,
+              "w": 65,
+              "h": 59
             }
           },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 174,
-              "h": 22
+              "y": 11,
+              "w": 175,
+              "h": 19
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 36,
-              "w": 175,
-              "h": 41
+              "y": 34,
+              "w": 104,
+              "h": 66
             }
           }
         ]

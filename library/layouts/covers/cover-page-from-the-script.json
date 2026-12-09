@@ -84,7 +84,7 @@
         "maxWords": 38,
         "placeholder": "Paste one short script moment",
         "example": "Mara counts four towels on the bench.\nLudo sits on the starting block.\n\nLUDO\nI can wait.",
-        "caveat": "Keep meaningful line breaks. Choose an excerpt that ends after a clear action or reply."
+        "caveat": "Keep the action, speaker cues, and dialogue in the supplied order with their original indents. Choose an excerpt that ends after a clear action or reply."
       }
     },
     {
@@ -116,14 +116,7 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "backgrounds": [
-      "color"
-    ],
-    "rule": "Keep the slug and scene together. Match the title’s position to the open corner while preserving a blank row after the final line.",
+    "rule": "Keep the scene heading and excerpt flush left on the same edge. Preserve the action, speaker cues, dialogue, and authored indents. Give the film title a separate field after the scene.",
     "arrangements": [
       {
         "id": "scene-and-title-on-one-axis",
@@ -200,7 +193,7 @@
       {
         "id": "two-reading-speeds",
         "name": "The name opposite the reading start",
-        "why": "Read the slug and scene in the upper-right field. Then cross the empty row to the wider title below and to the left.",
+        "why": "Read the slug, action, and dialogue on one edge in the upper-right field. Let the title end short of that edge after a clear pause.",
         "layers": [
           {
             "id": "scene-slug",
@@ -230,6 +223,150 @@
             },
             "align": "right",
             "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "one-reading-edge-after-the-scene",
+        "name": "The cut along one reading edge",
+        "why": "Read a compact scene down a wide measure and let the title start on its exact edge after a clear gap.",
+        "layers": [
+          {
+            "id": "scene-slug",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 132,
+              "h": 9
+            }
+          },
+          {
+            "id": "script-moment",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 140,
+              "h": 41
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 176,
+              "h": 30
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "script-low-before-the-name",
+        "name": "A late scene and a late title",
+        "why": "Bring the scene in after a short silence. Set the film title to its right near the last line of the excerpt.",
+        "layers": [
+          {
+            "id": "scene-slug",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 90,
+              "h": 9
+            }
+          },
+          {
+            "id": "script-moment",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 84,
+              "h": 55
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 94,
+              "y": 43,
+              "w": 90,
+              "h": 57
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "scene-in-a-central-field",
+        "name": "The scene before a centered title",
+        "why": "Keep the script flush left in a single inset reading field. Let the title meet the center of that field after the last action.",
+        "layers": [
+          {
+            "id": "scene-slug",
+            "box": {
+              "x": 36,
+              "y": 18,
+              "w": 120,
+              "h": 9
+            }
+          },
+          {
+            "id": "script-moment",
+            "box": {
+              "x": 36,
+              "y": 30,
+              "w": 120,
+              "h": 43
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 77,
+              "w": 176,
+              "h": 26
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "a-small-scene-and-a-wide-name",
+        "name": "A small scene before a wide name",
+        "why": "Hold the short excerpt close to its left edge. Open the line measure across the page when the full title is ready to appear.",
+        "layers": [
+          {
+            "id": "scene-slug",
+            "box": {
+              "x": 26,
+              "y": 8,
+              "w": 90,
+              "h": 9
+            }
+          },
+          {
+            "id": "script-moment",
+            "box": {
+              "x": 26,
+              "y": 20,
+              "w": 96,
+              "h": 38
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 176,
+              "h": 38
+            },
+            "align": "center",
+            "anchor": "center"
           }
         ]
       }

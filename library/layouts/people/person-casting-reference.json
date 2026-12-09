@@ -6,7 +6,7 @@
   "purpose": "Communicate a performance brief while making attachment status visible.",
   "rationale": {
     "beat": "The casting conversation is about qualities the role needs, with no named attachment to announce.",
-    "why_this_composition": "The brief occupies the larger field. A smaller adjacent status line sits at the start of that reading field, where anyone scanning can see the qualification.",
+    "why_this_composition": "The qualification sits with the heading so readers know what kind of reference they are seeing. The performance brief follows in a measure that keeps the action readable.",
     "use_when": "Use when casting is still open and the deck needs to give a concrete performance direction.",
     "avoid_when": "For a confirmed attachment, use the casting status layout and a permissioned credit.",
     "pairs_with": [
@@ -47,9 +47,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 146,
-        "h": 16
+        "y": 11,
+        "w": 75,
+        "h": 15
       },
       "align": "left",
       "anchor": "top",
@@ -65,10 +65,10 @@
       "type": "shape",
       "id": "casting-disclosure",
       "box": {
-        "x": 8,
-        "y": 34,
-        "w": 28,
-        "h": 1
+        "x": 85,
+        "y": 11,
+        "w": 1,
+        "h": 12
       },
       "shape": "rect",
       "color": "accent"
@@ -80,10 +80,10 @@
       "role": "body",
       "color": "ink-muted",
       "box": {
-        "x": 8,
-        "y": 40,
-        "w": 40,
-        "h": 17
+        "x": 92,
+        "y": 12,
+        "w": 74,
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
@@ -102,10 +102,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 55,
-        "y": 38,
-        "w": 129,
-        "h": 58
+        "x": 8,
+        "y": 33,
+        "w": 102,
+        "h": 66
       },
       "align": "left",
       "anchor": "top",
@@ -128,12 +128,12 @@
       false,
       true
     ],
-    "rule": "Let the status travel alongside the brief. Keep the page picture-free.",
+    "rule": "Keep the qualification beside the heading or directly beneath it, before the brief. Keep the page picture-free.",
     "arrangements": [
       {
         "id": "status-before-brief",
         "name": "Status before the brief",
-        "why": "Put attachment status on its own line for readers who need to know what is open before considering the performance direction.",
+        "why": "Read the qualification directly under the heading before the brief opens on the same edge.",
         "layers": [
           {
             "id": "page-heading",
@@ -148,8 +148,8 @@
             "id": "casting-disclosure",
             "box": {
               "x": 8,
-              "y": 25,
-              "w": 176,
+              "y": 36,
+              "w": 27,
               "h": 1
             }
           },
@@ -157,18 +157,18 @@
             "id": "attachment-status",
             "box": {
               "x": 8,
-              "y": 29,
+              "y": 24,
               "w": 171,
-              "h": 18
+              "h": 11
             }
           },
           {
             "id": "performance-brief",
             "box": {
               "x": 8,
-              "y": 50,
-              "w": 162,
-              "h": 49
+              "y": 43,
+              "w": 157,
+              "h": 55
             }
           }
         ]
@@ -176,85 +176,85 @@
       {
         "id": "status-rail",
         "name": "Status at the edge",
-        "why": "Give the performance description a stronger opening while keeping its short qualification visible in a dedicated right margin.",
+        "why": "Keep the qualification beside the heading at the top. Bring the performance direction down and in to give it its own reading line.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 119,
-              "h": 17
+              "x": 26,
+              "y": 8,
+              "w": 81,
+              "h": 16
             }
           },
           {
             "id": "performance-brief",
             "box": {
-              "x": 8,
-              "y": 34,
-              "w": 118,
-              "h": 66
+              "x": 46,
+              "y": 46,
+              "w": 104,
+              "h": 53
             }
           },
           {
             "id": "casting-disclosure",
             "box": {
-              "x": 138,
-              "y": 34,
-              "w": 46,
-              "h": 1
+              "x": 110,
+              "y": 9,
+              "w": 1,
+              "h": 13
             }
           },
           {
             "id": "attachment-status",
             "box": {
-              "x": 138,
-              "y": 39,
-              "w": 46,
-              "h": 23
+              "x": 117,
+              "y": 10,
+              "w": 57,
+              "h": 16
             }
           }
         ]
       },
       {
         "id": "reference-note-across-the-foot",
-        "name": "Keep the reference qualification at the foot",
-        "why": "Let the description lead into the actual qualification in an explicit second field at the end of the page.",
+        "name": "Hold before the performance brief",
+        "why": "Keep the qualification next to the heading and give the performance direction a wider field below.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 173,
+              "x": 22,
+              "y": 13,
+              "w": 109,
               "h": 16
             }
           },
           {
             "id": "casting-disclosure",
             "box": {
-              "x": 0,
-              "y": 77,
-              "w": 192,
-              "h": 3
+              "x": 22,
+              "y": 34,
+              "w": 29,
+              "h": 1
             }
           },
           {
             "id": "attachment-status",
             "box": {
-              "x": 8,
-              "y": 86,
-              "w": 169,
-              "h": 17
+              "x": 132,
+              "y": 15,
+              "w": 52,
+              "h": 16
             }
           },
           {
             "id": "performance-brief",
             "box": {
-              "x": 8,
-              "y": 28,
-              "w": 169,
-              "h": 45
+              "x": 22,
+              "y": 53,
+              "w": 153,
+              "h": 48
             }
           }
         ]
@@ -262,13 +262,13 @@
       {
         "id": "reference-status-on-a-standing-edge",
         "name": "Reference status in a standing margin",
-        "why": "Set attachment status at the first lines of the performance brief so it can be read in the same glance.",
+        "why": "Put the qualification immediately beside the heading. Carry the brief down from the heading on the same edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 75,
-              "y": 20,
+              "y": 16,
               "w": 109,
               "h": 15
             }
@@ -277,18 +277,18 @@
             "id": "casting-disclosure",
             "box": {
               "x": 68,
-              "y": 37,
+              "y": 17,
               "w": 1,
-              "h": 18
+              "h": 14
             }
           },
           {
             "id": "attachment-status",
             "box": {
               "x": 8,
-              "y": 38,
+              "y": 19,
               "w": 55,
-              "h": 29
+              "h": 15
             },
             "align": "right"
           },
@@ -296,9 +296,9 @@
             "id": "performance-brief",
             "box": {
               "x": 75,
-              "y": 37,
+              "y": 36,
               "w": 109,
-              "h": 66
+              "h": 64
             }
           }
         ]

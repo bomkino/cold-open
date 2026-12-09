@@ -79,3 +79,27 @@ The final five Round 3 reports added these revisions.
 | World and look | 4 / 2 / 3 / 3 / 4 / 3 | Revise | Attach the camera instruction to an identifiable test, distinguish two practical sources, and follow the actual route from the rail to the metal deck. |
 
 The twentieth cull retains 1,636 choices across all 175 masters after the chronology and source decisions. The new browser proof uses each film’s palette and faces and records isolated final lines in the supplied body copy for the detail pass. Its saved contact surfaces match the gallery’s composition.
+
+## Fourth family reading
+
+Fresh critics used the twentieth cull's native proofs, the 24 seeded choices and the 12 lowest-scored choices per family where present. Animation passed the executive reading with type still below four. Its flagged final phrases have been kept together for the next reading.
+
+| Family | Edges / rhythm / type / finish / soul / whole | Remaining work from the reading |
+| --- | --- | --- |
+| Covers | 4 / 4 / 3 / 4 / 4 / 3 | Keep screenplay actions at one left edge. Give the Course an alternative with a new aperture. |
+| Openers | 4 / 3 / 4 / 4 / 4 / 3 | Let the letter title precede its note. Put the underwater statement near its heading. |
+| People | 4 / 3 / 4 / 3 / 4 / 3 | Keep reference and billing qualifications in the first read. Let the two wants outrank the rule. |
+| Story | 4 / 3 / 3 / 4 / 4 / 3 | Let the setup lead to the pump cut, keep reading edges together, and close the recorder sentence intact. |
+| Series | 4 / 3 / 3 / 4 / 4 / 3 | Put the origin before the expansion. Lead the weekly engine with its repeatable action. |
+| Animation | 4 / 4 / 3 / 4 / 5 / 4 | Keep the three short final phrases together in the remaining variants. |
+| World and look | 4 / 3 / 4 / 3 / 3 / 3 | Match the bench camera position. Describe the window posts the reflected viewer sees. |
+| Sound | 4 / 3 / 4 / 4 / 3 / 3 | Let the pump cue precede the picture where the page promises sound first. |
+| Proof of concept | 4 / 4 / 3 / 4 / 4 / 3 | Keep the final place and action phrases intact in the proof and feature argument. |
+| Documentary | 4 / 3 / 4 / 3 / 4 / 3 | Let provisional access lead. Keep the three consent decisions together and credit the mockup beside the card. |
+| Festival and grant | 4 / 3 / 3 / 3 / 4 / 3 | Show the raised tissue in the deliverable. Keep funding states and the screening version together. |
+| Facts and ask | 4 / 2 / 3 / 3 / 3 / 3 | Bring headings to the ask and timing claim. Keep the budget and scope in one reading field. |
+| One-sheet | 4 / 3 / 4 / 4 / 3 / 3 | Give the title and premise a common entry. Keep the reply near the ask. |
+| Spares | 4 / 3 / 4 / 2 / 3 / 3 | Attach Contents to the list. Give the working grid two real instructions. Show a clearly fictional citation. |
+| Wildcards | 4 / 3 / 4 / 3 / 4 / 3 | Let the closed field be part of the story. Match the two views and keep a quote's credit in its reading field. |
+
+A reused Chromium page dropped two images from one seven-frame proof. With fresh pages for every slide, the same layout, images, type and geometry paint all seven. The audit also removes numbered contacts left over after a smaller family cull.

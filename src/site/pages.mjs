@@ -104,7 +104,7 @@ export function editor() {
       <form id="settings-form" class="editor-body">
         ${fieldSet('Structure', [select('deck-type', 'Deck type'), select('genre', 'Genre'), select('length', 'Length'), select('room', 'Where it will be read'), select('stills', 'Do you have stills?'), select('cast', 'Do you have cast attached?')])}
         ${fieldSet('Appearance', [select('palette', 'Palette'), select('pair', 'Font pair'), select('size', 'Type size'), select('mode', 'Light or dark')])}
-        <div id="pictures-field" class="local-pictures" hidden><label for="pictures">Add stills</label><p id="picture-help">Choose PNG, JPEG or WebP files. The builder places them into picture frames in file order.</p><input id="pictures" type="file" accept="image/png,image/jpeg,image/webp" multiple aria-describedby="picture-help"><p id="picture-status" role="status"></p></div>
+        <div id="pictures-field" class="local-pictures" hidden><label for="pictures">Add stills</label><p id="picture-help">Choose PNG, JPEG or WebP files. Each file fills one frame in order. Other frames show labeled stand-ins.</p><input id="pictures" type="file" accept="image/png,image/jpeg,image/webp" multiple aria-describedby="picture-help"><p id="picture-status" role="status"></p></div>
         <button class="button button-amber" type="submit">Preview my deck ${right}</button>
       </form>
     </section>

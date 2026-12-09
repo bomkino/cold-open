@@ -3,17 +3,17 @@
   "family": "facts-ask",
   "name": "Scope by what can be shot",
   "beat": "facts",
-  "purpose": "Facts and an aperture share a common baseline.",
+  "purpose": "Set a location image beside the production facts it helps establish.",
   "rationale": {
     "beat": "Use when a location, cast or format fact is easier to judge alongside an actual still.",
-    "why_this_composition": "Facts and an aperture share a common baseline. A concise column gives actual numbers while a wide contained still puts the location scale in view.",
+    "why_this_composition": "Give the illustration enough size to show its physical constraints. Keep its source caption with the picture and the scope wording in the next reading position.",
     "use_when": "Use when a location, cast or format fact is easier to judge alongside an actual still.",
     "avoid_when": "Avoid allowing an illustrative image to imply filming has started.",
     "pairs_with": [
       "schedule-sequence",
       "budget-bands-readable"
     ],
-    "teaches": "Keep intended and confirmed production facts visibly distinct.",
+    "teaches": "Caption illustrative frames as illustrative and keep intended scope distinct from confirmed facts.",
     "precedent": [
       "original"
     ]
@@ -37,7 +37,7 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "The width of the place gives a concrete reading to otherwise abstract production facts.",
+  "soul": "The view acts as a reference for one specific production constraint.",
   "background": "paper",
   "layers": [
     {
@@ -70,8 +70,8 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 34,
-        "w": 80,
+        "y": 33,
+        "w": 71,
         "h": 63
       },
       "align": "left",
@@ -88,20 +88,43 @@
       "type": "image",
       "id": "scope-place",
       "box": {
-        "x": 100,
-        "y": 29,
-        "w": 84,
-        "h": 65
+        "x": 84,
+        "y": 10,
+        "w": 100,
+        "h": 69
       },
       "aspect": 1.66,
       "align": "center",
-      "anchor": "center",
+      "anchor": "bottom",
       "fit": "contain",
       "focal": [
         0.5,
         0.5
       ],
       "artDirection": "A place that illustrates the physical size or constraints of the shoot."
+    },
+    {
+      "type": "text",
+      "id": "scope-caption",
+      "beat": "scope-caption",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 84,
+        "y": 82,
+        "w": 100,
+        "h": 10
+      },
+      "align": "center",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 9,
+        "placeholder": "Name the location and image status.",
+        "example": "Illustrative location frame",
+        "caveat": "Say when the frame is a proposal or reference. Do not imply you filmed there."
+      }
     }
   ],
   "axes": {
@@ -110,27 +133,19 @@
       1.66,
       1.85
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "emphasis": [
-      "type-led",
-      "picture-led"
-    ],
-    "rule": "Keep enough space for all supplied facts next to, not over, the picture.",
+    "rule": "Keep the complete still intact and its caption beside it. Let the production facts share its reading field.",
     "arrangements": [
       {
         "id": "scope-above-place",
         "name": "Facts above the still",
-        "why": "Use a few exact production facts first, then let the frame show the scale of the place.",
+        "why": "Begin with the exact scope, then use the still to show one place that gives those facts meaning.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 11,
-              "w": 154,
+              "y": 9,
+              "w": 165,
               "h": 12
             }
           },
@@ -138,34 +153,130 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 29,
-              "w": 170,
-              "h": 22
+              "y": 25,
+              "w": 163,
+              "h": 21
             }
           },
           {
             "id": "scope-place",
             "box": {
               "x": 8,
-              "y": 56,
+              "y": 49,
               "w": 176,
-              "h": 45
+              "h": 44
             },
             "aspect": 2.39
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 8,
+              "y": 96,
+              "w": 176,
+              "h": 8
+            }
           }
         ]
       },
       {
         "id": "larger-location",
-        "name": "A larger location view",
-        "why": "A visible access or shooting limit can justify a larger contained view and a narrow facts column.",
+        "name": "One location before its scope",
+        "why": "Let a taller view set up the location. Put its caption, scope heading, and facts on one nearby reading edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 48,
+              "y": 71,
+              "w": 134,
+              "h": 11
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 48,
+              "y": 85,
+              "w": 136,
+              "h": 20
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 15,
+              "y": 6,
+              "w": 145,
+              "h": 54
+            },
+            "align": "left"
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 23,
+              "y": 63,
+              "w": 74,
+              "h": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "location-opens-the-spread",
+        "name": "The location at the opening edge",
+        "why": "Put the illustration on the opening side, with the heading and production facts across a short gutter.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 110,
+              "y": 19,
+              "w": 73,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 110,
+              "y": 39,
+              "w": 74,
+              "h": 60
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 91,
+              "h": 75
+            }
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 8,
+              "y": 87,
+              "w": 91,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-on-a-shared-center-line",
+        "name": "Scope beside a centered view",
+        "why": "Use a narrower statement alongside a tall view when the location detail carries the point.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 79,
+              "y": 28,
+              "w": 72,
               "h": 13
             }
           },
@@ -173,18 +284,332 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 31,
+              "y": 46,
               "w": 72,
-              "h": 65
+              "h": 53
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 83,
+              "y": 7,
+              "w": 101,
+              "h": 76
+            }
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 83,
+              "y": 87,
+              "w": 101,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-leads-the-visit",
+        "name": "Location below an offset scope",
+        "why": "Read the scope from the opening edge. The illustration enters lower and to the side, adjacent to its caption.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 164,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 150,
+              "h": 22
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 48,
+              "y": 51,
+              "w": 136,
+              "h": 42
+            }
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 48,
+              "y": 96,
+              "w": 136,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "location-above-the-footnote",
+        "name": "View and scope in one lower group",
+        "why": "Hang the image and scope around the same middle line, where an illustration needs a readable space next to it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 83,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 77,
+              "h": 44
             }
           },
           {
             "id": "scope-place",
             "box": {
               "x": 92,
-              "y": 11,
+              "y": 28,
               "w": 92,
-              "h": 88
+              "h": 61
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 92,
+              "y": 92,
+              "w": 92,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "location-index-on-the-side",
+        "name": "A recorded view with a narrow scope note",
+        "why": "Use the photograph first and keep a separate, narrower note for the facts that describe the specific constraint.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 116,
+              "y": 9,
+              "w": 67,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 116,
+              "y": 31,
+              "w": 68,
+              "h": 67
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 99,
+              "h": 72
+            }
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 8,
+              "y": 95,
+              "w": 99,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-before-the-visit",
+        "name": "A location between the heading and its facts",
+        "why": "Name the scope, show the place, then read the factual statement directly below the caption.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 45,
+              "y": 7,
+              "w": 133,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 42,
+              "y": 82,
+              "w": 142,
+              "h": 22
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 37,
+              "y": 20,
+              "w": 118,
+              "h": 49
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 37,
+              "y": 72,
+              "w": 118,
+              "h": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "location-reaches-the-opening-edge",
+        "name": "A large site view with a narrow note",
+        "why": "Let an edge-reaching picture carry the scale when the scope itself can stay in a shorter note beside it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 123,
+              "y": 12,
+              "w": 61,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 123,
+              "y": 34,
+              "w": 61,
+              "h": 67
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 0,
+              "y": 8,
+              "w": 115,
+              "h": 78
+            },
+            "align": "left"
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 10,
+              "y": 90,
+              "w": 97,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-first-in-a-single-column",
+        "name": "Facts and photograph on one central measure",
+        "why": "Read a short factual statement first, then make the scale visible in a single photograph on the same central measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 8,
+              "w": 150,
+              "h": 11
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 25,
+              "w": 142,
+              "h": 22
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 26,
+              "y": 52,
+              "w": 140,
+              "h": 43
+            }
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 26,
+              "y": 97,
+              "w": 140,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-at-the-viewing-edge",
+        "name": "The scope arrives beside the end of the view",
+        "why": "Move the facts lower for a deliberate read from the top of the location into its production limits.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 103,
+              "y": 56,
+              "w": 81,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 103,
+              "y": 73,
+              "w": 81,
+              "h": 30
+            }
+          },
+          {
+            "id": "scope-place",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 87,
+              "h": 76
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "scope-caption",
+            "box": {
+              "x": 8,
+              "y": 88,
+              "w": 87,
+              "h": 10
             }
           }
         ]

@@ -45,9 +45,9 @@
       "id": "application-rule",
       "box": {
         "x": 8,
-        "y": 13,
+        "y": 30,
         "w": 1,
-        "h": 56
+        "h": 29
       },
       "shape": "rect",
       "color": "accent"
@@ -59,10 +59,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 18,
+        "x": 16,
         "y": 13,
         "w": 158,
-        "h": 16
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
@@ -81,10 +81,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 18,
-        "y": 32,
-        "w": 150,
-        "h": 63
+        "x": 16,
+        "y": 30,
+        "w": 156,
+        "h": 71
       },
       "align": "left",
       "anchor": "top",
@@ -98,214 +98,36 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "anchors": [
-      "top"
-    ],
-    "rule": "Keep the heading ahead of the original fields. Preserve the organizer’s order and give each answer a clear return.",
+    "rule": "Keep the original questions and answers together in the organizer’s order. Put any reading mark at the start of the field.",
     "arrangements": [
       {
         "id": "reading-edge",
         "name": "Shared reading edge",
-        "why": "Keep the official prompt and its answer next to the leading rule.",
+        "why": "Keep the official wording in a single field beside the short entry mark.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 14,
-              "y": 10,
-              "w": 161,
-              "h": 13
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 14,
-              "y": 33,
-              "w": 132,
-              "h": 64
-            }
-          },
-          {
-            "id": "application-rule",
-            "box": {
-              "x": 8,
-              "y": 30,
-              "w": 1,
-              "h": 69
-            }
-          }
-        ]
-      },
-      {
-        "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Leave a desk-review margin beside the original text.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
-            }
-          },
-          {
-            "id": "application-rule",
-            "box": {
-              "x": 20,
-              "y": 36,
-              "w": 1,
-              "h": 62
-            }
-          }
-        ]
-      },
-      {
-        "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
-            }
-          },
-          {
-            "id": "application-rule",
-            "box": {
-              "x": 51,
-              "y": 16,
-              "w": 1,
-              "h": 80
-            }
-          }
-        ]
-      },
-      {
-        "id": "submission-leads",
-        "name": "Application wording first",
-        "why": "Start with the original section label, then keep the linked questions and answers close to it.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 171,
-              "h": 16
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 33,
-              "w": 155,
-              "h": 69
-            }
-          },
-          {
-            "id": "application-rule",
-            "box": {
-              "x": 8,
-              "y": 27,
-              "w": 174,
-              "h": 1
-            }
-          }
-        ]
-      },
-      {
-        "id": "form-on-the-outer-edge",
-        "name": "Edge beside the application answers",
-        "why": "Start the answer beside a short reading mark directly under the application heading.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 10,
-              "w": 159,
-              "h": 18
+              "x": 15,
+              "y": 8,
+              "w": 164,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 15,
-              "y": 32,
-              "w": 153,
-              "h": 69
+              "y": 26,
+              "w": 157,
+              "h": 74
             }
           },
           {
             "id": "application-rule",
             "box": {
               "x": 8,
-              "y": 32,
-              "w": 1,
-              "h": 25
-            }
-          }
-        ]
-      },
-      {
-        "id": "large-application-field",
-        "name": "Application label in the margin",
-        "why": "Give a complete field answer a long reading area and leave an administrative label at a separate position.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 47,
-              "h": 34
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 65,
-              "y": 9,
-              "w": 119,
-              "h": 94
-            }
-          },
-          {
-            "id": "application-rule",
-            "box": {
-              "x": 57,
-              "y": 9,
+              "y": 26,
               "w": 1,
               "h": 28
             }
@@ -313,102 +135,170 @@
         ]
       },
       {
-        "id": "application-list-under-one-edge",
-        "name": "Two reading registers in one form",
-        "why": "Keep the section name high and the intact supplied field together in a long reading area below it.",
+        "id": "inset-page",
+        "name": "Inset reading page",
+        "why": "Leave a desk-review margin and keep the original body beneath its heading.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 17
+              "x": 27,
+              "y": 16,
+              "w": 148,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 25,
-              "y": 41,
-              "w": 155,
-              "h": 62
+              "x": 27,
+              "y": 34,
+              "w": 148,
+              "h": 68
             }
           },
           {
             "id": "application-rule",
             "box": {
-              "x": 25,
-              "y": 36,
-              "w": 156,
+              "x": 20,
+              "y": 34,
+              "w": 1,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-rail",
+        "name": "Heading in the margin",
+        "why": "Keep the section name beside the supplied answer so its original lines stay together.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 37,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 53,
+              "y": 17,
+              "w": 131,
+              "h": 84
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 46,
+              "y": 17,
+              "w": 1,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "submission-leads",
+        "name": "Application wording first",
+        "why": "Start with the exact section label, then put the supplied fields on the next reading line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 171,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 168,
+              "h": 70
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 25,
               "h": 1
             }
           }
         ]
       },
       {
-        "id": "printed-application-entry",
-        "name": "A desk review with the rule to the left",
-        "why": "Give a printed review a broad and precisely aligned entry, with the rule available as a reference to successive forms.",
+        "id": "form-on-the-outer-edge",
+        "name": "A field at the outer margin",
+        "why": "Keep the section and fields close on the wider right-hand reading area.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 8,
-              "w": 156,
-              "h": 18
+              "x": 65,
+              "y": 11,
+              "w": 117,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 30,
-              "w": 154,
-              "h": 73
+              "x": 65,
+              "y": 29,
+              "w": 116,
+              "h": 74
             }
           },
           {
             "id": "application-rule",
             "box": {
-              "x": 12,
-              "y": 8,
-              "w": 2,
-              "h": 95
+              "x": 58,
+              "y": 29,
+              "w": 1,
+              "h": 27
             }
           }
         ]
       },
       {
         "id": "short-form-on-one-page",
-        "name": "Inset application field",
-        "why": "Inset the section and answer together with enough measure for several complete fields.",
+        "name": "Short application sheet",
+        "why": "Keep the section and exact answers on a compact inset with one short reading mark.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 27,
+              "x": 18,
               "y": 19,
-              "w": 139,
-              "h": 16
+              "w": 155,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 27,
-              "y": 40,
-              "w": 137,
-              "h": 56
+              "x": 18,
+              "y": 41,
+              "w": 151,
+              "h": 61
             }
           },
           {
             "id": "application-rule",
             "box": {
-              "x": 27,
-              "y": 35,
-              "w": 24,
+              "x": 18,
+              "y": 36,
+              "w": 22,
               "h": 1
             }
           }
@@ -416,34 +306,102 @@
       },
       {
         "id": "release-the-record",
-        "name": "Application with a short filing mark",
-        "why": "Keep the original section and answers close to a short filing mark.",
+        "name": "Application filed beneath its heading",
+        "why": "Set a short mark under the heading and let a long ordered response follow.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 21,
-              "y": 13,
-              "w": 160,
-              "h": 16
+              "x": 24,
+              "y": 9,
+              "w": 157,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 21,
-              "y": 34,
-              "w": 160,
-              "h": 65
+              "x": 24,
+              "y": 31,
+              "w": 147,
+              "h": 72
             }
           },
           {
             "id": "application-rule",
             "box": {
-              "x": 21,
-              "y": 29,
-              "w": 22,
+              "x": 24,
+              "y": 26,
+              "w": 20,
               "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "printed-application-entry",
+        "name": "Compact section for desk review",
+        "why": "Keep the supplied question and answer near the top of the reading field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 19,
+              "y": 12,
+              "w": 156,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 19,
+              "y": 30,
+              "w": 161,
+              "h": 72
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 12,
+              "y": 30,
+              "w": 1,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "ordered-review-column",
+        "name": "Application in a deep inset",
+        "why": "Hold the original order in a single inset column, with the folio mark at the beginning of the answers.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 48,
+              "y": 22,
+              "w": 131,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 48,
+              "y": 42,
+              "w": 132,
+              "h": 62
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 41,
+              "y": 42,
+              "w": 1,
+              "h": 31
             }
           }
         ]

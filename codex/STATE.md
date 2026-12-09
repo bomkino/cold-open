@@ -14,7 +14,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
 - Run ends: 2026-12-10 06:04:02 UTC
 - Hourly recovery heartbeat scheduled in this thread, 20:04 UTC through the cutoff. It reads checkpoints and reports a stale run or the morning report. The active session owns edits and pushes.
-- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. Verified locally at 22:25 UTC.
+- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. Verified locally at 22:40 UTC.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
@@ -35,7 +35,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: All 175 masters have at least five kept variants. Fresh readings of all 15 families guided another round of source, hierarchy and wrap fixes. Native scoped proofs are in and the twentieth global cull passed. Actual film style and seeded family renders are running. The site review added a phone-size inspection control, visible draft status and concurrent Scrim preview work.
+- 5.4 and 12.1: The twenty-first cull has 1,565 retained choices across 175 masters. Round 4 source and reading repairs are integrated. Fresh Chromium pages captured both previously missing image tiles, and the next quality reading uses the new proofs.
+- 11: Phone inspection, visible draft status and live Scrim adjustment passed the route check in ca54067. First-use review found that an unlabeled title and a single upload needed better placement. The revised browser run proved the title in the downloaded cover and counted the local picture once. A fresh first-use visual read is next.
 
 ## Phases
 
@@ -60,7 +61,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
   - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 16/16 · world 20/16 · sound 5/4 · facts 14/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 175 authored masters need their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,636 kept in the twentieth cull, every master has at least five
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,565 kept in the twenty-first cull, every master has at least five
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -220,6 +221,12 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 22:24 UTC · 8b · The four new original stills resolve differences between the photographed action and the page source. The checked image library contains 351 files in 79,244,337 bytes. [New stills](reviews/pictures/commission-story-craft.jpg)
 
 - 2026-12-09 22:29 UTC · 5.3 · The twentieth cull retains 1,636 of 10,880 proposals, 9,244 rejected, with 2,189,936 measured boxes. All 175 masters have at least five retained choices. Viewable master and family receipts are refreshing. [Culling record](reviews/bank/cull.json)
+
+- 2026-12-09 22:39 UTC · 11 and 12.0 · Checkpoint ca54067 passed 128 tests, 193 links, all nine routes at four widths, native zoom with keyboard focus return, phone Scrim, and 24-page Pool PDF with selectable text. All 175 film-styled gallery proofs had zero fit, sampled photo contrast, or last-word findings. [Site review](reviews/site/review.md)
+
+- 2026-12-09 22:54 UTC · 4.6 and 5.3 · Fresh browser pages capture all seven picture boxes in the flagged moodboard. The twenty-first cull then checked 2,047,633 text boxes, with 1,565 kept choices of 10,242 proposed and 8,677 rejected. Every master has at least five.
+
+- 2026-12-09 22:57 UTC · 7, 9, 11 and 12.0 · The staged build passed 129 tests, including unlabeled title recognition. The browser exported it on page one and used one uploaded picture once. All eight corpus pastes exported. The 60 native PowerPoint decks have 1,430 pages, 2,512 editable text boxes and 1,192 picture frames, with no export or fit failures. [Phone proofs](reviews/site/phone-check.jpg)
 
 ## Blocked
 

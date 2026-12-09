@@ -25,6 +25,19 @@ function createInspector() {
         viewport.tabIndex = fullSize ? 0 : -1;
         hint.hidden = !fullSize;
         viewport.scrollTo(0, 0);
+        if (!fullSize)
+            return;
+        const reading = viewport.querySelector('.co-copy:is([data-role="display"],[data-role="title"],[data-role="quote"],[data-role="body"])');
+        const start = reading?.firstElementChild?.firstChild;
+        const first = /\S/u.exec(start?.textContent ?? '');
+        if (start && first && start.nodeType === Node.TEXT_NODE) {
+            const cue = document.createRange();
+            cue.setStart(start, first.index);
+            cue.setEnd(start, first.index + first[0].length);
+            const ink = cue.getBoundingClientRect();
+            const surface = viewport.getBoundingClientRect();
+            viewport.scrollTo(Math.max(0, ink.x - surface.x - 16), Math.max(0, ink.y - surface.y - 16));
+        }
     }
     fit.addEventListener('click', () => setNative(false));
     native.addEventListener('click', () => setNative(true));

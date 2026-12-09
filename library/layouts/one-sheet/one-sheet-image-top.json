@@ -6,7 +6,7 @@
   "purpose": "A scope aperture sets the world in the top third.",
   "rationale": {
     "beat": "Use when one image tells the audience what kind of film this is.",
-    "why_this_composition": "A scope aperture sets the world in the top third. The editable title and logline share a readable spine underneath, next to one small rail for what the reader can do.",
+    "why_this_composition": "A scope aperture sets the world. The title and premise read together before a shorter column gives the format, ask and reply.",
     "use_when": "Use when one image tells the audience what kind of film this is.",
     "avoid_when": "Avoid fitting a whole treatment into this one page. Give the rest a companion page.",
     "pairs_with": [
@@ -67,12 +67,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 49,
+        "y": 48,
         "w": 117,
         "h": 15
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 10,
@@ -89,9 +89,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 69,
+        "y": 65,
         "w": 117,
-        "h": 29
+        "h": 34
       },
       "align": "left",
       "anchor": "top",
@@ -110,10 +110,10 @@
       "role": "caption",
       "color": "ink",
       "box": {
-        "x": 135,
-        "y": 51,
-        "w": 49,
-        "h": 13
+        "x": 133,
+        "y": 66,
+        "w": 51,
+        "h": 10
       },
       "align": "left",
       "anchor": "top",
@@ -132,10 +132,10 @@
       "role": "caption",
       "color": "ink",
       "box": {
-        "x": 135,
-        "y": 68,
-        "w": 49,
-        "h": 14
+        "x": 133,
+        "y": 78,
+        "w": 51,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
@@ -154,10 +154,10 @@
       "role": "caption",
       "color": "ink",
       "box": {
-        "x": 135,
-        "y": 87,
-        "w": 49,
-        "h": 12
+        "x": 133,
+        "y": 92,
+        "w": 51,
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
@@ -171,21 +171,12 @@
     }
   ],
   "axes": {
-    "ratios": [
-      1.66,
-      1.85,
-      2.39
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the title, premise and next step in the same reading sequence. Set the still and the practical details in distinct fields.",
+    "rule": "Keep the title against the premise. Preserve the format, request and reply order in each field and keep text clear of the picture.",
     "arrangements": [
       {
         "id": "poster-at-the-side",
         "name": "Picture beside the title",
-        "why": "Give a mostly vertical composition room to establish the film, with a lower rail for the practical fields.",
+        "why": "Use a tall still beside the opening pitch and gather the practical details under the still.",
         "layers": [
           {
             "id": "sheet-still",
@@ -193,52 +184,53 @@
               "x": 109,
               "y": 8,
               "w": 75,
-              "h": 49
+              "h": 53
             },
-            "aspect": 1.33
+            "aspect": 1.4,
+            "align": "right"
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 11,
-              "w": 91,
-              "h": 17
+              "y": 8,
+              "w": 95,
+              "h": 16
             }
           },
           {
             "id": "premise",
             "box": {
               "x": 8,
-              "y": 36,
-              "w": 94,
-              "h": 38
+              "y": 26,
+              "w": 95,
+              "h": 39
             }
           },
           {
             "id": "facts",
             "box": {
-              "x": 111,
-              "y": 63,
-              "w": 73,
-              "h": 12
+              "x": 109,
+              "y": 65,
+              "w": 75,
+              "h": 11
             }
           },
           {
             "id": "ask",
             "box": {
-              "x": 111,
-              "y": 77,
-              "w": 73,
+              "x": 109,
+              "y": 78,
+              "w": 75,
               "h": 11
             }
           },
           {
             "id": "contact",
             "box": {
-              "x": 111,
-              "y": 91,
-              "w": 73,
+              "x": 109,
+              "y": 92,
+              "w": 75,
               "h": 10
             }
           }
@@ -247,63 +239,63 @@
       {
         "id": "image-later",
         "name": "Title and pitch beside a half-page still",
-        "why": "Read the title, premise and request down one measure. Let the still take the other half of the sheet, with facts and contact directly beneath it.",
+        "why": "Hold the title and premise together next to a larger still. Keep the facts, request and reply together underneath both.",
         "layers": [
+          {
+            "id": "sheet-still",
+            "box": {
+              "x": 91,
+              "y": 8,
+              "w": 93,
+              "h": 64
+            },
+            "aspect": 1.51,
+            "align": "left",
+            "anchor": "top"
+          },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 19,
-              "w": 76,
-              "h": 17
+              "y": 14,
+              "w": 78,
+              "h": 22
             }
-          },
-          {
-            "id": "sheet-still",
-            "box": {
-              "x": 88,
-              "y": 8,
-              "w": 96,
-              "h": 63
-            },
-            "align": "left",
-            "anchor": "top",
-            "aspect": 1.66
           },
           {
             "id": "premise",
             "box": {
               "x": 8,
-              "y": 37,
-              "w": 76,
-              "h": 34
+              "y": 38,
+              "w": 78,
+              "h": 35
             }
           },
           {
             "id": "facts",
             "box": {
-              "x": 88,
-              "y": 76,
-              "w": 96,
-              "h": 9
+              "x": 8,
+              "y": 77,
+              "w": 48,
+              "h": 22
             }
           },
           {
             "id": "ask",
             "box": {
-              "x": 8,
-              "y": 75,
-              "w": 74,
-              "h": 18
+              "x": 60,
+              "y": 77,
+              "w": 64,
+              "h": 23
             }
           },
           {
             "id": "contact",
             "box": {
-              "x": 88,
-              "y": 88,
-              "w": 96,
-              "h": 12
+              "x": 132,
+              "y": 77,
+              "w": 52,
+              "h": 22
             }
           }
         ]
@@ -311,13 +303,25 @@
       {
         "id": "image-below-the-pitch",
         "name": "The picture follows the pitch",
-        "why": "Read the complete premise above the photo and keep the decision and contact in a narrow field beside it.",
+        "why": "Read the complete premise above the photo. Keep the practical details together in a narrow column beside the image.",
         "layers": [
+          {
+            "id": "sheet-still",
+            "box": {
+              "x": 8,
+              "y": 53,
+              "w": 108,
+              "h": 48
+            },
+            "aspect": 2.25,
+            "align": "left",
+            "anchor": "top"
+          },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 8,
+              "y": 6,
               "w": 176,
               "h": 16
             }
@@ -326,48 +330,36 @@
             "id": "premise",
             "box": {
               "x": 8,
-              "y": 28,
+              "y": 24,
               "w": 172,
-              "h": 19
+              "h": 24
             }
-          },
-          {
-            "id": "sheet-still",
-            "box": {
-              "x": 8,
-              "y": 50,
-              "w": 108,
-              "h": 49
-            },
-            "aspect": 1.85,
-            "anchor": "top",
-            "align": "left"
           },
           {
             "id": "facts",
             "box": {
-              "x": 127,
-              "y": 50,
-              "w": 57,
-              "h": 12
+              "x": 125,
+              "y": 54,
+              "w": 59,
+              "h": 13
             }
           },
           {
             "id": "ask",
             "box": {
-              "x": 127,
-              "y": 66,
-              "w": 57,
-              "h": 19
+              "x": 125,
+              "y": 69,
+              "w": 59,
+              "h": 16
             }
           },
           {
             "id": "contact",
             "box": {
-              "x": 127,
-              "y": 90,
-              "w": 57,
-              "h": 11
+              "x": 125,
+              "y": 89,
+              "w": 59,
+              "h": 12
             }
           }
         ]
@@ -375,62 +367,62 @@
       {
         "id": "image-left-with-full-pitch",
         "name": "Full pitch beside the picture",
-        "why": "Keep title, premise, and all three practical details in one column. Let the picture enter from the other edge.",
+        "why": "Keep the title, premise, facts, ask, and reply on one reading edge beside a large picture.",
         "layers": [
           {
             "id": "sheet-still",
             "box": {
-              "x": 0,
-              "y": 4,
-              "w": 107,
-              "h": 100
+              "x": 8,
+              "y": 9,
+              "w": 96,
+              "h": 86
             },
-            "aspect": 1.33,
+            "aspect": 1.19,
             "align": "left"
           },
           {
             "id": "film-title",
             "box": {
-              "x": 114,
-              "y": 8,
-              "w": 70,
-              "h": 17
+              "x": 112,
+              "y": 7,
+              "w": 72,
+              "h": 22
             }
           },
           {
             "id": "premise",
             "box": {
-              "x": 114,
-              "y": 28,
-              "w": 70,
-              "h": 38
-            }
-          },
-          {
-            "id": "ask",
-            "box": {
-              "x": 114,
-              "y": 69,
-              "w": 70,
-              "h": 14
+              "x": 112,
+              "y": 31,
+              "w": 72,
+              "h": 34
             }
           },
           {
             "id": "facts",
             "box": {
-              "x": 114,
-              "y": 85,
-              "w": 70,
-              "h": 8
+              "x": 112,
+              "y": 66,
+              "w": 72,
+              "h": 10
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 112,
+              "y": 78,
+              "w": 72,
+              "h": 12
             }
           },
           {
             "id": "contact",
             "box": {
-              "x": 114,
-              "y": 95,
-              "w": 70,
-              "h": 8
+              "x": 112,
+              "y": 93,
+              "w": 72,
+              "h": 10
             }
           }
         ]
@@ -438,26 +430,90 @@
       {
         "id": "image-with-a-full-width-ending",
         "name": "Story first, then the invitation",
-        "why": "Set the still beside the introduction and let the full-width ending carry the ask, the format and the contact.",
+        "why": "Set the still beside the introduction and follow with the format, complete invitation, and reply on a shared lower reading line.",
         "layers": [
           {
             "id": "sheet-still",
             "box": {
-              "x": 93,
+              "x": 91,
               "y": 7,
-              "w": 91,
-              "h": 60
+              "w": 93,
+              "h": 59
             },
-            "aspect": 1.66,
-            "align": "right",
+            "aspect": 1.59,
+            "anchor": "top",
+            "align": "right"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 78,
+              "h": 20
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 78,
+              "h": 36
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 43,
+              "h": 24
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 56,
+              "y": 75,
+              "w": 74,
+              "h": 24
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 137,
+              "y": 75,
+              "w": 47,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "low-pitch-after-the-still",
+        "name": "A still above a low pitch",
+        "why": "Give the image the broad opening, then hold the title and premise close in a low reading field. Keep the contact beside the ask.",
+        "layers": [
+          {
+            "id": "sheet-still",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 176,
+              "h": 42
+            },
+            "aspect": 3.19,
+            "align": "left",
             "anchor": "top"
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 79,
+              "y": 52,
+              "w": 114,
               "h": 16
             }
           },
@@ -465,36 +521,100 @@
             "id": "premise",
             "box": {
               "x": 8,
-              "y": 29,
-              "w": 76,
-              "h": 37
+              "y": 70,
+              "w": 114,
+              "h": 28
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 130,
+              "y": 72,
+              "w": 54,
+              "h": 10
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 130,
+              "y": 84,
+              "w": 54,
+              "h": 11
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 130,
+              "y": 97,
+              "w": 54,
+              "h": 9
+            }
+          }
+        ]
+      },
+      {
+        "id": "picture-beside-the-reply",
+        "name": "A separate picture below the pitch",
+        "why": "Keep the upper pitch wide and let the picture stand beside a practical reply field at the lower left.",
+        "layers": [
+          {
+            "id": "sheet-still",
+            "box": {
+              "x": 76,
+              "y": 47,
+              "w": 108,
+              "h": 54
+            },
+            "aspect": 2,
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 16
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 171,
+              "h": 21
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 8,
+              "y": 51,
+              "w": 61,
+              "h": 13
             }
           },
           {
             "id": "ask",
             "box": {
               "x": 8,
-              "y": 74,
-              "w": 73,
-              "h": 24
-            }
-          },
-          {
-            "id": "facts",
-            "box": {
-              "x": 90,
-              "y": 74,
-              "w": 43,
-              "h": 20
+              "y": 68,
+              "w": 61,
+              "h": 15
             }
           },
           {
             "id": "contact",
             "box": {
-              "x": 137,
-              "y": 74,
-              "w": 47,
-              "h": 20
+              "x": 8,
+              "y": 88,
+              "w": 61,
+              "h": 12
             }
           }
         ]

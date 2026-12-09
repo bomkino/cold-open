@@ -229,7 +229,7 @@
       {
         "id": "generous-premise",
         "name": "More room for the premise",
-        "why": "Give a longer synopsis a single measure beside a compact utility column. Make the address a separate final line.",
+        "why": "Give a longer premise a single measure. Set the format, request, and full reply address together on the same right-hand edge.",
         "layers": [
           {
             "id": "film-title",
@@ -245,44 +245,44 @@
             "box": {
               "x": 8,
               "y": 37,
-              "w": 124,
-              "h": 43
+              "w": 120,
+              "h": 52
             }
           },
           {
             "id": "rail",
             "box": {
-              "x": 138,
-              "y": 42,
+              "x": 130,
+              "y": 49,
               "w": 1,
-              "h": 45
+              "h": 47
             }
           },
           {
             "id": "facts",
             "box": {
-              "x": 145,
-              "y": 43,
-              "w": 39,
-              "h": 16
+              "x": 136,
+              "y": 52,
+              "w": 48,
+              "h": 13
             }
           },
           {
             "id": "ask",
             "box": {
-              "x": 145,
-              "y": 63,
-              "w": 39,
-              "h": 21
+              "x": 136,
+              "y": 67,
+              "w": 48,
+              "h": 16
             }
           },
           {
             "id": "contact",
             "box": {
-              "x": 8,
-              "y": 91,
-              "w": 176,
-              "h": 11
+              "x": 136,
+              "y": 85,
+              "w": 48,
+              "h": 13
             }
           }
         ]

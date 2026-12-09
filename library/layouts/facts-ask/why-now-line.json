@@ -98,10 +98,6 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
     "rule": "Keep the timing claim and its heading easy to read in either order. Use the rule to separate, introduce, or close the reading field.",
     "arrangements": [
       {
@@ -132,7 +128,7 @@
             "box": {
               "x": 8,
               "y": 30,
-              "w": 176,
+              "w": 97,
               "h": 1
             }
           }
@@ -210,32 +206,33 @@
       {
         "id": "condition-on-first-line",
         "name": "The reason arrives before its label",
-        "why": "Lead with the event or condition when it makes the connection to this moment clear on its own. Place the label after a long rule so it reads as a closing note.",
+        "why": "Let the condition arrive first. Put a short rule and its label together directly under the statement.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 88,
-              "w": 171,
-              "h": 14
+              "x": 18,
+              "y": 70,
+              "w": 113,
+              "h": 12
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 65
-            }
+              "x": 18,
+              "y": 13,
+              "w": 142,
+              "h": 46
+            },
+            "anchor": "bottom"
           },
           {
             "id": "timing-rule",
             "box": {
-              "x": 8,
-              "y": 81,
-              "w": 176,
+              "x": 18,
+              "y": 64,
+              "w": 49,
               "h": 1
             }
           }
@@ -250,26 +247,26 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
+              "y": 23,
               "w": 175,
-              "h": 19
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 36,
-              "y": 49,
+              "y": 46,
               "w": 148,
-              "h": 50
+              "h": 53
             }
           },
           {
             "id": "timing-rule",
             "box": {
               "x": 36,
-              "y": 44,
-              "w": 148,
+              "y": 41,
+              "w": 90,
               "h": 1
             }
           }
@@ -458,19 +455,19 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 12,
-              "y": 8,
-              "w": 173,
-              "h": 17
+              "x": 39,
+              "y": 41,
+              "w": 144,
+              "h": 13
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 39,
-              "y": 45,
+              "y": 57,
               "w": 144,
-              "h": 46
+              "h": 34
             },
             "anchor": "bottom"
           },
@@ -479,7 +476,7 @@
             "box": {
               "x": 39,
               "y": 96,
-              "w": 144,
+              "w": 64,
               "h": 1
             }
           }

@@ -175,13 +175,13 @@
       {
         "id": "heard-before-seen",
         "name": "Hear the cue before seeing its source",
-        "why": "Start on the paper and let the cue reach into the large frame where its source comes into view.",
+        "why": "Put the audible cue above the first visible part of its source. The paper holding the cue reaches into the picture edge as the pump comes into view.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 12,
+              "y": 9,
               "w": 125,
               "h": 12
             }
@@ -189,10 +189,10 @@
           {
             "id": "sound-place",
             "box": {
-              "x": 49,
-              "y": 28,
-              "w": 143,
-              "h": 75
+              "x": 53,
+              "y": 46,
+              "w": 139,
+              "h": 62
             },
             "aspect": 2.39,
             "align": "left",
@@ -206,20 +206,20 @@
             "id": "cue-paper",
             "box": {
               "x": 0,
-              "y": 55,
-              "w": 117,
-              "h": 53
+              "y": 23,
+              "w": 122,
+              "h": 32
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 59,
-              "w": 104,
-              "h": 36
+              "y": 28,
+              "w": 109,
+              "h": 27
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },

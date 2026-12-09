@@ -118,11 +118,7 @@
       false,
       true
     ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "Keep the context and reply on opposite margins and preserve the attribution with the reply.",
+    "rule": "Keep the reply bottom-aligned and place its source directly below it, even when a variant moves the reading field.",
     "arrangements": [
       {
         "id": "reply-near-the-foot",
@@ -176,9 +172,9 @@
             "id": "main-copy",
             "box": {
               "x": 86,
-              "y": 39,
+              "y": 35,
               "w": 98,
-              "h": 48
+              "h": 52
             }
           },
           {
@@ -195,34 +191,36 @@
       {
         "id": "reply-in-one-held-column",
         "name": "Read down one column",
-        "why": "Use one wide margin and a lower attribution where the reply has enough weight to stand alone.",
+        "why": "Read the context, reply, and credit from the same edge. Attach the credit to the last line of the reply.",
         "layers": [
           {
             "id": "reply-context",
             "box": {
               "x": 30,
-              "y": 10,
-              "w": 112,
-              "h": 34
+              "y": 13,
+              "w": 126,
+              "h": 25
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 30,
-              "y": 46,
+              "y": 42,
               "w": 140,
-              "h": 43
-            }
+              "h": 38
+            },
+            "align": "left"
           },
           {
             "id": "quote-credit",
             "box": {
               "x": 30,
-              "y": 90,
+              "y": 81,
               "w": 140,
-              "h": 12
-            }
+              "h": 10
+            },
+            "align": "left"
           }
         ]
       },
@@ -257,6 +255,42 @@
               "w": 118,
               "h": 12
             }
+          }
+        ]
+      },
+      {
+        "id": "reply-centered-with-its-source",
+        "name": "A centered reply with its source",
+        "why": "Give a self-contained line a shared center with its attribution while setting the context above both.",
+        "layers": [
+          {
+            "id": "reply-context",
+            "box": {
+              "x": 21,
+              "y": 9,
+              "w": 130,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 21,
+              "y": 37,
+              "w": 150,
+              "h": 46
+            },
+            "align": "center"
+          },
+          {
+            "id": "quote-credit",
+            "box": {
+              "x": 21,
+              "y": 84,
+              "w": 150,
+              "h": 11
+            },
+            "align": "center"
           }
         ]
       }

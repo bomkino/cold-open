@@ -91,7 +91,7 @@ try {
   await page.keyboard.press('Tab');
   const skip = await page.evaluate(() => document.activeElement?.getAttribute('href'));
   assert.equal(skip,'#main','First keyboard focus must give a way past the navigation.');
-  const writing = 'Title: After the Last Ferry\nLogline: A driver must answer one last call before the route closes.\nWorld: Empty salt flats beyond the stop.\nStory: She parks the bus and walks down the causeway.';
+  const writing = 'After the Last Ferry\n\nA driver must answer one last call before the route closes.\n\nWorld: Empty salt flats beyond the stop.\nStory: She parks the bus and walks down the causeway.';
   await page.locator('#start-copy').fill(writing);
   await page.getByRole('button',{name:'Build my deck'}).press('Enter');
   await page.waitForURL((url) => url.pathname === '/build/' && url.searchParams.get('from') === 'home');
@@ -100,6 +100,8 @@ try {
   await page.locator('#sort-writing').press('Enter');
   await page.locator('#assignments').waitFor({state:'visible'});
   assert.equal(await page.locator('#blocks > li').count(),4);
+  assert.equal(await page.locator('#blocks select').first().inputValue(),'cover');
+  assert.equal(await page.locator('#blocks .assignment-text').first().textContent(),'After the Last Ferry');
   await page.locator('#stills').selectOption('no');
   await page.getByRole('button',{name:/preview my deck/i}).press('Enter');
   await page.locator('#preview').waitFor({state:'visible'});
@@ -119,8 +121,9 @@ try {
   await inspector.getByRole('button', {name:'100%',exact:true}).press('Enter');
   const inspectSurface = inspector.getByRole('region', {name:'Slide preview'});
   assert.equal((await inspectSurface.locator('.co-slide').boundingBox()).width, 1920);
+  const inspectStart = await inspectSurface.evaluate((surface) => surface.scrollLeft);
   await inspectSurface.press('ArrowRight');
-  await page.waitForFunction(() => document.querySelector('.slide-inspector-viewport').scrollLeft > 0);
+  await page.waitForFunction((start) => document.querySelector('.slide-inspector-viewport').scrollLeft > start, inspectStart);
   await page.screenshot({path:`${artifact}/editor-mobile-native-inspector.jpg`,type:'jpeg',quality:86,animations:'disabled'});
   await page.keyboard.press('Escape');
   await inspector.waitFor({state:'hidden'});
@@ -130,8 +133,19 @@ try {
   const deck = await waiting;
   await deck.saveAs(`${artifact}/paste-from-home.pptx`);
   await exec('unzip',['-tqq',`${artifact}/paste-from-home.pptx`]);
+  const { stdout: coverXml } = await exec('unzip', ['-p', `${artifact}/paste-from-home.pptx`, 'ppt/slides/slide1.xml']);
+  const coverCopy = [...coverXml.matchAll(/<a:t(?:\s[^>]*)?>([^<]*)<\/a:t>/gu)].map(([, text]) => text).join(' ');
+  assert.match(coverCopy, /After the Last Ferry/u, 'The unlabeled title must reach the editable exported cover.');
   await page.screenshot({path:`${artifact}/editor-mobile-journey.jpg`,type:'jpeg',quality:86,animations:'disabled'});
   observations.push({journey:'Keyboard access, home paste, draft count, native slide inspection and PowerPoint download',slides:count,draftPages});
+  await page.locator('#stills').selectOption('yes');
+  await page.locator('#pictures').setInputFiles('library/images/the-pool-at-six/detail-pool-sock-and-block.jpg');
+  await page.getByText('1 picture ready.', {exact:true}).waitFor({state:'visible'});
+  await page.locator('#pages img[src^="blob:"]').first().waitFor({state:'visible'});
+  const localPictures = await page.locator('#pages img[src^="blob:"]').count();
+  assert.equal(localPictures,1,'A local picture should fill one frame in the deck.');
+  assert.ok(await page.locator('#pages .preview-note').count(),'Remaining picture frames should carry their stand-in label.');
+  observations.push({journey:'A local upload fills one frame privately while other frames use labeled stand-ins',localPictures});
   const scrim = await newProof(context, 'mobile scrim adjustment');
   await scrim.goto(`${origin}/scrim/`, {waitUntil:'networkidle'});
   const strength = scrim.getByRole('slider', {name:'Strength'});

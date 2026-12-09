@@ -137,7 +137,7 @@
             "box": {
               "x": 26,
               "y": 38,
-              "w": 145,
+              "w": 143,
               "h": 59
             }
           }
@@ -197,27 +197,27 @@
       },
       {
         "id": "a-note-with-a-standing-heading",
-        "name": "A letter beside its standing heading",
-        "why": "Keep the heading on the far edge beside the start of the letter. The separate measure gives the passage an uninterrupted reading column.",
+        "name": "An inset letter under its heading",
+        "why": "Set the heading and the opening sentence on the same reading edge. Inset the complete letter as a page someone can read straight through.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 140,
-              "y": 11,
-              "w": 44,
-              "h": 37
-            }
+              "x": 66,
+              "y": 12,
+              "w": 117,
+              "h": 12
+            },
+            "anchor": "bottom"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 11,
-              "w": 126,
-              "h": 94
-            },
-            "anchor": "top"
+              "x": 66,
+              "y": 28,
+              "w": 117,
+              "h": 73
+            }
           }
         ]
       },

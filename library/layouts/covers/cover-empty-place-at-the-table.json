@@ -87,29 +87,7 @@
     }
   ],
   "axes": {
-    "ratios": [
-      2.39,
-      2.526315789473684
-    ],
-    "focals": [
-      [
-        0.43,
-        0.5
-      ],
-      [
-        0.5,
-        0.59
-      ],
-      [
-        0.58,
-        0.6
-      ]
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Use the exact 48:19 aperture when the neighbors define the gap. Align the title optically to the visible chair and plate. Use the alternate field when the empty place falls elsewhere.",
+    "rule": "Preserve the true vacant place and its setting. Use a different aperture when it changes how the reader discovers the empty chair, plate, or neighbors.",
     "arrangements": [
       {
         "id": "unoccupied-place-named-first",
@@ -143,30 +121,196 @@
       {
         "id": "vacant-place-at-the-edge",
         "name": "The name beside the vacant place",
-        "why": "Use a composition where the vacant position is at the edge of the group. Place the name near that opening on the same level.",
+        "why": "Keep one neighbor and the actual place setting. Read the gap from the edge of the image before crossing into the title.",
         "layers": [
           {
             "id": "group-with-gap",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 94,
+              "w": 80,
               "h": 92
             },
             "align": "right",
             "anchor": "center",
-            "aspect": 1.66
+            "aspect": 1.66,
+            "focal": [
+              0.37,
+              0.63
+            ]
           },
           {
             "id": "film-title",
             "box": {
-              "x": 108,
+              "x": 94,
               "y": 17,
-              "w": 76,
+              "w": 90,
               "h": 73
             },
             "anchor": "center",
             "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "chair-and-plate-at-close-range",
+        "name": "The empty place at close range",
+        "why": "Isolate the empty chair, its plate, and the edge of a neighbor. The picture answers exactly which place the title holds.",
+        "layers": [
+          {
+            "id": "group-with-gap",
+            "box": {
+              "x": 36,
+              "y": 8,
+              "w": 120,
+              "h": 65
+            },
+            "align": "center",
+            "anchor": "center",
+            "aspect": 1.66,
+            "focal": [
+              0.49,
+              0.62
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 77,
+              "w": 176,
+              "h": 25
+            },
+            "anchor": "center",
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "both-neighbors-at-table-height",
+        "name": "Both neighbors at table height",
+        "why": "Use a shallow aperture when the angle of the shoulders and the plate are the evidence. Keep both people in view across the long cut.",
+        "layers": [
+          {
+            "id": "group-with-gap",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 176,
+              "h": 52
+            },
+            "align": "center",
+            "anchor": "center",
+            "aspect": 3.38,
+            "focal": [
+              0.49,
+              0.71
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 176,
+              "h": 27
+            },
+            "anchor": "center",
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "look-to-the-empty-setting",
+        "name": "The setting after the name",
+        "why": "Read the film title, then look to the vacant place inside a closer view that holds one neighbor beside it.",
+        "layers": [
+          {
+            "id": "group-with-gap",
+            "box": {
+              "x": 107,
+              "y": 11,
+              "w": 77,
+              "h": 86
+            },
+            "align": "left",
+            "anchor": "center",
+            "aspect": 1.52,
+            "focal": [
+              0.65,
+              0.62
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 93,
+              "h": 69
+            },
+            "anchor": "center",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "the-whole-table-after-a-pause",
+        "name": "A smaller view of the whole table",
+        "why": "Begin with the name on paper, then let a complete inset image reveal the vacancy between the two neighbors.",
+        "layers": [
+          {
+            "id": "group-with-gap",
+            "box": {
+              "x": 27,
+              "y": 47,
+              "w": 138,
+              "h": 54
+            },
+            "align": "center",
+            "anchor": "top",
+            "aspect": 2.526315789473684
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 176,
+              "h": 32
+            },
+            "anchor": "center",
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "both-neighbors-in-scope",
+        "name": "Both neighbors in a cinema aperture",
+        "why": "Frame the whole place in 2.39:1. Keep both people visible and align the name below the vacancy.",
+        "layers": [
+          {
+            "id": "group-with-gap",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 168,
+              "h": 68
+            },
+            "align": "center",
+            "anchor": "top",
+            "aspect": 2.39
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 176,
+              "h": 25
+            },
+            "align": "center",
+            "anchor": "center"
           }
         ]
       }

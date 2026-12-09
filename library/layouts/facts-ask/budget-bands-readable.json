@@ -6,7 +6,7 @@
   "purpose": "Put the current order of magnitude and the production plan it covers into one quick read.",
   "rationale": {
     "beat": "Name the current working budget band and its practical scope, including the costs that carry the estimate.",
-    "why_this_composition": "Three sides mark off the band without turning it into a quantitative graphic. The opening points directly to the production scope that gives the band meaning.",
+    "why_this_composition": "The band and its scope read as one small set of production facts. A modest rule connects their reading fields.",
     "use_when": "A reader needs the order of magnitude and the locations, crew needs, or production days it currently covers.",
     "avoid_when": "A detailed line budget needs its own page or attachment. Contradictory ranges need a decision and an explanation.",
     "teaches": "Name the working band first. State what the estimate covers and which meaningful costs the estimate carries.",
@@ -39,44 +39,20 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "A three-sided crop holds the estimate open at the edge where its production assumptions start.",
+  "soul": "The working budget band stays next to the work it is meant to cover.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
-      "id": "scope-top",
-      "box": {
-        "x": 8,
-        "y": 21,
-        "w": 88,
-        "h": 2
-      },
-      "shape": "rect",
-      "color": "accent"
-    },
-    {
-      "type": "shape",
       "id": "ledger-rule",
       "box": {
-        "x": 8,
-        "y": 21,
-        "w": 2,
-        "h": 59
+        "x": 84,
+        "y": 17,
+        "w": 1,
+        "h": 56
       },
       "shape": "rect",
-      "color": "accent"
-    },
-    {
-      "type": "shape",
-      "id": "scope-foot",
-      "box": {
-        "x": 8,
-        "y": 78,
-        "w": 88,
-        "h": 2
-      },
-      "shape": "rect",
-      "color": "accent"
+      "color": "rule"
     },
     {
       "type": "text",
@@ -85,9 +61,9 @@
       "role": "label",
       "color": "ink",
       "box": {
-        "x": 15,
-        "y": 29,
-        "w": 68,
+        "x": 12,
+        "y": 19,
+        "w": 66,
         "h": 8
       },
       "align": "left",
@@ -104,16 +80,16 @@
       "type": "text",
       "id": "working-band",
       "beat": "working-band",
-      "role": "display",
+      "role": "title",
       "color": "ink",
       "box": {
-        "x": 15,
-        "y": 40,
-        "w": 83,
-        "h": 33
+        "x": 12,
+        "y": 31,
+        "w": 69,
+        "h": 23
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 3,
@@ -129,10 +105,10 @@
       "role": "label",
       "color": "ink",
       "box": {
-        "x": 100,
-        "y": 29,
-        "w": 81,
-        "h": 9
+        "x": 92,
+        "y": 19,
+        "w": 87,
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
@@ -151,10 +127,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 100,
-        "y": 42,
-        "w": 84,
-        "h": 59
+        "x": 92,
+        "y": 31,
+        "w": 92,
+        "h": 68
       },
       "align": "left",
       "anchor": "top",
@@ -168,68 +144,37 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Let the band breathe inside an open frame. Keep the complete body outside its edges.",
+    "rule": "Set the estimate and the scope it covers in adjacent fields. Use a short divider to guide the read.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Scope below the band",
-        "why": "Read the working band at full width before the team reviews the scope.",
+        "name": "The scope follows the working band",
+        "why": "Keep the estimate and what it covers on one reading edge, divided by a short rule.",
         "layers": [
-          {
-            "id": "scope-top",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 176,
-              "h": 2
-            }
-          },
-          {
-            "id": "ledger-rule",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 2,
-              "h": 48
-            }
-          },
-          {
-            "id": "scope-foot",
-            "box": {
-              "x": 8,
-              "y": 55,
-              "w": 176,
-              "h": 2
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 17,
-              "y": 16,
-              "w": 150,
+              "x": 18,
+              "y": 13,
+              "w": 128,
               "h": 8
             }
           },
           {
             "id": "working-band",
             "box": {
-              "x": 17,
-              "y": 26,
-              "w": 159,
-              "h": 28
+              "x": 18,
+              "y": 24,
+              "w": 131,
+              "h": 15
             }
           },
           {
             "id": "scope-label",
             "box": {
               "x": 18,
-              "y": 63,
-              "w": 130,
+              "y": 49,
+              "w": 124,
               "h": 8
             }
           },
@@ -237,209 +182,155 @@
             "id": "main-copy",
             "box": {
               "x": 18,
-              "y": 73,
-              "w": 149,
-              "h": 29
+              "y": 60,
+              "w": 129,
+              "h": 42
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 18,
+              "y": 43,
+              "w": 49,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Band on a low line",
-        "why": "Give the scope the high reading line and frame the band under it.",
+        "name": "The estimate after the scope",
+        "why": "Give the scope a contained first read and keep the band directly below it as the decision.",
         "layers": [
-          {
-            "id": "scope-top",
-            "box": {
-              "x": 65,
-              "y": 59,
-              "w": 118,
-              "h": 2
-            }
-          },
-          {
-            "id": "ledger-rule",
-            "box": {
-              "x": 181,
-              "y": 59,
-              "w": 2,
-              "h": 43
-            }
-          },
-          {
-            "id": "scope-foot",
-            "box": {
-              "x": 65,
-              "y": 100,
-              "w": 118,
-              "h": 2
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 73,
-              "y": 64,
-              "w": 106,
+              "x": 34,
+              "y": 63,
+              "w": 145,
               "h": 8
             }
           },
           {
             "id": "working-band",
             "box": {
-              "x": 73,
+              "x": 34,
               "y": 74,
-              "w": 105,
-              "h": 27
+              "w": 139,
+              "h": 17
             }
           },
           {
             "id": "scope-label",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 142,
+              "x": 34,
+              "y": 16,
+              "w": 143,
               "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 20,
-              "w": 154,
-              "h": 37
+              "x": 34,
+              "y": 27,
+              "w": 142,
+              "h": 28
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 34,
+              "y": 58,
+              "w": 104,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Marked estimate",
-        "why": "Use a short bracket to identify the working estimate alongside the scope.",
+        "name": "The working band beside its scope",
+        "why": "Read the estimate in the left field and connect it to the facts in the adjacent field.",
         "layers": [
-          {
-            "id": "scope-top",
-            "box": {
-              "x": 8,
-              "y": 15,
-              "w": 20,
-              "h": 1
-            }
-          },
-          {
-            "id": "ledger-rule",
-            "box": {
-              "x": 8,
-              "y": 15,
-              "w": 1,
-              "h": 44
-            }
-          },
-          {
-            "id": "scope-foot",
-            "box": {
-              "x": 8,
-              "y": 58,
-              "w": 8,
-              "h": 1
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 17,
-              "y": 21,
-              "w": 75,
-              "h": 10
+              "x": 8,
+              "y": 22,
+              "w": 61,
+              "h": 8
             }
           },
           {
             "id": "working-band",
             "box": {
-              "x": 17,
+              "x": 8,
               "y": 34,
-              "w": 83,
-              "h": 47
+              "w": 63,
+              "h": 27
             }
           },
           {
             "id": "scope-label",
             "box": {
-              "x": 108,
-              "y": 16,
-              "w": 73,
-              "h": 10
+              "x": 81,
+              "y": 22,
+              "w": 101,
+              "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 108,
-              "y": 29,
-              "w": 74,
-              "h": 68
+              "x": 81,
+              "y": 34,
+              "w": 103,
+              "h": 63
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 73,
+              "y": 21,
+              "w": 1,
+              "h": 55
             }
           }
         ]
       },
       {
         "id": "short-frame",
-        "name": "Near the line items",
-        "why": "Use a shallow bracket in the upper right so the actual commentary reads first.",
+        "name": "The scope leads to the estimate",
+        "why": "Lead with the locations and costs, and keep the estimate beside them on the outside edge.",
         "layers": [
-          {
-            "id": "scope-top",
-            "box": {
-              "x": 98,
-              "y": 10,
-              "w": 86,
-              "h": 2
-            }
-          },
-          {
-            "id": "ledger-rule",
-            "box": {
-              "x": 182,
-              "y": 10,
-              "w": 2,
-              "h": 51
-            }
-          },
-          {
-            "id": "scope-foot",
-            "box": {
-              "x": 98,
-              "y": 59,
-              "w": 86,
-              "h": 2
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 106,
-              "y": 15,
-              "w": 72,
-              "h": 9
+              "x": 107,
+              "y": 21,
+              "w": 77,
+              "h": 8
             }
           },
           {
             "id": "working-band",
             "box": {
-              "x": 100,
-              "y": 26,
-              "w": 81,
-              "h": 33
+              "x": 107,
+              "y": 33,
+              "w": 74,
+              "h": 26
             }
           },
           {
             "id": "scope-label",
             "box": {
               "x": 8,
-              "y": 27,
-              "w": 85,
+              "y": 21,
+              "w": 83,
               "h": 8
             }
           },
@@ -447,79 +338,174 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 41,
+              "y": 33,
               "w": 84,
-              "h": 58
+              "h": 66
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 98,
+              "y": 20,
+              "w": 1,
+              "h": 47
             }
           }
         ]
       },
       {
         "id": "offset-scope",
-        "name": "Explanatory text drops below",
-        "why": "Keep the bracket high and open, including a full lower reading field for the explanation.",
+        "name": "The scope moves to its own line",
+        "why": "Keep the band prominent and let the scope continue below it on a slightly inset reading line.",
         "layers": [
-          {
-            "id": "scope-top",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 122,
-              "h": 2
-            }
-          },
-          {
-            "id": "ledger-rule",
-            "box": {
-              "x": 8,
-              "y": 9,
-              "w": 2,
-              "h": 44
-            }
-          },
-          {
-            "id": "scope-foot",
-            "box": {
-              "x": 8,
-              "y": 51,
-              "w": 122,
-              "h": 2
-            }
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 17,
-              "y": 14,
-              "w": 110,
+              "x": 9,
+              "y": 11,
+              "w": 154,
               "h": 8
             }
           },
           {
             "id": "working-band",
             "box": {
-              "x": 17,
-              "y": 23,
-              "w": 111,
-              "h": 28
+              "x": 9,
+              "y": 22,
+              "w": 152,
+              "h": 16
             }
           },
           {
             "id": "scope-label",
             "box": {
-              "x": 34,
-              "y": 59,
-              "w": 134,
+              "x": 43,
+              "y": 50,
+              "w": 140,
               "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 34,
-              "y": 69,
-              "w": 147,
-              "h": 33
+              "x": 43,
+              "y": 61,
+              "w": 141,
+              "h": 40
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 43,
+              "y": 45,
+              "w": 84,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-on-the-inside-line",
+        "name": "A budget note across one quiet field",
+        "why": "Keep the title with the working band and let the scope lead off a lower inset shared rule.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 52,
+              "y": 28,
+              "w": 131,
+              "h": 8
+            }
+          },
+          {
+            "id": "working-band",
+            "box": {
+              "x": 52,
+              "y": 40,
+              "w": 131,
+              "h": 17
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 52,
+              "y": 67,
+              "w": 128,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 52,
+              "y": 78,
+              "w": 130,
+              "h": 24
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 52,
+              "y": 62,
+              "w": 60,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-and-band-as-one-register",
+        "name": "Estimate and scope across a short baseline",
+        "why": "Use the top reading line for the estimate and keep its practical scope alongside at the same height.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 15,
+              "y": 10,
+              "w": 151,
+              "h": 8
+            }
+          },
+          {
+            "id": "working-band",
+            "box": {
+              "x": 15,
+              "y": 25,
+              "w": 82,
+              "h": 25
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 108,
+              "y": 25,
+              "w": 75,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 108,
+              "y": 37,
+              "w": 76,
+              "h": 59
+            }
+          },
+          {
+            "id": "ledger-rule",
+            "box": {
+              "x": 100,
+              "y": 25,
+              "w": 1,
+              "h": 60
             }
           }
         ]

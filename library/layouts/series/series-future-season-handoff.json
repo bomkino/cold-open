@@ -6,7 +6,7 @@
   "purpose": "Explain how later seasons inherit one unsettled responsibility or condition.",
   "rationale": {
     "beat": "The continuing premise changes because someone new has to carry the work, or it moves to a new place.",
-    "why_this_composition": "The future account begins at the far right of a short shared baseline. The left is reserved for the point of origin, at a smaller scale than the work the later season inherits.",
+    "why_this_composition": "The first-season condition leads from the left. The later season carries the same premise into a wider reading field.",
     "use_when": "Use when proposed later seasons have a specific change in authority, scope or place.",
     "avoid_when": "Use only the limited-series endpoint when the writing makes no further-series claim.",
     "pairs_with": [
@@ -60,7 +60,7 @@
       "id": "handoff-line",
       "box": {
         "x": 8,
-        "y": 47,
+        "y": 38,
         "w": 59,
         "h": 1
       },
@@ -75,9 +75,9 @@
       "color": "ink-muted",
       "box": {
         "x": 8,
-        "y": 53,
+        "y": 44,
         "w": 53,
-        "h": 34
+        "h": 44
       },
       "align": "left",
       "anchor": "top",
@@ -118,11 +118,7 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the first-season condition near the origin and the continuing account across the wider field.",
+    "rule": "Place the first-season condition above or to the left of the account of what happens later.",
     "arrangements": [
       {
         "id": "inheritance-and-return",
@@ -170,7 +166,7 @@
       {
         "id": "handoff-as-margin-note",
         "name": "An origin in the margin",
-        "why": "Keep the later season at the main reading origin and leave the first season’s condition visible beside it for reference.",
+        "why": "Begin with the first season’s unsettled condition at the left, then widen the reading measure for what follows.",
         "layers": [
           {
             "id": "page-heading",
@@ -184,28 +180,157 @@
           {
             "id": "future-progression",
             "box": {
-              "x": 8,
-              "y": 32,
-              "w": 114,
-              "h": 69
+              "x": 71,
+              "y": 47,
+              "w": 113,
+              "h": 55
             }
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 134,
-              "y": 33,
-              "w": 50,
+              "x": 16,
+              "y": 29,
+              "w": 48,
               "h": 1
             }
           },
           {
             "id": "point-of-origin",
             "box": {
-              "x": 134,
-              "y": 39,
-              "w": 50,
+              "x": 16,
+              "y": 33,
+              "w": 46,
+              "h": 50
+            }
+          }
+        ]
+      },
+      {
+        "id": "origin-opens-the-page",
+        "name": "Brief origin above the future",
+        "why": "Open with a short first-season condition and give what follows a deeper field beneath it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 151,
+              "h": 16
+            }
+          },
+          {
+            "id": "point-of-origin",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 124,
+              "h": 24
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 99,
+              "h": 1
+            }
+          },
+          {
+            "id": "future-progression",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 166,
               "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "late-season-turn",
+        "name": "Let the future begin further in",
+        "why": "Keep the first season’s condition on the usual reading edge and move the next chapter inward and down.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 153,
+              "h": 16
+            }
+          },
+          {
+            "id": "point-of-origin",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 125,
+              "h": 25
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 45,
+              "y": 56,
+              "w": 139,
+              "h": 1
+            }
+          },
+          {
+            "id": "future-progression",
+            "box": {
+              "x": 45,
+              "y": 61,
+              "w": 139,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-context-narrow-handoff",
+        "name": "A wide origin and a narrower handoff",
+        "why": "Keep the origin on one wide line of reading before turning to the next season in a narrower field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 22,
+              "y": 10,
+              "w": 160,
+              "h": 17
+            }
+          },
+          {
+            "id": "point-of-origin",
+            "box": {
+              "x": 22,
+              "y": 32,
+              "w": 158,
+              "h": 22
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 22,
+              "y": 57,
+              "w": 108,
+              "h": 1
+            }
+          },
+          {
+            "id": "future-progression",
+            "box": {
+              "x": 22,
+              "y": 62,
+              "w": 108,
+              "h": 42
             }
           }
         ]

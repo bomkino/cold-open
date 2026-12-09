@@ -98,11 +98,7 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the label and the main account on the same color field and give the recurring action a continuous measure.",
+    "rule": "Keep the returning action and the rest of the mechanism left-aligned in one continuous reading field.",
     "arrangements": [
       {
         "id": "reading-edge",
@@ -242,7 +238,7 @@
             "box": {
               "x": 8,
               "y": 10,
-              "w": 123,
+              "w": 128,
               "h": 90
             }
           },
@@ -251,7 +247,7 @@
             "box": {
               "x": 16,
               "y": 17,
-              "w": 107,
+              "w": 112,
               "h": 6
             },
             "anchor": "top"
@@ -261,8 +257,76 @@
             "box": {
               "x": 16,
               "y": 26,
-              "w": 107,
+              "w": 112,
               "h": 68
+            }
+          }
+        ]
+      },
+      {
+        "id": "routine-in-a-lower-field",
+        "name": "The routine on a low field",
+        "why": "Keep the setup and its disruption on a continuous left edge lower on the page when the deck needs a slower entry.",
+        "layers": [
+          {
+            "id": "engine-rule",
+            "box": {
+              "x": 0,
+              "y": 29,
+              "w": 192,
+              "h": 79
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 166,
+              "h": 6
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 44,
+              "w": 166,
+              "h": 58
+            }
+          }
+        ]
+      },
+      {
+        "id": "routine-in-an-outer-field",
+        "name": "The weekly setup in a right inset",
+        "why": "Keep the complete account in a left-aligned field moved away from the binding edge.",
+        "layers": [
+          {
+            "id": "engine-rule",
+            "box": {
+              "x": 70,
+              "y": 12,
+              "w": 114,
+              "h": 88
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 77,
+              "y": 19,
+              "w": 100,
+              "h": 6
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 77,
+              "y": 28,
+              "w": 100,
+              "h": 66
             }
           }
         ]

@@ -140,7 +140,7 @@
       {
         "id": "wants-across-the-center",
         "name": "Wants across the center",
-        "why": "Face the two positions toward a common line when the instructions are concise and the disagreement is the first thing to see.",
+        "why": "Bring the two short positions to one seam. Keep the short rule beside the lines where the disagreement is read.",
         "layers": [
           {
             "id": "page-heading",
@@ -154,42 +154,42 @@
           {
             "id": "first-start",
             "box": {
-              "x": 91,
-              "y": 34,
+              "x": 96,
+              "y": 41,
               "w": 1,
-              "h": 62
+              "h": 10
             }
           },
           {
             "id": "second-start",
             "box": {
-              "x": 100,
-              "y": 34,
+              "x": 96,
+              "y": 51,
               "w": 1,
-              "h": 62
+              "h": 10
             }
           },
           {
             "id": "first-want",
             "box": {
-              "x": 8,
-              "y": 32,
-              "w": 80,
-              "h": 66
+              "x": 30,
+              "y": 41,
+              "w": 62,
+              "h": 59
             },
             "align": "right",
-            "anchor": "center"
+            "anchor": "top"
           },
           {
             "id": "second-want",
             "box": {
-              "x": 104,
-              "y": 32,
-              "w": 80,
-              "h": 66
+              "x": 100,
+              "y": 41,
+              "w": 62,
+              "h": 59
             },
             "align": "left",
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },

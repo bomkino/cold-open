@@ -7,3 +7,13 @@ The first critic scored edges 4, rhythm 3, type 2.5, finish 3, soul 2 and whole 
 The gallery now picks film-specific images and avoids duplicate frames within each preview. Type cards use the two actual faces. The mobile Font pair control spans the available width. Selecting no stills uses a text-only cover and marks the procedural picture stand-ins. The extra home navigation band was removed.
 
 The home now links to all eight fictional decks. A first wall-size review passed three covers and gave five specific changes. The revised set spreads the fabric on Juniper’s page, gives the title the place setting on Course, uses reading edges from a switchboard and a ledger, and opens Window on the clerk trying to fit a piano in a desk drawer. The next critic passed five covers. Carbon needs the disputed duplicate, Night needs a clear domestic interruption, and Tide needs a passenger making the journey. The browser harness verifies each deck’s cover layout and all its exact asset IDs. The contact is made from 1920 × 1080 browser proofs. [Eight browser covers](sample-covers.jpg)
+
+## Phone inspection and draft export
+
+The phone review found preview type at roughly 5.5 px and four of eight exported pages with writing prompts. Build and Layouts now open the same composed slide in a keyboard-accessible inspector with Fit and native-size views. Arrow keys pan the native view. Close and Escape return focus to the page that opened it. Build opens at the preview controls, shows how many pages still contain writing prompts and names both exports as drafts while those prompts remain.
+
+Scrim places the live picture above the controls at phone widths and keeps it beside the active strength slider while the reader scrolls. The displayed strength updates with the picture. At 390 px the checked view held a 350 × 197 px picture and the slider together.
+
+The revised build passed 128 tests, nine routes at four widths, 193 local links, the eight raw-paste journeys, and the real keyboard path from a phone-sized preview to native PowerPoint. The sample PDF has 24 pages at 1440 × 810 pt and selectable text. The eight full decks use 182 original picture frames. The in-browser gallery proof found no fit or picture-contrast exceptions and no isolated final words across all 175 themed masters.
+
+The next keyboard proof pasted the unlabeled title “After the Last Ferry” and read those exact words back from the editable title slide in the downloaded PowerPoint. A separate local-picture action filled one frame and kept labeled abstract plates in the remaining frames. In 100% inspection, the first visible text starts in view. [Phone proofs](phone-check.jpg)

@@ -6,7 +6,7 @@
   "purpose": "Read known access and the remaining terms before reaching one practical field check.",
   "rationale": {
     "beat": "Keep provisional access precise and name the work that still has to happen.",
-    "why_this_composition": "The agreed terms start at the reading edge. A short mark sets off the pending work at a separate reading point without giving it the visual weight of the agreement.",
+    "why_this_composition": "The terms and conditions lead at a larger reading size. A short mark attaches the working check to the same area.",
     "use_when": "The text already distinguishes a meaningful permission or condition from one concise next check.",
     "avoid_when": "If a limit needs several clauses or extensive context, give it a full reading field in the permissions boundary.",
     "pairs_with": [
@@ -45,9 +45,9 @@
       "type": "shape",
       "id": "limit-rule",
       "box": {
-        "x": 117,
-        "y": 45,
-        "w": 13,
+        "x": 121,
+        "y": 35,
+        "w": 12,
         "h": 1
       },
       "shape": "rect",
@@ -61,8 +61,8 @@
       "color": "ink-muted",
       "box": {
         "x": 8,
-        "y": 15,
-        "w": 103,
+        "y": 14,
+        "w": 104,
         "h": 9
       },
       "align": "left",
@@ -83,9 +83,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 29,
-        "w": 84,
-        "h": 73
+        "y": 27,
+        "w": 104,
+        "h": 65
       },
       "align": "left",
       "anchor": "top",
@@ -101,13 +101,13 @@
       "type": "text",
       "id": "access-limit",
       "beat": "access-limits",
-      "role": "quote",
-      "color": "ink",
+      "role": "body",
+      "color": "ink-muted",
       "box": {
-        "x": 117,
-        "y": 49,
-        "w": 67,
-        "h": 53
+        "x": 121,
+        "y": 40,
+        "w": 63,
+        "h": 31
       },
       "align": "left",
       "anchor": "top",
@@ -125,165 +125,36 @@
       false,
       true
     ],
-    "rule": "Leave enough room for the exact terms. Keep the short mark close to the pending check.",
+    "rule": "Give the provisional terms the main reading position and keep the next check brief and close.",
     "arrangements": [
       {
         "id": "check-after-the-terms",
         "name": "Read down to the check",
-        "why": "Let longer permission terms take the full reading width, then set the next check apart at the foot.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 10
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 21,
-              "w": 176,
-              "h": 43
-            }
-          },
-          {
-            "id": "limit-rule",
-            "box": {
-              "x": 8,
-              "y": 67,
-              "w": 13,
-              "h": 1
-            }
-          },
-          {
-            "id": "access-limit",
-            "box": {
-              "x": 8,
-              "y": 72,
-              "w": 176,
-              "h": 32
-            }
-          }
-        ]
-      },
-      {
-        "id": "short-check-in-the-heading-band",
-        "name": "The next check in the heading band",
-        "why": "Set a passing next action near the label and give a longer block of qualifications the whole lower register.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 11,
-              "w": 59,
-              "h": 10
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 59,
-              "w": 176,
-              "h": 45
-            }
-          },
-          {
-            "id": "limit-rule",
-            "box": {
-              "x": 72,
-              "y": 11,
-              "w": 14,
-              "h": 1
-            }
-          },
-          {
-            "id": "access-limit",
-            "box": {
-              "x": 72,
-              "y": 16,
-              "w": 112,
-              "h": 40
-            }
-          }
-        ]
-      },
-      {
-        "id": "the-field-check-opens",
-        "name": "Open with the field check",
-        "why": "Begin with the specific check when the immediate priority is to confirm that the access can work.",
-        "layers": [
-          {
-            "id": "limit-rule",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 13,
-              "h": 1
-            }
-          },
-          {
-            "id": "access-limit",
-            "box": {
-              "x": 8,
-              "y": 13,
-              "w": 176,
-              "h": 32
-            }
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 51,
-              "w": 176,
-              "h": 10
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 65,
-              "w": 176,
-              "h": 40
-            }
-          }
-        ]
-      },
-      {
-        "id": "check-in-a-narrow-note",
-        "name": "A short note beside the permission",
-        "why": "Give the access terms their widest side-by-side measure and keep the short check in a narrow outer register.",
+        "why": "Put the terms first and the next check just below them.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 10,
-              "w": 112,
-              "h": 10
+              "w": 171,
+              "h": 9
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 27,
-              "w": 112,
-              "h": 74
+              "y": 23,
+              "w": 161,
+              "h": 33
             }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 129,
-              "y": 24,
+              "x": 8,
+              "y": 59,
               "w": 12,
               "h": 1
             }
@@ -291,53 +162,354 @@
           {
             "id": "access-limit",
             "box": {
-              "x": 129,
-              "y": 29,
-              "w": 55,
-              "h": 72
+              "x": 8,
+              "y": 63,
+              "w": 124,
+              "h": 32
             }
           }
         ]
       },
       {
-        "id": "both-questions-along-one-line",
-        "name": "Permission and check start together",
-        "why": "Put both factual jobs at one starting height. Give the check a wider measure when its phrasing matters.",
+        "id": "check-in-a-narrow-note",
+        "name": "Next check in the margin",
+        "why": "Keep the wide access statement first and place a quieter, shorter check in the margin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 12,
-              "w": 83,
-              "h": 10
+              "y": 10,
+              "w": 111,
+              "h": 9
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 83,
-              "h": 70
+              "y": 24,
+              "w": 112,
+              "h": 64
             }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 100,
-              "y": 29,
-              "w": 18,
+              "x": 130,
+              "y": 28,
+              "w": 12,
               "h": 1
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 100,
+              "x": 130,
+              "y": 33,
+              "w": 54,
+              "h": 55
+            }
+          }
+        ]
+      },
+      {
+        "id": "both-questions-along-one-line",
+        "name": "The terms and next check on one band",
+        "why": "Keep the primary terms at the left and mark the check in the neighboring field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 13,
+              "y": 15,
+              "w": 91,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 13,
+              "y": 29,
+              "w": 94,
+              "h": 63
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 118,
+              "y": 26,
+              "w": 11,
+              "h": 1
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 118,
+              "y": 31,
+              "w": 66,
+              "h": 55
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-permission",
+        "name": "An inset permission note",
+        "why": "Inset the exact terms and keep the remaining check close beneath them.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 27,
+              "y": 18,
+              "w": 148,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 27,
+              "y": 31,
+              "w": 147,
+              "h": 33
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 27,
+              "y": 68,
+              "w": 12,
+              "h": 1
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 27,
+              "y": 72,
+              "w": 133,
+              "h": 27
+            }
+          }
+        ]
+      },
+      {
+        "id": "check-at-the-return",
+        "name": "Follow-up beneath the same return",
+        "why": "Give the agreement a broad measure, then place its related field check below and to the side.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 172,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 157,
+              "h": 32
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 25,
+              "y": 62,
+              "w": 12,
+              "h": 1
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 25,
+              "y": 66,
+              "w": 152,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "permission-on-one-side",
+        "name": "Permission on a single reading line",
+        "why": "Keep the agreement and its close follow-up in the same reading column with generous room at the side.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 10,
+              "w": 129,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 24,
+              "w": 120,
+              "h": 45
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 18,
+              "y": 72,
+              "w": 11,
+              "h": 1
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 18,
+              "y": 76,
+              "w": 119,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "permission-then-the-walk",
+        "name": "Permission and the field visit",
+        "why": "Put the terms at the larger size and keep the specific check a step below on the facing side.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 108,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 107,
+              "h": 65
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 127,
+              "y": 48,
+              "w": 12,
+              "h": 1
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 127,
+              "y": 53,
+              "w": 57,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "access-on-the-right",
+        "name": "An outer permission column",
+        "why": "Keep both facts on their own steady return to the right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 69,
+              "y": 12,
+              "w": 107,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 69,
+              "y": 25,
+              "w": 111,
+              "h": 42
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 69,
+              "y": 70,
+              "w": 11,
+              "h": 1
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 69,
+              "y": 74,
+              "w": 112,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "working-check-at-the-table",
+        "name": "A briefing lower on the slide",
+        "why": "Group the permissions and the check at the lower reading position.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
               "y": 34,
-              "w": 84,
-              "h": 70
+              "w": 113,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 112,
+              "h": 55
+            }
+          },
+          {
+            "id": "limit-rule",
+            "box": {
+              "x": 130,
+              "y": 54,
+              "w": 11,
+              "h": 1
+            }
+          },
+          {
+            "id": "access-limit",
+            "box": {
+              "x": 130,
+              "y": 59,
+              "w": 54,
+              "h": 39
             }
           }
         ]

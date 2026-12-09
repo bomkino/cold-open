@@ -6,7 +6,7 @@
   "purpose": "List the real section names like stops along a route.",
   "rationale": {
     "beat": "Use on a longer pitch where people will need to find parts again.",
-    "why_this_composition": "The section names each take their own line on the large reading field. The smaller index title sits at an edge of it like the naming on a film program.",
+    "why_this_composition": "The Contents label introduces the list on the same reading edge. Each section keeps its own line so readers can scan the order.",
     "use_when": "Use on a longer pitch where people will need to find parts again.",
     "avoid_when": "Avoid an index that stays stale after you reorder or remove a slide.",
     "pairs_with": [
@@ -44,25 +44,25 @@
       "type": "shape",
       "id": "contents-marker",
       "box": {
-        "x": 0,
-        "y": 0,
-        "w": 52,
-        "h": 108
+        "x": 8,
+        "y": 15,
+        "w": 1,
+        "h": 75
       },
       "shape": "rect",
-      "color": "ink"
+      "color": "accent"
     },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "label",
-      "color": "paper",
+      "role": "subtitle",
+      "color": "ink",
       "box": {
-        "x": 8,
-        "y": 19,
-        "w": 37,
-        "h": 9
+        "x": 15,
+        "y": 22,
+        "w": 154,
+        "h": 6
       },
       "align": "left",
       "anchor": "top",
@@ -81,10 +81,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 67,
-        "y": 15,
-        "w": 117,
-        "h": 84
+        "x": 15,
+        "y": 29,
+        "w": 161,
+        "h": 71
       },
       "align": "left",
       "anchor": "top",
@@ -98,179 +98,247 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the title in its contrasting field and leave one clear baseline for each destination.",
+    "rule": "Keep Contents and the list together. Put the label first and keep the section names in their original order.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Index after the top bar",
-        "why": "Use a continuous edge when the index follows a direct, type-led cover.",
+        "name": "An index on the upper edge",
+        "why": "Introduce the section names high in the reading field, just below the Contents label.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 9,
-              "y": 8,
-              "w": 160,
-              "h": 9
-            }
-          },
           {
             "id": "contents-marker",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 192,
-              "h": 23
+              "x": 27,
+              "y": 6,
+              "w": 88,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 27,
+              "y": 9,
+              "w": 157,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 9,
-              "y": 31,
-              "w": 175,
-              "h": 69
+              "x": 27,
+              "y": 17,
+              "w": 157,
+              "h": 83
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Index like a bookplate",
-        "why": "Inset the narrow title field and give the complete list its own reading margin.",
+        "name": "An inset contents column",
+        "why": "Draw the label and list onto one inset reading edge, with the first section immediately below.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 14,
-              "y": 21,
-              "w": 38,
-              "h": 9
-            }
-          },
           {
             "id": "contents-marker",
             "box": {
-              "x": 8,
-              "y": 14,
-              "w": 52,
-              "h": 80
+              "x": 50,
+              "y": 12,
+              "w": 92,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 50,
+              "y": 22,
+              "w": 133,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 72,
-              "y": 14,
-              "w": 111,
-              "h": 82
+              "x": 50,
+              "y": 29,
+              "w": 133,
+              "h": 70
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Take the low route",
-        "why": "Open with the list and let the index title sit near its last stop.",
+        "name": "The list at the far side",
+        "why": "Move the complete contents group across the page. Keep the label aligned with its first line and the mark beside both.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 84,
-              "w": 34,
-              "h": 9
-            }
-          },
           {
             "id": "contents-marker",
             "box": {
-              "x": 0,
-              "y": 65,
-              "w": 49,
-              "h": 43
+              "x": 110,
+              "y": 8,
+              "w": 2,
+              "h": 77
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 117,
+              "y": 9,
+              "w": 67,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 62,
-              "y": 16,
-              "w": 122,
-              "h": 82
-            }
-          }
-        ]
-      },
-      {
-        "id": "side-label",
-        "name": "Wide quiet field",
-        "why": "A narrow contrasting edge lets longer section names use the whole rhythm of the right field.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 15,
-              "w": 28,
-              "h": 9
-            }
-          },
-          {
-            "id": "contents-marker",
-            "box": {
-              "x": 0,
-              "y": 0,
-              "w": 41,
-              "h": 108
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 54,
-              "y": 15,
-              "w": 130,
+              "x": 117,
+              "y": 17,
+              "w": 67,
               "h": 84
             }
           }
         ]
       },
       {
-        "id": "bottom-imprint",
-        "name": "Index with a colophon",
-        "why": "Use the imprint at the foot to mark the pause before the first section.",
+        "id": "side-label",
+        "name": "A label next to the opening section",
+        "why": "Keep a small label beside the first destination, with one upright rule marking the transition to the list.",
         "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 12,
-              "y": 91,
-              "w": 155,
-              "h": 9
-            }
-          },
           {
             "id": "contents-marker",
             "box": {
-              "x": 0,
-              "y": 83,
-              "w": 192,
-              "h": 25
+              "x": 37,
+              "y": 23,
+              "w": 1,
+              "h": 49
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 27,
+              "h": 6
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 12,
-              "y": 9,
-              "w": 168,
-              "h": 71
+              "x": 42,
+              "y": 21,
+              "w": 142,
+              "h": 80
             }
+          }
+        ]
+      },
+      {
+        "id": "bottom-imprint",
+        "name": "A low, compact index",
+        "why": "Put the label and all section names together in the lower reading field.",
+        "layers": [
+          {
+            "id": "contents-marker",
+            "box": {
+              "x": 27,
+              "y": 39,
+              "w": 58,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 27,
+              "y": 33,
+              "w": 148,
+              "h": 6
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 27,
+              "y": 42,
+              "w": 148,
+              "h": 60
+            }
+          }
+        ]
+      },
+      {
+        "id": "centered-index",
+        "name": "The contents on one center line",
+        "why": "Center the label, the small rule and the names of the sections so the whole index reads together.",
+        "layers": [
+          {
+            "id": "contents-marker",
+            "box": {
+              "x": 68,
+              "y": 24,
+              "w": 56,
+              "h": 1
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 176,
+              "h": 6
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 28,
+              "w": 164,
+              "h": 73
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "right-edge-index",
+        "name": "A right-aligned index",
+        "why": "Keep the label and list flush to the same right edge, with the first section directly below.",
+        "layers": [
+          {
+            "id": "contents-marker",
+            "box": {
+              "x": 129,
+              "y": 31,
+              "w": 55,
+              "h": 2
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 176,
+              "h": 6
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 176,
+              "h": 66
+            },
+            "align": "right"
           }
         ]
       }

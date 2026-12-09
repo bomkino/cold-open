@@ -1,4 +1,4 @@
-import { mkdir, stat, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import { basename } from 'node:path';
 import { chromium } from 'playwright';
 import { contrast } from '../src/color/index.ts';
@@ -231,12 +231,13 @@ async function main() {
   await Promise.all([mkdir(root, { recursive: true }), mkdir(output, { recursive: true })]);
   const browser = await chromium.launch({ headless: true });
   try {
-    const page = await browser.newPage();
-    await routeAssets(page);
+    const context = await browser.newContext({ viewport: { width: library.canvas.width, height: library.canvas.height } });
+    await routeAssets(context);
+    const sheetPage = await context.newPage();
     const findings = [];
+    const sheets = new Set();
     const passes = projectStyles ? ['gallery'] : argument === 'variants' ? ['day'] : ['day', 'night'];
     for (const pass of passes) {
-      await page.setViewportSize({ width: library.canvas.width, height: library.canvas.height });
       const images = [];
       for (const layout of layouts) {
         const masterId = layout.id.split('.')[0];
@@ -255,45 +256,57 @@ async function main() {
         const rendered = fitSlide(slide, metrics);
         const proof = projectStyles ? slide : rendered.slide;
         const file = `${root}/${layout.id}-${pass}.png`;
-        await page.setContent(articleHtml(proof));
-        await settled(page);
-        await page.screenshot({ path: file, animations: 'disabled' });
-        const photoContrast = await pictureContrast(page, layout, proof);
-        const { overset, bodyWidows } = await page.locator('.co-copy').evaluateAll((slots) => {
-          const overset = [];
-          const bodyWidows = [];
-          for (const slot of slots) {
-            const id = slot.getAttribute('data-layer');
-            const box = slot.getBoundingClientRect();
-            const content = slot.firstElementChild;
-            if (content.scrollWidth > slot.clientWidth + 1 || content.getBoundingClientRect().height > box.height + 1) overset.push(id);
-            const node = content.firstChild;
-            if (slot.dataset.role !== 'body' || node?.nodeType !== Node.TEXT_NODE) continue;
-            const words = [...node.textContent.matchAll(/\S+/gu)].slice(-2);
-            if (words.length !== 2) continue;
-            const rows = words.map(({0:word,index}) => {
-              const range = document.createRange();
-              range.setStart(node,index);
-              range.setEnd(node,index + word.length);
-              return Array.from(range.getClientRects()).at(-1)?.top;
-            });
-            if (rows.every(Number.isFinite) && rows[1] - rows[0] > 2 && !node.textContent.slice(words[0].index,words[1].index).includes('\n\n')) {
-              bodyWidows.push({ id, word: words[1][0] });
+        // Chromium can keep stale image tiles when replacing a proof in a reused page.
+        const page = await context.newPage();
+        try {
+          await page.setContent(articleHtml(proof));
+          await settled(page);
+          await page.screenshot({ path: file, animations: 'disabled' });
+          const photoContrast = await pictureContrast(page, layout, proof);
+          const { overset, bodyWidows } = await page.locator('.co-copy').evaluateAll((slots) => {
+            const overset = [];
+            const bodyWidows = [];
+            for (const slot of slots) {
+              const id = slot.getAttribute('data-layer');
+              const box = slot.getBoundingClientRect();
+              const content = slot.firstElementChild;
+              if (content.scrollWidth > slot.clientWidth + 1 || content.getBoundingClientRect().height > box.height + 1) overset.push(id);
+              const node = content.firstChild;
+              if (slot.dataset.role !== 'body' || node?.nodeType !== Node.TEXT_NODE) continue;
+              const text = node.textContent;
+              const words = [...text.matchAll(/\S+/gu)].slice(-2);
+              if (words.length !== 2) continue;
+              const rows = words.map((word) => {
+                const range = document.createRange();
+                range.setStart(node, word.index);
+                range.setEnd(node, word.index + word[0].length);
+                return Array.from(range.getClientRects()).at(-1)?.top;
+              });
+              const gap = text.slice(words[0].index + words[0][0].length, words[1].index);
+              if (rows.every(Number.isFinite) && rows[1] - rows[0] > 2 && !gap.includes('\n\n')) {
+                bodyWidows.push({ id, word: words[1][0] });
+              }
             }
-          }
-          return { overset, bodyWidows };
-        });
-        findings.push({ layout: layout.id, mode, film: sample.id, overset, bodyWidows, photoContrast,
-          measured: rendered.fit.filter((item) => !item.fits).map(({ id, overflowX, overflowY }) => ({ id, overflowX, overflowY })),
-          pictures: Object.values(art).map((asset) => asset?.file ?? null) });
+            return { overset, bodyWidows };
+          });
+          findings.push({ layout: layout.id, mode, film: sample.id, overset, bodyWidows, photoContrast,
+            measured: rendered.fit.filter((item) => !item.fits).map(({ id, overflowX, overflowY }) => ({ id, overflowX, overflowY })),
+            pictures: Object.values(art).map((asset) => asset?.file ?? null) });
+        } finally {
+          await page.close();
+        }
         images.push({ id: `${layout.id} / ${mode}`, file });
       }
       for (let index = 0; index < images.length; index += 12) {
-        await contactSheet(page, images.slice(index, index + 12), `${output}/${pass}-${String(index / 12 + 1).padStart(2, '0')}.jpg`);
+        const name = `${pass}-${String(index / 12 + 1).padStart(2, '0')}.jpg`;
+        await contactSheet(sheetPage, images.slice(index, index + 12), `${output}/${name}`);
+        sheets.add(name);
       }
       console.log(`Rendered ${images.length} at full size in ${pass}.`);
     }
     await writeFile(`${root}/review-data.json`, `${JSON.stringify(findings, null, 2)}\n`);
+    const stale = (await readdir(output)).filter((name) => /^(?:day|night|gallery)-\d+\.jpg$/u.test(name) && !sheets.has(name));
+    await Promise.all(stale.map((name) => rm(`${output}/${name}`, { force: true })));
     console.log(`${findings.filter((item) => item.overset.length || item.measured.length).length}/${findings.length} proofs reported text fit findings.`);
     console.log(`${findings.flatMap((item)=>item.photoContrast).filter(({ratio,minimum})=>ratio<minimum).length} picture text regions missed contrast.`);
     console.log(`${findings.flatMap((item) => item.bodyWidows).length} body slots end with a single word. See the review data.`);

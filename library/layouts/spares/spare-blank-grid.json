@@ -6,13 +6,13 @@
   "purpose": "Two low-contrast guides establish the outer reading edges.",
   "rationale": {
     "beat": "Use after the pitch for adding a purpose-built extra slide during editing.",
-    "why_this_composition": "Two low-contrast guides establish the outer reading edges. No invented heading or box label interferes with an edit.",
+    "why_this_composition": "Two guides establish the field for the added material. An editable placement note sits inside it and the removal note stays beneath.",
     "use_when": "Use after the pitch for adding a purpose-built extra slide during editing.",
     "avoid_when": "Avoid sending a blank grid as part of a pitch.",
     "pairs_with": [
       "divider-plain"
     ],
-    "teaches": "Use the pause where a section turns.",
+    "teaches": "Place the picture or note inside the marked field. Remove the guides and instructions before export.",
     "precedent": [
       "original"
     ]
@@ -36,7 +36,7 @@
   "tags": [
     "spares"
   ],
-  "soul": "The crop-free paper is ready for work without mistaking an empty frame for a broken asset.",
+  "soul": "The filmmaker can see the working area and how to leave it clean.",
   "background": "paper",
   "layers": [
     {
@@ -56,27 +56,71 @@
       "id": "template-bottom",
       "box": {
         "x": 8,
-        "y": 100,
+        "y": 85,
         "w": 176,
         "h": 1
       },
       "shape": "rect",
       "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "placement-guide",
+      "beat": "page-heading",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 12,
+        "y": 14,
+        "w": 168,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Place one still or a short block of text between the guides.",
+        "example": "Place one still or a short block of text between the guides.",
+        "caveat": "Choose a complete still or one concise piece of copy that belongs in this part of the deck."
+      }
+    },
+    {
+      "type": "text",
+      "id": "guide-removal",
+      "beat": "page-heading",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 93,
+        "w": 176,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Remove the guide lines and these notes before exporting.",
+        "example": "Remove the guide lines and these notes before exporting.",
+        "caveat": "Delete the guide lines and both instruction boxes after placing the material."
+      }
     }
   ],
   "axes": {
-    "rule": "Keep the two guide edges on the common page margins.",
+    "rule": "Put the placement cue between the guides and the export instruction beneath them.",
     "arrangements": [
       {
         "id": "reading-field-guides",
-        "name": "A narrow reading guide",
-        "why": "Mark only the useful beginning and ending of a reading area for extra material.",
+        "name": "An inset reading field",
+        "why": "An instructor can mark the beginning and ending of a generous reading area.",
         "layers": [
           {
             "id": "template-top",
             "box": {
               "x": 23,
-              "y": 12,
+              "y": 13,
               "w": 145,
               "h": 1
             }
@@ -85,23 +129,41 @@
             "id": "template-bottom",
             "box": {
               "x": 23,
-              "y": 97,
+              "y": 84,
               "w": 145,
               "h": 1
+            }
+          },
+          {
+            "id": "placement-guide",
+            "box": {
+              "x": 27,
+              "y": 19,
+              "w": 137,
+              "h": 13
+            }
+          },
+          {
+            "id": "guide-removal",
+            "box": {
+              "x": 23,
+              "y": 92,
+              "w": 145,
+              "h": 10
             }
           }
         ]
       },
       {
         "id": "image-field-guides",
-        "name": "A tall picture guide",
-        "why": "Give a future portrait or document a clear top and bottom without a stock placeholder.",
+        "name": "A tall picture field",
+        "why": "The vertical field leaves room to place a portrait or document and an instruction to remove the markers.",
         "layers": [
           {
             "id": "template-top",
             "box": {
               "x": 48,
-              "y": 9,
+              "y": 8,
               "w": 96,
               "h": 1
             }
@@ -110,25 +172,43 @@
             "id": "template-bottom",
             "box": {
               "x": 48,
-              "y": 101,
+              "y": 85,
               "w": 96,
               "h": 1
+            }
+          },
+          {
+            "id": "placement-guide",
+            "box": {
+              "x": 52,
+              "y": 14,
+              "w": 88,
+              "h": 14
+            }
+          },
+          {
+            "id": "guide-removal",
+            "box": {
+              "x": 48,
+              "y": 92,
+              "w": 96,
+              "h": 11
             }
           }
         ]
       },
       {
         "id": "open-left-rail",
-        "name": "Working left and right rails",
-        "why": "Use two long vertical guides to keep an added image and its caption at the same width.",
+        "name": "Two upright rails",
+        "why": "Keep the caption or still inside two long edges with both notes in their own places.",
         "layers": [
           {
             "id": "template-top",
             "box": {
-              "x": 28,
+              "x": 27,
               "y": 8,
               "w": 1,
-              "h": 92
+              "h": 78
             }
           },
           {
@@ -137,21 +217,39 @@
               "x": 164,
               "y": 8,
               "w": 1,
-              "h": 92
+              "h": 78
+            }
+          },
+          {
+            "id": "placement-guide",
+            "box": {
+              "x": 33,
+              "y": 14,
+              "w": 125,
+              "h": 15
+            }
+          },
+          {
+            "id": "guide-removal",
+            "box": {
+              "x": 27,
+              "y": 93,
+              "w": 138,
+              "h": 10
             }
           }
         ]
       },
       {
         "id": "wide-cinema-window",
-        "name": "Wide comparison strip",
-        "why": "Hold a centered opening for a cropped strip you want to read across.",
+        "name": "A wide field across the middle",
+        "why": "Reserve an open strip for a wide still or short piece of copy. Keep the removal instruction below it.",
         "layers": [
           {
             "id": "template-top",
             "box": {
               "x": 8,
-              "y": 24,
+              "y": 23,
               "w": 176,
               "h": 1
             }
@@ -160,24 +258,42 @@
             "id": "template-bottom",
             "box": {
               "x": 8,
-              "y": 81,
+              "y": 76,
               "w": 176,
               "h": 1
+            }
+          },
+          {
+            "id": "placement-guide",
+            "box": {
+              "x": 12,
+              "y": 28,
+              "w": 168,
+              "h": 12
+            }
+          },
+          {
+            "id": "guide-removal",
+            "box": {
+              "x": 8,
+              "y": 86,
+              "w": 176,
+              "h": 13
             }
           }
         ]
       },
       {
         "id": "small-document",
-        "name": "A single portrait-sized document",
-        "why": "Keep the document away from the center when the opposite field will hold a description.",
+        "name": "A document-size field at right",
+        "why": "Keep the working field beside an open margin for a description to be added later.",
         "layers": [
           {
             "id": "template-top",
             "box": {
               "x": 113,
-              "y": 10,
-              "w": 54,
+              "y": 8,
+              "w": 61,
               "h": 1
             }
           },
@@ -185,23 +301,41 @@
             "id": "template-bottom",
             "box": {
               "x": 113,
-              "y": 94,
-              "w": 54,
+              "y": 83,
+              "w": 61,
               "h": 1
+            }
+          },
+          {
+            "id": "placement-guide",
+            "box": {
+              "x": 116,
+              "y": 14,
+              "w": 55,
+              "h": 22
+            }
+          },
+          {
+            "id": "guide-removal",
+            "box": {
+              "x": 113,
+              "y": 91,
+              "w": 61,
+              "h": 15
             }
           }
         ]
       },
       {
         "id": "caption-led-guide",
-        "name": "The low return",
-        "why": "Leave a full upper field clear and give a late caption one steady measure.",
+        "name": "A low field for a short note",
+        "why": "Leave the upper page open for material already in the deck and mark the low caption field.",
         "layers": [
           {
             "id": "template-top",
             "box": {
               "x": 9,
-              "y": 76,
+              "y": 64,
               "w": 125,
               "h": 1
             }
@@ -210,17 +344,35 @@
             "id": "template-bottom",
             "box": {
               "x": 9,
-              "y": 99,
+              "y": 85,
               "w": 125,
               "h": 1
+            }
+          },
+          {
+            "id": "placement-guide",
+            "box": {
+              "x": 13,
+              "y": 69,
+              "w": 117,
+              "h": 13
+            }
+          },
+          {
+            "id": "guide-removal",
+            "box": {
+              "x": 9,
+              "y": 93,
+              "w": 171,
+              "h": 10
             }
           }
         ]
       },
       {
         "id": "narrow-start",
-        "name": "An inset reading strip",
-        "why": "Place dense notes along a narrow reading edge and leave the other side open for editing.",
+        "name": "A narrow working field at left",
+        "why": "Set a first reading edge for a short note or a still. Leave the right side open while working.",
         "layers": [
           {
             "id": "template-top",
@@ -235,9 +387,27 @@
             "id": "template-bottom",
             "box": {
               "x": 12,
-              "y": 91,
+              "y": 84,
               "w": 82,
               "h": 1
+            }
+          },
+          {
+            "id": "placement-guide",
+            "box": {
+              "x": 16,
+              "y": 23,
+              "w": 74,
+              "h": 15
+            }
+          },
+          {
+            "id": "guide-removal",
+            "box": {
+              "x": 12,
+              "y": 92,
+              "w": 115,
+              "h": 10
             }
           }
         ]

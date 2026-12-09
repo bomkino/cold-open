@@ -50,6 +50,18 @@ test('handles Markdown structure, document text, multibyte copy, and mixed line 
   checkSource(result);
 });
 
+test('an isolated title-case first line above prose can supply the cover', () => {
+  const title = 'A Pocket of Water';
+  const prose = 'A diver has one shift to clear the dock before the tide changes. She brings her brother to help.';
+  const result = copyIn(`\n  ${title}\n\n${prose}`);
+  assert.deepEqual(result.blocks.map(({ beat, text }) => [beat, text]), [['cover', title], ['story', prose]]);
+  checkSource(result);
+
+  assert.equal(copyIn(title).blocks[0].beat, 'story');
+  assert.equal(copyIn(`Working Notes\n\n${prose}`).blocks[0].beat, 'other-notes');
+  assert.equal(copyIn(`A diver walks to the dock.\n\n${prose}`).blocks[0].beat, 'story');
+});
+
 test('a Fountain interior retains scene headings, cues, and dialogue together', () => {
   const story = 'INT. STAIRWELL - NIGHT\n\nA boot moves.\n\nTHE WATCHER\n(quiet)\nWait for me.\n\nEXT. ROOF - DAWN\n\nIt opens.';
   const result = copyIn(`Title: Spindrift\nAuthor: The Filmmaker\n\n${story}\n\nTone: Icy light.`);

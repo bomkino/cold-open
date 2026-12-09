@@ -18,3 +18,5 @@ All eight films use original fictional imagery, with CC0 1.0 provenance in the m
 [Sample film stills, first group](sample-film-stills-1.jpg) · [Sample film stills, second group](sample-film-stills-2.jpg) · [Rendered openings](../site/openings/)
 
 Four new stills resolve specific source mismatches. Ludo waits on the same pool deck before the swim. At the hearing, Ula reads as Noll starts a third list. Mara crosses toward the plant-room threshold for the proposed valve test. A tissue edge lifts in the miniature sail test. The four native apertures are 1.85:1, 1.66:1, 2.39:1 and 1.85:1. All are original fictional scenes, with neutral surfaces and warmth from practical sources when visible. [Scene and material proofs](commission-story-craft.jpg)
+
+The Tide contact pair puts the two independent studies side by side. The caption describes each position and its visible water. A matched camera study is a separate commission.

@@ -372,35 +372,49 @@
       },
       {
         "id": "report-before-the-views",
-        "name": "Establish the moment first",
-        "why": "Give the shared time and action their own opening line, then compare the two views at equal scale.",
+        "name": "Read the action before the matched cut",
+        "why": "Read the shared action immediately above two same-size views. Keep the plate, the pass, and both gestures legible.",
         "layers": [
           {
             "id": "first-view",
             "box": {
-              "x": 8,
-              "y": 54,
-              "w": 82,
-              "h": 48
-            }
+              "x": 15,
+              "y": 49,
+              "w": 78,
+              "h": 47
+            },
+            "aspect": 1.66,
+            "align": "center",
+            "anchor": "top",
+            "focal": [
+              0.5,
+              0.5
+            ]
           },
           {
             "id": "other-view",
             "box": {
-              "x": 102,
-              "y": 54,
-              "w": 82,
-              "h": 48
-            }
+              "x": 99,
+              "y": 49,
+              "w": 78,
+              "h": 47
+            },
+            "aspect": 1.66,
+            "anchor": "top",
+            "focal": [
+              0.5,
+              0.5
+            ]
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
+              "x": 15,
               "y": 5,
-              "w": 176,
-              "h": 44
-            }
+              "w": 157,
+              "h": 43
+            },
+            "anchor": "bottom"
           }
         ]
       }

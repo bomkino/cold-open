@@ -91,11 +91,7 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep a single column and the plot intact.",
+    "rule": "Keep the heading near the opening line and use one left-aligned column for the whole plot.",
     "arrangements": [
       {
         "id": "reading-edge",
@@ -149,25 +145,100 @@
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "A synopsis near the outer edge",
+        "why": "Keep the title and the synopsis together at a shared start near the outer margin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
+              "x": 49,
+              "y": 15,
+              "w": 135,
+              "h": 14
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 49,
+              "y": 31,
+              "w": 135,
+              "h": 70
+            }
+          }
+        ]
+      },
+      {
+        "id": "synopsis-enters-low",
+        "name": "A later start for the synopsis",
+        "why": "Set the heading and the whole passage lower together when the page follows a dense sequence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 15,
+              "y": 35,
+              "w": 165,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 15,
+              "y": 51,
+              "w": 164,
+              "h": 51
+            }
+          }
+        ]
+      },
+      {
+        "id": "synopsis-in-a-longer-column",
+        "name": "A tall synopsis column",
+        "why": "Use a narrower measure when a continuous account needs more room down the page.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 12,
+              "w": 113,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 9,
+              "y": 29,
+              "w": 113,
+              "h": 73
+            }
+          }
+        ]
+      },
+      {
+        "id": "synopsis-at-the-center",
+        "name": "A synopsis in a central field",
+        "why": "Keep both the heading and the passage in an inset when the preceding pages use the outer edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 39,
+              "y": 27,
+              "w": 124,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 39,
+              "y": 43,
+              "w": 124,
+              "h": 59
             }
           }
         ]

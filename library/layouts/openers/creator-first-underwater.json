@@ -49,12 +49,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 12,
-        "w": 168,
+        "y": 24,
+        "w": 96,
         "h": 13
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
@@ -71,12 +71,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 36,
-        "w": 96,
-        "h": 61
+        "y": 40,
+        "w": 98,
+        "h": 57
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 42,
@@ -117,9 +117,9 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 168,
-              "h": 15
+              "y": 21,
+              "w": 75,
+              "h": 16
             }
           },
           {
@@ -136,9 +136,9 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 31,
-              "w": 73,
-              "h": 72
+              "y": 41,
+              "w": 75,
+              "h": 62
             }
           }
         ]
@@ -249,18 +249,18 @@
             "id": "page-heading",
             "box": {
               "x": 92,
-              "y": 12,
+              "y": 19,
               "w": 92,
-              "h": 17
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 92,
-              "y": 34,
+              "y": 38,
               "w": 92,
-              "h": 67
+              "h": 63
             }
           }
         ]
@@ -288,18 +288,18 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
+              "y": 22,
               "w": 83,
-              "h": 21
+              "h": 15
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 41,
+              "y": 42,
               "w": 82,
-              "h": 63
+              "h": 62
             }
           }
         ]
@@ -307,7 +307,7 @@
       {
         "id": "picture-with-a-margin",
         "name": "An inset view beside the heading",
-        "why": "Keep the edges of the still visible beside its heading, then let the author’s note read across a separate lower field.",
+        "why": "Keep the edges of the still visible above the note. Bring the heading down to the start of its broad reading field.",
         "layers": [
           {
             "id": "camera-point-of-view",
@@ -328,9 +328,9 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 19,
+              "y": 53,
               "w": 48,
-              "h": 42
+              "h": 15
             }
           },
           {

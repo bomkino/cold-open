@@ -246,36 +246,36 @@
       },
       {
         "id": "status-at-left",
-        "name": "Status beside a standing title",
-        "why": "Keep the paragraph long and open when the confirmation includes wording about permission or availability.",
+        "name": "Keep the status on the heading edge",
+        "why": "Set the heading and the confirmed status on one reading edge. A short mark beside them keeps the permission with the name when the page mirrors.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 16,
-              "y": 14,
-              "w": 52,
-              "h": 32
+              "x": 63,
+              "y": 23,
+              "w": 121,
+              "h": 15
             }
           },
           {
             "id": "cast-marker",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 7,
-              "h": 108
+              "x": 56,
+              "y": 23,
+              "w": 1,
+              "h": 31
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 76,
-              "y": 11,
-              "w": 108,
-              "h": 92
+              "x": 63,
+              "y": 44,
+              "w": 121,
+              "h": 57
             },
-            "anchor": "center"
+            "anchor": "top"
           }
         ]
       },

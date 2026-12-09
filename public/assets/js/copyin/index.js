@@ -97,6 +97,13 @@ function paragraph(source, lines, index) {
         end = lines[next].end;
     return source.slice(lines[index].start, end).trim();
 }
+function hasProseBelowTitle(source, lines, index) {
+    const following = lines.findIndex((line, position) => position > index && Boolean(line.text.trim()));
+    if (following < 0)
+        return false;
+    const prose = paragraph(source, lines, following);
+    return countWords(prose) >= 8 && /[.!?][”"’']?$/u.test(prose);
+}
 function unlabelled(text, start, isOpeningLine, isEarlyParagraph) {
     const words = countWords(text);
     if (isOpeningLine && words <= 14 && patternRules.cover.pattern.test(text) && !/[.!?]$/.test(text)) {
@@ -196,7 +203,11 @@ export function copyIn(source) {
             if (!active || note || !active.multiline) {
                 const opening = nonempty === 0 && text === lineText;
                 const early = !hasLogline && paragraphs <= 5 && line.start < 800;
-                next = unlabelled(text, line.start, opening, early);
+                const title = opening && !note && text.length <= 82 && patternRules.titleCaseCover.pattern.test(text) &&
+                    !patternRules.cover.pattern.test(text) && hasProseBelowTitle(source, lines, index);
+                next = title
+                    ? { ...patternRules.titleCaseCover, confidence: 0.76, start: line.start }
+                    : unlabelled(text, line.start, opening, early);
             }
         }
         if (next) {

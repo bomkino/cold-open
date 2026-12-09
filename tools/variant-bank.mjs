@@ -68,9 +68,9 @@ function paletteGate(library, layout) {
   return undefined;
 }
 
-async function localReviewPage(browser) {
-  const page = await browser.newPage();
-  await page.route(`${renderOrigin}/**`, async (route) => {
+async function localReviewContext(browser) {
+  const context = await browser.newContext();
+  await context.route(`${renderOrigin}/**`, async (route) => {
     const path = new URL(route.request().url()).pathname.slice(1);
     if (!/^(?:library|fonts)\/[\w./-]+$/u.test(path) || path.includes('..')) {
       await route.fulfill({ status: 404 });
@@ -78,50 +78,55 @@ async function localReviewPage(browser) {
     }
     await route.fulfill({ path });
   });
-  return page;
+  return context;
 }
 
-async function hashSlides(page, slides) {
+async function hashSlides(context, slides) {
   const output = [];
   for (let start = 0; start < slides.length; start += 64) {
     const batch = slides.slice(start, start + 64);
     const rows = Math.ceil(batch.length / thumb.columns);
-    await page.setViewportSize({ width: thumb.w * thumb.columns, height: thumb.h * rows });
-    const asset = (path) => `${renderOrigin}/${path}`;
-    const markup = batch.map((slide) => `<div class="tile">${renderSlide(slide, { assetUrl: asset })}</div>`).join('');
-    await page.setContent(`<!doctype html><html lang="en"><head><style>${fontStyles(batch,{ fontUrl:asset })}${slideStyles}
-      *{box-sizing:border-box}html,body{margin:0}body{display:grid;grid-template-columns:repeat(${thumb.columns},${thumb.w}px)}
-      .tile{width:${thumb.w}px;height:${thumb.h}px;overflow:hidden}.co-slide{transform:scale(${thumb.w / batch[0].width});transform-origin:left top}
-      </style></head><body>${markup}</body></html>`);
-    await settled(page);
-    const png = await page.screenshot();
-    const samples = await page.evaluate(async ({ png, count, thumb }) => {
-      const image = new Image();
-      image.src = `data:image/png;base64,${png}`;
-      await image.decode();
-      const canvas = document.createElement('canvas');
-      canvas.width = 16;
-      canvas.height = 16;
-      const ctx = canvas.getContext('2d', { willReadFrequently: true });
-      ctx.imageSmoothingQuality = 'high';
-      return Array.from({ length: count }, (_, index) => {
-        const x = index % thumb.columns * thumb.w;
-        const y = Math.floor(index / thumb.columns) * thumb.h;
-        ctx.drawImage(image, x, y, thumb.w, thumb.h, 0, 0, 16, 16);
-        const rgba = ctx.getImageData(0, 0, 16, 16).data;
-        return Array.from({ length: 256 }, (_, pixel) => {
-          const offset = 4 * pixel;
-          return rgba[offset] * .2126 + rgba[offset + 1] * .7152 + rgba[offset + 2] * .0722;
+    const page = await context.newPage();
+    try {
+      await page.setViewportSize({ width: thumb.w * thumb.columns, height: thumb.h * rows });
+      const asset = (path) => `${renderOrigin}/${path}`;
+      const markup = batch.map((slide) => `<div class="tile">${renderSlide(slide, { assetUrl: asset })}</div>`).join('');
+      await page.setContent(`<!doctype html><html lang="en"><head><style>${fontStyles(batch,{ fontUrl:asset })}${slideStyles}
+        *{box-sizing:border-box}html,body{margin:0}body{display:grid;grid-template-columns:repeat(${thumb.columns},${thumb.w}px)}
+        .tile{width:${thumb.w}px;height:${thumb.h}px;overflow:hidden}.co-slide{transform:scale(${thumb.w / batch[0].width});transform-origin:left top}
+        </style></head><body>${markup}</body></html>`);
+      await settled(page);
+      const png = await page.screenshot();
+      const samples = await page.evaluate(async ({ png, count, thumb }) => {
+        const image = new Image();
+        image.src = `data:image/png;base64,${png}`;
+        await image.decode();
+        const canvas = document.createElement('canvas');
+        canvas.width = 16;
+        canvas.height = 16;
+        const ctx = canvas.getContext('2d', { willReadFrequently: true });
+        ctx.imageSmoothingQuality = 'high';
+        return Array.from({ length: count }, (_, index) => {
+          const x = index % thumb.columns * thumb.w;
+          const y = Math.floor(index / thumb.columns) * thumb.h;
+          ctx.drawImage(image, x, y, thumb.w, thumb.h, 0, 0, 16, 16);
+          const rgba = ctx.getImageData(0, 0, 16, 16).data;
+          return Array.from({ length: 256 }, (_, pixel) => {
+            const offset = 4 * pixel;
+            return rgba[offset] * .2126 + rgba[offset + 1] * .7152 + rgba[offset + 2] * .0722;
+          });
         });
-      });
-    }, { png: png.toString('base64'), count: batch.length, thumb });
-    output.push(...samples.map((fine) => {
-      const coarse = Array.from({ length: 64 }, (_, i) => {
-        const k = (Math.floor(i / 8) * 16 + i % 8) * 2;
-        return (fine[k] + fine[k + 1] + fine[k + 16] + fine[k + 17]) / 4;
-      });
-      return { fine, hash: thumbnailHash(coarse) };
-    }));
+      }, { png: png.toString('base64'), count: batch.length, thumb });
+      output.push(...samples.map((fine) => {
+        const coarse = Array.from({ length: 64 }, (_, i) => {
+          const k = (Math.floor(i / 8) * 16 + i % 8) * 2;
+          return (fine[k] + fine[k + 1] + fine[k + 16] + fine[k + 17]) / 4;
+        });
+        return { fine, hash: thumbnailHash(coarse) };
+      }));
+    } finally {
+      await page.close();
+    }
   }
   return output;
 }
@@ -156,7 +161,7 @@ async function run() {
     film: asset.project ?? asset.id, width: asset.width ?? 832, height: asset.height ?? 468, alt: asset.description }));
   const stage = { x: 0, y: 0, w: library.canvas.width / library.grid.step, h: library.canvas.height / library.grid.step };
   const browser = await chromium.launch({ headless: true });
-  const page = await localReviewPage(browser);
+  const context = await localReviewContext(browser);
   const index = {};
   const audit = [];
   const cache = new Map();
@@ -185,7 +190,7 @@ async function run() {
       tested.sort((first, second) => second.score - first.score || first.choice.id.localeCompare(second.choice.id, 'en'));
       const toSlide = (layout) => makeSlide(library, { layout, mode, pair, palette, scale, copy: sampleCopy(layout, sample, example),
         pictures: selectArt(layout, sample, images, stills, master, example), plates });
-      const hashes = tested.length ? await hashSlides(page, [toSlide(master), ...tested.map(({ layout }) => toSlide(layout))]) : [];
+      const hashes = tested.length ? await hashSlides(context, [toSlide(master), ...tested.map(({ layout }) => toSlide(layout))]) : [];
       const distinct = [];
       const seen = hashes.length ? [{ id: master.id, signature: hashes[0] }] : [];
       const guidesOnly = master.layers.every(({ type }) => type === 'shape');

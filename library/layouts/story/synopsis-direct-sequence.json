@@ -122,11 +122,7 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the last action inside the color field.",
+    "rule": "Read the setup first. In side-by-side arrangements, the last action stays to the right and inside its color field.",
     "arrangements": [
       {
         "id": "left-spine",
@@ -189,7 +185,7 @@
             "id": "last-action",
             "box": {
               "x": 20,
-              "y": 80,
+              "y": 83,
               "w": 164,
               "h": 21
             }
@@ -403,6 +399,49 @@
               "h": 82
             },
             "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "last-action-in-an-inset",
+        "name": "The last action in an inset",
+        "why": "Hold the final action inside a separate inset when the earlier account needs the full left reading edge.",
+        "layers": [
+          {
+            "id": "closing-field",
+            "box": {
+              "x": 17,
+              "y": 62,
+              "w": 158,
+              "h": 39
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 10,
+              "w": 145,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 24,
+              "w": 155,
+              "h": 34
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 25,
+              "y": 71,
+              "w": 142,
+              "h": 24
+            }
           }
         ]
       }

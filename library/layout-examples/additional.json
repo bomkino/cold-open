@@ -47,7 +47,7 @@
     "sample": "the-pool-at-six",
     "copy": {
       "main-copy": {
-        "text": "In the dawn rehearsal, listen for the last valve turn from the plant room while Mara crosses the deck. If the crew can record the turn clearly, outline a feature about the people who return between shifts and budget for another morning at the pool."
+        "text": "In the dawn rehearsal, listen for the last valve turn from the plant room while Mara crosses the deck. If the crew can record the turn clearly, outline a feature about the people who return between shifts and budget for another morning at the pool."
       }
     }
   },
@@ -66,16 +66,19 @@
     "sample": "the-pool-at-six",
     "copy": {
       "press-title": {
-        "text": "The Pool at Six · Press example"
+        "text": "One last length at Brookstep"
       },
       "press-source": {
-        "text": "Publication and date pending"
+        "text": "Fictional pool bulletin"
       },
       "press-locator": {
-        "text": "Add a public citation"
+        "text": "May issue, page 4"
       },
       "main-copy": {
-        "text": "This example reserves a place for coverage of The Pool at Six. Add the actual outlet, date, and public link once the piece is published."
+        "text": "In this illustrative program note, the pool’s cleaner spends the end of her last shift giving her brother one last swim."
+      },
+      "page-heading": {
+        "text": "Illustrative press example"
       }
     }
   },
@@ -93,7 +96,14 @@
   },
   "spare-blank-grid": {
     "sample": "the-pool-at-six",
-    "copy": {}
+    "copy": {
+      "placement-guide": {
+        "text": "Place one still or a short block of text between the guides."
+      },
+      "guide-removal": {
+        "text": "Remove the guide lines and these notes before exporting."
+      }
+    }
   },
   "start-here-editing": {
     "sample": "the-pool-at-six",
@@ -233,7 +243,7 @@
     "sample": "night-shift-at-the-spare-sky",
     "copy": {
       "reply-context": {
-        "text": "Cera starts a message to the porch light across the missing ring and leaves it in the station log."
+        "text": "Cera starts a message to the porch light across the missing ring and leaves it in the station log."
       },
       "main-copy": {
         "text": "Leave the porch light on. I know where to look now."

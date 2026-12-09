@@ -3,10 +3,10 @@
   "family": "documentary",
   "name": "How participation works",
   "beat": "ethics",
-  "purpose": "Put the participant’s repeatable consent decision first and keep the other conditions in view beneath it.",
+  "purpose": "Give the repeatable consent decision and the participant’s other choices a shared reading area.",
   "rationale": {
     "beat": "Name the specific action that lets a participant decide again, then give the conditions around it.",
-    "why_this_composition": "The large line gives the participant’s decision the space it deserves. Below it, concrete conditions remain together and editable.",
+    "why_this_composition": "The main decision leads. Its companion field carries the exact choices close enough to read as part of the same process.",
     "use_when": "A consent, attribution, withdrawal, or archive-use process includes a clear decision the filmmaker can honor.",
     "avoid_when": "A working proposal needs the checks that are still pending. Keep individual permissions and restrictions specific.",
     "pairs_with": [
@@ -47,9 +47,9 @@
       "role": "label",
       "color": "ink",
       "box": {
-        "x": 17,
-        "y": 11,
-        "w": 158,
+        "x": 12,
+        "y": 16,
+        "w": 95,
         "h": 9
       },
       "align": "left",
@@ -71,10 +71,10 @@
       "align": "left",
       "anchor": "top",
       "box": {
-        "x": 17,
-        "y": 24,
-        "w": 162,
-        "h": 26
+        "x": 12,
+        "y": 29,
+        "w": 90,
+        "h": 55
       },
       "hideWhenEmpty": true,
       "teaching": {
@@ -92,10 +92,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 17,
-        "y": 54,
-        "w": 166,
-        "h": 49
+        "x": 110,
+        "y": 33,
+        "w": 74,
+        "h": 64
       },
       "align": "left",
       "anchor": "top",
@@ -109,16 +109,12 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the optional consent action foremost and the remaining conditions together below it.",
+    "rule": "Keep the optional action next to the participant’s conditions. Preserve the wording and order of the decisions.",
     "arrangements": [
       {
         "id": "reading-edge",
         "name": "Consent at the reading edge",
-        "why": "Read the action and conditions in one vertical register when the exact wording has to stay together.",
+        "why": "Follow the cue immediately with its related choices on the same left edge.",
         "layers": [
           {
             "id": "page-heading",
@@ -134,223 +130,152 @@
             "box": {
               "x": 8,
               "y": 21,
-              "w": 176,
-              "h": 27
+              "w": 170,
+              "h": 25
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 52,
-              "w": 174,
-              "h": 51
-            }
-          }
-        ]
-      },
-      {
-        "id": "inset-page",
-        "name": "An inset consent note",
-        "why": "Use wider side margins for a quieter action and the supporting conditions.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 26,
-              "y": 10,
-              "w": 151,
-              "h": 10
-            }
-          },
-          {
-            "id": "consent-action",
-            "box": {
-              "x": 26,
-              "y": 23,
-              "w": 151,
-              "h": 27
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 26,
-              "y": 54,
-              "w": 151,
-              "h": 48
-            }
-          }
-        ]
-      },
-      {
-        "id": "heading-rail",
-        "name": "Consent beside the section label",
-        "why": "Keep the administrative label quiet in the margin and place the action above its conditions.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 15,
-              "w": 42,
-              "h": 13
-            }
-          },
-          {
-            "id": "consent-action",
-            "box": {
-              "x": 55,
-              "y": 13,
-              "w": 128,
-              "h": 38
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 55,
-              "y": 55,
-              "w": 128,
-              "h": 49
-            }
-          }
-        ]
-      },
-      {
-        "id": "the-doorway",
-        "name": "Consent before the doorway",
-        "why": "Set the words near the entry edge and give the supporting conditions their own continuous lower field.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 174,
-              "h": 9
-            }
-          },
-          {
-            "id": "consent-action",
-            "box": {
-              "x": 8,
-              "y": 32,
-              "w": 169,
-              "h": 31
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 17,
-              "y": 67,
-              "w": 166,
-              "h": 37
-            }
-          }
-        ]
-      },
-      {
-        "id": "ask-again-center",
-        "name": "A centered decision",
-        "why": "Use the center for a short action that should be heard as a direct instruction.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 24,
-              "y": 7,
-              "w": 144,
-              "h": 9
-            },
-            "align": "center"
-          },
-          {
-            "id": "consent-action",
-            "box": {
-              "x": 13,
-              "y": 20,
-              "w": 166,
-              "h": 30
-            },
-            "align": "center"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 23,
-              "y": 54,
-              "w": 147,
-              "h": 49
-            }
-          }
-        ]
-      },
-      {
-        "id": "conditions-from-first-edge",
-        "name": "Action across the upper field",
-        "why": "Put the decision on the outer reading edge and keep the working conditions together below.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 76,
-              "h": 11
-            }
-          },
-          {
-            "id": "consent-action",
-            "box": {
-              "x": 45,
-              "y": 20,
-              "w": 139,
-              "h": 28
-            },
-            "align": "right"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 50,
-              "w": 166,
+              "y": 49,
+              "w": 165,
               "h": 54
             }
           }
         ]
       },
       {
-        "id": "long-conditions",
-        "name": "Wide conditions below the action",
-        "why": "Leave the conditions a full reading width when attribution and withdrawal both need qualifications.",
+        "id": "inset-page",
+        "name": "Consent with a closer return",
+        "why": "Read the cue and the other choices as one inset note.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 27,
+              "y": 16,
+              "w": 148,
+              "h": 10
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 27,
+              "y": 29,
+              "w": 152,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 27,
+              "y": 57,
+              "w": 143,
+              "h": 43
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-rail",
+        "name": "A separate title and one consent field",
+        "why": "Keep the section name quiet in the margin. Read the cue and conditions together beside it.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 6,
-              "w": 171,
+              "y": 15,
+              "w": 37,
+              "h": 10
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 50,
+              "y": 13,
+              "w": 134,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 50,
+              "y": 48,
+              "w": 134,
+              "h": 53
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-doorway",
+        "name": "A cue and its companion field",
+        "why": "Place the action at the entry and the choices beside it, on the same reading band.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 104,
               "h": 9
             }
           },
           {
             "id": "consent-action",
             "box": {
-              "x": 21,
-              "y": 18,
-              "w": 164,
-              "h": 26
+              "x": 8,
+              "y": 22,
+              "w": 97,
+              "h": 47
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 48,
-              "w": 173,
+              "x": 113,
+              "y": 27,
+              "w": 71,
+              "h": 71
+            }
+          }
+        ]
+      },
+      {
+        "id": "long-conditions",
+        "name": "Broad room for the conditions",
+        "why": "Give the participant’s complete conditions the lower reading width, just after the cue.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 13,
+              "y": 9,
+              "w": 168,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 13,
+              "y": 21,
+              "w": 169,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 13,
+              "y": 49,
+              "w": 170,
               "h": 56
             }
           }
@@ -358,69 +283,170 @@
       },
       {
         "id": "participant-first",
-        "name": "The action becomes the first line",
-        "why": "Let the actual decision open the page. The section label appears just before the working conditions.",
+        "name": "The participant decision leads",
+        "why": "Lead with the repeatable instruction and use the next line for the decisions it governs.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 47,
-              "w": 175,
+              "y": 10,
+              "w": 76,
               "h": 9
             }
-          },
-          {
-            "id": "consent-action",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 34
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 61,
-              "w": 176,
-              "h": 43
-            }
-          }
-        ]
-      },
-      {
-        "id": "quiet-at-the-edge",
-        "name": "A quiet outer label above the conditions",
-        "why": "Keep the decision and supporting record in separate registers when the producer needs to verify a specific restriction.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 131,
-              "y": 8,
-              "w": 53,
-              "h": 9
-            },
-            "align": "right"
           },
           {
             "id": "consent-action",
             "box": {
               "x": 8,
               "y": 22,
-              "w": 169,
-              "h": 26
+              "w": 168,
+              "h": 25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 31,
-              "y": 53,
-              "w": 153,
+              "x": 8,
+              "y": 50,
+              "w": 123,
               "h": 51
+            }
+          }
+        ]
+      },
+      {
+        "id": "quiet-at-the-edge",
+        "name": "The cue and its working choices",
+        "why": "Give the cue and the other consent choices two adjoining fields.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 20,
+              "y": 13,
+              "w": 92,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 20,
+              "y": 26,
+              "w": 84,
+              "h": 51
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 111,
+              "y": 29,
+              "w": 73,
+              "h": 69
+            }
+          }
+        ]
+      },
+      {
+        "id": "conditions-one-return",
+        "name": "Conditions together below the cue",
+        "why": "Keep the choices as one continuous field on the same inset return as the action.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 35,
+              "y": 10,
+              "w": 146,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 35,
+              "y": 22,
+              "w": 147,
+              "h": 30
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 35,
+              "y": 56,
+              "w": 143,
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "participant-at-the-table",
+        "name": "Consent briefing lower on the page",
+        "why": "Set the repeatable cue and the participant’s choices together at a lower reading height.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 93,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 98,
+              "h": 53
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 114,
+              "y": 45,
+              "w": 70,
+              "h": 57
+            }
+          }
+        ]
+      },
+      {
+        "id": "consent-in-the-outer-column",
+        "name": "A consent cue and conditions in one outer column",
+        "why": "Keep the cue and its conditions in a companion column on the right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 54,
+              "y": 10,
+              "w": 127,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 54,
+              "y": 23,
+              "w": 130,
+              "h": 29
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 54,
+              "y": 56,
+              "w": 126,
+              "h": 49
             }
           }
         ]

@@ -6,14 +6,14 @@
   "purpose": "Give published coverage or recognition an exact, usable citation and a fair account of what it means.",
   "rationale": {
     "beat": "Name a public item that mentions the work, with enough source detail for someone to find it.",
-    "why_this_composition": "The item title gets the upper type field. A citation line leads to a publication, date and locator. The explanatory copy sits beside them in a distinct reading area.",
+    "why_this_composition": "The headline, source, locator and contextual note follow on one edge. The item can be read and verified without crossing the page.",
     "use_when": "You can verify published coverage, a screening notice, an official selection or an award.",
     "avoid_when": "A tentative invitation needs a different description. A listing and an award need the terms used by the organization.",
     "pairs_with": [
       "previous-work-evidence",
       "appendix-with-room"
     ],
-    "teaches": "Transcribe the item title, publisher and date. Add a public URL or an issue and page number. State what the source actually says.",
+    "teaches": "Transcribe the item title, publisher and date. Give a retrievable locator, and keep the description of what was published with the citation.",
     "precedent": [
       "codex/PRECEDENTS.md#structure-and-copy",
       "references/README.md#reference-index"
@@ -49,9 +49,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 8,
+        "y": 10,
         "w": 176,
-        "h": 9
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
@@ -71,12 +71,12 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 21,
-        "w": 166,
-        "h": 34
+        "y": 20,
+        "w": 168,
+        "h": 28
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "bottom",
       "teaching": {
         "minWords": 1,
         "maxWords": 13,
@@ -90,8 +90,8 @@
       "id": "citation-seam",
       "box": {
         "x": 8,
-        "y": 59,
-        "w": 176,
+        "y": 67,
+        "w": 69,
         "h": 1
       },
       "shape": "rect",
@@ -105,9 +105,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 66,
-        "w": 77,
-        "h": 12
+        "y": 51,
+        "w": 168,
+        "h": 7
       },
       "align": "left",
       "anchor": "top",
@@ -127,9 +127,9 @@
       "color": "ink-muted",
       "box": {
         "x": 8,
-        "y": 82,
-        "w": 84,
-        "h": 14
+        "y": 59,
+        "w": 168,
+        "h": 7
       },
       "align": "left",
       "anchor": "top",
@@ -148,10 +148,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 99,
-        "y": 66,
-        "w": 84,
-        "h": 37
+        "x": 8,
+        "y": 72,
+        "w": 152,
+        "h": 29
       },
       "align": "left",
       "anchor": "top",
@@ -165,41 +165,37 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep source and locator together. The article title and contextual statement should stay distinct and independently readable.",
+    "rule": "Keep the headline, source, locator and note together on one reading edge. Put the publication detail close enough to verify the headline.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Full-width due credit",
-        "why": "Keep the citation on a readable foot line after a wide contextual response.",
+        "name": "A wide notice near the opening edge",
+        "why": "Read from the headline into a closely set citation. Put the note just below a short source rule.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 7,
+              "y": 5,
               "w": 176,
-              "h": 9
+              "h": 8
             }
           },
           {
             "id": "press-title",
             "box": {
               "x": 8,
-              "y": 19,
+              "y": 16,
               "w": 176,
-              "h": 32
+              "h": 27
             }
           },
           {
             "id": "citation-seam",
             "box": {
               "x": 8,
-              "y": 84,
-              "w": 176,
+              "y": 65,
+              "w": 56,
               "h": 1
             }
           },
@@ -207,87 +203,87 @@
             "id": "press-source",
             "box": {
               "x": 8,
-              "y": 89,
-              "w": 85,
-              "h": 14
+              "y": 46,
+              "w": 176,
+              "h": 8
             }
           },
           {
             "id": "press-locator",
             "box": {
-              "x": 96,
-              "y": 89,
-              "w": 88,
-              "h": 14
+              "x": 8,
+              "y": 55,
+              "w": 176,
+              "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 54,
-              "w": 158,
-              "h": 28
+              "y": 70,
+              "w": 176,
+              "h": 33
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Notice on a reading card",
-        "why": "Keep the notice inset and put the citation directly below the headline.",
+        "name": "Notice on an inset reading card",
+        "why": "Use a single wide inset edge for the headline and locator with room for the note immediately underneath.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 23,
-              "y": 8,
-              "w": 155,
-              "h": 9
+              "x": 26,
+              "y": 9,
+              "w": 145,
+              "h": 8
             }
           },
           {
             "id": "press-title",
             "box": {
-              "x": 23,
+              "x": 26,
               "y": 19,
-              "w": 152,
-              "h": 38
+              "w": 145,
+              "h": 30
             }
           },
           {
             "id": "citation-seam",
             "box": {
-              "x": 23,
-              "y": 70,
-              "w": 151,
+              "x": 26,
+              "y": 68,
+              "w": 88,
               "h": 1
             }
           },
           {
             "id": "press-source",
             "box": {
-              "x": 23,
-              "y": 57,
-              "w": 70,
-              "h": 12
+              "x": 26,
+              "y": 51,
+              "w": 145,
+              "h": 7
             }
           },
           {
             "id": "press-locator",
             "box": {
-              "x": 96,
-              "y": 57,
-              "w": 79,
-              "h": 12
+              "x": 26,
+              "y": 59,
+              "w": 145,
+              "h": 7
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 23,
-              "y": 75,
-              "w": 151,
+              "x": 26,
+              "y": 73,
+              "w": 145,
               "h": 28
             }
           }
@@ -295,93 +291,93 @@
       },
       {
         "id": "heading-rail",
-        "name": "Publisher in the reference margin",
-        "why": "Use a continuous side citation for a notice that needs qualifications.",
+        "name": "A notice in a narrow right field",
+        "why": "Hold the headline, citation and note on the same right-side reading edge, with a quiet field beside them.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 63,
-              "h": 12
+              "x": 76,
+              "y": 8,
+              "w": 108,
+              "h": 8
             }
           },
           {
             "id": "press-title",
             "box": {
-              "x": 77,
-              "y": 10,
-              "w": 106,
-              "h": 49
+              "x": 76,
+              "y": 18,
+              "w": 108,
+              "h": 33
             }
           },
           {
             "id": "citation-seam",
             "box": {
-              "x": 71,
-              "y": 9,
-              "w": 1,
-              "h": 91
+              "x": 76,
+              "y": 72,
+              "w": 65,
+              "h": 1
             }
           },
           {
             "id": "press-source",
             "box": {
-              "x": 8,
-              "y": 49,
-              "w": 61,
-              "h": 16
+              "x": 76,
+              "y": 54,
+              "w": 108,
+              "h": 7
             }
           },
           {
             "id": "press-locator",
             "box": {
-              "x": 8,
-              "y": 68,
-              "w": 61,
-              "h": 20
+              "x": 76,
+              "y": 62,
+              "w": 108,
+              "h": 8
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 77,
-              "y": 63,
-              "w": 106,
-              "h": 41
+              "x": 76,
+              "y": 76,
+              "w": 108,
+              "h": 26
             }
           }
         ]
       },
       {
         "id": "source-first",
-        "name": "Citation before the notice",
-        "why": "Make the verifiable source the reader’s first point after the section label.",
+        "name": "A citation compact enough to verify",
+        "why": "Keep a visible rule above the section label and put the source directly below the headline, followed by the note.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 60,
-              "h": 10
+              "y": 14,
+              "w": 176,
+              "h": 8
             }
           },
           {
             "id": "press-title",
             "box": {
               "x": 8,
-              "y": 27,
-              "w": 176,
-              "h": 40
+              "y": 24,
+              "w": 172,
+              "h": 28
             }
           },
           {
             "id": "citation-seam",
             "box": {
               "x": 8,
-              "y": 23,
+              "y": 9,
               "w": 176,
               "h": 1
             }
@@ -389,151 +385,222 @@
           {
             "id": "press-source",
             "box": {
-              "x": 70,
-              "y": 8,
-              "w": 51,
-              "h": 14
+              "x": 8,
+              "y": 55,
+              "w": 171,
+              "h": 7
             }
           },
           {
             "id": "press-locator",
             "box": {
-              "x": 123,
-              "y": 8,
-              "w": 61,
-              "h": 13
+              "x": 8,
+              "y": 63,
+              "w": 171,
+              "h": 7
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 70,
-              "w": 142,
-              "h": 33
+              "y": 73,
+              "w": 154,
+              "h": 30
             }
           }
         ]
       },
       {
         "id": "ending-the-notice",
-        "name": "Leave the published title last",
-        "why": "When context is essential, set out the relationship to this deck before the notice itself.",
+        "name": "A notice held low on the page",
+        "why": "Let the complete citation appear low together while the upper field stays quiet.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 7,
-              "w": 110,
-              "h": 10
+              "y": 25,
+              "w": 176,
+              "h": 8
             }
           },
           {
             "id": "press-title",
             "box": {
               "x": 8,
-              "y": 59,
-              "w": 175,
-              "h": 43
+              "y": 35,
+              "w": 176,
+              "h": 26
             }
           },
           {
             "id": "citation-seam",
             "box": {
               "x": 8,
-              "y": 56,
-              "w": 176,
+              "y": 79,
+              "w": 42,
               "h": 1
             }
           },
           {
             "id": "press-source",
             "box": {
-              "x": 123,
-              "y": 21,
-              "w": 61,
-              "h": 12
+              "x": 8,
+              "y": 63,
+              "w": 176,
+              "h": 7
             }
           },
           {
             "id": "press-locator",
             "box": {
-              "x": 123,
-              "y": 35,
-              "w": 61,
-              "h": 16
+              "x": 8,
+              "y": 71,
+              "w": 176,
+              "h": 7
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 20,
-              "w": 105,
-              "h": 33
+              "y": 83,
+              "w": 176,
+              "h": 20
             }
           }
         ]
       },
       {
         "id": "footnote-panel",
-        "name": "A narrow citation face",
-        "why": "Use an outer citation field when the article title and context read as one main group.",
+        "name": "The source on a shared right edge",
+        "why": "Set a short headline and its full citation flush right, with the note following without a new origin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 111,
-              "h": 10
-            }
+              "w": 176,
+              "h": 8
+            },
+            "align": "right"
           },
           {
             "id": "press-title",
             "box": {
-              "x": 8,
-              "y": 21,
-              "w": 110,
-              "h": 46
-            }
+              "x": 12,
+              "y": 18,
+              "w": 172,
+              "h": 30
+            },
+            "align": "right"
           },
           {
             "id": "citation-seam",
             "box": {
-              "x": 121,
-              "y": 8,
-              "w": 1,
-              "h": 95
+              "x": 124,
+              "y": 67,
+              "w": 60,
+              "h": 1
             }
           },
           {
             "id": "press-source",
             "box": {
-              "x": 127,
-              "y": 45,
-              "w": 57,
-              "h": 16
-            }
+              "x": 15,
+              "y": 51,
+              "w": 169,
+              "h": 7
+            },
+            "align": "right"
           },
           {
             "id": "press-locator",
             "box": {
-              "x": 127,
-              "y": 65,
-              "w": 57,
-              "h": 20
-            }
+              "x": 15,
+              "y": 59,
+              "w": 169,
+              "h": 7
+            },
+            "align": "right"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 69,
-              "w": 110,
-              "h": 34
+              "x": 21,
+              "y": 73,
+              "w": 163,
+              "h": 30
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "notice-on-the-center",
+        "name": "A centered notice and source",
+        "why": "Use one center line for a short published title and the facts a reader needs to find it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 14,
+              "y": 7,
+              "w": 164,
+              "h": 8
+            },
+            "align": "center"
+          },
+          {
+            "id": "press-title",
+            "box": {
+              "x": 14,
+              "y": 17,
+              "w": 164,
+              "h": 32
+            },
+            "align": "center"
+          },
+          {
+            "id": "citation-seam",
+            "box": {
+              "x": 67,
+              "y": 70,
+              "w": 58,
+              "h": 1
             }
+          },
+          {
+            "id": "press-source",
+            "box": {
+              "x": 22,
+              "y": 52,
+              "w": 148,
+              "h": 7
+            },
+            "align": "center"
+          },
+          {
+            "id": "press-locator",
+            "box": {
+              "x": 22,
+              "y": 61,
+              "w": 148,
+              "h": 7
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 75,
+              "w": 156,
+              "h": 29
+            },
+            "align": "center"
           }
         ]
       }

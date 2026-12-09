@@ -128,6 +128,11 @@ export const patternRules = {
     pattern: /^(?=.*\p{Lu})[\p{Lu}\p{M}\d'’&.,!?:\s-]+$/u,
     reason: 'The first short, isolated title-like line is a possible project title.',
   },
+  titleCaseCover: {
+    beat: 'cover',
+    pattern: /^\p{Lu}[\p{L}\p{M}\d’'-]*(?:[ \t]+(?:\p{Lu}[\p{L}\p{M}\d’'-]*|\d+|a|an|and|as|at|but|by|for|from|in|of|on|or|the|to|with|without|&)){1,9}$/u,
+    reason: 'A short title-case line above its own paragraph looks like the project title.',
+  },
   logline: {
     beat: 'logline',
     pattern: /^[\p{Lu}“"‘'][\s\S]*[.!?][”"’']?$/u,

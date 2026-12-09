@@ -1,6 +1,6 @@
 # Writing in
 
-Paste the writing as it is. Copy In recognizes pitch fields, Markdown headings, character cards, numbered episodes, and Fountain scenes. A paste from a document uses the clipboard’s plain text, including its line breaks. An explicit field is stronger evidence than an unlabeled short line. Each block shows the reason for its placement and can be moved.
+Paste the writing as it is. Copy In recognizes pitch fields, Markdown headings, character cards, numbered episodes, and Fountain scenes. It can also suggest the cover for a short title-case first line with story prose below it. A paste from a document uses the clipboard’s plain text, including its line breaks. Each block shows the reason for its placement and can be moved.
 
 The source stays intact. Each block has an exact character range and an optional source heading range. Together with the recorded separators and Markdown markers, the ranges reconstruct the paste. The deck uses the supplied body text and meaningful heading details such as episode numbers. Generic field labels remain in the source record. Unplaced material goes into Your other notes.
 
@@ -16,7 +16,7 @@ Use **Cold open line**, **Cover sound**, or **Cover fact** when the cover needs 
 
 Use **Bio image source** to credit the still beside a filmmaker’s biography and **Proof image source** to identify a test or location reference. Use **Camera change** after **Visual references** to distinguish what the film will do from the work it draws on.
 
-Each choice and recipe page gives a reason. The current data contains 96 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 97 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 
