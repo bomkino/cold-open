@@ -1,0 +1,435 @@
+{
+  "id": "sound-in-three-frames",
+  "family": "sound",
+  "name": "Hear it in three frames",
+  "beat": "sound",
+  "purpose": "Show one audible change through three successive views of the same action.",
+  "rationale": {
+    "beat": "Show one audible change through three successive views of the same action.",
+    "why_this_composition": "Two equal frames give the viewer time to notice the first small disturbance. The third drops onto a lower line and opens wider. The sound text begins at that cut, so it reaches the reader at the same time as the release.",
+    "use_when": "Choose three stills in order with a shared object or point of view. Use a single sound cue that lets the reader hear the change in that action.",
+    "avoid_when": "Avoid unrelated atmosphere stills, invented timing, or three views that could be shown in any order.",
+    "pairs_with": [
+      "sound-after-picture",
+      "look-hold-wide"
+    ],
+    "teaches": "Hold a landmark across all three frames. Keep the first small change visible, then write the ordinary sound that makes it matter.",
+    "precedent": [
+      "codex/ideas/families.md#fourteen-families",
+      "Original sequence for Juniper and the Weather Wardrobe"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "sound",
+    "ordered-images",
+    "matched-frames",
+    "three-stills"
+  ],
+  "soul": "The viewer can hear the small change before the last frame makes it unmistakable.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "before-sound",
+      "box": {
+        "x": 8,
+        "y": 9,
+        "w": 65,
+        "h": 37
+      },
+      "aspect": 1.7768331562167907,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The same place just before the sound changes. Keep the object and one stable landmark in view."
+    },
+    {
+      "type": "image",
+      "id": "sound-begins",
+      "box": {
+        "x": 77,
+        "y": 9,
+        "w": 65,
+        "h": 37
+      },
+      "aspect": 1.7768331562167907,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The first visible trace of the sound. Match the camera position and make the small movement legible."
+    },
+    {
+      "type": "image",
+      "id": "sound-carries",
+      "box": {
+        "x": 113,
+        "y": 53,
+        "w": 71,
+        "h": 41
+      },
+      "aspect": 1.7768331562167907,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "The same action once the sound carries or changes. Keep the effect and the established landmark in frame."
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "sound",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 53,
+        "w": 98,
+        "h": 45
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 54,
+        "placeholder": "Describe the sound and what changes across the three frames.",
+        "example": "A wire clicks twice. The cloth catches, and the next sound is much wider.",
+        "caveat": "Use the scene’s actual sound cue. Name a track as a reference unless you have its rights."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Read the stills in order. Keep the shared landmark and the changing detail inside each native frame. Use the intervals to suggest pace and leave exact timing to the edit.",
+    "arrangements": [
+      {
+        "id": "locked-camera-strip",
+        "name": "One line of equal frames",
+        "why": "Keep all three moments at the same scale when the change is only a few inches on screen.",
+        "layers": [
+          {
+            "id": "before-sound",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "sound-begins",
+            "box": {
+              "x": 68,
+              "y": 23,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "sound-carries",
+            "box": {
+              "x": 128,
+              "y": 23,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 25,
+              "y": 63,
+              "w": 142,
+              "h": 34
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "cue-before-the-stills",
+        "name": "Sound before its source",
+        "why": "Put the cue on the paper before the three image beats when the audience hears the sound before finding its source.",
+        "layers": [
+          {
+            "id": "before-sound",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "sound-begins",
+            "box": {
+              "x": 68,
+              "y": 64,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "sound-carries",
+            "box": {
+              "x": 128,
+              "y": 64,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 147,
+              "h": 43
+            }
+          }
+        ]
+      },
+      {
+        "id": "held-middle",
+        "name": "Hold the moment the sound begins",
+        "why": "Give the second image the most room when the exact instant the sound changes is the one the reader should study.",
+        "layers": [
+          {
+            "id": "before-sound",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 43,
+              "h": 25
+            }
+          },
+          {
+            "id": "sound-begins",
+            "box": {
+              "x": 55,
+              "y": 19,
+              "w": 82,
+              "h": 47
+            }
+          },
+          {
+            "id": "sound-carries",
+            "box": {
+              "x": 141,
+              "y": 41,
+              "w": 43,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 55,
+              "y": 69,
+              "w": 111,
+              "h": 31
+            }
+          }
+        ]
+      },
+      {
+        "id": "three-down-one-edge",
+        "name": "Three steps down one edge",
+        "why": "Stack the uncut frames when top-to-bottom reading gives small repeated movements a steadier pulse. Put the sound at the level of the middle frame.",
+        "layers": [
+          {
+            "id": "before-sound",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 48,
+              "h": 27
+            }
+          },
+          {
+            "id": "sound-begins",
+            "box": {
+              "x": 12,
+              "y": 40,
+              "w": 48,
+              "h": 27
+            }
+          },
+          {
+            "id": "sound-carries",
+            "box": {
+              "x": 12,
+              "y": 72,
+              "w": 48,
+              "h": 27
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 71,
+              "y": 22,
+              "w": 113,
+              "h": 64
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "release-across-the-row",
+        "name": "The release opens on the same line",
+        "why": "Use a broad last image on the same line when the sound carries straight through the cut. Set the cue below the two lead-in frames.",
+        "layers": [
+          {
+            "id": "before-sound",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 45,
+              "h": 26
+            }
+          },
+          {
+            "id": "sound-begins",
+            "box": {
+              "x": 57,
+              "y": 24,
+              "w": 45,
+              "h": 26
+            }
+          },
+          {
+            "id": "sound-carries",
+            "box": {
+              "x": 106,
+              "y": 24,
+              "w": 78,
+              "h": 44
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 94,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "hold-before-the-cut",
+        "name": "The quiet lasts longer",
+        "why": "Let the first view hold most of the page, then bring the second and third images close together for two quick changes after a long wait.",
+        "layers": [
+          {
+            "id": "before-sound",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 82,
+              "h": 47
+            }
+          },
+          {
+            "id": "sound-begins",
+            "box": {
+              "x": 94,
+              "y": 33,
+              "w": 43,
+              "h": 25
+            }
+          },
+          {
+            "id": "sound-carries",
+            "box": {
+              "x": 141,
+              "y": 33,
+              "w": 43,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 94,
+              "y": 62,
+              "w": 90,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "an-upward-sequence",
+        "name": "The sound rises across the page",
+        "why": "Raise the same-scale frames from left to right when the source of the sound rises through the scene. Let the sentence stay on the paper after the movement.",
+        "layers": [
+          {
+            "id": "before-sound",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 52,
+              "h": 30
+            }
+          },
+          {
+            "id": "sound-begins",
+            "box": {
+              "x": 70,
+              "y": 38,
+              "w": 52,
+              "h": 30
+            }
+          },
+          {
+            "id": "sound-carries",
+            "box": {
+              "x": 132,
+              "y": 16,
+              "w": 52,
+              "h": 30
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 70,
+              "y": 71,
+              "w": 114,
+              "h": 29
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

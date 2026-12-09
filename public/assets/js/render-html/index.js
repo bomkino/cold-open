@@ -62,7 +62,8 @@ function layerMarkup(box, options) {
     ].join(';');
     const visible = box.lines ? box.lines.map((line) => escapeHtml(line || '\u200b')).join('\n') : escapeHtml(box.text);
     const title = options.teaching ? ` title="${escapeHtml(`${box.teaching.minWords}–${box.teaching.maxWords} words. Example: ${box.teaching.example}. ${box.teaching.caveat}`)}"` : '';
-    return `<div ${tag}${title}${box.lines ? ' data-explicit-lines' : ''} data-role="${box.role}" style="${escapeHtml(style)}"><div>${visible}</div></div>`;
+    const placeholder = box.placeholder ? ` data-empty-beat="${escapeHtml(box.beat)}"` : '';
+    return `<div ${tag}${title}${placeholder}${box.lines ? ' data-explicit-lines' : ''} data-role="${box.role}" style="${escapeHtml(style)}"><div>${visible}</div></div>`;
 }
 export function renderSlide(slide, options = {}) {
     const size = `width:${px(slide.width)};height:${px(slide.height)};background:${slide.background}`;

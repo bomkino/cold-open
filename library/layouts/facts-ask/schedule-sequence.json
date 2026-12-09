@@ -205,6 +205,248 @@
             }
           }
         ]
+      },
+      {
+        "id": "dates-enter-high",
+        "name": "Sequence first",
+        "why": "Put a dated sequence before its section label when readers will scan the milestones directly.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 170,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 173,
+              "h": 68
+            }
+          },
+          {
+            "id": "schedule-edge",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 176,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "milestone-in-the-outer-margin",
+        "name": "A schedule spine on the right",
+        "why": "Retain the left-to-right action and date lines while making the outside measure clear.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 164,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 160,
+              "h": 72
+            }
+          },
+          {
+            "id": "schedule-edge",
+            "box": {
+              "x": 178,
+              "y": 8,
+              "w": 2,
+              "h": 96
+            }
+          }
+        ]
+      },
+      {
+        "id": "planning-after-the-title",
+        "name": "Milestones start on the lower line",
+        "why": "Leave room between the calendar heading and the exact sequence when the page follows the ask.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 172,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 25,
+              "y": 46,
+              "w": 155,
+              "h": 58
+            }
+          },
+          {
+            "id": "schedule-edge",
+            "box": {
+              "x": 25,
+              "y": 41,
+              "w": 155,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "short-calendar-rail",
+        "name": "Calendar label in the working margin",
+        "why": "Give chronological prose a large single field with a short, separate section label beside it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 48,
+              "h": 26
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 68,
+              "y": 9,
+              "w": 116,
+              "h": 94
+            }
+          },
+          {
+            "id": "schedule-edge",
+            "box": {
+              "x": 60,
+              "y": 8,
+              "w": 2,
+              "h": 95
+            }
+          }
+        ]
+      },
+      {
+        "id": "sequence-in-the-center",
+        "name": "A brief sequence at one reading height",
+        "why": "A single small set of milestones can sit centered when the reader needs to hear the whole action in order.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 28,
+              "y": 9,
+              "w": 136,
+              "h": 18
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 16,
+              "y": 32,
+              "w": 160,
+              "h": 64
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "schedule-edge",
+            "box": {
+              "x": 52,
+              "y": 100,
+              "w": 88,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "open-with-milestones",
+        "name": "Place the schedule label at the foot",
+        "why": "Show the full ordered schedule first and leave the label on its outside edge after the actions.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 109,
+              "y": 83,
+              "w": 75,
+              "h": 20
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 11,
+              "w": 153,
+              "h": 67
+            }
+          },
+          {
+            "id": "schedule-edge",
+            "box": {
+              "x": 28,
+              "y": 80,
+              "w": 153,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "dates-beside-a-practical-edge",
+        "name": "A full planning edge",
+        "why": "Hold the sequence beside a single tall reference edge so any date qualification can stay with its action.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 8,
+              "w": 158,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 31,
+              "w": 153,
+              "h": 72
+            }
+          },
+          {
+            "id": "schedule-edge",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 2,
+              "h": 95
+            }
+          }
+        ]
       }
     ]
   }

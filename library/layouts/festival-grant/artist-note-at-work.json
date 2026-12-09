@@ -76,12 +76,13 @@
         "h": 8
       },
       "teaching": {
-        "minWords": 1,
+        "minWords": 0,
         "maxWords": 7,
         "placeholder": "Image source",
         "example": "Illustrative work study",
         "caveat": "Use the precise source and say whether the picture is an illustration."
-      }
+      },
+      "hideWhenEmpty": true
     },
     {
       "type": "text",

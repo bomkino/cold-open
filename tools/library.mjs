@@ -4,6 +4,7 @@ import { resolve } from '../src/engine/resolve.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { readFontMetrics } from '../src/engine/text-metrics.ts';
 import { supplementalPages } from '../src/copyin/rules.ts';
+import { copyIn, countWords } from '../src/copyin/index.ts';
 
 export async function collection(directory) {
   return Promise.all((await jsonFiles(directory)).map(readJson));
@@ -24,13 +25,20 @@ export async function loadFaces(pairs) {
 }
 
 const fallbacks = { title: 'cover', 'page-heading': null };
+const pastedCopy = new WeakMap();
 
 export function copyCandidates(layer, project) {
+  if (!pastedCopy.has(project)) {
+    pastedCopy.set(project, copyIn(project.raw).blocks.map((block) => {
+      const text = block.label && block.contextualLabel ? `${block.label}\n${block.text}` : block.text;
+      return { beat: block.beat, text, words: countWords(text) };
+    }));
+  }
   const variants = project.stories ? [...project.stories.lean, ...project.stories.expansive] : [];
-  const possible = [...project.blocks, ...variants].filter((block) =>
+  const possible = [...project.blocks, ...variants, ...pastedCopy.get(project)].filter((block) =>
     (block.beat === layer.beat || block.beat === fallbacks[layer.beat]) &&
     block.words >= layer.teaching.minWords && block.words <= layer.teaching.maxWords);
-  return possible.length ? possible.map((block) => block.text) : [layer.beat === 'page-heading' ? layer.teaching.placeholder : layer.teaching.example];
+  return possible.length ? [...new Set(possible.map(({ text }) => text))] : [layer.beat === 'page-heading' ? layer.teaching.placeholder : layer.teaching.example];
 }
 
 export function sampleCopy(layout, sample) {

@@ -1,0 +1,370 @@
+{
+  "id": "synopsis-at-the-service-door",
+  "family": "story",
+  "name": "Before the plates go out",
+  "beat": "synopsis",
+  "purpose": "Read the short synopsis and give its supplied last visible action a turn of its own.",
+  "rationale": {
+    "beat": "A short synopsis has one final action the author wants the audience to hold in mind.",
+    "why_this_composition": "A complete vertical still holds the doorway and everything waiting to cross it. Beside it, the synopsis moves in one measure until the last supplied action takes the scale of a film title.",
+    "use_when": "Use when the author can supply a short synopsis, a separately stated final action, and a view that lets us see its physical consequence.",
+    "avoid_when": "Use the continuous synopsis if the last action depends on a longer sequence or the author has chosen to keep it private.",
+    "pairs_with": [
+      "synopsis-continuous",
+      "synopsis-direct-sequence"
+    ],
+    "teaches": "Paste the setup as a short synopsis. Add a Final action heading only when the closing words are supplied independently.",
+    "precedent": [
+      "FD-01",
+      "TD-02"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "animation",
+    "series",
+    "limited-series",
+    "proof-of-concept",
+    "lookbook"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "story",
+    "short-synopsis",
+    "copy-gated"
+  ],
+  "soul": "The still lets two plates arrive together. The last line gives that quiet event its own beat.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "image",
+      "id": "service-door",
+      "box": {
+        "x": 120,
+        "y": 0,
+        "w": 72,
+        "h": 108
+      },
+      "aspect": 0.6666666666666666,
+      "align": "right",
+      "anchor": "center",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use a complete vertical still of the threshold and what waits to cross it. Keep the tray and both plates visible when they carry the action. Keep neutral materials neutral."
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 102,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 3,
+        "placeholder": "Synopsis",
+        "example": "Synopsis",
+        "caveat": "Use a short heading that tells the reader what follows."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "synopsis",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 25,
+        "w": 96,
+        "h": 42
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 63,
+        "placeholder": "Paste the short synopsis through the setup for its last action.",
+        "example": "Ren comes back to a closing hotel for one wedding. Eli has planned dinner for its former staff on the same night. When the two guest lists overlap, they cook one service, bite by bite, from kitchens joined by a narrow pass.",
+        "caveat": "Keep the supplied prose whole and preserve the author’s order."
+      }
+    },
+    {
+      "type": "text",
+      "id": "last-action",
+      "beat": "synopsis-coda",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 70,
+        "w": 104,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Paste the final visible action as its own short line.",
+        "example": "He gets two first courses",
+        "caveat": "Use the author’s exact closing words. Leave this arrangement out when no separate final action was supplied."
+      }
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "Keep the doorway whole, hold the main synopsis together, and place the author’s explicit final action after it.",
+    "arrangements": [
+      {
+        "id": "door-beside-a-full-ending",
+        "name": "The ending gets the whole lower edge",
+        "why": "Keep the setup above a narrow doorway glimpse. The last action gets one full field after both.",
+        "layers": [
+          {
+            "id": "service-door",
+            "box": {
+              "x": 124,
+              "y": 0,
+              "w": 68,
+              "h": 67
+            },
+            "aspect": 0.6666666666666666,
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 112,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 105,
+              "h": 44
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 176,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "from-door-to-table",
+        "name": "Read out from the doorway",
+        "why": "Set the intact threshold view inside the left margin, then read the whole synopsis and its closing action together beside it.",
+        "layers": [
+          {
+            "id": "service-door",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 58,
+              "h": 91
+            },
+            "aspect": 0.6666666666666666,
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 77,
+              "y": 9,
+              "w": 107,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 77,
+              "y": 24,
+              "w": 107,
+              "h": 42
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 77,
+              "y": 69,
+              "w": 107,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "plates-come-in-late",
+        "name": "The plates arrive at the foot",
+        "why": "Let the prose establish the evening before the plate detail arrives beside the stated closing action.",
+        "layers": [
+          {
+            "id": "service-door",
+            "box": {
+              "x": 128,
+              "y": 41,
+              "w": 64,
+              "h": 67
+            },
+            "aspect": 0.6666666666666666,
+            "align": "right",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 105,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 111,
+              "h": 42
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 110,
+              "h": 35
+            }
+          }
+        ]
+      },
+      {
+        "id": "step-through-after-the-setup",
+        "name": "Step across after the setup",
+        "why": "Let the synopsis occupy a broad first measure, then match the lower framed object to the exact visible action.",
+        "layers": [
+          {
+            "id": "service-door",
+            "box": {
+              "x": 0,
+              "y": 46,
+              "w": 42,
+              "h": 62
+            },
+            "aspect": 0.6666666666666666,
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 174,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 176,
+              "h": 24
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 53,
+              "y": 54,
+              "w": 131,
+              "h": 48
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-door-holds-the-beat",
+        "name": "Hold the doorway before the last line",
+        "why": "Read the setup in a tall column, pause on the intact doorway, then finish across a separate, lower field.",
+        "layers": [
+          {
+            "id": "service-door",
+            "box": {
+              "x": 62,
+              "y": 17,
+              "w": 39,
+              "h": 59
+            },
+            "aspect": 0.6666666666666666,
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 47,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 47,
+              "h": 79
+            }
+          },
+          {
+            "id": "last-action",
+            "box": {
+              "x": 107,
+              "y": 40,
+              "w": 79,
+              "h": 63
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
+  }
+}

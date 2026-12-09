@@ -113,36 +113,36 @@
     "arrangements": [
       {
         "id": "venue-band",
-        "name": "An empty room above the plan",
-        "why": "Give the room and the actual plan their own registers, like an exterior and the explanation that follows.",
+        "name": "Arrival before the plan",
+        "why": "Give the approach to the proposed first room a clear position and retain the plan as a complete reading field.",
         "layers": [
-          {
-            "id": "screening-room",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 52
-            },
-            "aspect": 2.39
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 66,
-              "w": 66,
-              "h": 13
+              "y": 52,
+              "w": 58,
+              "h": 22
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 81,
-              "y": 66,
-              "w": 103,
-              "h": 34
+              "x": 69,
+              "y": 52,
+              "w": 115,
+              "h": 51
             }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 43
+            },
+            "aspect": 2.39
           }
         ]
       },
@@ -168,6 +168,258 @@
               "w": 47,
               "h": 43
             }
+          }
+        ]
+      },
+      {
+        "id": "working-picture-at-entry",
+        "name": "Room before the invitation",
+        "why": "Let the reader recognize the local place before they read what would happen there.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 106,
+              "y": 9,
+              "w": 78,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 106,
+              "y": 32,
+              "w": 78,
+              "h": 71
+            }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 90,
+              "h": 90
+            },
+            "aspect": 1.33,
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "arrival-wide",
+        "name": "A wide approach after the action",
+        "why": "Read the proposed action first, then see the wider approach to the space.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 165,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 172,
+              "h": 35
+            }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 176,
+              "h": 38
+            },
+            "aspect": 2.39,
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "site-and-first-action",
+        "name": "Place in the upper corner",
+        "why": "Give the venue a clear position while a longer outreach plan follows beneath.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 57,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 176,
+              "h": 42
+            }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 73,
+              "y": 6,
+              "w": 111,
+              "h": 48
+            },
+            "aspect": 2.39,
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "picture-on-first-line",
+        "name": "Approach beside the heading",
+        "why": "Keep the heading close to a compact location study and place the complete outreach plan on a continuous line below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 106,
+              "y": 8,
+              "w": 77,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 37,
+              "y": 60,
+              "w": 147,
+              "h": 44
+            }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 87,
+              "h": 49
+            },
+            "aspect": 1.66,
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "arrival-in-the-margin",
+        "name": "Close detail against a longer plan",
+        "why": "Use the available approach or doorway detail as a trace of actual place without shortening the explanation.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 121,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 122,
+              "h": 74
+            }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 140,
+              "y": 9,
+              "w": 44,
+              "h": 86
+            },
+            "aspect": 0.82,
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "room-and-reason-low",
+        "name": "Destination beside the outreach path",
+        "why": "Put the proposed destination on the near side and leave a long field for why and how the audience can get there.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 70,
+              "y": 8,
+              "w": 113,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 70,
+              "y": 29,
+              "w": 113,
+              "h": 75
+            }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 54,
+              "h": 57
+            },
+            "aspect": 1,
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "venue-first-screen",
+        "name": "A large site reference with the plan beside it",
+        "why": "Give the place enough room to read as a space, then keep the proposed access and follow-up in their own text field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 77,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 77,
+              "h": 68
+            }
+          },
+          {
+            "id": "screening-room",
+            "box": {
+              "x": 94,
+              "y": 8,
+              "w": 90,
+              "h": 93
+            },
+            "aspect": 1.13,
+            "align": "right"
           }
         ]
       }

@@ -59,10 +59,10 @@ async function measure(page, batch) {
   const native = await page.locator('[data-proof]').evaluateAll((proofs) => proofs.map((proof) =>
     [...proof.querySelectorAll('.co-copy')].map((box) => {
       const child = box.firstElementChild;
-      const range = document.createRange();
-      range.selectNodeContents(child);
-      const lines = new Set([...range.getClientRects()].filter(({width}) => width > 0.5).map(({top}) => Math.round(top))).size;
-      const overflowY = Math.max(0, child.getBoundingClientRect().height - box.clientHeight);
+      const height = child.getBoundingClientRect().height;
+      const lineHeight = Number.parseFloat(getComputedStyle(child).lineHeight);
+      const lines = Math.round(height / lineHeight);
+      const overflowY = Math.max(0, height - box.clientHeight);
       const overflowX = Math.max(0, child.scrollWidth - box.clientWidth);
       return { id: box.getAttribute('data-layer'), lines, overflowX, overflowY };
     })));

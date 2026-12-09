@@ -69,7 +69,12 @@ export function resolve(options: ResolveOptions): Slide {
   const color = (role: keyof Palette['colors'][Mode]) => toHex(palette.colors[mode][role]);
   const background = color(layout.background);
   const lastSurfaces: Array<Rect & { color: string }> = [];
-  const boxes = layout.layers.map((layer): Slide['boxes'][number] => {
+  const layers = layout.layers.filter((layer) => {
+    if (layer.type !== 'text' || !layer.hideWhenEmpty) return true;
+    const copy = options.copy?.[layer.id];
+    return Boolean((typeof copy === 'string' ? copy : copy?.text)?.trim());
+  });
+  const boxes = layers.map((layer): Slide['boxes'][number] => {
     const rect = inPixels(layer.box, grid.step);
     if (!inside(canvas, rect)) throw new Error(`${layout.id} / ${layer.id} is outside the canvas.`);
     if (layer.type === 'shape') {

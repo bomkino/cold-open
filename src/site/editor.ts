@@ -5,7 +5,7 @@ import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.ts';
 import type { CopyInResult } from '../copyin/index.ts';
 import { resolve } from '../engine/index.ts';
 import type { DeckType, FontPair, ImageAsset, Layout, Mode, Palette, Scale, Size, Slide } from '../engine/index.ts';
-import { assignSampleArt } from '../engine/sample-art.ts';
+import { assignSampleArt, samplePictureSlots } from '../engine/sample-art.ts';
 import { fitPositionedText } from '../engine/text-fit.ts';
 import { readFontMetrics } from '../engine/text-metrics.ts';
 import type { FontMetrics } from '../engine/text-metrics.ts';
@@ -191,10 +191,7 @@ function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePictur
   const available = [...pictures.slice(start), ...pictures.slice(0, start), ...plates];
   const copy = option?.copy ?? page.copy;
   const proof = sampleId ? catalog.sampleDesigns[sampleId]?.pages[page.beat] : undefined;
-  const cue = proof?.copyIncludes;
-  const designApplies = proof?.layout === layout.id.split('.')[0] &&
-    (!cue || Object.values(copy).some(({ text }) => text.includes(cue)));
-  const slots = designApplies ? proof.pictures : undefined;
+  const slots = samplePictureSlots(layout, proof, copy);
   const attachments = sampleArt ? assignSampleArt(layout, available, { slots, used: next.used }) : pictureAssignments(layout, available);
   for (const picture of Object.values(attachments)) {
     if (picture.standIn) continue;

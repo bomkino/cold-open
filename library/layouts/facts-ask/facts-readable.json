@@ -205,6 +205,248 @@
             }
           }
         ]
+      },
+      {
+        "id": "fields-first",
+        "name": "Read the facts before the section name",
+        "why": "Start with the exact field values when a reader is scanning for format, runtime, and stage rather than navigating the deck.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 173,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 174,
+              "h": 69
+            }
+          },
+          {
+            "id": "facts-top",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 176,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "catalogue-edge",
+        "name": "A working reading margin",
+        "why": "Give a long block of source facts a clear edge on a page that may be reread out of order.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 19,
+              "y": 8,
+              "w": 164,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 19,
+              "y": 30,
+              "w": 162,
+              "h": 73
+            }
+          },
+          {
+            "id": "facts-top",
+            "box": {
+              "x": 9,
+              "y": 8,
+              "w": 2,
+              "h": 96
+            }
+          }
+        ]
+      },
+      {
+        "id": "screening-fields-first",
+        "name": "A title above a later reading line",
+        "why": "Keep the deck section name at the opening while an official field set starts on a separate lower line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 172,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 49,
+              "w": 151,
+              "h": 55
+            }
+          },
+          {
+            "id": "facts-top",
+            "box": {
+              "x": 28,
+              "y": 43,
+              "w": 152,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "facts-at-the-spine",
+        "name": "Fact sheet with a side label",
+        "why": "The reading column stays uninterrupted when facts occupy more room than the heading.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 45,
+              "h": 29
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 64,
+              "y": 9,
+              "w": 119,
+              "h": 94
+            }
+          },
+          {
+            "id": "facts-top",
+            "box": {
+              "x": 56,
+              "y": 9,
+              "w": 2,
+              "h": 94
+            }
+          }
+        ]
+      },
+      {
+        "id": "read-at-the-outer-margin",
+        "name": "Reference sheet with a closing edge",
+        "why": "Keep the full plain-text field with an outside rule for a quick read across the facing page.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 11,
+              "w": 164,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 9,
+              "y": 34,
+              "w": 156,
+              "h": 68
+            }
+          },
+          {
+            "id": "facts-top",
+            "box": {
+              "x": 175,
+              "y": 8,
+              "w": 2,
+              "h": 94
+            }
+          }
+        ]
+      },
+      {
+        "id": "brief-facts-centered",
+        "name": "One small set of facts in the center",
+        "why": "A compact one-line or two-line specification can pause between a narrative page and the production details.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 25,
+              "y": 9,
+              "w": 142,
+              "h": 19
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 34,
+              "w": 154,
+              "h": 62
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "facts-top",
+            "box": {
+              "x": 57,
+              "y": 99,
+              "w": 78,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "captioned-field-list",
+        "name": "Facts with a closing label",
+        "why": "Use the actual values as the entry and leave the section label at the lower outer corner.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 111,
+              "y": 82,
+              "w": 73,
+              "h": 20
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 10,
+              "w": 156,
+              "h": 67
+            }
+          },
+          {
+            "id": "facts-top",
+            "box": {
+              "x": 24,
+              "y": 79,
+              "w": 153,
+              "h": 1
+            }
+          }
+        ]
       }
     ]
   }

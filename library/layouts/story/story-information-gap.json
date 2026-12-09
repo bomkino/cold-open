@@ -110,7 +110,7 @@
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 48,
+        "maxWords": 27,
         "placeholder": "Give the detail the film reveals to the viewer first.",
         "example": "Cera writes the date down as the girl gives it. The audience reads it in the interval before any of the crew does.",
         "caveat": "Say what the screenplay lets the audience know."

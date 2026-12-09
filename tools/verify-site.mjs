@@ -11,6 +11,7 @@ const root = resolve('public');
 const designs = JSON.parse(await readFile('library/images/deck-art.json', 'utf8'));
 const origin = 'http://cold-open-site.test';
 const routes = ['/', '/build/', '/layouts/', '/palettes/', '/type/', '/scrim/', '/backgrounds/', '/learn/', '/about/'];
+const sequenceLength = process.argv.includes('--sequence') ? 5 : 1;
 const screenSizes = [{width:390,height:844},{width:768,height:1024},{width:1280,height:860},{width:1920,height:1080}];
 const type = {
   '.html':'text/html; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.css':'text/css; charset=utf-8',
@@ -140,21 +141,34 @@ try {
       assert.ok((await cover.getAttribute('data-layout'))?.split('.')[0] === design.pages.cover.layout,`${id} should open with its designed cover.`);
       const pictured = await cover.locator('img').evaluateAll((images) => images.map(({ src }) => new URL(src).pathname.split('/').at(-1)));
       assert.deepEqual(pictured, Object.values(design.pages.cover.pictures).map((asset) => `${asset}.jpg`), `${id} needs its own cover artwork.`);
+      const unfilled = await display.locator('#pages .co-slide').evaluateAll((slides) => slides.slice(0,5).flatMap((slide, index) =>
+        [...slide.querySelectorAll('[data-empty-beat]')].filter((slot) => slot.dataset.emptyBeat !== 'page-heading' && slot.dataset.role !== 'folio')
+          .map((slot) => ({ page:index+1, layout:slide.getAttribute('data-layout'), slot:slot.dataset.layer, text:slot.textContent }))));
+      if (unfilled.length) failures.push(`${id} has unfilled opening copy: ${JSON.stringify(unfilled)}`);
       await display.setViewportSize({ width:1920, height:1080 });
-      await cover.evaluate(async (slide) => {
-        const frame = slide.parentElement;
+      await display.locator('#pages .slide-frame').evaluateAll(async (elements, length) => {
+        const frames = elements.slice(0, length);
         const fonts = document.getElementById('deck-fonts');
-        frame.style.inlineSize = '1920px';
-        document.body.replaceChildren(frame, ...(fonts ? [fonts] : []));
+        for (const frame of frames) frame.style.inlineSize = '1920px';
+        document.body.replaceChildren(...frames, ...(fonts ? [fonts] : []));
         await document.fonts.ready;
-        await Promise.all([...frame.querySelectorAll('img')].map((image) => {
+        await Promise.all([...document.images].map((image) => {
           image.loading = 'eager';
           image.decoding = 'sync';
           return image.decode();
         }));
         await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
-      });
-      await display.locator('.slide-frame').screenshot({path:`${artifact}/sample-cover-${id}.jpg`,type:'jpeg',quality:85,animations:'disabled'});
+      }, sequenceLength);
+      const frames = display.locator('body > .slide-frame');
+      for (let index = 0; index < await frames.count(); index++) {
+        const name = index === 0 ? `sample-cover-${id}` : `sample-opening-${id}-${index + 1}`;
+        await frames.nth(index).screenshot({path:`${artifact}/${name}.jpg`,type:'jpeg',quality:85,animations:'disabled'});
+      }
+      if (sequenceLength > 1) {
+        await display.setViewportSize({width:1496,height:580});
+        await display.addStyleTag({content:'body{display:grid;grid-template-columns:repeat(3,480px);gap:12px;padding:16px;background:#e9e4d7}.slide-frame{inline-size:480px!important}'});
+        await display.screenshot({path:`${artifact}/sample-sequence-${id}.jpg`,type:'jpeg',quality:85,animations:'disabled',fullPage:true});
+      }
       inspectedSamples.push({id,layout:design.pages.cover.layout,pictured});
     } finally {
       await display.close();

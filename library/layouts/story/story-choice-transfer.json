@@ -133,7 +133,7 @@
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 38,
+        "maxWords": 27,
         "placeholder": "Name who acts first and what their choice changes.",
         "example": "Mera makes herself a second copy of the page before she asks if the sister can sign for herself.",
         "caveat": "Make the first action specific."
@@ -155,7 +155,7 @@
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 38,
+        "maxWords": 27,
         "placeholder": "Give the choice that responds to the first action.",
         "example": "Ula invites the recipient to collect the letter in front of the office, where two copies of the register now sit under a stone.",
         "caveat": "Use a separate actor’s supplied response instead of repeating the initiating action."
@@ -177,7 +177,7 @@
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 37,
+        "maxWords": 27,
         "placeholder": "Show who can act next because of those choices.",
         "example": "When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it.",
         "caveat": "Keep the last action within the three-choice sequence."

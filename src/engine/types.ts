@@ -84,6 +84,7 @@ export interface Teaching {
 export interface SlotLayer {
   type: 'text';
   id: string;
+  hideWhenEmpty?: boolean;
   beat: string;
   role: TypeRole;
   color: ColorRole;

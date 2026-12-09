@@ -3,18 +3,19 @@
   "family": "documentary",
   "name": "How participation works",
   "beat": "ethics",
-  "purpose": "An extended prose box and an ordinary left anchor make the process easy to follow.",
+  "purpose": "Put the participant’s repeatable consent decision first and keep the other conditions in view beneath it.",
   "rationale": {
-    "beat": "Use for a plan about attribution, participation, withdrawal or archive use.",
-    "why_this_composition": "An extended prose box and an ordinary left anchor make the process easy to follow. The picture is deliberately absent so the page cannot imply consent.",
-    "use_when": "Use for a plan about attribution, participation, withdrawal or archive use.",
-    "avoid_when": "Avoid promises beyond the production process or permissions in place.",
+    "beat": "Name the specific action that lets a participant decide again, then give the conditions around it.",
+    "why_this_composition": "The large line gives the participant’s decision the space it deserves. Below it, concrete conditions remain together and editable.",
+    "use_when": "A consent, attribution, withdrawal, or archive-use process includes a clear decision the filmmaker can honor.",
+    "avoid_when": "A working proposal needs the checks that are still pending. Keep individual permissions and restrictions specific.",
     "pairs_with": [
       "access-and-limit"
     ],
-    "teaches": "Verify local consent requirements outside the deck.",
+    "teaches": "Say exactly when or how people can choose. Keep the wording within the process the production can honor.",
     "precedent": [
-      "original"
+      "codex/PRECEDENTS.md#structure-and-copy",
+      "codex/PRECEDENTS.md#look-and-taste"
     ]
   },
   "deckTypes": [
@@ -36,20 +37,20 @@
   "tags": [
     "documentary"
   ],
-  "soul": "The participant’s choices can be the strongest visual presence without a likeness.",
+  "soul": "Consent is an action taken with a person, and the action has its own line.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "label",
       "color": "ink",
       "box": {
         "x": 17,
-        "y": 13,
-        "w": 146,
-        "h": 12
+        "y": 11,
+        "w": 158,
+        "h": 9
       },
       "align": "left",
       "anchor": "top",
@@ -63,24 +64,47 @@
     },
     {
       "type": "text",
+      "id": "consent-action",
+      "beat": "consent-action",
+      "role": "display",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "box": {
+        "x": 17,
+        "y": 24,
+        "w": 162,
+        "h": 26
+      },
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 12,
+        "placeholder": "Consent action",
+        "example": "Ask again at each door.",
+        "caveat": "Use the action agreed with the participants. Keep an action that still needs agreement in the proposal."
+      }
+    },
+    {
+      "type": "text",
       "id": "main-copy",
       "beat": "ethics",
       "role": "body",
       "color": "ink",
       "box": {
         "x": 17,
-        "y": 34,
-        "w": 151,
-        "h": 61
+        "y": 54,
+        "w": 166,
+        "h": 49
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 144,
-        "placeholder": "Say how a participant decides what the production may share.",
+        "placeholder": "State the remaining conditions and how participants can exercise their choices.",
         "example": "An off-camera conversation comes before any interview. Subjects can decline names and fixed locations.",
-        "caveat": "Verify local consent requirements outside the deck."
+        "caveat": "Verify local consent requirements outside the deck and preserve the agreed process precisely."
       }
     }
   ],
@@ -89,79 +113,314 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the optional consent action foremost and the remaining conditions together below it.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Put specific participant choices on the same reading edge as the access page.",
+        "name": "Consent at the reading edge",
+        "why": "Read the action and conditions in one vertical register when the exact wording has to stay together.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 9,
+              "w": 172,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 176,
+              "h": 27
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "y": 52,
+              "w": 174,
+              "h": 51
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Treat a longer ethics note like a document page, with a wide margin beside it.",
+        "name": "An inset consent note",
+        "why": "Use wider side margins for a quieter action and the supporting conditions.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "y": 10,
+              "w": 151,
+              "h": 10
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 26,
+              "y": 23,
+              "w": 151,
+              "h": 27
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "y": 54,
+              "w": 151,
+              "h": 48
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Consent beside the section label",
+        "why": "Keep the administrative label quiet in the margin and place the action above its conditions.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 16,
+              "y": 15,
               "w": 42,
-              "h": 32
+              "h": 13
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 55,
+              "y": 13,
+              "w": 128,
+              "h": 38
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
+              "x": 55,
+              "y": 55,
+              "w": 128,
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-doorway",
+        "name": "Consent before the doorway",
+        "why": "Set the words near the entry edge and give the supporting conditions their own continuous lower field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 174,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 169,
+              "h": 31
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 67,
+              "w": 166,
+              "h": 37
+            }
+          }
+        ]
+      },
+      {
+        "id": "ask-again-center",
+        "name": "A centered decision",
+        "why": "Use the center for a short action that should be heard as a direct instruction.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 24,
+              "y": 7,
+              "w": 144,
+              "h": 9
+            },
+            "align": "center"
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 13,
+              "y": 20,
+              "w": 166,
+              "h": 30
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 23,
+              "y": 54,
+              "w": 147,
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "conditions-from-first-edge",
+        "name": "Action across the upper field",
+        "why": "Put the decision on the outer reading edge and keep the working conditions together below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 76,
+              "h": 11
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 45,
+              "y": 20,
+              "w": 139,
+              "h": 28
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 166,
+              "h": 54
+            }
+          }
+        ]
+      },
+      {
+        "id": "long-conditions",
+        "name": "Wide conditions below the action",
+        "why": "Leave the conditions a full reading width when attribution and withdrawal both need qualifications.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 171,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 21,
+              "y": 18,
+              "w": 164,
+              "h": 26
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 173,
+              "h": 56
+            }
+          }
+        ]
+      },
+      {
+        "id": "participant-first",
+        "name": "The action becomes the first line",
+        "why": "Let the actual decision open the page. The section label appears just before the working conditions.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 175,
+              "h": 9
+            }
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 176,
+              "h": 43
+            }
+          }
+        ]
+      },
+      {
+        "id": "quiet-at-the-edge",
+        "name": "A quiet outer label above the conditions",
+        "why": "Keep the decision and supporting record in separate registers when the producer needs to verify a specific restriction.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 131,
+              "y": 8,
+              "w": 53,
+              "h": 9
+            },
+            "align": "right"
+          },
+          {
+            "id": "consent-action",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 169,
+              "h": 26
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 31,
+              "y": 53,
+              "w": 153,
+              "h": 51
             }
           }
         ]

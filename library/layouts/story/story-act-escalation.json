@@ -86,7 +86,7 @@
       "id": "third-cut",
       "box": {
         "x": 130,
-        "y": 43,
+        "y": 40,
         "w": 54,
         "h": 1
       },
@@ -125,7 +125,7 @@
         "x": 69,
         "y": 39,
         "w": 57,
-        "h": 62
+        "h": 64
       },
       "align": "left",
       "anchor": "top",
@@ -145,9 +145,9 @@
       "color": "ink",
       "box": {
         "x": 130,
-        "y": 47,
+        "y": 44,
         "w": 54,
-        "h": 55
+        "h": 63
       },
       "align": "left",
       "anchor": "top",
@@ -177,8 +177,8 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 12,
-              "w": 148,
+              "y": 9,
+              "w": 170,
               "h": 16
             }
           },
@@ -186,7 +186,7 @@
             "id": "first-cut",
             "box": {
               "x": 8,
-              "y": 39,
+              "y": 29,
               "w": 54,
               "h": 1
             }
@@ -195,7 +195,7 @@
             "id": "second-cut",
             "box": {
               "x": 69,
-              "y": 39,
+              "y": 29,
               "w": 54,
               "h": 1
             }
@@ -204,7 +204,7 @@
             "id": "third-cut",
             "box": {
               "x": 130,
-              "y": 39,
+              "y": 29,
               "w": 54,
               "h": 1
             }
@@ -213,27 +213,27 @@
             "id": "act-one",
             "box": {
               "x": 8,
-              "y": 44,
+              "y": 33,
               "w": 55,
-              "h": 57
+              "h": 73
             }
           },
           {
             "id": "act-two",
             "box": {
               "x": 69,
-              "y": 44,
+              "y": 33,
               "w": 56,
-              "h": 57
+              "h": 73
             }
           },
           {
             "id": "act-three",
             "box": {
               "x": 130,
-              "y": 44,
+              "y": 33,
               "w": 54,
-              "h": 57
+              "h": 73
             }
           }
         ]
@@ -241,69 +241,69 @@
       {
         "id": "running-acts",
         "name": "Acts in a running order",
-        "why": "Use a wide reading column when readers need to follow the whole act outline from top to bottom.",
+        "why": "Let the acts follow one another across a continuous height with a standing heading and enough room for the writer’s own breaks.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 43,
-              "h": 27
+              "y": 8,
+              "w": 39,
+              "h": 20
             }
           },
           {
             "id": "first-cut",
             "box": {
-              "x": 53,
-              "y": 7,
-              "w": 131,
+              "x": 9,
+              "y": 38,
+              "w": 51,
               "h": 1
             }
           },
           {
             "id": "second-cut",
             "box": {
-              "x": 53,
-              "y": 40,
-              "w": 131,
+              "x": 64,
+              "y": 27,
+              "w": 55,
               "h": 1
             }
           },
           {
             "id": "third-cut",
             "box": {
-              "x": 53,
-              "y": 73,
-              "w": 131,
-              "h": 1
+              "x": 123,
+              "y": 16,
+              "w": 60,
+              "h": 2
             }
           },
           {
             "id": "act-one",
             "box": {
-              "x": 53,
-              "y": 10,
-              "w": 131,
-              "h": 29
+              "x": 8,
+              "y": 42,
+              "w": 52,
+              "h": 65
             }
           },
           {
             "id": "act-two",
             "box": {
-              "x": 53,
-              "y": 43,
-              "w": 131,
-              "h": 29
+              "x": 64,
+              "y": 31,
+              "w": 55,
+              "h": 75
             }
           },
           {
             "id": "act-three",
             "box": {
-              "x": 53,
-              "y": 76,
-              "w": 131,
-              "h": 29
+              "x": 123,
+              "y": 23,
+              "w": 61,
+              "h": 83
             }
           }
         ]
@@ -311,41 +311,41 @@
       {
         "id": "third-act-widens",
         "name": "The third act widens",
-        "why": "Compare the two early phases above the decisive act when the last decision has a larger consequence.",
+        "why": "Keep the early decisions close together and give the closing act a wider reading measure.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 6,
-              "w": 176,
-              "h": 15
+              "y": 7,
+              "w": 169,
+              "h": 16
             }
           },
           {
             "id": "first-cut",
             "box": {
               "x": 8,
-              "y": 24,
-              "w": 85,
-              "h": 2
+              "y": 31,
+              "w": 50,
+              "h": 1
             }
           },
           {
             "id": "second-cut",
             "box": {
-              "x": 100,
-              "y": 24,
-              "w": 84,
-              "h": 2
+              "x": 63,
+              "y": 31,
+              "w": 50,
+              "h": 1
             }
           },
           {
             "id": "third-cut",
             "box": {
-              "x": 0,
-              "y": 65,
-              "w": 192,
+              "x": 120,
+              "y": 28,
+              "w": 64,
               "h": 3
             }
           },
@@ -353,69 +353,139 @@
             "id": "act-one",
             "box": {
               "x": 8,
-              "y": 28,
-              "w": 84,
-              "h": 35
+              "y": 35,
+              "w": 50,
+              "h": 72
             }
           },
           {
             "id": "act-two",
             "box": {
-              "x": 100,
-              "y": 28,
-              "w": 84,
-              "h": 35
+              "x": 63,
+              "y": 35,
+              "w": 50,
+              "h": 72
             }
           },
           {
             "id": "act-three",
             "box": {
-              "x": 24,
-              "y": 72,
-              "w": 160,
-              "h": 32
+              "x": 120,
+              "y": 37,
+              "w": 64,
+              "h": 70
             }
           }
         ]
       },
       {
         "id": "first-act-alone",
-        "name": "The first choice sets up two acts",
-        "why": "Let the first act set the conditions in a long measure before reading the other two side by side.",
+        "name": "The first choice sets the terms",
+        "why": "Give the first act more width. Hold the later decisions to an independent shared edge beside it.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 6,
-              "w": 174,
-              "h": 15
+              "y": 8,
+              "w": 165,
+              "h": 16
             }
           },
           {
             "id": "first-cut",
             "box": {
-              "x": 0,
-              "y": 24,
-              "w": 192,
-              "h": 4
+              "x": 8,
+              "y": 28,
+              "w": 63,
+              "h": 3
             }
           },
           {
             "id": "second-cut",
             "box": {
-              "x": 8,
-              "y": 60,
-              "w": 83,
-              "h": 2
+              "x": 77,
+              "y": 43,
+              "w": 50,
+              "h": 1
             }
           },
           {
             "id": "third-cut",
             "box": {
-              "x": 101,
-              "y": 60,
-              "w": 83,
+              "x": 133,
+              "y": 43,
+              "w": 51,
+              "h": 1
+            }
+          },
+          {
+            "id": "act-one",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 64,
+              "h": 72
+            }
+          },
+          {
+            "id": "act-two",
+            "box": {
+              "x": 77,
+              "y": 45,
+              "w": 50,
+              "h": 62
+            }
+          },
+          {
+            "id": "act-three",
+            "box": {
+              "x": 133,
+              "y": 45,
+              "w": 51,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "left-to-two-steps",
+        "name": "One act opens onto two",
+        "why": "Begin in a taller first-act measure and follow the second and third turns in two wider starts beyond the same edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 62,
+              "h": 18
+            }
+          },
+          {
+            "id": "first-cut",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-cut",
+            "box": {
+              "x": 71,
+              "y": 7,
+              "w": 3,
+              "h": 97
+            }
+          },
+          {
+            "id": "third-cut",
+            "box": {
+              "x": 82,
+              "y": 54,
+              "w": 101,
               "h": 2
             }
           },
@@ -424,68 +494,139 @@
             "box": {
               "x": 8,
               "y": 33,
-              "w": 176,
-              "h": 25
+              "w": 56,
+              "h": 71
             }
           },
           {
             "id": "act-two",
             "box": {
-              "x": 8,
-              "y": 68,
-              "w": 83,
-              "h": 35
+              "x": 82,
+              "y": 6,
+              "w": 102,
+              "h": 46
             }
           },
           {
             "id": "act-three",
             "box": {
-              "x": 101,
-              "y": 68,
-              "w": 83,
-              "h": 35
+              "x": 82,
+              "y": 58,
+              "w": 102,
+              "h": 49
             }
           }
         ]
       },
       {
-        "id": "left-to-two-steps",
-        "name": "One act opens onto two",
-        "why": "Begin in a standing first-act field and then follow the later turns in two adjacent reading starts on the other side.",
+        "id": "a-long-middle",
+        "name": "The middle act gets room to turn",
+        "why": "Start the first and final acts at the same height around a deep central column when the second decision needs a longer explanation.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
+              "x": 52,
+              "y": 5,
+              "w": 88,
+              "h": 13
+            },
+            "align": "center"
+          },
+          {
+            "id": "first-cut",
+            "box": {
               "x": 8,
-              "y": 8,
-              "w": 65,
-              "h": 18
+              "y": 20,
+              "w": 46,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-cut",
+            "box": {
+              "x": 61,
+              "y": 34,
+              "w": 70,
+              "h": 2
+            }
+          },
+          {
+            "id": "third-cut",
+            "box": {
+              "x": 138,
+              "y": 20,
+              "w": 46,
+              "h": 1
+            }
+          },
+          {
+            "id": "act-one",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 46,
+              "h": 79
+            }
+          },
+          {
+            "id": "act-two",
+            "box": {
+              "x": 61,
+              "y": 40,
+              "w": 70,
+              "h": 66
+            }
+          },
+          {
+            "id": "act-three",
+            "box": {
+              "x": 138,
+              "y": 25,
+              "w": 46,
+              "h": 79
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-acts-before-the-finale",
+        "name": "Two short acts and a long ending",
+        "why": "Read the first two decisions down the left side, then give the last decision its own tall field across a single division.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 123,
+              "y": 6,
+              "w": 61,
+              "h": 14
             }
           },
           {
             "id": "first-cut",
             "box": {
               "x": 8,
-              "y": 31,
-              "w": 55,
-              "h": 2
+              "y": 6,
+              "w": 103,
+              "h": 1
             }
           },
           {
             "id": "second-cut",
             "box": {
-              "x": 71,
-              "y": 12,
+              "x": 115,
+              "y": 7,
               "w": 3,
-              "h": 88
+              "h": 97
             }
           },
           {
             "id": "third-cut",
             "box": {
-              "x": 82,
-              "y": 63,
-              "w": 102,
+              "x": 8,
+              "y": 54,
+              "w": 103,
               "h": 2
             }
           },
@@ -493,27 +634,27 @@
             "id": "act-one",
             "box": {
               "x": 8,
-              "y": 37,
-              "w": 56,
-              "h": 66
+              "y": 9,
+              "w": 103,
+              "h": 44
             }
           },
           {
             "id": "act-two",
             "box": {
-              "x": 82,
-              "y": 18,
-              "w": 102,
-              "h": 41
+              "x": 8,
+              "y": 59,
+              "w": 103,
+              "h": 47
             }
           },
           {
             "id": "act-three",
             "box": {
-              "x": 82,
-              "y": 69,
-              "w": 102,
-              "h": 34
+              "x": 123,
+              "y": 29,
+              "w": 61,
+              "h": 76
             }
           }
         ]

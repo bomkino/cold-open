@@ -106,6 +106,292 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures."
+    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "arrangements": [
+      {
+        "id": "two-poses-on-a-stacked-edge",
+        "name": "Two poses on a stacked edge",
+        "why": "Compare two intact poses at equal scale down a shared edge, with the full reading note visible beside them.",
+        "layers": [
+          {
+            "id": "view-a",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 76,
+              "h": 47
+            },
+            "aspect": 1.62,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "view-b",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 76,
+              "h": 47
+            },
+            "aspect": 1.62,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 94,
+              "y": 10,
+              "w": 90,
+              "h": 92
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-later-pose-steps-down",
+        "name": "The later pose steps down",
+        "why": "Keep the pose proportions constant but use a lower entry for the second view when the order needs to stay clear in either orientation.",
+        "layers": [
+          {
+            "id": "view-a",
+            "box": {
+              "x": 0,
+              "y": 4,
+              "w": 89,
+              "h": 54
+            },
+            "aspect": 1.65,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "view-b",
+            "box": {
+              "x": 100,
+              "y": 16,
+              "w": 89,
+              "h": 54
+            },
+            "aspect": 1.65,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 34,
+              "y": 76,
+              "w": 150,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "read-the-change-between-the-poses",
+        "name": "Read the change between the poses",
+        "why": "Place the movement note between the two intact frames when it explains what the second pose will confirm.",
+        "layers": [
+          {
+            "id": "view-a",
+            "box": {
+              "x": 8,
+              "y": 3,
+              "w": 98,
+              "h": 31
+            },
+            "aspect": 2.39,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "view-b",
+            "box": {
+              "x": 86,
+              "y": 77,
+              "w": 98,
+              "h": 31
+            },
+            "aspect": 2.39,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 176,
+              "h": 34
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "read-before-comparing",
+        "name": "Read before comparing",
+        "why": "Give the maker’s continuity note first, then read down and across the two original references it describes.",
+        "layers": [
+          {
+            "id": "view-a",
+            "box": {
+              "x": 0,
+              "y": 44,
+              "w": 92,
+              "h": 54
+            },
+            "aspect": 1.7,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "view-b",
+            "box": {
+              "x": 100,
+              "y": 53,
+              "w": 92,
+              "h": 54
+            },
+            "aspect": 1.7,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 175,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "upright-study-pair",
+        "name": "A pair of upright studies",
+        "why": "Keep complete bodies in two upright windows when foot placement or costume silhouette needs to be compared.",
+        "layers": [
+          {
+            "id": "view-a",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 47,
+              "h": 94
+            },
+            "aspect": 0.5,
+            "anchor": "top",
+            "align": "left"
+          },
+          {
+            "id": "view-b",
+            "box": {
+              "x": 49,
+              "y": 13,
+              "w": 47,
+              "h": 94
+            },
+            "aspect": 0.5,
+            "anchor": "bottom",
+            "align": "left"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 105,
+              "y": 10,
+              "w": 79,
+              "h": 94
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-turn-lands-farther-away",
+        "name": "Land on the second pose",
+        "why": "Hold the start high and the second pose low. Let the text complete the first field without crossing the later image.",
+        "layers": [
+          {
+            "id": "view-a",
+            "box": {
+              "x": 0,
+              "y": 3,
+              "w": 96,
+              "h": 50
+            },
+            "aspect": 1.85,
+            "anchor": "top",
+            "align": "left"
+          },
+          {
+            "id": "view-b",
+            "box": {
+              "x": 101,
+              "y": 52,
+              "w": 91,
+              "h": 56
+            },
+            "aspect": 1.63,
+            "anchor": "bottom",
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 86,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "opposite-edges-one-change",
+        "name": "One change held between the edges",
+        "why": "Keep the two original silhouettes at opposite edges when the maker’s description has to remain visible during the comparison.",
+        "layers": [
+          {
+            "id": "view-a",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 54,
+              "h": 90
+            },
+            "aspect": 0.6,
+            "anchor": "top",
+            "align": "left"
+          },
+          {
+            "id": "view-b",
+            "box": {
+              "x": 138,
+              "y": 18,
+              "w": 54,
+              "h": 90
+            },
+            "aspect": 0.6,
+            "anchor": "bottom",
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 62,
+              "y": 13,
+              "w": 68,
+              "h": 82
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -36,4 +36,6 @@ Start with a page that gives the reader a reason to turn. Follow a quiet picture
 
 Each file names a beat, explains the composition, gives a use and an avoid case, suggests neighboring pages, and records what it tries to teach. This is the reason the layout exists. The slot data gives minimum and maximum words, example copy and a caveat. An expansive variant can hold more of the same thought without reducing the type.
 
+Optional slots can stay visually empty with `hideWhenEmpty`. The slot keeps its example and teaching notes in the library and appears in the deck when the writer supplies its copy.
+
 To add a master, set its boxes in 10 px grid units, put its layers in reading order, use type and color roles, and verify every scale. A picture cell meets the grid; the aperture inside it keeps the intended film ratio. Set a focal point, and reserve `contain` for records, maps, posters and drawings that lose meaning when cropped. See the [layout schema](../library/schema/layout.schema.json) and [working example](../library/examples/layout.json).

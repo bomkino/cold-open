@@ -109,6 +109,178 @@
       "top",
       "bottom"
     ],
-    "rule": "The seam between paper and the closed field remains visible. Do not add a picture to the closed field."
+    "rule": "The seam between paper and the closed field remains visible. Do not add a picture to the closed field.",
+    "arrangements": [
+      {
+        "id": "closed-at-the-floor",
+        "name": "The page closes at its base",
+        "why": "Put the whole stated account before a low blank field that stays closed.",
+        "layers": [
+          {
+            "id": "closed-section",
+            "box": {
+              "x": 0,
+              "y": 69,
+              "w": 192,
+              "h": 39
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 173,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 174,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "above-the-account",
+        "name": "A closed field above",
+        "why": "Hold the withheld area before the account. Move the title to the leading edge of what can be said.",
+        "layers": [
+          {
+            "id": "closed-section",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 35
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 173,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 174,
+              "h": 35
+            }
+          }
+        ]
+      },
+      {
+        "id": "corner-kept-closed",
+        "name": "An unprinted corner",
+        "why": "Leave just the upper-right area closed, then give the account the whole stage beneath it.",
+        "layers": [
+          {
+            "id": "closed-section",
+            "box": {
+              "x": 96,
+              "y": 0,
+              "w": 96,
+              "h": 47
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 81,
+              "h": 38
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 52,
+              "w": 176,
+              "h": 49
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrow-withheld-edge",
+        "name": "A narrow withheld edge",
+        "why": "Keep the indirect account wide where only a small part of the scene stays outside it.",
+        "layers": [
+          {
+            "id": "closed-section",
+            "box": {
+              "x": 153,
+              "y": 0,
+              "w": 39,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 138,
+              "h": 29
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 44,
+              "w": 137,
+              "h": 57
+            }
+          }
+        ]
+      },
+      {
+        "id": "withheld-left-of-the-line",
+        "name": "The closed door beside the account",
+        "why": "Put the closed space before the title where the reader would expect to enter.",
+        "layers": [
+          {
+            "id": "closed-section",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 67,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 78,
+              "y": 11,
+              "w": 106,
+              "h": 29
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 78,
+              "y": 44,
+              "w": 106,
+              "h": 57
+            }
+          }
+        ]
+      }
+    ]
   }
 }

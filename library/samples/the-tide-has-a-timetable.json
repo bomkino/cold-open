@@ -161,7 +161,7 @@
       "words": 1
     }
   ],
-  "raw": "Subject: Ferry deck, notes from the second crossing\n\nHi everyone, copying the parts from the pad before it dries. Took the wrong bus home and that needs to be in here.\n\nTitle: The Tide Has a Timetable\n\nLogline: Follow four regulars during the last winter of a walk-on ferry as they try to make their usual journeys overland for the first time.\n\nCreator's note: I'd like to start by letting the ferry show up before we go inside.\n\nSummary\nWhen the service goes, the map shows a new line. Nobody waits where the map says they wait. Show each person's usual first leg before asking them to try a replacement.\n\nFacts: 89 min planned / feature doc / observational / access development / independent / Slipwater landing and replacement bus.\n\nAccess\nOperator provisionally okay about the crossing, pending cabin layout. All four adults can decide which parts we see.\n\nAccess limits: Still need to walk both stops.\n\nArchive: These are illustrative views of a timetable card. The film would compare Sunday departures using dated records from the ferry operator.\n\nFirst record source: Illustrative timetable card.\n\nFirst record date: No source date.\n\nSecond record source: Illustrative paper detail.\n\nSecond record date: No source date.\n\nEthics\nSeat away from the camera, no recording anyone's conversation without permission, ask again at each door, agree when people can withdraw.\n\nStory\nDo one whole run. Get back on going the other way. Put the worst bit of the bus journey against the best bit of the crossing.\n\nEnding\nCome back to the bench on the next weekday and see who needs to be somewhere at the same time.\n\nNEVIN (50s), deckhand. Agreed to sit on her own bench once we're past the first marker.\n\nARI (20s), apprentice, would like to time the new trip with their kitchen timer.\n\nOTE (60s), carries groceries for three people uphill from the second landing.\n\nVELA (40s), has typed all the new times but hasn't walked the connection yet.\n\nRelationships: Nevin recognizes the bags before she can see Ote. All four know the notice Vela types.\n\nTone: Colder air than some of the conversations.\n\nWorld: Two landings, crosswind, aluminum rails, three versions of the winter schedule stuck to one board.\n\nThemes: How long a transfer feels and who is still able to make it.\n\nSound: Footsteps up to the landing and the window tick where the cabin frame doesn't quite close.\n\nVisuals: Same bench from the same height in a different tide.\n\nWhy now: We can still film a normal winter trip before the notice comes down.\n\nComps: The Bench Across the Cut / Before the First Departure. Made-up refs.\n\nAsk: Doc producer, help with the first rehearsals and the consent plan.\n\nTeam: Director and camera lead, field producer, editor.\n\nContact: slipwater-ferry@example.com\n\nPlease put the clean version in with the route notes when you get time. Back on the 8:10.",
+  "raw": "Subject: Ferry deck, notes from the second crossing\n\nHi everyone, copying the parts from the pad before it dries. Took the wrong bus home and that needs to be in here.\n\nTitle: The Tide Has a Timetable\n\nCover time: 8:10\n\nLogline: Follow four regulars during the last winter of a walk-on ferry as they try to make their usual journeys overland for the first time.\n\nCreator's note: I'd like to start by letting the ferry show up before we go inside.\n\nMaker image source: Illustrative ferry bench study.\n\nSummary\nWhen the service goes, the map shows a new line. Nobody waits where the map says they wait. Show each person's usual first leg before asking them to try a replacement.\n\nFacts: 89 min planned / feature doc / observational / access development / independent / Slipwater landing and replacement bus.\n\nAccess\nOperator provisionally okay about the crossing, pending cabin layout. All four adults can decide which parts we see.\n\nAccess limits: Still need to walk both stops.\n\nArchive: These are illustrative views of a timetable card. The film would compare Sunday departures using dated records from the ferry operator.\n\nFirst record source: Illustrative timetable card.\n\nFirst record date: No source date.\n\nSecond record source: Illustrative paper detail.\n\nSecond record date: No source date.\n\nEthics\nSeat away from the camera.\nNo recording anyone’s conversation without permission.\nAgree when people can withdraw.\n\nConsent action: Ask again at each door.\n\nStory\nDo one whole run. Get back on going the other way. Put the worst bit of the bus journey against the best bit of the crossing.\n\nEnding\nCome back to the bench on the next weekday and see who needs to be somewhere at the same time.\n\nNEVIN (50s), deckhand. Agreed to sit on her own bench once we're past the first marker.\n\nARI (20s), apprentice, would like to time the new trip with their kitchen timer.\n\nOTE (60s), carries groceries for three people uphill from the second landing.\n\nVELA (40s), has typed all the new times but hasn't walked the connection yet.\n\nRelationships: Nevin recognizes the bags before she can see Ote. All four know the notice Vela types.\n\nTone: Colder air than some of the conversations.\n\nWorld: Two landings, crosswind, aluminum rails, three versions of the winter schedule stuck to one board.\n\nThemes: How long a transfer feels and who is still able to make it.\n\nSound: Footsteps up to the landing and the window tick where the cabin frame doesn't quite close.\n\nVisuals: Same bench from the same height in a different tide.\n\nWhy now: We can still film a normal winter trip before the notice comes down.\n\nComps: The Bench Across the Cut / Before the First Departure. Made-up refs.\n\nAsk: Doc producer, help with the first rehearsals and the consent plan.\n\nTeam: Director and camera lead, field producer, editor.\n\nContact: slipwater-ferry@example.com\n\nPlease put the clean version in with the route notes when you get time. Back on the 8:10.",
   "rawExpected": [
     {
       "id": "raw-email-subject",
@@ -185,6 +185,13 @@
       "label": "Title"
     },
     {
+      "id": "raw-cover-time",
+      "beat": "scheduled-time",
+      "text": "8:10",
+      "words": 1,
+      "label": "Cover time"
+    },
+    {
       "id": "raw-line",
       "beat": "logline",
       "text": "Follow four regulars during the last winter of a walk-on ferry as they try to make their usual journeys overland for the first time.",
@@ -197,6 +204,13 @@
       "text": "I'd like to start by letting the ferry show up before we go inside.",
       "words": 14,
       "label": "Creator's note"
+    },
+    {
+      "id": "raw-tide-photo-source",
+      "beat": "working-material-source",
+      "text": "Illustrative ferry bench study.",
+      "words": 4,
+      "label": "Maker image source"
     },
     {
       "id": "raw-synopsis",
@@ -264,9 +278,16 @@
     {
       "id": "raw-consent",
       "beat": "ethics",
-      "text": "Seat away from the camera, no recording anyone's conversation without permission, ask again at each door, agree when people can withdraw.",
-      "words": 21,
+      "text": "Seat away from the camera.\nNo recording anyone’s conversation without permission.\nAgree when people can withdraw.",
+      "words": 16,
       "label": "Ethics"
+    },
+    {
+      "id": "raw-consent-action",
+      "beat": "consent-action",
+      "text": "Ask again at each door.",
+      "words": 5,
+      "label": "Consent action"
     },
     {
       "id": "raw-first-run",

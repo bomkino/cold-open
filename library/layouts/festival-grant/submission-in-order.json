@@ -210,6 +210,248 @@
             }
           }
         ]
+      },
+      {
+        "id": "submission-leads",
+        "name": "Application wording first",
+        "why": "Start with the supplied field if someone is checking the wording against a form.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 171,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 174,
+              "h": 68
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 176,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "form-on-the-outer-edge",
+        "name": "A form edge on the outside",
+        "why": "Keep the original prompt in a single broad reading line and put the form edge on the outside.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 159,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 158,
+              "h": 71
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 178,
+              "y": 8,
+              "w": 2,
+              "h": 96
+            }
+          }
+        ]
+      },
+      {
+        "id": "large-application-field",
+        "name": "Application label in the margin",
+        "why": "Give a complete field answer a long reading area and leave an administrative label at a separate position.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 47,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 65,
+              "y": 9,
+              "w": 119,
+              "h": 94
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 57,
+              "y": 8,
+              "w": 2,
+              "h": 95
+            }
+          }
+        ]
+      },
+      {
+        "id": "application-list-under-one-edge",
+        "name": "Two reading registers in one form",
+        "why": "Keep the section name high and the intact supplied field together in a long reading area below it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 25,
+              "y": 41,
+              "w": 155,
+              "h": 62
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 25,
+              "y": 36,
+              "w": 156,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "printed-application-entry",
+        "name": "A desk review with the rule to the left",
+        "why": "Give a printed review a broad and precisely aligned entry, with the rule available as a reference to successive forms.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 8,
+              "w": 156,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 30,
+              "w": 154,
+              "h": 73
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 2,
+              "h": 95
+            }
+          }
+        ]
+      },
+      {
+        "id": "short-form-on-one-page",
+        "name": "An application field held in the center",
+        "why": "Give a short submission field a wide reading band and keep the edge away from the application words.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 27,
+              "y": 9,
+              "w": 138,
+              "h": 18
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 32,
+              "w": 149,
+              "h": 63
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 56,
+              "y": 100,
+              "w": 80,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "release-the-record",
+        "name": "Complete application above its imprint",
+        "why": "Read the actual order of the supplied form first and leave the administrative label at the lower edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 101,
+              "y": 84,
+              "w": 83,
+              "h": 20
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 21,
+              "y": 9,
+              "w": 160,
+              "h": 68
+            }
+          },
+          {
+            "id": "application-rule",
+            "box": {
+              "x": 21,
+              "y": 80,
+              "w": 160,
+              "h": 1
+            }
+          }
+        ]
       }
     ]
   }

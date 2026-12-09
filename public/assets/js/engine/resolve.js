@@ -41,7 +41,13 @@ export function resolve(options) {
     const color = (role) => toHex(palette.colors[mode][role]);
     const background = color(layout.background);
     const lastSurfaces = [];
-    const boxes = layout.layers.map((layer) => {
+    const layers = layout.layers.filter((layer) => {
+        if (layer.type !== 'text' || !layer.hideWhenEmpty)
+            return true;
+        const copy = options.copy?.[layer.id];
+        return Boolean((typeof copy === 'string' ? copy : copy?.text)?.trim());
+    });
+    const boxes = layers.map((layer) => {
         const rect = inPixels(layer.box, grid.step);
         if (!inside(canvas, rect))
             throw new Error(`${layout.id} / ${layer.id} is outside the canvas.`);

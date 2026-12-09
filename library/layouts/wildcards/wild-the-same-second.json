@@ -368,6 +368,40 @@
             }
           }
         ]
+      },
+      {
+        "id": "report-before-the-views",
+        "name": "Establish the moment first",
+        "why": "Give the shared time and action their own opening line, then compare the two views at equal scale.",
+        "layers": [
+          {
+            "id": "first-view",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 82,
+              "h": 56
+            }
+          },
+          {
+            "id": "other-view",
+            "box": {
+              "x": 102,
+              "y": 46,
+              "w": 82,
+              "h": 56
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 176,
+              "h": 36
+            }
+          }
+        ]
       }
     ]
   },

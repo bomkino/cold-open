@@ -136,6 +136,180 @@
       "top",
       "bottom"
     ],
-    "rule": "The accent surface holds both lines. The second line stays lower if the reading edges are mirrored or the type aligns to the opposite side of its field."
+    "rule": "The accent surface holds both lines. The second line stays lower if the reading edges are mirrored or the type aligns to the opposite side of its field.",
+    "arrangements": [
+      {
+        "id": "two-lines-after-the-cue",
+        "name": "Two lines after a long cue",
+        "why": "Leave a larger first field when the action must be understood before the answer can land.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 165,
+              "h": 43
+            }
+          },
+          {
+            "id": "exchange-surface",
+            "box": {
+              "x": 0,
+              "y": 52,
+              "w": 192,
+              "h": 56
+            }
+          },
+          {
+            "id": "first-line",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 146,
+              "h": 19
+            }
+          },
+          {
+            "id": "answer-line",
+            "box": {
+              "x": 49,
+              "y": 79,
+              "w": 135,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "line-falls-into-the-answer",
+        "name": "A reply falls across the room",
+        "why": "Move the first voice inward and let the answer travel back across the bottom field.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 175,
+              "h": 31
+            }
+          },
+          {
+            "id": "exchange-surface",
+            "box": {
+              "x": 0,
+              "y": 42,
+              "w": 192,
+              "h": 66
+            }
+          },
+          {
+            "id": "first-line",
+            "box": {
+              "x": 25,
+              "y": 49,
+              "w": 151,
+              "h": 19
+            }
+          },
+          {
+            "id": "answer-line",
+            "box": {
+              "x": 49,
+              "y": 77,
+              "w": 135,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrow-band-on-the-right",
+        "name": "An exchange held on the right",
+        "why": "Keep a compact setting on the left. Give the two lines a tall field with a deliberate gap.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 67,
+              "h": 84
+            }
+          },
+          {
+            "id": "exchange-surface",
+            "box": {
+              "x": 83,
+              "y": 0,
+              "w": 109,
+              "h": 108
+            }
+          },
+          {
+            "id": "first-line",
+            "box": {
+              "x": 91,
+              "y": 14,
+              "w": 93,
+              "h": 41
+            }
+          },
+          {
+            "id": "answer-line",
+            "box": {
+              "x": 91,
+              "y": 63,
+              "w": 93,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "caption-then-the-room",
+        "name": "A caption before the two voices",
+        "why": "Begin high in a deliberately wide field. Set the spoken lines low, as if the room reaches the page after the cut.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 7,
+              "w": 155,
+              "h": 42
+            }
+          },
+          {
+            "id": "exchange-surface",
+            "box": {
+              "x": 0,
+              "y": 55,
+              "w": 192,
+              "h": 53
+            }
+          },
+          {
+            "id": "first-line",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 150,
+              "h": 19
+            }
+          },
+          {
+            "id": "answer-line",
+            "box": {
+              "x": 54,
+              "y": 81,
+              "w": 130,
+              "h": 24
+            }
+          }
+        ]
+      }
+    ]
   }
 }

@@ -158,6 +158,20 @@ test('explicit episode turns follow the nearest preceding episode and remain ava
   checkCopy(plan, blocks);
 });
 
+test('an optional cover source is omitted until the filmmaker supplies it', () => {
+  const layout = bank.find(({ id }) => id === 'cover-first-thing-the-audience-knows');
+  assert.ok(layout);
+  const options = {
+    layout, canvas, grid, typeRoles, mode: 'day' as const, scale: scales.get('M')!,
+    palette: palettes[0], fontPair: pairs[0],
+  };
+  assert.ok(!resolve(options).boxes.some(({ id }) => id === 'fact-source'));
+  const credited = resolve({ ...options, copy: { 'fact-source': 'Supplied screenplay' } });
+  const source = credited.boxes.find(({ id }) => id === 'fact-source');
+  assert.ok(source?.type === 'text');
+  assert.equal(source.text, 'Supplied screenplay');
+});
+
 test('all pasted samples still fit when the planner checks real fonts at every size', () => {
   const starters = ['barlow-work', 'instrument-dm'].map(id => read<FontPair>(`fontpairs/${id}.json`));
   const palette = read<Palette>('palettes/pool-light.json');
@@ -210,6 +224,18 @@ test('length-aware options surface a larger variant and fit the same words acros
   assert.equal(page.options[0].base, undefined);
   assert.equal(page.options[0].variants[0].layout.id, wide.id);
   for (const option of page.options) assert.equal(Object.values(option.copy)[0].text, blocks[0].text);
+  checkCopy(plan, blocks);
+});
+
+test('the planner favors a complete reading page over fields the writer has yet to fill', () => {
+  const plain = fixture('plain-story', 25);
+  const empty = fixture('extra-story-fields', 25);
+  const first = empty.layers.find((layer): layer is SlotLayer => layer.type === 'text');
+  assert.ok(first);
+  empty.layers.push({ ...first, id: 'signed-billing', beat: 'public-billing' });
+  const blocks = [textBlock('story', 'The clerk sets the key on the bench.')];
+  const plan = planDeck(defaults, blocks, [plain, empty], { recipe: storyRecipe });
+  assert.equal(plan.pages.find(({ beat }) => beat === 'story')?.masterId, plain.id);
   checkCopy(plan, blocks);
 });
 

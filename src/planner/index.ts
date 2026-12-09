@@ -81,6 +81,7 @@ interface Candidate {
 interface FittedCandidate extends Candidate {
   result: Allocation;
   specializedCopy: number;
+  unfilled: number;
 }
 
 const individual = new Set(['cover', 'logline', 'character', 'episode', 'pilot', 'synopsis']);
@@ -210,6 +211,7 @@ function sortChoices(
     ? pictureScore(a.layout, false) - pictureScore(b.layout, false) : 0;
   return b.result.words - a.result.words ||
     Number(a.result.rest.length > 0) - Number(b.result.rest.length > 0) ||
+    (completed ? a.unfilled - b.unfilled : 0) ||
     (completed && preferred ? explicit(a) - explicit(b) : 0) || coverPictures ||
     (completed ? b.specializedCopy - a.specializedCopy : 0) ||
     a.result.distance - b.result.distance ||
@@ -230,10 +232,10 @@ function sortCandidates(
     const result = allocate(candidate.layout, pieces, beat, density, options.fits);
     const specializedCopy = candidate.layout.layers.filter((layer) => layer.type === 'text' &&
       supplementalPages.get(layer.beat) === beat && Object.hasOwn(result.copy, layer.id)).length;
-    return { ...candidate, result, specializedCopy };
-  }).filter(({ master, layout, result }) => result.valid && (!master.tags.includes('copy-gated') ||
-    layout.layers.every((layer) => layer.type !== 'text' || layer.teaching.minWords === 0 ||
-      layer.beat === 'title' || layer.beat === 'page-heading' || layer.role === 'folio' || Object.hasOwn(result.copy, layer.id))))
+    const unfilled = candidate.layout.layers.filter((layer) => layer.type === 'text' && layer.teaching.minWords > 0 &&
+      layer.beat !== 'title' && layer.beat !== 'page-heading' && layer.role !== 'folio' && !Object.hasOwn(result.copy, layer.id)).length;
+    return { ...candidate, result, specializedCopy, unfilled };
+  }).filter(({ master, result, unfilled }) => result.valid && (!master.tags.includes('copy-gated') || unfilled === 0))
     .sort((a, b) => sortChoices(a, b, beat, genre, answers, preferred));
 }
 

@@ -135,7 +135,7 @@
       "anchor": "bottom",
       "fit": "cover",
       "focal": [
-        0.5,
+        0.78,
         0.5
       ],
       "artDirection": "Show the one case that visibly changes the established action. Keep the inherited subject and the exception readable together."

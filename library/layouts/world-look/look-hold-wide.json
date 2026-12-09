@@ -110,6 +110,158 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the whole width at 2.39. A mirror needs a supplied frame that actually moves in the other direction."
+    "rule": "Keep the whole width at 2.39. A mirror needs a supplied frame that actually moves in the other direction.",
+    "arrangements": [
+      {
+        "id": "scope-at-the-edges",
+        "name": "Across the whole room",
+        "why": "A quiet caption follows a scope frame that reaches both edges.",
+        "layers": [
+          {
+            "id": "crossing",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 81
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 10,
+              "y": 84,
+              "w": 172,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-after-the-line",
+        "name": "The line arrives first",
+        "why": "The opening line tells the reader what to watch as the scope shot arrives below.",
+        "layers": [
+          {
+            "id": "crossing",
+            "box": {
+              "x": 0,
+              "y": 27,
+              "w": 192,
+              "h": 81
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 176,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-from-paper",
+        "name": "A scope print on paper",
+        "why": "A clear surround keeps the edges of one original frame visible.",
+        "layers": [
+          {
+            "id": "crossing",
+            "box": {
+              "x": 22,
+              "y": 14,
+              "w": 148,
+              "h": 62
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 81,
+              "w": 148,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-leaves-right",
+        "name": "Movement toward the right edge",
+        "why": "Give motion an open direction and begin the explanation farther left.",
+        "layers": [
+          {
+            "id": "crossing",
+            "box": {
+              "x": 36,
+              "y": 7,
+              "w": 156,
+              "h": 67
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 160,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope-leads-left",
+        "name": "A view from the left",
+        "why": "The picture puts us at the left edge before the sentence walks farther across the room.",
+        "layers": [
+          {
+            "id": "crossing",
+            "box": {
+              "x": 0,
+              "y": 9,
+              "w": 144,
+              "h": 62
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 60,
+              "y": 75,
+              "w": 123,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "wait-for-the-view",
+        "name": "Wait for the view",
+        "why": "A short paragraph and deep gap make the still arrive as a held reveal.",
+        "layers": [
+          {
+            "id": "crossing",
+            "box": {
+              "x": 10,
+              "y": 36,
+              "w": 162,
+              "h": 68
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 38,
+              "y": 7,
+              "w": 142,
+              "h": 22
+            }
+          }
+        ]
+      }
+    ]
   }
 }

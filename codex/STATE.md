@@ -29,10 +29,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 | 2026-12-09 18:51:54 | Current Codex session | 5.3 | Shell transport reconnected. Confirmed the same worktree and checkpoint `71ad6ff`. |
 | 2026-12-09 19:27:30 | Current Codex session | 5.4 | Resumed from compaction at pushed checkpoint `b459a51`. Verified the completed native deck proof and clean-checkout browser reports. |
 | 2026-12-09 19:57:00 | Current Codex session | 5.4 | Exec runtime reconnected. Pushed checkpoint `ed71440` and the worktree survived. Scoped spare and contact culls completed. |
+| 2026-12-09 20:48:16 | Current Codex session | 5.4 and 12.1 | Resumed from compaction. The latest first-five browser proofs and scoped raw-copy fixes were ready. |
 
 ## Now
 
-- 5.4 and 12.1: A fresh full-size cover review passed five films. Sharpen the source images for Carbon, Night and Tide, then review the whole sequences. Close the remaining variant gaps in world and look, wildcards, facts, documentary, and one-sheets. Render each family’s random and lowest-scoring examples.
+- 5.4 and 12.1: Refresh the full cull after the scoped raw-copy fixes. Render and review all 15 families using the current masters plus the random and lowest-scoring variants. Review the revised eight five-page openings independently.
 
 ## Phases
 
@@ -56,8 +57,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
-  - [ ] 5.2 masters authored: covers 25/24 · openers 12/10 · story 16/16 · people 16/16 · world 19/16 · sound 4/4 · facts 14/14 · documentary 9/8 · festival 8/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 167 authored masters need their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,758 kept in the eighth cull
+  - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 17/16 · people 16/16 · world 19/16 · sound 5/4 · facts 14/14 · documentary 9/8 · festival 8/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 170 authored masters need their final family gauntlets.
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,938 kept in the eleventh cull
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [ ] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -67,7 +68,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [ ] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [ ] prompts for slots in the growing bank · [x] pictures 308/240 · [ ] finished sample deck picture review
+  - [x] look bibles (8) · [ ] prompts for slots in the growing bank · [x] pictures 345/240 · [ ] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -99,7 +100,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Browser editor handed back nine routes and editable files for all eight samples.
 - Two designers delivered further family sets; reviewed evidence and fixes are landing.
 - Variant builder is improving actual composition changes after the first cull.
-- 308 generated stills in the manifest at this checkpoint. Engine art selection respects the film, authored frame, aperture, and previous use. A further set of wordless key art and native stills is running in the background. The checked library cap is 80 MB.
+- 345 generated stills in the manifest. Engine art selection respects the film, authored frame, aperture, and previous use. The checked library cap is 80 MB.
 - Covers, story and people, facts and application pages are being revised against the new print standard. A fresh critic is ranking the weakest across the bank.
 
 ## Evidence log
@@ -178,11 +179,16 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 20:20 UTC · 5.3 · Eighth cull used 9,729 proposals and retained 1,758 after 1,160,756 fit checks. This refresh includes the settled utility, series and cover arrangements.
 - 2026-12-09 20:20 UTC · 12.1 · The latest independent 1920 × 1080 cover review passed five. Carbon needs a visible duplicate record, Night a visibly domestic exception, and Tide an actual regular undertaking the crossing or its replacement.
 
+- 2026-12-09 20:49 UTC · 5.3 · Tenth cull evaluated 13,785 proposals and retained 1,933 across 170 masters, with 2,318,832 measurements including raw copy. Scoped proofs subsequently fixed narrow title allowances and line-break cases. Eleventh cull retained 1,938 from 13,809 proposals and measured 2,326,842 text boxes. Two masters still have four options each. The 123 repository tests passed.
+- 2026-12-09 20:49 UTC · 7 · 223 annotated blocks preserve 3,152 words across the same eight projects. The planner prefers pages whose required fields have real supplied copy. Optional credits can disappear when blank.
+- 2026-12-09 20:49 UTC · 8b · Approved manifest now has 345 individually checked stills at 77,769,430 bytes. Newly used pictures include Carbon’s original and disputed copy and the Course service-door and shared plate views.
+- 2026-12-09 20:49 UTC · 11 and 12.1 · The browser verified the first five complete authored pages of all eight sample decks, 36 route/viewports and keyboard-to-PPTX. Native sequence sheets capture what the app actually selected. Independent visual review is next.
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The 1,758-choice cull clears the bank-wide count. Some individual masters still have fewer than five options. The family visual samples and source-specific cover revisions remain in progress.
+- The final raw-copy cull and family visual reviews are in progress. There is no verified in-account Canva result.
 
 ## Left over
 

@@ -47,7 +47,7 @@
         "x": 8,
         "y": 8,
         "w": 73,
-        "h": 57
+        "h": 52
       },
       "aspect": 1.33,
       "align": "left",
@@ -66,7 +66,7 @@
         "x": 88,
         "y": 8,
         "w": 96,
-        "h": 59
+        "h": 52
       },
       "aspect": 1.85,
       "align": "right",
@@ -86,18 +86,18 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 68,
+        "y": 64,
         "w": 166,
-        "h": 34
+        "h": 40
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 88,
+        "maxWords": 33,
         "placeholder": "Tell what changes between the two sightings.",
         "example": "A key hangs over the empty hook at opening time. By the time the last swimmer finds it, the red cord is hanging from the inside of the locker. She knows who has been collecting the keys and where they were put.",
-        "caveat": "Use your own stills or marked staging references for both moments."
+        "caveat": "Use a short continuous note. Describe the visible change before explaining its significance."
       }
     }
   ],
@@ -116,6 +116,212 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the first sighting smaller and earlier in reading order. Keep the matching part of the object in both crops."
+    "rule": "Keep the first sighting smaller and earlier in reading order. Keep the matching part of the object in both crops.",
+    "arrangements": [
+      {
+        "id": "equal-distance",
+        "name": "Same distance before and after",
+        "why": "Keep the object at the same apparent scale when a small change carries the scene.",
+        "layers": [
+          {
+            "id": "object-first-seen",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 82,
+              "h": 56
+            }
+          },
+          {
+            "id": "object-has-returned",
+            "box": {
+              "x": 102,
+              "y": 14,
+              "w": 82,
+              "h": 56
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 176,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "big-before",
+        "name": "A large first impression",
+        "why": "Make the first object easy to recognize before the later view turns it into evidence.",
+        "layers": [
+          {
+            "id": "object-first-seen",
+            "box": {
+              "x": 0,
+              "y": 8,
+              "w": 115,
+              "h": 65
+            }
+          },
+          {
+            "id": "object-has-returned",
+            "box": {
+              "x": 125,
+              "y": 26,
+              "w": 59,
+              "h": 38
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 176,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "big-after",
+        "name": "The returned object takes the field",
+        "why": "Let the later view hold more weight when the discovery changes what came before.",
+        "layers": [
+          {
+            "id": "object-first-seen",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 61,
+              "h": 55
+            }
+          },
+          {
+            "id": "object-has-returned",
+            "box": {
+              "x": 79,
+              "y": 8,
+              "w": 113,
+              "h": 62
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 77,
+              "w": 162,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "cue-before-the-object",
+        "name": "Hear the clue before seeing it",
+        "why": "Show the source note above two lower pieces of visual evidence.",
+        "layers": [
+          {
+            "id": "object-first-seen",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 70,
+              "h": 63
+            }
+          },
+          {
+            "id": "object-has-returned",
+            "box": {
+              "x": 111,
+              "y": 34,
+              "w": 73,
+              "h": 63
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "object-becomes-a-detail",
+        "name": "One object comes closer",
+        "why": "Begin with the object in the room and leave the right field for the identifying detail.",
+        "layers": [
+          {
+            "id": "object-first-seen",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 91,
+              "h": 73
+            }
+          },
+          {
+            "id": "object-has-returned",
+            "box": {
+              "x": 112,
+              "y": 9,
+              "w": 72,
+              "h": 33
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 109,
+              "y": 48,
+              "w": 75,
+              "h": 55
+            }
+          }
+        ]
+      },
+      {
+        "id": "across-a-cut",
+        "name": "Across an interrupted view",
+        "why": "Give the two observations different reading heights when the intervening action cannot be shown.",
+        "layers": [
+          {
+            "id": "object-first-seen",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 67,
+              "h": 58
+            }
+          },
+          {
+            "id": "object-has-returned",
+            "box": {
+              "x": 97,
+              "y": 20,
+              "w": 87,
+              "h": 79
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 79,
+              "h": 34
+            }
+          }
+        ]
+      }
+    ]
   }
 }

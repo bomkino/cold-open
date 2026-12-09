@@ -236,6 +236,184 @@
       "standard",
       "expansive"
     ],
-    "rule": "Read the earlier strip downward, then cross the center frame to the later strip."
+    "rule": "Read the earlier strip downward, then cross the center frame to the later strip.",
+    "arrangements": [
+      {
+        "id": "key-frame-then-the-echoes",
+        "name": "One large frame with six echoes",
+        "why": "Show the turn at a size where lighting can be examined. Move the approach and consequence through two rows beside it.",
+        "layers": [
+          {
+            "id": "turning-light",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 96,
+              "h": 58
+            }
+          },
+          {
+            "id": "approach-1",
+            "box": {
+              "x": 110,
+              "y": 9,
+              "w": 24,
+              "h": 26
+            }
+          },
+          {
+            "id": "approach-2",
+            "box": {
+              "x": 135,
+              "y": 9,
+              "w": 24,
+              "h": 26
+            }
+          },
+          {
+            "id": "approach-3",
+            "box": {
+              "x": 160,
+              "y": 9,
+              "w": 24,
+              "h": 26
+            }
+          },
+          {
+            "id": "after-1",
+            "box": {
+              "x": 110,
+              "y": 39,
+              "w": 24,
+              "h": 26
+            }
+          },
+          {
+            "id": "after-2",
+            "box": {
+              "x": 135,
+              "y": 39,
+              "w": 24,
+              "h": 26
+            }
+          },
+          {
+            "id": "after-3",
+            "box": {
+              "x": 160,
+              "y": 39,
+              "w": 24,
+              "h": 26
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 45,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 57,
+              "y": 74,
+              "w": 127,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "sequence-below-the-frame",
+        "name": "A wide turn over the sequence",
+        "why": "Give the focal image the full upper read. The six low frames mark what comes in and what goes out.",
+        "layers": [
+          {
+            "id": "turning-light",
+            "box": {
+              "x": 40,
+              "y": 5,
+              "w": 112,
+              "h": 52
+            }
+          },
+          {
+            "id": "approach-1",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 26,
+              "h": 20
+            }
+          },
+          {
+            "id": "approach-2",
+            "box": {
+              "x": 36,
+              "y": 59,
+              "w": 26,
+              "h": 20
+            }
+          },
+          {
+            "id": "approach-3",
+            "box": {
+              "x": 64,
+              "y": 59,
+              "w": 26,
+              "h": 20
+            }
+          },
+          {
+            "id": "after-1",
+            "box": {
+              "x": 101,
+              "y": 59,
+              "w": 26,
+              "h": 20
+            }
+          },
+          {
+            "id": "after-2",
+            "box": {
+              "x": 129,
+              "y": 59,
+              "w": 26,
+              "h": 20
+            }
+          },
+          {
+            "id": "after-3",
+            "box": {
+              "x": 157,
+              "y": 59,
+              "w": 26,
+              "h": 20
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 48,
+              "h": 21
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 60,
+              "y": 82,
+              "w": 124,
+              "h": 22
+            }
+          }
+        ]
+      }
+    ]
   }
 }

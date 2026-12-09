@@ -7,6 +7,12 @@ export interface SamplePicture extends ImageAsset {
   standIn?: boolean;
 }
 
+export interface SamplePageArt {
+  layout: string;
+  pictures?: Record<string, string>;
+  cues?: Array<{ text: string; pictures: Record<string, string> }>;
+}
+
 interface ArtOptions {
   preferred?: string;
   slots?: Readonly<Record<string, string>>;
@@ -17,6 +23,13 @@ function frameBeat(frame: ImageLayer, layout: Layout): string {
   if (/character|portrait|close-face/u.test(frame.id)) return 'character';
   if (/style-frame|motion/u.test(frame.id)) return 'style-frame';
   return layout.beat;
+}
+
+export function samplePictureSlots(layout: Layout, design: SamplePageArt | undefined,
+  copy: Readonly<Record<string, { text: string }>>): Record<string, string> | undefined {
+  if (design?.layout !== layout.id.split('.')[0]) return undefined;
+  const cue = design.cues?.find(({ text }) => Object.values(copy).some((slot) => slot.text.includes(text)));
+  return cue ? { ...design.pictures, ...cue.pictures } : design.pictures;
 }
 
 /** Choose fictional sample art. Uploaded pictures keep the filmmaker's file order. */

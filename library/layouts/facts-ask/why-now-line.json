@@ -166,6 +166,213 @@
             }
           }
         ]
+      },
+      {
+        "id": "condition-on-first-line",
+        "name": "Present condition before its heading",
+        "why": "Lead with the event or condition when it makes the connection to this moment clear on its own.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 171,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 173,
+              "h": 66
+            }
+          }
+        ]
+      },
+      {
+        "id": "with-a-pause-between",
+        "name": "Pause before the argument",
+        "why": "Keep a deliberate beat before a quiet reason for making the film now.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 175,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 23,
+              "y": 52,
+              "w": 156,
+              "h": 52
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "present-condition-beside-the-label",
+        "name": "Timing in a separate reading field",
+        "why": "Make room for an uninterrupted account of the present condition, with the heading held in its own outside measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 132,
+              "y": 41,
+              "w": 52,
+              "h": 43
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 117,
+              "h": 91
+            }
+          }
+        ]
+      },
+      {
+        "id": "condition-and-film-across-the-page",
+        "name": "A centered short reason",
+        "why": "Let a short, personal reason sound like a direct address, with the wording kept intact.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 31,
+              "y": 9,
+              "w": 129,
+              "h": 17
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 24,
+              "y": 29,
+              "w": 145,
+              "h": 74
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "timing-as-a-margin-note",
+        "name": "Timing label in a working margin",
+        "why": "Keep the reader in the present-tense argument and let the section label stay just outside its reading line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 52,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 69,
+              "y": 9,
+              "w": 114,
+              "h": 94
+            }
+          }
+        ]
+      },
+      {
+        "id": "finish-with-the-question",
+        "name": "The timing heading closes the thought",
+        "why": "Let the present condition arrive first and the words Why now name its purpose on the far reading edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 98,
+              "y": 81,
+              "w": 86,
+              "h": 23
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 24,
+              "y": 9,
+              "w": 156,
+              "h": 67
+            }
+          }
+        ]
+      },
+      {
+        "id": "why-now-at-the-outer-entry",
+        "name": "A right-hand reading area",
+        "why": "A right-hand paragraph sets the timing statement apart when the story pages enter from the opposite edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 51,
+              "y": 8,
+              "w": 132,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 51,
+              "y": 33,
+              "w": 132,
+              "h": 70
+            }
+          }
+        ]
+      },
+      {
+        "id": "wait-before-reading",
+        "name": "An upper heading with a later answer",
+        "why": "The page can hold an upper section name and a lower answer when the change in timing deserves a beat.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 173,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 39,
+              "y": 45,
+              "w": 144,
+              "h": 59
+            },
+            "anchor": "bottom"
+          }
+        ]
       }
     ]
   }

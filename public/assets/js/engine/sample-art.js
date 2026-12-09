@@ -5,6 +5,12 @@ function frameBeat(frame, layout) {
         return 'style-frame';
     return layout.beat;
 }
+export function samplePictureSlots(layout, design, copy) {
+    if (design?.layout !== layout.id.split('.')[0])
+        return undefined;
+    const cue = design.cues?.find(({ text }) => Object.values(copy).some((slot) => slot.text.includes(text)));
+    return cue ? { ...design.pictures, ...cue.pictures } : design.pictures;
+}
 /** Choose fictional sample art. Uploaded pictures keep the filmmaker's file order. */
 export function assignSampleArt(layout, pictures, { preferred, slots, used = new Set() } = {}) {
     const available = [...new Map(pictures.map((picture) => [picture.src, picture])).values()];

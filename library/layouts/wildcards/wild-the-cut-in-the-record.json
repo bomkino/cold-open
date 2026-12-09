@@ -111,6 +111,110 @@
       "standard",
       "expansive"
     ],
-    "rule": "Never remove the gap or crop the record itself. Change aspect only to fit the source paper or photograph."
+    "rule": "Never remove the gap or crop the record itself. Change aspect only to fit the source paper or photograph.",
+    "arrangements": [
+      {
+        "id": "record-before-the-gap",
+        "name": "A large record before the gap",
+        "why": "Give the earlier record its whole material shape and let the later frame arrive at a smaller scale.",
+        "layers": [
+          {
+            "id": "record-before",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 121,
+              "h": 64
+            }
+          },
+          {
+            "id": "record-after",
+            "box": {
+              "x": 135,
+              "y": 15,
+              "w": 49,
+              "h": 53
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 77,
+              "w": 176,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "step-from-source",
+        "name": "A visible step across time",
+        "why": "Lower the second source while the earlier one holds the first edge. The line under the first makes the time gap legible.",
+        "layers": [
+          {
+            "id": "record-before",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 89,
+              "h": 61
+            }
+          },
+          {
+            "id": "record-after",
+            "box": {
+              "x": 102,
+              "y": 35,
+              "w": 82,
+              "h": 64
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 91,
+              "h": 31
+            }
+          }
+        ]
+      },
+      {
+        "id": "read-about-the-cut",
+        "name": "Name the gap before seeing it",
+        "why": "Give the cut its source in words before two intact observations appear in a shared row.",
+        "layers": [
+          {
+            "id": "record-before",
+            "box": {
+              "x": 22,
+              "y": 37,
+              "w": 65,
+              "h": 63
+            }
+          },
+          {
+            "id": "record-after",
+            "box": {
+              "x": 106,
+              "y": 37,
+              "w": 65,
+              "h": 63
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 25
+            }
+          }
+        ]
+      }
+    ]
   }
 }

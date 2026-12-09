@@ -110,6 +110,108 @@
       false,
       true
     ],
-    "rule": "Keep the 1.33 composition intact with side paper visible. Move the hold vertically inside its well."
+    "rule": "Keep the 1.33 composition intact with side paper visible. Move the hold vertically inside its well.",
+    "arrangements": [
+      {
+        "id": "near-the-door",
+        "name": "The frame at the near edge",
+        "why": "Let the reader look through the left wall, then describe what can be heard or seen there.",
+        "layers": [
+          {
+            "id": "threshold",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 120,
+              "h": 90
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 130,
+              "y": 22,
+              "w": 54,
+              "h": 79
+            }
+          }
+        ]
+      },
+      {
+        "id": "description-before-entry",
+        "name": "Tell us before we enter",
+        "why": "Keep copy in the left field until a door opens onto the right edge.",
+        "layers": [
+          {
+            "id": "threshold",
+            "box": {
+              "x": 102,
+              "y": 0,
+              "w": 90,
+              "h": 69
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 84,
+              "h": 71
+            }
+          }
+        ]
+      },
+      {
+        "id": "name-the-next-room",
+        "name": "Approach the threshold",
+        "why": "Read the approach across the top. The dark room opens under the last line.",
+        "layers": [
+          {
+            "id": "threshold",
+            "box": {
+              "x": 29,
+              "y": 35,
+              "w": 146,
+              "h": 71
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 7,
+              "w": 148,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "window-at-the-foot",
+        "name": "Looking down at the opening",
+        "why": "Place the frame low enough to keep the weight on the dark view.",
+        "layers": [
+          {
+            "id": "threshold",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 121,
+              "h": 76
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 139,
+              "y": 9,
+              "w": 45,
+              "h": 87
+            }
+          }
+        ]
+      }
+    ]
   }
 }

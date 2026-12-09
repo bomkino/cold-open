@@ -48,8 +48,8 @@
       "box": {
         "x": 8,
         "y": 9,
-        "w": 120,
-        "h": 30
+        "w": 119,
+        "h": 38
       },
       "align": "left",
       "anchor": "top",
@@ -69,9 +69,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 39,
+        "y": 50,
         "w": 108,
-        "h": 53
+        "h": 46
       },
       "align": "left",
       "anchor": "top",
@@ -163,7 +163,7 @@
     }
   ],
   "axes": {
-    "rule": "Keep the premise in the wide spine and the three decision fields in the rail.",
+    "rule": "Keep the title and premise as the first reading field. Follow with the current facts, one clear ask and a contact route. Keep a continuous reading line for the address where it needs more room.",
     "arrangements": [
       {
         "id": "contact-rail",
@@ -201,9 +201,9 @@
             "id": "premise",
             "box": {
               "x": 8,
-              "y": 42,
+              "y": 50,
               "w": 112,
-              "h": 52
+              "h": 46
             }
           }
         ]
@@ -228,16 +228,16 @@
               "x": 8,
               "y": 9,
               "w": 119,
-              "h": 31
+              "h": 39
             }
           },
           {
             "id": "premise",
             "box": {
               "x": 8,
-              "y": 42,
+              "y": 50,
               "w": 119,
-              "h": 52
+              "h": 46
             }
           },
           {
@@ -265,6 +265,441 @@
               "y": 83,
               "w": 38,
               "h": 13
+            }
+          }
+        ]
+      },
+      {
+        "id": "decision-strip-bottom",
+        "name": "Decision strip across the bottom",
+        "why": "Let the film title and full premise take the page, with format, request and contact lined up below one shared rule for a quick second read.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 37,
+              "w": 163,
+              "h": 29
+            }
+          },
+          {
+            "id": "rail",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 44,
+              "h": 24
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 58,
+              "y": 76,
+              "w": 64,
+              "h": 24
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 128,
+              "y": 76,
+              "w": 56,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "headline-across-front",
+        "name": "Headline across two columns",
+        "why": "Use a full headline and a rule at the top when the film title should work from a distance and the premise needs a steady reading column below.",
+        "layers": [
+          {
+            "id": "rail",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 176,
+              "h": 26
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 45,
+              "w": 96,
+              "h": 55
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 112,
+              "y": 45,
+              "w": 72,
+              "h": 16
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 112,
+              "y": 64,
+              "w": 72,
+              "h": 17
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 112,
+              "y": 85,
+              "w": 72,
+              "h": 15
+            }
+          }
+        ]
+      },
+      {
+        "id": "centered-credits",
+        "name": "Centered synopsis and credits",
+        "why": "Use the center line for a concise synopsis and compact handoff. The horizontal rule marks the change from the film to the facts, ask and address.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 26
+            },
+            "align": "center"
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 20,
+              "y": 37,
+              "w": 152,
+              "h": 27
+            },
+            "align": "center"
+          },
+          {
+            "id": "rail",
+            "box": {
+              "x": 48,
+              "y": 66,
+              "w": 96,
+              "h": 1
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 20,
+              "y": 69,
+              "w": 152,
+              "h": 9
+            },
+            "align": "center"
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 20,
+              "y": 80,
+              "w": 152,
+              "h": 9
+            },
+            "align": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 20,
+              "y": 92,
+              "w": 152,
+              "h": 8
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "front-decision-rail",
+        "name": "Decision rail on the left",
+        "why": "Give a returning reader a place to find the next step along the left edge. Keep the larger title and the premise together on the right.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 72,
+              "y": 8,
+              "w": 112,
+              "h": 38
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 72,
+              "y": 48,
+              "w": 112,
+              "h": 52
+            }
+          },
+          {
+            "id": "rail",
+            "box": {
+              "x": 62,
+              "y": 48,
+              "w": 1,
+              "h": 52
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 8,
+              "y": 51,
+              "w": 48,
+              "h": 15
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 48,
+              "h": 18
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 8,
+              "y": 89,
+              "w": 48,
+              "h": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "request-and-address",
+        "name": "Request and address side by side",
+        "why": "Give the request a full field for a time-sensitive reply and put the address beside it. Keep the factual sentence with the pitch above the rule.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 37,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 176,
+              "h": 9
+            }
+          },
+          {
+            "id": "rail",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 109,
+              "h": 20
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 123,
+              "y": 80,
+              "w": 61,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-as-billing",
+        "name": "Contact on its own line",
+        "why": "Keep the format and request beside the premise. Give a longer address a line of its own at the foot so it can be copied whole.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 25
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 108,
+              "h": 44
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 123,
+              "y": 39,
+              "w": 61,
+              "h": 19
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 123,
+              "y": 62,
+              "w": 61,
+              "h": 21
+            }
+          },
+          {
+            "id": "rail",
+            "box": {
+              "x": 8,
+              "y": 86,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 176,
+              "h": 10
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "title-in-own-field",
+        "name": "Title and premise in equal-height fields",
+        "why": "Set the title against a narrower, taller premise column. Begin the practical details underneath both, where the reader can scan them left to right.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 90,
+              "h": 53
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 109,
+              "y": 8,
+              "w": 75,
+              "h": 53
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "rail",
+            "box": {
+              "x": 103,
+              "y": 8,
+              "w": 1,
+              "h": 53
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 44,
+              "h": 31
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 58,
+              "y": 69,
+              "w": 64,
+              "h": 31
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 128,
+              "y": 69,
+              "w": 56,
+              "h": 31
             }
           }
         ]

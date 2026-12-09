@@ -166,6 +166,293 @@
             }
           }
         ]
+      },
+      {
+        "id": "credits-before-label",
+        "name": "Credits as the first reading line",
+        "why": "Use completed responsibility lines first when the reader is checking who does the work.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 173,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 174,
+              "h": 67
+            }
+          }
+        ]
+      },
+      {
+        "id": "role-column-with-outer-label",
+        "name": "Roles with a side label",
+        "why": "Let named jobs and responsibilities run in one continuous measure while the team label sits beyond it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 138,
+              "y": 46,
+              "w": 46,
+              "h": 39
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 120,
+              "h": 88
+            }
+          }
+        ]
+      },
+      {
+        "id": "credits-centered-for-readout",
+        "name": "Short credits read aloud",
+        "why": "A compact collection of production roles can be read across a centered field without losing the wording of a credit.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 25,
+              "y": 9,
+              "w": 142,
+              "h": 19
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 29,
+              "w": 158,
+              "h": 73
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "crew-at-the-lower-edge",
+        "name": "A longer reading measure after the title",
+        "why": "Start the names on a lower line and leave the top open for a complete team heading.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 174,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 53,
+              "w": 163,
+              "h": 51
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "read-a-credit-at-a-time",
+        "name": "Tall position for individual credit lines",
+        "why": "A narrower, tall column gives long credit titles and responsibility clauses room to wrap as a line of work.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 48,
+              "h": 28
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 73,
+              "y": 9,
+              "w": 108,
+              "h": 93
+            }
+          }
+        ]
+      },
+      {
+        "id": "credit-imprint",
+        "name": "Credits finish at the outer foot",
+        "why": "Read responsibilities first and leave the team label as a closing imprint at the outside edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 104,
+              "y": 82,
+              "w": 80,
+              "h": 20
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 10,
+              "w": 161,
+              "h": 67
+            }
+          }
+        ]
+      },
+      {
+        "id": "responsibility-field-low",
+        "name": "Credit column drops to its own reading line",
+        "why": "Keep the section name distinct from a right-hand list when a longer credit explains who does what.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 173,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 52,
+              "y": 41,
+              "w": 130,
+              "h": 63
+            }
+          }
+        ]
+      },
+      {
+        "id": "credit-status-beside-work",
+        "name": "Team label near the first responsibilities",
+        "why": "Use a right-hand list when a publisher needs to preserve descriptions beside an original name or role.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 11,
+              "w": 55,
+              "h": 24
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 77,
+              "y": 17,
+              "w": 106,
+              "h": 87
+            }
+          }
+        ]
+      },
+      {
+        "id": "roster-before-the-imprint",
+        "name": "Centered credits with a closing imprint",
+        "why": "Let the roles read as a roster and put the team label below when shared credit needs the same weight across lines.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 25,
+              "y": 84,
+              "w": 142,
+              "h": 18
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 13,
+              "y": 8,
+              "w": 166,
+              "h": 69
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "screen-credits-at-the-outer-foot",
+        "name": "Lower reading field for screen credits",
+        "why": "Use a distinctly lower reading edge when these credits follow a cast page or a production statement.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 173,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 79,
+              "y": 49,
+              "w": 105,
+              "h": 54
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "credits-before-the-side-label",
+        "name": "Working credits above the verification label",
+        "why": "Set the label at the far upper edge and place the credit wording in a narrower left reading measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 119,
+              "y": 9,
+              "w": 65,
+              "h": 21
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 103,
+              "h": 77
+            },
+            "anchor": "center"
+          }
+        ]
       }
     ]
   }

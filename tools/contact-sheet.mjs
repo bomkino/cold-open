@@ -25,7 +25,9 @@ const proofFilms = {
   'episode-open-and-turn': 'the-window-for-exceptions', 'future-seasons-space': 'night-shift-at-the-spare-sky',
   'story-choice-transfer': 'carbon-season', 'story-theme-cost': 'the-tide-has-a-timetable',
   'wild-a-line-before-we-see': 'the-pool-at-six',
+  'wild-one-object-returns': 'the-pool-at-six',
   'cover-poster-on-paper': 'the-pool-at-six',
+  'cover-the-service-changes': 'the-tide-has-a-timetable',
   'archive-pair-provenance': 'the-tide-has-a-timetable', 'artist-note-at-work': 'the-tide-has-a-timetable',
   'look-costume-through-use': 'juniper-and-the-weather-wardrobe',
 };
@@ -34,10 +36,12 @@ const proofPictures = {
   'a-testable-scene': { 'proof-frame': 'detail-pool-plant-room' },
   'creator-first-underwater': { 'camera-point-of-view': 'next-pool-last-length-underwater' },
   'cover-poster-on-paper': { 'unlettered-poster': 'third-pool-key-at-the-waterline' },
+  'cover-the-service-changes': { 'journey-frame': 'tide-overland-wait' },
   'archive-pair-provenance': { 'record-a': 'next-master-archive-pair-provenance-record-a', 'record-b': 'next-master-archive-pair-provenance-record-b' },
   'artist-note-at-work': { 'working-material': 'tide-nevin' },
   'look-costume-through-use': { 'whole-garment': 'third-juniper-juniper-person-in-action', 'garment-is-changed': 'third-juniper-garment-garment-is-changed' },
   'wild-a-line-before-we-see': { 'revealing-fragment': 'next-pool-last-length-underwater' },
+  'wild-one-object-returns': { 'object-first-seen': 'next-pool-pool-door-before', 'object-has-returned': 'detail-pool-pool-door-after' },
   'animated-size-at-a-glance': { 'full-body-scale': 'third-juniper-juniper-person-in-action', 'reach-detail': 'third-juniper-hand-in-fold-native' },
   'animation-method-material': { material: 'third-juniper-dawn-planes-pole-a-surface', 'finished-style-frame': 'third-juniper-hand-in-fold-animated-depth-for-a-reason' },
   'story-choice-transfer': {
@@ -102,6 +106,12 @@ export function articleHtml(slide) {
 
 async function pictureContrast(page, layout, slide) {
   const ids = new Set(layout.layers.filter((layer) => layer.type === 'text' && layer.color === 'ink-on-picture').map(({id})=>id));
+  const pictures = slide.boxes.filter(({ type, asset }) => type === 'image' && asset);
+  for (const box of slide.boxes) {
+    if (box.type !== 'text') continue;
+    if (pictures.some((picture) => box.x < picture.x + picture.w && box.x + box.w > picture.x &&
+        box.y < picture.y + picture.h && box.y + box.h > picture.y)) ids.add(box.id);
+  }
   if (!ids.size) return [];
   const regions = await page.locator('.co-copy').evaluateAll((elements, wanted) => elements.flatMap((element) => {
     const id = element.getAttribute('data-layer');
@@ -176,9 +186,10 @@ async function main() {
   const stage = { x: 0, y: 0, w: library.canvas.width / library.grid.step, h: library.canvas.height / library.grid.step };
   let layouts = matches;
   if (argument === 'variants') {
-    const bank = await readJson('library/variant-index.json');
+    const scoped = familySelection && process.argv.includes('--scoped') ? `build/renders/bank/cull-${familySelection}` : undefined;
+    const bank = await readJson(scoped ? `${scoped}/variant-index.json` : 'library/variant-index.json');
     const entries = matches.flatMap((layout) => (bank[layout.id] ?? []).map((variant) => applyVariant(layout, variant, stage)));
-    const audit = familySelection ? await readJson('codex/reviews/bank/cull.json') : undefined;
+    const audit = familySelection ? await readJson(scoped ? `${scoped}/cull.json` : 'codex/reviews/bank/cull.json') : undefined;
     const scores = new Map(audit?.audit.flatMap(({ kept }) => kept.map(({ id, score }) => [id, score])));
     const weakest = familySelection ? [...entries].sort((a, b) => (scores.get(a.id) ?? Infinity) - (scores.get(b.id) ?? Infinity) || a.id.localeCompare(b.id)).slice(0, 12) : [];
     const weakestIds = new Set(weakest.map(({ id }) => id));

@@ -122,6 +122,144 @@
       "top",
       "bottom"
     ],
-    "rule": "Keep the context and reply on opposite margins and preserve the attribution with the reply."
+    "rule": "Keep the context and reply on opposite margins and preserve the attribution with the reply.",
+    "arrangements": [
+      {
+        "id": "reply-near-the-foot",
+        "name": "Delay the reply until the foot",
+        "why": "A small account enters at the top before a long open field and a final line.",
+        "layers": [
+          {
+            "id": "reply-context",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 109,
+              "h": 28
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 11,
+              "y": 55,
+              "w": 173,
+              "h": 36
+            }
+          },
+          {
+            "id": "quote-credit",
+            "box": {
+              "x": 68,
+              "y": 92,
+              "w": 116,
+              "h": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-sits-alone-on-the-right",
+        "name": "Hold the reply beside a silence",
+        "why": "A contained context sits to the left. Set the answer large and low on the right.",
+        "layers": [
+          {
+            "id": "reply-context",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 71,
+              "h": 65
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 86,
+              "y": 39,
+              "w": 98,
+              "h": 48
+            }
+          },
+          {
+            "id": "quote-credit",
+            "box": {
+              "x": 94,
+              "y": 89,
+              "w": 90,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-in-one-held-column",
+        "name": "Read down one column",
+        "why": "Use one wide margin and a lower attribution where the reply has enough weight to stand alone.",
+        "layers": [
+          {
+            "id": "reply-context",
+            "box": {
+              "x": 30,
+              "y": 10,
+              "w": 112,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 30,
+              "y": 46,
+              "w": 140,
+              "h": 43
+            }
+          },
+          {
+            "id": "quote-credit",
+            "box": {
+              "x": 30,
+              "y": 90,
+              "w": 140,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-after-the-cut",
+        "name": "Let the answer arrive sooner",
+        "why": "When the source is brief, give the reply a close change of scale and keep a clean area beneath it.",
+        "layers": [
+          {
+            "id": "reply-context",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 102,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 20,
+              "y": 34,
+              "w": 164,
+              "h": 41
+            }
+          },
+          {
+            "id": "quote-credit",
+            "box": {
+              "x": 66,
+              "y": 76,
+              "w": 118,
+              "h": 12
+            }
+          }
+        ]
+      }
+    ]
   }
 }

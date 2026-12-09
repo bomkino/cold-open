@@ -1,61 +1,330 @@
 {
   "a-voice-below-the-toll": {
-    "style": { "palette": "sodium-street", "pair": "source-public", "size": "L", "mode": "night" },
+    "style": {
+      "palette": "sodium-street",
+      "pair": "source-public",
+      "size": "L",
+      "mode": "night"
+    },
     "pages": {
-      "cover": { "layout": "cover-sound-arrives-first", "pictures": { "listening-still": "next-toll-slack-cord" } },
-      "logline": { "layout": "logline-obstacle", "pictures": { "obstacle": "third-toll-dead-line" } }
-    }
+      "cover": {
+        "layout": "cover-sound-arrives-first",
+        "pictures": {
+          "listening-still": "next-toll-slack-cord"
+        }
+      },
+      "logline": {
+        "layout": "logline-obstacle",
+        "pictures": {
+          "obstacle": "third-toll-dead-line"
+        }
+      },
+      "creator-note": {
+        "layout": "opening-maker-observation",
+        "pictures": {
+          "maker-detail": "support-toll-03-plant-leaves"
+        }
+      },
+      "synopsis": {
+        "layout": "synopsis-at-the-door",
+        "pictures": {
+          "threshold": "support-toll-02-rescue-bank"
+        }
+      },
+      "world": {
+        "layout": "look-hold-wide",
+        "pictures": {
+          "crossing": "next-toll-bank-at-first-light"
+        }
+      }
+    },
+    "opening": [
+      "cover",
+      "logline",
+      "creator-note",
+      "synopsis",
+      "world"
+    ]
   },
   "carbon-season": {
-    "style": { "palette": "carbon-paper", "pair": "baskerville-work", "size": "L", "mode": "day" },
+    "style": {
+      "palette": "carbon-paper",
+      "pair": "baskerville-work",
+      "size": "L",
+      "mode": "day"
+    },
     "pages": {
-      "cover": { "layout": "cover-piece-of-the-record", "pictures": { "archival-object": "next-carbon-register" } },
-      "logline": { "layout": "logline-obstacle", "pictures": { "obstacle": "third-carbon-second-copy" } }
+      "cover": {
+        "layout": "cover-piece-of-the-record",
+        "pictures": {
+          "archival-object": "commission-carbon-disputed-copy-alt"
+        }
+      },
+      "logline": {
+        "layout": "logline-obstacle",
+        "pictures": {
+          "obstacle": "next-carbon-carbon-pull"
+        }
+      },
+      "synopsis": {
+        "layout": "synopsis-continuous",
+        "pictures": {}
+      },
+      "world": {
+        "layout": "look-hold-single-threshold",
+        "pictures": {
+          "threshold": "fourth-carbon-clerk-ledger-columns-shared-world"
+        }
+      }
     }
   },
   "juniper-and-the-weather-wardrobe": {
-    "style": { "palette": "painted-cels", "pair": "crimson-instrument", "size": "L", "mode": "day" },
+    "style": {
+      "palette": "painted-cels",
+      "pair": "crimson-instrument",
+      "size": "L",
+      "mode": "day"
+    },
     "pages": {
-      "cover": { "layout": "cover-first-thing-the-audience-knows", "pictures": { "fact-in-the-world": "fourth-juniper-laundry-fact" } },
-      "style-frame": { "layout": "style-frame-action", "pictures": { "style-frame": "third-juniper-hand-in-fold-native" } }
+      "cover": {
+        "layout": "cover-first-thing-the-audience-knows",
+        "pictures": {
+          "fact-in-the-world": "fourth-juniper-laundry-fact"
+        }
+      },
+      "style-frame": {
+        "layout": "style-frame-action",
+        "pictures": {
+          "style-frame": "third-juniper-hand-in-fold-native"
+        }
+      },
+      "visual": {
+        "layout": "look-color-permission",
+        "pictures": {
+          "color-before": "next-juniper-depth",
+          "color-enters": "juniper-seed-sail-town"
+        }
+      },
+      "sound": {
+        "layout": "sound-in-three-frames",
+        "pictures": {
+          "before-sound": "support-juniper-01-line-still",
+          "sound-begins": "support-juniper-02-line-tug",
+          "sound-carries": "support-juniper-03-sail-rises"
+        }
+      }
     }
   },
   "night-shift-at-the-spare-sky": {
     "pages": {
-      "cover": { "layout": "cover-rule-and-exception", "pictures": { "routine-first": "next-night-window-routine-one", "routine-second": "next-night-window-routine-two", "routine-third": "next-night-window-routine-three", "rule-broken": "next-night-window-exception" } },
-      "logline": { "layout": "opening-premise-on-the-cut", "pictures": { "opening-frame": "next-night-stuck-dusk-opening-premise-on-the-cut" } }
+      "cover": {
+        "layout": "cover-rule-and-exception",
+        "pictures": {
+          "routine-first": "next-night-window-routine-one",
+          "routine-second": "next-night-window-routine-two",
+          "routine-third": "next-night-window-routine-three",
+          "rule-broken": "night-reflected-kitchen"
+        }
+      },
+      "logline": {
+        "layout": "opening-premise-on-the-cut",
+        "pictures": {
+          "opening-frame": "next-night-stuck-dusk-opening-premise-on-the-cut"
+        }
+      },
+      "world": {
+        "layout": "look-hold-single-threshold",
+        "pictures": {
+          "threshold": "third-night-proof-open-door"
+        }
+      },
+      "character": {
+        "layout": "person-in-action",
+        "cues": [
+          {
+            "text": "CERA (30s)",
+            "pictures": {
+              "working-frame": "next-night-cera-person-in-action"
+            }
+          },
+          {
+            "text": "ARVEL (50s)",
+            "pictures": {
+              "working-frame": "next-night-arvel-person-in-action"
+            }
+          },
+          {
+            "text": "RIALL (30s)",
+            "pictures": {
+              "working-frame": "detail-night-riall"
+            }
+          }
+        ]
+      }
     }
   },
   "the-pool-at-six": {
-    "style": { "palette": "pool-light", "pair": "instrument-dm", "size": "L", "mode": "night" },
-    "opening": ["cover", "logline", "creator-note", "synopsis", "tone"],
+    "style": {
+      "palette": "pool-light",
+      "pair": "instrument-dm",
+      "size": "L",
+      "mode": "night"
+    },
+    "opening": [
+      "cover",
+      "logline",
+      "creator-note",
+      "synopsis",
+      "tone"
+    ],
     "pages": {
-      "cover": { "layout": "cover-at-the-waterline", "pictures": { "opening-waterline": "pool-empty" } },
-      "logline": { "layout": "logline-page-turn" },
-      "creator-note": { "layout": "creator-first-underwater", "pictures": { "camera-point-of-view": "next-pool-last-length-underwater" } },
-      "synopsis": { "layout": "synopsis-direct-sequence" },
-      "tone": { "layout": "tone-in-close-up", "pictures": { "tone-detail": "detail-pool-sock-and-block" } }
+      "cover": {
+        "layout": "cover-at-the-waterline",
+        "pictures": {
+          "opening-waterline": "pool-empty"
+        }
+      },
+      "logline": {
+        "layout": "logline-page-turn"
+      },
+      "creator-note": {
+        "layout": "creator-first-underwater",
+        "pictures": {
+          "camera-point-of-view": "next-pool-last-length-underwater"
+        }
+      },
+      "synopsis": {
+        "layout": "synopsis-direct-sequence"
+      },
+      "tone": {
+        "layout": "tone-in-close-up",
+        "pictures": {
+          "tone-detail": "detail-pool-sock-and-block"
+        }
+      }
     }
   },
   "the-second-first-course": {
-    "style": { "palette": "late-dinner", "pair": "newsreader-public", "size": "L", "mode": "night" },
+    "style": {
+      "palette": "late-dinner",
+      "pair": "newsreader-public",
+      "size": "L",
+      "mode": "night"
+    },
     "pages": {
-      "cover": { "layout": "cover-empty-place-at-the-table", "pictures": { "group-with-gap": "next-course-open-seat" } },
-      "synopsis": { "layout": "synopsis-at-the-door", "pictures": { "threshold": "next-course-dining-door" } }
+      "cover": {
+        "layout": "cover-empty-place-at-the-table",
+        "pictures": {
+          "group-with-gap": "next-course-open-seat"
+        }
+      },
+      "synopsis": {
+        "layout": "synopsis-at-the-service-door",
+        "pictures": {
+          "service-door": "next-course-dining-door"
+        }
+      },
+      "logline": {
+        "layout": "logline-quiet",
+        "pictures": {}
+      },
+      "creator-note": {
+        "layout": "artist-note-at-work",
+        "pictures": {
+          "working-material": "commission-course-between-two-hands"
+        }
+      }
     }
   },
   "the-tide-has-a-timetable": {
     "pages": {
-      "cover": { "layout": "cover-horizon", "pictures": { "scope-horizon": "tide-public-bank" } },
-      "creator-note": { "layout": "artist-note-at-work", "pictures": { "working-material": "tide-nevin" } },
-      "archive": { "layout": "archive-pair-provenance", "pictures": { "record-a": "next-master-archive-pair-provenance-record-a", "record-b": "next-master-archive-pair-provenance-record-b" } }
-    }
+      "cover": {
+        "layout": "cover-the-service-changes",
+        "pictures": {
+          "journey-frame": "tide-overland-wait"
+        }
+      },
+      "creator-note": {
+        "layout": "artist-note-at-work",
+        "pictures": {
+          "working-material": "tide-nevin"
+        }
+      },
+      "archive": {
+        "layout": "archive-pair-provenance",
+        "pictures": {
+          "record-a": "next-master-archive-pair-provenance-record-a",
+          "record-b": "next-master-archive-pair-provenance-record-b"
+        }
+      },
+      "logline": {
+        "layout": "logline-quiet",
+        "pictures": {}
+      },
+      "ethics": {
+        "layout": "ethics-with-space",
+        "pictures": {}
+      }
+    },
+    "style": {
+      "palette": "oyster-tide",
+      "pair": "oswald-spectral",
+      "size": "L",
+      "mode": "day"
+    },
+    "opening": [
+      "cover",
+      "logline",
+      "creator-note",
+      "access",
+      "ethics"
+    ]
   },
   "the-window-for-exceptions": {
-    "style": { "palette": "office-day", "pair": "space-instrument", "size": "L", "mode": "day" },
+    "style": {
+      "palette": "office-day",
+      "pair": "space-instrument",
+      "size": "L",
+      "mode": "day"
+    },
     "pages": {
-      "cover": { "layout": "cover-the-cold-open", "pictures": { "opening-scene-still": "commission-window-drawer-and-piano" } },
-      "episode": { "layout": "series-episode-closed-case", "copyIncludes": "Episode 2", "pictures": { "case-detail": "support-window-02-lost-piano" } }
+      "cover": {
+        "layout": "cover-the-cold-open",
+        "pictures": {
+          "opening-scene-still": "commission-window-drawer-and-piano"
+        }
+      },
+      "episode": {
+        "layout": "series-episode-closed-case",
+        "cues": [
+          {
+            "text": "Episode 2",
+            "pictures": {
+              "case-detail": "support-window-02-lost-piano"
+            }
+          }
+        ]
+      },
+      "tone": {
+        "layout": "tone-in-close-up",
+        "pictures": {
+          "tone-detail": "window-ticket-pause"
+        }
+      },
+      "logline": {
+        "layout": "logline-obstacle",
+        "pictures": {
+          "obstacle": "next-window-engine"
+        }
+      },
+      "creator-note": {
+        "layout": "opening-directing-one-choice",
+        "pictures": {}
+      },
+      "series-engine": {
+        "layout": "series-engine-different-outcomes",
+        "pictures": {}
+      }
     }
   }
 }

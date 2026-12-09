@@ -113,6 +113,232 @@
       1.66,
       1.85
     ],
-    "rule": "Preserve the entire action and keep its explanation beside it."
+    "rule": "Preserve the entire action and keep its explanation beside it.",
+    "arrangements": [
+      {
+        "id": "finished-frame-before-the-note",
+        "name": "Hold a finished frame first",
+        "why": "Show the complete film frame across the upper page when the movement is easier to understand after seeing the whole composition.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 62
+            },
+            "aspect": 2.39,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 55,
+              "h": 25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 69,
+              "y": 67,
+              "w": 115,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-rule-before-the-frame",
+        "name": "Read the movement before the frame",
+        "why": "Name the physical rule in one full measure and let the intact picture answer it along the bottom edge.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 0,
+              "y": 63,
+              "w": 192,
+              "h": 45
+            },
+            "aspect": 2.39,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 173,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 173,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-upright-action",
+        "name": "One upright action alongside the note",
+        "why": "Hold the whole character in an upright original when the feet, hands, and object all matter to the action.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 72,
+              "h": 108
+            },
+            "aspect": 0.67,
+            "anchor": "center",
+            "align": "left"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 83,
+              "y": 11,
+              "w": 101,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 83,
+              "y": 36,
+              "w": 101,
+              "h": 68
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "the-intact-detail-in-the-corner",
+        "name": "A complete close frame in the corner",
+        "why": "Keep a square or short still intact in the far corner when the paragraph needs to describe what happens outside the image.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 120,
+              "y": 0,
+              "w": 72,
+              "h": 63
+            },
+            "aspect": 1.14,
+            "anchor": "top",
+            "align": "right"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 104,
+              "h": 28
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 176,
+              "h": 35
+            }
+          }
+        ]
+      },
+      {
+        "id": "hear-the-rule-above-the-action",
+        "name": "The rule accompanies the frame",
+        "why": "Put the section title and exact note on one reading row when looking at the whole finished action requires a deeper view.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 0,
+              "y": 46,
+              "w": 192,
+              "h": 62
+            },
+            "aspect": 1.85,
+            "anchor": "bottom",
+            "align": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 53,
+              "h": 30
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 67,
+              "y": 8,
+              "w": 117,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-action-fills-the-page-edge",
+        "name": "Keep the action on the edge of the page",
+        "why": "Use the largest possible intact view and let a standing caption describe what a single frame cannot show.",
+        "layers": [
+          {
+            "id": "style-frame",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 124,
+              "h": 108
+            },
+            "aspect": 1.15,
+            "anchor": "center",
+            "align": "left"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 130,
+              "y": 7,
+              "w": 54,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 130,
+              "y": 27,
+              "w": 54,
+              "h": 79
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
   }
 }

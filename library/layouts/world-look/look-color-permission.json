@@ -3,10 +3,10 @@
   "family": "world-look",
   "name": "When one color is allowed",
   "beat": "visual",
-  "purpose": "Give a single story event permission to introduce a color.",
+  "purpose": "Show the point where a source image permits a new color to enter.",
   "rationale": {
     "beat": "Give a single story event permission to introduce a color.",
-    "why_this_composition": "The two examples end on different baselines. An isolated vertical color field beside the later image records the proposal and gives the two states a common point of comparison.",
+    "why_this_composition": "Two matching frames share a reading height so the change belongs to the picture. A fine division keeps the two exposures distinct. The note reads below both.",
     "use_when": "A color is more useful if it appears once the characters know, see or do something new.",
     "avoid_when": "Fixed values would imply a locked grade when the relationship between colors is the idea.",
     "pairs_with": [
@@ -47,9 +47,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 9,
-        "w": 115,
-        "h": 15
+        "y": 65,
+        "w": 176,
+        "h": 13
       },
       "align": "left",
       "anchor": "top",
@@ -69,9 +69,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 25,
-        "w": 109,
-        "h": 29
+        "y": 81,
+        "w": 174,
+        "h": 22
       },
       "align": "left",
       "anchor": "top",
@@ -88,13 +88,13 @@
       "id": "color-before",
       "box": {
         "x": 8,
-        "y": 55,
-        "w": 104,
-        "h": 47
+        "y": 10,
+        "w": 86,
+        "h": 49
       },
-      "aspect": 2.39,
-      "align": "left",
-      "anchor": "bottom",
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
       "fit": "cover",
       "focal": [
         0.5,
@@ -106,27 +106,27 @@
       "type": "shape",
       "id": "color-sample",
       "box": {
-        "x": 118,
-        "y": 29,
-        "w": 6,
-        "h": 67
+        "x": 95,
+        "y": 9,
+        "w": 1,
+        "h": 50
       },
       "shape": "rect",
-      "color": "accent",
+      "color": "rule",
       "opacity": 1
     },
     {
       "type": "image",
       "id": "color-enters",
       "box": {
-        "x": 130,
-        "y": 29,
-        "w": 54,
-        "h": 66
+        "x": 98,
+        "y": 10,
+        "w": 86,
+        "h": 49
       },
-      "aspect": 1.33,
-      "align": "right",
-      "anchor": "bottom",
+      "aspect": 1.85,
+      "align": "center",
+      "anchor": "center",
       "fit": "cover",
       "focal": [
         0.5,
@@ -154,6 +154,164 @@
       "top",
       "bottom"
     ],
-    "rule": "Both the before state and the color event stay legible. The accent is an editable sample."
+    "rule": "Both the before state and the color event stay legible. The accent is an editable sample.",
+    "arrangements": [
+      {
+        "id": "top-side-by-side",
+        "name": "Compare two uses of the color",
+        "why": "Put the two conditions along one edge, then let the filmmaker name the change in one field.",
+        "layers": [
+          {
+            "id": "color-before",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 98,
+              "h": 43
+            }
+          },
+          {
+            "id": "color-sample",
+            "box": {
+              "x": 111,
+              "y": 8,
+              "w": 6,
+              "h": 46
+            }
+          },
+          {
+            "id": "color-enters",
+            "box": {
+              "x": 124,
+              "y": 8,
+              "w": 60,
+              "h": 46
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 173,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 172,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "color-after-dominates",
+        "name": "Let one color arrive large",
+        "why": "Keep the initial condition in a small frame and give the new color a much larger area to occupy.",
+        "layers": [
+          {
+            "id": "color-before",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 76,
+              "h": 36
+            }
+          },
+          {
+            "id": "color-sample",
+            "box": {
+              "x": 92,
+              "y": 34,
+              "w": 7,
+              "h": 59
+            }
+          },
+          {
+            "id": "color-enters",
+            "box": {
+              "x": 106,
+              "y": 14,
+              "w": 78,
+              "h": 79
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 84,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 76,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "sample-at-the-joint",
+        "name": "Color along the boundary",
+        "why": "Use a narrow horizontal sample to connect the two images and give the rule its own column below.",
+        "layers": [
+          {
+            "id": "color-before",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 92,
+              "h": 43
+            }
+          },
+          {
+            "id": "color-sample",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 176,
+              "h": 4
+            }
+          },
+          {
+            "id": "color-enters",
+            "box": {
+              "x": 108,
+              "y": 8,
+              "w": 76,
+              "h": 43
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 68,
+              "w": 47,
+              "h": 30
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 63,
+              "y": 68,
+              "w": 121,
+              "h": 33
+            }
+          }
+        ]
+      }
+    ]
   }
 }

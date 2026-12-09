@@ -48,8 +48,10 @@ function textGate(library, fonts, samples, pairs, layout, cache) {
 function paletteGate(library, layout) {
   const pair = library.pairs[0];
   const scale = library.scales.find(({ id }) => id === 'S');
+  const copy = Object.fromEntries(layout.layers.filter((layer) => layer.type === 'text' && layer.hideWhenEmpty)
+    .map((layer) => [layer.id, layer.teaching.example]));
   for (const palette of library.palettes) for (const mode of layout.modes) {
-    const slide = makeSlide(library, { layout, palette, scale, pair, mode });
+    const slide = makeSlide(library, { layout, palette, scale, pair, mode, copy });
     const textures = layout.layers.filter((layer) => layer.type === 'image');
     for (const box of slide.boxes) if (box.type === 'text') {
       const floor = box.role === 'display' || box.role === 'title' || box.role === 'stat' ? 3 : 4.5;

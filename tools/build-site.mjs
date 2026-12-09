@@ -96,15 +96,15 @@ for (const [id, design] of Object.entries(designSource)) {
   for (const [beat, page] of Object.entries(design.pages)) {
     const layout = layouts.find((layout) => layout.id === page.layout && layout.beat === beat && layout.deckTypes.includes(film.deckType));
     if (!layout) throw new Error(`The sample ${id} cannot use ${page.layout} for ${beat}.`);
-    const pictures = {};
-    for (const [slot, assetId] of Object.entries(page.pictures ?? {})) {
+    const mapPictures = (pictures = {}) => Object.fromEntries(Object.entries(pictures).map(([slot, assetId]) => {
       const picture = imageData[id]?.find(({ src }) => src.endsWith(`/${assetId}.jpg`));
       if (!picture || !layout.layers.some((layer) => layer.type === 'image' && layer.id === slot)) {
         throw new Error(`Sample artwork ${id}/${assetId} cannot fill ${page.layout}/${slot}.`);
       }
-      pictures[slot] = picture.src;
-    }
-    pages[beat] = { layout: layout.id, pictures, copyIncludes: page.copyIncludes };
+      return [slot, picture.src];
+    }));
+    const cues = page.cues?.map(({ text, pictures }) => ({ text, pictures: mapPictures(pictures) }));
+    pages[beat] = { layout: layout.id, pictures: mapPictures(page.pictures), cues };
   }
   sampleDesigns[id] = { opening: design.opening, style: design.style, pages };
 }

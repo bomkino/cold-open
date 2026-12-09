@@ -48,7 +48,7 @@
       "type": "text",
       "id": "heard-cue",
       "beat": "sound-cue",
-      "role": "quote",
+      "role": "subtitle",
       "color": "ink",
       "box": {
         "x": 8,

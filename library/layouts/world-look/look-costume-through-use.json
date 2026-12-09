@@ -142,6 +142,223 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep a portrait aperture for the garment and a lateral view of its changed detail."
+    "rule": "Keep a portrait aperture for the garment and a lateral view of its changed detail.",
+    "arrangements": [
+      {
+        "id": "seam-before-figure",
+        "name": "Start with the seam",
+        "why": "A wide detail reveals the work before the full garment confirms where it happens.",
+        "layers": [
+          {
+            "id": "whole-garment",
+            "box": {
+              "x": 131,
+              "y": 8,
+              "w": 53,
+              "h": 92
+            }
+          },
+          {
+            "id": "garment-is-changed",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 110,
+              "h": 49
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 110,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 110,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "garment-as-entrance",
+        "name": "Full-height garment",
+        "why": "Enter close to the performer. Read the change beside a large working detail.",
+        "layers": [
+          {
+            "id": "whole-garment",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 65,
+              "h": 108
+            }
+          },
+          {
+            "id": "garment-is-changed",
+            "box": {
+              "x": 75,
+              "y": 9,
+              "w": 109,
+              "h": 47
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 75,
+              "y": 58,
+              "w": 109,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 75,
+              "y": 74,
+              "w": 109,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "matching-at-upper-edge",
+        "name": "Two fitting photographs",
+        "why": "Compare views at the top edge, then let the note do the work of a fitting log.",
+        "layers": [
+          {
+            "id": "whole-garment",
+            "box": {
+              "x": 20,
+              "y": 6,
+              "w": 40,
+              "h": 63
+            }
+          },
+          {
+            "id": "garment-is-changed",
+            "box": {
+              "x": 76,
+              "y": 9,
+              "w": 108,
+              "h": 56
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 51,
+              "h": 26
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 66,
+              "y": 74,
+              "w": 118,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "cloth-under-the-note",
+        "name": "Read the request above the cloth",
+        "why": "Put the handling note above the material. The whole garment stays on the right at working height.",
+        "layers": [
+          {
+            "id": "whole-garment",
+            "box": {
+              "x": 122,
+              "y": 8,
+              "w": 62,
+              "h": 91
+            }
+          },
+          {
+            "id": "garment-is-changed",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 105,
+              "h": 48
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 103,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 105,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "details-on-the-table",
+        "name": "Detail on the table",
+        "why": "A full-height figure anchors the finished garment while a small landscape detail lies under the written note.",
+        "layers": [
+          {
+            "id": "whole-garment",
+            "box": {
+              "x": 111,
+              "y": 0,
+              "w": 81,
+              "h": 108
+            }
+          },
+          {
+            "id": "garment-is-changed",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 95,
+              "h": 35
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 96,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 96,
+              "h": 39
+            }
+          }
+        ]
+      }
+    ]
   }
 }

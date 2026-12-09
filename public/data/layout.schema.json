@@ -214,6 +214,9 @@
         },
         "teaching": {
           "$ref": "#/$defs/teaching"
+        },
+        "hideWhenEmpty": {
+          "type": "boolean"
         }
       },
       "required": [

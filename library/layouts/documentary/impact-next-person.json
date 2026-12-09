@@ -205,6 +205,247 @@
             }
           }
         ]
+      },
+      {
+        "id": "handoff-follows-the-note",
+        "name": "Proposed handoff beneath the effect",
+        "why": "Keep the consequence and handoff in open space when the outcome is only proposed.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 9,
+              "w": 164,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 12,
+              "y": 35,
+              "w": 161,
+              "h": 48
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 12,
+              "y": 88,
+              "w": 150,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "handoff-at-reading-edge",
+        "name": "A reading edge for the proposed action",
+        "why": "Let the proposed action and its conditions share a guiding edge when someone will use the page to plan a screening.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 22,
+              "y": 13,
+              "w": 162,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 36,
+              "w": 162,
+              "h": 63
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 11,
+              "y": 10,
+              "w": 2,
+              "h": 90
+            }
+          }
+        ]
+      },
+      {
+        "id": "effect-at-the-entry",
+        "name": "Effect enters before its label",
+        "why": "Put the practical effect in reach first and leave the heading at the point where a discussion would begin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 86,
+              "w": 174,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 173,
+              "h": 67
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 140,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "working-note-on-the-right",
+        "name": "Impact note beside the margin",
+        "why": "Keep a long qualification together and hold the impact label on the near side of its separate reading field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 47,
+              "h": 29
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 66,
+              "y": 13,
+              "w": 117,
+              "h": 87
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 57,
+              "y": 11,
+              "w": 2,
+              "h": 90
+            }
+          }
+        ]
+      },
+      {
+        "id": "proposition-after-the-pause",
+        "name": "A high opening and a later action",
+        "why": "Use a physical pause between the term impact and the contingent claim about what happens next.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 173,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 27,
+              "y": 49,
+              "w": 154,
+              "h": 53
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 27,
+              "y": 43,
+              "w": 110,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "reading-from-the-outer-edge",
+        "name": "Long impact case with a closing rail",
+        "why": "Set the passage left-aligned while its outer margin keeps a handoff visible at the edge of the page.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 163,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 158,
+              "h": 69
+            }
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 174,
+              "y": 8,
+              "w": 2,
+              "h": 96
+            }
+          }
+        ]
+      },
+      {
+        "id": "discussion-across-the-field",
+        "name": "A central reading field for a short outcome",
+        "why": "Use a short centered outcome as a pause between the finished film and the proposed discussion.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 39,
+              "y": 10,
+              "w": 113,
+              "h": 18
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 27,
+              "y": 33,
+              "w": 138,
+              "h": 58
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "handoff-line",
+            "box": {
+              "x": 68,
+              "y": 95,
+              "w": 56,
+              "h": 1
+            }
+          }
+        ]
       }
     ]
   }

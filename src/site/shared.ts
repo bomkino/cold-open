@@ -1,6 +1,6 @@
 import { resolve } from '../engine/index.ts';
 import { assignSampleArt } from '../engine/sample-art.ts';
-import type { SamplePicture } from '../engine/sample-art.ts';
+import type { SamplePageArt, SamplePicture } from '../engine/sample-art.ts';
 import type {
   CanvasTokens, DeckRecipe, FontPair, GridTokens, Layout, Mode, Palette, RoleTokens,
   SampleProject, Scale, Slide, TypeRole,
@@ -13,7 +13,7 @@ export type SitePicture = SamplePicture;
 export interface SampleDesign {
   opening?: string[];
   style?: { palette: string; pair: string; size: Scale['id']; mode: Mode };
-  pages: Record<string, { layout: string; pictures?: Record<string, string>; copyIncludes?: string }>;
+  pages: Record<string, SamplePageArt>;
 }
 
 export interface Catalog {

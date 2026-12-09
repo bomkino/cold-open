@@ -86,7 +86,8 @@
         "placeholder": "Name the supplied source",
         "example": "From the project’s stated premise",
         "caveat": "Use a supplied source, date or access qualification when relevant."
-      }
+      },
+      "hideWhenEmpty": true
     },
     {
       "type": "image",

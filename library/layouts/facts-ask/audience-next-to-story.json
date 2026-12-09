@@ -205,6 +205,249 @@
             }
           }
         ]
+      },
+      {
+        "id": "people-before-category",
+        "name": "Audience connection on the first line",
+        "why": "Lead with the people and their relationship to the film when the body already states who is meant.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 86,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 172,
+              "h": 67
+            }
+          },
+          {
+            "id": "audience-mark",
+            "box": {
+              "x": 103,
+              "y": 90,
+              "w": 80,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "audience-in-the-middle",
+        "name": "Centered audience statement",
+        "why": "Give a short personal connection a centered pause between story and distribution.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 27,
+              "y": 11,
+              "w": 138,
+              "h": 18
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 19,
+              "y": 34,
+              "w": 154,
+              "h": 63
+            },
+            "align": "center",
+            "anchor": "center"
+          },
+          {
+            "id": "audience-mark",
+            "box": {
+              "x": 66,
+              "y": 101,
+              "w": 60,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "audience-line-begins",
+        "name": "Audience paragraph beside the near margin",
+        "why": "Use a straight reading edge when the audience context needs more than an identifying line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 22,
+              "y": 9,
+              "w": 162,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 30,
+              "w": 160,
+              "h": 73
+            }
+          },
+          {
+            "id": "audience-mark",
+            "box": {
+              "x": 11,
+              "y": 8,
+              "w": 2,
+              "h": 96
+            }
+          }
+        ]
+      },
+      {
+        "id": "audience-by-the-exit",
+        "name": "Context before the next section",
+        "why": "Keep the audience connection beside a later sign-off instead of turning it into a market size claim.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 128,
+              "y": 73,
+              "w": 56,
+              "h": 20
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 112,
+              "h": 90
+            }
+          },
+          {
+            "id": "audience-mark",
+            "box": {
+              "x": 123,
+              "y": 12,
+              "w": 2,
+              "h": 89
+            }
+          }
+        ]
+      },
+      {
+        "id": "return-to-the-story",
+        "name": "Story connection in the lower field",
+        "why": "Keep the audience name high and put the story detail on a distinct lower line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 173,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 50,
+              "w": 150,
+              "h": 54
+            }
+          },
+          {
+            "id": "audience-mark",
+            "box": {
+              "x": 28,
+              "y": 43,
+              "w": 112,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "audience-and-context-side-by-side",
+        "name": "Category in the margin with the context intact",
+        "why": "Use an outer category position when the audience relationship needs a generous reading field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 48,
+              "h": 23
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 64,
+              "y": 8,
+              "w": 119,
+              "h": 94
+            }
+          },
+          {
+            "id": "audience-mark",
+            "box": {
+              "x": 59,
+              "y": 11,
+              "w": 2,
+              "h": 89
+            }
+          }
+        ]
+      },
+      {
+        "id": "audience-statement-at-the-back",
+        "name": "A narrow upper cue and an open response",
+        "why": "Set the category away from the passage so a deliberate audience statement reads continuously beneath it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 98,
+              "y": 8,
+              "w": 86,
+              "h": 18
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 167,
+              "h": 61
+            }
+          },
+          {
+            "id": "audience-mark",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 176,
+              "h": 1
+            }
+          }
+        ]
       }
     ]
   }

@@ -161,7 +161,7 @@
       "words": 1
     }
   ],
-  "raw": "THE SECOND FIRST COURSE\n\nthis is the pass draft. can the bell still work from one side? check at scout. maybe pears instead of plums on the last plate.\n\nOne-line pitch: Two old kitchen almost-lovers cater a wedding and a goodbye supper at opposite ends of a hotel on its last night. The guests ask to eat both dinners.\n\nFrom the director\nTo make this a kiss on screen first make it a plate the two of them can set down without touching.\n\nShort synopsis\nThe bride has worked in both rooms. So has the waiter nobody can find a break for. He gets two first courses and the people around him swap chairs.\n\nFacts: Rom-com feature / 101 min / completed first draft / contained independent / hotel, kitchens, delivery door.\n\nStory\nCarry in Ren's six pans. Plums already in the sink. Last table has everything on one plate and calling it a staff meal only makes it easier to eat.\n\nREN (30s), keeps dinner on schedule, forgets what she's eating.\n\nELI (30s), at the sink when she comes in. Bring him a chair he can plant both feet in.\n\nVESA (60s), banquet cook, kept them on one station for years.\n\nMELIN (30s), bride. Put one current server's name on the old crew's card.\n\nTAVIN (20s), go ahead and let him sit down at both tables.\n\nRelationships: She needs him to ask for something and he needs the night to go well enough that she can hear him ask.\n\nTone: They still notice what the other person puts on a plate. We don't need a speech about it.\n\nWorld: Two kitchens, one long pass, one doorbell that only hears one of them.\n\nThemes: The person at a table you kept clearing for someone else.\n\nSound: Pans at 7. Footsteps at 10. One screen door at the end.\n\nVisual references: Stainless steel blue, room full of cream napkins, amber porch light at fork height.\n\nWhy now: Good to spend a whole movie on one night when two employed people actually have time to finish a conversation.\n\nComps: The Warm Side of the Plate / Two Drinks After Closing. Pretend titles.\n\nAsk: Producer and a double kitchen to try it in.\n\nTeam: Writer-director, producer, food consultant.\n\nContact: second-first-course@example.com",
+  "raw": "THE SECOND FIRST COURSE\n\nthis is the pass draft. can the bell still work from one side? check at scout. maybe pears instead of plums on the last plate.\n\nOne-line pitch: Two old kitchen almost-lovers cater a wedding and a goodbye supper at opposite ends of a hotel on its last night. The guests ask to eat both dinners.\n\nFrom the director\nTo make this a kiss on screen first make it a plate the two of them can set down without touching.\n\nMaker image source: Fictional kitchen camera study.\n\nShort synopsis\nThe bride has worked in both rooms. So has the waiter nobody can find a break for. The people around him swap chairs.\n\nFinal action: He gets two first courses.\n\nFacts: Rom-com feature / 101 min / completed first draft / contained independent / hotel, kitchens, delivery door.\n\nStory\nCarry in Ren's six pans. Plums already in the sink. Last table has everything on one plate and calling it a staff meal only makes it easier to eat.\n\nREN (30s), keeps dinner on schedule, forgets what she's eating.\n\nELI (30s), at the sink when she comes in. Bring him a chair he can plant both feet in.\n\nVESA (60s), banquet cook, kept them on one station for years.\n\nMELIN (30s), bride. Put one current server's name on the old crew's card.\n\nTAVIN (20s), go ahead and let him sit down at both tables.\n\nRelationships: She needs him to ask for something and he needs the night to go well enough that she can hear him ask.\n\nTone: They still notice what the other person puts on a plate. We don't need a speech about it.\n\nWorld: Two kitchens, one long pass, one doorbell that only hears one of them.\n\nThemes: The person at a table you kept clearing for someone else.\n\nSound: Pans at 7. Footsteps at 10. One screen door at the end.\n\nVisual references: Stainless steel blue, room full of cream napkins, amber porch light at fork height.\n\nWhy now: Good to spend a whole movie on one night when two employed people actually have time to finish a conversation.\n\nComps: The Warm Side of the Plate / Two Drinks After Closing. Pretend titles.\n\nAsk: Producer and a double kitchen to try it in.\n\nTeam: Writer-director, producer, food consultant.\n\nContact: second-first-course@example.com",
   "rawExpected": [
     {
       "id": "raw-title",
@@ -192,11 +192,25 @@
       "label": "From the director"
     },
     {
+      "id": "raw-course-photo-source",
+      "beat": "working-material-source",
+      "text": "Fictional kitchen camera study.",
+      "words": 4,
+      "label": "Maker image source"
+    },
+    {
       "id": "raw-synopsis",
       "beat": "synopsis",
-      "text": "The bride has worked in both rooms. So has the waiter nobody can find a break for. He gets two first courses and the people around him swap chairs.",
-      "words": 29,
+      "text": "The bride has worked in both rooms. So has the waiter nobody can find a break for. The people around him swap chairs.",
+      "words": 23,
       "label": "Short synopsis"
+    },
+    {
+      "id": "raw-course-turn",
+      "beat": "synopsis-coda",
+      "text": "He gets two first courses.",
+      "words": 5,
+      "label": "Final action"
     },
     {
       "id": "raw-facts",

@@ -49,7 +49,7 @@
       "box": {
         "x": 10,
         "y": 22,
-        "w": 148,
+        "w": 172,
         "h": 75
       },
       "align": "left",
@@ -83,9 +83,9 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 25,
-              "w": 149,
-              "h": 73
+              "y": 18,
+              "w": 167,
+              "h": 83
             }
           }
         ]
@@ -98,11 +98,80 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 29,
-              "y": 25,
-              "w": 132,
-              "h": 73
+              "x": 12,
+              "y": 18,
+              "w": 167,
+              "h": 83
             }
+          }
+        ]
+      },
+      {
+        "id": "high-premise",
+        "name": "Begin immediately",
+        "why": "Let the sentence arrive high after a delayed title on the cover.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 175,
+              "h": 92
+            }
+          }
+        ]
+      },
+      {
+        "id": "middle-card",
+        "name": "Hold the line like a title card",
+        "why": "Center a short premise when it has the cadence of an opening card.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 9,
+              "y": 8,
+              "w": 174,
+              "h": 91
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "line-at-the-foot",
+        "name": "Move the premise to the foot",
+        "why": "Let the reader cross the blank field before the sentence starts.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 176,
+              "h": 88
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "right-before-the-cut",
+        "name": "Lead on the far reading edge",
+        "why": "Use an unbroken right edge when the next page will move away from it.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 11,
+              "y": 18,
+              "w": 173,
+              "h": 82
+            },
+            "align": "right",
+            "anchor": "center"
           }
         ]
       }

@@ -91,9 +91,9 @@
       "color": "ink",
       "box": {
         "x": 51,
-        "y": 72,
+        "y": 68,
         "w": 133,
-        "h": 28
+        "h": 38
       },
       "align": "left",
       "anchor": "bottom",
@@ -128,7 +128,7 @@
     "pictureCounts": [
       2
     ],
-    "rule": "Keep the two time states and the title order. A focal change can preserve the landmark, but never equalize the image widths or swap which event happens first.",
+    "rule": "Keep the first moment left or above the second. Match the scale where the evidence is small. A different focal point must keep the shared landmark and the physical change visible.",
     "arrangements": [
       {
         "id": "one-above-the-other",
@@ -257,6 +257,101 @@
             },
             "align": "right",
             "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "same-distance",
+        "name": "Same place, same distance",
+        "why": "Put matched 4:3 images on the same line at the same scale, then place the title below. Small changes such as a missing notice stay visible in their original surroundings.",
+        "layers": [
+          {
+            "id": "place-before",
+            "box": {
+              "x": 19,
+              "y": 9,
+              "w": 75,
+              "h": 56
+            },
+            "aspect": 1.3333333333333333,
+            "anchor": "top",
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "place-after",
+            "box": {
+              "x": 98,
+              "y": 9,
+              "w": 75,
+              "h": 56
+            },
+            "aspect": 1.3333333333333333,
+            "anchor": "top",
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 176,
+              "h": 28
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "two-shots-beside-the-title",
+        "name": "Two shots beside the title",
+        "why": "Read two near-1.85:1 stills from top to bottom beside the title. Useful when a whole doorway or passage must survive the cut for the change to make sense.",
+        "layers": [
+          {
+            "id": "place-before",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 72,
+              "h": 39
+            },
+            "align": "left",
+            "anchor": "top",
+            "aspect": 1.85,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "place-after",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 72,
+              "h": 39
+            },
+            "anchor": "top",
+            "aspect": 1.85,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 84,
+              "y": 8,
+              "w": 100,
+              "h": 92
+            },
+            "anchor": "center"
           }
         ]
       }

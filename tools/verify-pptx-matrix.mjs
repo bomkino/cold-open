@@ -7,7 +7,7 @@ import { promisify } from 'node:util';
 import { chromium } from 'playwright';
 import { toHex } from '../src/color/index.ts';
 import { copyIn } from '../src/copyin/index.ts';
-import { assignSampleArt } from '../src/engine/sample-art.ts';
+import { assignSampleArt, samplePictureSlots } from '../src/engine/sample-art.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { planDeck } from '../src/planner/index.ts';
 import { renderDeck } from '../src/render-html/index.ts';
@@ -70,10 +70,8 @@ const fallback = new Map(await Promise.all(plates.stills.map(async (entry) => [
 
 function picturesFor(layout, beat, sampleId, used, copy) {
   const source = images.filter(({ film }) => film === sampleId);
-  const proof = designs[sampleId]?.pages[beat];
-  const useProof = proof?.layout === layout.id.split('.')[0] &&
-    (!proof.copyIncludes || Object.values(copy).some(({ text }) => text.includes(proof.copyIncludes)));
-  const slots = useProof ? Object.fromEntries(Object.entries(proof.pictures ?? {}).map(([slot, id]) => [slot, select(source, id).src])) : undefined;
+  const pictureIds = samplePictureSlots(layout, designs[sampleId]?.pages[beat], copy);
+  const slots = Object.fromEntries(Object.entries(pictureIds ?? {}).map(([slot, id]) => [slot, select(source, id).src]));
   const fallbackPicture = fallback.get(sampleId);
   assert.ok(fallbackPicture, `No licensed fallback picture for ${sampleId}.`);
   const assigned = assignSampleArt(layout, [...source, fallbackPicture], { slots, used });

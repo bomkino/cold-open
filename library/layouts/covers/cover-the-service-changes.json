@@ -1,0 +1,303 @@
+{
+  "id": "cover-the-service-changes",
+  "family": "covers",
+  "name": "The printed time still stands",
+  "beat": "cover",
+  "purpose": "Give a regular departure time the force of a film title.",
+  "rationale": {
+    "beat": "A published time stays familiar as the journey that depended on it changes.",
+    "why_this_composition": "The time and the title share a printed line. A real scene begins directly under the rule, where a regular traveler faces the body of the trip that the timetable leaves out.",
+    "use_when": "Use when one supplied time stands for a daily route and the image shows the change in that route.",
+    "avoid_when": "Choose a picture-led cover if the time is decorative or still needs verification.",
+    "pairs_with": [
+      "cover-horizon",
+      "access-and-limit"
+    ],
+    "teaches": "Use a time already in the supplied writing or a cleared timetable. Leave an uncertain time off the cover.",
+    "precedent": [
+      "EG-03",
+      "FD-07"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "time-led",
+    "copy-gated"
+  ],
+  "soul": "A single time sits on the same line as the title, and the person beneath it shows how much work the date and time leave out.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "timetable",
+      "shape": "rect",
+      "color": "ink",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 28
+      }
+    },
+    {
+      "type": "text",
+      "id": "film-title",
+      "beat": "title",
+      "role": "title",
+      "color": "paper",
+      "box": {
+        "x": 8,
+        "y": 4,
+        "w": 124,
+        "h": 20
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 9,
+        "placeholder": "Use the actual film title.",
+        "example": "The Tide Has a Timetable",
+        "caveat": "Keep the supplied title intact."
+      }
+    },
+    {
+      "type": "text",
+      "id": "departure-time",
+      "beat": "scheduled-time",
+      "role": "stat",
+      "color": "paper",
+      "box": {
+        "x": 140,
+        "y": 4,
+        "w": 44,
+        "h": 20
+      },
+      "align": "right",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Give one supplied time.",
+        "example": "8:10",
+        "caveat": "Verify the time before presenting it as a fact."
+      }
+    },
+    {
+      "type": "image",
+      "id": "journey-frame",
+      "box": {
+        "x": 0,
+        "y": 27,
+        "w": 192,
+        "h": 81
+      },
+      "aspect": 2.39,
+      "align": "center",
+      "anchor": "bottom",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.55
+      ],
+      "artDirection": "One cleared view showing a real person undertaking a regular journey whose timetable matters."
+    }
+  ],
+  "axes": {
+    "mirrors": [
+      false,
+      true
+    ],
+    "rule": "The film title and supplied time stay in their solid timetable field. Compare the picture crop with what the record actually says.",
+    "arrangements": [
+      {
+        "id": "small-print-under",
+        "name": "A print below the timetable",
+        "why": "Keep the actual border of a source still visible beside the timetable’s edges.",
+        "layers": [
+          {
+            "id": "journey-frame",
+            "box": {
+              "x": 18,
+              "y": 32,
+              "w": 156,
+              "h": 71
+            }
+          }
+        ]
+      },
+      {
+        "id": "time-after-the-crossing",
+        "name": "Time after the crossing",
+        "why": "Let the travel happen first. The time waits at the foot like a second read of the trip.",
+        "layers": [
+          {
+            "id": "timetable",
+            "box": {
+              "x": 0,
+              "y": 80,
+              "w": 192,
+              "h": 28
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 124,
+              "h": 20
+            }
+          },
+          {
+            "id": "departure-time",
+            "box": {
+              "x": 140,
+              "y": 84,
+              "w": 44,
+              "h": 20
+            }
+          },
+          {
+            "id": "journey-frame",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 81
+            }
+          }
+        ]
+      },
+      {
+        "id": "time-at-the-approach",
+        "name": "Lead with the time",
+        "why": "The reader scans the departure before the name as they would on a board.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 64,
+              "y": 4,
+              "w": 120,
+              "h": 20
+            }
+          },
+          {
+            "id": "departure-time",
+            "box": {
+              "x": 8,
+              "y": 4,
+              "w": 45,
+              "h": 20
+            },
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "route-in-a-side-print",
+        "name": "The time on a tall print",
+        "why": "Give a more upright landscape or details of a traveler to the left. Hold the timetable along the right edge.",
+        "layers": [
+          {
+            "id": "timetable",
+            "box": {
+              "x": 103,
+              "y": 0,
+              "w": 89,
+              "h": 108
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 110,
+              "y": 11,
+              "w": 74,
+              "h": 39
+            }
+          },
+          {
+            "id": "departure-time",
+            "box": {
+              "x": 110,
+              "y": 67,
+              "w": 74,
+              "h": 26
+            }
+          },
+          {
+            "id": "journey-frame",
+            "box": {
+              "x": 0,
+              "y": 8,
+              "w": 98,
+              "h": 92
+            },
+            "aspect": 1.33
+          }
+        ]
+      },
+      {
+        "id": "name-before-the-road",
+        "name": "A timetable at the left edge",
+        "why": "Read the timetable before the path bends into the wider view.",
+        "layers": [
+          {
+            "id": "timetable",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 68,
+              "h": 108
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 7,
+              "y": 11,
+              "w": 53,
+              "h": 43
+            }
+          },
+          {
+            "id": "departure-time",
+            "box": {
+              "x": 7,
+              "y": 74,
+              "w": 53,
+              "h": 25
+            }
+          },
+          {
+            "id": "journey-frame",
+            "box": {
+              "x": 73,
+              "y": 8,
+              "w": 111,
+              "h": 92
+            },
+            "aspect": 1.33
+          }
+        ]
+      }
+    ]
+  }
+}

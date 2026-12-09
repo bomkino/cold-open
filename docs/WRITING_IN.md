@@ -14,7 +14,7 @@ Specific labels can open more expressive layouts. Use **Final action** after **S
 
 Use **Cold open line**, **Cover sound**, or **Cover fact** when the cover needs an actual line or cue. Use **Cover record** to credit the object pictured on the cover. On archive pages, **First record source**, **First record date**, **Second record source**, and **Second record date** keep each source beside its own picture.
 
-Each choice and recipe page gives a reason. The current data contains 80 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 85 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 
@@ -22,15 +22,15 @@ The expected block texts, labels, and beats are stored beside each sample's raw 
 
 | Sample | Blocks matched | Body words retained | Misplaced | Lost words |
 | --- | ---: | ---: | ---: | ---: |
-| A Voice Below the Toll | 24 | 385 | 0 | 0 |
-| Carbon Season | 29 | 384 | 0 | 0 |
-| Juniper and the Weather Wardrobe | 26 | 379 | 0 | 0 |
+| A Voice Below the Toll | 24 | 384 | 0 | 0 |
+| Carbon Season | 29 | 398 | 0 | 0 |
+| Juniper and the Weather Wardrobe | 25 | 375 | 0 | 0 |
 | Night Shift at the Spare Sky | 29 | 457 | 0 | 0 |
-| The Pool at Six | 25 | 360 | 0 | 0 |
-| The Second First Course | 23 | 355 | 0 | 0 |
-| The Tide Has a Timetable | 33 | 442 | 0 | 0 |
-| The Window for Exceptions | 28 | 344 | 0 | 0 |
-| **Total** | **217** | **3,106** | **0** | **0** |
+| The Pool at Six | 25 | 367 | 0 | 0 |
+| The Second First Course | 25 | 358 | 0 | 0 |
+| The Tide Has a Timetable | 36 | 447 | 0 | 0 |
+| The Window for Exceptions | 30 | 366 | 0 | 0 |
+| **Total** | **223** | **3,152** | **0** | **0** |
 
 ## Share codes
 

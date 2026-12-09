@@ -166,6 +166,213 @@
             }
           }
         ]
+      },
+      {
+        "id": "answer-before-heading",
+        "name": "Invitation first",
+        "why": "Let the actual invitation form the entry to the page when it already names who should act and what they should do.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 168,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 170,
+              "h": 67
+            }
+          }
+        ]
+      },
+      {
+        "id": "invitation-at-the-foot",
+        "name": "Low closing invitation",
+        "why": "Leave the last part of a longer pitch to settle and put a specific answer at the lower reading edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 172,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 175,
+              "h": 54
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "proposal-on-the-left-title-on-the-right",
+        "name": "Read the request before the sign-off",
+        "why": "Give the invitation a long left reading field and set the section name in the outer margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 137,
+              "y": 54,
+              "w": 47,
+              "h": 40
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 12,
+              "w": 119,
+              "h": 89
+            }
+          }
+        ]
+      },
+      {
+        "id": "ask-beside-a-date",
+        "name": "A title in the margin with room for timing",
+        "why": "Leave a stable edge for a request that has a real date or access window in its text.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 45,
+              "h": 37
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 61,
+              "y": 9,
+              "w": 123,
+              "h": 92
+            }
+          }
+        ]
+      },
+      {
+        "id": "direct-request-centered",
+        "name": "One invitation at the center",
+        "why": "Use a wide centered reading position for a short request that should be heard in the room.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 25,
+              "y": 9,
+              "w": 142,
+              "h": 19
+            },
+            "align": "center"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 32,
+              "w": 156,
+              "h": 69
+            },
+            "align": "center",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "actions-near-the-entry",
+        "name": "An immediate action line",
+        "why": "Put a clearly actionable paragraph at the top, with a small section title on the outer lower line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 102,
+              "y": 80,
+              "w": 82,
+              "h": 23
+            },
+            "align": "right"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 23,
+              "y": 8,
+              "w": 158,
+              "h": 68
+            }
+          }
+        ]
+      },
+      {
+        "id": "invitation-at-outer-edge",
+        "name": "A wide ask on the outside edge",
+        "why": "Move the complete invitation to the right when the preceding page enters from the left.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 46,
+              "y": 9,
+              "w": 138,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 46,
+              "y": 35,
+              "w": 137,
+              "h": 67
+            }
+          }
+        ]
+      },
+      {
+        "id": "ask-holds-low-right",
+        "name": "The request ends on the far edge",
+        "why": "Leave room after the heading and let a brief next action arrive toward the far side of the stage.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 172,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 41,
+              "y": 48,
+              "w": 143,
+              "h": 55
+            },
+            "anchor": "bottom"
+          }
+        ]
       }
     ]
   }

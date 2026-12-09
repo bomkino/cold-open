@@ -22,6 +22,7 @@ export function auditLayout(layout, canvas, grid) {
     if (!inside(canvas, inPixels(layer.box, grid.step))) issues.push(`${layer.id} clips the stage.`);
     if (layer.type === 'text') {
       if (layer.teaching.minWords > layer.teaching.maxWords) issues.push(`${layer.id} has an inverted word budget.`);
+      if (layer.hideWhenEmpty && layer.teaching.minWords > 0) issues.push(`${layer.id} hides a required text slot.`);
       if (!layer.teaching.example.trim() || !layer.teaching.caveat.trim()) issues.push(`${layer.id} must teach with an example and caveat.`);
     }
   }
