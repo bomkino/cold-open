@@ -128,7 +128,7 @@
     "sample": "the-tide-has-a-timetable",
     "copy": {
       "main-copy": {
-        "text": "Two bench studies at different tides. One view holds the post and exposed mud. The other looks along the rail toward open water."
+        "text": "The tide changes what the bench looks onto. Exposed mud comes into view beside the post when the water drops."
       }
     },
     "pictures": {
@@ -229,8 +229,7 @@
     "sample": "the-tide-has-a-timetable",
     "copy": {
       "main-copy": {
-        "block": "world",
-        "text": "Two landings look close enough for a shouted conversation until a gust turns the sound. Their weather boards disagree daily. A painted yellow line at each stop marks the point above which the water has rarely reached."
+        "text": "The rope holds the near landing at the edge of the frame. Beyond it the channel stays open almost to the far trees. Let the view hold long enough to feel the distance."
       }
     },
     "pictures": {
@@ -259,7 +258,7 @@
         "text": "Where the light falls"
       },
       "main-copy": {
-        "text": "The white room tubes draw long lines on the pool. At the plant door, a single amber utility light makes a smaller reflection that stops at the wet tile."
+        "text": "The white room tubes draw long lines on the pool. At the plant door, a single amber utility light makes a smaller reflection that stops at the wet tile."
       }
     },
     "pictures": {

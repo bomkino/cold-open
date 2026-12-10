@@ -48,10 +48,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 84,
-        "y": 21,
-        "w": 98,
-        "h": 39
+        "x": 82,
+        "y": 19,
+        "w": 100,
+        "h": 31
       },
       "align": "left",
       "anchor": "top",
@@ -71,9 +71,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 60,
-        "w": 148,
-        "h": 42
+        "y": 53,
+        "w": 124,
+        "h": 51
       },
       "align": "left",
       "anchor": "top",
@@ -101,19 +101,19 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 90,
-              "y": 22,
-              "w": 94,
-              "h": 33
+              "x": 91,
+              "y": 17,
+              "w": 93,
+              "h": 31
             }
           },
           {
             "id": "episode-turn",
             "box": {
               "x": 8,
-              "y": 55,
-              "w": 150,
-              "h": 47
+              "y": 49,
+              "w": 127,
+              "h": 55
             }
           }
         ]
@@ -126,19 +126,19 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 61,
-              "y": 23,
-              "w": 121,
-              "h": 36
+              "x": 62,
+              "y": 21,
+              "w": 120,
+              "h": 30
             }
           },
           {
             "id": "episode-turn",
             "box": {
               "x": 22,
-              "y": 60,
-              "w": 154,
-              "h": 44
+              "y": 54,
+              "w": 129,
+              "h": 51
             }
           }
         ]
@@ -152,18 +152,18 @@
             "id": "main-copy",
             "box": {
               "x": 74,
-              "y": 17,
+              "y": 16,
               "w": 110,
-              "h": 39
+              "h": 33
             }
           },
           {
             "id": "episode-turn",
             "box": {
               "x": 8,
-              "y": 58,
-              "w": 150,
-              "h": 45
+              "y": 50,
+              "w": 128,
+              "h": 53
             }
           }
         ]
@@ -185,12 +185,37 @@
           {
             "id": "episode-turn",
             "box": {
-              "x": 43,
-              "y": 48,
-              "w": 139,
-              "h": 54
+              "x": 57,
+              "y": 47,
+              "w": 125,
+              "h": 56
             },
             "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "drop-into-discovery",
+        "name": "The discovery enters on the second edge",
+        "why": "Give the ordinary task a clean start near the top. Shift inward and change scale as soon as the discovery arrives.",
+        "layers": [
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 115,
+              "h": 28
+            }
+          },
+          {
+            "id": "episode-turn",
+            "box": {
+              "x": 46,
+              "y": 39,
+              "w": 125,
+              "h": 65
+            }
           }
         ]
       }

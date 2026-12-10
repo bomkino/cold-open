@@ -37,14 +37,15 @@
     "sample": "the-tide-has-a-timetable",
     "copy": {
       "page-heading": {
-        "text": "Access"
+        "text": "Access pending"
       },
       "main-copy": {
-        "block": "raw-access"
+        "block": "raw-access",
+        "text": "The operator is provisionally open to filming\nthe crossing, pending cabin layout.\n\nOte, Vela, Ari and Nevin each choose\nwhich parts we can see."
       },
       "access-limit": {
         "block": "raw-access-limits",
-        "text": "Still need to walk both stops."
+        "text": "Where can someone wait\nout of the rain?\nStill need to walk both stops."
       }
     }
   },
@@ -184,7 +185,7 @@
         "text": "Audience"
       },
       "main-copy": {
-        "text": "For people who learned to swim in a public pool and the people who kept it open for them. Local swimming clubs and public pool staff are the first groups we would invite."
+        "text": "For people who learned to swim in a public pool\nand the people who kept it open for them.\n\nLocal swimming clubs and public pool staff\nare the first groups we would invite."
       }
     }
   },
@@ -211,14 +212,13 @@
     "sample": "the-pool-at-six",
     "copy": {
       "page-heading": {
-        "text": "Budget assumption"
+        "text": "Working estimate"
       },
       "budget-driver": {
-        "block": "ask",
-        "text": "uninterrupted morning"
+        "text": "Second session"
       },
       "main-copy": {
-        "text": "If a supervised rehearsal or water work needs a second session, revisit the working band before quoting it. Test the microbudget estimate against one uninterrupted morning at the pool."
+        "text": "If a supervised rehearsal or water work needs a second session, revisit the working band before quoting it.\n\nTest the microbudget estimate against one uninterrupted morning at the pool."
       }
     }
   },
@@ -372,11 +372,11 @@
         "text": "revised script"
       },
       "grant-result-label": {
-        "text": "With support"
+        "text": "If funded"
       },
       "main-copy": {
         "block": "grant",
-        "text": "The funded rehearsal would give the crew a locked camera plan and a practical run of the twelve-minute sequence."
+        "text": "The funded rehearsal would give the crew\na locked camera plan and a practical run\nof the twelve-minute sequence."
       }
     }
   },
@@ -384,10 +384,10 @@
     "sample": "the-tide-has-a-timetable",
     "copy": {
       "page-heading": {
-        "text": "Impact"
+        "text": "After the screening"
       },
       "main-copy": {
-        "text": "A screening near a landing could give passengers a place to compare how long they wait, which parts of the route they have to walk, and where they can find shelter."
+        "text": "A screening near a landing could give passengers a place to compare\n\nhow long they wait,\nwhich parts of the route they have to walk,\nand where they can find shelter."
       }
     }
   },

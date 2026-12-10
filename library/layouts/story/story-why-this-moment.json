@@ -47,8 +47,8 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 146,
+        "y": 24,
+        "w": 85,
         "h": 16
       },
       "align": "left",
@@ -69,9 +69,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 30,
-        "w": 112,
-        "h": 62
+        "y": 42,
+        "w": 84,
+        "h": 58
       },
       "align": "left",
       "anchor": "top",
@@ -87,14 +87,14 @@
       "type": "image",
       "id": "present-detail",
       "box": {
-        "x": 128,
-        "y": 53,
-        "w": 56,
-        "h": 45
+        "x": 103,
+        "y": 23,
+        "w": 81,
+        "h": 65
       },
       "aspect": 1.33,
       "align": "right",
-      "anchor": "bottom",
+      "anchor": "top",
       "fit": "cover",
       "focal": [
         0.5,

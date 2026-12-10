@@ -6,7 +6,7 @@
   "purpose": "Reveal the relationship by the distance and timing between two voices.",
   "rationale": {
     "beat": "Reveal the relationship by the distance and timing between two voices.",
-    "why_this_composition": "Two unadorned lines sit at opposite sides with a held blank row between them. The title follows the second voice on the same side.",
+    "why_this_composition": "The reply moves a little farther into the same field. A short pause makes it a response. The project name follows both voices on the common margin.",
     "use_when": "Two exact lines make the exchange understandable and their order matters. The supplied scene gives both speakers context.",
     "avoid_when": "One speaker is unknown, the lines were paraphrased, or the exchange relies on an unshown visual cue.",
     "pairs_with": [
@@ -46,15 +46,38 @@
   "layers": [
     {
       "type": "text",
+      "id": "first-source",
+      "hideWhenEmpty": true,
+      "beat": "dialogue-first-source",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 18,
+        "y": 12,
+        "w": 110,
+        "h": 6
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 4,
+        "placeholder": "Source label",
+        "example": "Supplied line",
+        "caveat": "Name the source of this line accurately."
+      }
+    },
+    {
+      "type": "text",
       "id": "first-voice",
       "beat": "dialogue-first",
       "role": "quote",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 12,
-        "w": 110,
-        "h": 27
+        "x": 18,
+        "y": 20,
+        "w": 108,
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
@@ -68,17 +91,40 @@
     },
     {
       "type": "text",
+      "id": "second-source",
+      "hideWhenEmpty": true,
+      "beat": "dialogue-second-source",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 52,
+        "y": 35,
+        "w": 132,
+        "h": 6
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 4,
+        "placeholder": "Source label",
+        "example": "Imagined reply",
+        "caveat": "Name the source of this line accurately."
+      }
+    },
+    {
+      "type": "text",
       "id": "second-voice",
       "beat": "dialogue-second",
       "role": "quote",
       "color": "ink",
       "box": {
-        "x": 70,
-        "y": 48,
-        "w": 114,
-        "h": 22
+        "x": 52,
+        "y": 43,
+        "w": 132,
+        "h": 20
       },
-      "align": "right",
+      "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
@@ -95,13 +141,13 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 48,
-        "y": 74,
-        "w": 136,
-        "h": 26
+        "x": 18,
+        "y": 69,
+        "w": 166,
+        "h": 29
       },
-      "align": "right",
-      "anchor": "bottom",
+      "align": "left",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 8,
@@ -117,27 +163,40 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "backgrounds": [
-      "color"
-    ],
-    "rule": "Keep both independent voices in their authored order and preserve the silent full-width row. Shift only where the reply remains above the title.",
+    "rule": "Hold both voices on one reading field. Preserve the order of the exchange and let the name follow.",
     "arrangements": [
       {
         "id": "a-small-reply",
-        "name": "Two voices down one side",
-        "why": "Set the reply farther in from the first line, like someone quietly answering from the same side of a room. Leave a wide field for the title.",
+        "name": "Reply on the next reading line",
+        "why": "Let a short pause separate the two voices on the same edge. Give the title the space below.",
         "layers": [
+          {
+            "id": "first-source",
+            "box": {
+              "x": 28,
+              "y": 17,
+              "w": 122,
+              "h": 6
+            },
+            "align": "left"
+          },
           {
             "id": "first-voice",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 125,
-              "h": 26
+              "x": 28,
+              "y": 25,
+              "w": 122,
+              "h": 13
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-source",
+            "box": {
+              "x": 28,
+              "y": 39,
+              "w": 122,
+              "h": 6
             },
             "align": "left"
           },
@@ -145,47 +204,67 @@
             "id": "second-voice",
             "box": {
               "x": 28,
-              "y": 38,
-              "w": 125,
-              "h": 25
+              "y": 47,
+              "w": 122,
+              "h": 16
             },
             "align": "left"
           },
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 68,
-              "w": 176,
-              "h": 32
+              "x": 28,
+              "y": 70,
+              "w": 150,
+              "h": 27
             },
             "align": "left",
-            "anchor": "bottom"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "a-reply-over-distance",
-        "name": "Two voices face across the upper field",
-        "why": "Give the first line and reply separate columns with a held pause between them. Place their shared project name on the center line below.",
+        "name": "Two facing voices",
+        "why": "Put the two voices on either side of a deliberate gap. Their title closes the exchange beneath it.",
         "layers": [
           {
-            "id": "first-voice",
+            "id": "first-source",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 83,
-              "h": 30
+              "x": 9,
+              "y": 21,
+              "w": 80,
+              "h": 6
             },
             "align": "left"
           },
           {
+            "id": "first-voice",
+            "box": {
+              "x": 9,
+              "y": 29,
+              "w": 80,
+              "h": 27
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-source",
+            "box": {
+              "x": 105,
+              "y": 29,
+              "w": 78,
+              "h": 6
+            },
+            "align": "right"
+          },
+          {
             "id": "second-voice",
             "box": {
-              "x": 101,
-              "y": 28,
-              "w": 83,
-              "h": 29
+              "x": 105,
+              "y": 37,
+              "w": 78,
+              "h": 24
             },
             "align": "right"
           },
@@ -193,47 +272,241 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 65,
+              "y": 67,
               "w": 176,
-              "h": 35
+              "h": 31
             },
             "align": "center",
-            "anchor": "bottom"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "a-voice-from-the-far-end",
-        "name": "A reply in the other half of the room",
-        "why": "Let the first voice cross above a deep empty middle. Keep the reply and title on the same narrow right-hand axis.",
+        "name": "A voice from farther in",
+        "why": "Start in the upper field, then move visibly inward. Let the reply and the project name land on the same left edge.",
         "layers": [
+          {
+            "id": "first-source",
+            "box": {
+              "x": 20,
+              "y": 9,
+              "w": 130,
+              "h": 6
+            },
+            "align": "left"
+          },
           {
             "id": "first-voice",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 73,
-              "h": 41
+              "x": 20,
+              "y": 17,
+              "w": 130,
+              "h": 15
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-source",
+            "box": {
+              "x": 72,
+              "y": 33,
+              "w": 112,
+              "h": 6
             },
             "align": "left"
           },
           {
             "id": "second-voice",
             "box": {
-              "x": 87,
-              "y": 21,
-              "w": 97,
-              "h": 26
+              "x": 72,
+              "y": 41,
+              "w": 112,
+              "h": 20
             },
             "align": "left"
           },
           {
             "id": "film-title",
             "box": {
-              "x": 87,
+              "x": 72,
+              "y": 65,
+              "w": 112,
+              "h": 38
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "a-pause-above-the-reply",
+        "name": "A held pause",
+        "why": "Set one line near the start and let the response close the interval on the opposite side.",
+        "layers": [
+          {
+            "id": "first-source",
+            "box": {
+              "x": 9,
+              "y": 10,
+              "w": 132,
+              "h": 6
+            },
+            "align": "left"
+          },
+          {
+            "id": "first-voice",
+            "box": {
+              "x": 9,
+              "y": 18,
+              "w": 132,
+              "h": 19
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-source",
+            "box": {
+              "x": 65,
+              "y": 42,
+              "w": 119,
+              "h": 6
+            },
+            "align": "right"
+          },
+          {
+            "id": "second-voice",
+            "box": {
+              "x": 65,
               "y": 50,
-              "w": 97,
-              "h": 50
+              "w": 119,
+              "h": 17
+            },
+            "align": "right"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 12,
+              "y": 73,
+              "w": 172,
+              "h": 25
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "an-exchange-in-the-inset",
+        "name": "An exchange in the inset",
+        "why": "Bring both voices into one narrow field. The name gets its broad measure directly beneath them.",
+        "layers": [
+          {
+            "id": "first-source",
+            "box": {
+              "x": 44,
+              "y": 14,
+              "w": 104,
+              "h": 6
+            },
+            "align": "left"
+          },
+          {
+            "id": "first-voice",
+            "box": {
+              "x": 44,
+              "y": 22,
+              "w": 104,
+              "h": 15
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-source",
+            "box": {
+              "x": 44,
+              "y": 38,
+              "w": 104,
+              "h": 6
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-voice",
+            "box": {
+              "x": 44,
+              "y": 46,
+              "w": 104,
+              "h": 18
+            },
+            "align": "left"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 44,
+              "y": 71,
+              "w": 137,
+              "h": 29
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "a-name-after-the-echo",
+        "name": "Name after the echo",
+        "why": "Hear the question on the near side and the answer farther away. Move back to the shared left edge for the name.",
+        "layers": [
+          {
+            "id": "first-source",
+            "box": {
+              "x": 13,
+              "y": 16,
+              "w": 78,
+              "h": 6
+            },
+            "align": "left"
+          },
+          {
+            "id": "first-voice",
+            "box": {
+              "x": 13,
+              "y": 24,
+              "w": 78,
+              "h": 29
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-source",
+            "box": {
+              "x": 101,
+              "y": 31,
+              "w": 82,
+              "h": 6
+            },
+            "align": "left"
+          },
+          {
+            "id": "second-voice",
+            "box": {
+              "x": 101,
+              "y": 39,
+              "w": 82,
+              "h": 27
+            },
+            "align": "left"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 13,
+              "y": 71,
+              "w": 161,
+              "h": 28
             },
             "align": "left",
             "anchor": "top"

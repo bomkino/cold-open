@@ -6,7 +6,7 @@
   "purpose": "Let the native tall composition establish how this film will be watched.",
   "rationale": {
     "beat": "Let the native tall composition establish how this film will be watched.",
-    "why_this_composition": "Two neighboring vertical frames hold an approaching character and the place they will enter. The title is a broad shape against their shared foot.",
+    "why_this_composition": "The walking figure and the place ahead share a floor line in adjacent tall frames. A narrow gap makes the cut visible. The title begins after the destination.",
     "use_when": "Two shots were composed tall from the start, and the movement or vertical setting survives in full.",
     "avoid_when": "The upright pictures are arbitrary crops of landscape material or the film’s intended format is unclear.",
     "pairs_with": [
@@ -47,38 +47,38 @@
       "id": "vertical-entry",
       "box": {
         "x": 8,
-        "y": 8,
-        "w": 40,
-        "h": 92
+        "y": 12,
+        "w": 44,
+        "h": 87
       },
       "aspect": 0.5625,
       "align": "right",
       "anchor": "bottom",
-      "fit": "contain",
+      "fit": "cover",
       "focal": [
-        0.5,
-        1
+        0.42,
+        0.5
       ],
-      "artDirection": "Use a shot composed vertically in which a subject approaches. Keep the vertical motion and their feet visible."
+      "artDirection": "Show a whole person in the act of approaching. Use a tall source or keep head, feet and a little floor in the upright crop."
     },
     {
       "type": "image",
       "id": "vertical-destination",
       "box": {
-        "x": 48,
-        "y": 8,
-        "w": 40,
-        "h": 92
+        "x": 57,
+        "y": 12,
+        "w": 44,
+        "h": 87
       },
       "aspect": 0.5625,
       "align": "left",
       "anchor": "bottom",
-      "fit": "contain",
+      "fit": "cover",
       "focal": [
-        0.5,
-        1
+        0.53,
+        0.6
       ],
-      "artDirection": "Use the place they are about to enter in a genuinely vertical frame. Match the read of the ground line with the first shot."
+      "artDirection": "Use the place they are about to enter. Match the ground line and keep the threshold legible in the upright crop."
     },
     {
       "type": "text",
@@ -87,10 +87,10 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 97,
-        "y": 56,
-        "w": 87,
-        "h": 44
+        "x": 108,
+        "y": 41,
+        "w": 76,
+        "h": 55
       },
       "align": "left",
       "anchor": "bottom",
@@ -116,7 +116,7 @@
       "type-led",
       "picture-led"
     ],
-    "rule": "Match the tall pair’s bottom line and keep the native shape. A different upright ratio must come from newly supplied images at that ratio.",
+    "rule": "Keep both floors and the direction of travel. A visible gutter separates the two shots.",
     "arrangements": [
       {
         "id": "space-between-doors",
@@ -237,6 +237,43 @@
             },
             "align": "center",
             "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "arrival-below-the-title",
+        "name": "The arrival below the title",
+        "why": "Put the title above the leading frame. Shift the entrance down beside it so the pair still reads as two shots.",
+        "layers": [
+          {
+            "id": "vertical-entry",
+            "box": {
+              "x": 61,
+              "y": 46,
+              "w": 42,
+              "h": 54
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "vertical-destination",
+            "box": {
+              "x": 109,
+              "y": 31,
+              "w": 49,
+              "h": 69
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 92,
+              "h": 34
+            },
+            "anchor": "bottom"
           }
         ]
       }

@@ -92,7 +92,7 @@
       }
     },
     "pictures": {
-      "vertical-entry": "third-pool-proof-at-the-plant-door",
+      "vertical-entry": "commission-pool-mara-crosses-for-the-valve",
       "vertical-destination": "detail-pool-plant-room"
     }
   },
@@ -206,11 +206,12 @@
     "sample": "the-window-for-exceptions",
     "copy": {
       "film-title": {
-        "block": "cover"
+        "block": "cover",
+        "text": "The Window\nfor Exceptions"
       }
     },
     "pictures": {
-      "room-threshold": "third-window-mood-pole-a-place"
+      "room-threshold": "third-window-mood-pole-b-place"
     }
   },
   "cover-rule-and-exception": {
@@ -313,6 +314,12 @@
       },
       "film-title": {
         "block": "cover"
+      },
+      "first-source": {
+        "text": "Supplied line"
+      },
+      "second-source": {
+        "text": "Imagined reply"
       }
     },
     "pictures": {}

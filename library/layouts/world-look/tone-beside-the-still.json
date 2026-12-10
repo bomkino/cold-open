@@ -47,10 +47,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 11,
-        "w": 72,
-        "h": 12
+        "x": 9,
+        "y": 22,
+        "w": 76,
+        "h": 13
       },
       "align": "left",
       "anchor": "top",
@@ -85,19 +85,19 @@
       "type": "text",
       "id": "main-copy",
       "beat": "tone",
-      "role": "body",
+      "role": "quote",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 33,
+        "x": 9,
+        "y": 39,
         "w": 76,
-        "h": 63
+        "h": 65
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 70,
+        "maxWords": 28,
         "placeholder": "Give the tone through one moment a viewer could see.",
         "example": "Someone tells a joke only after they have finished sweeping.",
         "caveat": "Avoid naming another film as a substitute for describing your own."
@@ -161,7 +161,7 @@
               "x": 8,
               "y": 8,
               "w": 176,
-              "h": 51
+              "h": 45
             },
             "aspect": 2.39,
             "align": "left",
@@ -171,18 +171,18 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 64,
+              "y": 56,
               "w": 104,
-              "h": 12
+              "h": 10
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 78,
-              "w": 122,
-              "h": 25
+              "y": 67,
+              "w": 134,
+              "h": 37
             },
             "anchor": "top"
           }

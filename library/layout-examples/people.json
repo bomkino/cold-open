@@ -121,22 +121,22 @@
         "text": "The pool closes"
       },
       "ensemble-one": {
-        "block": "story-close",
-        "text": "Mara climbs out, goes downstairs, and closes the valve until the handle seats."
+        "text": "Ludo calls Mara into the pool."
       },
       "ensemble-two": {
-        "text": "Ludo calls Mara into the pool."
+        "block": "story-close",
+        "text": "Penn sets the new lock on a towel."
       },
       "ensemble-three": {
         "text": "Rory counts four heads."
       },
       "ensemble-four": {
         "block": "story-close",
-        "text": "Penn sets the new lock on a towel."
+        "text": "Mara climbs out, goes downstairs, and closes the valve until the handle seats."
       }
     },
     "pictures": {
-      "shared-scene": "detail-pool-pool-door-after"
+      "shared-scene": "next-pool-mara-person-in-action"
     }
   },
   "person-in-action": {
@@ -159,11 +159,14 @@
     "sample": "a-voice-below-the-toll",
     "copy": {
       "character-line": {
-        "text": "“Can somebody turn the light down?”\nIlven, illustrative dialogue"
+        "text": "“Can somebody turn the light down?”"
       },
       "speaker-profile": {
         "block": "character-ilven",
         "text": "Ilven Marric, 27, the last inspector inside, makes elaborate lunches he almost never finishes. His training taught him to keep his speech regular in an emergency."
+      },
+      "speaker-attribution": {
+        "text": "Ilven, illustrative dialogue"
       }
     }
   },
@@ -180,10 +183,13 @@
       "exchange-in-context": {
         "block": "raw-story",
         "text": "Mara takes the padlock off the ladder."
+      },
+      "picture-timing": {
+        "text": "Mara listens at the rail."
       }
     },
     "pictures": {
-      "reaction-image": "pool-ladder"
+      "reaction-image": "third-pool-listens-across-the-lane"
     }
   },
   "person-maker-biography": {
@@ -225,7 +231,7 @@
       },
       "originating-work": {
         "block": "team",
-        "text": "Creator and pilot writer: developing the first-season map from neighborhood shifts. Producer: building around a repeatable corridor and observation room."
+        "text": "Creator and pilot writer: developing the first-season map from neighborhood shifts.\nProducer: building around a repeatable corridor and observation room."
       },
       "receiving-role": {
         "block": "team",
@@ -233,7 +239,7 @@
       }
     },
     "pictures": {
-      "practical-evidence": "third-night-one-sheet-pantry-reflection"
+      "practical-evidence": "third-night-scope-two-planes"
     }
   },
   "person-without-a-face": {

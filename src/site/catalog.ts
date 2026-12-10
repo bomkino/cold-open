@@ -1,13 +1,15 @@
 import { toHex } from '../color/index.ts';
 import { layoutExampleCopy } from '../engine/layout-example.ts';
 import type { Layout, Slide, SlotLayer } from '../engine/index.ts';
-import { byId, colorRoles, demoSlide, getCatalog, getLayouts, humanize, make, selectOptions, setFonts, slideFrame } from './shared.ts';
+import { byId, colorRoles, demoSlide, gallerySlide, getCatalog, getLayouts, humanize, make, readData, selectOptions, setFonts, slideFrame } from './shared.ts';
 import type { Catalog } from './shared.ts';
 import { inspectPageButton } from './slide-inspector.ts';
 
 const root = document.querySelector<HTMLElement>('[data-catalog]')!;
 const list = byId('catalog-list');
 const count = byId('catalog-count');
+
+type GalleryLines = Record<string, Record<string, string[]>>;
 
 function card(title: string, visual: HTMLElement, purpose: string): HTMLElement {
   const article = make('article', 'catalog-card');
@@ -61,7 +63,7 @@ function sourceLabel(slide: Slide, title: string, illustrative: boolean): string
   return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract stand-ins' : ''}${copy}`;
 }
 
-function layoutCatalog(catalog: Catalog, layouts: Layout[]): void {
+function layoutCatalog(catalog: Catalog, layouts: Layout[], galleryLines: GalleryLines): void {
   const family = byId<HTMLSelectElement>('family-filter');
   const deck = byId<HTMLSelectElement>('deck-filter');
   selectOptions(family, [{ id: 'all', name: 'All families' }, ...Array.from(new Set(layouts.map(({ family }) => family))).sort().map((id) => ({ id, name: humanize(id) }))]);
@@ -73,12 +75,12 @@ function layoutCatalog(catalog: Catalog, layouts: Layout[]): void {
     list.replaceChildren(...filtered.map((layout, index) => {
       const example = catalog.layoutExamples[layout.id];
       const featured = catalog.samples.find(({ id }) => id === example?.sample) ?? exampleProject(catalog, layout, index, deck.value);
-      const style = catalog.sampleDesigns[featured.id]?.style;
-      const genre = catalog.genres.find(({ id }) => id === featured.genre);
-      const palette = catalog.palettes.find(({ id }) => id === (style?.palette ?? genre?.palette.ids[0]));
-      const pair = catalog.pairs.find(({ id }) => id === (style?.pair ?? genre?.pair.ids[0]));
       const { illustrative } = layoutExampleCopy(layout, featured, example);
-      const slide = demoSlide(catalog, layout, index, palette, pair, style?.mode ?? 'night', featured.id, 'M', example);
+      const slide = gallerySlide(catalog, layout, featured, index, example);
+      const lines = galleryLines[layout.id];
+      if (lines) for (const box of slide.boxes) {
+        if (box.type === 'text' && lines[box.id]) box.lines = lines[box.id];
+      }
       slides.push(slide);
       const article = card(layout.name, slideFrame(slide, true), layout.purpose);
       const caption = sourceLabel(slide, featured.title, illustrative);
@@ -139,8 +141,9 @@ function styleCatalog(catalog: Catalog, layouts: Layout[]): void {
   setFonts(slides);
 }
 
-void Promise.all([getCatalog(), getLayouts()]).then(([catalog, layouts]) => {
-  if (root.dataset.catalog === 'layouts') layoutCatalog(catalog, layouts);
+const galleryLines = root.dataset.catalog === 'layouts' ? readData<GalleryLines>('layout-lines') : undefined;
+void Promise.all([getCatalog(), getLayouts(), galleryLines]).then(([catalog, layouts, lines]) => {
+  if (lines) layoutCatalog(catalog, layouts, lines);
   else styleCatalog(catalog, layouts);
 }).catch((error) => {
   count.className = 'global-alert';

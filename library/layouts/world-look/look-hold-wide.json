@@ -67,12 +67,12 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 29,
-        "y": 77,
-        "w": 155,
+        "x": 63,
+        "y": 79,
+        "w": 121,
         "h": 25
       },
-      "align": "right",
+      "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,

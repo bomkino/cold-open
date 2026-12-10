@@ -6,15 +6,15 @@
   "purpose": "Set the title against an impression picked up from a material in the film.",
   "rationale": {
     "beat": "Set the title against an impression picked up from a material in the film.",
-    "why_this_composition": "Two concentric impressions suggest the rim left by a physical object. Keep the title free of the mark and let their alignment do the work.",
-    "use_when": "The title can carry the cover and one recurring object or material gives the film a recognizable pigment.",
-    "avoid_when": "A production still or a legible artifact tells the story more clearly than an abstract impression.",
+    "why_this_composition": "One pigment field holds a print from an object in the film. The cover changes character when the title sets into the impression, reads against its edge, or sits above a second impression.",
+    "use_when": "A plate, round dish or comparable object already carries meaning in the film.",
+    "avoid_when": "The film has no recurring object behind the mark. Choose a spoken title or an observed object when either is the stronger cue.",
     "pairs_with": [
       "logline-quiet",
       "creator-open-letter",
       "place-before-people"
     ],
-    "teaches": "Take the pigment and the idea of an impression from the film’s world. Print the title intact and give only an approved credit.",
+    "teaches": "Choose pigment from an actual material in the film. Use the impression only if its shape already belongs to the story.",
     "precedent": [
       "Studio precedents: Color and backgrounds",
       "TD-01: Air as a readable part of the title",
@@ -41,9 +41,10 @@
   "tags": [
     "title-card",
     "type-only",
-    "short-title"
+    "short-title",
+    "source-needed"
   ],
-  "soul": "The film leaves two impressions in the pigment. For the kitchen romance, they read as the rim and well of a plate.",
+  "soul": "The plate can hold the film’s title, sit at its edge, or take a second setting, as it does in the story.",
   "background": "accent",
   "layers": [
     {
@@ -143,74 +144,142 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Title and credit stay on the pigment. Keep all lettering beyond the rim so the impression reads as a separate object.",
+    "rule": "Use a rim suggested by the film’s object. A title may sit inside it, take up its baseline, or leave the mark to carry the other end of the field.",
     "arrangements": [
       {
         "id": "two-lines-in-one-field",
-        "name": "A long title under the impression",
-        "why": "Read the title across the lower width, just below the impression’s last edge.",
+        "name": "The title inside the plate",
+        "why": "Set the title inside the unprinted well and let the rim give both lines the same center.",
         "layers": [
           {
             "id": "rim-print",
             "box": {
-              "x": 88,
-              "y": 4,
-              "w": 59,
-              "h": 59
+              "x": 29,
+              "y": 5,
+              "w": 97,
+              "h": 97
             }
           },
           {
             "id": "rim-paper",
             "box": {
-              "x": 89,
-              "y": 5,
-              "w": 57,
-              "h": 57
+              "x": 30,
+              "y": 6,
+              "w": 95,
+              "h": 95
             }
           },
           {
             "id": "well-print",
             "box": {
-              "x": 92,
-              "y": 8,
-              "w": 51,
-              "h": 51
+              "x": 34,
+              "y": 10,
+              "w": 87,
+              "h": 87
             }
           },
           {
             "id": "well-paper",
             "box": {
-              "x": 93,
-              "y": 9,
-              "w": 49,
-              "h": 49
+              "x": 35,
+              "y": 11,
+              "w": 85,
+              "h": 85
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 45,
+              "y": 24,
+              "w": 65,
+              "h": 58
+            },
+            "align": "center"
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 130,
+              "y": 87,
+              "w": 54,
+              "h": 13
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "opening-line-over-a-credit",
+        "name": "A small impression ends the line",
+        "why": "Let a seal-sized impression answer the title on its reading line. Keep any credit on the title’s edge.",
+        "layers": [
+          {
+            "id": "rim-print",
+            "box": {
+              "x": 154,
+              "y": 39,
+              "w": 27,
+              "h": 27
+            }
+          },
+          {
+            "id": "rim-paper",
+            "box": {
+              "x": 155,
+              "y": 40,
+              "w": 25,
+              "h": 25
+            }
+          },
+          {
+            "id": "well-print",
+            "box": {
+              "x": 158,
+              "y": 43,
+              "w": 19,
+              "h": 19
+            }
+          },
+          {
+            "id": "well-paper",
+            "box": {
+              "x": 159,
+              "y": 44,
+              "w": 17,
+              "h": 17
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 64,
-              "w": 176,
-              "h": 30
+              "y": 35,
+              "w": 139,
+              "h": 35
+            }
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 125,
+              "h": 12
             }
           }
         ]
       },
       {
-        "id": "opening-line-over-a-credit",
-        "name": "A high title and a low impression",
-        "why": "Set the title first and let the mark land below it near the opposite trim.",
+        "id": "name-held-in-the-middle",
+        "name": "Two settings under one title",
+        "why": "Print two partly overlapping rims as a shared setting. Hold the one title on the axis above both.",
         "layers": [
           {
             "id": "rim-print",
             "box": {
-              "x": 128,
-              "y": 41,
+              "x": 44,
+              "y": 42,
               "w": 61,
               "h": 61
             }
@@ -218,8 +287,8 @@
           {
             "id": "rim-paper",
             "box": {
-              "x": 129,
-              "y": 42,
+              "x": 45,
+              "y": 43,
               "w": 59,
               "h": 59
             }
@@ -227,222 +296,164 @@
           {
             "id": "well-print",
             "box": {
-              "x": 132,
-              "y": 45,
-              "w": 53,
-              "h": 53
+              "x": 89,
+              "y": 42,
+              "w": 61,
+              "h": 61
             }
           },
           {
             "id": "well-paper",
             "box": {
-              "x": 133,
-              "y": 46,
-              "w": 51,
-              "h": 51
+              "x": 90,
+              "y": 43,
+              "w": 59,
+              "h": 59
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 10,
+              "y": 7,
               "w": 176,
-              "h": 29
-            }
+              "h": 30
+            },
+            "align": "center"
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 8,
-              "y": 94,
-              "w": 100,
-              "h": 11
-            }
-          }
-        ]
-      },
-      {
-        "id": "name-held-in-the-middle",
-        "name": "The title beside a small impression",
-        "why": "Use a shallower mark on the far side to give a short name an uninterrupted line.",
-        "layers": [
-          {
-            "id": "rim-print",
-            "box": {
-              "x": 150,
-              "y": 40,
-              "w": 33,
-              "h": 33
-            }
-          },
-          {
-            "id": "rim-paper",
-            "box": {
-              "x": 151,
-              "y": 41,
-              "w": 31,
-              "h": 31
-            }
-          },
-          {
-            "id": "well-print",
-            "box": {
-              "x": 154,
-              "y": 44,
-              "w": 25,
-              "h": 25
-            }
-          },
-          {
-            "id": "well-paper",
-            "box": {
-              "x": 155,
-              "y": 45,
-              "w": 23,
-              "h": 23
-            }
-          },
-          {
-            "id": "film-title",
-            "box": {
-              "x": 8,
-              "y": 37,
-              "w": 134,
-              "h": 34
-            }
-          },
-          {
-            "id": "written-credit",
-            "box": {
-              "x": 8,
-              "y": 87,
-              "w": 132,
-              "h": 11
-            }
+              "x": 141,
+              "y": 88,
+              "w": 43,
+              "h": 12
+            },
+            "align": "right"
           }
         ]
       },
       {
         "id": "floating-impression",
-        "name": "An impression below the last word",
-        "why": "Hold the title and the impression to the same right edge, with the mark a beat beneath it.",
+        "name": "The plate seen along the table",
+        "why": "Look along the table at a flattened impression. Keep the title above the table line, on the same long axis.",
         "layers": [
           {
             "id": "rim-print",
             "box": {
-              "x": 128,
-              "y": 45,
-              "w": 56,
-              "h": 56
+              "x": 30,
+              "y": 52,
+              "w": 132,
+              "h": 50
             }
           },
           {
             "id": "rim-paper",
             "box": {
-              "x": 129,
-              "y": 46,
-              "w": 54,
-              "h": 54
+              "x": 31,
+              "y": 53,
+              "w": 130,
+              "h": 48
             }
           },
           {
             "id": "well-print",
             "box": {
-              "x": 132,
-              "y": 49,
-              "w": 48,
-              "h": 48
+              "x": 37,
+              "y": 57,
+              "w": 118,
+              "h": 40
             }
           },
           {
             "id": "well-paper",
             "box": {
-              "x": 133,
-              "y": 50,
-              "w": 46,
-              "h": 46
+              "x": 38,
+              "y": 58,
+              "w": 116,
+              "h": 38
             }
           },
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 11,
-              "w": 176,
-              "h": 25
+              "x": 12,
+              "y": 12,
+              "w": 168,
+              "h": 29
             },
-            "align": "right"
+            "align": "center"
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 8,
-              "y": 86,
-              "w": 94,
-              "h": 11
+              "x": 12,
+              "y": 90,
+              "w": 32,
+              "h": 14
             }
           }
         ]
       },
       {
         "id": "impression-in-the-opening-corner",
-        "name": "An impression in the opening corner",
-        "why": "Read the mark first, then follow the title beyond it across the lower field.",
+        "name": "The edge of a place setting",
+        "why": "Put only a small part of the stage between the opening trim and one tall upright setting. Leave the title to speak in the lower right.",
         "layers": [
           {
             "id": "rim-print",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 53,
-              "h": 53
+              "x": 0,
+              "y": 3,
+              "w": 72,
+              "h": 96
             }
           },
           {
             "id": "rim-paper",
             "box": {
-              "x": 9,
-              "y": 9,
-              "w": 51,
-              "h": 51
+              "x": 1,
+              "y": 4,
+              "w": 70,
+              "h": 94
             }
           },
           {
             "id": "well-print",
             "box": {
-              "x": 12,
-              "y": 12,
-              "w": 45,
-              "h": 45
+              "x": 5,
+              "y": 8,
+              "w": 62,
+              "h": 86
             }
           },
           {
             "id": "well-paper",
             "box": {
-              "x": 13,
-              "y": 13,
-              "w": 43,
-              "h": 43
+              "x": 6,
+              "y": 9,
+              "w": 60,
+              "h": 84
             }
           },
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 63,
-              "w": 176,
-              "h": 29
+              "x": 76,
+              "y": 40,
+              "w": 108,
+              "h": 57
             },
-            "align": "right"
+            "align": "right",
+            "anchor": "bottom"
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 83,
-              "y": 94,
-              "w": 101,
-              "h": 11
+              "x": 109,
+              "y": 99,
+              "w": 75,
+              "h": 9
             },
             "align": "right"
           }
@@ -450,32 +461,95 @@
       },
       {
         "id": "long-register-at-the-foot",
-        "name": "A low title with room for a credit",
-        "why": "Put any credit high against the open pigment. Let the title finish below the mark.",
+        "name": "A wide well takes the title",
+        "why": "Give the title the length of the ellipse and let the supporting credit stand outside its lower edge.",
         "layers": [
           {
             "id": "rim-print",
             "box": {
               "x": 13,
-              "y": 10,
-              "w": 50,
-              "h": 50
+              "y": 9,
+              "w": 166,
+              "h": 76
             }
           },
           {
             "id": "rim-paper",
             "box": {
               "x": 14,
-              "y": 11,
-              "w": 48,
-              "h": 48
+              "y": 10,
+              "w": 164,
+              "h": 74
             }
           },
           {
             "id": "well-print",
             "box": {
-              "x": 17,
+              "x": 19,
               "y": 14,
+              "w": 154,
+              "h": 66
+            }
+          },
+          {
+            "id": "well-paper",
+            "box": {
+              "x": 20,
+              "y": 15,
+              "w": 152,
+              "h": 64
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 27,
+              "y": 29,
+              "w": 138,
+              "h": 38
+            },
+            "align": "center"
+          },
+          {
+            "id": "written-credit",
+            "box": {
+              "x": 29,
+              "y": 88,
+              "w": 134,
+              "h": 12
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "two-impressions-with-a-gap",
+        "name": "Two empty places and an opening line",
+        "why": "Let two small impressions stand apart on the reading line below the title. Keep the rest of the field for the supplied credit.",
+        "layers": [
+          {
+            "id": "rim-print",
+            "box": {
+              "x": 21,
+              "y": 53,
+              "w": 42,
+              "h": 42
+            }
+          },
+          {
+            "id": "rim-paper",
+            "box": {
+              "x": 22,
+              "y": 54,
+              "w": 40,
+              "h": 40
+            }
+          },
+          {
+            "id": "well-print",
+            "box": {
+              "x": 70,
+              "y": 53,
               "w": 42,
               "h": 42
             }
@@ -483,8 +557,8 @@
           {
             "id": "well-paper",
             "box": {
-              "x": 18,
-              "y": 15,
+              "x": 71,
+              "y": 54,
               "w": 40,
               "h": 40
             }
@@ -492,20 +566,19 @@
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 65,
-              "w": 176,
-              "h": 35
-            },
-            "anchor": "bottom"
+              "x": 13,
+              "y": 8,
+              "w": 170,
+              "h": 33
+            }
           },
           {
             "id": "written-credit",
             "box": {
-              "x": 89,
-              "y": 9,
-              "w": 95,
-              "h": 11
+              "x": 122,
+              "y": 79,
+              "w": 62,
+              "h": 14
             },
             "align": "right"
           }

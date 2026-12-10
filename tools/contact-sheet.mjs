@@ -255,7 +255,7 @@ async function main() {
         const art = selectArt(layout, sample, manifest, stills, master, example);
         const slide = makeSlide(library, { layout, palette, scale, pair, mode, copy, pictures: art });
         const rendered = fitSlide(slide, metrics);
-        const proof = projectStyles ? slide : rendered.slide;
+        const proof = rendered.slide;
         const file = `${root}/${layout.id}-${pass}.png`;
         // Chromium can keep stale image tiles when replacing a proof in a reused page.
         const page = await context.newPage();

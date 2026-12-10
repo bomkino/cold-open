@@ -6,7 +6,7 @@
   "purpose": "Let the eye exit a room and arrive at the film’s name.",
   "rationale": {
     "beat": "Let the eye exit a room and arrive at the film’s name.",
-    "why_this_composition": "A theatrical frame shows the floor and the visible threshold. The title occupies the continuation of that threshold in the neighboring paper field.",
+    "why_this_composition": "The floor leads toward a door in the right edge of the frame. The adjacent name starts at that exit, within the same band of light.",
     "use_when": "A doorway, exit or line of action crosses toward the right edge and remains legible with floor beneath it.",
     "avoid_when": "The movement leads back into the frame or a close-up strips away the physical exit.",
     "pairs_with": [
@@ -48,17 +48,17 @@
       "id": "room-threshold",
       "box": {
         "x": 8,
-        "y": 8,
-        "w": 78,
-        "h": 92
+        "y": 11,
+        "w": 85,
+        "h": 87
       },
       "aspect": 1.85,
       "align": "right",
       "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.62,
-        0.62
+        0.86,
+        0.58
       ],
       "artDirection": "Choose the room a character leaves or is trying to enter. Leave visible floor, a threshold close to the right edge, and space in the direction of travel."
     },
@@ -69,10 +69,10 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 94,
-        "y": 28,
-        "w": 90,
-        "h": 67
+        "x": 98,
+        "y": 23,
+        "w": 86,
+        "h": 69
       },
       "align": "left",
       "anchor": "center",
@@ -91,36 +91,32 @@
     ],
     "focals": [
       [
-        0.48,
+        0.72,
+        0.5
+      ],
+      [
+        0.86,
         0.58
       ],
       [
-        0.62,
-        0.62
-      ],
-      [
-        0.72,
-        0.66
+        0.96,
+        0.68
       ]
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep the threshold next to the title gutter. Protect the relevant floor line when shifting the focal position. A mirror needs a shot that can leave the other way.",
+    "rule": "Keep the doorway legible at the title gutter. Shift focus only where the floor and the direction of travel survive.",
     "arrangements": [
       {
         "id": "name-at-the-doorstep",
-        "name": "The title below the threshold",
-        "why": "Choose the doorway along the lower right of a wide shot. Continue the eye downward to the title just outside it.",
+        "name": "The title at the foot of the door",
+        "why": "Show the whole floor above the title. Place the name directly below the part of the frame the reader would cross.",
         "layers": [
           {
             "id": "room-threshold",
             "box": {
-              "x": 8,
+              "x": 29,
               "y": 8,
-              "w": 176,
-              "h": 51
+              "w": 155,
+              "h": 57
             },
             "align": "right",
             "anchor": "top"
@@ -128,49 +124,47 @@
           {
             "id": "film-title",
             "box": {
-              "x": 48,
-              "y": 62,
-              "w": 136,
-              "h": 38
+              "x": 42,
+              "y": 69,
+              "w": 142,
+              "h": 31
             },
             "align": "right",
-            "anchor": "bottom"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "enter-through-the-near-edge",
-        "name": "The title before entering the room",
-        "why": "Use a subject moving into the picture from the near left edge. Move from the name through the doorway into the room.",
+        "name": "The name before the room",
+        "why": "Begin with the name and let the actual room take the eye the rest of the way to the door.",
         "layers": [
           {
             "id": "room-threshold",
             "box": {
-              "x": 104,
+              "x": 105,
               "y": 8,
-              "w": 80,
+              "w": 79,
               "h": 92
             },
-            "align": "left",
-            "anchor": "center"
+            "align": "left"
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 23,
-              "w": 90,
-              "h": 62
+              "y": 29,
+              "w": 91,
+              "h": 55
             },
-            "align": "right",
-            "anchor": "center"
+            "align": "right"
           }
         ]
       },
       {
         "id": "turn-at-the-landing",
-        "name": "The threshold below the title",
-        "why": "Use a landing or space below the character’s point of arrival. The upper title gives way to a broad view of the room and its floor.",
+        "name": "A landing under the name",
+        "why": "Read the title first. Give the full width of the lower field to the approach toward the threshold.",
         "layers": [
           {
             "id": "film-title",
@@ -178,18 +172,18 @@
               "x": 8,
               "y": 8,
               "w": 176,
-              "h": 38
+              "h": 33
             },
             "align": "left",
-            "anchor": "center"
+            "anchor": "bottom"
           },
           {
             "id": "room-threshold",
             "box": {
               "x": 8,
-              "y": 50,
+              "y": 44,
               "w": 176,
-              "h": 50
+              "h": 56
             },
             "align": "left",
             "anchor": "bottom"
@@ -199,18 +193,18 @@
       {
         "id": "light-across-the-gutter",
         "name": "The name across the diagonal",
-        "why": "Use a room whose way out points up and to the right. Keep the floor in the low left image and leave the opposite field open for the title at the end of that sightline.",
+        "why": "Keep the floor in the low left image and put the name just beyond its upper right exit.",
         "layers": [
           {
             "id": "room-threshold",
             "box": {
               "x": 8,
-              "y": 45,
-              "w": 132,
-              "h": 55
+              "y": 42,
+              "w": 138,
+              "h": 58
             },
             "align": "left",
-            "anchor": "top"
+            "anchor": "bottom"
           },
           {
             "id": "film-title",
@@ -218,9 +212,67 @@
               "x": 58,
               "y": 8,
               "w": 126,
-              "h": 32
+              "h": 30
             },
             "align": "right",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "just-beyond-the-door",
+        "name": "The name in the lower right",
+        "why": "Hold the room higher. Let the title arrive after the right edge of the floor, with no other information at the turn.",
+        "layers": [
+          {
+            "id": "room-threshold",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 111,
+              "h": 43
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 57,
+              "y": 55,
+              "w": 127,
+              "h": 48
+            },
+            "align": "left",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "threshold-to-lower-edge",
+        "name": "A narrow cross to the title",
+        "why": "Choose a nearby architectural edge when the room and title belong on a low shared axis.",
+        "layers": [
+          {
+            "id": "room-threshold",
+            "box": {
+              "x": 14,
+              "y": 24,
+              "w": 74,
+              "h": 71
+            },
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 95,
+              "y": 43,
+              "w": 89,
+              "h": 51
+            },
+            "align": "left",
             "anchor": "bottom"
           }
         ]

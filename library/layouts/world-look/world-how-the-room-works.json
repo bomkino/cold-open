@@ -502,7 +502,7 @@
       {
         "id": "line-for-service",
         "name": "Wait along the service edge",
-        "why": "An inset band makes a low counter. Hold the narrow body measure above it to give the waiting side more space than the working side.",
+        "why": "An inset band makes a low counter. Let the passage meet the opening above it.",
         "layers": [
           {
             "id": "working-side",
@@ -544,11 +544,11 @@
             "id": "main-copy",
             "box": {
               "x": 31,
-              "y": 10,
+              "y": 14,
               "w": 83,
               "h": 44
             },
-            "anchor": "top"
+            "anchor": "bottom"
           }
         ]
       }

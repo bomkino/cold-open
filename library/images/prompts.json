@@ -6201,11 +6201,11 @@
       "id": "master-story-theme-cost-observed-action",
       "film": "generic",
       "beat": "themes",
-      "ratio": 0.93,
+      "ratio": 1.33,
       "layout": "story-theme-cost",
       "slot": "observed-action",
       "use": "master",
-      "prompt": "One original fictional film still in a native 0.93:1 portrait frame, edge to edge, at least 1600 pixels on the long edge. 40 mm from waist height in a storeroom at late winter dusk. An invented worker in dark navy pushes one wooden chair toward a space heater at the front while the chair they will sit on stays in the colder aisle. Deepen the near-to-far line so the pushing arm and two chairs fit in the near-square composition. The heater illuminates one rung and a narrow patch of concrete. Keep the gray aisle neutral in fine grain. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional 4:3 still, edge to edge, at least 1600 pixels wide. From low across an aluminum passenger ferry cabin on a cold winter morning, hold a free spot on a horizontal slatted bench and two different worn bags at the feet of passengers. One net can show the soft shape of a bag of onions without needing a label. Cool oyster light off the water and neutral gray metal. Let the coat sleeves touch the bench edge. Ordinary color, fine grain, no tint across the frame. No faces, logos, readable writing, borders or visible brand names.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -6501,11 +6501,11 @@
       "id": "master-person-four-around-an-action-shared-scene",
       "film": "generic",
       "beat": "relationships",
-      "ratio": 0.444,
+      "ratio": 0.704,
       "layout": "person-four-around-an-action",
       "slot": "shared-scene",
       "use": "master",
-      "prompt": "One original fictional film still in a native 0.444:1 portrait frame, edge to edge, at least 1600 pixels on the long edge. 50 mm from knee height at the pool bench on its last morning. Stack four folded towels on the near end of the bench under one rail of the ladder. A closed replacement padlock has just been set on the top towel and the locksmith’s dark sleeve is exiting at the top edge. Keep all four towels and the lock distinct in the narrow upright view. Neutral predawn window light and fine grain hold the navy cloth, steel and wet ivory tile. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional close vertical film still in a native 0.704:1 portrait aperture at least 1600 pixels high. In an old municipal pool plant room Mara, a sturdy older pool cleaner with short dark graying hair and rolled slate-blue sleeves, leans near the valve she is about to close. View from shoulder height with a modest 50 mm lens. Keep her near hand and the ordinary valve handle in a single believable plane, and let one closed pipe mark its place. Neutral ivory tile, silver wet metal, cool daylight from the window, one amber practical limited to its immediate jamb. Natural skin, soft grain, no global tint, no labels, fine writing, brands, recognizable real person or frame border.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -6677,22 +6677,22 @@
       "id": "master-wild-the-same-second-first-view",
       "film": "generic",
       "beat": "story",
-      "ratio": 0.95,
+      "ratio": 1.66,
       "layout": "wild-the-same-second",
       "slot": "first-view",
       "use": "master",
-      "prompt": "One original fictional film still in a native 0.95:1 portrait frame, edge to edge, at least 1600 pixels on the long edge. 50 mm at the visiting chef’s shoulder in the closing hotel kitchen during prep. A compact chef with dark hair tied at the nape, a white jacket and plum apron slides her six nested shallow pans onto the left end of the worn pass. Keep the moving rims and one grounded forearm in view. The cool working strip stays clean on steel and her natural deep brown skin. Fine grain. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional kitchen blocking still in native 1.66:1 at least 1600 pixels wide. On the hotel service pass, a fictional cook in a white jacket with a deep plum apron guides a cream plate of pear toast onto cold brushed steel. Photograph at shoulder height along the near side of the pass with a 50 mm lens, keeping the one practical action and the grease line along the edge in view. Natural brown skin, clean whites, muted steel reflection, local color only. No logos, typography, known face or frame border.",
       "notes": "Stand-in for this master slot."
     },
     {
       "id": "master-wild-the-same-second-other-view",
       "film": "generic",
       "beat": "story",
-      "ratio": 1.85,
+      "ratio": 1.66,
       "layout": "wild-the-same-second",
       "slot": "other-view",
       "use": "master",
-      "prompt": "One original fictional film still in a native 1.85:1 landscape frame, edge to edge, at least 1600 pixels on the long edge. 35 mm from the house chef’s far side at sink height in the same kitchen during prep. A broad house chef in pale blue rolled sleeves lifts a plum out of a shallow rinsing crate. Six nested pan rims land out of focus at the opposite end of the pass on the left edge. Keep the sink, crate and passage to the other kitchen clear. Neutral white working strips on wet steel, bruised plum and fine grain. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional 1.66:1 kitchen blocking still at least 1600 pixels wide. From the far side of the same hotel pass, show a pale blue rolled sleeve and an open hand coming down beside a cream plate of pear toast, as the plate settles. A 50 mm lens at worktop height holds steel, the empty point where the hand will go and the actual plate edge in view. White working strip, honest skin, neutral metal and natural fine grain. No blanket warm tint, text, labels, brands, known faces or frame border.",
       "notes": "Stand-in for this master slot."
     },
     {
@@ -7035,6 +7035,30 @@
       "use": "master",
       "prompt": "One original fictional 1.66:1 landscape image with native framing. Return to the same 1977 hearing from table height. The post clerk holds a folded address sheet as a surveyor starts a third list on rough white paper. Hold the two actions in different focal planes. Use ungraded neutral linen, gray cotton and convincing timber in natural light. No readable writing, logos, recognizable people or graphic borders.",
       "notes": "Sample action for this master slot."
+    },
+    {
+      "id": "master-proof-two-lighting-studies-front-light-study",
+      "film": "juniper-and-the-weather-wardrobe",
+      "beat": "proof",
+      "ratio": 1.661,
+      "layout": "proof-two-lighting-studies",
+      "slot": "front-light-study",
+      "use": "master",
+      "fallbackAsset": "commission-juniper-frontal-light-study",
+      "prompt": "Create one edge-to-edge original fictional frame from a stop-motion craft test for Juniper and the Weather Wardrobe, native exact horizontal 1.66:1 aperture (5:3 if needed), at least 1600 px on the long edge. A paper miniature tram-town laundry yard on a controlled tabletop set. Shot from tripoded 50mm at thirty centimeters above the model floor, looking square to the cord. One indigo cellulose tissue sheet hangs off a taut black clothes cord, lower edge lifted two finger widths toward the camera, held by two small plain beech pegs at upper left and upper right. Charcoal scored scratches on the neutral ash-gray ground, a narrow oatmeal plaster wall and one closed cream dryer window soft behind it on the back left. Thin real cut fibers, slight wrinkle of the indigo edge, faint tooth and subtle grain in the gray paint. No humans, no added sun flares, no letters, no signatures, panels, mattes, logos, or frame border. The whole frame obeys the cold winter look of the scene with clean neutral white highlights, indigo tissue and ash-gray darks. No yellow bias, mustard cast or amber veil over anything. Photograph a test with the single daylight-balanced softbox square above-camera and broad enough to put soft frontal light on the sail. The slight lift is visible as a small kink in the silhouette, and the unlit underside stays deep blue with no luminous rim. The modest exposure shows dry indigo and thin crafted material without blowing the neutral ground.",
+      "notes": "Illustrative lighting study. Framing and staging differ between the two examples."
+    },
+    {
+      "id": "master-proof-two-lighting-studies-through-edge-study",
+      "film": "juniper-and-the-weather-wardrobe",
+      "beat": "proof",
+      "ratio": 1.661,
+      "layout": "proof-two-lighting-studies",
+      "slot": "through-edge-study",
+      "use": "master",
+      "fallbackAsset": "commission-juniper-backlit-edge-study",
+      "prompt": "Create one edge-to-edge original fictional frame from a stop-motion craft test for Juniper and the Weather Wardrobe, native exact horizontal 1.66:1 aperture (5:3 if needed), at least 1600 px on the long edge. A paper miniature tram-town laundry yard on a controlled tabletop set. Shot from tripoded 50mm at thirty centimeters above the model floor, looking square to the cord. One indigo cellulose tissue sheet hangs off a taut black clothes cord, lower edge lifted two finger widths toward the camera, held by two small plain beech pegs at upper left and upper right. Charcoal scored scratches on the neutral ash-gray ground, a narrow oatmeal plaster wall and one closed cream dryer window soft behind it on the back left. Thin real cut fibers, slight wrinkle of the indigo edge, faint tooth and subtle grain in the gray paint. No humans, no added sun flares, no letters, no signatures, panels, mattes, logos, or frame border. The whole frame obeys the cold winter look of the scene with clean neutral white highlights, indigo tissue and ash-gray darks. No yellow bias, mustard cast or amber veil over anything. Photograph a test with one daylight-balanced softbox behind the miniature, at a low grazing angle from the right. Its neutral light passes through the lifted edge of the indigo tissue, creating a localized pale cool blue seam that reveals its depth and cut fibers. Preserve dark indigo in the body of the sail and clean neutral whites on the pegs. The cream dryer window stays dark.",
+      "notes": "Illustrative lighting study. Framing and staging differ between the two examples."
     }
   ]
 }

@@ -14,11 +14,17 @@ Specific labels can open more expressive layouts. Use **Final action** after **S
 
 Use **Cold open line**, **Cover sound**, or **Cover fact** when the cover needs an actual line or cue. Use **Cover record** to credit the object pictured on the cover. On archive pages, **First record source**, **First record date**, **Second record source**, and **Second record date** keep each source beside its own picture.
 
+For a two-voice cover, use **Cover first line** and **Cover reply**. Use **Cover first line source** and **Cover reply source** to distinguish actual dialogue from a proposed or imagined exchange.
+
 Use **Bio image source** to credit the still beside a filmmaker’s biography and **Proof image source** to identify a test or location reference. Use **Camera change** after **Visual references** to distinguish what the film will do from the work it draws on.
+
+Use **Character line** directly after a **Character** profile when the script supplies a line. Include the speaker’s name with the exact words. A profile without dialogue can stay on its own page.
+
+Use **Lighting study A** and **Lighting study B** to describe what each frame shows. Use **Proof image source** to say how the frames were made and **Proof** to state what the crew should try next.
 
 For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. A continuous **Comparisons** passage can stay in one reading field.
 
-Each choice and recipe page gives a reason. The current data contains 108 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 115 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

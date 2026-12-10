@@ -6,6 +6,7 @@ import { fitPositionedText } from '../build/compiled/engine/text-fit.js';
 import { readFontMetrics } from '../build/compiled/engine/text-metrics.js';
 import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../build/compiled/render-html/index.js';
 import { genres } from '../build/compiled/planner/index.js';
+import { gallerySlide } from '../build/compiled/site/shared.js';
 import { about, catalog, editor, home, learn, tool } from '../src/site/pages.mjs';
 import { sampleArtSources } from './sample-art.mjs';
 import { imageSize } from './image-size.mjs';
@@ -130,6 +131,17 @@ const pair = pairs.find((entry) => entry.id === 'instrument-dm') ?? pairs[0];
 const scale = scales.find((entry) => entry.id === 'L') ?? scales[0];
 const sampleSlides = [];
 const proofMetrics = new Map();
+async function fitProofLines(slide) {
+  for (const box of slide.boxes.filter(({ type }) => type === 'text')) {
+    if (!proofMetrics.has(box.fontFile)) {
+      const bytes = await readFile(fromRoot(box.fontFile.replace(/\.woff2$/, '.ttf')));
+      proofMetrics.set(box.fontFile, readFontMetrics(bytes));
+    }
+    const measured = fitPositionedText(box, proofMetrics.get(box.fontFile));
+    if (measured.fits) box.lines = measured.lines;
+  }
+}
+
 for (const [beat, label] of proof) {
   const design = featured[beat];
   const layout = layouts.find((layout) => layout.id === design.layout);
@@ -140,15 +152,21 @@ for (const [beat, label] of proof) {
   }));
   const pictures = Object.fromEntries(Object.entries(design.pictures).map(([slot, src]) => [slot, poolPictures.find((picture) => picture.src === src)]));
   const slide = resolve({ layout, palette, fontPair: pair, scale, mode: 'night', canvas, grid, typeRoles, copy, pictures });
-  for (const box of slide.boxes.filter(({ type }) => type === 'text')) {
-    if (!proofMetrics.has(box.fontFile)) {
-      const bytes = await readFile(fromRoot(box.fontFile.replace(/\.woff2$/, '.ttf')));
-      proofMetrics.set(box.fontFile, readFontMetrics(bytes));
-    }
-    const measured = fitPositionedText(box, proofMetrics.get(box.fontFile));
-    if (measured.fits) box.lines = measured.lines;
-  }
+  await fitProofLines(slide);
   sampleSlides.push({ slide, label });
+}
+const siteCatalog = { palettes, pairs, scales, recipes, samples,
+  genres: genres.map(({ id, name, palette, pair }) => ({ id, name, palette, pair })),
+  canvas, grid, typeRoles, images: imageData, plates, sampleDesigns, layoutExamples };
+const layoutLines = {};
+for (const [index, layout] of layouts.entries()) {
+  const example = layoutExamples[layout.id];
+  if (!example) continue;
+  const sample = samples.find(({ id }) => id === example.sample);
+  const slide = gallerySlide(siteCatalog, layout, sample, index, example);
+  await fitProofLines(slide);
+  layoutLines[layout.id] = Object.fromEntries(slide.boxes.filter(({ type, lines }) => type === 'text' && lines)
+    .map(({ id, lines }) => [id, lines]));
 }
 const fontUrl = (path) => `/${path}`;
 const sampleMarkup = `<style>${fontStyles(sampleSlides.map(({ slide }) => slide), { fontUrl })}</style>` + sampleSlides.map(({ slide, label }) =>
@@ -185,7 +203,8 @@ await Promise.all([
   copy('library/schema/layout.schema.json', 'data/layout.schema.json'),
   copy('library/examples/layout.json', 'data/example-layout.json'),
   write('assets/site.css', `${await readFile(fromRoot('src/site/site.css'), 'utf8')}\n${slideStyles}`),
-  writeJson('data/catalog.json', { palettes, pairs, scales, recipes, samples, genres: genres.map(({ id, name, palette, pair }) => ({ id, name, palette, pair })), canvas, grid, typeRoles, images: imageData, plates, sampleDesigns, layoutExamples }),
+  writeJson('data/catalog.json', siteCatalog),
+  writeJson('data/layout-lines.json', layoutLines),
   writeJson('data/layouts.json', layouts),
   writeJson('data/variants.json', variants),
   write('index.html', home({ hero, sampleMarkup, otherSamples })),

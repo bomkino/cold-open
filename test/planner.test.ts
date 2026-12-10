@@ -129,6 +129,23 @@ test('a single supplied still gives the default cover one frame and keeps larger
   checkCopy(plan, source);
 });
 
+test('a character portrait only opens the script-led layout when it has a supplied line', () => {
+  const characterRecipe = { ...storyRecipe, pages: [{ beat: 'character', reason: 'Introduce the person.' }] };
+  const profile = 'Character: Ilven wants to hear what the next room has been hiding.';
+  const line = 'Ilven: Can somebody turn the light down?';
+  const answers = { ...defaults, hasStills: true };
+  const options = { recipe: characterRecipe, pictureBudget: 0 };
+  const portrait = copyIn(profile).blocks;
+  const unspoken = planDeck(answers, portrait, bank, options);
+  assert.equal(unspoken.pages[0].layout?.id, 'character-what-they-do');
+  checkCopy(unspoken, portrait);
+  const script = copyIn(`${profile}\n\nCharacter line: ${line}`).blocks;
+  const spoken = planDeck(answers, script, bank, options);
+  assert.equal(spoken.pages[0].layout?.id, 'person-in-their-own-words');
+  assert.equal(spoken.pages[0].copy['character-line'].text, line);
+  checkCopy(spoken, script);
+});
+
 test('numbered comparison titles keep their own reasons in a single editable page', () => {
   const titles = ['The Empty Changing Room', 'Morning Rota', 'The Fourth Towel', 'Second Assembly', 'Visitor at Noon', 'Return Ticket'];
   const reasons = [
@@ -163,6 +180,46 @@ test('numbered comparison titles keep their own reasons in a single editable pag
   const plan = planDeck(defaults, continuous, bank, { recipe: compsRecipe });
   assert.ok(plan.pages.some(({ layout }) => layout && !Array.from(expected.values()).includes(layout.id)));
   checkCopy(plan, continuous);
+});
+
+test('a proof comparison opens when both lighting observations are supplied', () => {
+  const fields = [
+    'Proof: Match the two setups on the next test and watch the lifted edge.',
+    'Lighting study A: The folded edge stays dark under the front light.',
+    'Lighting study B: The light through the material traces the edge.',
+    'Proof image source: Two illustrative studies from different setups.',
+  ];
+  const answers = { ...defaults, deckType: 'animation' } as const;
+  const options = { recipe: { ...recipe('animation'), pages: [{ beat: 'proof', reason: 'Show the next test.' }] } };
+  const source = copyIn(fields.join('\n\n')).blocks;
+  const plan = planDeck(answers, source, bank, options);
+  const comparison = plan.pages[0];
+  assert.equal(comparison.layout?.id, 'proof-two-lighting-studies');
+  assert.match(comparison.copy['lighting-study-a'].text, /front light\./u);
+  assert.match(comparison.copy['lighting-study-b'].text, /traces the edge\./u);
+  checkCopy(plan, source);
+  const incomplete = copyIn(fields.filter((_, index) => index !== 2).join('\n\n')).blocks;
+  const fallback = planDeck(answers, incomplete, bank, options);
+  assert.ok(fallback.pages.every((page) => page.layout?.id !== 'proof-two-lighting-studies'));
+  checkCopy(fallback, incomplete);
+});
+
+test('a dialogue cover keeps each voice beside its own source', () => {
+  const source = copyIn([
+    'Title: The Window for Exceptions',
+    'Cover first line: It has to fit in a drawer.',
+    'Cover first line source: Supplied line',
+    'Cover reply: How deep is the drawer?',
+    'Cover reply source: Imagined reply',
+  ].join('\n\n')).blocks;
+  const plan = planDeck(defaults, source, bank, { recipe: recipe('short') });
+  const cover = plan.pages[0];
+  assert.equal(cover.layout?.id, 'cover-two-people-speaking');
+  assert.equal(cover.copy['first-voice'].text, 'It has to fit in a drawer.');
+  assert.equal(cover.copy['first-source'].text, 'Supplied line');
+  assert.equal(cover.copy['second-voice'].text, 'How deep is the drawer?');
+  assert.equal(cover.copy['second-source'].text, 'Imagined reply');
+  checkCopy(plan, source);
 });
 
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {

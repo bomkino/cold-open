@@ -47,10 +47,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 24,
-        "y": 21,
-        "w": 144,
-        "h": 17
+        "x": 39,
+        "y": 23,
+        "w": 106,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
@@ -69,10 +69,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 24,
-        "y": 42,
-        "w": 144,
-        "h": 60
+        "x": 39,
+        "y": 35,
+        "w": 103,
+        "h": 65
       },
       "align": "left",
       "anchor": "top",
@@ -140,16 +140,16 @@
       },
       {
         "id": "held-between-the-edges",
-        "name": "An inset relationship account",
-        "why": "Give a short standalone exchange a quieter inset while both paragraphs keep the same start.",
+        "name": "Name the relationship beside the account",
+        "why": "Let the relationship label introduce one continuous passage across the center of the page.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 45,
-              "y": 16,
-              "w": 121,
-              "h": 16
+              "x": 13,
+              "y": 49,
+              "w": 47,
+              "h": 13
             },
             "align": "left",
             "anchor": "top"
@@ -157,10 +157,10 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 45,
-              "y": 34,
-              "w": 121,
-              "h": 62
+              "x": 67,
+              "y": 49,
+              "w": 112,
+              "h": 55
             },
             "anchor": "top",
             "align": "left"
@@ -195,25 +195,25 @@
       },
       {
         "id": "the-first-pause-before-answer",
-        "name": "Let the last thought arrive after a line",
-        "why": "Keep the two learned habits together. The next paragraph reveals they are both waiting to be asked.",
+        "name": "Begin on the right reading edge",
+        "why": "Continue an existing right reading edge while the two learned habits stay in sequence.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 151,
-              "h": 16
+              "x": 62,
+              "y": 9,
+              "w": 118,
+              "h": 11
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 31,
-              "w": 122,
-              "h": 71
+              "x": 62,
+              "y": 22,
+              "w": 110,
+              "h": 76
             },
             "anchor": "top"
           }

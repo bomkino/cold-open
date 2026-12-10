@@ -6,7 +6,7 @@
   "purpose": "Test the engine against concrete examples of how episodes can differ.",
   "rationale": {
     "beat": "The same on-screen rule can produce sharply different incidents.",
-    "why_this_composition": "The recurring premise has a color field of its own. Two cases share one reading edge on the paper beside it, so a reader can compare what changes from one episode to the next.",
+    "why_this_composition": "The recurring premise enters in one clear field. The two cases have a shared reading edge close by, so the reader can apply the rule to both.",
     "use_when": "Use with a written engine and at least two concrete story examples that use it.",
     "avoid_when": "For a single demonstration, use the pilot and leave the series claim on its own page.",
     "pairs_with": [
@@ -30,17 +30,17 @@
     "series",
     "series-engine"
   ],
-  "soul": "The recurring rule stays on one side of the page. Two very different requests come through on the other.",
+  "soul": "The rule enters once, then two very different requests meet it on the same reading edge.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
       "id": "rule-field",
       "box": {
-        "x": 0,
-        "y": 0,
-        "w": 82,
-        "h": 108
+        "x": 8,
+        "y": 8,
+        "w": 90,
+        "h": 85
       },
       "shape": "rect",
       "color": "accent"
@@ -52,13 +52,13 @@
       "role": "subtitle",
       "color": "accent-ink",
       "box": {
-        "x": 8,
-        "y": 8,
-        "w": 66,
-        "h": 92
+        "x": 14,
+        "y": 16,
+        "w": 78,
+        "h": 70
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 85,
@@ -74,10 +74,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 88,
-        "y": 8,
-        "w": 96,
-        "h": 40
+        "x": 106,
+        "y": 12,
+        "w": 78,
+        "h": 37
       },
       "align": "left",
       "anchor": "bottom",
@@ -90,16 +90,28 @@
       }
     },
     {
+      "type": "shape",
+      "id": "case-divider",
+      "box": {
+        "x": 106,
+        "y": 52,
+        "w": 31,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
       "type": "text",
       "id": "example-two",
       "beat": "engine-example-two",
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 88,
-        "y": 60,
-        "w": 96,
-        "h": 40
+        "x": 106,
+        "y": 56,
+        "w": 78,
+        "h": 43
       },
       "align": "left",
       "anchor": "top",
@@ -113,273 +125,376 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Keep the recurring premise inside its own color field. Give the two cases the same reading measure.",
+    "rule": "Give the shared procedure the first reading position. Keep both examples close enough to read as its outcomes.",
     "arrangements": [
       {
         "id": "examples-as-entries",
-        "name": "Two case paragraphs beside an inset rule",
-        "why": "Bring the cases to the start of their fields when each example needs a whole paragraph.",
+        "name": "Two cases beside the rule",
+        "why": "Start with the repeatable request at the left. Put both cases just across from it on the same reading edge.",
         "layers": [
           {
             "id": "rule-field",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 78,
-              "h": 92
+              "y": 14,
+              "w": 94,
+              "h": 86
             }
           },
           {
             "id": "shared-rule",
             "box": {
               "x": 14,
-              "y": 14,
-              "w": 66,
-              "h": 80
+              "y": 20,
+              "w": 82,
+              "h": 72
             }
           },
           {
             "id": "example-one",
             "box": {
-              "x": 94,
-              "y": 10,
-              "w": 90,
-              "h": 41
+              "x": 110,
+              "y": 26,
+              "w": 74,
+              "h": 33
             },
             "anchor": "top"
           },
           {
+            "id": "case-divider",
+            "box": {
+              "x": 110,
+              "y": 61,
+              "w": 53,
+              "h": 1
+            }
+          },
+          {
             "id": "example-two",
             "box": {
-              "x": 94,
-              "y": 57,
-              "w": 90,
-              "h": 42
+              "x": 110,
+              "y": 64,
+              "w": 74,
+              "h": 37
             }
           }
         ]
       },
       {
         "id": "return-to-the-rule",
-        "name": "Two examples above the rule",
-        "why": "Lead with two supplied incidents when the reader can recognize their shared mechanism after reading them.",
+        "name": "Shared rule above two cases",
+        "why": "State the procedure before letting the cases branch into equally legible measures.",
         "layers": [
-          {
-            "id": "example-one",
-            "box": {
-              "x": 8,
-              "y": 10,
-              "w": 83,
-              "h": 39
-            }
-          },
-          {
-            "id": "example-two",
-            "box": {
-              "x": 102,
-              "y": 10,
-              "w": 82,
-              "h": 39
-            }
-          },
           {
             "id": "rule-field",
             "box": {
-              "x": 0,
-              "y": 54,
-              "w": 192,
-              "h": 54
+              "x": 8,
+              "y": 7,
+              "w": 176,
+              "h": 46
             }
           },
           {
             "id": "shared-rule",
             "box": {
+              "x": 15,
+              "y": 12,
+              "w": 161,
+              "h": 34
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
               "x": 8,
-              "y": 61,
-              "w": 176,
-              "h": 40
+              "y": 60,
+              "w": 80,
+              "h": 42
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 94,
+              "y": 59,
+              "w": 1,
+              "h": 18
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 99,
+              "y": 60,
+              "w": 85,
+              "h": 42
             }
           }
         ]
       },
       {
         "id": "one-case-then-the-rule",
-        "name": "One case reveals the rule",
-        "why": "Show one particular case, state what it reveals about the engine, and let the other case demonstrate an outcome with the same underlying rule.",
+        "name": "Two cases follow a standing rule",
+        "why": "Read the common procedure once and follow the two tests down the same edge.",
         "layers": [
           {
-            "id": "shared-rule",
+            "id": "rule-field",
             "box": {
               "x": 8,
-              "y": 35,
-              "w": 176,
+              "y": 8,
+              "w": 140,
               "h": 38
             }
           },
           {
-            "id": "rule-field",
+            "id": "shared-rule",
             "box": {
-              "x": 0,
-              "y": 31,
-              "w": 192,
-              "h": 46
+              "x": 14,
+              "y": 12,
+              "w": 128,
+              "h": 32
             }
           },
           {
             "id": "example-one",
             "box": {
-              "x": 8,
-              "y": 7,
-              "w": 162,
-              "h": 27
+              "x": 20,
+              "y": 50,
+              "w": 157,
+              "h": 24
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 20,
+              "y": 76,
+              "w": 71,
+              "h": 1
             }
           },
           {
             "id": "example-two",
             "box": {
-              "x": 8,
-              "y": 81,
-              "w": 162,
-              "h": 23
+              "x": 20,
+              "y": 79,
+              "w": 157,
+              "h": 24
             }
           }
         ]
       },
       {
         "id": "pattern-beside-two-separate-returns",
-        "name": "The pattern beside two returns",
-        "why": "Keep the two cases on the same reading edge while the underlying rule sits in its own field beside them.",
+        "name": "Rule beside a wider case pair",
+        "why": "Hold the rule in an inset field and leave more of the width for the two consequences.",
         "layers": [
-          {
-            "id": "shared-rule",
-            "box": {
-              "x": 114,
-              "y": 14,
-              "w": 64,
-              "h": 80
-            }
-          },
           {
             "id": "rule-field",
             "box": {
-              "x": 108,
-              "y": 8,
-              "w": 76,
-              "h": 92
+              "x": 8,
+              "y": 19,
+              "w": 78,
+              "h": 79
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 14,
+              "y": 24,
+              "w": 66,
+              "h": 68
             }
           },
           {
             "id": "example-one",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 94,
-              "h": 42
+              "x": 95,
+              "y": 26,
+              "w": 89,
+              "h": 31
             },
             "anchor": "top"
           },
           {
+            "id": "case-divider",
+            "box": {
+              "x": 95,
+              "y": 58,
+              "w": 61,
+              "h": 1
+            }
+          },
+          {
             "id": "example-two",
             "box": {
-              "x": 8,
-              "y": 56,
-              "w": 94,
-              "h": 43
+              "x": 95,
+              "y": 62,
+              "w": 89,
+              "h": 38
             }
           }
         ]
       },
       {
         "id": "a-rule-on-the-long-edge",
-        "name": "A shared rule across the long edge",
-        "why": "Lay out two separate cases with equal reading room beneath one wide statement of the recurring condition.",
+        "name": "Delivery rule across the long edge",
+        "why": "Open with the weekly procedure on a full-width strip. Give the different cases two separate starts below it.",
         "layers": [
-          {
-            "id": "shared-rule",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 41
-            }
-          },
           {
             "id": "rule-field",
             "box": {
               "x": 0,
               "y": 0,
               "w": 192,
-              "h": 55
+              "h": 56
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 26,
+              "y": 10,
+              "w": 148,
+              "h": 39
             }
           },
           {
             "id": "example-one",
             "box": {
-              "x": 8,
-              "y": 62,
-              "w": 84,
-              "h": 42
+              "x": 20,
+              "y": 64,
+              "w": 71,
+              "h": 39
             },
             "anchor": "top"
           },
           {
+            "id": "case-divider",
+            "box": {
+              "x": 97,
+              "y": 63,
+              "w": 1,
+              "h": 17
+            }
+          },
+          {
             "id": "example-two",
             "box": {
-              "x": 101,
-              "y": 62,
-              "w": 83,
-              "h": 42
+              "x": 104,
+              "y": 64,
+              "w": 80,
+              "h": 39
             }
           }
         ]
       },
       {
         "id": "cases-flank-the-premise",
-        "name": "Cases on either side of the premise",
-        "why": "Put short cases on either side of the shared rule so their different outcomes can be read against the same premise.",
+        "name": "Two requests beneath the weekly rule",
+        "why": "Give the procedure an inset entry. Let the two requests begin together below it, where their differences are easiest to compare.",
         "layers": [
           {
             "id": "rule-field",
             "box": {
-              "x": 59,
-              "y": 0,
-              "w": 74,
-              "h": 108
+              "x": 26,
+              "y": 8,
+              "w": 140,
+              "h": 52
             }
           },
           {
             "id": "shared-rule",
             "box": {
-              "x": 66,
-              "y": 9,
-              "w": 60,
-              "h": 90
+              "x": 33,
+              "y": 13,
+              "w": 126,
+              "h": 42
             }
           },
           {
             "id": "example-one",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 43,
-              "h": 90
+              "x": 24,
+              "y": 67,
+              "w": 69,
+              "h": 35
             },
-            "anchor": "center"
+            "anchor": "top"
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 99,
+              "y": 65,
+              "w": 1,
+              "h": 18
+            }
           },
           {
             "id": "example-two",
             "box": {
-              "x": 141,
-              "y": 9,
-              "w": 43,
-              "h": 90
+              "x": 106,
+              "y": 67,
+              "w": 72,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "rule-into-two-requests",
+        "name": "Two cases drop from the rule",
+        "why": "Start with the shared rule above. Put the separate requests along one indented edge so they both read as consequences.",
+        "layers": [
+          {
+            "id": "rule-field",
+            "box": {
+              "x": 27,
+              "y": 12,
+              "w": 157,
+              "h": 42
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 34,
+              "y": 17,
+              "w": 143,
+              "h": 32
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 52,
+              "y": 60,
+              "w": 132,
+              "h": 18
             },
-            "anchor": "center"
+            "anchor": "top"
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 52,
+              "y": 81,
+              "w": 40,
+              "h": 1
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 52,
+              "y": 86,
+              "w": 132,
+              "h": 19
+            }
           }
         ]
       }

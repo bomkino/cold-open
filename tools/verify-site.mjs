@@ -161,6 +161,52 @@ try {
   await page.locator('#preview').scrollIntoViewIfNeeded();
   await page.screenshot({path:`${artifact}/editor-local-sparse.jpg`,type:'jpeg',quality:86,animations:'disabled'});
   observations.push({journey:'A single local upload gets its own cover frame with a text-first opening',localPictures,localSlidePictures});
+  const sparse = await newProof(context, 'full one-photo paste');
+  const sparseSource = [
+    'The Plate Between Us',
+    "Logline: On their father's café's final night, two estranged cooks have one order left to finish before the landlord comes for the keys.",
+    'Creator note: Watch hands do the things mouths cannot. At the steel pass, half a pear and a slice of toast are the only things both cooks are willing to put down.',
+    "Synopsis: After the last customer has gone, Nina finds an order slip tucked inside the till. Rafael recognizes their father's handwriting. They make his pear toast together in silence and leave it on the pass for the morning cleaners. In the street, neither quite knows how to say goodbye.",
+    'Story: Nina empties the till while Rafael wraps the knives. Finding the ticket sends her back to the toaster. When the breaker trips, he props the back door open and relights the gas. She cuts the pear. They recognize an old rhythm at the pass and carry it out onto the pavement.',
+    "Character: Nina, 32, stayed through the café's decline and has already paid the landlord. Rafael, 35, left ten years ago and has packed his good knives for a night shift across town.",
+    'Relationships: They know where the other stands in a kitchen and have forgotten how to stand next to one another outside it.',
+    'Tone: Restrained family drama. Keep the early rhythm brisk enough that their second attempt at working together feels like the room catching its breath.',
+    'Facts: 13-minute narrative short. One practical kitchen and the pavement outside it. Two principal speaking roles. Script complete and location search underway.',
+    'World: A familiar rented café just after closing. The keys hang on a nail above the light switch. Outside, the illuminated bus stop outlasts the shop signs.',
+    'Ask: A producing partner who can secure two consecutive nights in a working café.',
+  ].join('\n\n');
+  await sparse.goto(`${origin}/build/`, {waitUntil:'networkidle'});
+  await sparse.locator('#source-copy').fill(sparseSource);
+  await sparse.locator('#sort-writing').press('Enter');
+  await sparse.locator('#assignments').waitFor({state:'visible'});
+  await sparse.locator('#stills').selectOption('yes');
+  await sparse.locator('#pictures').setInputFiles('library/images/the-second-first-course/commission-course-between-two-hands.jpg');
+  await sparse.getByText('1 picture ready.', {exact:true}).waitFor({state:'visible'});
+  await sparse.getByRole('button',{name:/preview my deck/i}).press('Enter');
+  await sparse.locator('#pages img[src^="blob:"]').waitFor({state:'visible'});
+  const sparsePages = sparse.locator('#pages .co-slide');
+  assert.equal(await sparsePages.count(),11);
+  assert.equal(await sparsePages.locator('.co-image').count(),1);
+  assert.equal(await sparsePages.first().locator('.co-image').count(),1);
+  assert.equal(await sparsePages.locator('.co-copy[data-empty-beat]:not([data-empty-beat="page-heading"]):not([data-role="folio"])').count(),0);
+  const contents = await sparsePages.allTextContents();
+  for (const [index, section] of sparseSource.split('\n\n').entries()) {
+    const supplied = section.replace(/^[^:]+: /u, '');
+    assert.ok(contents[index].replace(/\s+/gu, ' ').includes(supplied), `Slide ${index + 1} should preserve its full source passage.`);
+  }
+  const sparseDownload = sparse.waitForEvent('download');
+  await sparse.locator('#pptx').press('Enter');
+  const completeSparse = await sparseDownload;
+  const completeSparsePath = `${artifact}/the-plate-between-us.pptx`;
+  await completeSparse.saveAs(completeSparsePath);
+  const completeSparseFrames = await Promise.all(contents.map(async (_, index) => {
+    const { stdout } = await exec('unzip', ['-p', completeSparsePath, `ppt/slides/slide${index + 1}.xml`]);
+    assert.doesNotMatch(stdout, /Add one exact line with the speaker/u);
+    return [...stdout.matchAll(/<p:pic(?:\s|>)/gu)].length;
+  }));
+  assert.deepEqual(completeSparseFrames, [1, ...Array(10).fill(0)]);
+  observations.push({journey:'The complete one-photo draft carries character and long tone copy without stand-ins or writing prompts',pages:contents.length,pictures:completeSparseFrames});
+  await sparse.close();
   const scrim = await newProof(context, 'mobile scrim adjustment');
   await scrim.goto(`${origin}/scrim/`, {waitUntil:'networkidle'});
   const strength = scrim.getByRole('slider', {name:'Strength'});
@@ -227,6 +273,7 @@ try {
   const caseExample = gallery.locator('.co-slide[data-layout="series-episode-closed-case"]');
   await caseExample.waitFor({state:'visible'});
   assert.match(await caseExample.innerText(), /bus stop/i);
+  assert.ok(await caseExample.locator('.co-copy[data-explicit-lines]').count(), 'The gallery should use measured lines from the deck engine.');
   assert.ok((await caseExample.locator('img').first().getAttribute('src'))?.includes('/the-window-for-exceptions/'));
   const office = JSON.parse(await readFile('library/palettes/office-day.json', 'utf8'));
   const caseStyle = await caseExample.evaluate((slide) => ({

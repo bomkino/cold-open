@@ -36,9 +36,9 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The twenty-third cull keeps 1,482 choices across 180 masters with five or more each. The sixth reading cleared Sound, Documentary and Festival and grant, after the earlier passes for Animation, Proof and One-sheet. Covers, Wildcards, Facts and ask, and the remaining exact sequence and type repairs are in the seventh reading. Three small facts and appendix refinements came in after this build froze and are held for the next checkpoint.
+- 5.4 and 12.1: The twenty-fourth cull keeps 1,519 choices across 183 masters. The exact fitted read cleared Wildcards, Facts and ask, Spares, and the new Proof page. Two Covers crops and the last Series gallery line endings are in follow-up. The weakest-thirty reread cleared 29 using the exact revised proofs. The remaining page is the Series engine at M.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
-- 7 and 11: The revised maker’s note, synopsis and story passed native tests in the one-still opening. A complete new 11-page editor replay preserved all supplied words at 390 and 1920 px. World now uses the described place without a picture. The independent test found a character dialogue prompt and a stand-in when a longer tone note exceeded the display budget. Text-led repairs for those passages and the relationship measure are in progress.
+- 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 
 ## Phases
 
@@ -62,8 +62,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [ ] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
-  - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 16/16 · world 22/16 · sound 5/4 · facts 17/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 2 · one-sheet 3. The 180 authored masters are in their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,482 kept in the twenty-third cull, every master has at least five
+  - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 17/16 · world 23/16 · sound 5/4 · facts 17/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 3 · one-sheet 3. The 183 authored masters are in their final family gauntlets.
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,519 kept in the twenty-fourth cull, every master has at least five
   - [ ] family gauntlets cleared (rounds per family: ...)
   - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -73,15 +73,15 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [x] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 351/240 · [x] finished sample deck picture review
+  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 353/240 · [x] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
   - [x] SDK types · [x] payloads · [x] Canva limits respected · [x] typecheck + fixtures + docs
-- [ ] **11. Site** (Sol xhigh)
+- [x] **11. Site** (Sol xhigh)
   - [x] home · [x] picker · [x] layouts · [x] palettes and type · [x] Scrim · [x] backgrounds · [x] learn · [x] about and license · [x] 4 widths reviewed · [x] linkcheck
 - [ ] **12. Polish** (Astra critique, Sol execution)
-  - [ ] paste flow · [ ] weakest 30 masters · [ ] type · [ ] palettes and plates · [ ] copy · [ ] site · [ ] master contact sheet
+  - [x] paste flow · [ ] weakest 30 masters · [ ] type · [ ] palettes and plates · [ ] copy · [ ] site · [ ] master contact sheet
 - [ ] **13. QA and audit** (Sol, Astra blind audit)
   - [ ] clean clone · [ ] full matrix · [ ] privacy and license · [ ] accessibility · [ ] blind audit answered
 - [ ] **14. Morning report** (Sol)
@@ -239,6 +239,12 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-09 23:40 UTC · 5.3, 7, 9 and 11 · The twenty-third cull tested 1,935,911 text boxes and retained 1,482 of 9,742 choices. Three new comparisons keep each of three, four or six titles beside its own reason. The staged build passed 134 tests and 193 local links. All nine routes at four widths, eight raw-paste exports and all 60 native PowerPoint combinations passed. The 180 film-styled master captures showed zero oversets and sampled contrast misses and one isolated last word in the existing two-title comparison. Its revised reading measure is in the following checkpoint.
 
 - 2026-12-09 23:41 UTC · 4.4 · Exact twenty-third bank fit passed 2,472,522 measured boxes and 190,194 Chromium boxes without an overset, short final line in a heading or quote, or a line-count difference above one.
+
+- 2026-12-10 00:02 UTC · 5.3, 7, 9, 11 and 12.0 · The fitted gallery ran 183 film-styled masters with zero sampled contrast, overset or lone-word findings. The staged build passed 137 tests, all nine routes at four widths, 193 local links, eight raw-paste exports and 60 native PowerPoint cases. The independent 11-page replay passed all six scores at both widths. [One-photo deck](reviews/site/one-photo-deck.jpg)
+
+- 2026-12-10 00:02 UTC · 8b and Deep 1 · Two separate original Juniper lighting studies retain equal 1.66 frames and neutral color. The master states what each study shows, identifies them as illustrative setups, and gives the crew the decision for the next test. [Native lighting comparison](reviews/pictures/two-lighting-studies.jpg)
+
+- 2026-12-10 00:07 UTC · 4.4 and 5.3 · A 2,574,702-box stress pass found oversets in four base masters only. The regenerated twenty-fourth cull kept 1,519 of 9,655 proposals after 1,936,853 text checks. The four correction scopes, including every retained alternative, passed 65,988 measured and 5,076 Chromium boxes with zero oversets or short final lines.
 
 ## Blocked
 

@@ -5614,5 +5614,37 @@
     "source": "https://raw.githubusercontent.com/bomkino/cold-open/refs/heads/codex/overnight-1/library/images/juniper-and-the-weather-wardrobe/commission-juniper-tissue-edge-under-force.jpg",
     "date": "2026-12-09",
     "kind": "generated, fictional"
+  },
+  {
+    "id": "commission-juniper-frontal-light-study",
+    "film": "juniper-and-the-weather-wardrobe",
+    "beat": "proof",
+    "alt": "The blue tissue sail shows a dark lifted edge under frontal light.",
+    "prompt": "Create one edge-to-edge original fictional frame from a stop-motion craft test for Juniper and the Weather Wardrobe, native exact horizontal 1.66:1 aperture (5:3 if needed), at least 1600 px on the long edge. A paper miniature tram-town laundry yard on a controlled tabletop set. Shot from tripoded 50mm at thirty centimeters above the model floor, looking square to the cord. One indigo cellulose tissue sheet hangs off a taut black clothes cord, lower edge lifted two finger widths toward the camera, held by two small plain beech pegs at upper left and upper right. Charcoal scored scratches on the neutral ash-gray ground, a narrow oatmeal plaster wall and one closed cream dryer window soft behind it on the back left. Thin real cut fibers, slight wrinkle of the indigo edge, faint tooth and subtle grain in the gray paint. No humans, no added sun flares, no letters, no signatures, panels, mattes, logos, or frame border. The whole frame obeys the cold winter look of the scene with clean neutral white highlights, indigo tissue and ash-gray darks. No yellow bias, mustard cast or amber veil over anything. Photograph a test with the single daylight-balanced softbox square above-camera and broad enough to put soft frontal light on the sail. The slight lift is visible as a small kink in the silhouette, and the unlit underside stays deep blue with no luminous rim. The modest exposure shows dry indigo and thin crafted material without blowing the neutral ground.",
+    "file": "library/images/juniper-and-the-weather-wardrobe/commission-juniper-frontal-light-study.jpg",
+    "width": 1616,
+    "height": 973,
+    "license": "CC0-1.0",
+    "tool": "OpenAI ImageGen",
+    "sha256": "fddbaca6286f692f88b921d847ef4183eafe1109eb6d1a4ffd54a6eb25cfe91c",
+    "source": "https://raw.githubusercontent.com/bomkino/cold-open/refs/heads/codex/overnight-1/library/images/juniper-and-the-weather-wardrobe/commission-juniper-frontal-light-study.jpg",
+    "date": "2026-12-09",
+    "kind": "generated, fictional"
+  },
+  {
+    "id": "commission-juniper-backlit-edge-study",
+    "film": "juniper-and-the-weather-wardrobe",
+    "beat": "proof",
+    "alt": "Light through the raised edge draws a fine blue line below the tissue sail.",
+    "prompt": "Create one edge-to-edge original fictional frame from a stop-motion craft test for Juniper and the Weather Wardrobe, native exact horizontal 1.66:1 aperture (5:3 if needed), at least 1600 px on the long edge. A paper miniature tram-town laundry yard on a controlled tabletop set. Shot from tripoded 50mm at thirty centimeters above the model floor, looking square to the cord. One indigo cellulose tissue sheet hangs off a taut black clothes cord, lower edge lifted two finger widths toward the camera, held by two small plain beech pegs at upper left and upper right. Charcoal scored scratches on the neutral ash-gray ground, a narrow oatmeal plaster wall and one closed cream dryer window soft behind it on the back left. Thin real cut fibers, slight wrinkle of the indigo edge, faint tooth and subtle grain in the gray paint. No humans, no added sun flares, no letters, no signatures, panels, mattes, logos, or frame border. The whole frame obeys the cold winter look of the scene with clean neutral white highlights, indigo tissue and ash-gray darks. No yellow bias, mustard cast or amber veil over anything. Photograph a test with one daylight-balanced softbox behind the miniature, at a low grazing angle from the right. Its neutral light passes through the lifted edge of the indigo tissue, creating a localized pale cool blue seam that reveals its depth and cut fibers. Preserve dark indigo in the body of the sail and clean neutral whites on the pegs. The cream dryer window stays dark.",
+    "file": "library/images/juniper-and-the-weather-wardrobe/commission-juniper-backlit-edge-study.jpg",
+    "width": 1616,
+    "height": 973,
+    "license": "CC0-1.0",
+    "tool": "OpenAI ImageGen",
+    "sha256": "5b1be5ad2fed67ce2a91888da386f93eaab01e0b9a4a73a5327c4cdb5d1f2784",
+    "source": "https://raw.githubusercontent.com/bomkino/cold-open/refs/heads/codex/overnight-1/library/images/juniper-and-the-weather-wardrobe/commission-juniper-backlit-edge-study.jpg",
+    "date": "2026-12-09",
+    "kind": "generated, fictional"
   }
 ]

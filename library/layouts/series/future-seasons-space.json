@@ -6,7 +6,7 @@
   "purpose": "Compare what grows from one season to the next.",
   "rationale": {
     "beat": "Compare what grows from one season to the next.",
-    "why_this_composition": "Three fields advance across the page. The widening measure and increasing scale show how one repeatable situation can reach further.",
+    "why_this_composition": "Three same-sized lines enter at successive levels. The later seasons open into wider measures while the first claim remains the first thing to read.",
     "use_when": "Use when the writer supplies the baseline, the next season and a further direction.",
     "avoid_when": "Use the one-field season handoff when there is only one proposed direction.",
     "pairs_with": [
@@ -37,7 +37,7 @@
     "series",
     "copy-gated"
   ],
-  "soul": "The later season takes the broadest line and still leaves somewhere to go.",
+  "soul": "The seasons begin at the same scale, then each one sees farther.",
   "background": "paper",
   "layers": [
     {
@@ -66,13 +66,13 @@
       "type": "text",
       "id": "main-copy",
       "beat": "future-seasons",
-      "role": "subtitle",
+      "role": "quote",
       "color": "ink",
       "box": {
         "x": 10,
         "y": 23,
-        "w": 87,
-        "h": 25
+        "w": 106,
+        "h": 29
       },
       "align": "left",
       "anchor": "top",
@@ -91,8 +91,8 @@
       "role": "quote",
       "color": "ink",
       "box": {
-        "x": 23,
-        "y": 48,
+        "x": 25,
+        "y": 54,
         "w": 118,
         "h": 22
       },
@@ -110,13 +110,13 @@
       "type": "text",
       "id": "further-reach",
       "beat": "later-season",
-      "role": "title",
+      "role": "quote",
       "color": "ink",
       "box": {
         "x": 40,
-        "y": 75,
+        "y": 77,
         "w": 144,
-        "h": 26
+        "h": 27
       },
       "align": "left",
       "anchor": "top",
@@ -134,7 +134,7 @@
       false,
       true
     ],
-    "rule": "Give each season a lower reading start than the one before it, even when the page is mirrored.",
+    "rule": "Keep the season entries at one type size. Read the first above the next and leave the broadest measure for the last.",
     "arrangements": [
       {
         "id": "reading-edge",
@@ -145,9 +145,9 @@
             "id": "next-reach",
             "box": {
               "x": 10,
-              "y": 49,
+              "y": 54,
               "w": 117,
-              "h": 23
+              "h": 21
             }
           },
           {
@@ -170,18 +170,18 @@
             "id": "main-copy",
             "box": {
               "x": 24,
-              "y": 24,
-              "w": 73,
-              "h": 23
+              "y": 22,
+              "w": 103,
+              "h": 29
             }
           },
           {
             "id": "next-reach",
             "box": {
               "x": 39,
-              "y": 48,
+              "y": 53,
               "w": 112,
-              "h": 23
+              "h": 21
             }
           },
           {
@@ -205,8 +205,8 @@
             "box": {
               "x": 10,
               "y": 24,
-              "w": 69,
-              "h": 40
+              "w": 80,
+              "h": 35
             }
           },
           {
@@ -248,26 +248,26 @@
             "box": {
               "x": 8,
               "y": 23,
-              "w": 35,
+              "w": 42,
               "h": 77
             }
           },
           {
             "id": "next-reach",
             "box": {
-              "x": 49,
-              "y": 40,
-              "w": 56,
-              "h": 62
+              "x": 54,
+              "y": 42,
+              "w": 57,
+              "h": 60
             }
           },
           {
             "id": "further-reach",
             "box": {
-              "x": 111,
-              "y": 56,
-              "w": 73,
-              "h": 48
+              "x": 117,
+              "y": 61,
+              "w": 67,
+              "h": 43
             }
           }
         ]
@@ -291,17 +291,17 @@
             "box": {
               "x": 8,
               "y": 24,
-              "w": 61,
+              "w": 68,
               "h": 43
             }
           },
           {
             "id": "next-reach",
             "box": {
-              "x": 77,
-              "y": 36,
-              "w": 91,
-              "h": 36
+              "x": 82,
+              "y": 44,
+              "w": 90,
+              "h": 32
             }
           },
           {
@@ -332,10 +332,10 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 55,
-              "y": 21,
-              "w": 82,
-              "h": 27
+              "x": 47,
+              "y": 20,
+              "w": 98,
+              "h": 29
             },
             "align": "center",
             "anchor": "center"
@@ -381,10 +381,10 @@
           {
             "id": "main-copy",
             "box": {
-              "x": 105,
-              "y": 8,
-              "w": 79,
-              "h": 29
+              "x": 90,
+              "y": 9,
+              "w": 94,
+              "h": 30
             },
             "align": "right",
             "anchor": "center"

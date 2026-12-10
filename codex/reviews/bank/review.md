@@ -148,3 +148,21 @@ Independent readers used the twenty-second cull at `7728ee6`, including seeded a
 | Facts and ask | 4 / 3 / 3 / 3 / 3 / 3 | Revise | The budget needed a truthful status, the comparison needed a clear connection, and the request needed room for the rehearsal. |
 | Spares | 4 / 4 / 3 / 4 / 4 / 4 | Yes | The source appendix carried too wide and left one word to end the paragraph. |
 | Wildcards | 4 / 4 / 3 / 3 / 3 / 3 | Revise | The hard cut read as an empty frame, and the two dialogue statuses needed clear separation. |
+
+## Seventh family reading
+
+Independent readers examined 324 sampled variants and their native proofs from the twenty-third cull at `b3b711a`. They also read the revised pages from the themed gallery and the film-specific one-photo opening.
+
+| Family | Edges / rhythm / type / finish / soul / whole | Executive | Next change |
+| --- | --- | --- | --- |
+| Covers | 4 / 3 / 4 / 3 / 3 / 3 | Revise | Separate the script line and imagined answer. Reserve the plate impression for the film that supplies its reason. |
+| Openers | 4 / 3 / 4 / 4 / 4 / 4 | Yes | Move the maker’s thought closer to its heading and keep the plant in frame. |
+| Story | 4 / 4 / 3 / 4 / 4 / 4 | Yes | Keep the last phrases of the first two captions together. Noll now appears in the action named by the third caption. |
+| Series | 4 / 4 / 4 / 4 / 4 / 4 | Yes | Cleared. The street hearing reads in order. |
+| People | 4 / 3 / 4 / 3 / 4 / 4 | Yes | Give the four sequential actions a shared reading field and show the final valve action. |
+| World and look | 4 / 3 / 3 / 3 / 4 / 4 | Yes | Keep the two tide studies truthful in either order and bring the World paragraph to its opening. |
+| Facts and ask | 4 / 3 / 3 / 4 / 3 / 3 | Revise | Let the Audience heading lead the copy. Clarify the assumption that triggers an added session. The new three-, four-, and six-title pages keep each title and reason together. |
+| Spares | 4 / 4 / 3 / 4 / 4 / 4 | Yes | Keep the source credit’s last two words together. |
+| Wildcards | 4 / 3 / 4 / 3 / 4 / 4 | Revise | The two kitchen views show distinct blocking studies. Name the action in each and avoid implying a documented simultaneous take. |
+
+The themed gallery now uses lines measured by the deck fitter at build time. Its proof handoff still uses the same film palette, font pair and examples. The gallery fetches the measured lines separately from the editor, and every example stays editable in the deck engine.

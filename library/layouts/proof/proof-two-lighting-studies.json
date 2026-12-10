@@ -1,0 +1,843 @@
+{
+  "id": "proof-two-lighting-studies",
+  "family": "proof",
+  "name": "Two studies, one next test",
+  "beat": "proof",
+  "purpose": "Compare two lighting studies and name the next test the crew can judge from the image.",
+  "rationale": {
+    "beat": "The reader sees two effects at the same size and can say what the crew will try next.",
+    "why_this_composition": "Equal apertures and short observations let the reader compare the same kind of detail in both pictures. A separate color field carries the next test and gives the pictures a source note.",
+    "use_when": "Use when two lighting studies show a useful difference and one more test could settle a choice.",
+    "avoid_when": "Use a single-frame page for one study. Use a blocking or location page when the useful difference is where people move.",
+    "pairs_with": [
+      "a-testable-scene",
+      "look-light-practical"
+    ],
+    "teaches": "Describe one visible effect per image, credit the source of the views, and finish with what the crew can check next.",
+    "precedent": [
+      "EG-02",
+      "codex/ideas/families.md#fourteen-families"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "proof",
+    "copy-gated"
+  ],
+  "soul": "Two pools of light show the crew where to look on the next take.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "decision-field",
+      "box": {
+        "x": 0,
+        "y": 81,
+        "w": 192,
+        "h": 27
+      },
+      "color": "accent",
+      "shape": "rect"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 7,
+        "w": 52,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Lighting studies",
+        "example": "Lighting studies",
+        "caveat": "Use a short section label so the observations remain with their frames."
+      }
+    },
+    {
+      "type": "image",
+      "id": "front-light-study",
+      "box": {
+        "x": 8,
+        "y": 15,
+        "w": 84,
+        "h": 51
+      },
+      "aspect": 1.661,
+      "align": "left",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the first lighting study. Preserve the full frame and the area the crew will read in both views."
+    },
+    {
+      "type": "image",
+      "id": "through-edge-study",
+      "box": {
+        "x": 100,
+        "y": 15,
+        "w": 84,
+        "h": 51
+      },
+      "aspect": 1.661,
+      "align": "left",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the second lighting study at the same aperture as the first. Preserve the full frame and the same kind of visible detail."
+    },
+    {
+      "type": "text",
+      "id": "lighting-study-a",
+      "beat": "lighting-study-a",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 69,
+        "w": 84,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 11,
+        "placeholder": "Describe what the first light does.",
+        "example": "Frontal light leaves the fold dark.",
+        "caveat": "Say what someone can see in the first frame."
+      }
+    },
+    {
+      "type": "text",
+      "id": "lighting-study-b",
+      "beat": "lighting-study-b",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 100,
+        "y": 69,
+        "w": 84,
+        "h": 9
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 11,
+        "placeholder": "Describe what the second light does.",
+        "example": "Light from behind draws a blue edge.",
+        "caveat": "Describe the effect at the same part of the frame."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "proof",
+      "role": "subtitle",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 85,
+        "w": 123,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 42,
+        "placeholder": "Name what the crew should try next and how they’ll tell if it works.",
+        "example": "Repeat both light positions with the sail and camera set the same way. Keep the rear angle if it separates the lifted edge and leaves the rest of the sheet dark.",
+        "caveat": "Name the visible result that would justify keeping the setup."
+      }
+    },
+    {
+      "type": "text",
+      "id": "proof-frame-source",
+      "beat": "proof-frame-source",
+      "role": "label",
+      "color": "accent-ink",
+      "box": {
+        "x": 141,
+        "y": 85,
+        "w": 43,
+        "h": 20
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 11,
+        "placeholder": "Identify the source of both views.",
+        "example": "Illustrative studies from different setups.",
+        "caveat": "Say when the views are illustrative or when staging and camera position changed."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Move the decision around the comparison. Keep both pictures at the same aperture and scale, in first-to-second order.",
+    "arrangements": [
+      {
+        "id": "lead-with-the-call",
+        "name": "Lead with the next test",
+        "why": "Give the crew’s decision the top edge. The matched frames underneath show why it is worth running.",
+        "layers": [
+          {
+            "id": "decision-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 27
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 51,
+              "h": 5
+            }
+          },
+          {
+            "id": "front-light-study",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 84,
+              "h": 51
+            }
+          },
+          {
+            "id": "through-edge-study",
+            "box": {
+              "x": 100,
+              "y": 38,
+              "w": 84,
+              "h": 51
+            }
+          },
+          {
+            "id": "lighting-study-a",
+            "box": {
+              "x": 8,
+              "y": 93,
+              "w": 84,
+              "h": 10
+            }
+          },
+          {
+            "id": "lighting-study-b",
+            "box": {
+              "x": 100,
+              "y": 93,
+              "w": 84,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 3,
+              "w": 123,
+              "h": 22
+            }
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 141,
+              "y": 4,
+              "w": 43,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "decision-at-the-right",
+        "name": "Read the studies before the call",
+        "why": "Hold the image pair together at the left, with the next test in a right-hand strip after the observations.",
+        "layers": [
+          {
+            "id": "decision-field",
+            "box": {
+              "x": 128,
+              "y": 0,
+              "w": 64,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 51,
+              "h": 5
+            }
+          },
+          {
+            "id": "front-light-study",
+            "box": {
+              "x": 6,
+              "y": 32,
+              "w": 56,
+              "h": 34
+            }
+          },
+          {
+            "id": "through-edge-study",
+            "box": {
+              "x": 66,
+              "y": 32,
+              "w": 56,
+              "h": 34
+            }
+          },
+          {
+            "id": "lighting-study-a",
+            "box": {
+              "x": 6,
+              "y": 71,
+              "w": 56,
+              "h": 12
+            }
+          },
+          {
+            "id": "lighting-study-b",
+            "box": {
+              "x": 66,
+              "y": 71,
+              "w": 56,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 136,
+              "y": 17,
+              "w": 48,
+              "h": 64
+            }
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 136,
+              "y": 85,
+              "w": 48,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "decision-before-the-pair",
+        "name": "Start with the test plan",
+        "why": "Let the proposal enter from the left. Put the two views in reading order across the open side.",
+        "layers": [
+          {
+            "id": "decision-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 64,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 70,
+              "y": 13,
+              "w": 51,
+              "h": 5
+            }
+          },
+          {
+            "id": "front-light-study",
+            "box": {
+              "x": 70,
+              "y": 32,
+              "w": 56,
+              "h": 34
+            }
+          },
+          {
+            "id": "through-edge-study",
+            "box": {
+              "x": 130,
+              "y": 32,
+              "w": 56,
+              "h": 34
+            }
+          },
+          {
+            "id": "lighting-study-a",
+            "box": {
+              "x": 70,
+              "y": 71,
+              "w": 56,
+              "h": 12
+            }
+          },
+          {
+            "id": "lighting-study-b",
+            "box": {
+              "x": 130,
+              "y": 71,
+              "w": 56,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 48,
+              "h": 64
+            }
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 48,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "long-pair-step-down",
+        "name": "Let the wide pair lead",
+        "why": "Give the two views nearly the full width. Inset the decision strip to leave a quiet lower corner after the first observation.",
+        "layers": [
+          {
+            "id": "decision-field",
+            "box": {
+              "x": 28,
+              "y": 80,
+              "w": 158,
+              "h": 25
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 51,
+              "h": 5
+            }
+          },
+          {
+            "id": "front-light-study",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 85,
+              "h": 52
+            }
+          },
+          {
+            "id": "through-edge-study",
+            "box": {
+              "x": 99,
+              "y": 14,
+              "w": 85,
+              "h": 52
+            }
+          },
+          {
+            "id": "lighting-study-a",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 85,
+              "h": 9
+            }
+          },
+          {
+            "id": "lighting-study-b",
+            "box": {
+              "x": 99,
+              "y": 69,
+              "w": 85,
+              "h": 9
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 36,
+              "y": 82,
+              "w": 106,
+              "h": 21
+            }
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 147,
+              "y": 84,
+              "w": 34,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "keep-the-pair-inset",
+        "name": "Give the studies their own margins",
+        "why": "Inset the two views and leave an open interval before the decision. The margins make it easy to compare subtle changes at the picture edges.",
+        "layers": [
+          {
+            "id": "decision-field",
+            "box": {
+              "x": 15,
+              "y": 70,
+              "w": 162,
+              "h": 38
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 23,
+              "y": 6,
+              "w": 53,
+              "h": 5
+            }
+          },
+          {
+            "id": "front-light-study",
+            "box": {
+              "x": 23,
+              "y": 14,
+              "w": 62,
+              "h": 38
+            }
+          },
+          {
+            "id": "through-edge-study",
+            "box": {
+              "x": 107,
+              "y": 14,
+              "w": 62,
+              "h": 38
+            }
+          },
+          {
+            "id": "lighting-study-a",
+            "box": {
+              "x": 23,
+              "y": 56,
+              "w": 62,
+              "h": 10
+            }
+          },
+          {
+            "id": "lighting-study-b",
+            "box": {
+              "x": 107,
+              "y": 56,
+              "w": 62,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 23,
+              "y": 74,
+              "w": 106,
+              "h": 29
+            }
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 139,
+              "y": 78,
+              "w": 32,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "keep-the-test-above-the-frames",
+        "name": "Put the call in a short upper field",
+        "why": "Put the decision in a shorter block and keep the label beside it. Give the frames the full width below.",
+        "layers": [
+          {
+            "id": "decision-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 134,
+              "h": 37
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 143,
+              "y": 16,
+              "w": 41,
+              "h": 5
+            }
+          },
+          {
+            "id": "front-light-study",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 84,
+              "h": 51
+            }
+          },
+          {
+            "id": "through-edge-study",
+            "box": {
+              "x": 100,
+              "y": 43,
+              "w": 84,
+              "h": 51
+            }
+          },
+          {
+            "id": "lighting-study-a",
+            "box": {
+              "x": 8,
+              "y": 97,
+              "w": 84,
+              "h": 10
+            }
+          },
+          {
+            "id": "lighting-study-b",
+            "box": {
+              "x": 100,
+              "y": 97,
+              "w": 84,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 9,
+              "y": 3,
+              "w": 79,
+              "h": 30
+            }
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 96,
+              "y": 6,
+              "w": 32,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "hold-the-call-in-the-center",
+        "name": "Set the call between the studies",
+        "why": "Keep the studies equal on either side of the next test. Give the decision a tall block so it reads as a separate step.",
+        "layers": [
+          {
+            "id": "decision-field",
+            "box": {
+              "x": 65,
+              "y": 0,
+              "w": 62,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 53,
+              "h": 5
+            }
+          },
+          {
+            "id": "front-light-study",
+            "box": {
+              "x": 0,
+              "y": 28,
+              "w": 62,
+              "h": 38
+            }
+          },
+          {
+            "id": "through-edge-study",
+            "box": {
+              "x": 130,
+              "y": 28,
+              "w": 62,
+              "h": 38
+            }
+          },
+          {
+            "id": "lighting-study-a",
+            "box": {
+              "x": 8,
+              "y": 71,
+              "w": 54,
+              "h": 11
+            }
+          },
+          {
+            "id": "lighting-study-b",
+            "box": {
+              "x": 130,
+              "y": 71,
+              "w": 54,
+              "h": 11
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 72,
+              "y": 18,
+              "w": 48,
+              "h": 62
+            }
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 72,
+              "y": 85,
+              "w": 48,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "see-before-naming-the-test",
+        "name": "See the difference first",
+        "why": "Put the two views at the top of the page and let their observations lead into the section label and next test.",
+        "layers": [
+          {
+            "id": "decision-field",
+            "box": {
+              "x": 0,
+              "y": 76,
+              "w": 192,
+              "h": 32
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 20,
+              "y": 66,
+              "w": 52,
+              "h": 6
+            }
+          },
+          {
+            "id": "front-light-study",
+            "box": {
+              "x": 20,
+              "y": 7,
+              "w": 71,
+              "h": 43
+            }
+          },
+          {
+            "id": "through-edge-study",
+            "box": {
+              "x": 101,
+              "y": 7,
+              "w": 71,
+              "h": 43
+            }
+          },
+          {
+            "id": "lighting-study-a",
+            "box": {
+              "x": 20,
+              "y": 53,
+              "w": 71,
+              "h": 10
+            }
+          },
+          {
+            "id": "lighting-study-b",
+            "box": {
+              "x": 101,
+              "y": 53,
+              "w": 71,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 123,
+              "h": 23
+            }
+          },
+          {
+            "id": "proof-frame-source",
+            "box": {
+              "x": 141,
+              "y": 83,
+              "w": 43,
+              "h": 18
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

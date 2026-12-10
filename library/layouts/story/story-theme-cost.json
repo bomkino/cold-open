@@ -43,18 +43,18 @@
       "type": "image",
       "id": "observed-action",
       "box": {
-        "x": 0,
-        "y": 0,
-        "w": 101,
-        "h": 108
+        "x": 8,
+        "y": 22,
+        "w": 87,
+        "h": 65
       },
-      "aspect": 0.93,
+      "aspect": 1.33,
       "align": "left",
-      "anchor": "top",
+      "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.56,
-        0.54
+        0.55,
+        0.74
       ],
       "artDirection": "Choose one cleared shot of an ordinary object or action whose consequence matters. Keep the key evidence in frame."
     },
@@ -65,10 +65,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 112,
-        "y": 10,
-        "w": 72,
-        "h": 30
+        "x": 103,
+        "y": 25,
+        "w": 80,
+        "h": 16
       },
       "align": "left",
       "anchor": "top",
@@ -87,13 +87,13 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 112,
-        "y": 49,
-        "w": 72,
-        "h": 53
+        "x": 103,
+        "y": 43,
+        "w": 78,
+        "h": 56
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 62,

@@ -99,8 +99,8 @@
       "box": {
         "x": 96,
         "y": 62,
-        "w": 88,
-        "h": 44
+        "w": 78,
+        "h": 45
       },
       "align": "left",
       "anchor": "top",
@@ -152,11 +152,6 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
     "rule": "Lead with the first still and keep each editable passage beside its own frame, even when the consequence needs more room.",
     "arrangements": [
       {
@@ -176,7 +171,7 @@
           {
             "id": "episode-join",
             "box": {
-              "x": 93,
+              "x": 97,
               "y": 23,
               "w": 1,
               "h": 36
@@ -194,10 +189,28 @@
           {
             "id": "second-thread-frame",
             "box": {
-              "x": 96,
+              "x": 104,
               "y": 23,
               "w": 75,
               "h": 36
+            }
+          },
+          {
+            "id": "first-thread",
+            "box": {
+              "x": 16,
+              "y": 62,
+              "w": 75,
+              "h": 44
+            }
+          },
+          {
+            "id": "second-thread",
+            "box": {
+              "x": 104,
+              "y": 62,
+              "w": 80,
+              "h": 45
             }
           }
         ]
@@ -238,9 +251,9 @@
             "id": "second-thread",
             "box": {
               "x": 76,
-              "y": 65,
-              "w": 108,
-              "h": 36
+              "y": 64,
+              "w": 100,
+              "h": 43
             }
           },
           {
@@ -299,9 +312,9 @@
             "id": "second-thread",
             "box": {
               "x": 8,
-              "y": 65,
-              "w": 97,
-              "h": 38
+              "y": 63,
+              "w": 98,
+              "h": 44
             }
           },
           {
@@ -412,9 +425,9 @@
             "id": "second-thread",
             "box": {
               "x": 8,
-              "y": 64,
-              "w": 108,
-              "h": 37
+              "y": 63,
+              "w": 100,
+              "h": 44
             }
           },
           {
@@ -455,9 +468,9 @@
             "id": "first-thread",
             "box": {
               "x": 8,
-              "y": 65,
+              "y": 63,
               "w": 84,
-              "h": 41
+              "h": 43
             }
           },
           {
@@ -473,9 +486,9 @@
             "id": "second-thread",
             "box": {
               "x": 100,
-              "y": 65,
+              "y": 63,
               "w": 84,
-              "h": 42
+              "h": 44
             }
           },
           {
@@ -484,7 +497,7 @@
               "x": 8,
               "y": 22,
               "w": 84,
-              "h": 40
+              "h": 38
             }
           },
           {
@@ -493,7 +506,7 @@
               "x": 100,
               "y": 35,
               "w": 84,
-              "h": 27
+              "h": 25
             }
           }
         ]

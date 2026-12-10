@@ -3,17 +3,17 @@
   "family": "documentary",
   "name": "Who can use the film",
   "beat": "impact",
-  "purpose": "Name what a specific audience could do after seeing the film.",
+  "purpose": "Name what people can discuss or do after seeing the film.",
   "rationale": {
     "beat": "Use when the film has a clear audience who can put it to work.",
-    "why_this_composition": "A short reading mark sits close to the offer. The audience and what it could do take the main reading position.",
+    "why_this_composition": "A single reading column lets the opening proposition lead into the practical outcomes. The small mark locates the start of the note.",
     "use_when": "Use when the film has a clear audience who can put it to work.",
     "avoid_when": "Avoid claiming changes in legislation, behavior or opinion before evidence exists.",
     "pairs_with": [
       "outreach-first-room",
       "ask-with-room"
     ],
-    "teaches": "Treat expected effects as possibilities.",
+    "teaches": "Name the audience, then use concrete outcomes it can discuss or act on. Leave planned activity conditional.",
     "precedent": [
       "original"
     ]
@@ -37,7 +37,7 @@
   "tags": [
     "documentary"
   ],
-  "soul": "The page ends at a handoff the filmmaker can actually describe.",
+  "soul": "A screening would give people at the landing a place to compare a wait, a walk, and somewhere dry to sit.",
   "background": "paper",
   "layers": [
     {
@@ -47,10 +47,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 17,
-        "w": 150,
-        "h": 12
+        "x": 31,
+        "y": 13,
+        "w": 112,
+        "h": 19
       },
       "align": "left",
       "anchor": "top",
@@ -69,10 +69,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 37,
-        "w": 154,
-        "h": 51
+        "x": 31,
+        "y": 38,
+        "w": 95,
+        "h": 62
       },
       "align": "left",
       "anchor": "top",
@@ -80,7 +80,7 @@
         "minWords": 1,
         "maxWords": 125,
         "placeholder": "Name something a particular audience could do with this film.",
-        "example": "A neighborhood screening could give residents a place to talk about the last ferry service.",
+        "example": "A screening near a landing could give passengers a place to compare\n\nhow long they wait,\nwhich parts of the route they have to walk,\nand where they can find shelter.",
         "caveat": "Treat expected effects as possibilities."
       }
     },
@@ -88,13 +88,13 @@
       "type": "shape",
       "id": "handoff-line",
       "box": {
-        "x": 8,
-        "y": 32,
-        "w": 19,
-        "h": 1
+        "x": 24,
+        "y": 38,
+        "w": 1,
+        "h": 23
       },
       "shape": "rect",
-      "color": "accent"
+      "color": "rule"
     }
   ],
   "axes": {
@@ -102,37 +102,41 @@
       false,
       true
     ],
-    "rule": "Keep the audience’s offer prominent and attach any reading mark to its start.",
+    "rule": "Keep the audience, action, and possible outcomes together. Anchor the mark to their entry.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Give the proposed action and its qualifications an uninterrupted field.",
+        "name": "Outcomes at the reading edge",
+        "why": "Carry the screening’s concrete outcomes down a shared left margin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
-            }
+              "y": 13,
+              "w": 110,
+              "h": 16
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
-            }
+              "y": 37,
+              "w": 96,
+              "h": 65
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
               "x": 8,
-              "y": 28,
-              "w": 18,
+              "y": 31,
+              "w": 16,
               "h": 1
             }
           }
@@ -140,33 +144,37 @@
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Use the opening margin to give a screening audience room to think about the possible effect.",
+        "name": "Discussion in an inset field",
+        "why": "Connect the title and its compact lower field with a short mark.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
-            }
+              "x": 35,
+              "y": 19,
+              "w": 103,
+              "h": 17
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
-            }
+              "x": 35,
+              "y": 41,
+              "w": 95,
+              "h": 64
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 26,
-              "y": 33,
-              "w": 18,
+              "x": 35,
+              "y": 36,
+              "w": 14,
               "h": 1
             }
           }
@@ -174,67 +182,75 @@
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "Outcomes beside the heading",
+        "why": "Use one common start for the heading and the full statement across a short vertical mark.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 42,
-              "h": 32
-            }
+              "x": 9,
+              "y": 24,
+              "w": 45,
+              "h": 23
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 125,
-              "h": 80
-            }
+              "x": 62,
+              "y": 24,
+              "w": 99,
+              "h": 76
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 50,
-              "y": 16,
+              "x": 56,
+              "y": 24,
               "w": 1,
-              "h": 20
+              "h": 29
             }
           }
         ]
       },
       {
         "id": "handoff-follows-the-note",
-        "name": "Proposed handoff beneath the effect",
-        "why": "Keep the consequence and handoff in open space when the outcome is only proposed.",
+        "name": "The outcomes follow the heading",
+        "why": "The short mark connects the label with its full reading note at the same inset.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 12,
-              "y": 9,
-              "w": 164,
+              "x": 29,
+              "y": 11,
+              "w": 112,
               "h": 17
-            }
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 12,
-              "y": 35,
-              "w": 161,
-              "h": 48
-            }
+              "x": 29,
+              "y": 34,
+              "w": 97,
+              "h": 68
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 12,
-              "y": 30,
-              "w": 18,
+              "x": 29,
+              "y": 28,
+              "w": 14,
               "h": 1
             }
           }
@@ -242,67 +258,75 @@
       },
       {
         "id": "handoff-at-reading-edge",
-        "name": "A reading edge for the proposed action",
-        "why": "Let the proposed action and its conditions share a guiding edge when someone will use the page to plan a screening.",
+        "name": "A short spine for the handoff",
+        "why": "Keep the mark alongside the first part of the outcomes reading field.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 22,
-              "y": 13,
-              "w": 162,
-              "h": 18
-            }
+              "x": 54,
+              "y": 20,
+              "w": 103,
+              "h": 19
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 22,
-              "y": 36,
-              "w": 162,
-              "h": 63
-            }
+              "x": 54,
+              "y": 44,
+              "w": 96,
+              "h": 60
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 14,
-              "y": 36,
+              "x": 47,
+              "y": 44,
               "w": 1,
-              "h": 16
+              "h": 28
             }
           }
         ]
       },
       {
         "id": "effect-at-the-entry",
-        "name": "Effect enters before its label",
-        "why": "Use a short entry mark to lead to the heading and audience offer.",
+        "name": "Effect below the first reading line",
+        "why": "Keep the short mark with the heading and the outcomes directly below.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 20,
-              "w": 172,
-              "h": 15
-            }
+              "x": 11,
+              "y": 23,
+              "w": 118,
+              "h": 17
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 39,
-              "w": 159,
-              "h": 58
-            }
+              "x": 11,
+              "y": 46,
+              "w": 95,
+              "h": 57
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 8,
-              "y": 14,
-              "w": 19,
+              "x": 11,
+              "y": 19,
+              "w": 17,
               "h": 1
             }
           }
@@ -310,67 +334,75 @@
       },
       {
         "id": "working-note-on-the-right",
-        "name": "Impact note beside the margin",
-        "why": "Keep a long qualification together and hold the impact label on the near side of its separate reading field.",
+        "name": "Outcomes on the working side",
+        "why": "Start the heading and its prose at the same height before following the outcomes down.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 13,
-              "w": 47,
-              "h": 29
-            }
+              "x": 23,
+              "y": 21,
+              "w": 52,
+              "h": 27
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 66,
-              "y": 13,
-              "w": 110,
-              "h": 87
-            }
+              "x": 85,
+              "y": 21,
+              "w": 98,
+              "h": 80
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 57,
-              "y": 13,
+              "x": 78,
+              "y": 21,
               "w": 1,
-              "h": 14
+              "h": 27
             }
           }
         ]
       },
       {
         "id": "proposition-after-the-pause",
-        "name": "A high opening and a later action",
-        "why": "Use a physical pause between the term impact and the contingent claim about what happens next.",
+        "name": "A proposition in the lower reading field",
+        "why": "Let the title and proposition hold a compact group low on the page.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 173,
-              "h": 18
-            }
+              "x": 37,
+              "y": 31,
+              "w": 105,
+              "h": 17
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 27,
-              "y": 49,
-              "w": 154,
-              "h": 53
-            }
+              "x": 37,
+              "y": 53,
+              "w": 98,
+              "h": 50
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 27,
-              "y": 43,
-              "w": 21,
+              "x": 37,
+              "y": 48,
+              "w": 14,
               "h": 1
             }
           }
@@ -378,70 +410,75 @@
       },
       {
         "id": "reading-from-the-outer-edge",
-        "name": "Long impact case with a closing rail",
-        "why": "Set the passage left-aligned while its outer margin keeps a handoff visible at the edge of the page.",
+        "name": "Discussion at the outer edge",
+        "why": "The thought reads continuously on one outside margin.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 163,
-              "h": 18
-            }
+              "x": 55,
+              "y": 10,
+              "w": 119,
+              "h": 19
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 158,
+              "x": 55,
+              "y": 32,
+              "w": 99,
               "h": 69
-            }
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 8,
-              "y": 28,
-              "w": 18,
-              "h": 1
+              "x": 48,
+              "y": 32,
+              "w": 1,
+              "h": 29
             }
           }
         ]
       },
       {
         "id": "discussion-across-the-field",
-        "name": "A central reading field for a short outcome",
-        "why": "Use a short centered outcome as a pause between the finished film and the proposed discussion.",
+        "name": "An audience proposition at the right",
+        "why": "Keep the outcomes and heading in a single outer reading field.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 39,
-              "y": 10,
-              "w": 113,
-              "h": 18
+              "x": 70,
+              "y": 21,
+              "w": 110,
+              "h": 17
             },
-            "align": "center"
+            "align": "right",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 27,
-              "y": 35,
-              "w": 138,
+              "x": 71,
+              "y": 45,
+              "w": 109,
               "h": 60
             },
-            "align": "center",
+            "align": "right",
             "anchor": "top"
           },
           {
             "id": "handoff-line",
             "box": {
-              "x": 86,
-              "y": 30,
-              "w": 20,
+              "x": 166,
+              "y": 39,
+              "w": 14,
               "h": 1
             }
           }

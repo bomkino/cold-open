@@ -47,10 +47,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 10,
-        "w": 160,
-        "h": 12
+        "x": 28,
+        "y": 18,
+        "w": 119,
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
@@ -69,10 +69,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 29,
-        "w": 150,
-        "h": 62
+        "x": 28,
+        "y": 31,
+        "w": 104,
+        "h": 72
       },
       "align": "left",
       "anchor": "top",

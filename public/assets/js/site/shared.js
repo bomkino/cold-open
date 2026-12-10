@@ -69,6 +69,13 @@ export function demoSlide(catalog, layout, index = 0, palette, pair, requestedMo
         scale: catalog.scales.find(({ id }) => id === size) ?? catalog.scales[0], mode, canvas: catalog.canvas,
         grid: catalog.grid, typeRoles: catalog.typeRoles, copy, pictures });
 }
+export function gallerySlide(catalog, layout, sample, index, example) {
+    const style = catalog.sampleDesigns[sample.id]?.style;
+    const genre = catalog.genres.find(({ id }) => id === sample.genre);
+    const palette = catalog.palettes.find(({ id }) => id === (style?.palette ?? genre?.palette.ids[0]));
+    const pair = catalog.pairs.find(({ id }) => id === (style?.pair ?? genre?.pair.ids[0]));
+    return demoSlide(catalog, layout, index, palette, pair, style?.mode ?? 'night', sample.id, 'M', example);
+}
 export function download(bytes, filename, mime) {
     downloadBlob(new Blob([new Uint8Array(bytes)], { type: mime }), filename);
 }

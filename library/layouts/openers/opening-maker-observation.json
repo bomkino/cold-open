@@ -6,7 +6,7 @@
   "purpose": "Introduce a point of view through one physical observation.",
   "rationale": {
     "beat": "A single familiar detail explains why this filmmaker sees the story this way.",
-    "why_this_composition": "The note keeps its full left reading column. A smaller frame shares its top edge so the first observation can be checked in the picture as the thought develops.",
+    "why_this_composition": "The heading and first observation share one standing left edge. The detail fills the adjacent frame at the height where the filmmaker’s thought begins.",
     "use_when": "Use when a filmmaker can show the particular object, gesture or sightline they describe.",
     "avoid_when": "Use a signed letter when there is no cleared picture of the observation.",
     "pairs_with": [
@@ -46,10 +46,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 10,
-        "w": 146,
-        "h": 16
+        "x": 12,
+        "y": 30,
+        "w": 92,
+        "h": 13
       },
       "align": "left",
       "anchor": "top",
@@ -65,13 +65,13 @@
       "type": "text",
       "id": "observed-detail",
       "beat": "creator-note",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 31,
-        "w": 99,
-        "h": 59
+        "x": 12,
+        "y": 46,
+        "w": 86,
+        "h": 60
       },
       "align": "left",
       "anchor": "top",
@@ -87,18 +87,18 @@
       "type": "image",
       "id": "maker-detail",
       "box": {
-        "x": 113,
-        "y": 31,
-        "w": 71,
-        "h": 58
+        "x": 104,
+        "y": 4,
+        "w": 88,
+        "h": 100
       },
       "aspect": 1.33,
       "align": "left",
-      "anchor": "top",
+      "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.72,
+        0.52
       ],
       "artDirection": "Show the concrete thing or sightline from the first sentence in the note."
     }
@@ -109,24 +109,20 @@
       1.33,
       1.66
     ],
-    "mirrors": [
-      false,
-      true
-    ],
     "rule": "Keep the observation close to its frame and the entire note together.",
     "arrangements": [
       {
         "id": "picture-above-letter",
-        "name": "Observation above the letter",
-        "why": "Show the detail first when its scale or position explains why the filmmaker saw the story this way.",
+        "name": "The detail above the letter",
+        "why": "Let the object arrive first when its position tells the reader where the filmmaker was standing.",
         "layers": [
           {
             "id": "maker-detail",
             "box": {
               "x": 8,
-              "y": 6,
+              "y": 8,
               "w": 176,
-              "h": 43
+              "h": 44
             },
             "aspect": 2.05,
             "align": "center",
@@ -135,27 +131,27 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 55,
-              "w": 51,
-              "h": 32
+              "x": 14,
+              "y": 57,
+              "w": 70,
+              "h": 22
             }
           },
           {
             "id": "observed-detail",
             "box": {
-              "x": 66,
-              "y": 54,
-              "w": 118,
-              "h": 48
+              "x": 88,
+              "y": 56,
+              "w": 96,
+              "h": 49
             }
           }
         ]
       },
       {
         "id": "narrow-observation",
-        "name": "The observation stays beside the words",
-        "why": "Use a narrow frame for a nearby object or vertical sightline the reader can keep in view while reading.",
+        "name": "A tall detail beside the note",
+        "why": "Keep the heading and note together. Use the tall field for a close object or a deep sightline.",
         "layers": [
           {
             "id": "maker-detail",
@@ -173,9 +169,9 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 12,
-              "w": 91,
-              "h": 18
+              "y": 15,
+              "w": 96,
+              "h": 16
             }
           },
           {
@@ -183,9 +179,118 @@
             "box": {
               "x": 8,
               "y": 34,
-              "w": 92,
-              "h": 66
+              "w": 95,
+              "h": 70
+            }
+          }
+        ]
+      },
+      {
+        "id": "detail-before-the-reference",
+        "name": "See the detail before the note",
+        "why": "Put the thing the filmmaker noticed first. Give their full observation a left edge right beside it.",
+        "layers": [
+          {
+            "id": "maker-detail",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 80,
+              "h": 79
             },
+            "aspect": 1.05,
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 95,
+              "y": 23,
+              "w": 89,
+              "h": 16
+            }
+          },
+          {
+            "id": "observed-detail",
+            "box": {
+              "x": 95,
+              "y": 42,
+              "w": 89,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-room-around-the-detail",
+        "name": "The room under the opening line",
+        "why": "Use a frame that needs space around the object. Bring the note in at the moment the image becomes specific.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 16
+            }
+          },
+          {
+            "id": "maker-detail",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 93,
+              "h": 53
+            },
+            "aspect": 1.66,
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "observed-detail",
+            "box": {
+              "x": 107,
+              "y": 32,
+              "w": 77,
+              "h": 72
+            }
+          }
+        ]
+      },
+      {
+        "id": "small-evidence-on-the-ledge",
+        "name": "An object beside the thought",
+        "why": "Keep the full thought on the primary edge. Name the observation before the reader reaches its quieter visual evidence.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 100,
+              "h": 16
+            }
+          },
+          {
+            "id": "observed-detail",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 104,
+              "h": 64
+            }
+          },
+          {
+            "id": "maker-detail",
+            "box": {
+              "x": 118,
+              "y": 36,
+              "w": 66,
+              "h": 58
+            },
+            "aspect": 1.25,
             "anchor": "center"
           }
         ]

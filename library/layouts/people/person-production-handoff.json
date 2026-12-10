@@ -6,7 +6,7 @@
   "purpose": "Show what one department can deliver for another department to test.",
   "rationale": {
     "beat": "A project needs readers to understand a practical handoff between two named responsibilities.",
-    "why_this_composition": "The originating work sits above a full rule. The receiving role starts below and identifies exactly what can be tested. The picture belongs to the receiving side as practical evidence of the next step.",
+    "why_this_composition": "Two close reading steps follow the work from its source to the next department. One test still sits at the receiving end.",
     "use_when": "Use when the maker can share an existing test, rehearsal or artifact and has named the role that works with it next.",
     "avoid_when": "Use a credits page if the supplied material only lists team names and job titles.",
     "pairs_with": [
@@ -38,7 +38,7 @@
     "team",
     "source-needed"
   ],
-  "soul": "The picture is placed where another department picks up the work.",
+  "soul": "The bench test appears at the point the visual effects lead picks up the work.",
   "background": "paper",
   "layers": [
     {
@@ -49,8 +49,8 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 8,
-        "w": 176,
+        "y": 10,
+        "w": 172,
         "h": 16
       },
       "align": "left",
@@ -71,9 +71,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 30,
-        "w": 174,
-        "h": 23
+        "y": 27,
+        "w": 98,
+        "h": 31
       },
       "align": "left",
       "anchor": "top",
@@ -90,8 +90,8 @@
       "id": "handoff",
       "box": {
         "x": 8,
-        "y": 56,
-        "w": 176,
+        "y": 59,
+        "w": 21,
         "h": 1
       },
       "shape": "rect",
@@ -105,9 +105,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 64,
-        "w": 93,
-        "h": 34
+        "y": 65,
+        "w": 94,
+        "h": 36
       },
       "align": "left",
       "anchor": "top",
@@ -123,20 +123,20 @@
       "type": "image",
       "id": "practical-evidence",
       "box": {
-        "x": 112,
-        "y": 61,
-        "w": 72,
-        "h": 37
+        "x": 110,
+        "y": 43,
+        "w": 74,
+        "h": 56
       },
       "aspect": 1.85,
-      "align": "center",
+      "align": "left",
       "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.5
+        0.51,
+        0.46
       ],
-      "artDirection": "A cleared set image, test still or rehearsal artifact documenting the task being handed on."
+      "artDirection": "Use a cleared photograph of the actual test, model or rehearsal that the receiving department works with."
     }
   ],
   "axes": {
@@ -153,24 +153,24 @@
     "arrangements": [
       {
         "id": "evidence-beside-both",
-        "name": "One piece of evidence beside both roles",
-        "why": "Use a tall or closely framed test still when it bears on both departments’ specific responsibilities.",
+        "name": "One test beside the handoff",
+        "why": "Place the test beside both roles and keep each step on the same reading edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 172,
-              "h": 16
+              "w": 120,
+              "h": 17
             }
           },
           {
             "id": "originating-work",
             "box": {
               "x": 8,
-              "y": 28,
-              "w": 98,
+              "y": 29,
+              "w": 88,
               "h": 29
             }
           },
@@ -178,8 +178,8 @@
             "id": "handoff",
             "box": {
               "x": 8,
-              "y": 59,
-              "w": 98,
+              "y": 60,
+              "w": 18,
               "h": 1
             }
           },
@@ -187,81 +187,241 @@
             "id": "receiving-role",
             "box": {
               "x": 8,
-              "y": 64,
-              "w": 98,
-              "h": 36
+              "y": 66,
+              "w": 88,
+              "h": 35
             }
           },
           {
             "id": "practical-evidence",
             "box": {
-              "x": 116,
+              "x": 101,
               "y": 28,
-              "w": 68,
+              "w": 83,
               "h": 72
             },
-            "aspect": 1,
-            "align": "right",
-            "anchor": "center"
+            "aspect": 1.15,
+            "align": "center"
           }
         ]
       },
       {
         "id": "evidence-before-roles",
-        "name": "Evidence first, then the two roles",
-        "why": "Open on the shared test when the difference in responsibilities is easier to see after looking at it.",
+        "name": "Evidence and its two responsible roles",
+        "why": "Let the heading and frame share a top field. Make the transfer legible as a left-to-right movement below.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 7,
-              "w": 175,
+              "y": 17,
+              "w": 90,
               "h": 15
             }
           },
           {
             "id": "practical-evidence",
             "box": {
-              "x": 8,
-              "y": 25,
-              "w": 176,
-              "h": 32
+              "x": 107,
+              "y": 6,
+              "w": 77,
+              "h": 43
             },
-            "aspect": 2.39,
-            "align": "center",
-            "anchor": "center"
+            "aspect": 1.66,
+            "anchor": "top"
           },
           {
             "id": "originating-work",
             "box": {
               "x": 8,
-              "y": 63,
-              "w": 83,
-              "h": 39
+              "y": 54,
+              "w": 81,
+              "h": 46
             }
           },
           {
             "id": "handoff",
             "box": {
-              "x": 96,
-              "y": 62,
+              "x": 94,
+              "y": 56,
               "w": 1,
-              "h": 40
+              "h": 25
             }
           },
           {
             "id": "receiving-role",
             "box": {
-              "x": 104,
-              "y": 63,
-              "w": 80,
-              "h": 39
+              "x": 102,
+              "y": 54,
+              "w": 82,
+              "h": 46
+            }
+          }
+        ]
+      },
+      {
+        "id": "evidence-in-the-receiving-field",
+        "name": "The test and the next hand",
+        "why": "Give the next department its own image and description, keeping the source of the work on a shorter preceding axis.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 171,
+              "h": 15
+            }
+          },
+          {
+            "id": "originating-work",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 70,
+              "h": 63
+            }
+          },
+          {
+            "id": "handoff",
+            "box": {
+              "x": 85,
+              "y": 38,
+              "w": 1,
+              "h": 29
+            }
+          },
+          {
+            "id": "practical-evidence",
+            "box": {
+              "x": 94,
+              "y": 27,
+              "w": 90,
+              "h": 49
+            },
+            "aspect": 1.66,
+            "anchor": "top"
+          },
+          {
+            "id": "receiving-role",
+            "box": {
+              "x": 94,
+              "y": 80,
+              "w": 90,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "work-falls-into-the-test",
+        "name": "The test follows the role",
+        "why": "Use a vertical progression for two longer credits with the receiving test immediately to the right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 16,
+              "y": 12,
+              "w": 165,
+              "h": 16
+            }
+          },
+          {
+            "id": "originating-work",
+            "box": {
+              "x": 16,
+              "y": 33,
+              "w": 95,
+              "h": 26
+            }
+          },
+          {
+            "id": "handoff",
+            "box": {
+              "x": 16,
+              "y": 62,
+              "w": 26,
+              "h": 1
+            }
+          },
+          {
+            "id": "receiving-role",
+            "box": {
+              "x": 16,
+              "y": 67,
+              "w": 83,
+              "h": 37
+            }
+          },
+          {
+            "id": "practical-evidence",
+            "box": {
+              "x": 105,
+              "y": 49,
+              "w": 79,
+              "h": 51
+            },
+            "aspect": 1.55,
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "origin-before-the-cut",
+        "name": "Origin before the cut",
+        "why": "Give the source a quiet high field and move the receiving words under the new test.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 95,
+              "h": 17
+            }
+          },
+          {
+            "id": "originating-work",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 74,
+              "h": 71
+            }
+          },
+          {
+            "id": "handoff",
+            "box": {
+              "x": 89,
+              "y": 35,
+              "w": 1,
+              "h": 40
+            }
+          },
+          {
+            "id": "practical-evidence",
+            "box": {
+              "x": 99,
+              "y": 19,
+              "w": 85,
+              "h": 56
+            },
+            "aspect": 1.5,
+            "anchor": "center"
+          },
+          {
+            "id": "receiving-role",
+            "box": {
+              "x": 99,
+              "y": 80,
+              "w": 85,
+              "h": 26
             }
           }
         ]
       }
     ],
-    "rule": "Keep status wording explicit and the image visibly linked to the actual credited work."
+    "rule": "The two steps follow the source order. Keep the picture and status of the work visibly linked to the receiving role."
   }
 }

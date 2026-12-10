@@ -1,0 +1,386 @@
+{
+  "id": "tone-a-longer-direction",
+  "family": "world-look",
+  "name": "Hold a longer direction",
+  "beat": "tone",
+  "purpose": "Keep a fuller direction for the film’s tempo and behavior together as one continuous passage.",
+  "rationale": {
+    "beat": "The reader can follow the change in pace long enough to see an ordinary action in it.",
+    "why_this_composition": "A broad iris of paper opens in a dark field and holds the entire passage. Past the edge of the iris, the eye can rest before or after the reading.",
+    "use_when": "Use when it takes a few connected sentences to hear the pace or see how a moment should play.",
+    "avoid_when": "Use the short tone page for a single quick direction. Give a full exchange its own scene page.",
+    "pairs_with": [
+      "character-what-they-do",
+      "tone-in-one-action",
+      "sound-after-picture"
+    ],
+    "teaches": "Give the reader somewhere to hear the rhythm change, such as a held gesture, a quicker exchange or a silence after a specific line.",
+    "precedent": [
+      "TD-02",
+      "EG-10"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "world-look",
+    "tone"
+  ],
+  "soul": "The words get one pool of light and stay in it until the direction is complete.",
+  "background": "ink",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "held-iris",
+      "box": {
+        "x": 8,
+        "y": 3,
+        "w": 176,
+        "h": 102
+      },
+      "color": "paper",
+      "shape": "ellipse"
+    },
+    {
+      "type": "shape",
+      "id": "reading-surface",
+      "box": {
+        "x": 31,
+        "y": 20,
+        "w": 130,
+        "h": 68
+      },
+      "color": "paper",
+      "shape": "rect"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "tone",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 31,
+        "y": 20,
+        "w": 130,
+        "h": 68
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 19,
+        "maxWords": 70,
+        "placeholder": "In 19 to 70 words, describe the rhythm and show it in a specific moment.",
+        "example": "The warmth is dry, the room is cold, and the ending is allowed to arrive without a speech. There is time to see Penn fold his trousers over the same locker door Mara just wiped.",
+        "caveat": "Keep the description of the pace and the moment that shows it in the same passage."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Move the iris with the pace of entry or release. Keep the full passage inside one reading surface.",
+    "arrangements": [
+      {
+        "id": "let-the-hold-fall-low",
+        "name": "Let the hold fall low",
+        "why": "Keep the top dark and leave the words in the low pool of light. Give the reader time to arrive at the passage.",
+        "layers": [
+          {
+            "id": "held-iris",
+            "box": {
+              "x": 9,
+              "y": 12,
+              "w": 183,
+              "h": 96
+            }
+          },
+          {
+            "id": "reading-surface",
+            "box": {
+              "x": 37,
+              "y": 28,
+              "w": 127,
+              "h": 64
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 37,
+              "y": 28,
+              "w": 127,
+              "h": 64
+            },
+            "anchor": "center",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "open-on-the-gesture",
+        "name": "Open on the gesture",
+        "why": "Bring the iris straight in from the left and put the first line high in it. The direction starts before the reader has crossed the page.",
+        "layers": [
+          {
+            "id": "held-iris",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 165,
+              "h": 108
+            }
+          },
+          {
+            "id": "reading-surface",
+            "box": {
+              "x": 19,
+              "y": 22,
+              "w": 127,
+              "h": 65
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 19,
+              "y": 22,
+              "w": 127,
+              "h": 65
+            },
+            "anchor": "top",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "linger-on-the-far-side",
+        "name": "Linger on the far side",
+        "why": "Move the opening to the far edge and keep the final line low. Use it when the description gives the last moment the most time.",
+        "layers": [
+          {
+            "id": "held-iris",
+            "box": {
+              "x": 26,
+              "y": 4,
+              "w": 166,
+              "h": 104
+            }
+          },
+          {
+            "id": "reading-surface",
+            "box": {
+              "x": 46,
+              "y": 24,
+              "w": 126,
+              "h": 64
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 46,
+              "y": 24,
+              "w": 126,
+              "h": 64
+            },
+            "anchor": "bottom",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "hold-one-sustained-center",
+        "name": "Hold one sustained center",
+        "why": "Open the iris to the full height and set the passage at the center. All the energy stays with the duration of the direction.",
+        "layers": [
+          {
+            "id": "held-iris",
+            "box": {
+              "x": 15,
+              "y": 0,
+              "w": 162,
+              "h": 108
+            }
+          },
+          {
+            "id": "reading-surface",
+            "box": {
+              "x": 33,
+              "y": 21,
+              "w": 126,
+              "h": 66
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 33,
+              "y": 21,
+              "w": 126,
+              "h": 66
+            },
+            "anchor": "center",
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "give-the-cut-space",
+        "name": "Leave space after the line",
+        "why": "Put the passage in a shallow opening up high. The lower field stays dark after the direction ends.",
+        "layers": [
+          {
+            "id": "held-iris",
+            "box": {
+              "x": 10,
+              "y": 0,
+              "w": 181,
+              "h": 94
+            }
+          },
+          {
+            "id": "reading-surface",
+            "box": {
+              "x": 36,
+              "y": 15,
+              "w": 129,
+              "h": 64
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 36,
+              "y": 15,
+              "w": 129,
+              "h": 64
+            },
+            "anchor": "center",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "stay-with-the-small-action",
+        "name": "Stay with the small action",
+        "why": "Use the tall opening on the left to set a more vertical measure. Keep watching one place while the right side stays in shadow.",
+        "layers": [
+          {
+            "id": "held-iris",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 158,
+              "h": 108
+            }
+          },
+          {
+            "id": "reading-surface",
+            "box": {
+              "x": 16,
+              "y": 22,
+              "w": 125,
+              "h": 64
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 16,
+              "y": 22,
+              "w": 125,
+              "h": 64
+            },
+            "anchor": "center",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "wait-for-the-clear-view",
+        "name": "Wait for the clear view",
+        "why": "Let the reader cross the dark field before the text opens at the right. The height of the iris holds the full passage once it arrives.",
+        "layers": [
+          {
+            "id": "held-iris",
+            "box": {
+              "x": 34,
+              "y": 0,
+              "w": 158,
+              "h": 108
+            }
+          },
+          {
+            "id": "reading-surface",
+            "box": {
+              "x": 50,
+              "y": 22,
+              "w": 126,
+              "h": 64
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 50,
+              "y": 22,
+              "w": 126,
+              "h": 64
+            },
+            "anchor": "center",
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "give-the-ending-a-breath",
+        "name": "Give the ending a long breath",
+        "why": "Stretch the opening across the lower page and leave the upper field quiet. The passage reads across the full closing beat.",
+        "layers": [
+          {
+            "id": "held-iris",
+            "box": {
+              "x": 0,
+              "y": 13,
+              "w": 192,
+              "h": 95
+            }
+          },
+          {
+            "id": "reading-surface",
+            "box": {
+              "x": 28,
+              "y": 28,
+              "w": 136,
+              "h": 65
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 28,
+              "w": 136,
+              "h": 65
+            },
+            "anchor": "center",
+            "align": "left"
+          }
+        ]
+      }
+    ]
+  }
+}

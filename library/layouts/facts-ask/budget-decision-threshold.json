@@ -6,7 +6,7 @@
   "purpose": "Lead with the decision that would change the provisional budget band.",
   "rationale": {
     "beat": "Explain a provisional budget band, the cost driver underneath it, and the decision that changes the estimate.",
-    "why_this_composition": "The decision gets the larger reading measure. A short rule attaches its cost assumption without competing with the estimate.",
+    "why_this_composition": "The cost threshold is a headline beside its consequence. A short mark starts the decision and the working assumption follows in the same measure.",
     "use_when": "One assumption about access, safety, set construction, travel, production time, or another material cost changes the estimated band.",
     "avoid_when": "Several unresolved costs need a comparative budget page. A cost driver can be named here before a reliable quote exists.",
     "pairs_with": [
@@ -14,7 +14,7 @@
       "financing-with-status",
       "schedule-sequence"
     ],
-    "teaches": "Say what would trigger a change before naming the estimate it would affect.",
+    "teaches": "Name the change that would reopen the estimate. State the current assumption and keep the estimate provisional.",
     "precedent": [
       "codex/PRECEDENTS.md#structure-and-copy",
       "codex/PRECEDENTS.md#color-and-backgrounds"
@@ -26,7 +26,7 @@
     "cost-driver",
     "planning"
   ],
-  "soul": "The reader sees when to reopen the estimate before reading the underlying assumption.",
+  "soul": "A second supervised session becomes the visible threshold at which the working estimate has to be reopened.",
   "layers": [
     {
       "type": "text",
@@ -35,18 +35,18 @@
       "role": "caption",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 12,
-        "w": 162,
-        "h": 9
+        "x": 33,
+        "y": 14,
+        "w": 104,
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 5,
-        "placeholder": "Budget assumption",
-        "example": "Budget assumption",
+        "placeholder": "Working estimate",
+        "example": "Working estimate",
         "caveat": "Name the estimating question in plain production language."
       }
     },
@@ -54,10 +54,10 @@
       "type": "shape",
       "id": "driver-field",
       "box": {
-        "x": 131,
-        "y": 31,
+        "x": 27,
+        "y": 25,
         "w": 1,
-        "h": 42
+        "h": 37
       },
       "shape": "rect",
       "color": "rule"
@@ -66,22 +66,22 @@
       "type": "text",
       "id": "budget-driver",
       "beat": "budget-driver",
-      "role": "caption",
-      "color": "ink-muted",
+      "role": "title",
+      "color": "ink",
       "box": {
-        "x": 139,
-        "y": 36,
-        "w": 45,
-        "h": 33
+        "x": 33,
+        "y": 25,
+        "w": 105,
+        "h": 17
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 4,
-        "placeholder": "Cost driver",
-        "example": "Overnight access",
-        "caveat": "Choose a short noun phrase for the material cost assumption."
+        "placeholder": "Budget threshold",
+        "example": "Second session",
+        "caveat": "Name the event that would change the working estimate."
       }
     },
     {
@@ -91,10 +91,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 31,
-        "w": 116,
-        "h": 64
+        "x": 33,
+        "y": 46,
+        "w": 96,
+        "h": 56
       },
       "align": "left",
       "anchor": "top",
@@ -102,53 +102,58 @@
         "minWords": 1,
         "maxWords": 68,
         "placeholder": "Lead with the condition that would change the estimate.",
-        "example": "If the venue requires two supervised sessions, revisit the band for a second safety call and another crew rate. The microbudget estimate assumes one supervised overnight session at the pool.",
+        "example": "If a supervised rehearsal or water work needs a second session, revisit the working band before quoting it.\n\nTest the microbudget estimate against one uninterrupted morning at the pool.",
         "caveat": "Describe estimates and rates as provisional until someone has confirmed them."
       }
     }
   ],
   "axes": {
-    "rule": "Give the decision first reading position and larger type. Keep the smaller cost assumption nearby.",
+    "rule": "Keep the threshold and body in one reading group. The rule can start or divide that group.",
     "arrangements": [
       {
         "id": "wide-assumption",
-        "name": "A wide decision with a short assumption",
-        "why": "Read the budget decision in its own wide field, with the assumption carried on a small closing line.",
+        "name": "One threshold with its working assumption",
+        "why": "Keep the conditional decision in a full reading measure beneath the threshold.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 13,
-              "w": 170,
-              "h": 9
-            }
+              "y": 12,
+              "w": 108,
+              "h": 8
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 29,
-              "w": 148,
-              "h": 43
+              "y": 50,
+              "w": 102,
+              "h": 54
             },
-            "anchor": "bottom"
+            "anchor": "top",
+            "align": "left"
           },
           {
             "id": "budget-driver",
             "box": {
               "x": 8,
-              "y": 81,
-              "w": 155,
-              "h": 12
-            }
+              "y": 24,
+              "w": 109,
+              "h": 17
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "driver-field",
             "box": {
               "x": 8,
-              "y": 75,
-              "w": 61,
+              "y": 42,
+              "w": 16,
               "h": 1
             }
           }
@@ -156,173 +161,195 @@
       },
       {
         "id": "decision-at-right",
-        "name": "The decision beside its baseline assumption",
-        "why": "Give the decision the opening field and place its cost assumption close beside it.",
+        "name": "The threshold beside the decision",
+        "why": "Give the threshold and conditional copy the same start across a short vertical mark.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 11,
-              "w": 164,
-              "h": 9
-            }
+              "x": 15,
+              "y": 18,
+              "w": 58,
+              "h": 8
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 27,
-              "w": 116,
-              "h": 65
-            }
+              "x": 85,
+              "y": 32,
+              "w": 97,
+              "h": 69
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "budget-driver",
             "box": {
-              "x": 139,
-              "y": 39,
-              "w": 45,
-              "h": 30
-            }
+              "x": 15,
+              "y": 32,
+              "w": 60,
+              "h": 18
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "driver-field",
             "box": {
-              "x": 131,
-              "y": 35,
+              "x": 78,
+              "y": 32,
               "w": 1,
-              "h": 40
+              "h": 25
             }
           }
         ]
       },
       {
         "id": "cost-driver-low",
-        "name": "Decision and a low supporting line",
-        "why": "When the decision is a longer estimate, let the small driver label close the reading on the outside line.",
+        "name": "A budget decision in the lower field",
+        "why": "Set the threshold just above the conditions and keep both on the same lower axis.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 16,
-              "y": 18,
-              "w": 161,
-              "h": 9
-            }
+              "x": 25,
+              "y": 32,
+              "w": 108,
+              "h": 8
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 16,
-              "y": 35,
-              "w": 147,
-              "h": 39
+              "x": 25,
+              "y": 61,
+              "w": 98,
+              "h": 44
             },
-            "anchor": "bottom"
+            "anchor": "top",
+            "align": "left"
           },
           {
             "id": "budget-driver",
             "box": {
-              "x": 88,
-              "y": 86,
-              "w": 95,
-              "h": 11
-            }
+              "x": 25,
+              "y": 42,
+              "w": 105,
+              "h": 15
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "driver-field",
             "box": {
-              "x": 88,
-              "y": 79,
-              "w": 95,
-              "h": 1
+              "x": 19,
+              "y": 43,
+              "w": 1,
+              "h": 32
             }
           }
         ]
       },
       {
         "id": "driver-in-margin",
-        "name": "Decision beside a narrow reference margin",
-        "why": "Lead with the decision in the wider field. Keep the cost assumption in a narrow reference margin for a later glance.",
+        "name": "The condition in the margin",
+        "why": "Treat the threshold as a compact signpost beside the fuller note.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 58,
-              "y": 13,
-              "w": 125,
-              "h": 10
-            }
+              "x": 54,
+              "y": 15,
+              "w": 124,
+              "h": 8
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 30,
-              "w": 125,
-              "h": 66
-            }
+              "x": 54,
+              "y": 27,
+              "w": 113,
+              "h": 76
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "budget-driver",
             "box": {
-              "x": 8,
-              "y": 44,
-              "w": 38,
-              "h": 33
-            }
+              "x": 9,
+              "y": 28,
+              "w": 39,
+              "h": 29
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "driver-field",
             "box": {
               "x": 49,
-              "y": 39,
+              "y": 28,
               "w": 1,
-              "h": 43
+              "h": 22
             }
           }
         ]
       },
       {
         "id": "estimate-corner",
-        "name": "Decision in an inset estimate",
-        "why": "Hold the decision in a contained column and put the cost assumption in its own short line above the closing edge.",
+        "name": "Estimate near the outer edge",
+        "why": "Carry the threshold, mark, and note along a single inset edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 35,
-              "y": 22,
-              "w": 143,
-              "h": 9
-            }
+              "x": 65,
+              "y": 12,
+              "w": 108,
+              "h": 8
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 35,
-              "y": 40,
-              "w": 140,
-              "h": 39
+              "x": 65,
+              "y": 51,
+              "w": 101,
+              "h": 53
             },
-            "anchor": "bottom"
+            "anchor": "top",
+            "align": "left"
           },
           {
             "id": "budget-driver",
             "box": {
-              "x": 35,
-              "y": 91,
-              "w": 143,
-              "h": 11
-            }
+              "x": 65,
+              "y": 23,
+              "w": 105,
+              "h": 18
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "driver-field",
             "box": {
-              "x": 35,
-              "y": 85,
-              "w": 55,
+              "x": 65,
+              "y": 44,
+              "w": 18,
               "h": 1
             }
           }
@@ -330,87 +357,98 @@
       },
       {
         "id": "estimate-in-column",
-        "name": "A left decision with the assumption alongside",
-        "why": "Put the decision first on the left reading edge and let the assumption sit quietly next to it.",
+        "name": "Decision and assumption in one column",
+        "why": "Use one left reading edge from the cost threshold into the two paragraphs.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 24,
-              "y": 16,
-              "w": 148,
-              "h": 9
-            }
+              "x": 18,
+              "y": 25,
+              "w": 113,
+              "h": 8
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 24,
-              "y": 32,
-              "w": 112,
-              "h": 66
-            }
+              "x": 18,
+              "y": 62,
+              "w": 98,
+              "h": 43
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "budget-driver",
             "box": {
-              "x": 151,
-              "y": 43,
-              "w": 33,
-              "h": 33
-            }
+              "x": 18,
+              "y": 38,
+              "w": 106,
+              "h": 17
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "driver-field",
             "box": {
-              "x": 145,
-              "y": 40,
-              "w": 1,
-              "h": 13
+              "x": 18,
+              "y": 55,
+              "w": 18,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "budget-decision-after-the-heading",
-        "name": "A decision and its short reference line",
-        "why": "Keep the decision on one moderate measure with its short cost assumption immediately below it.",
+        "name": "The threshold near the heading",
+        "why": "Hold the opening quiet and start the decision just after the signpost.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 44,
-              "y": 29,
-              "w": 141,
-              "h": 9
-            }
+              "x": 45,
+              "y": 12,
+              "w": 108,
+              "h": 8
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 44,
-              "y": 46,
-              "w": 137,
-              "h": 37
+              "x": 45,
+              "y": 47,
+              "w": 104,
+              "h": 56
             },
-            "anchor": "bottom"
+            "anchor": "top",
+            "align": "left"
           },
           {
             "id": "budget-driver",
             "box": {
-              "x": 44,
-              "y": 93,
-              "w": 134,
-              "h": 11
-            }
+              "x": 45,
+              "y": 26,
+              "w": 105,
+              "h": 17
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "driver-field",
             "box": {
-              "x": 44,
-              "y": 87,
-              "w": 82,
-              "h": 1
+              "x": 39,
+              "y": 26,
+              "w": 1,
+              "h": 39
             }
           }
         ]

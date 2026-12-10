@@ -3,17 +3,17 @@
   "family": "facts-ask",
   "name": "Audience in context",
   "beat": "audience",
-  "purpose": "The copy sits in a broad upper field.",
+  "purpose": "Name the people who recognize the story and the groups the filmmaker can invite first.",
   "rationale": {
     "beat": "Use when a viewer’s needs or interests connect directly to the work.",
-    "why_this_composition": "The copy sits in a broad upper field. A small, differently sized supporting area below provides a quiet contrast after the main claim.",
+    "why_this_composition": "One reading column starts with the people the story is for. An authored paragraph can bring the first invitation into the same field.",
     "use_when": "Use when a viewer’s needs or interests connect directly to the work.",
     "avoid_when": "Avoid “for everyone” or a sales forecast that has no basis.",
     "pairs_with": [
       "why-now-line",
       "ask-with-room"
     ],
-    "teaches": "Separate intended audiences from guaranteed distribution.",
+    "teaches": "Name an audience through a shared place or experience. Name who you would invite first when you can.",
     "precedent": [
       "original"
     ]
@@ -37,7 +37,7 @@
   "tags": [
     "facts-ask"
   ],
-  "soul": "The page leaves space to imagine an actual person entering the room.",
+  "soul": "The people who used the pool and the people who kept it open both have a place in the first invitation.",
   "background": "paper",
   "layers": [
     {
@@ -47,10 +47,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 10,
-        "w": 160,
-        "h": 12
+        "x": 36,
+        "y": 16,
+        "w": 104,
+        "h": 18
       },
       "align": "left",
       "anchor": "top",
@@ -69,18 +69,18 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 28,
-        "w": 163,
-        "h": 54
+        "x": 36,
+        "y": 38,
+        "w": 95,
+        "h": 62
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 134,
-        "placeholder": "Describe the people likely to come and what the story offers them.",
-        "example": "For viewers who remember the public rooms that taught them to belong to a town.",
+        "placeholder": "Describe the intended viewers and whom you would invite first.",
+        "example": "For people who learned to swim in a public pool\nand the people who kept it open for them.\n\nLocal swimming clubs and public pool staff\nare the first groups we would invite.",
         "caveat": "Separate intended audiences from guaranteed distribution."
       }
     },
@@ -88,9 +88,9 @@
       "type": "shape",
       "id": "audience-mark",
       "box": {
-        "x": 8,
-        "y": 89,
-        "w": 12,
+        "x": 36,
+        "y": 32,
+        "w": 15,
         "h": 1
       },
       "shape": "rect",
@@ -102,37 +102,41 @@
       false,
       true
     ],
-    "rule": "Preserve the reading order and keep text clear of pictures.",
+    "rule": "Keep the heading and prose on the same reading axis. Attach a short mark to that entry.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Put the specific audience and their connection to the film under the same edge.",
+        "name": "Audience at the shared margin",
+        "why": "Keep the invitation on the same edge as its heading and the facts nearby.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
-            }
+              "y": 12,
+              "w": 112,
+              "h": 19
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
-            }
+              "y": 38,
+              "w": 95,
+              "h": 65
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
               "x": 8,
-              "y": 100,
-              "w": 34,
+              "y": 32,
+              "w": 13,
               "h": 1
             }
           }
@@ -140,101 +144,113 @@
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Give a densely argued audience note enough room to read without hunting for labels.",
+        "name": "An inset audience note",
+        "why": "A close short mark starts the audience paragraph beside its heading.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
-            }
+              "y": 22,
+              "w": 96,
+              "h": 18
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
-            }
+              "y": 44,
+              "w": 88,
+              "h": 58
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 26,
-              "y": 101,
-              "w": 48,
-              "h": 1
+              "x": 20,
+              "y": 44,
+              "w": 1,
+              "h": 24
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "A heading beside the invitation",
+        "why": "The first audience line and heading begin together around one short rule.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 16,
+              "x": 11,
+              "y": 23,
               "w": 42,
-              "h": 32
-            }
+              "h": 25
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 16,
-              "w": 126,
-              "h": 80
-            }
+              "x": 62,
+              "y": 23,
+              "w": 98,
+              "h": 76
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 8,
-              "y": 54,
-              "w": 25,
-              "h": 1
+              "x": 55,
+              "y": 23,
+              "w": 1,
+              "h": 22
             }
           }
         ]
       },
       {
         "id": "people-before-category",
-        "name": "Audience connection on the first line",
-        "why": "Lead with the people and their relationship to the film when the body already states who is meant.",
+        "name": "An audience statement after the heading",
+        "why": "The story’s audience follows a short line with generous room for a second paragraph.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 83,
-              "w": 86,
+              "x": 12,
+              "y": 9,
+              "w": 128,
               "h": 18
-            }
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 172,
-              "h": 67
-            }
+              "x": 12,
+              "y": 32,
+              "w": 96,
+              "h": 66
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 103,
-              "y": 90,
-              "w": 80,
+              "x": 12,
+              "y": 27,
+              "w": 17,
               "h": 1
             }
           }
@@ -242,36 +258,37 @@
       },
       {
         "id": "audience-in-the-middle",
-        "name": "Centered audience statement",
-        "why": "Give a short personal connection a centered pause between story and distribution.",
+        "name": "An audience note in the middle",
+        "why": "A shared inset edge makes the people and the first invitation read together.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 27,
-              "y": 11,
-              "w": 138,
+              "x": 46,
+              "y": 24,
+              "w": 93,
               "h": 18
             },
-            "align": "center"
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 19,
-              "y": 34,
-              "w": 154,
-              "h": 63
+              "x": 46,
+              "y": 49,
+              "w": 96,
+              "h": 54
             },
-            "align": "center",
-            "anchor": "center"
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 66,
-              "y": 101,
-              "w": 60,
+              "x": 46,
+              "y": 43,
+              "w": 14,
               "h": 1
             }
           }
@@ -279,102 +296,113 @@
       },
       {
         "id": "audience-line-begins",
-        "name": "Audience paragraph beside the near margin",
-        "why": "Use a straight reading edge when the audience context needs more than an identifying line.",
+        "name": "One mark for the first line",
+        "why": "A short spine carries the heading down to the invitation.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 22,
+              "x": 26,
               "y": 9,
-              "w": 162,
-              "h": 17
-            }
+              "w": 103,
+              "h": 18
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 22,
-              "y": 30,
-              "w": 160,
+              "x": 26,
+              "y": 31,
+              "w": 101,
               "h": 73
-            }
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 11,
-              "y": 8,
-              "w": 2,
-              "h": 96
+              "x": 19,
+              "y": 9,
+              "w": 1,
+              "h": 44
             }
           }
         ]
       },
       {
         "id": "audience-by-the-exit",
-        "name": "Context before the next section",
-        "why": "Keep the audience connection beside a later sign-off instead of turning it into a market size claim.",
+        "name": "Audience at the right-hand edge",
+        "why": "Use the outer reading margin to keep the title and both paragraphs together.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 128,
-              "y": 73,
-              "w": 56,
-              "h": 20
+              "x": 80,
+              "y": 15,
+              "w": 101,
+              "h": 19
             },
-            "align": "right"
+            "align": "right",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 11,
-              "w": 112,
-              "h": 90
-            }
+              "x": 80,
+              "y": 41,
+              "w": 101,
+              "h": 63
+            },
+            "align": "right",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 123,
-              "y": 12,
-              "w": 2,
-              "h": 89
+              "x": 166,
+              "y": 35,
+              "w": 15,
+              "h": 1
             }
           }
         ]
       },
       {
         "id": "return-to-the-story",
-        "name": "Story connection in the lower field",
-        "why": "Keep the audience name high and put the story detail on a distinct lower line.",
+        "name": "An invitation set below the story",
+        "why": "The lower reading field remains an immediate continuation of the heading.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 10,
-              "w": 173,
+              "x": 31,
+              "y": 33,
+              "w": 106,
               "h": 18
-            }
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 28,
-              "y": 50,
-              "w": 150,
-              "h": 54
-            }
+              "x": 31,
+              "y": 56,
+              "w": 92,
+              "h": 49
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 28,
-              "y": 43,
-              "w": 112,
+              "x": 31,
+              "y": 51,
+              "w": 16,
               "h": 1
             }
           }
@@ -382,68 +410,75 @@
       },
       {
         "id": "audience-and-context-side-by-side",
-        "name": "Category in the margin with the context intact",
-        "why": "Use an outer category position when the audience relationship needs a generous reading field.",
+        "name": "Who comes and why",
+        "why": "A common top line sets the audience heading beside the two prose paragraphs. A short mark binds those starts.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 38,
-              "w": 48,
-              "h": 23
-            }
+              "x": 22,
+              "y": 28,
+              "w": 42,
+              "h": 26
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 64,
-              "y": 8,
-              "w": 119,
-              "h": 94
-            }
+              "x": 72,
+              "y": 28,
+              "w": 94,
+              "h": 73
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 59,
-              "y": 11,
-              "w": 2,
-              "h": 89
+              "x": 65,
+              "y": 28,
+              "w": 1,
+              "h": 24
             }
           }
         ]
       },
       {
         "id": "audience-statement-at-the-back",
-        "name": "A narrow upper cue and an open response",
-        "why": "Set the category away from the passage so a deliberate audience statement reads continuously beneath it.",
+        "name": "Audience in the outer field",
+        "why": "Move the group as a whole toward the outside edge. A short underline stays with the heading.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 98,
-              "y": 8,
-              "w": 86,
-              "h": 18
+              "x": 60,
+              "y": 12,
+              "w": 99,
+              "h": 20
             },
-            "align": "right"
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
+              "x": 60,
               "y": 38,
-              "w": 167,
-              "h": 61
-            }
+              "w": 99,
+              "h": 64
+            },
+            "align": "left",
+            "anchor": "top"
           },
           {
             "id": "audience-mark",
             "box": {
-              "x": 8,
-              "y": 30,
-              "w": 176,
+              "x": 60,
+              "y": 32,
+              "w": 18,
               "h": 1
             }
           }

@@ -108,6 +108,14 @@ export function demoSlide(catalog: Catalog, layout: Layout, index = 0, palette?:
     grid: catalog.grid, typeRoles: catalog.typeRoles, copy, pictures });
 }
 
+export function gallerySlide(catalog: Catalog, layout: Layout, sample: SampleProject, index: number, example?: LayoutExample): Slide {
+  const style = catalog.sampleDesigns[sample.id]?.style;
+  const genre = catalog.genres.find(({ id }) => id === sample.genre);
+  const palette = catalog.palettes.find(({ id }) => id === (style?.palette ?? genre?.palette.ids[0]));
+  const pair = catalog.pairs.find(({ id }) => id === (style?.pair ?? genre?.pair.ids[0]));
+  return demoSlide(catalog, layout, index, palette, pair, style?.mode ?? 'night', sample.id, 'M', example);
+}
+
 export function download(bytes: Uint8Array, filename: string, mime: string): void {
   downloadBlob(new Blob([new Uint8Array(bytes)], { type: mime }), filename);
 }

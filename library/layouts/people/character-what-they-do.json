@@ -1,0 +1,377 @@
+{
+  "id": "character-what-they-do",
+  "family": "people",
+  "name": "Meet them through what they do",
+  "beat": "character",
+  "purpose": "Introduce one person or two connected people through what they actually do.",
+  "rationale": {
+    "beat": "The reader can picture a person making a choice or carrying out a habit.",
+    "why_this_composition": "A stepped color field brings the prose into view and leaves room around it, like watching someone enter a room and take up a position. The whole portrait reads in one column, so a second person can enter the same paragraph at the point the writer chose.",
+    "use_when": "Use when a single portrait gives one or two people a specific habit, task or decision.",
+    "avoid_when": "Use a cast or relationship page when the reader needs to keep track of several separate biographies or a whole network of people.",
+    "pairs_with": [
+      "opening-scene-in-progress",
+      "relationships-two-wants"
+    ],
+    "teaches": "Keep each name beside the action that makes the person recognizable. When two people share the paragraph, show something they do differently.",
+    "precedent": [
+      "EG-02",
+      "TD-13"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "people",
+    "character"
+  ],
+  "soul": "The introduction arrives in the time it takes to watch someone do an ordinary thing.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "reading-field",
+      "box": {
+        "x": 15,
+        "y": 20,
+        "w": 151,
+        "h": 72
+      },
+      "color": "accent",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "field-step",
+      "box": {
+        "x": 108,
+        "y": 50,
+        "w": 84,
+        "h": 58
+      },
+      "color": "accent",
+      "shape": "rect"
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "character",
+      "role": "subtitle",
+      "color": "accent-ink",
+      "box": {
+        "x": 32,
+        "y": 27,
+        "w": 96,
+        "h": 56
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 72,
+        "placeholder": "Introduce one or two people through a habit, task or choice we can see.",
+        "example": "Melin Parret, 31, the bride, rearranges one end of the wedding room to fit her former hotel coworkers. She used to be a server. She dresses for the ceremony with a backup table plan folded into her coat.",
+        "caveat": "Keep each name with the action that belongs to it. Put the people in one paragraph if the actions belong together."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the portrait together in its reading field. Step one edge of the color to change where the reader meets the action.",
+    "arrangements": [
+      {
+        "id": "start-in-the-work",
+        "name": "Enter on the action",
+        "why": "Open on a short stretch of color from the upper left. Set the prose close to that entry for a person already at work.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 145,
+              "h": 69
+            }
+          },
+          {
+            "id": "field-step",
+            "box": {
+              "x": 0,
+              "y": 55,
+              "w": 86,
+              "h": 37
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 13,
+              "y": 12,
+              "w": 96,
+              "h": 51
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "follow-into-the-room",
+        "name": "Follow them into the room",
+        "why": "Let the right-hand color descend before the prose settles low on the page. Use it when a person is introduced by where they end up.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 50,
+              "y": 38,
+              "w": 142,
+              "h": 70
+            }
+          },
+          {
+            "id": "field-step",
+            "box": {
+              "x": 109,
+              "y": 9,
+              "w": 83,
+              "h": 58
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 68,
+              "y": 47,
+              "w": 98,
+              "h": 54
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "keep-them-in-view",
+        "name": "Stay with them at midstage",
+        "why": "An inset upright field holds the whole portrait, and the smaller step leaves a clear approach at the left.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 50,
+              "y": 8,
+              "w": 118,
+              "h": 92
+            }
+          },
+          {
+            "id": "field-step",
+            "box": {
+              "x": 15,
+              "y": 39,
+              "w": 50,
+              "h": 32
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 60,
+              "y": 17,
+              "w": 96,
+              "h": 72
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "watch-from-the-side",
+        "name": "Watch from farther away",
+        "why": "Keep the top half mostly open and read from a lower field. The late entry leaves space before a quiet habit becomes visible.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 0,
+              "y": 43,
+              "w": 192,
+              "h": 65
+            }
+          },
+          {
+            "id": "field-step",
+            "box": {
+              "x": 0,
+              "y": 24,
+              "w": 80,
+              "h": 40
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 92,
+              "y": 51,
+              "w": 88,
+              "h": 50
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "take-up-the-left",
+        "name": "Hold at the left edge",
+        "why": "Make the character occupy the left side of the page. A centered step gives the eye somewhere to go after the description.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 122,
+              "h": 108
+            }
+          },
+          {
+            "id": "field-step",
+            "box": {
+              "x": 103,
+              "y": 36,
+              "w": 62,
+              "h": 38
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 12,
+              "y": 18,
+              "w": 97,
+              "h": 70
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "let-the-last-action-settle",
+        "name": "Give the last action room",
+        "why": "Hold the bottom of the reading box at a stable height. As the portrait gets shorter, the final line stays in the same place.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 24,
+              "y": 20,
+              "w": 160,
+              "h": 72
+            }
+          },
+          {
+            "id": "field-step",
+            "box": {
+              "x": 59,
+              "y": 69,
+              "w": 75,
+              "h": 39
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 41,
+              "y": 28,
+              "w": 101,
+              "h": 55
+            },
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "wait-at-the-right",
+        "name": "Let them reach the far side",
+        "why": "Keep the edge of the color to the right and bring the step in low. The person is introduced once the reader has crossed that space.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 74,
+              "y": 0,
+              "w": 118,
+              "h": 108
+            }
+          },
+          {
+            "id": "field-step",
+            "box": {
+              "x": 32,
+              "y": 64,
+              "w": 62,
+              "h": 28
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 83,
+              "y": 14,
+              "w": 98,
+              "h": 76
+            },
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "arrive-at-an-angle",
+        "name": "Enter from the upper field",
+        "why": "Put the prose up and to the right, with a wide step at the opposite end. Use the displacement for a character already on the move.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 32,
+              "y": 0,
+              "w": 160,
+              "h": 74
+            }
+          },
+          {
+            "id": "field-step",
+            "box": {
+              "x": 0,
+              "y": 39,
+              "w": 78,
+              "h": 47
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 69,
+              "y": 10,
+              "w": 102,
+              "h": 54
+            },
+            "anchor": "center"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -5,15 +5,15 @@
   "beat": "relationships",
   "purpose": "Identify four ensemble players by the different work each does in one scene.",
   "rationale": {
-    "beat": "Four people are necessary to one scene and none is introduced as its only lead.",
-    "why_this_composition": "One full-height image establishes the place or object all four people share. The four accounts occupy the facing field at equal scale, gathered around the same action.",
+    "beat": "Four people shape one scene by acting in sequence.",
+    "why_this_composition": "Four equal measures establish the sequence. One close view gives weight to the act that changes the room.",
     "use_when": "Use when the author can name four distinct pieces of work the cast does in a single scene.",
     "avoid_when": "Use the single group still when the treatment gives one continuous ensemble paragraph.",
     "pairs_with": [
       "person-ensemble-overlap",
       "story-choice-transfer"
     ],
-    "teaches": "Use one action and its effect for each named person.",
+    "teaches": "Keep one action for each person and their order in the scene.",
     "precedent": [
       "FD-14",
       "EG-02"
@@ -36,27 +36,27 @@
     "relationships",
     "source-needed"
   ],
-  "soul": "The four people fill one place through what they do, while the image lets the viewer know what the room asks of them.",
+  "soul": "The final action has the first close view of the room changing hands.",
   "background": "paper",
   "layers": [
     {
       "type": "image",
       "id": "shared-scene",
       "box": {
-        "x": 0,
+        "x": 116,
         "y": 0,
-        "w": 48,
+        "w": 76,
         "h": 108
       },
-      "aspect": 0.444,
-      "align": "left",
+      "aspect": 0.704,
+      "align": "right",
       "anchor": "top",
       "focal": [
-        0.71,
-        0.46
+        0.64,
+        0.49
       ],
       "fit": "cover",
-      "artDirection": "Use a cleared ensemble image, or a detail in the shared place that each person acts around. Omit names from the picture itself."
+      "artDirection": "Use a cleared view of the shared action, or the action that changes what the group can do next."
     },
     {
       "type": "text",
@@ -65,10 +65,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 55,
-        "y": 7,
-        "w": 129,
-        "h": 22
+        "x": 8,
+        "y": 11,
+        "w": 102,
+        "h": 16
       },
       "align": "left",
       "anchor": "top",
@@ -87,18 +87,18 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 55,
+        "x": 8,
         "y": 31,
-        "w": 61,
-        "h": 35
+        "w": 100,
+        "h": 15
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 40,
+        "maxWords": 28,
         "placeholder": "Name the first person and what they do in the shared scene.",
-        "example": "Mara takes the ladder, then goes down to the plant room and closes the valve.",
+        "example": "Ludo calls Mara into the pool.",
         "caveat": "Keep the same scene in all four entries."
       }
     },
@@ -109,18 +109,18 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 123,
-        "y": 31,
-        "w": 61,
-        "h": 35
+        "x": 8,
+        "y": 47,
+        "w": 100,
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 38,
+        "maxWords": 28,
         "placeholder": "Name the next person and the action somebody else needs from them.",
-        "example": "Ludo makes it to the far end with three strokes to spare. He calls Mara into the water.",
+        "example": "Penn sets the new lock on a towel.",
         "caveat": "Use an action that belongs to this person."
       }
     },
@@ -131,18 +131,18 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 55,
-        "y": 69,
-        "w": 61,
-        "h": 35
+        "x": 8,
+        "y": 63,
+        "w": 100,
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 39,
+        "maxWords": 28,
         "placeholder": "Name the third person and their part in the same scene.",
-        "example": "Rory counts four heads when the new lock goes down on a towel.",
+        "example": "Rory counts four heads.",
         "caveat": "Keep the character’s supplied name and distinctions."
       }
     },
@@ -153,18 +153,18 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 123,
-        "y": 69,
-        "w": 61,
-        "h": 35
+        "x": 8,
+        "y": 79,
+        "w": 100,
+        "h": 26
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 39,
+        "maxWords": 35,
         "placeholder": "Name the fourth person and their own contribution.",
-        "example": "Penn sets down the replacement lock where Mara can see it and steps out of the way.",
+        "example": "Mara climbs out, goes downstairs, and closes the valve until the handle seats.",
         "caveat": "Give each participant a distinct action."
       }
     }
@@ -178,133 +178,125 @@
     "arrangements": [
       {
         "id": "four-on-one-line",
-        "name": "A shared frame above four actions",
-        "why": "Start with the setting or group, then let each person have one equal length of the page across the lower edge.",
+        "name": "Four actions under the close view",
+        "why": "Keep a tall detail above a single row of four contributions.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 65,
-              "h": 25
+              "y": 22,
+              "w": 124,
+              "h": 20
             }
           },
           {
             "id": "shared-scene",
             "box": {
-              "x": 77,
-              "y": 5,
-              "w": 107,
-              "h": 41
+              "x": 139,
+              "y": 0,
+              "w": 45,
+              "h": 58
             },
-            "aspect": 2.39,
-            "focal": [
-              0.57,
-              0.5
-            ],
+            "aspect": 0.75,
             "align": "right"
           },
           {
             "id": "ensemble-one",
             "box": {
               "x": 8,
-              "y": 49,
-              "w": 40,
-              "h": 54
+              "y": 63,
+              "w": 41,
+              "h": 41
             }
           },
           {
             "id": "ensemble-two",
             "box": {
-              "x": 52,
-              "y": 49,
-              "w": 40,
-              "h": 54
+              "x": 53,
+              "y": 63,
+              "w": 41,
+              "h": 41
             }
           },
           {
             "id": "ensemble-three",
             "box": {
-              "x": 100,
-              "y": 49,
-              "w": 40,
-              "h": 54
+              "x": 98,
+              "y": 63,
+              "w": 41,
+              "h": 41
             }
           },
           {
             "id": "ensemble-four",
             "box": {
-              "x": 144,
-              "y": 49,
-              "w": 40,
-              "h": 54
+              "x": 143,
+              "y": 63,
+              "w": 41,
+              "h": 41
             }
           }
         ]
       },
       {
         "id": "four-actions-in-order",
-        "name": "The setting beside four actions",
-        "why": "Read the actions in the writer’s order with a sustained frame of the thing or place all four people share.",
+        "name": "Four actions facing the last",
+        "why": "Begin on the left with the image and give the four actions a narrow continuous rail on the right.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 62,
-              "h": 32
+              "x": 84,
+              "y": 9,
+              "w": 100,
+              "h": 14
             }
           },
           {
             "id": "shared-scene",
             "box": {
               "x": 0,
-              "y": 43,
-              "w": 67,
-              "h": 65
+              "y": 0,
+              "w": 75,
+              "h": 108
             },
-            "aspect": 1.03,
-            "anchor": "bottom",
-            "focal": [
-              0.81,
-              0.51
-            ]
+            "aspect": 0.705,
+            "align": "left"
           },
           {
             "id": "ensemble-one",
             "box": {
-              "x": 76,
-              "y": 7,
-              "w": 108,
-              "h": 22
+              "x": 84,
+              "y": 29,
+              "w": 97,
+              "h": 16
             }
           },
           {
             "id": "ensemble-two",
             "box": {
-              "x": 76,
-              "y": 32,
-              "w": 108,
-              "h": 22
+              "x": 84,
+              "y": 47,
+              "w": 97,
+              "h": 16
             }
           },
           {
             "id": "ensemble-three",
             "box": {
-              "x": 76,
-              "y": 57,
-              "w": 108,
-              "h": 22
+              "x": 84,
+              "y": 65,
+              "w": 97,
+              "h": 16
             }
           },
           {
             "id": "ensemble-four",
             "box": {
-              "x": 76,
-              "y": 82,
-              "w": 108,
+              "x": 84,
+              "y": 83,
+              "w": 97,
               "h": 22
             }
           }
@@ -312,276 +304,265 @@
       },
       {
         "id": "one-picture-among-four-roles",
-        "name": "The shared place among four roles",
-        "why": "Hold the group’s place between four equal measures when each part of the action returns to a single object or location.",
+        "name": "Four roles around one place",
+        "why": "Keep the two upper actions before the lower pair, with one portrait of the shared action between them.",
         "layers": [
-          {
-            "id": "shared-scene",
-            "box": {
-              "x": 66,
-              "y": 22,
-              "w": 61,
-              "h": 85
-            },
-            "aspect": 0.72,
-            "anchor": "bottom",
-            "focal": [
-              0.86,
-              0.49
-            ]
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 5,
-              "w": 173,
+              "y": 6,
+              "w": 176,
               "h": 15
             }
+          },
+          {
+            "id": "shared-scene",
+            "box": {
+              "x": 66,
+              "y": 25,
+              "w": 61,
+              "h": 82
+            },
+            "aspect": 0.745,
+            "align": "center",
+            "anchor": "bottom"
           },
           {
             "id": "ensemble-one",
             "box": {
               "x": 8,
-              "y": 22,
-              "w": 51,
-              "h": 41
+              "y": 29,
+              "w": 54,
+              "h": 35
             }
           },
           {
             "id": "ensemble-two",
             "box": {
-              "x": 133,
-              "y": 22,
-              "w": 51,
-              "h": 41
+              "x": 132,
+              "y": 29,
+              "w": 52,
+              "h": 35
             }
           },
           {
             "id": "ensemble-three",
             "box": {
               "x": 8,
-              "y": 64,
-              "w": 51,
-              "h": 42
+              "y": 68,
+              "w": 54,
+              "h": 34
             }
           },
           {
             "id": "ensemble-four",
             "box": {
-              "x": 133,
-              "y": 64,
-              "w": 51,
-              "h": 42
+              "x": 132,
+              "y": 68,
+              "w": 52,
+              "h": 34
             }
           }
         ]
       },
       {
         "id": "picture-between-the-actions",
-        "name": "The scene between two pairs",
-        "why": "Let the first two contributions lead into a common image and the next pair answer the scene below it.",
+        "name": "The image answers the two pairs",
+        "why": "Let the first pair open and the second pair continue below, with the complete frame beginning beside the first reading edge.",
         "layers": [
-          {
-            "id": "shared-scene",
-            "box": {
-              "x": 31,
-              "y": 55,
-              "w": 130,
-              "h": 18
-            },
-            "aspect": 2.39,
-            "anchor": "bottom",
-            "align": "center",
-            "focal": [
-              0.78,
-              0.49
-            ]
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 5,
-              "w": 170,
-              "h": 15
+              "y": 7,
+              "w": 112,
+              "h": 17
             }
+          },
+          {
+            "id": "shared-scene",
+            "box": {
+              "x": 124,
+              "y": 13,
+              "w": 57,
+              "h": 78
+            },
+            "aspect": 0.73,
+            "align": "center",
+            "anchor": "center"
           },
           {
             "id": "ensemble-one",
             "box": {
               "x": 8,
-              "y": 21,
-              "w": 84,
-              "h": 32
+              "y": 34,
+              "w": 51,
+              "h": 31
             }
           },
           {
             "id": "ensemble-two",
             "box": {
-              "x": 100,
-              "y": 21,
-              "w": 84,
-              "h": 32
+              "x": 64,
+              "y": 34,
+              "w": 54,
+              "h": 31
             }
           },
           {
             "id": "ensemble-three",
             "box": {
               "x": 8,
-              "y": 75,
-              "w": 84,
-              "h": 31
+              "y": 69,
+              "w": 51,
+              "h": 34
             }
           },
           {
             "id": "ensemble-four",
             "box": {
-              "x": 100,
-              "y": 75,
-              "w": 84,
-              "h": 31
+              "x": 64,
+              "y": 69,
+              "w": 54,
+              "h": 34
             }
           }
         ]
       },
       {
         "id": "establishing-shot-then-ensemble",
-        "name": "A wide shot before the ensemble",
-        "why": "Use the width of the shared place first when the viewer needs to understand where the four activities happen.",
+        "name": "A close view before the four actions",
+        "why": "Open onto the scene at the left and group the four acts in two readable pairs to its right.",
         "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 65,
+              "y": 10,
+              "w": 119,
+              "h": 16
+            }
+          },
           {
             "id": "shared-scene",
             "box": {
               "x": 0,
-              "y": 0,
-              "w": 118,
-              "h": 40
-            },
-            "aspect": 2.39,
-            "anchor": "bottom",
-            "align": "left",
-            "focal": [
-              0.83,
-              0.49
-            ]
-          },
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 124,
-              "y": 7,
+              "y": 16,
               "w": 60,
-              "h": 30
-            }
+              "h": 80
+            },
+            "aspect": 0.75,
+            "align": "left",
+            "anchor": "center"
           },
           {
             "id": "ensemble-one",
             "box": {
-              "x": 8,
-              "y": 44,
-              "w": 84,
-              "h": 29
+              "x": 65,
+              "y": 35,
+              "w": 55,
+              "h": 30
             }
           },
           {
             "id": "ensemble-two",
             "box": {
-              "x": 100,
-              "y": 44,
-              "w": 84,
-              "h": 29
+              "x": 126,
+              "y": 35,
+              "w": 58,
+              "h": 30
             }
           },
           {
             "id": "ensemble-three",
             "box": {
-              "x": 8,
-              "y": 76,
-              "w": 84,
-              "h": 29
+              "x": 65,
+              "y": 70,
+              "w": 55,
+              "h": 30
             }
           },
           {
             "id": "ensemble-four",
             "box": {
-              "x": 100,
-              "y": 76,
-              "w": 84,
-              "h": 29
+              "x": 126,
+              "y": 70,
+              "w": 58,
+              "h": 30
             }
           }
         ]
       },
       {
         "id": "sequence-beside-the-frame",
-        "name": "Four actions beside one frame",
-        "why": "Read four wide entries in the writer’s sequence while a retained frame shows the action they share.",
+        "name": "The last act alongside the others",
+        "why": "Keep the actions vertically ordered and let the image begin at the same height as the first action.",
         "layers": [
-          {
-            "id": "shared-scene",
-            "box": {
-              "x": 126,
-              "y": 0,
-              "w": 66,
-              "h": 77
-            },
-            "aspect": 0.855,
-            "anchor": "bottom",
-            "align": "right",
-            "focal": [
-              0.85,
-              0.49
-            ]
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 129,
-              "y": 81,
-              "w": 55,
-              "h": 24
+              "x": 16,
+              "y": 7,
+              "w": 155,
+              "h": 16
             }
+          },
+          {
+            "id": "shared-scene",
+            "box": {
+              "x": 109,
+              "y": 27,
+              "w": 75,
+              "h": 72
+            },
+            "aspect": 1.04,
+            "align": "right",
+            "anchor": "center",
+            "focal": [
+              0.65,
+              0.45
+            ]
           },
           {
             "id": "ensemble-one",
             "box": {
-              "x": 8,
-              "y": 4,
-              "w": 111,
-              "h": 25
+              "x": 16,
+              "y": 30,
+              "w": 87,
+              "h": 15
             }
           },
           {
             "id": "ensemble-two",
             "box": {
-              "x": 8,
-              "y": 30,
-              "w": 111,
-              "h": 25
+              "x": 16,
+              "y": 47,
+              "w": 87,
+              "h": 15
             }
           },
           {
             "id": "ensemble-three",
             "box": {
-              "x": 8,
-              "y": 56,
-              "w": 111,
-              "h": 25
+              "x": 16,
+              "y": 64,
+              "w": 87,
+              "h": 15
             }
           },
           {
             "id": "ensemble-four",
             "box": {
-              "x": 8,
-              "y": 82,
-              "w": 111,
-              "h": 25
+              "x": 16,
+              "y": 81,
+              "w": 87,
+              "h": 24
             }
           }
         ]
       }
     ],
-    "rule": "Give the supplied roles equal scale. Keep the picture about the same place or event."
+    "rule": "Keep the four contributions in source order. A picture may establish the room or show the last action beginning."
   }
 }

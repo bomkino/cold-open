@@ -6,7 +6,7 @@
   "purpose": "Read one episode as a complete unit with a concrete result.",
   "rationale": {
     "beat": "This episode can demonstrate the range of the series by following a case through to its own outcome.",
-    "why_this_composition": "One compact body block sits well inside the page, in the same uninterrupted field as the result. A narrow facing frame shows the specific instance that makes this story different.",
+    "why_this_composition": "The heading and uninterrupted account share an entry. The case evidence sits on the facing edge and carries the outcome after the prose has named it.",
     "use_when": "Use for a self-contained episode with a supplied image of the episode’s particular case, task or place.",
     "avoid_when": "Choose the parallel-scenes layout when two plot lines need independent reading starts.",
     "pairs_with": [
@@ -31,7 +31,7 @@
     "series",
     "episode"
   ],
-  "soul": "The image defines this week’s problem at a smaller scale than the space the ending gets to resolve it.",
+  "soul": "The week’s request leads straight to the ordinary place where it gets settled.",
   "background": "paper",
   "layers": [
     {
@@ -42,9 +42,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
+        "y": 8,
         "w": 176,
-        "h": 16
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
@@ -60,17 +60,17 @@
       "type": "image",
       "id": "case-detail",
       "box": {
-        "x": 8,
-        "y": 40,
-        "w": 57,
-        "h": 57
+        "x": 108,
+        "y": 28,
+        "w": 76,
+        "h": 68
       },
       "aspect": 1,
-      "align": "left",
-      "anchor": "bottom",
+      "align": "right",
+      "anchor": "top",
       "fit": "cover",
       "focal": [
-        0.76,
+        0.53,
         0.53
       ],
       "artDirection": "One specific object or place from this episode’s case, framed so it stays recognizable."
@@ -82,13 +82,13 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 77,
-        "y": 33,
-        "w": 107,
-        "h": 64
+        "x": 8,
+        "y": 24,
+        "w": 94,
+        "h": 76
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 111,
@@ -108,81 +108,76 @@
       false,
       true
     ],
-    "rule": "Keep the full episode copy together and the case image subordinate.",
+    "rule": "Keep the entire case together. Put its concrete evidence close to the reading start and in the path of the outcome.",
     "arrangements": [
       {
         "id": "evidence-before-case",
         "name": "First the case detail",
-        "why": "Let a full-width still establish the episode’s particular object or problem before the reader gets its outcome.",
+        "why": "Put the surveyed place by the heading, then carry the full account beneath them on one measure.",
         "layers": [
-          {
-            "id": "case-detail",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 176,
-              "h": 41
-            },
-            "aspect": 2.05,
-            "align": "center",
-            "anchor": "center"
-          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 56,
-              "w": 49,
-              "h": 33
+              "y": 11,
+              "w": 70,
+              "h": 32
             }
+          },
+          {
+            "id": "case-detail",
+            "box": {
+              "x": 84,
+              "y": 8,
+              "w": 100,
+              "h": 43
+            },
+            "aspect": 2.05
           },
           {
             "id": "case-and-outcome",
             "box": {
-              "x": 64,
-              "y": 54,
-              "w": 120,
+              "x": 8,
+              "y": 55,
+              "w": 128,
               "h": 48
-            },
-            "anchor": "top"
+            }
           }
         ]
       },
       {
         "id": "case-ends-at-image",
         "name": "The case ends at the image",
-        "why": "Follow the case in order and then look back at the small object or location that made this incident distinct.",
+        "why": "Read the case on the left and finish with its evidence a little lower on the facing edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 164,
-              "h": 16
+              "x": 14,
+              "y": 14,
+              "w": 150,
+              "h": 13
             }
           },
           {
             "id": "case-and-outcome",
             "box": {
-              "x": 8,
-              "y": 28,
-              "w": 148,
-              "h": 36
-            },
-            "anchor": "top"
+              "x": 14,
+              "y": 30,
+              "w": 103,
+              "h": 68
+            }
           },
           {
             "id": "case-detail",
             "box": {
-              "x": 118,
-              "y": 66,
-              "w": 66,
-              "h": 35
+              "x": 123,
+              "y": 38,
+              "w": 61,
+              "h": 60
             },
-            "aspect": 1.66,
-            "align": "right",
-            "anchor": "bottom"
+            "aspect": 1.33,
+            "anchor": "top"
           }
         ]
       }

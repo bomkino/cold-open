@@ -9,7 +9,7 @@
         "block": "access"
       },
       "evidence-source": {
-        "text": "The Tide Has a Timetable · Access note"
+        "text": "The Tide Has a Timetable · Access note"
       }
     }
   },
@@ -229,9 +229,17 @@
   "wild-the-same-second": {
     "sample": "the-second-first-course",
     "copy": {
+      "view-status": {
+        "text": "Illustrative blocking studies"
+      },
+      "first-view-note": {
+        "text": "Eli’s side · The plate reaches the post"
+      },
+      "other-view-note": {
+        "text": "Ren’s side · A hand waits by the plate"
+      },
       "main-copy": {
-        "block": "story-pass",
-        "text": "Nothing is exactly right until Ren slides a dish back three inches, enough space for Eli to put a hand down alongside hers."
+        "text": "The post hides Ren’s waiting hand from Eli’s side. From her side, the hand and the plate are both visible."
       }
     },
     "pictures": {

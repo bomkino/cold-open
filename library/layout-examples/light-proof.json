@@ -1,0 +1,26 @@
+{
+  "proof-two-lighting-studies": {
+    "sample": "juniper-and-the-weather-wardrobe",
+    "copy": {
+      "page-heading": {
+        "text": "Lighting studies"
+      },
+      "lighting-study-a": {
+        "text": "Frontal light leaves the fold dark."
+      },
+      "lighting-study-b": {
+        "text": "Light from behind draws a blue edge."
+      },
+      "main-copy": {
+        "text": "Repeat both light positions with the sail and camera set the same way. Keep the rear angle if it separates the lifted edge and leaves the rest of the sheet dark."
+      },
+      "proof-frame-source": {
+        "text": "Illustrative studies from different setups."
+      }
+    },
+    "pictures": {
+      "front-light-study": "commission-juniper-frontal-light-study",
+      "through-edge-study": "commission-juniper-backlit-edge-study"
+    }
+  }
+}

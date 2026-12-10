@@ -6,14 +6,14 @@
   "purpose": "Meet a character through a brief line and the action that gives it meaning.",
   "rationale": {
     "beat": "Distinct speech reveals something the character profile alone cannot show.",
-    "why_this_composition": "The utterance has a short independent measure and a large role. The complete authored profile stays wider below it, where it can explain the pressure behind the words.",
+    "why_this_composition": "Set the spoken words above an optional small speaker credit and a short rule. A readable profile begins close enough to tell us why the line sounds that way.",
     "use_when": "Use when the script supplies a short line attributable to this character.",
     "avoid_when": "If no line has been written, use the action-led profile with the supplied prose.",
     "pairs_with": [
       "person-in-action",
       "opening-attributed-voice"
     ],
-    "teaches": "Preserve the exact line and make its speaker explicit.",
+    "teaches": "Preserve the exact words and the speaker. A separately supplied name can use the smaller credit line.",
     "precedent": [
       "FD-14",
       "TY-01"
@@ -33,9 +33,10 @@
   ],
   "tags": [
     "people",
-    "character"
+    "character",
+    "copy-gated"
   ],
-  "soul": "The line sits high enough to be heard first, before the biography tells us why it sounds that way.",
+  "soul": "The space between the last word and the first sentence of profile is just long enough to hear the speaker.",
   "background": "paper",
   "layers": [
     {
@@ -45,15 +46,15 @@
       "role": "quote",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 13,
-        "w": 131,
-        "h": 39
+        "x": 22,
+        "y": 10,
+        "w": 139,
+        "h": 35
       },
       "align": "left",
-      "anchor": "top",
+      "anchor": "bottom",
       "teaching": {
-        "minWords": 0,
+        "minWords": 1,
         "maxWords": 39,
         "placeholder": "Add one exact line with the speaker’s name.",
         "example": "“Can somebody turn the light down?”\nIlven, fictional tunnel inspector",
@@ -61,12 +62,35 @@
       }
     },
     {
+      "type": "text",
+      "id": "speaker-attribution",
+      "beat": "character-name",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 22,
+        "y": 47,
+        "w": 135,
+        "h": 7
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 10,
+        "placeholder": "Name the speaker.",
+        "example": "Ilven, illustrative dialogue",
+        "caveat": "Supply a separate credit only when it belongs to the exact line."
+      }
+    },
+    {
       "type": "shape",
       "id": "voice-to-profile",
       "box": {
-        "x": 8,
+        "x": 22,
         "y": 56,
-        "w": 176,
+        "w": 18,
         "h": 1
       },
       "shape": "rect",
@@ -79,10 +103,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 64,
-        "w": 147,
-        "h": 33
+        "x": 22,
+        "y": 61,
+        "w": 104,
+        "h": 43
       },
       "align": "left",
       "anchor": "top",
@@ -91,7 +115,7 @@
         "maxWords": 80,
         "placeholder": "Give the whole profile and explain what it takes for this character to speak.",
         "example": "Ilven Marric, 27, the last inspector inside, makes elaborate lunches he almost never finishes. His training taught him to keep his speech regular in an emergency. When Keir finds him, his first complete sentence is a request for somebody to turn the light down.",
-        "caveat": "Keep the character name with the profile. Use quotation marks only for exact speech."
+        "caveat": "Use the supplied profile. Describe what brings the character to say these words."
       }
     }
   ],
@@ -101,108 +125,268 @@
       "standard",
       "expansive"
     ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "The utterance and its attribution remain together above the profile.",
+    "rule": "The exact utterance is required, an optional supplied speaker credit sits beside it, and the profile follows.",
     "arrangements": [
       {
         "id": "voice-beside-action",
-        "name": "Voice beside the profile",
-        "why": "Keep the line in sight while the profile explains what brings the character to say it.",
+        "name": "The line facing the profile",
+        "why": "Place the two accounts side by side, with the profile beginning where the line lands.",
         "layers": [
           {
             "id": "character-line",
             "box": {
               "x": 8,
-              "y": 14,
-              "w": 84,
-              "h": 79
-            },
-            "anchor": "center"
+              "y": 13,
+              "w": 81,
+              "h": 38
+            }
+          },
+          {
+            "id": "speaker-attribution",
+            "box": {
+              "x": 8,
+              "y": 53,
+              "w": 81,
+              "h": 7
+            }
           },
           {
             "id": "voice-to-profile",
             "box": {
-              "x": 96,
-              "y": 13,
+              "x": 94,
+              "y": 43,
               "w": 1,
-              "h": 82
+              "h": 27
             }
           },
           {
             "id": "speaker-profile",
             "box": {
-              "x": 106,
-              "y": 15,
-              "w": 78,
-              "h": 80
-            },
-            "anchor": "center"
+              "x": 103,
+              "y": 44,
+              "w": 81,
+              "h": 57
+            }
           }
         ]
       },
       {
         "id": "voice-like-a-scene",
-        "name": "The line falls out of the air",
-        "why": "Begin with one held line, then carry the reader into the profile at a second inset origin.",
+        "name": "The voice lands first",
+        "why": "Center the line and its credit as a pair, with the profile in a modest inset below.",
         "layers": [
           {
             "id": "character-line",
             "box": {
-              "x": 24,
-              "y": 8,
-              "w": 145,
-              "h": 37
+              "x": 14,
+              "y": 13,
+              "w": 164,
+              "h": 31
             },
-            "align": "center",
-            "anchor": "center"
+            "align": "center"
+          },
+          {
+            "id": "speaker-attribution",
+            "box": {
+              "x": 14,
+              "y": 47,
+              "w": 164,
+              "h": 7
+            },
+            "align": "center"
           },
           {
             "id": "voice-to-profile",
             "box": {
-              "x": 69,
-              "y": 48,
-              "w": 54,
+              "x": 75,
+              "y": 57,
+              "w": 42,
               "h": 1
             }
           },
           {
             "id": "speaker-profile",
             "box": {
-              "x": 33,
-              "y": 56,
-              "w": 126,
-              "h": 43
+              "x": 47,
+              "y": 63,
+              "w": 98,
+              "h": 41
             }
           }
         ]
       },
       {
         "id": "voice-before-the-turn",
-        "name": "Voice across the break",
-        "why": "Set the brief utterance at the far edge and let the eye return to the full profile after the break.",
+        "name": "The voice returns across the break",
+        "why": "Hold the attributed line at the far edge and let the profile return toward the leading edge.",
         "layers": [
           {
             "id": "character-line",
             "box": {
-              "x": 66,
-              "y": 8,
-              "w": 118,
-              "h": 44
+              "x": 51,
+              "y": 10,
+              "w": 133,
+              "h": 37
             },
-            "align": "right",
-            "anchor": "bottom"
+            "align": "right"
+          },
+          {
+            "id": "speaker-attribution",
+            "box": {
+              "x": 51,
+              "y": 49,
+              "w": 133,
+              "h": 7
+            },
+            "align": "right"
+          },
+          {
+            "id": "voice-to-profile",
+            "box": {
+              "x": 154,
+              "y": 59,
+              "w": 30,
+              "h": 1
+            }
           },
           {
             "id": "speaker-profile",
             "box": {
               "x": 8,
-              "y": 63,
-              "w": 132,
-              "h": 39
+              "y": 65,
+              "w": 100,
+              "h": 40
             }
+          }
+        ]
+      },
+      {
+        "id": "voice-in-the-high-margin",
+        "name": "The voice above a standing column",
+        "why": "Keep the credited line just above the longer standing measure and use one short mark between the two.",
+        "layers": [
+          {
+            "id": "character-line",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 147,
+              "h": 32
+            }
+          },
+          {
+            "id": "speaker-attribution",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 145,
+              "h": 7
+            }
+          },
+          {
+            "id": "voice-to-profile",
+            "box": {
+              "x": 8,
+              "y": 52,
+              "w": 15,
+              "h": 1
+            }
+          },
+          {
+            "id": "speaker-profile",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 104,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "voice-on-the-diagonal",
+        "name": "Voice across the middle",
+        "why": "Keep quote and credit together to the left and continue in a readable measure lower to the right.",
+        "layers": [
+          {
+            "id": "character-line",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 142,
+              "h": 37
+            }
+          },
+          {
+            "id": "speaker-attribution",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 142,
+              "h": 7
+            }
+          },
+          {
+            "id": "voice-to-profile",
+            "box": {
+              "x": 74,
+              "y": 56,
+              "w": 19,
+              "h": 1
+            }
+          },
+          {
+            "id": "speaker-profile",
+            "box": {
+              "x": 74,
+              "y": 61,
+              "w": 110,
+              "h": 43
+            }
+          }
+        ]
+      },
+      {
+        "id": "voice-at-the-foot",
+        "name": "The quote and profile share the low edge",
+        "why": "Meet the spoken line at a low reading edge and set the profile nearby as its context.",
+        "layers": [
+          {
+            "id": "character-line",
+            "box": {
+              "x": 11,
+              "y": 27,
+              "w": 80,
+              "h": 52
+            }
+          },
+          {
+            "id": "speaker-attribution",
+            "box": {
+              "x": 11,
+              "y": 81,
+              "w": 80,
+              "h": 7
+            }
+          },
+          {
+            "id": "voice-to-profile",
+            "box": {
+              "x": 96,
+              "y": 60,
+              "w": 1,
+              "h": 28
+            }
+          },
+          {
+            "id": "speaker-profile",
+            "box": {
+              "x": 105,
+              "y": 42,
+              "w": 79,
+              "h": 58
+            },
+            "anchor": "center"
           }
         ]
       }
