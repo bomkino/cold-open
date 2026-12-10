@@ -6,7 +6,7 @@
   "purpose": "Make a production-design choice visible at the scale a performer uses it.",
   "rationale": {
     "beat": "Make a production-design choice visible at the scale a performer uses it.",
-    "why_this_composition": "A room frame stands on the left and a square object study lives high to the right. The reading field begins under the object’s inner edge and stretches back toward the room.",
+    "why_this_composition": "The title opens above a smaller room view. Across the gutter, a wide detail keeps the object and its mark in one sightline. The writer’s note begins at the edge of that detail.",
     "use_when": "One worn, repaired or improvised object tells us as much about the world as the full set.",
     "avoid_when": "An eye-catching prop without a job can give the reader the wrong idea of the scene.",
     "pairs_with": [
@@ -36,47 +36,9 @@
     "visual",
     "production-design"
   ],
-  "soul": "The material note is read at the distance of the hand, after the room has been seen.",
+  "soul": "The hand leaves the object in one place and returns it to another. Both positions stay in view.",
   "background": "paper",
   "layers": [
-    {
-      "type": "image",
-      "id": "room-of-the-object",
-      "box": {
-        "x": 8,
-        "y": 24,
-        "w": 108,
-        "h": 46
-      },
-      "aspect": 2.39,
-      "align": "left",
-      "anchor": "bottom",
-      "fit": "cover",
-      "focal": [
-        0.5,
-        0.5
-      ],
-      "artDirection": "Choose a room view with the object in its usual place, even if it is small."
-    },
-    {
-      "type": "image",
-      "id": "material-from-set",
-      "box": {
-        "x": 128,
-        "y": 8,
-        "w": 56,
-        "h": 59
-      },
-      "aspect": 1,
-      "align": "right",
-      "anchor": "top",
-      "fit": "cover",
-      "focal": [
-        0.21,
-        0.5
-      ],
-      "artDirection": "Supply a close detail of the exact material, hardware or repair the story needs."
-    },
     {
       "type": "text",
       "id": "page-heading",
@@ -85,9 +47,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 8,
-        "w": 117,
-        "h": 15
+        "y": 16,
+        "w": 52,
+        "h": 17
       },
       "align": "left",
       "anchor": "top",
@@ -100,16 +62,54 @@
       }
     },
     {
+      "type": "image",
+      "id": "material-from-set",
+      "box": {
+        "x": 68,
+        "y": 16,
+        "w": 116,
+        "h": 49
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Use a close view that shows the object and the wear, repair, or mark that explains how it is used. Keep both things in frame."
+    },
+    {
+      "type": "image",
+      "id": "room-of-the-object",
+      "box": {
+        "x": 8,
+        "y": 35,
+        "w": 52,
+        "h": 22
+      },
+      "aspect": 2.39,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "artDirection": "Show the working room where the object belongs. The close view carries the evidence, so the room can stay smaller."
+    },
+    {
       "type": "text",
       "id": "main-copy",
       "beat": "visual",
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 74,
-        "y": 72,
-        "w": 110,
-        "h": 30
+        "x": 68,
+        "y": 70,
+        "w": 116,
+        "h": 28
       },
       "align": "left",
       "anchor": "top",
@@ -123,19 +123,352 @@
     }
   ],
   "axes": {
-    "ratios": [
-      1,
-      1.33,
-      1.66
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "anchors": [
-      "top",
-      "bottom"
-    ],
-    "rule": "The room holds the object in context and the square detail must preserve the material clue."
+    "rule": "The detail shows the object and the mark together. Keep it wider than the room view, with the reading beside or below it.",
+    "arrangements": [
+      {
+        "id": "room-on-the-right",
+        "name": "The room at the right edge",
+        "why": "See the use mark before returning to the quieter room on the right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 153,
+              "h": 11
+            }
+          },
+          {
+            "id": "material-from-set",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 124,
+              "h": 52
+            }
+          },
+          {
+            "id": "room-of-the-object",
+            "box": {
+              "x": 140,
+              "y": 53,
+              "w": 44,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 122,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-in-the-reading-gutter",
+        "name": "The detail crosses the center",
+        "why": "Give the object a broad continuous edge. The small room lands at the height where hands work.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 56,
+              "y": 6,
+              "w": 128,
+              "h": 10
+            }
+          },
+          {
+            "id": "material-from-set",
+            "box": {
+              "x": 56,
+              "y": 18,
+              "w": 128,
+              "h": 54
+            }
+          },
+          {
+            "id": "room-of-the-object",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 41,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 56,
+              "y": 77,
+              "w": 124,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "detail-over-the-note",
+        "name": "The detail above the note",
+        "why": "Enter through the whole object, then read why it matters with the room nearby.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 28,
+              "y": 68,
+              "w": 104,
+              "h": 10
+            }
+          },
+          {
+            "id": "material-from-set",
+            "box": {
+              "x": 28,
+              "y": 8,
+              "w": 140,
+              "h": 59
+            }
+          },
+          {
+            "id": "room-of-the-object",
+            "box": {
+              "x": 141,
+              "y": 83,
+              "w": 43,
+              "h": 18
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 28,
+              "y": 79,
+              "w": 108,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "reading-beside-the-mark",
+        "name": "A note next to the mark",
+        "why": "Let the writer describe the use beside the close view. The room below identifies where it happens.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 126,
+              "y": 20,
+              "w": 58,
+              "h": 23
+            }
+          },
+          {
+            "id": "material-from-set",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 110,
+              "h": 47
+            }
+          },
+          {
+            "id": "room-of-the-object",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 49,
+              "h": 21
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 126,
+              "y": 45,
+              "w": 58,
+              "h": 51
+            }
+          }
+        ]
+      },
+      {
+        "id": "room-at-the-entrance",
+        "name": "The room at the entrance",
+        "why": "Begin with a small room view and the writer’s observation. Follow both to the full detail below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 67,
+              "y": 8,
+              "w": 117,
+              "h": 12
+            }
+          },
+          {
+            "id": "material-from-set",
+            "box": {
+              "x": 67,
+              "y": 52,
+              "w": 117,
+              "h": 49
+            }
+          },
+          {
+            "id": "room-of-the-object",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 51,
+              "h": 22
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 67,
+              "y": 23,
+              "w": 117,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "top-frame-to-lower-room",
+        "name": "A wide frame over the room",
+        "why": "The detail takes the upper span. Below it, the note and the working room share a quiet lower row.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 126,
+              "h": 9
+            }
+          },
+          {
+            "id": "material-from-set",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 149,
+              "h": 63
+            }
+          },
+          {
+            "id": "room-of-the-object",
+            "box": {
+              "x": 140,
+              "y": 82,
+              "w": 44,
+              "h": 19
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 125,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "room-and-title-above",
+        "name": "Between two heights",
+        "why": "The upper row says where to look. Let the wide object view take the full lower field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 72,
+              "y": 8,
+              "w": 112,
+              "h": 11
+            }
+          },
+          {
+            "id": "material-from-set",
+            "box": {
+              "x": 57,
+              "y": 43,
+              "w": 127,
+              "h": 54
+            }
+          },
+          {
+            "id": "room-of-the-object",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 56,
+              "h": 24
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 72,
+              "y": 20,
+              "w": 112,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "detail-below-the-reading",
+        "name": "Read down to the object",
+        "why": "The note and room enter from the same top edge. The object’s full working surface finishes the page.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 121,
+              "h": 12
+            }
+          },
+          {
+            "id": "material-from-set",
+            "box": {
+              "x": 8,
+              "y": 44,
+              "w": 140,
+              "h": 59
+            }
+          },
+          {
+            "id": "room-of-the-object",
+            "box": {
+              "x": 137,
+              "y": 13,
+              "w": 47,
+              "h": 20
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 118,
+              "h": 20
+            }
+          }
+        ]
+      }
+    ]
   }
 }

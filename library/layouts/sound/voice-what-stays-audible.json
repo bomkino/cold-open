@@ -1,0 +1,600 @@
+{
+  "id": "voice-what-stays-audible",
+  "family": "sound",
+  "name": "What stays audible",
+  "beat": "sound",
+  "purpose": "Compare a named sound cutoff with a specific detail that remains audible.",
+  "rationale": {
+    "beat": "Name the cutoff and the already-present cue the audience can still hear.",
+    "why_this_composition": "A short editorial line marks where one cue ends. A second, separate reading field gives the surviving cue its own voice.",
+    "use_when": "The filmmaker supplies both the cutoff and a separate named cue that remains audible.",
+    "avoid_when": "Use the quiet page when the writing supplies only a cutoff, silence, or an unspecific room tone.",
+    "pairs_with": [
+      "voice-silence-with-a-floor",
+      "sound-after-picture"
+    ],
+    "teaches": "Name the sound that remains and what makes it audible after the cut. Keep the original wording when the two cues are part of an existing edit.",
+    "precedent": [
+      "codex/ideas/families.md#fourteen-families"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "sound",
+    "silence",
+    "copy-gated"
+  ],
+  "background": "paper",
+  "soul": "A named detail gets the open reading position only when the filmmaker gives it separately from the cut.",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 10,
+        "w": 174,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Name the relationship between the two cues.",
+        "example": "What stays audible",
+        "caveat": "Keep any illustrative plan labeled until the two cues are in the edit."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "sound",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 34,
+        "w": 79,
+        "h": 55
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 55,
+        "placeholder": "Describe the sound that stops and the exact moment it stops.",
+        "example": "Hold the pump until the valve shuts.",
+        "caveat": "Keep the cutoff within the intended or recorded scene."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "cut-edge",
+      "box": {
+        "x": 94,
+        "y": 32,
+        "w": 1,
+        "h": 14
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "residual-cue",
+      "beat": "sound-residual",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 102,
+        "y": 34,
+        "w": 82,
+        "h": 60
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 28,
+        "placeholder": "Name the cue that stays audible.",
+        "example": "After the pump cuts, water still taps against the grate.",
+        "caveat": "Give the sound source you can actually hear or a clearly labeled plan. Avoid inventing what follows in an existing edit."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the supplied cutoff and surviving cue in distinct editable fields. The shorter mark belongs at the transition.",
+    "arrangements": [
+      {
+        "id": "remainder-beside-cut",
+        "name": "Cutoff beside what remains",
+        "why": "Read the cutoff at the left and the surviving detail on a neighboring line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 15,
+              "y": 11,
+              "w": 161,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 15,
+              "y": 33,
+              "w": 69,
+              "h": 55
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 92,
+              "y": 31,
+              "w": 1,
+              "h": 20
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 100,
+              "y": 33,
+              "w": 84,
+              "h": 61
+            }
+          }
+        ]
+      },
+      {
+        "id": "cut-in-one-line",
+        "name": "The cutoff above the surviving detail",
+        "why": "Place the defining cutoff over the width, then hold a separate open row for the audible detail.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 173,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 162,
+              "h": 29
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 22,
+              "h": 1
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 159,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-residual-at-entry",
+        "name": "A broad reading field for the surviving cue",
+        "why": "Give the named detail the broad lower position and leave the cutoff ready to read just before it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 15,
+              "y": 11,
+              "w": 157,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 15,
+              "y": 30,
+              "w": 159,
+              "h": 33
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 15,
+              "y": 66,
+              "w": 21,
+              "h": 1
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 26,
+              "y": 72,
+              "w": 144,
+              "h": 31
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-cue-pair",
+        "name": "Two cues in an inset column",
+        "why": "Keep both original cues in one column with a short transition mark.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 24,
+              "y": 14,
+              "w": 152,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 24,
+              "y": 33,
+              "w": 130,
+              "h": 29
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 24,
+              "y": 65,
+              "w": 17,
+              "h": 1
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 24,
+              "y": 70,
+              "w": 143,
+              "h": 33
+            }
+          }
+        ]
+      },
+      {
+        "id": "residual-crosses-the-gutter",
+        "name": "Cutoff and residual in a low band",
+        "why": "Keep the two cue texts together below the heading, with one short interval between them.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 174,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 88,
+              "h": 49
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 103,
+              "y": 47,
+              "w": 1,
+              "h": 21
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 111,
+              "y": 49,
+              "w": 72,
+              "h": 53
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-room-two-cues",
+        "name": "A narrow cutoff with a wider surviving cue",
+        "why": "Make the earlier cue a small inset and use the main reading space for a precise remaining sound.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 170,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 67,
+              "h": 50
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 80,
+              "y": 33,
+              "w": 1,
+              "h": 16
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 88,
+              "y": 35,
+              "w": 96,
+              "h": 59
+            }
+          }
+        ]
+      },
+      {
+        "id": "quiet-cue-at-the-foot",
+        "name": "Hold the surviving sound in a wide final line",
+        "why": "Begin with the exact cut, then use the wide lower margin for what the audience can keep hearing.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 171,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 30,
+              "w": 147,
+              "h": 38
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 18,
+              "y": 71,
+              "w": 23,
+              "h": 1
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 18,
+              "y": 76,
+              "w": 156,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "cutoff-and-residual-in-two-rows",
+        "name": "Two cue lines at the same left return",
+        "why": "Use two rows when the written conditions for the cutoff need a longer line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 175,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 172,
+              "h": 28
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 15,
+              "h": 1
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 126,
+              "h": 35
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-cut-and-a-diagonal-return",
+        "name": "The surviving cue follows on a diagonal return",
+        "why": "Keep the earlier cue high and give the surviving detail a second reading edge below it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 166,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 77,
+              "h": 68
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 89,
+              "y": 63,
+              "w": 1,
+              "h": 15
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 98,
+              "y": 67,
+              "w": 86,
+              "h": 37
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-cues-near-the-outer-edge",
+        "name": "The cut and the remaining sound in one right column",
+        "why": "Keep the complete sound instruction on one steady column at the outer reading edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 63,
+              "y": 15,
+              "w": 121,
+              "h": 15
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 63,
+              "y": 34,
+              "w": 121,
+              "h": 27
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 63,
+              "y": 64,
+              "w": 19,
+              "h": 1
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 63,
+              "y": 69,
+              "w": 121,
+              "h": 34
+            }
+          }
+        ]
+      },
+      {
+        "id": "cue-heading-in-the-margin",
+        "name": "Sound note with a quiet title margin",
+        "why": "Put both cue statements on a broad shared return while the heading stays in the margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 45,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 63,
+              "y": 19,
+              "w": 118,
+              "h": 33
+            }
+          },
+          {
+            "id": "cut-edge",
+            "box": {
+              "x": 63,
+              "y": 55,
+              "w": 17,
+              "h": 1
+            }
+          },
+          {
+            "id": "residual-cue",
+            "box": {
+              "x": 63,
+              "y": 61,
+              "w": 118,
+              "h": 41
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

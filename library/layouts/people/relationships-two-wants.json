@@ -6,7 +6,7 @@
   "purpose": "Follow one continuous account of how a relationship shapes a decision.",
   "rationale": {
     "beat": "Each person’s aim changes what the other can do next.",
-    "why_this_composition": "A standing heading gives way to a single prose measure. The choices and their consequences stay together in one reading.",
+    "why_this_composition": "A question gets the left field and puts the reader in the position of waiting. The prose arrives lower and across the seam as an uninterrupted account.",
     "use_when": "Use when the writer describes a relationship as a continuous account.",
     "avoid_when": "Use paired fields when the writer gives the two people independent positions.",
     "pairs_with": [
@@ -37,30 +37,42 @@
   "tags": [
     "people"
   ],
-  "soul": "The two people’s choices stay in one reading column, through the change between them.",
+  "soul": "The question waits on the near side of the break. The choices that follow belong together on the other side.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
-        "x": 39,
-        "y": 23,
-        "w": 106,
-        "h": 11
+        "x": 8,
+        "y": 19,
+        "w": 104,
+        "h": 28
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 8,
+        "maxWords": 4,
         "placeholder": "Relationships",
         "example": "Relationships",
         "caveat": "Use the page title to tell the reader what follows."
       }
+    },
+    {
+      "type": "shape",
+      "id": "answer-entry",
+      "box": {
+        "x": 80,
+        "y": 44,
+        "w": 37,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "accent"
     },
     {
       "type": "text",
@@ -69,10 +81,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 39,
-        "y": 35,
-        "w": 103,
-        "h": 65
+        "x": 80,
+        "y": 49,
+        "w": 104,
+        "h": 53
       },
       "align": "left",
       "anchor": "top",
@@ -86,7 +98,7 @@
     }
   ],
   "axes": {
-    "rule": "Keep each paragraph on the same left reading edge, with the title close to the first line.",
+    "rule": "Give the question and the account different entry points. The account keeps its own continuous measure.",
     "arrangements": [
       {
         "id": "two-edges",
@@ -99,16 +111,25 @@
               "x": 83,
               "y": 12,
               "w": 101,
-              "h": 17
+              "h": 19
+            }
+          },
+          {
+            "id": "answer-entry",
+            "box": {
+              "x": 83,
+              "y": 32,
+              "w": 37,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 83,
-              "y": 34,
+              "y": 35,
               "w": 101,
-              "h": 69
+              "h": 68
             }
           }
         ]
@@ -124,16 +145,25 @@
               "x": 8,
               "y": 11,
               "w": 174,
-              "h": 17
+              "h": 20
+            }
+          },
+          {
+            "id": "answer-entry",
+            "box": {
+              "x": 8,
+              "y": 37,
+              "w": 61,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 35,
+              "y": 42,
               "w": 174,
-              "h": 65
+              "h": 58
             }
           }
         ]
@@ -147,20 +177,29 @@
             "id": "page-heading",
             "box": {
               "x": 13,
-              "y": 49,
-              "w": 47,
-              "h": 13
+              "y": 23,
+              "w": 57,
+              "h": 29
             },
             "align": "left",
             "anchor": "top"
           },
           {
+            "id": "answer-entry",
+            "box": {
+              "x": 75,
+              "y": 40,
+              "w": 31,
+              "h": 1
+            }
+          },
+          {
             "id": "main-copy",
             "box": {
-              "x": 67,
-              "y": 49,
-              "w": 112,
-              "h": 55
+              "x": 75,
+              "y": 46,
+              "w": 104,
+              "h": 58
             },
             "anchor": "top",
             "align": "left"
@@ -176,18 +215,27 @@
             "id": "page-heading",
             "box": {
               "x": 15,
-              "y": 36,
+              "y": 20,
               "w": 135,
-              "h": 14
+              "h": 20
+            }
+          },
+          {
+            "id": "answer-entry",
+            "box": {
+              "x": 15,
+              "y": 46,
+              "w": 26,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 15,
-              "y": 50,
+              "y": 51,
               "w": 135,
-              "h": 53
+              "h": 52
             },
             "anchor": "top"
           }
@@ -201,19 +249,28 @@
           {
             "id": "page-heading",
             "box": {
-              "x": 62,
-              "y": 9,
+              "x": 61,
+              "y": 8,
               "w": 118,
-              "h": 11
+              "h": 18
+            }
+          },
+          {
+            "id": "answer-entry",
+            "box": {
+              "x": 26,
+              "y": 33,
+              "w": 39,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 62,
-              "y": 22,
-              "w": 110,
-              "h": 76
+              "x": 26,
+              "y": 37,
+              "w": 141,
+              "h": 64
             },
             "anchor": "top"
           }
@@ -228,16 +285,25 @@
             "id": "page-heading",
             "box": {
               "x": 48,
-              "y": 33,
+              "y": 27,
               "w": 134,
-              "h": 17
+              "h": 20
+            }
+          },
+          {
+            "id": "answer-entry",
+            "box": {
+              "x": 48,
+              "y": 51,
+              "w": 54,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 48,
-              "y": 54,
+              "y": 55,
               "w": 134,
               "h": 49
             }
@@ -253,18 +319,27 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 47,
+              "y": 42,
               "w": 150,
-              "h": 15
+              "h": 20
+            }
+          },
+          {
+            "id": "answer-entry",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 29,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 64,
+              "y": 68,
               "w": 150,
-              "h": 40
+              "h": 38
             }
           }
         ]

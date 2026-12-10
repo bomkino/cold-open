@@ -5631,11 +5631,11 @@
       "id": "master-look-design-at-arm-length-material-from-set",
       "film": "generic",
       "beat": "visual",
-      "ratio": 1,
+      "ratio": 2.39,
       "layout": "look-design-at-arm-length",
       "slot": "material-from-set",
       "use": "master",
-      "prompt": "One original fictional film still at 1:1, edge to edge. 65 mm square from straight on at the same winter post room. Show where one worn brass slot meets a yellowed primer repair on the flour-white sash, with the dark gap and dry paint texture in diffuse window light. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
+      "prompt": "One original fictional film still at 2.39:1, edge to edge. A straight-on view of the same winter post room with both details within one wide frame. Keep the worn brass slot on one side and the pale primer repair on the flour-white sash beside it, with breathing room around the dark gap. Diffuse window light shows the dry paint and worn brass. No typography, readable text, labels, logos or identifiable real people. Keep known neutral surfaces clean and any warmth local to the light or material. Avoid an overall yellow or amber tint.",
       "notes": "Stand-in for this master slot."
     },
     {

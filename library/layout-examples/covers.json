@@ -172,7 +172,7 @@
       },
       "script-moment": {
         "block": "raw-story",
-        "text": "Mara counts four towels on the bench. Ludo sits on the starting block.\n\nLUDO\nI can wait.\n\nMara takes the padlock off the ladder."
+        "text": "Mara counts four towels on the bench.\nLudo sits on the starting block.\n\n                          LUDO\n                  I can wait.\n\nMara takes the padlock off the ladder."
       },
       "film-title": {
         "block": "raw-title"

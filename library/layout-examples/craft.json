@@ -128,7 +128,16 @@
     "sample": "the-tide-has-a-timetable",
     "copy": {
       "main-copy": {
-        "text": "The tide changes what the bench looks onto. Exposed mud comes into view beside the post when the water drops."
+        "text": "The tide changes what the bench looks onto."
+      },
+      "visual-a-caption": {
+        "text": "Low water. Mud around the landing post."
+      },
+      "visual-b-caption": {
+        "text": "High water. Open water beyond the rail."
+      },
+      "visual-qualifier": {
+        "text": "Illustrative studies from different viewpoints."
       }
     },
     "pictures": {
@@ -520,6 +529,21 @@
       "main-copy": {
         "block": "sound",
         "text": "Save the quiet after the pump for the instant when the room has its full number of people."
+      }
+    },
+    "pictures": {}
+  },
+  "voice-what-stays-audible": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": {
+        "text": "Illustrative sound plan"
+      },
+      "main-copy": {
+        "block": "raw-sound"
+      },
+      "residual-cue": {
+        "text": "After the pump cuts,\nwater still taps against the grate."
       }
     },
     "pictures": {}

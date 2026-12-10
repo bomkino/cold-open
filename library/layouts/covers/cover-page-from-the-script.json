@@ -6,7 +6,7 @@
   "purpose": "Give the reader a complete small scene before putting a name on the work.",
   "rationale": {
     "beat": "Give the reader a complete small scene before putting a name on the work.",
-    "why_this_composition": "A readable block with a slug and a short script extract begins at the top left. The title makes a hard cut into the opposite lower corner.",
+    "why_this_composition": "Open with the scene heading and action. An inset reply leaves room before the final action, then the title lands on a separate line of sight.",
     "use_when": "A short scene contains one clear dramatic move that reads on its own.",
     "avoid_when": "A page of the script would have to shrink to fit, or its last line only works with missing setup.",
     "pairs_with": [
@@ -17,7 +17,8 @@
     "teaches": "Use one complete move from the script, include its original heading, and keep authored line breaks.",
     "precedent": [
       "Studio precedents: Structure and copy",
-      "Original cover concept: A page from the script"
+      "Original cover concept: A page from the script",
+      "https://www.oscars.org/sites/oscars/files/scriptsample.pdf#page=2"
     ]
   },
   "deckTypes": [
@@ -40,7 +41,7 @@
     "type-only",
     "copy-gated"
   ],
-  "soul": "A real line of action gets to stop before the film tells the reader its name.",
+  "soul": "The voice moves off the action’s edge for “I can wait.” The padlock comes back at the first edge before the film has a name.",
   "background": "paper",
   "layers": [
     {
@@ -51,9 +52,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 8,
-        "w": 94,
-        "h": 9
+        "y": 12,
+        "w": 112,
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
@@ -73,9 +74,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 18,
-        "w": 88,
-        "h": 48
+        "y": 24,
+        "w": 105,
+        "h": 45
       },
       "align": "left",
       "anchor": "top",
@@ -83,8 +84,8 @@
         "minWords": 6,
         "maxWords": 38,
         "placeholder": "Paste one short script moment",
-        "example": "Mara counts four towels on the bench.\nLudo sits on the starting block.\n\nLUDO\nI can wait.",
-        "caveat": "Keep the action, speaker cues, and dialogue in the supplied order with their original indents. Choose an excerpt that ends after a clear action or reply."
+        "example": "Mara counts four towels on the bench.\nLudo sits on the starting block.\n\n                          LUDO\n                  I can wait.\n\nMara takes the padlock off the ladder.",
+        "caveat": "Keep the actions, speaker cues, and dialogue in order. Preserve the reply’s indent and leave room around it when the passage calls for a pause."
       }
     },
     {
@@ -94,10 +95,10 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 50,
-        "y": 71,
-        "w": 134,
-        "h": 29
+        "x": 52,
+        "y": 73,
+        "w": 132,
+        "h": 27
       },
       "align": "right",
       "anchor": "bottom",
@@ -111,262 +112,282 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Keep the scene heading and excerpt flush left on the same edge. Preserve the action, speaker cues, dialogue, and authored indents. Give the film title a separate field after the scene.",
+    "rule": "Keep the supplied scene in reading order. Retain its action and dialogue indents, and let the title arrive after the last action.",
     "arrangements": [
       {
         "id": "scene-and-title-on-one-axis",
-        "name": "The excerpt across from the name",
-        "why": "Keep the script reading down the left field while a large title occupies the separate right half.",
+        "name": "A centered title under an inset scene",
+        "why": "Give the last action time to read before the title centers along the foot.",
         "layers": [
           {
             "id": "scene-slug",
             "box": {
-              "x": 8,
-              "y": 16,
-              "w": 80,
-              "h": 9
+              "x": 66,
+              "y": 10,
+              "w": 117,
+              "h": 8
             }
           },
           {
             "id": "script-moment",
             "box": {
-              "x": 8,
-              "y": 26,
-              "w": 80,
-              "h": 67
+              "x": 66,
+              "y": 21,
+              "w": 114,
+              "h": 48
             }
           },
           {
             "id": "film-title",
             "box": {
-              "x": 94,
-              "y": 21,
-              "w": 90,
-              "h": 70
+              "x": 28,
+              "y": 73,
+              "w": 156,
+              "h": 26
             },
-            "align": "left",
-            "anchor": "center"
+            "align": "center"
           }
         ]
       },
       {
         "id": "full-scene-before-cut",
-        "name": "The excerpt above the cut",
-        "why": "Give the scene a wider center field. Begin the title on the far left below it to make the transition visible.",
+        "name": "A wider action field before the cut",
+        "why": "Give the action a longer line before the title centers along the foot.",
         "layers": [
           {
             "id": "scene-slug",
             "box": {
-              "x": 53,
+              "x": 8,
               "y": 8,
-              "w": 105,
-              "h": 9
+              "w": 124,
+              "h": 8
             }
           },
           {
             "id": "script-moment",
             "box": {
-              "x": 53,
+              "x": 8,
               "y": 19,
-              "w": 105,
-              "h": 50
+              "w": 135,
+              "h": 49
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 74,
+              "y": 73,
               "w": 176,
-              "h": 26
+              "h": 27
             },
-            "align": "left",
-            "anchor": "bottom"
+            "align": "center"
           }
         ]
       },
       {
         "id": "two-reading-speeds",
-        "name": "The name opposite the reading start",
-        "why": "Read the slug, action, and dialogue on one edge in the upper-right field. Let the title end short of that edge after a clear pause.",
+        "name": "An inset scene above the title",
+        "why": "Let the first action live in an inset while the name returns to the outside margin.",
         "layers": [
           {
             "id": "scene-slug",
             "box": {
-              "x": 77,
-              "y": 8,
-              "w": 107,
-              "h": 9
+              "x": 30,
+              "y": 10,
+              "w": 128,
+              "h": 8
             }
           },
           {
             "id": "script-moment",
             "box": {
-              "x": 77,
-              "y": 19,
+              "x": 30,
+              "y": 22,
               "w": 107,
-              "h": 45
+              "h": 46
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 67,
-              "w": 126,
-              "h": 33
+              "y": 73,
+              "w": 174,
+              "h": 27
             },
-            "align": "right",
-            "anchor": "bottom"
+            "align": "left"
           }
         ]
       },
       {
         "id": "one-reading-edge-after-the-scene",
-        "name": "The cut along one reading edge",
-        "why": "Read a compact scene down a wide measure and let the title start on its exact edge after a clear gap.",
+        "name": "The scene leads from the far edge",
+        "why": "Seat the excerpt in the right reading field and let the title land low on the left.",
         "layers": [
           {
             "id": "scene-slug",
             "box": {
-              "x": 8,
-              "y": 13,
-              "w": 132,
-              "h": 9
+              "x": 85,
+              "y": 12,
+              "w": 99,
+              "h": 8
             }
           },
           {
             "id": "script-moment",
             "box": {
-              "x": 8,
+              "x": 85,
               "y": 25,
-              "w": 140,
-              "h": 41
+              "w": 98,
+              "h": 44
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 70,
-              "w": 176,
-              "h": 30
+              "y": 73,
+              "w": 165,
+              "h": 27
             },
-            "align": "left",
-            "anchor": "center"
+            "align": "left"
           }
         ]
       },
       {
         "id": "script-low-before-the-name",
-        "name": "A late scene and a late title",
-        "why": "Bring the scene in after a short silence. Set the film title to its right near the last line of the excerpt.",
+        "name": "Lower action, short cut to title",
+        "why": "Leave an open upper margin for a scene that should take longer to come into view.",
         "layers": [
           {
             "id": "scene-slug",
             "box": {
               "x": 8,
-              "y": 34,
-              "w": 90,
-              "h": 9
+              "y": 24,
+              "w": 125,
+              "h": 8
             }
           },
           {
             "id": "script-moment",
             "box": {
               "x": 8,
-              "y": 46,
-              "w": 84,
-              "h": 55
+              "y": 35,
+              "w": 118,
+              "h": 37
             }
           },
           {
             "id": "film-title",
             "box": {
-              "x": 94,
-              "y": 43,
-              "w": 90,
-              "h": 57
-            },
-            "align": "left",
-            "anchor": "bottom"
+              "x": 38,
+              "y": 74,
+              "w": 146,
+              "h": 26
+            }
           }
         ]
       },
       {
         "id": "scene-in-a-central-field",
-        "name": "The scene before a centered title",
-        "why": "Keep the script flush left in a single inset reading field. Let the title meet the center of that field after the last action.",
+        "name": "A held scene near the middle",
+        "why": "Use an inset reading start and keep the last action clear of the later title.",
         "layers": [
           {
             "id": "scene-slug",
             "box": {
-              "x": 36,
-              "y": 18,
-              "w": 120,
-              "h": 9
+              "x": 44,
+              "y": 9,
+              "w": 121,
+              "h": 8
             }
           },
           {
             "id": "script-moment",
             "box": {
-              "x": 36,
-              "y": 30,
-              "w": 120,
-              "h": 43
+              "x": 44,
+              "y": 21,
+              "w": 111,
+              "h": 47
             }
           },
           {
             "id": "film-title",
             "box": {
-              "x": 8,
-              "y": 77,
-              "w": 176,
-              "h": 26
-            },
-            "align": "center",
-            "anchor": "center"
+              "x": 58,
+              "y": 73,
+              "w": 126,
+              "h": 27
+            }
           }
         ]
       },
       {
         "id": "a-small-scene-and-a-wide-name",
-        "name": "A small scene before a wide name",
-        "why": "Hold the short excerpt close to its left edge. Open the line measure across the page when the full title is ready to appear.",
+        "name": "A narrow scene and a wide name",
+        "why": "Place a compact scene against the right margin to set off a long title across the full foot.",
         "layers": [
           {
             "id": "scene-slug",
             "box": {
-              "x": 26,
+              "x": 97,
               "y": 8,
-              "w": 90,
-              "h": 9
+              "w": 86,
+              "h": 8
             }
           },
           {
             "id": "script-moment",
             "box": {
-              "x": 26,
+              "x": 97,
               "y": 20,
-              "w": 96,
-              "h": 38
+              "w": 87,
+              "h": 47
             }
           },
           {
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 62,
+              "y": 71,
               "w": 176,
-              "h": 38
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-cue-holds-the-page",
+        "name": "The scene and title share a low inset",
+        "why": "Let the pause hold the middle of the page while a long title reads down the same inset.",
+        "layers": [
+          {
+            "id": "scene-slug",
+            "box": {
+              "x": 48,
+              "y": 17,
+              "w": 122,
+              "h": 8
+            }
+          },
+          {
+            "id": "script-moment",
+            "box": {
+              "x": 48,
+              "y": 28,
+              "w": 115,
+              "h": 44
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 48,
+              "y": 75,
+              "w": 136,
+              "h": 25
             },
-            "align": "center",
-            "anchor": "center"
+            "align": "left"
           }
         ]
       }

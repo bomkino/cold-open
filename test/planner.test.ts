@@ -492,6 +492,64 @@ test('artistic approach stays with the documentary method across continuation pa
   checkCopy(plan, blocks);
 });
 
+test('a cut and a continuing sound get separate fields when both are supplied', () => {
+  const answers = { ...defaults, deckType: 'lookbook' as const };
+  const options = { recipe: recipe(answers.deckType), pictureBudget: 0 };
+  const quiet = 'Title: The shelter\n\nSound: Cut the pump when the valve shuts.';
+  const plain = copyIn(quiet).blocks;
+  const plainPlan = planDeck(answers, plain, bank, options);
+  assert.ok(plainPlan.pages.every(({ masterId }) => masterId !== 'voice-what-stays-audible'));
+  checkCopy(plainPlan, plain);
+
+  const complete = copyIn(`${quiet}\n\nWhat stays audible: Water still taps the grate.`).blocks;
+  const plan = planDeck(answers, complete, bank, options);
+  const sound = plan.pages.find(({ beat }) => beat === 'sound');
+  assert.equal(sound?.masterId, 'voice-what-stays-audible');
+  assert.equal(sound?.copy['residual-cue'].text, 'Water still taps the grate.');
+  checkCopy(plan, complete);
+});
+
+test('two supplied still captions travel with the visual comparison', () => {
+  const blocks = copyIn([
+    'Title: At the Landing',
+    'Visual approach: Compare what the bench looks onto in different water.',
+    'First still caption: Low water. Mud beside the post.',
+    'Second still caption: High water. Water beyond the rail.',
+    'Still comparison source: Illustrative studies from two viewpoints.',
+  ].join('\n\n')).blocks;
+  const answers = { ...defaults, deckType: 'lookbook' as const, hasStills: true };
+  const options = { recipe: recipe(answers.deckType), pictureBudget: 2 };
+  const plan = planDeck(answers, blocks, bank, options);
+  const visual = plan.pages.find(({ beat }) => beat === 'visual');
+  assert.equal(visual?.masterId, 'look-contact-pair');
+  assert.equal(visual?.copy['visual-a-caption'].text, 'Low water. Mud beside the post.');
+  assert.equal(visual?.copy['visual-b-caption'].text, 'High water. Water beyond the rail.');
+  assert.equal(visual?.copy['visual-qualifier'].text, 'Illustrative studies from two viewpoints.');
+  checkCopy(plan, blocks);
+
+  const ordinary = planDeck(answers, blocks.slice(0, 2), bank, options);
+  assert.ok(ordinary.pages.find(({ beat }) => beat === 'cover')?.layout?.layers.some(({ type }) => type === 'image'));
+});
+
+test('opening format can carry the supplied runtime and stage as editable facts', () => {
+  const blocks = copyIn([
+    'Title: At the Landing',
+    'Facts: Narrative feature',
+    'Opening runtime: 104 min',
+    'Opening production stage: Second draft',
+    'Opening genre: Thriller',
+    'Opening budget context: Independent',
+    'Opening locations: Tunnel and toll booth.',
+  ].join('\n\n')).blocks;
+  const answers = { ...defaults, deckType: 'feature' as const };
+  const plan = planDeck(answers, blocks, bank, { recipe: recipe(answers.deckType), pictureBudget: 0 });
+  const facts = plan.pages.find(({ beat }) => beat === 'facts');
+  assert.equal(facts?.masterId, 'opening-format-up-front');
+  assert.equal(facts?.copy.runtime.text, '104 min');
+  assert.equal(facts?.copy['production-stage'].text, 'Second draft');
+  checkCopy(plan, blocks);
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;

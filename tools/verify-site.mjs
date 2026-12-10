@@ -371,6 +371,44 @@ try {
     observations.push({journey:'Artistic Approach keeps the whole filmmaking method across editable continuation pages',pages:continuation.length,words:readingText(method).split(' ').length});
     await approach.close();
 
+    const comparison = await newProof(corpus, 'captions and still order');
+    const stillNames = ['tide-witness-from-the-bench.jpg', 'detail-tide-bench-low.jpg'];
+    await comparison.goto(`${origin}/build/`, {waitUntil:'networkidle'});
+    await comparison.locator('#source-copy').fill([
+      'Title: At the Landing',
+      'Visual approach: Compare what the two positions show.',
+      'First still caption: From the shelter toward the road.',
+      'Second still caption: From the landing toward the mud.',
+      'Still comparison source: Illustrative studies from two viewpoints.',
+    ].join('\n\n'));
+    await comparison.locator('#sort-writing').press('Enter');
+    await comparison.locator('#assignments').waitFor({state:'visible'});
+    await comparison.locator('#deck-type').selectOption('lookbook');
+    await comparison.locator('#stills').selectOption('yes');
+    await comparison.locator('#pictures').setInputFiles(stillNames.map((name) => `library/images/the-tide-has-a-timetable/${name}`));
+    await comparison.getByText('2 pictures ready.', {exact:true}).waitFor();
+    await comparison.getByRole('button',{name:/preview my deck/i}).press('Enter');
+    const stillPage = comparison.locator('#pages [data-layout^="look-contact-pair"]');
+    await stillPage.waitFor();
+    for (const [slot, index] of [['visual-a', 0], ['visual-b', 1]]) {
+      assert.equal(await stillPage.locator(`[data-layer="${slot}"] img`).getAttribute('alt'), stillNames[index]);
+    }
+    assert.match(await stillPage.locator('[data-layer="visual-a-caption"]').textContent(), /shelter toward the road/u);
+    assert.match(await stillPage.locator('[data-layer="visual-b-caption"]').textContent(), /landing toward the mud/u);
+    const stillPageNumber = await stillPage.evaluate((slide) => [...document.querySelectorAll('#pages .co-slide')].indexOf(slide) + 1);
+    const awaitingComparison = comparison.waitForEvent('download');
+    await comparison.locator('#pptx').press('Enter');
+    const comparisonFile = `${artifact}/captioned-visual-comparison.pptx`;
+    await (await awaitingComparison).saveAs(comparisonFile);
+    await exec('unzip', ['-tqq', comparisonFile]);
+    const { stdout: comparisonXml } = await exec('unzip', ['-p', comparisonFile, `ppt/slides/slide${stillPageNumber}.xml`]);
+    assert.ok(comparisonXml.includes(`name="visual-a" descr="${stillNames[0]}"`));
+    assert.ok(comparisonXml.includes(`name="visual-b" descr="${stillNames[1]}"`));
+    assert.match(comparisonXml, /shelter toward the road/u);
+    assert.match(comparisonXml, /landing toward the mud/u);
+    observations.push({journey:'A captioned visual comparison keeps the two differently shaped uploads in supplied order through PowerPoint export'});
+    await comparison.close();
+
     const treatment = await newProof(corpus, 'music treatment export');
     await treatment.goto(`${origin}/build/`, {waitUntil:'networkidle'});
     await treatment.locator('#source-copy').fill([

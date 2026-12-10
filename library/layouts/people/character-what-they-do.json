@@ -6,7 +6,7 @@
   "purpose": "Introduce one person or two connected people through what they actually do.",
   "rationale": {
     "beat": "The reader can picture a person making a choice or carrying out a habit.",
-    "why_this_composition": "A stepped color field brings the prose into view and leaves room around it, like watching someone enter a room and take up a position. The whole portrait reads in one column, so a second person can enter the same paragraph at the point the writer chose.",
+    "why_this_composition": "A single open color field gives a named person and their action a place to stand. The continuous measure leaves room for the small act or object that follows.",
     "use_when": "Use when a single portrait gives one or two people a specific habit, task or decision.",
     "avoid_when": "Use a cast or relationship page when the reader needs to keep track of several separate biographies or a whole network of people.",
     "pairs_with": [
@@ -39,29 +39,17 @@
     "people",
     "character"
   ],
-  "soul": "The introduction arrives in the time it takes to watch someone do an ordinary thing.",
+  "soul": "The introduction lets one ordinary act lead to the detail a viewer can remember.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
       "id": "reading-field",
       "box": {
-        "x": 15,
-        "y": 20,
-        "w": 151,
-        "h": 72
-      },
-      "color": "accent",
-      "shape": "rect"
-    },
-    {
-      "type": "shape",
-      "id": "field-step",
-      "box": {
-        "x": 108,
-        "y": 50,
-        "w": 84,
-        "h": 58
+        "x": 0,
+        "y": 22,
+        "w": 159,
+        "h": 76
       },
       "color": "accent",
       "shape": "rect"
@@ -73,13 +61,13 @@
       "role": "subtitle",
       "color": "accent-ink",
       "box": {
-        "x": 32,
-        "y": 27,
-        "w": 96,
+        "x": 16,
+        "y": 38,
+        "w": 112,
         "h": 56
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 72,
@@ -90,12 +78,12 @@
     }
   ],
   "axes": {
-    "rule": "Keep the portrait together in its reading field. Step one edge of the color to change where the reader meets the action.",
+    "rule": "Keep the person and the action within one color field. Use the edge and the amount of room around the note to change when the reader meets the person.",
     "arrangements": [
       {
         "id": "start-in-the-work",
         "name": "Enter on the action",
-        "why": "Open on a short stretch of color from the upper left. Set the prose close to that entry for a person already at work.",
+        "why": "Open on a field of color from the upper left. Set the prose close to that entry for a person already at work.",
         "layers": [
           {
             "id": "reading-field",
@@ -104,15 +92,6 @@
               "y": 0,
               "w": 145,
               "h": 69
-            }
-          },
-          {
-            "id": "field-step",
-            "box": {
-              "x": 0,
-              "y": 55,
-              "w": 86,
-              "h": 37
             }
           },
           {
@@ -142,15 +121,6 @@
             }
           },
           {
-            "id": "field-step",
-            "box": {
-              "x": 109,
-              "y": 9,
-              "w": 83,
-              "h": 58
-            }
-          },
-          {
             "id": "main-copy",
             "box": {
               "x": 68,
@@ -174,15 +144,6 @@
               "y": 8,
               "w": 118,
               "h": 92
-            }
-          },
-          {
-            "id": "field-step",
-            "box": {
-              "x": 15,
-              "y": 39,
-              "w": 50,
-              "h": 32
             }
           },
           {
@@ -212,15 +173,6 @@
             }
           },
           {
-            "id": "field-step",
-            "box": {
-              "x": 0,
-              "y": 24,
-              "w": 80,
-              "h": 40
-            }
-          },
-          {
             "id": "main-copy",
             "box": {
               "x": 92,
@@ -244,15 +196,6 @@
               "y": 0,
               "w": 122,
               "h": 108
-            }
-          },
-          {
-            "id": "field-step",
-            "box": {
-              "x": 103,
-              "y": 36,
-              "w": 62,
-              "h": 38
             }
           },
           {
@@ -282,15 +225,6 @@
             }
           },
           {
-            "id": "field-step",
-            "box": {
-              "x": 59,
-              "y": 69,
-              "w": 75,
-              "h": 39
-            }
-          },
-          {
             "id": "main-copy",
             "box": {
               "x": 41,
@@ -305,7 +239,7 @@
       {
         "id": "wait-at-the-right",
         "name": "Let them reach the far side",
-        "why": "Keep the edge of the color to the right and bring the step in low. The person is introduced once the reader has crossed that space.",
+        "why": "Keep the edge of the color to the right and bring the edge in low. The person is introduced once the reader has crossed that space.",
         "layers": [
           {
             "id": "reading-field",
@@ -314,15 +248,6 @@
               "y": 0,
               "w": 118,
               "h": 108
-            }
-          },
-          {
-            "id": "field-step",
-            "box": {
-              "x": 32,
-              "y": 64,
-              "w": 62,
-              "h": 28
             }
           },
           {
@@ -349,15 +274,6 @@
               "y": 0,
               "w": 160,
               "h": 74
-            }
-          },
-          {
-            "id": "field-step",
-            "box": {
-              "x": 0,
-              "y": 39,
-              "w": 78,
-              "h": 47
             }
           },
           {

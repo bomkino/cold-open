@@ -3,17 +3,17 @@
   "family": "openers",
   "name": "A note from the maker",
   "beat": "creator-note",
-  "purpose": "Present the maker’s voice as a letter with a clear salutation and a single reading edge.",
+  "purpose": "Let a filmmaker’s concrete observation arrive before the intention behind it.",
   "rationale": {
     "beat": "Use when a personal stake helps the reader understand an unusual point of view.",
-    "why_this_composition": "A lifted salutation and a standing column share a left edge. The compact measure gives an intimate note more than one breath, with space for the letter to end.",
+    "why_this_composition": "The quiet section name sits in the margin. A standing measure begins lower on the page so a personal observation can turn into a filmmaking choice at its own pace.",
     "use_when": "Use when a personal stake helps the reader understand an unusual point of view.",
     "avoid_when": "Avoid repeating the synopsis in first person.",
     "pairs_with": [
       "logline-quiet",
       "synopsis-continuous"
     ],
-    "teaches": "A specific memory does more than a general statement of intent.",
+    "teaches": "Start with an observation you can picture. Use a paragraph break when the observation turns into an intention.",
     "precedent": [
       "original"
     ]
@@ -37,20 +37,20 @@
   "tags": [
     "openers"
   ],
-  "soul": "The blank after the maker’s last sentence reads like the end of a letter.",
+  "soul": "The open margin gives way to a personal observation, then the note makes room for what the filmmaker wants to do with it.",
   "background": "paper",
   "layers": [
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "display",
-      "color": "ink",
+      "role": "label",
+      "color": "ink-muted",
       "box": {
-        "x": 24,
-        "y": 14,
-        "w": 144,
-        "h": 15
+        "x": 22,
+        "y": 15,
+        "w": 110,
+        "h": 6
       },
       "align": "left",
       "anchor": "top",
@@ -59,7 +59,7 @@
         "maxWords": 8,
         "placeholder": "A note from the maker",
         "example": "A note from the maker",
-        "caveat": "Use the page title to tell the reader what follows."
+        "caveat": "Use a plain section name or a salutation the filmmaker supplied."
       }
     },
     {
@@ -69,10 +69,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 24,
-        "y": 32,
-        "w": 118,
-        "h": 65
+        "x": 30,
+        "y": 30,
+        "w": 110,
+        "h": 75
       },
       "align": "left",
       "anchor": "top",
@@ -81,116 +81,116 @@
         "maxWords": 118,
         "placeholder": "Describe the observation that made you want to tell this story.",
         "example": "Nobody at this pool says goodbye until the kickboards are put away.",
-        "caveat": "A specific memory does more than a general statement of intent."
+        "caveat": "Keep the full note in one reading field. Use a paragraph break where an observation becomes an intention."
       }
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "The note is always one reading column with a clear beginning and ending.",
+    "rule": "Keep the section name outside the main measure. Preserve the writer’s paragraphs in a single column.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Read the maker’s short personal note from the same edge as the logline.",
+        "name": "A wide reading edge",
+        "why": "Align the small section name with a wide note for longer continuous writing.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 20,
-              "w": 166,
-              "h": 15
-            }
+              "y": 14,
+              "w": 113,
+              "h": 6
+            },
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 38,
-              "w": 138,
-              "h": 66
-            }
+              "y": 28,
+              "w": 135,
+              "h": 76
+            },
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Bring a brief letter’s salutation and first sentence together in an inset, shared reading field.",
+        "name": "An inset reading page",
+        "why": "Move the first sentence in to give the observation a quieter first line.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 34,
-              "y": 20,
-              "w": 150,
-              "h": 19
+              "y": 10,
+              "w": 126,
+              "h": 6
             },
-            "anchor": "bottom"
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 34,
-              "y": 42,
-              "w": 105,
-              "h": 64
-            }
+              "x": 44,
+              "y": 23,
+              "w": 110,
+              "h": 82
+            },
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Heading in the margin",
-        "why": "Keep the section name visible beside the longer passage without interrupting its lines.",
+        "name": "The heading in the margin",
+        "why": "Give the quieter section name its own margin and leave the note uninterrupted.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 24,
-              "w": 62,
-              "h": 52
-            }
+              "x": 9,
+              "y": 25,
+              "w": 57,
+              "h": 7
+            },
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 76,
-              "y": 25,
-              "w": 108,
-              "h": 81
-            }
+              "x": 70,
+              "y": 19,
+              "w": 113,
+              "h": 85
+            },
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "a-note-after-the-pause",
-        "name": "A letter low on the page",
-        "why": "Keep the upper page clear before the note. The heading and first line arrive together at the foot on one edge.",
+        "name": "A late start",
+        "why": "Leave more space before the address and give longer sentences a wider measure below it.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 13,
-              "y": 26,
-              "w": 168,
-              "h": 22
+              "x": 15,
+              "y": 30,
+              "w": 140,
+              "h": 6
             },
-            "anchor": "bottom"
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 13,
-              "y": 51,
-              "w": 96,
-              "h": 54
+              "x": 25,
+              "y": 42,
+              "w": 132,
+              "h": 64
             },
             "anchor": "top"
           }
@@ -198,53 +198,109 @@
       },
       {
         "id": "a-note-with-a-standing-heading",
-        "name": "An inset letter under its heading",
-        "why": "Set the heading and the opening sentence on the same reading edge. Inset the complete letter as a page someone can read straight through.",
+        "name": "A note at the outer edge",
+        "why": "Inset the entire note toward the far side and let the quiet heading stand apart above it.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 66,
-              "y": 9,
-              "w": 117,
-              "h": 26
+              "x": 56,
+              "y": 10,
+              "w": 125,
+              "h": 7
             },
-            "anchor": "bottom"
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 66,
-              "y": 38,
-              "w": 117,
-              "h": 67
-            }
+              "x": 64,
+              "y": 20,
+              "w": 116,
+              "h": 84
+            },
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "one-letter-standing-measure",
-        "name": "One standing measure for the letter",
-        "why": "Use shorter lines of continuous reading when a longer letter needs the rhythm of a page from the writer’s notebook.",
+        "name": "One standing measure",
+        "why": "Set the note near the middle of the page to give the change of intention its own line rhythm.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 46,
-              "y": 8,
-              "w": 113,
-              "h": 26
+              "x": 33,
+              "y": 21,
+              "w": 118,
+              "h": 6
             },
-            "anchor": "bottom"
+            "anchor": "top"
           },
           {
             "id": "main-copy",
             "box": {
               "x": 46,
-              "y": 37,
+              "y": 32,
               "w": 110,
-              "h": 68
-            }
+              "h": 74
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "note-below-the-wide-margin",
+        "name": "An address below the open page",
+        "why": "Read a lower, compact address from the far side after a long top margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 58,
+              "y": 27,
+              "w": 124,
+              "h": 6
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 61,
+              "y": 39,
+              "w": 122,
+              "h": 67
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "note-near-the-open-edge",
+        "name": "An address close to the reader",
+        "why": "Begin near the left with the actual letter, allowing a small section name to sit above the far margin.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 143,
+              "y": 9,
+              "w": 41,
+              "h": 8
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 19,
+              "w": 124,
+              "h": 85
+            },
+            "anchor": "top"
           }
         ]
       }

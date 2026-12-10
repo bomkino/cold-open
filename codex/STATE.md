@@ -35,13 +35,15 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 | 2026-12-09 23:09:39 | Current Codex session | 5.4, 7 and 11 | Restored commands after runtime restart, confirmed cd864f8 and the working repairs, restarted the local heartbeat. |
 | 2026-12-10 01:58:59 | Current Codex session | Deep 11 | Resumed from the forty-golden checkpoint. Preserved continuous Impact and Budget pages alongside the more structured readings. |
 
+| 2026-12-10 02:27:39 | Current Codex session | Deep 11 | Workspace transport recovered at pushed checkpoint `c477fd8`. Restarted local heartbeat and the exact cull, Gallery, and golden checks for the staged second weakest-page batch. |
+
 ## Now
 
-- 5.4 and 12.1: The current cull keeps 1,723 of 9,590 proposals across 211 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and ten revised decision pages passed each six-line score. The latest browser proof selects continuous or structured Impact and Budget pages from the writing actually supplied.
+- 5.4 and 12.1: The current cull keeps 1,720 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review, ten revised decision pages, and eleven later source and reading pages passed each six-line score. The latest browser proof selects continuous or structured Impact and Budget pages from the writing actually supplied.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
-- Deep 3 through 10: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 213 Copy In rules, one-file contributor check, and 40 golden PNGs passed their native proofs. The current ten-page review identified a cropped wear ring, uncertain tide framing, and an unnamed quiet cue. Separate work covers the next read of those pages and the opening or people pages.
+- Deep 3 through 10: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 222 Copy In rules, one-file contributor check, and 40 golden PNGs passed their native proofs. The second weakest-page batch restores the visible wear ring, labels the separate tide viewpoints, and gives a surviving sound its own field when supplied.
 
 ## Phases
 
@@ -72,11 +74,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
   - [x] 40 palettes · [x] 30 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [x] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
-  - [x] recipes (9 + one-sheet) · [x] genre logic (20/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (205 Copy In and 152 genre decisions) · [x] share code · [x] paste test (found/misplaced/lost)
+  - [x] recipes (9 + one-sheet) · [x] genre logic (20/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (222 Copy In and 152 genre decisions) · [x] share code · [x] paste test (found/misplaced/lost)
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [x] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 355/240 · [x] finished sample deck picture review
+  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 359/240 · [x] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -89,27 +91,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [ ] clean clone · [ ] full matrix · [ ] privacy and license · [ ] accessibility · [ ] blind audit answered
 - [ ] **14. Morning report** (Sol)
   - [ ] codex/MORNING.md · [ ] handover · [ ] PR description
-- [ ] **Deep queue** (Section 8): items 1 through 10 complete. The bank reached the 200-master stretch. The variant count and 355 stills are moving toward the other stretch counts. Item 11 began with an independent ten-page ranking and native studies.
+- [ ] **Deep queue** (Section 8): items 1 through 10 complete. The bank reached the 200-master stretch. The variant count and 359 stills are moving toward the other stretch counts. Item 11 repeats independent weakest-page reviews, source checks, and native proofs.
 
 ## Tracks running
 
-*Which subagent is building what, the folders it owns, when it started.*
-
-- Sample builder: eight projects integrated. Phase 3 handed back.
-- Text fit builder: measured lines and Source Serif contextual-positioning repair integrated.
-- Cover designer: 24 cover concepts, Phase 5.2.
-- References: both scouts integrated. The public reference index has 115 entries and 14 synthesis moves.
-- Technical scout: five topic notes handed back; references folding pending.
-- Ideas: family and cover brief handed back in `codex/ideas/families.md`.
-- Writing builder: Phase 7 integrated, 3,840 planner answer combinations checked.
-- PowerPoint builder: browsers and office fixture verified; full-deck QA and visual parity still underway.
-- Canva builder: typed pure SDK adapter integrated. Runtime unverified.
-
-- Browser editor handed back nine routes and editable files for all eight samples.
-- Two designers delivered further family sets; reviewed evidence and fixes are landing.
-- Variant builder is improving actual composition changes after the first cull.
-- 355 generated stills in the manifest. Engine art selection respects the film, authored frame, aperture, and previous use. The checked library cap is 80 MB.
-- Covers, story and people, facts and application pages are being revised against the new print standard. A fresh critic is ranking the weakest across the bank.
+- The second weakest-page review covers the bell, tide comparison, sound, script cover, format, contents, relationship, character, tone, and the maker’s note. All source is staged for a fresh whole-bank check and a second independent reading.
+- The deployed example openings still hold their reviewed first five pages. Current gallery art has 359 original stills under the 80 MB cap. A scout is comparing remaining crop needs with the existing library before any new generation.
+- The 60-case PowerPoint matrix and nine-route browser suite passed at the last checkpoint. The Canva adapter is checked as source only.
 
 ## Evidence log
 
@@ -271,11 +259,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-10 02:16 UTC · Deep 1 and 11 · The documentary Artistic Approach kit retains seven arrangements and passed its six visual scores. Shared browser fit kept all 268 pasted words in four editable pages. A gallery opening brings eight films into the first set while preserving the family and deck filters. All 163 tests, 211 native gallery pages, 60 PowerPoint exports and nine routes at four widths passed. Full fit measured 3,353,310 metric boxes and 223,554 Chromium boxes with zero findings. [Artistic Approach and gallery](reviews/bank/artistic-approach.md)
 
+- 2026-12-10 02:32 UTC · Deep 11 · Eleven source and reading pages passed all independent scores. All 212 native Gallery renders, 166 tests, 60 editable PowerPoint exports, and 40 golden PNGs passed. The roomier relationship heading cleared all font pairs and sizes. Whole-bank fit measured 3,414,690 boxes and 227,646 Chromium boxes with zero findings. The browser downloaded the captioned visual comparison with both differently shaped uploads in supplied order and the same captions. [Source and reading](reviews/bank/source-and-reading.md)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `a32a586` at 02:14 UTC. In-account Canva and physical printing are unverified.
+- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `c477fd8` after the 02:27 UTC transport recovery. In-account Canva and physical printing are unverified.
 
 ## Left over
 

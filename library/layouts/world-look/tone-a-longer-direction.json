@@ -6,7 +6,7 @@
   "purpose": "Keep a fuller direction for the film’s tempo and behavior together as one continuous passage.",
   "rationale": {
     "beat": "The reader can follow the change in pace long enough to see an ordinary action in it.",
-    "why_this_composition": "A broad iris of paper opens in a dark field and holds the entire passage. Past the edge of the iris, the eye can rest before or after the reading.",
+    "why_this_composition": "One reading edge carries the direction into a physical gesture. A thin upright near the lower passage gives the eye a place to hold as the pace slows.",
     "use_when": "Use when it takes a few connected sentences to hear the pace or see how a moment should play.",
     "avoid_when": "Use the short tone page for a single quick direction. Give a full exchange its own scene page.",
     "pairs_with": [
@@ -16,8 +16,7 @@
     ],
     "teaches": "Give the reader somewhere to hear the rhythm change, such as a held gesture, a quicker exchange or a silence after a specific line.",
     "precedent": [
-      "TD-02",
-      "EG-10"
+      "codex/PRECEDENTS.md#look-and-taste"
     ]
   },
   "deckTypes": [
@@ -40,31 +39,19 @@
     "world-look",
     "tone"
   ],
-  "soul": "The words get one pool of light and stay in it until the direction is complete.",
-  "background": "ink",
+  "soul": "A quiet edge holds past the setup, long enough for the gesture that proves the pacing.",
+  "background": "paper",
   "layers": [
     {
       "type": "shape",
-      "id": "held-iris",
+      "id": "held-edge",
       "box": {
-        "x": 8,
-        "y": 3,
-        "w": 176,
-        "h": 102
+        "x": 11,
+        "y": 43,
+        "w": 1,
+        "h": 25
       },
-      "color": "paper",
-      "shape": "ellipse"
-    },
-    {
-      "type": "shape",
-      "id": "reading-surface",
-      "box": {
-        "x": 31,
-        "y": 20,
-        "w": 130,
-        "h": 68
-      },
-      "color": "paper",
+      "color": "rule",
       "shape": "rect"
     },
     {
@@ -74,13 +61,13 @@
       "role": "quote",
       "color": "ink",
       "box": {
-        "x": 31,
-        "y": 20,
-        "w": 130,
-        "h": 68
+        "x": 16,
+        "y": 23,
+        "w": 125,
+        "h": 79
       },
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "teaching": {
         "minWords": 19,
         "maxWords": 70,
@@ -91,293 +78,213 @@
     }
   ],
   "axes": {
-    "rule": "Move the iris with the pace of entry or release. Keep the full passage inside one reading surface.",
+    "rule": "Keep the setup and gesture in one reading field. Let the thin edge hold beside the moment that demonstrates the pace.",
     "arrangements": [
       {
         "id": "let-the-hold-fall-low",
-        "name": "Let the hold fall low",
-        "why": "Keep the top dark and leave the words in the low pool of light. Give the reader time to arrive at the passage.",
+        "name": "Hold the edge low",
+        "why": "Give both sentences a late start and keep the held edge with the gesture at the bottom.",
         "layers": [
           {
-            "id": "held-iris",
+            "id": "held-edge",
             "box": {
-              "x": 9,
-              "y": 12,
-              "w": 183,
-              "h": 96
-            }
-          },
-          {
-            "id": "reading-surface",
-            "box": {
-              "x": 37,
-              "y": 28,
-              "w": 127,
-              "h": 64
+              "x": 154,
+              "y": 58,
+              "w": 1,
+              "h": 38
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 37,
-              "y": 28,
-              "w": 127,
-              "h": 64
+              "x": 11,
+              "y": 30,
+              "w": 138,
+              "h": 75
             },
-            "anchor": "center",
-            "align": "left"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "open-on-the-gesture",
-        "name": "Open on the gesture",
-        "why": "Bring the iris straight in from the left and put the first line high in it. The direction starts before the reader has crossed the page.",
+        "name": "An early opening",
+        "why": "Begin high and leave a longer quiet stretch after the two sentences.",
         "layers": [
           {
-            "id": "held-iris",
+            "id": "held-edge",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 165,
-              "h": 108
-            }
-          },
-          {
-            "id": "reading-surface",
-            "box": {
-              "x": 19,
-              "y": 22,
-              "w": 127,
-              "h": 65
+              "x": 155,
+              "y": 37,
+              "w": 1,
+              "h": 37
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 19,
-              "y": 22,
+              "x": 18,
+              "y": 14,
               "w": 127,
-              "h": 65
+              "h": 82
             },
-            "anchor": "top",
-            "align": "left"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "linger-on-the-far-side",
-        "name": "Linger on the far side",
-        "why": "Move the opening to the far edge and keep the final line low. Use it when the description gives the last moment the most time.",
+        "name": "The gesture beside a left edge",
+        "why": "Inset the note from the left so the quiet edge stays immediately beside its second beat.",
         "layers": [
           {
-            "id": "held-iris",
+            "id": "held-edge",
             "box": {
-              "x": 26,
-              "y": 4,
-              "w": 166,
-              "h": 104
-            }
-          },
-          {
-            "id": "reading-surface",
-            "box": {
-              "x": 46,
-              "y": 24,
-              "w": 126,
-              "h": 64
+              "x": 40,
+              "y": 46,
+              "w": 1,
+              "h": 43
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 46,
-              "y": 24,
-              "w": 126,
-              "h": 64
+              "x": 49,
+              "y": 23,
+              "w": 133,
+              "h": 79
             },
-            "anchor": "bottom",
-            "align": "left"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "hold-one-sustained-center",
-        "name": "Hold one sustained center",
-        "why": "Open the iris to the full height and set the passage at the center. All the energy stays with the duration of the direction.",
+        "name": "A sustained read",
+        "why": "Hold a compact continuous direction at the center and let the edge steady its last lines.",
         "layers": [
           {
-            "id": "held-iris",
+            "id": "held-edge",
             "box": {
-              "x": 15,
-              "y": 0,
-              "w": 162,
-              "h": 108
-            }
-          },
-          {
-            "id": "reading-surface",
-            "box": {
-              "x": 33,
-              "y": 21,
-              "w": 126,
-              "h": 66
+              "x": 169,
+              "y": 47,
+              "w": 1,
+              "h": 32
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 33,
-              "y": 21,
-              "w": 126,
-              "h": 66
+              "x": 38,
+              "y": 17,
+              "w": 122,
+              "h": 85
             },
-            "anchor": "center",
-            "align": "center"
+            "anchor": "center"
           }
         ]
       },
       {
         "id": "give-the-cut-space",
-        "name": "Leave space after the line",
-        "why": "Put the passage in a shallow opening up high. The lower field stays dark after the direction ends.",
+        "name": "Quiet after the turn",
+        "why": "Bring the opening toward the left and let a short low edge hold after the action becomes clear.",
         "layers": [
           {
-            "id": "held-iris",
+            "id": "held-edge",
             "box": {
-              "x": 10,
-              "y": 0,
-              "w": 181,
-              "h": 94
-            }
-          },
-          {
-            "id": "reading-surface",
-            "box": {
-              "x": 36,
-              "y": 15,
-              "w": 129,
-              "h": 64
+              "x": 149,
+              "y": 57,
+              "w": 1,
+              "h": 22
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 36,
-              "y": 15,
-              "w": 129,
-              "h": 64
+              "x": 8,
+              "y": 20,
+              "w": 133,
+              "h": 78
             },
-            "anchor": "center",
-            "align": "left"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "stay-with-the-small-action",
-        "name": "Stay with the small action",
-        "why": "Use the tall opening on the left to set a more vertical measure. Keep watching one place while the right side stays in shadow.",
+        "name": "A full left edge",
+        "why": "Keep one unbroken rail alongside both parts of the longer direction.",
         "layers": [
           {
-            "id": "held-iris",
+            "id": "held-edge",
             "box": {
-              "x": 0,
-              "y": 0,
-              "w": 158,
-              "h": 108
-            }
-          },
-          {
-            "id": "reading-surface",
-            "box": {
-              "x": 16,
-              "y": 22,
-              "w": 125,
-              "h": 64
+              "x": 9,
+              "y": 17,
+              "w": 1,
+              "h": 73
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 16,
-              "y": 22,
-              "w": 125,
-              "h": 64
+              "x": 15,
+              "y": 19,
+              "w": 141,
+              "h": 83
             },
-            "anchor": "center",
-            "align": "left"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "wait-for-the-clear-view",
-        "name": "Wait for the clear view",
-        "why": "Let the reader cross the dark field before the text opens at the right. The height of the iris holds the full passage once it arrives.",
+        "name": "A held edge before the note",
+        "why": "Start to the right of the established edge and keep the full thought together below the opening space.",
         "layers": [
           {
-            "id": "held-iris",
+            "id": "held-edge",
             "box": {
-              "x": 34,
-              "y": 0,
-              "w": 158,
-              "h": 108
-            }
-          },
-          {
-            "id": "reading-surface",
-            "box": {
-              "x": 50,
-              "y": 22,
-              "w": 126,
-              "h": 64
+              "x": 43,
+              "y": 23,
+              "w": 1,
+              "h": 67
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 50,
-              "y": 22,
-              "w": 126,
-              "h": 64
+              "x": 52,
+              "y": 32,
+              "w": 133,
+              "h": 74
             },
-            "anchor": "center",
-            "align": "left"
+            "anchor": "top"
           }
         ]
       },
       {
         "id": "give-the-ending-a-breath",
-        "name": "Give the ending a long breath",
-        "why": "Stretch the opening across the lower page and leave the upper field quiet. The passage reads across the full closing beat.",
+        "name": "An edge below the gesture",
+        "why": "Open the measure, then place a short level edge underneath the area where the second beat settles.",
         "layers": [
           {
-            "id": "held-iris",
+            "id": "held-edge",
             "box": {
-              "x": 0,
-              "y": 13,
-              "w": 192,
-              "h": 95
-            }
-          },
-          {
-            "id": "reading-surface",
-            "box": {
-              "x": 28,
-              "y": 28,
-              "w": 136,
-              "h": 65
+              "x": 113,
+              "y": 91,
+              "w": 57,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 28,
-              "y": 28,
-              "w": 136,
-              "h": 65
+              "x": 17,
+              "y": 15,
+              "w": 153,
+              "h": 73
             },
-            "anchor": "center",
-            "align": "left"
+            "anchor": "top"
           }
         ]
       }

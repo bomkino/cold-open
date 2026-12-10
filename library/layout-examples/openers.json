@@ -14,7 +14,8 @@
     "sample": "the-second-first-course",
     "copy": {
       "main-copy": {
-        "block": "creator-note"
+        "block": "creator-note",
+        "text": "A hotel kitchen makes feelings visible because somebody can only pass you a hot plate if you put your hands in the right place.\n\nMake the romance happen in the instant there is room for two people to carry the same thing. Give them a reason to keep taking the work seriously after we know how happy they would be to see each other on their day off."
       }
     }
   },
@@ -69,7 +70,28 @@
     "sample": "a-voice-below-the-toll",
     "copy": {
       "format-and-status": {
-        "text": "Format: narrative feature.\nRuntime: 104 minutes.\nGenre: thriller.\nStage: second draft.\nBudget band: independent.\nLocations: a toll booth, the tunnel's operations room, and a river crossing."
+        "block": "raw-facts",
+        "text": "Feature"
+      },
+      "runtime": {
+        "block": "raw-facts",
+        "text": "104 min"
+      },
+      "production-stage": {
+        "block": "raw-facts",
+        "text": "second draft"
+      },
+      "genre": {
+        "block": "raw-facts",
+        "text": "thriller"
+      },
+      "budget-context": {
+        "block": "raw-facts",
+        "text": "independent"
+      },
+      "locations": {
+        "block": "raw-facts",
+        "text": "tunnel and toll booth."
       }
     }
   },

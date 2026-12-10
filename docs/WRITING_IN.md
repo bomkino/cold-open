@@ -30,6 +30,10 @@ Use **Lighting study A** and **Lighting study B** to describe what each frame sh
 
 Use **Shared sound cue** for the event two listeners hear. Use **First listening position** and **First listening note** to name the position and what can be heard there. Repeat with **Second listening position** and **Second listening note**.
 
+Use **Sound** for a cut or a passage that goes quiet. Use **What stays audible** when the writing names a sound that survives the cut. For a pair of visual studies, supply **First still caption** and **Second still caption** and upload the stills in that same order. **Still comparison source** gives the status or origin of both.
+
+Use **Facts** for the film’s format or for a single continuous note. You can also give **Opening runtime**, **Opening production stage**, **Opening genre**, **Opening budget context**, and **Opening locations** their own fields.
+
 Use **Previous work title**, **Previous work credit**, and **Previous work version** to identify the work you’re sending. Use **Previous work excerpt** for the scene cue or the exact time range in that version. Use **Previous work** to say what the reader should watch for.
 
 Use **Departure under review** to give two documentary accounts a common subject. Keep **First account** with **First account source** and **Second account** with **Second account source**. Use **Unresolved interval** to describe the gap that remains.
@@ -54,7 +58,7 @@ Use **Artistic Approach** to connect filming, listening, or editing choices with
 
 For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. Use **Comparisons** when the references read as one passage.
 
-Each choice and recipe page gives a reason. The current data contains 213 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 177 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 222 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 177 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

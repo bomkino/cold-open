@@ -1,18 +1,18 @@
 {
   "id": "look-contact-pair",
   "family": "world-look",
-  "name": "Two views of the same world",
+  "name": "Two views of one visual idea",
   "beat": "visual",
-  "purpose": "Matched apertures let the reader compare physical surfaces and light.",
+  "purpose": "Compare two intact views and name the visual decision they support.",
   "rationale": {
-    "beat": "Use when two concrete examples reveal one visual principle.",
-    "why_this_composition": "Matched apertures let the reader compare physical surfaces and light. The copy below names the exact thing they should notice.",
-    "use_when": "Use when two concrete examples reveal one visual principle.",
-    "avoid_when": "Avoid a matching grade on pictures that have nothing else in common.",
+    "beat": "Use two visible states or views to make one visual choice precise.",
+    "why_this_composition": "The visual idea and the two views keep one clear reading order. Each optional caption sits next to the frame it describes.",
+    "use_when": "Two views can support a specific change in light, texture, scale, or vantage.",
+    "avoid_when": "Use matched positions only when the source records that the camera was fixed.",
     "pairs_with": [
       "place-before-people"
     ],
-    "teaches": "Do not imply you own or will use either reference image.",
+    "teaches": "Label visible differences. Identify independent studies or illustrative images when the distinction affects how someone reads the pair.",
     "precedent": [
       "original"
     ]
@@ -34,9 +34,10 @@
     "night"
   ],
   "tags": [
-    "world-look"
+    "world-look",
+    "paired-pictures"
   ],
-  "soul": "Two pictures make the rule visible before the captions put it into words.",
+  "soul": "The decision reads with two equally legible views, each free to keep its own camera position.",
   "background": "paper",
   "layers": [
     {
@@ -44,38 +45,38 @@
       "id": "visual-a",
       "box": {
         "x": 8,
-        "y": 10,
+        "y": 35,
         "w": 84,
-        "h": 49
+        "h": 46
       },
       "aspect": 1.85,
-      "align": "center",
-      "anchor": "center",
-      "fit": "cover",
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "contain",
       "focal": [
-        0.5,
-        0.5
+        0,
+        1
       ],
-      "artDirection": "A first example of the project’s framing or light."
+      "artDirection": "Use a complete view that lets the reader see the first state, detail, or framing choice."
     },
     {
       "type": "image",
       "id": "visual-b",
       "box": {
         "x": 100,
-        "y": 10,
+        "y": 35,
         "w": 84,
-        "h": 49
+        "h": 46
       },
       "aspect": 1.85,
-      "align": "center",
-      "anchor": "center",
-      "fit": "cover",
+      "align": "left",
+      "anchor": "bottom",
+      "fit": "contain",
       "focal": [
-        0.5,
-        0.5
+        0,
+        1
       ],
-      "artDirection": "A second example with a useful contrast."
+      "artDirection": "Use a complete second view that shows the contrast. Label an independent view directly when the perspective differs."
     },
     {
       "type": "text",
@@ -85,100 +86,522 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 67,
-        "w": 164,
-        "h": 30
+        "y": 9,
+        "w": 169,
+        "h": 24
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 88,
+        "placeholder": "Name the production choice these two views help a reader understand.",
+        "example": "Water changes what a passenger sees from the ferry bench.",
+        "caveat": "Keep claims within what the pictures show and what you can verify about their source."
+      }
+    },
+    {
+      "type": "text",
+      "id": "visual-a-caption",
+      "beat": "visual-a-caption",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 83,
+        "w": 84,
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
-        "minWords": 1,
-        "maxWords": 88,
-        "placeholder": "Name what both frames show about light, texture, or lens choice.",
-        "example": "Keep the room cool; let human hands pick up the warmth.",
-        "caveat": "Do not imply you own or will use either reference image."
-      }
+        "minWords": 0,
+        "maxWords": 13,
+        "placeholder": "Name the state in the first still.",
+        "example": "Low water. Mud around the landing post.",
+        "caveat": "Describe only what this still shows."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "type": "text",
+      "id": "visual-b-caption",
+      "beat": "visual-b-caption",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 100,
+        "y": 83,
+        "w": 84,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 13,
+        "placeholder": "Name the state in the second still.",
+        "example": "High water. Open water beyond the rail.",
+        "caveat": "Use a consistent description without implying the camera stayed fixed."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "type": "text",
+      "id": "visual-qualifier",
+      "beat": "visual-qualifier",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 92,
+        "w": 167,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 13,
+        "placeholder": "Name the source or qualify the comparison.",
+        "example": "Illustrative studies from different viewpoints.",
+        "caveat": "Disclose separate viewpoints, mockups, or unverified provenance when that changes the reading."
+      },
+      "hideWhenEmpty": true
     }
   ],
   "axes": {
-    "pictureCounts": [
-      2
-    ],
-    "ratios": [
-      1.66,
-      1.85,
-      2.39
-    ],
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Keep different images at the same visual scale.",
+    "rule": "Keep both views complete. Each supplied caption follows its picture and the source qualifier stays with the pair.",
     "arrangements": [
       {
         "id": "contact-stacked",
-        "name": "Two views from one place",
-        "why": "Stack both views at the same scale when they share a vertical detail such as a lamp or window.",
+        "name": "Evidence in a vertical reading order",
+        "why": "Put the first and second views above one another, each with its own caption. The common note sits beside the pair.",
         "layers": [
           {
             "id": "visual-a",
             "box": {
               "x": 8,
-              "y": 8,
-              "w": 86,
-              "h": 43
+              "y": 7,
+              "w": 69,
+              "h": 38
             }
           },
           {
             "id": "visual-b",
             "box": {
               "x": 8,
-              "y": 56,
-              "w": 86,
-              "h": 43
+              "y": 54,
+              "w": 69,
+              "h": 38
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 104,
-              "y": 23,
-              "w": 80,
-              "h": 69
+              "x": 90,
+              "y": 21,
+              "w": 88,
+              "h": 47
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "visual-a-caption",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 70,
+              "h": 6
+            }
+          },
+          {
+            "id": "visual-b-caption",
+            "box": {
+              "x": 8,
+              "y": 94,
+              "w": 70,
+              "h": 10
+            }
+          },
+          {
+            "id": "visual-qualifier",
+            "box": {
+              "x": 90,
+              "y": 72,
+              "w": 88,
+              "h": 12
             }
           }
         ]
       },
       {
         "id": "contact-below-note",
-        "name": "Two views follow one rule",
-        "why": "Put an exact visual rule first and compare the related pictures beneath it.",
+        "name": "Two views follow the written decision",
+        "why": "Put the visual decision and source qualification in a shared top band before the evidence.",
         "layers": [
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 166,
-              "h": 30
-            }
-          },
           {
             "id": "visual-a",
             "box": {
               "x": 8,
-              "y": 46,
+              "y": 42,
               "w": 82,
-              "h": 53
+              "h": 46
             }
           },
           {
             "id": "visual-b",
             "box": {
               "x": 102,
-              "y": 46,
+              "y": 42,
               "w": 82,
-              "h": 53
+              "h": 46
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 113,
+              "h": 26
+            }
+          },
+          {
+            "id": "visual-a-caption",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 82,
+              "h": 12
+            }
+          },
+          {
+            "id": "visual-b-caption",
+            "box": {
+              "x": 102,
+              "y": 90,
+              "w": 82,
+              "h": 12
+            }
+          },
+          {
+            "id": "visual-qualifier",
+            "box": {
+              "x": 132,
+              "y": 11,
+              "w": 52,
+              "h": 15
+            }
+          }
+        ]
+      },
+      {
+        "id": "contact-to-one-side",
+        "name": "Text beside a vertical pair",
+        "why": "Give a longer production note a full column. Keep both pictures and their own captions in the neighboring column.",
+        "layers": [
+          {
+            "id": "visual-a",
+            "box": {
+              "x": 108,
+              "y": 7,
+              "w": 76,
+              "h": 41
+            }
+          },
+          {
+            "id": "visual-b",
+            "box": {
+              "x": 108,
+              "y": 55,
+              "w": 76,
+              "h": 41
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 86,
+              "h": 49
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "visual-a-caption",
+            "box": {
+              "x": 108,
+              "y": 49,
+              "w": 76,
+              "h": 6
+            }
+          },
+          {
+            "id": "visual-b-caption",
+            "box": {
+              "x": 108,
+              "y": 98,
+              "w": 76,
+              "h": 8
+            }
+          },
+          {
+            "id": "visual-qualifier",
+            "box": {
+              "x": 8,
+              "y": 77,
+              "w": 86,
+              "h": 14
+            }
+          }
+        ]
+      },
+      {
+        "id": "matched-height-reads-across",
+        "name": "Views before the production note",
+        "why": "Open on equal picture areas. Put captions and the source note immediately below so the prose can follow them.",
+        "layers": [
+          {
+            "id": "visual-a",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 84,
+              "h": 46
+            }
+          },
+          {
+            "id": "visual-b",
+            "box": {
+              "x": 100,
+              "y": 8,
+              "w": 84,
+              "h": 46
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 165,
+              "h": 29
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "visual-a-caption",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 84,
+              "h": 8
+            }
+          },
+          {
+            "id": "visual-b-caption",
+            "box": {
+              "x": 100,
+              "y": 56,
+              "w": 84,
+              "h": 8
+            }
+          },
+          {
+            "id": "visual-qualifier",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 156,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "pair-inset",
+        "name": "Source credit first",
+        "why": "Start with the source when the reading depends on it. Place the decision below the aligned evidence.",
+        "layers": [
+          {
+            "id": "visual-a",
+            "box": {
+              "x": 19,
+              "y": 23,
+              "w": 72,
+              "h": 40
+            }
+          },
+          {
+            "id": "visual-b",
+            "box": {
+              "x": 100,
+              "y": 23,
+              "w": 73,
+              "h": 40
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 19,
+              "y": 76,
+              "w": 152,
+              "h": 29
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "visual-a-caption",
+            "box": {
+              "x": 19,
+              "y": 65,
+              "w": 72,
+              "h": 8
+            }
+          },
+          {
+            "id": "visual-b-caption",
+            "box": {
+              "x": 100,
+              "y": 65,
+              "w": 73,
+              "h": 8
+            }
+          },
+          {
+            "id": "visual-qualifier",
+            "box": {
+              "x": 19,
+              "y": 10,
+              "w": 153,
+              "h": 9
+            }
+          }
+        ]
+      },
+      {
+        "id": "different-depths",
+        "name": "One finding from two independent views",
+        "why": "Let the separate viewpoints occupy staggered positions while their retained captions name the actual states.",
+        "layers": [
+          {
+            "id": "visual-a",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 83,
+              "h": 45
+            }
+          },
+          {
+            "id": "visual-b",
+            "box": {
+              "x": 101,
+              "y": 21,
+              "w": 83,
+              "h": 45
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 169,
+              "h": 21
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "visual-a-caption",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 83,
+              "h": 10
+            }
+          },
+          {
+            "id": "visual-b-caption",
+            "box": {
+              "x": 101,
+              "y": 68,
+              "w": 83,
+              "h": 8
+            }
+          },
+          {
+            "id": "visual-qualifier",
+            "box": {
+              "x": 101,
+              "y": 76,
+              "w": 83,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "short-pair-at-the-edge",
+        "name": "Two views in a low reading band",
+        "why": "Keep the intact frames beside the fuller account in a long caption space.",
+        "layers": [
+          {
+            "id": "visual-a",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 56,
+              "h": 33
+            }
+          },
+          {
+            "id": "visual-b",
+            "box": {
+              "x": 70,
+              "y": 35,
+              "w": 56,
+              "h": 33
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 135,
+              "y": 10,
+              "w": 49,
+              "h": 76
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "visual-a-caption",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 56,
+              "h": 11
+            }
+          },
+          {
+            "id": "visual-b-caption",
+            "box": {
+              "x": 70,
+              "y": 70,
+              "w": 56,
+              "h": 11
+            }
+          },
+          {
+            "id": "visual-qualifier",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 117,
+              "h": 13
             }
           }
         ]

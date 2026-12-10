@@ -3,7 +3,8 @@
     "sample": "the-pool-at-six",
     "copy": {
       "main-copy": {
-        "block": "tone"
+        "block": "tone",
+        "text": "The warmth is dry, the room is cold, and the ending is allowed to arrive without a speech.\n\nThere is time to see Penn fold his trousers\nover the same locker door Mara just wiped."
       }
     },
     "pictures": {}

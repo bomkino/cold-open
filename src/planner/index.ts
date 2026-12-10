@@ -324,11 +324,12 @@ export function planDeck(
     if (!candidates.has(beat)) candidates.set(beat, candidatesFor(beat, layouts, answers, options));
     return candidates.get(beat) ?? [];
   };
-  // Keep both supplied frames available when a later comparison can use them together.
+  // Reserve a pair for a complete comparison with required copy or at least two companion fields.
   const pairedGoal = pictureBudget !== undefined && pictureBudget >= 2 ? goals.find((goal) =>
     sortCandidates(goal.beat, goal.pieces,
       forBeat(goal.beat).filter(({ master }) => master.tags.includes('paired-pictures')),
-      genre, answers, options).some(({ pictureSlots, result }) => pictureSlots === 2 && !result.rest.length),
+      genre, answers, options).some(({ master, pictureSlots, result, specializedCopy }) =>
+      pictureSlots === 2 && !result.rest.length && (master.tags.includes('copy-gated') || specializedCopy >= 2)),
   ) : undefined;
   let reservedPictures = pairedGoal ? 2 : 0;
 

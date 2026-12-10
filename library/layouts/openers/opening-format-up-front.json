@@ -6,14 +6,14 @@
   "purpose": "Establish form, length, and current stage before the premise.",
   "rationale": {
     "beat": "The mode of production or shape of the series is essential to understanding the next page.",
-    "why_this_composition": "A short reading measure gives each supplied field a common left edge. Qualifications continue on the same measure when the project needs more than one line.",
+    "why_this_composition": "Give form and runtime the first field. Set the current stage directly below the runtime and reserve the quieter outer paper for supporting facts.",
     "use_when": "Use when form, runtime or stage needs to arrive before a reader tries to classify the story.",
     "avoid_when": "Use the facts page when the reader needs a fuller production record or has to compare versions.",
     "pairs_with": [
       "opening-premise-on-the-cut",
       "facts-readable"
     ],
-    "teaches": "Put each label and its value together, and use one line per supplied field.",
+    "teaches": "Start with the form. Keep an ordinary facts block together when supplied as one passage, or enter the runtime, stage, and remaining labels in their individual fields.",
     "precedent": [
       "FD-05",
       "TD-09"
@@ -39,23 +39,35 @@
     "openers",
     "facts"
   ],
-  "soul": "The first read gives the reader the form, the time commitment, and the current stage of the work.",
+  "soul": "A reader meets the form and length, then sees the stage of the work before reading where it takes place.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "format-field",
+      "shape": "rect",
+      "color": "ink",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 77
+      }
+    },
     {
       "type": "text",
       "id": "page-heading",
       "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "role": "label",
+      "color": "paper",
       "box": {
         "x": 8,
-        "y": 13,
-        "w": 148,
-        "h": 17
+        "y": 11,
+        "w": 106,
+        "h": 9
       },
       "align": "left",
-      "anchor": "bottom",
+      "anchor": "top",
       "teaching": {
         "minWords": 0,
         "maxWords": 5,
@@ -69,205 +81,770 @@
       "id": "format-and-status",
       "beat": "facts",
       "role": "subtitle",
-      "color": "ink",
+      "color": "paper",
       "box": {
         "x": 8,
-        "y": 35,
-        "w": 142,
-        "h": 67
+        "y": 27,
+        "w": 100,
+        "h": 47
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 48,
-        "placeholder": "Give the form, length and current stage. Keep each supplied label with its value.",
+        "placeholder": "Name the format or paste the supplied project facts.",
         "example": "Format: narrative short.\nRuntime: 12 minutes.\nGenre: drama.\nStage: revised script.\nBudget band: microbudget.\nLocations: a municipal pool, its plant room, and the bus stop outside.",
-        "caveat": "Use the stated figures and preserve source qualifications such as estimated or final."
+        "caveat": "Keep supplied figures and qualifications. Use a separate opening field only when its value was supplied on its own."
+      }
+    },
+    {
+      "type": "text",
+      "id": "runtime",
+      "beat": "opening-runtime",
+      "role": "stat",
+      "color": "paper",
+      "box": {
+        "x": 113,
+        "y": 26,
+        "w": 71,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Give the stated running time.",
+        "example": "104 min",
+        "caveat": "Keep any supplied estimate or range."
+      }
+    },
+    {
+      "type": "text",
+      "id": "production-stage",
+      "beat": "opening-stage",
+      "role": "subtitle",
+      "color": "paper",
+      "box": {
+        "x": 113,
+        "y": 44,
+        "w": 71,
+        "h": 30
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 12,
+        "placeholder": "Name the current stage of the work.",
+        "example": "second draft",
+        "caveat": "Use the stage the filmmaker supplied."
+      }
+    },
+    {
+      "type": "text",
+      "id": "genre",
+      "beat": "opening-genre",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 84,
+        "w": 20,
+        "h": 20
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Give the supplied genre.",
+        "example": "thriller",
+        "caveat": "Use the filmmaker’s own category."
+      }
+    },
+    {
+      "type": "text",
+      "id": "budget-context",
+      "beat": "opening-budget-context",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 32,
+        "y": 84,
+        "w": 27,
+        "h": 20
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "State the given budget context.",
+        "example": "independent",
+        "caveat": "Keep the stated context and any qualifying words."
+      }
+    },
+    {
+      "type": "text",
+      "id": "locations",
+      "beat": "opening-locations",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 65,
+        "y": 84,
+        "w": 110,
+        "h": 20
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 20,
+        "placeholder": "List the supplied locations.",
+        "example": "tunnel and toll booth.",
+        "caveat": "Use the actual locations named in the writing."
       }
     }
   ],
   "axes": {
-    "rule": "Keep each label with its value and the heading near the first supplied field. Use a shared reading edge wherever the fields read down the page.",
+    "rule": "Keep the form, length, and stage in the first reading group. Put supporting facts below it and leave the main reading field available to continuous copy.",
     "arrangements": [
       {
         "id": "format-beside-heading",
-        "name": "Format beside a standing heading",
-        "why": "Keep the heading visible as the reader looks for the form and stage of the project in a separate text field.",
+        "name": "A heading beside the first fact",
+        "why": "Use a small left cue when a longer format description should take the main measure.",
         "layers": [
+          {
+            "id": "format-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 68
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 24,
-              "w": 43,
-              "h": 30
-            },
-            "anchor": "top"
+              "y": 16,
+              "w": 24,
+              "h": 12
+            }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 61,
-              "y": 24,
-              "w": 102,
-              "h": 78
+              "x": 37,
+              "y": 15,
+              "w": 83,
+              "h": 51
+            }
+          },
+          {
+            "id": "runtime",
+            "box": {
+              "x": 130,
+              "y": 14,
+              "w": 54,
+              "h": 17
+            }
+          },
+          {
+            "id": "production-stage",
+            "box": {
+              "x": 130,
+              "y": 37,
+              "w": 54,
+              "h": 29
+            }
+          },
+          {
+            "id": "genre",
+            "box": {
+              "x": 37,
+              "y": 78,
+              "w": 26,
+              "h": 22
+            }
+          },
+          {
+            "id": "budget-context",
+            "box": {
+              "x": 69,
+              "y": 78,
+              "w": 35,
+              "h": 22
+            }
+          },
+          {
+            "id": "locations",
+            "box": {
+              "x": 113,
+              "y": 78,
+              "w": 71,
+              "h": 22
             }
           }
         ]
       },
       {
         "id": "one-format-card",
-        "name": "One centered format card",
-        "why": "Use a centered reading field when the form itself is the first question the reader needs answered.",
+        "name": "Both main facts in an inset",
+        "why": "Use an inset field for the form and draft, with supporting facts below it on the same paper edge.",
         "layers": [
+          {
+            "id": "format-field",
+            "box": {
+              "x": 9,
+              "y": 6,
+              "w": 174,
+              "h": 74
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 141,
-              "h": 16
-            },
-            "anchor": "bottom"
+              "x": 17,
+              "y": 13,
+              "w": 107,
+              "h": 9
+            }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 26,
-              "y": 35,
-              "w": 141,
-              "h": 66
+              "x": 17,
+              "y": 25,
+              "w": 96,
+              "h": 51
+            }
+          },
+          {
+            "id": "runtime",
+            "box": {
+              "x": 124,
+              "y": 25,
+              "w": 51,
+              "h": 16
+            }
+          },
+          {
+            "id": "production-stage",
+            "box": {
+              "x": 124,
+              "y": 45,
+              "w": 51,
+              "h": 31
+            }
+          },
+          {
+            "id": "genre",
+            "box": {
+              "x": 17,
+              "y": 86,
+              "w": 28,
+              "h": 18
+            }
+          },
+          {
+            "id": "budget-context",
+            "box": {
+              "x": 54,
+              "y": 86,
+              "w": 35,
+              "h": 18
+            }
+          },
+          {
+            "id": "locations",
+            "box": {
+              "x": 98,
+              "y": 86,
+              "w": 77,
+              "h": 18
             }
           }
         ]
       },
       {
         "id": "the-format-lands-late",
-        "name": "The format lands after a pause",
-        "why": "Leave room at the beginning of the page before the heading and its facts come in together.",
+        "name": "Form and time after the first silence",
+        "why": "Leave a quiet strip before reading the main facts and keep the supporting facts near the foot.",
         "layers": [
+          {
+            "id": "format-field",
+            "box": {
+              "x": 0,
+              "y": 20,
+              "w": 192,
+              "h": 64
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 42,
-              "w": 176,
-              "h": 13
-            },
-            "anchor": "bottom"
+              "y": 26,
+              "w": 119,
+              "h": 8
+            }
           },
           {
             "id": "format-and-status",
             "box": {
               "x": 8,
-              "y": 59,
-              "w": 176,
-              "h": 45
+              "y": 38,
+              "w": 106,
+              "h": 44
+            }
+          },
+          {
+            "id": "runtime",
+            "box": {
+              "x": 122,
+              "y": 37,
+              "w": 62,
+              "h": 16
+            }
+          },
+          {
+            "id": "production-stage",
+            "box": {
+              "x": 122,
+              "y": 57,
+              "w": 62,
+              "h": 25
+            }
+          },
+          {
+            "id": "genre",
+            "box": {
+              "x": 8,
+              "y": 91,
+              "w": 27,
+              "h": 13
+            }
+          },
+          {
+            "id": "budget-context",
+            "box": {
+              "x": 48,
+              "y": 91,
+              "w": 45,
+              "h": 13
+            }
+          },
+          {
+            "id": "locations",
+            "box": {
+              "x": 102,
+              "y": 91,
+              "w": 82,
+              "h": 13
             }
           }
         ]
       },
       {
         "id": "the-format-gets-first-billing",
-        "name": "The form gets first billing",
-        "why": "Keep the heading above a right-hand column that starts where the next page will continue reading.",
+        "name": "An interrupted edge for a short read",
+        "why": "Start the form high and leave more paper for a longer row of supporting facts.",
         "layers": [
+          {
+            "id": "format-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 162,
+              "h": 74
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 66,
+              "x": 8,
               "y": 8,
-              "w": 118,
-              "h": 16
-            },
-            "anchor": "bottom"
+              "w": 108,
+              "h": 7
+            }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 66,
-              "y": 28,
-              "w": 118,
-              "h": 74
+              "x": 8,
+              "y": 18,
+              "w": 96,
+              "h": 53
+            }
+          },
+          {
+            "id": "runtime",
+            "box": {
+              "x": 113,
+              "y": 17,
+              "w": 42,
+              "h": 17
+            }
+          },
+          {
+            "id": "production-stage",
+            "box": {
+              "x": 113,
+              "y": 36,
+              "w": 42,
+              "h": 33
+            }
+          },
+          {
+            "id": "genre",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 33,
+              "h": 23
+            }
+          },
+          {
+            "id": "budget-context",
+            "box": {
+              "x": 49,
+              "y": 81,
+              "w": 40,
+              "h": 23
+            }
+          },
+          {
+            "id": "locations",
+            "box": {
+              "x": 100,
+              "y": 81,
+              "w": 84,
+              "h": 23
             }
           }
         ]
       },
       {
         "id": "a-straight-opening-statement",
-        "name": "Start with the project format itself",
-        "why": "Give the reader the form immediately. Use the full measure to keep a long location or qualification together.",
+        "name": "One opening field near the middle",
+        "why": "Set the form and length together in a wide inset with a surrounding paper edge.",
         "layers": [
+          {
+            "id": "format-field",
+            "box": {
+              "x": 25,
+              "y": 11,
+              "w": 158,
+              "h": 77
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 6,
-              "w": 176,
-              "h": 12
-            },
-            "anchor": "bottom"
+              "x": 33,
+              "y": 18,
+              "w": 132,
+              "h": 8
+            }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 8,
-              "y": 22,
-              "w": 176,
-              "h": 80
+              "x": 33,
+              "y": 30,
+              "w": 82,
+              "h": 54
+            }
+          },
+          {
+            "id": "runtime",
+            "box": {
+              "x": 124,
+              "y": 29,
+              "w": 51,
+              "h": 16
+            }
+          },
+          {
+            "id": "production-stage",
+            "box": {
+              "x": 124,
+              "y": 49,
+              "w": 51,
+              "h": 35
+            }
+          },
+          {
+            "id": "genre",
+            "box": {
+              "x": 33,
+              "y": 92,
+              "w": 24,
+              "h": 14
+            }
+          },
+          {
+            "id": "budget-context",
+            "box": {
+              "x": 63,
+              "y": 92,
+              "w": 34,
+              "h": 14
+            }
+          },
+          {
+            "id": "locations",
+            "box": {
+              "x": 105,
+              "y": 92,
+              "w": 70,
+              "h": 14
             }
           }
         ]
       },
       {
         "id": "field-note-before-the-heading",
-        "name": "A field note with its heading",
-        "why": "Hold the heading beside the start of the facts on one inset edge. The heading and the complete list arrive as one reading block.",
+        "name": "Put the actual format first",
+        "why": "Read the form and running time first, then place the title quietly at the foot of their field.",
         "layers": [
+          {
+            "id": "format-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 85
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 28,
-              "y": 32,
-              "w": 140,
-              "h": 15
-            },
-            "anchor": "bottom"
+              "x": 8,
+              "y": 74,
+              "w": 110,
+              "h": 8
+            }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 28,
-              "y": 51,
-              "w": 140,
-              "h": 53
+              "x": 8,
+              "y": 12,
+              "w": 112,
+              "h": 58
+            }
+          },
+          {
+            "id": "runtime",
+            "box": {
+              "x": 129,
+              "y": 12,
+              "w": 55,
+              "h": 17
+            }
+          },
+          {
+            "id": "production-stage",
+            "box": {
+              "x": 129,
+              "y": 36,
+              "w": 55,
+              "h": 34
+            }
+          },
+          {
+            "id": "genre",
+            "box": {
+              "x": 8,
+              "y": 91,
+              "w": 28,
+              "h": 14
+            }
+          },
+          {
+            "id": "budget-context",
+            "box": {
+              "x": 48,
+              "y": 91,
+              "w": 38,
+              "h": 14
+            }
+          },
+          {
+            "id": "locations",
+            "box": {
+              "x": 97,
+              "y": 91,
+              "w": 87,
+              "h": 14
             }
           }
         ]
       },
       {
         "id": "the-format-in-one-standing-measure",
-        "name": "One standing measure for the format",
-        "why": "Use one moderate line length for an authored format that includes its running time and status alongside the genre.",
+        "name": "Main facts beside their footnotes",
+        "why": "Give the form a tall measure and let the three shorter facts read down the outside paper.",
         "layers": [
+          {
+            "id": "format-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 139,
+              "h": 108
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 48,
-              "y": 8,
-              "w": 102,
-              "h": 16
-            },
-            "anchor": "bottom"
+              "x": 8,
+              "y": 10,
+              "w": 116,
+              "h": 8
+            }
           },
           {
             "id": "format-and-status",
             "box": {
-              "x": 48,
-              "y": 28,
-              "w": 102,
-              "h": 76
+              "x": 8,
+              "y": 24,
+              "w": 87,
+              "h": 72
+            }
+          },
+          {
+            "id": "runtime",
+            "box": {
+              "x": 99,
+              "y": 24,
+              "w": 35,
+              "h": 20
+            }
+          },
+          {
+            "id": "production-stage",
+            "box": {
+              "x": 101,
+              "y": 45,
+              "w": 30,
+              "h": 46
+            }
+          },
+          {
+            "id": "genre",
+            "box": {
+              "x": 146,
+              "y": 30,
+              "w": 38,
+              "h": 13
+            }
+          },
+          {
+            "id": "budget-context",
+            "box": {
+              "x": 146,
+              "y": 50,
+              "w": 38,
+              "h": 14
+            }
+          },
+          {
+            "id": "locations",
+            "box": {
+              "x": 146,
+              "y": 71,
+              "w": 38,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "at-the-opening-edge",
+        "name": "An opening on the right",
+        "why": "Let the form fill the right field and keep the small facts down the opposite margin.",
+        "layers": [
+          {
+            "id": "format-field",
+            "box": {
+              "x": 52,
+              "y": 0,
+              "w": 140,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 60,
+              "y": 10,
+              "w": 120,
+              "h": 9
+            }
+          },
+          {
+            "id": "format-and-status",
+            "box": {
+              "x": 60,
+              "y": 26,
+              "w": 81,
+              "h": 70
+            }
+          },
+          {
+            "id": "runtime",
+            "box": {
+              "x": 149,
+              "y": 25,
+              "w": 35,
+              "h": 16
+            }
+          },
+          {
+            "id": "production-stage",
+            "box": {
+              "x": 149,
+              "y": 44,
+              "w": 35,
+              "h": 50
+            }
+          },
+          {
+            "id": "genre",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 38,
+              "h": 10
+            }
+          },
+          {
+            "id": "budget-context",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 38,
+              "h": 10
+            }
+          },
+          {
+            "id": "locations",
+            "box": {
+              "x": 8,
+              "y": 89,
+              "w": 38,
+              "h": 16
             }
           }
         ]
