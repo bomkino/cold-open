@@ -1,0 +1,886 @@
+{
+  "id": "music-video-rehearsal-handoff",
+  "family": "music-video",
+  "name": "Rehearse the release",
+  "beat": "music-video-rehearsal-handoff",
+  "purpose": "Give playback, performer, and camera one shared moment they can rehearse.",
+  "rationale": {
+    "beat": "Give playback, performer, and camera one shared moment they can rehearse.",
+    "why_this_composition": "A first cue enters on a short rail, then the physical move crosses the reading field. A low rule brings the eye to the condition the camera must preserve.",
+    "use_when": "Use when a planned gesture depends on an audible marker and a clear camera position.",
+    "avoid_when": "Use the cut page if the instruction is entirely for post-production.",
+    "pairs_with": [
+      "music-video-cut-and-hold",
+      "proof-two-lighting-studies"
+    ],
+    "teaches": "Name the audible cue, the action, and what has to stay visible in the same take.",
+    "precedent": [
+      "https://www.adobe.com/creativecloud/video/discover/how-to-make-a-music-video.html",
+      "https://okgosandbox.org/upside-down-inside-out/"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "music-video",
+    "copy-gated"
+  ],
+  "soul": "The performer lets go where the playback and the frame meet.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "route-mark",
+      "shape": "rect",
+      "box": {
+        "x": 48,
+        "y": 73,
+        "w": 70,
+        "h": 1
+      },
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 103,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Rehearse the release",
+        "example": "Rehearse the release",
+        "caveat": "Name the move this page lets the reader see or hear."
+      }
+    },
+    {
+      "type": "text",
+      "id": "track-version",
+      "beat": "music-playback-track-version",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 126,
+        "y": 9,
+        "w": 58,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 8,
+        "placeholder": "Playback track version",
+        "example": "Last Shift, rehearsal arrangement",
+        "caveat": "Use the track name and the specific version you are discussing. Name a rough version as rough."
+      }
+    },
+    {
+      "type": "text",
+      "id": "playback-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 29,
+        "w": 39,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Playback cue",
+        "example": "Playback cue",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "playback-cue",
+      "beat": "music-playback-cue",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 35,
+        "w": 39,
+        "h": 32
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 16,
+        "placeholder": "Name the rehearsal cue the performer can hear.",
+        "example": "The bare breath before the next refrain.",
+        "caveat": "Use the supplied playback cue. Do not infer a timecode."
+      }
+    },
+    {
+      "type": "text",
+      "id": "performer-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 56,
+        "y": 28,
+        "w": 105,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Performer action",
+        "example": "Performer action",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "performer-action",
+      "beat": "music-video-rehearsal-handoff",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 56,
+        "y": 35,
+        "w": 105,
+        "h": 36
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 26,
+        "placeholder": "Describe the physical move the performer rehearses.",
+        "example": "Stop the crate against the painted line and let go before the bell.",
+        "caveat": "Write a move someone can rehearse with the chosen cue."
+      }
+    },
+    {
+      "type": "text",
+      "id": "camera-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 125,
+        "y": 73,
+        "w": 59,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Camera condition",
+        "example": "Camera condition",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "camera-condition",
+      "beat": "music-camera-condition",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 125,
+        "y": 79,
+        "w": 59,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 28,
+        "placeholder": "Name what the camera has to keep in view.",
+        "example": "Stay low enough to see the hand release and the crate touch the line.",
+        "caveat": "Name the point in the move the crew must be able to see."
+      }
+    },
+    {
+      "type": "text",
+      "id": "alternate-take",
+      "beat": "music-alternate-take",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 83,
+        "w": 103,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 20,
+        "placeholder": "Describe a planned second take when useful.",
+        "example": "For a second take, hold the crate until the bell begins. Compare the two gestures.",
+        "caveat": "Call the take proposed if it has not been run."
+      },
+      "hideWhenEmpty": true
+    }
+  ],
+  "axes": {
+    "rule": "Keep playback, performance, and camera in that order. Leave the alternate take empty unless the maker supplies it.",
+    "arrangements": [
+      {
+        "id": "cross-on-a-narrow-cue",
+        "name": "Cross from a narrow cue",
+        "why": "Let the brief sound point toward a wider performance and a low camera condition.",
+        "layers": [
+          {
+            "id": "route-mark",
+            "box": {
+              "x": 50,
+              "y": 69,
+              "w": 62,
+              "h": 1
+            }
+          },
+          {
+            "id": "playback-label",
+            "box": {
+              "x": 12,
+              "y": 27,
+              "w": 36,
+              "h": 4
+            }
+          },
+          {
+            "id": "playback-cue",
+            "box": {
+              "x": 12,
+              "y": 33,
+              "w": 36,
+              "h": 32
+            }
+          },
+          {
+            "id": "performer-label",
+            "box": {
+              "x": 56,
+              "y": 26,
+              "w": 118,
+              "h": 4
+            }
+          },
+          {
+            "id": "performer-action",
+            "box": {
+              "x": 56,
+              "y": 33,
+              "w": 118,
+              "h": 33
+            }
+          },
+          {
+            "id": "camera-label",
+            "box": {
+              "x": 117,
+              "y": 68,
+              "w": 66,
+              "h": 4
+            }
+          },
+          {
+            "id": "camera-condition",
+            "box": {
+              "x": 117,
+              "y": 74,
+              "w": 66,
+              "h": 30
+            }
+          },
+          {
+            "id": "alternate-take",
+            "box": {
+              "x": 12,
+              "y": 82,
+              "w": 95,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "walk-down-the-middle",
+        "name": "Take the move down the middle",
+        "why": "Give the gesture a long measure and keep the camera condition at its right.",
+        "layers": [
+          {
+            "id": "route-mark",
+            "box": {
+              "x": 49,
+              "y": 74,
+              "w": 65,
+              "h": 1
+            }
+          },
+          {
+            "id": "playback-label",
+            "box": {
+              "x": 10,
+              "y": 25,
+              "w": 38,
+              "h": 4
+            }
+          },
+          {
+            "id": "playback-cue",
+            "box": {
+              "x": 10,
+              "y": 31,
+              "w": 38,
+              "h": 34
+            }
+          },
+          {
+            "id": "performer-label",
+            "box": {
+              "x": 49,
+              "y": 34,
+              "w": 130,
+              "h": 4
+            }
+          },
+          {
+            "id": "performer-action",
+            "box": {
+              "x": 49,
+              "y": 41,
+              "w": 130,
+              "h": 32
+            }
+          },
+          {
+            "id": "camera-label",
+            "box": {
+              "x": 119,
+              "y": 75,
+              "w": 64,
+              "h": 4
+            }
+          },
+          {
+            "id": "camera-condition",
+            "box": {
+              "x": 119,
+              "y": 81,
+              "w": 64,
+              "h": 26
+            }
+          },
+          {
+            "id": "alternate-take",
+            "box": {
+              "x": 10,
+              "y": 84,
+              "w": 99,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "line-at-the-release",
+        "name": "Set a line at the point of release",
+        "why": "Let one thin accent mark join the end of the action to its camera instruction.",
+        "layers": [
+          {
+            "id": "route-mark",
+            "box": {
+              "x": 74,
+              "y": 72,
+              "w": 17,
+              "h": 1
+            }
+          },
+          {
+            "id": "playback-label",
+            "box": {
+              "x": 25,
+              "y": 27,
+              "w": 42,
+              "h": 4
+            }
+          },
+          {
+            "id": "playback-cue",
+            "box": {
+              "x": 25,
+              "y": 33,
+              "w": 42,
+              "h": 34
+            }
+          },
+          {
+            "id": "performer-label",
+            "box": {
+              "x": 74,
+              "y": 25,
+              "w": 102,
+              "h": 4
+            }
+          },
+          {
+            "id": "performer-action",
+            "box": {
+              "x": 74,
+              "y": 32,
+              "w": 102,
+              "h": 37
+            }
+          },
+          {
+            "id": "camera-label",
+            "box": {
+              "x": 95,
+              "y": 73,
+              "w": 87,
+              "h": 4
+            }
+          },
+          {
+            "id": "camera-condition",
+            "box": {
+              "x": 95,
+              "y": 79,
+              "w": 87,
+              "h": 25
+            }
+          },
+          {
+            "id": "alternate-take",
+            "box": {
+              "x": 16,
+              "y": 82,
+              "w": 72,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "near-to-far-with-room",
+        "name": "Step from near cue to far condition",
+        "why": "Let the camera instruction land near the far edge of a long movement.",
+        "layers": [
+          {
+            "id": "route-mark",
+            "box": {
+              "x": 51,
+              "y": 78,
+              "w": 54,
+              "h": 1
+            }
+          },
+          {
+            "id": "playback-label",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 106,
+              "h": 4
+            }
+          },
+          {
+            "id": "playback-cue",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 106,
+              "h": 12
+            }
+          },
+          {
+            "id": "performer-label",
+            "box": {
+              "x": 35,
+              "y": 41,
+              "w": 120,
+              "h": 4
+            }
+          },
+          {
+            "id": "performer-action",
+            "box": {
+              "x": 35,
+              "y": 48,
+              "w": 120,
+              "h": 29
+            }
+          },
+          {
+            "id": "camera-label",
+            "box": {
+              "x": 117,
+              "y": 81,
+              "w": 65,
+              "h": 4
+            }
+          },
+          {
+            "id": "camera-condition",
+            "box": {
+              "x": 117,
+              "y": 87,
+              "w": 65,
+              "h": 20
+            }
+          },
+          {
+            "id": "alternate-take",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 99,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-reading-edge-then-turn",
+        "name": "Use one reading edge before turning",
+        "why": "Start both cue and gesture at the same edge, then move right for the camera condition.",
+        "layers": [
+          {
+            "id": "route-mark",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 91,
+              "h": 1
+            }
+          },
+          {
+            "id": "playback-label",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 119,
+              "h": 4
+            }
+          },
+          {
+            "id": "playback-cue",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 119,
+              "h": 13
+            }
+          },
+          {
+            "id": "performer-label",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 155,
+              "h": 4
+            }
+          },
+          {
+            "id": "performer-action",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 155,
+              "h": 27
+            }
+          },
+          {
+            "id": "camera-label",
+            "box": {
+              "x": 105,
+              "y": 79,
+              "w": 77,
+              "h": 4
+            }
+          },
+          {
+            "id": "camera-condition",
+            "box": {
+              "x": 105,
+              "y": 85,
+              "w": 77,
+              "h": 21
+            }
+          },
+          {
+            "id": "alternate-take",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 89,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "leave-room-around-the-handoff",
+        "name": "Give the cue and camera their own air",
+        "why": "Keep the performer’s instruction in a wide center field and let calmer source edges surround it.",
+        "layers": [
+          {
+            "id": "route-mark",
+            "box": {
+              "x": 58,
+              "y": 74,
+              "w": 65,
+              "h": 1
+            }
+          },
+          {
+            "id": "playback-label",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 49,
+              "h": 4
+            }
+          },
+          {
+            "id": "playback-cue",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 49,
+              "h": 34
+            }
+          },
+          {
+            "id": "performer-label",
+            "box": {
+              "x": 58,
+              "y": 36,
+              "w": 124,
+              "h": 4
+            }
+          },
+          {
+            "id": "performer-action",
+            "box": {
+              "x": 58,
+              "y": 43,
+              "w": 124,
+              "h": 28
+            }
+          },
+          {
+            "id": "camera-label",
+            "box": {
+              "x": 125,
+              "y": 74,
+              "w": 59,
+              "h": 4
+            }
+          },
+          {
+            "id": "camera-condition",
+            "box": {
+              "x": 125,
+              "y": 80,
+              "w": 59,
+              "h": 27
+            }
+          },
+          {
+            "id": "alternate-take",
+            "box": {
+              "x": 22,
+              "y": 83,
+              "w": 100,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "low-signal-wide-action",
+        "name": "Keep a low signal beside a wide action",
+        "why": "Use the low overlap of the cue and moving body to bring the camera instruction into focus.",
+        "layers": [
+          {
+            "id": "route-mark",
+            "box": {
+              "x": 29,
+              "y": 70,
+              "w": 75,
+              "h": 1
+            }
+          },
+          {
+            "id": "playback-label",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 43,
+              "h": 4
+            }
+          },
+          {
+            "id": "playback-cue",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 43,
+              "h": 20
+            }
+          },
+          {
+            "id": "performer-label",
+            "box": {
+              "x": 58,
+              "y": 28,
+              "w": 121,
+              "h": 4
+            }
+          },
+          {
+            "id": "performer-action",
+            "box": {
+              "x": 58,
+              "y": 35,
+              "w": 121,
+              "h": 34
+            }
+          },
+          {
+            "id": "camera-label",
+            "box": {
+              "x": 109,
+              "y": 72,
+              "w": 75,
+              "h": 4
+            }
+          },
+          {
+            "id": "camera-condition",
+            "box": {
+              "x": 109,
+              "y": 78,
+              "w": 75,
+              "h": 25
+            }
+          },
+          {
+            "id": "alternate-take",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 93,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "early-mark-late-camera",
+        "name": "Put the mark early and the camera late",
+        "why": "Set a short starting mark near the cue and reserve the lower right for what the camera sees.",
+        "layers": [
+          {
+            "id": "route-mark",
+            "box": {
+              "x": 77,
+              "y": 26,
+              "w": 17,
+              "h": 1
+            }
+          },
+          {
+            "id": "playback-label",
+            "box": {
+              "x": 102,
+              "y": 24,
+              "w": 78,
+              "h": 4
+            }
+          },
+          {
+            "id": "playback-cue",
+            "box": {
+              "x": 102,
+              "y": 30,
+              "w": 78,
+              "h": 13
+            }
+          },
+          {
+            "id": "performer-label",
+            "box": {
+              "x": 21,
+              "y": 45,
+              "w": 137,
+              "h": 4
+            }
+          },
+          {
+            "id": "performer-action",
+            "box": {
+              "x": 21,
+              "y": 52,
+              "w": 137,
+              "h": 27
+            }
+          },
+          {
+            "id": "camera-label",
+            "box": {
+              "x": 113,
+              "y": 80,
+              "w": 71,
+              "h": 4
+            }
+          },
+          {
+            "id": "camera-condition",
+            "box": {
+              "x": 113,
+              "y": 86,
+              "w": 71,
+              "h": 21
+            }
+          },
+          {
+            "id": "alternate-take",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 95,
+              "h": 23
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

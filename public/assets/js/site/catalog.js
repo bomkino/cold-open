@@ -12,7 +12,7 @@ function card(title, visual, purpose) {
 }
 function slotNotes(layout) {
     const details = make('details');
-    details.append(make('summary', undefined, 'Word budgets and notes'), make('p', undefined, layout.rationale.use_when), make('p', undefined, layout.rationale.avoid_when));
+    details.append(make('summary', undefined, 'Word limits and notes'), make('p', undefined, layout.rationale.use_when), make('p', undefined, layout.rationale.avoid_when));
     const slots = layout.layers.filter((layer) => layer.type === 'text' && layer.teaching.maxWords > 0);
     if (slots.length) {
         const notes = make('ul');

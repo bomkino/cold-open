@@ -8,7 +8,7 @@ The source stays intact. Each block has an exact character range and an optional
 
 The ten recipes in [library/recipes](../library/recipes/) set the order before the genre, room, and answers make changes. A genre can move an existing page, ask for an extra page, or remove an empty optional page. Supplied material stays with the plan. For example, comedy gives its tone page the first turn after the cover. Documentary puts access and consent before the story. The one-sheet starts with one summary page and keeps overflow after it.
 
-The planner uses the slot budgets to compare layouts. It tries additional capacity and continuation pages at the same type size when copy runs long. Layout options for a page all carry the same passages, with a separate mapping for each choice. When the application supplies a physical fit check, each proposed slot assignment also has to pass that check. A word that still cannot fit remains available in the plan and gets a warning.
+For a long section, the editor tries a roomier layout or continues it on the next page at the same type size. The layouts offered for a page carry the same passages. If part of the writing still needs room, the preview shows it. Move that section or try another type size to restore the download.
 
 Specific labels can open more expressive layouts. Use **Final action** after **Synopsis**, **Episode turn** after the episode it changes, or **Access limits** alongside **Access**. Use **Next season** and **Later seasons** after **Future seasons** to show how an idea grows. Continuous layouts keep the same copy together in a reading field.
 
@@ -22,9 +22,19 @@ Use **Character line** directly after a **Character** profile when the script su
 
 Use **Lighting study A** and **Lighting study B** to describe what each frame shows. Use **Proof image source** to say how the frames were made and **Proof** to state what the crew should try next.
 
+Use **Shared sound cue** for the event two listeners hear. Use **First listening position** and **First listening note** to name the position and what can be heard there. Repeat with **Second listening position** and **Second listening note**.
+
+Use **Previous work title**, **Previous work credit**, and **Previous work version** to identify the work you’re sending. **Previous work excerpt** accepts a scene cue or the exact time range in that version. Use **Previous work** to say what the reader should watch for.
+
+Use **Departure under review** to give two documentary accounts a common subject. Keep **First account** with **First account source** and **Second account** with **Second account source**. Use **Unresolved interval** to describe the gap that remains.
+
+Use **Recurring room** and **Recurring room picture source** to name a shared place and identify its images. Use **First room episode** and **First room use** for the first task. Use the corresponding **Second room episode** and **Second room use** headings for the next.
+
+Choose Lookbook or Proof of concept for a music-video treatment. The deck opens with the introduction you supply, then continues with your treatment pages. Use **Refrain track version**, **First refrain**, **Repeated refrain**, and **Refrain change** for a picture that returns. Use **Edit track version**, **Sound before cut**, **Picture held**, **Release cue**, and **Next picture** to describe an edit. Use **Playback track version**, **Playback cue**, **Performer action**, and **Camera condition** for a rehearsal. Add **Alternate take** when you have a second approach.
+
 For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. A continuous **Comparisons** passage can stay in one reading field.
 
-Each choice and recipe page gives a reason. The current data contains 115 Copy In rules, 115 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 148 Copy In rules, 129 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

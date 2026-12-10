@@ -36,9 +36,10 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The twenty-fourth cull keeps 1,519 choices across 183 masters. The exact fitted read cleared Wildcards, Facts and ask, Spares, and the new Proof page. Two Covers crops and the last Series gallery line endings are in follow-up. The weakest-thirty reread cleared 29 using the exact revised proofs. The remaining page is the Series engine at M.
+- 5.4 and 12.1: The twenty-fifth cull keeps 1,544 choices across 190 masters and 16 families. Both revised cover crops cleared independent reading. The independent reread of the thirty weakest masters passed each score after seven exact follow-up proofs. The Music video family’s two short reference endings were revised and passed its fit review.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
+- Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room now have their own pages. Music video supports three pages. Complete specialist writing starts after the supplied introduction. Commercial, Audio Drama and Narrative Game are in independent working scopes.
 
 ## Phases
 
@@ -60,12 +61,12 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] short · [x] feature · [x] series · [x] documentary · [x] limited series · [x] animated · [x] rom-com · [x] sci-fi pilot · [x] raw writing for all eight · [x] lean and expansive story pages
 - [x] **4. Tooling** (Sol xhigh)
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
-- [ ] **5. The layout bank** (Sol xhigh + designers)
+- [x] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
-  - [ ] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 17/16 · world 23/16 · sound 5/4 · facts 17/14 · documentary 11/8 · festival 9/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 11 · proof 3 · one-sheet 3. The 183 authored masters are in their final family gauntlets.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,519 kept in the twenty-fourth cull, every master has at least five
-  - [ ] family gauntlets cleared (rounds per family: ...)
-  - [ ] 5.4 whole-bank gauntlet · [ ] LAYOUT_GUIDE final
+  - [x] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 17/16 · world 23/16 · sound 6/4 · facts 17/14 · documentary 12/8 · festival 10/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 12 · proof 3 · one-sheet 3 · music video 3.
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,544 kept in the twenty-fifth cull, every master has at least five
+  - [x] family gauntlets cleared · Native family rounds and exact follow-up proofs recorded in the bank review.
+  - [x] 5.4 whole-bank gauntlet · [x] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
   - [x] 36 palettes · [x] 26 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [x] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
@@ -81,7 +82,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **11. Site** (Sol xhigh)
   - [x] home · [x] picker · [x] layouts · [x] palettes and type · [x] Scrim · [x] backgrounds · [x] learn · [x] about and license · [x] 4 widths reviewed · [x] linkcheck
 - [ ] **12. Polish** (Astra critique, Sol execution)
-  - [x] paste flow · [ ] weakest 30 masters · [ ] type · [ ] palettes and plates · [ ] copy · [ ] site · [ ] master contact sheet
+  - [x] paste flow · [x] weakest 30 masters · [x] type · [x] palettes and plates · [ ] copy · [x] site · [x] master contact sheet
 - [ ] **13. QA and audit** (Sol, Astra blind audit)
   - [ ] clean clone · [ ] full matrix · [ ] privacy and license · [ ] accessibility · [ ] blind audit answered
 - [ ] **14. Morning report** (Sol)
@@ -245,6 +246,14 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-10 00:02 UTC · 8b and Deep 1 · Two separate original Juniper lighting studies retain equal 1.66 frames and neutral color. The master states what each study shows, identifies them as illustrative setups, and gives the crew the decision for the next test. [Native lighting comparison](reviews/pictures/two-lighting-studies.jpg)
 
 - 2026-12-10 00:07 UTC · 4.4 and 5.3 · A 2,574,702-box stress pass found oversets in four base masters only. The regenerated twenty-fourth cull kept 1,519 of 9,655 proposals after 1,936,853 text checks. The four correction scopes, including every retained alternative, passed 65,988 measured and 5,076 Chromium boxes with zero oversets or short final lines.
+
+- 2026-12-10 00:10 UTC · 4.4, 11 and 13.1 · Pushed `d7a718a`. The exact final matrix passed 2,583,204 measured boxes and 198,708 Chromium boxes with zero oversets, short final lines or line differences above one. A clean clone installed nine packages, passed 137 tests, rebuilt the committed public files byte for byte, and checked 193 local links.
+
+- 2026-12-10 00:12 UTC · 5.4 and 12.1 · The independent weakest-thirty read cleared every detail score after seven exact replacement proofs. The separate Covers read passed all six scores after the revised portrait and scarf crops. Those replacements are in the working checkpoint. [Thirty layouts](reviews/bank/thirty-master-pass.md)
+
+- 2026-12-10 00:34 UTC · 5.3, 11, 12 and Deep 2 · The 190 masters and 1,544 choices passed the measured gallery captures and the nine-route browser suite. A music-video paste created exactly its three supplied pages without unrelated writing prompts. The featured 24-page selectable-text PDF is 3,492,916 bytes. The native suite exported 1,434 slides across 60 decks with zero fit or export failures. The full matrix checked 2,711,748 measured boxes and 208,596 Chromium boxes without any findings. [Music treatment](reviews/bank/music-treatment.jpg)
+
+- 2026-12-10 00:36 UTC · 6 and 12.3 · The new day palette surfaces separate Fog Glass from River Bend and Sodium Street from Window Light. The Toll’s night cover and logline rendered byte-identically. The two revised abstract kitchen and valley plates use neutral working light. All eight featured cover JPEGs kept their bytes during the native resave. [Encoding check](reviews/pictures/encoding-check.jpg)
 
 ## Blocked
 

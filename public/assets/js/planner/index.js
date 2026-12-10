@@ -6,6 +6,7 @@ import { answersRules, assignmentRules, slotAliases } from './rules.js';
 export { genres, genreRuleCount } from './genres.js';
 export { answerRuleCount } from './rules.js';
 const individual = new Set(['cover', 'logline', 'character', 'episode', 'pilot', 'synopsis']);
+const treatmentFamilies = new Set(['music-video', 'commercial-treatment', 'audio-drama', 'game-narrative']);
 const recognizedBeats = new Set(namedBeats);
 const lexicalOrder = (a, b) => a === b ? 0 : a < b ? -1 : 1;
 function displayPiece(block, beat) {
@@ -29,7 +30,7 @@ function placeGoal(pages, entry, mayAdd) {
     const target = after >= 0 ? after + 1 : end >= 0 ? end : pages.length;
     pages.splice(target, 0, { beat: entry.beat, reason: entry.reason, optional: mayAdd ? false : existing?.optional });
 }
-function goalsFor(answers, blocks, recipe, genre, opening) {
+function goalsFor(answers, blocks, recipe, genre, focusedTreatment, opening) {
     if (recipe.id === 'one-sheet')
         return [{
                 ...recipe.pages[0],
@@ -60,7 +61,7 @@ function goalsFor(answers, blocks, recipe, genre, opening) {
         if (contents.has(rule.beat) || pages.some(page => page.beat === rule.beat && !page.optional))
             placeGoal(pages, rule, contents.has(rule.beat));
     }
-    const groups = pages.filter(page => !page.optional || contents.has(page.beat));
+    const groups = pages.filter(page => contents.has(page.beat) || (!focusedTreatment && !page.optional));
     const used = new Set(groups.map(page => page.beat));
     const extra = [...contents.keys()].filter(beat => !used.has(beat) && beat !== 'other-notes');
     const ask = groups.findIndex(page => page.beat === 'ask');
@@ -165,7 +166,7 @@ function choicesFor(choices, genre, answers, pictureBudget) {
         if (candidate.result.rest.length)
             continue;
         const { master, layout, result } = candidate;
-        const reasonParts = [result.words ? `Fits ${result.words} words in the available slots.` : layout.purpose];
+        const reasonParts = [result.words ? `Fits all ${result.words} words.` : layout.purpose];
         if (genre.masters.ids.includes(master.id))
             reasonParts.push(genre.masters.reason);
         else if (genre.families.ids.includes(master.family))
@@ -215,6 +216,8 @@ export function planDeck(answers, blocks, layouts, options) {
     const pages = [];
     const warnings = [];
     const lookup = new Map(blocks.map(block => [block.id, block]));
+    const suppliedPages = new Set(blocks.map(({ beat }) => supplementalPages.get(beat) ?? beat));
+    const focusedTreatment = layouts.some(({ family, beat, deckTypes }) => treatmentFamilies.has(family) && suppliedPages.has(beat) && deckTypes.includes(answers.deckType));
     const candidates = new Map();
     let pictureBudget = options.pictureBudget;
     const forBeat = (beat) => {
@@ -272,7 +275,7 @@ export function planDeck(answers, blocks, layouts, options) {
         } while (pieces.length);
         return [];
     }
-    for (const goal of goalsFor(answers, blocks, options.recipe, genre, options.opening)) {
+    for (const goal of goalsFor(answers, blocks, options.recipe, genre, focusedTreatment, options.opening)) {
         if (goal.beat !== 'one-sheet') {
             paginate(goal);
         }

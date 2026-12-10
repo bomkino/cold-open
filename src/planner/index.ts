@@ -90,6 +90,7 @@ interface FittedCandidate extends Candidate {
 }
 
 const individual = new Set(['cover', 'logline', 'character', 'episode', 'pilot', 'synopsis']);
+const treatmentFamilies = new Set(['music-video', 'commercial-treatment', 'audio-drama', 'game-narrative']);
 const recognizedBeats = new Set(namedBeats);
 const lexicalOrder = (a: string, b: string) => a === b ? 0 : a < b ? -1 : 1;
 
@@ -117,6 +118,7 @@ function goalsFor(
   blocks: readonly PlanBlock[],
   recipe: DeckRecipe,
   genre: GenreProfile,
+  focusedTreatment: boolean,
   opening?: readonly OpeningBeat[],
 ): Goal[] {
   if (recipe.id === 'one-sheet') return [{
@@ -143,7 +145,7 @@ function goalsFor(
     if (contents.has(rule.beat) || pages.some(page => page.beat === rule.beat && !page.optional)) placeGoal(pages, rule, contents.has(rule.beat));
   }
 
-  const groups = pages.filter(page => !page.optional || contents.has(page.beat));
+  const groups = pages.filter(page => contents.has(page.beat) || (!focusedTreatment && !page.optional));
   const used = new Set(groups.map(page => page.beat));
   const extra = [...contents.keys()].filter(beat => !used.has(beat) && beat !== 'other-notes');
   const ask = groups.findIndex(page => page.beat === 'ask');
@@ -260,7 +262,7 @@ function choicesFor(choices: FittedCandidate[], genre: GenreProfile, answers: Pl
   for (const candidate of choices) {
     if (candidate.result.rest.length) continue;
     const { master, layout, result } = candidate;
-    const reasonParts = [result.words ? `Fits ${result.words} words in the available slots.` : layout.purpose];
+    const reasonParts = [result.words ? `Fits all ${result.words} words.` : layout.purpose];
     if (genre.masters.ids.includes(master.id)) reasonParts.push(genre.masters.reason);
     else if (genre.families.ids.includes(master.family)) reasonParts.push(genre.families.reason);
     else if (pictureScore(candidate.pictureSlots, answers.hasStills) === 0) reasonParts.push(answersRules.stills[answers.hasStills ? 'yes' : 'no'].reason);
@@ -308,6 +310,9 @@ export function planDeck(
   const pages: PlannedPage[] = [];
   const warnings: string[] = [];
   const lookup = new Map(blocks.map(block => [block.id, block]));
+  const suppliedPages = new Set(blocks.map(({ beat }) => supplementalPages.get(beat) ?? beat));
+  const focusedTreatment = layouts.some(({ family, beat, deckTypes }) =>
+    treatmentFamilies.has(family) && suppliedPages.has(beat) && deckTypes.includes(answers.deckType));
   const candidates = new Map<string, Candidate[]>();
   let pictureBudget = options.pictureBudget;
   const forBeat = (beat: string) => {
@@ -364,7 +369,7 @@ export function planDeck(
     return [];
   }
 
-  for (const goal of goalsFor(answers, blocks, options.recipe, genre, options.opening)) {
+  for (const goal of goalsFor(answers, blocks, options.recipe, genre, focusedTreatment, options.opening)) {
     if (goal.beat !== 'one-sheet') {
       paginate(goal);
     } else {

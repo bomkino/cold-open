@@ -18,7 +18,8 @@
     "sample": "juniper-and-the-weather-wardrobe",
     "copy": {
       "film-title": {
-        "block": "raw-title"
+        "block": "raw-title",
+        "text": "Juniper and the Weather Wardrobe"
       }
     },
     "pictures": {
@@ -100,7 +101,8 @@
     "sample": "the-second-first-course",
     "copy": {
       "film-title": {
-        "block": "cover"
+        "block": "cover",
+        "text": "The Second First Course"
       }
     },
     "pictures": {
@@ -111,7 +113,8 @@
     "sample": "juniper-and-the-weather-wardrobe",
     "copy": {
       "first-fact": {
-        "block": "raw-cover-premise"
+        "block": "raw-cover-premise",
+        "text": "The town’s wind fits inside one bedsheet."
       },
       "film-title": {
         "block": "raw-title"
@@ -328,7 +331,8 @@
     "sample": "juniper-and-the-weather-wardrobe",
     "copy": {
       "film-title": {
-        "block": "raw-title"
+        "block": "raw-title",
+        "text": "Juniper and the\nWeather Wardrobe"
       }
     },
     "pictures": {

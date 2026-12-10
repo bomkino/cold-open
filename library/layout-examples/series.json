@@ -48,10 +48,12 @@
         "block": "series-engine"
       },
       "example-one": {
-        "block": "raw-first-case"
+        "block": "raw-first-case",
+        "text": "A tree raises a question about where a bus can stop."
       },
       "example-two": {
-        "block": "raw-second-case"
+        "block": "raw-second-case",
+        "text": "A piano in Lost Property needs to fit in a drawer."
       }
     }
   },

@@ -1,0 +1,95 @@
+{
+  "music-video-refrain-return": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": {
+        "text": "The refrain returns"
+      },
+      "track-version": {
+        "text": "Last Shift, rehearsal arrangement"
+      },
+      "first-label": {
+        "text": "First refrain"
+      },
+      "first-refrain": {
+        "text": "From across the yard, the porter drags an empty red crate under the white canopy."
+      },
+      "repeat-label": {
+        "text": "Repeated refrain"
+      },
+      "repeated-refrain": {
+        "text": "Same camera. The porter leaves the crate by the doors and moves out of frame."
+      },
+      "refrain-change": {
+        "text": "The crate stays. Beyond the glass, the coats begin to swing."
+      }
+    }
+  },
+  "music-video-cut-and-hold": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": {
+        "text": "Where the cut waits"
+      },
+      "track-version": {
+        "text": "Last Shift, rehearsal arrangement"
+      },
+      "sound-label": {
+        "text": "Sound before the cut"
+      },
+      "sound-before-cut": {
+        "text": "The low organ drops out under the last word."
+      },
+      "hold-label": {
+        "text": "Hold the picture"
+      },
+      "picture-held": {
+        "text": "Stay in the empty booth while one window light clicks off."
+      },
+      "release-label": {
+        "text": "Release cue"
+      },
+      "release-cue": {
+        "text": "The bell comes back by itself."
+      },
+      "next-label": {
+        "text": "Next picture"
+      },
+      "next-picture": {
+        "text": "The porter is already on the dry side of the glass."
+      }
+    }
+  },
+  "music-video-rehearsal-handoff": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": {
+        "text": "Rehearse the release"
+      },
+      "track-version": {
+        "text": "Last Shift, rehearsal arrangement"
+      },
+      "playback-label": {
+        "text": "Playback cue"
+      },
+      "playback-cue": {
+        "text": "The bare breath before the next refrain."
+      },
+      "performer-label": {
+        "text": "Performer action"
+      },
+      "performer-action": {
+        "text": "Stop the crate against the painted line and let go before the bell."
+      },
+      "camera-label": {
+        "text": "Camera condition"
+      },
+      "camera-condition": {
+        "text": "Stay low enough to see the hand release and the crate touch the line."
+      },
+      "alternate-take": {
+        "text": "For a second take, hold the crate until the bell begins. Compare the two gestures."
+      }
+    }
+  }
+}

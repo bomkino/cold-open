@@ -1,0 +1,33 @@
+{
+  "series-the-room-changes-use": {
+    "sample": "the-window-for-exceptions",
+    "copy": {
+      "page-heading": {
+        "text": "One window, different work"
+      },
+      "picture-note": {
+        "text": "Illustrative stills"
+      },
+      "first-episode-label": {
+        "block": "raw-one",
+        "text": "Episode 1"
+      },
+      "first-room-use": {
+        "block": "episode-one",
+        "text": "An applicant wants to move the bus stop's painted line out from under a plum tree. Nell sends him to Transportation."
+      },
+      "second-episode-label": {
+        "block": "raw-two",
+        "text": "Episode 2"
+      },
+      "second-room-use": {
+        "block": "episode-two",
+        "text": "A piano is turned in to Lost Property. Davi needs it to fit in a drawer in the inventory system."
+      }
+    },
+    "pictures": {
+      "first-room-view": "next-window-papers-waist-level",
+      "second-room-view": "next-window-permit-piano"
+    }
+  }
+}

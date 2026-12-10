@@ -1,36 +1,36 @@
 {
   "id": "sodium-street",
   "name": "Sodium street",
-  "purpose": "A copper streetlamp against cool asphalt. Keep the accent close to one witness or location.",
+  "purpose": "Rain-dark pavement in daylight and a copper streetlamp after dark. Use the accent for a witness or location.",
   "genres": [
     "crime"
   ],
   "colors": {
     "day": {
       "paper": [
-        0.938,
-        0.023,
-        75
+        0.922,
+        0.008,
+        231
       ],
       "ink": [
         0.175,
-        0.020000000000000004,
+        0.02,
         233
       ],
       "ink-muted": [
-        0.385,
-        0.048,
-        233
+        0.383,
+        0.033,
+        237
       ],
       "accent": [
-        0.43,
-        0.125,
-        63
+        0.425,
+        0.055,
+        244
       ],
       "accent-ink": [
         0.992,
-        0.006,
-        75
+        0.004,
+        230
       ],
       "picture-scrim": [
         0.105,
@@ -39,8 +39,8 @@
       ],
       "ink-on-picture": [
         0.989,
-        0.008,
-        75
+        0.005,
+        233
       ],
       "rule": [
         0.67,

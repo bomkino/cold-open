@@ -59,8 +59,8 @@
       "anchor": "bottom",
       "fit": "cover",
       "focal": [
-        0.45,
-        0.71
+        0.46,
+        0.95
       ],
       "artDirection": "Use one recognizable object at the near left of the actual surface where it was left. Keep its complete outline, and leave enough floor, counter or ground for the wide low crop."
     },
@@ -88,40 +88,30 @@
     }
   ],
   "axes": {
-    "ratios": [
-      0.9,
-      1,
-      1.2
-    ],
-    "focals": [
-      [
-        0.46,
-        0.52
-      ],
-      [
-        0.54,
-        0.57
-      ]
-    ],
     "mirrors": [
       false,
       true
     ],
-    "rule": "Protect the whole outline and the surface that identifies it. Use a small inset when the object already fills its shot. Keep the broad low strip when the floor tells part of the story.",
+    "rule": "Keep the complete object and the surface that identifies it. An inset is a complete view, and a low strip keeps enough of that surface to tell the story.",
     "arrangements": [
       {
         "id": "an-object-high-in-the-room",
-        "name": "The lone object above the name",
-        "why": "Let a small recognizable prop sit above the name on the left. The open right side suggests space its owner has already crossed.",
+        "name": "An object high in the room",
+        "why": "Start from the complete object in a square print, then follow its left edge down to the title.",
         "layers": [
           {
             "id": "left-object",
             "box": {
               "x": 16,
               "y": 8,
-              "w": 42,
-              "h": 42
+              "w": 48,
+              "h": 48
             },
+            "aspect": 1,
+            "focal": [
+              0.42,
+              0.72
+            ],
             "align": "left",
             "anchor": "top"
           },
@@ -129,9 +119,9 @@
             "id": "film-title",
             "box": {
               "x": 16,
-              "y": 56,
+              "y": 61,
               "w": 168,
-              "h": 44
+              "h": 39
             },
             "align": "left",
             "anchor": "top"
@@ -140,17 +130,22 @@
       },
       {
         "id": "trace-in-a-far-corner",
-        "name": "The object on the far side of the room",
-        "why": "Give the object its complete outline in a larger square. Leave the project title across the gap at the same ground line.",
+        "name": "An intact object in the far corner",
+        "why": "Keep the complete object in a square print. The title leads across the quiet lower register to where it was left.",
         "layers": [
           {
             "id": "left-object",
             "box": {
-              "x": 123,
-              "y": 39,
-              "w": 61,
-              "h": 61
+              "x": 128,
+              "y": 44,
+              "w": 56,
+              "h": 56
             },
+            "aspect": 1,
+            "focal": [
+              0.44,
+              0.78
+            ],
             "align": "right",
             "anchor": "bottom"
           },
@@ -158,9 +153,9 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 108,
-              "h": 67
+              "y": 31,
+              "w": 116,
+              "h": 69
             },
             "align": "left",
             "anchor": "bottom"
@@ -169,17 +164,22 @@
       },
       {
         "id": "found-at-the-center",
-        "name": "The object suspended in the center",
-        "why": "Place a single recognizable object on the center line. Let the title answer it from below with the same quiet space on either side.",
+        "name": "The object on the center line",
+        "why": "Start with the whole object and its resting place. Drop to the same center line for the film name.",
         "layers": [
           {
             "id": "left-object",
             "box": {
-              "x": 75,
-              "y": 18,
-              "w": 42,
-              "h": 42
+              "x": 69,
+              "y": 10,
+              "w": 54,
+              "h": 54
             },
+            "aspect": 1,
+            "focal": [
+              0.44,
+              0.75
+            ],
             "align": "center",
             "anchor": "top"
           },
@@ -187,11 +187,113 @@
             "id": "film-title",
             "box": {
               "x": 8,
-              "y": 66,
+              "y": 69,
               "w": 176,
-              "h": 34
+              "h": 32
             },
             "align": "center",
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "read-through-the-found-object",
+        "name": "A complete print beside the title",
+        "why": "Place the whole found object just before the title and keep enough background to show where it was left.",
+        "layers": [
+          {
+            "id": "left-object",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 56,
+              "h": 74
+            },
+            "aspect": 1.18,
+            "focal": [
+              0.43,
+              0.77
+            ],
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 69,
+              "y": 18,
+              "w": 115,
+              "h": 76
+            },
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "a-wider-view-of-the-bench",
+        "name": "A wide view of the resting place",
+        "why": "Take in more of the object’s setting, then let the title sit close to the edge of that frame.",
+        "layers": [
+          {
+            "id": "left-object",
+            "box": {
+              "x": 38,
+              "y": 44,
+              "w": 146,
+              "h": 56
+            },
+            "aspect": 1.85,
+            "focal": [
+              0.44,
+              0.91
+            ],
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 32
+            },
+            "align": "left",
+            "anchor": "bottom"
+          }
+        ]
+      },
+      {
+        "id": "the-photo-points-to-the-name",
+        "name": "A low photograph below the name",
+        "why": "Place the find below the title. Leave one physical clue about where it landed in the wider view.",
+        "layers": [
+          {
+            "id": "left-object",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 126,
+              "h": 57
+            },
+            "aspect": 1.63,
+            "focal": [
+              0.44,
+              0.9
+            ],
+            "align": "left",
+            "anchor": "bottom"
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 48,
+              "y": 8,
+              "w": 136,
+              "h": 32
+            },
+            "align": "right",
             "anchor": "top"
           }
         ]

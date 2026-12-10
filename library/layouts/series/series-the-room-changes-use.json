@@ -1,0 +1,801 @@
+{
+  "id": "series-the-room-changes-use",
+  "family": "series",
+  "name": "The room changes jobs",
+  "beat": "episode",
+  "purpose": "Show how one recurring workplace serves two different episode actions.",
+  "rationale": {
+    "beat": "A place the audience recognizes lets a different task begin without explaining the room again.",
+    "why_this_composition": "One line carries the room across two episode views. Each account stays with the picture that gives the action a physical place.",
+    "use_when": "Use when the writer can name one recurring workplace and two episodes that give it different work.",
+    "avoid_when": "Choose two separate location pages when the settings have no shared feature the reader can recognize.",
+    "pairs_with": [
+      "series-engine-different-outcomes",
+      "series-episode-closed-case"
+    ],
+    "teaches": "Use two specific episode actions and one physical feature that recurs. Identify the pictures by their actual status.",
+    "precedent": [
+      "FD-05",
+      "FD-11",
+      "codex/ideas/next-pages.md"
+    ]
+  },
+  "deckTypes": [
+    "series",
+    "limited-series"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "series",
+    "episode",
+    "copy-gated"
+  ],
+  "soul": "The counter stays in view as the work moves from passing a form to finding a place in the inventory for a piano.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "box": {
+        "x": 8,
+        "y": 7,
+        "w": 110,
+        "h": 12
+      },
+      "beat": "room-subject",
+      "role": "title",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Name the recurring place.",
+        "example": "One window, different work",
+        "caveat": "Use the same workplace for both episodes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "picture-note",
+      "box": {
+        "x": 122,
+        "y": 10,
+        "w": 61,
+        "h": 6
+      },
+      "beat": "room-picture-source",
+      "role": "label",
+      "color": "ink-muted",
+      "align": "right",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 7,
+        "placeholder": "Identify what the pictures are.",
+        "example": "Illustrative stills",
+        "caveat": "State their source or status. Claim a matched camera view only if it was matched."
+      }
+    },
+    {
+      "type": "image",
+      "id": "first-room-view",
+      "box": {
+        "x": 8,
+        "y": 21,
+        "w": 83,
+        "h": 50
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.52,
+        0.49
+      ],
+      "artDirection": "Show the recurring room at its first task. Keep a physical feature that helps the reader recognize the room in the next image."
+    },
+    {
+      "type": "image",
+      "id": "second-room-view",
+      "box": {
+        "x": 100,
+        "y": 21,
+        "w": 83,
+        "h": 50
+      },
+      "aspect": 1.66,
+      "align": "left",
+      "anchor": "top",
+      "fit": "cover",
+      "focal": [
+        0.55,
+        0.47
+      ],
+      "artDirection": "Show the room serving a different episode task. Keep the shared feature and include the new action, object or evidence."
+    },
+    {
+      "type": "shape",
+      "id": "counter-line",
+      "box": {
+        "x": 8,
+        "y": 72,
+        "w": 175,
+        "h": 1
+      },
+      "shape": "rect",
+      "color": "rule"
+    },
+    {
+      "type": "text",
+      "id": "first-episode-label",
+      "box": {
+        "x": 8,
+        "y": 77,
+        "w": 80,
+        "h": 5
+      },
+      "beat": "room-episode-label-one",
+      "role": "label",
+      "color": "ink-muted",
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Give the first episode’s supplied label.",
+        "example": "Episode 1",
+        "caveat": "Preserve the writer’s episode number or title."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-room-use",
+      "box": {
+        "x": 8,
+        "y": 83,
+        "w": 82,
+        "h": 23
+      },
+      "beat": "room-use-one",
+      "role": "body",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 25,
+        "placeholder": "Say what the room lets someone do in the first episode.",
+        "example": "An applicant wants to move the bus stop's painted line out from under a plum tree. Nell sends him to Transportation.",
+        "caveat": "Use an actual episode action. An illustrative picture can suggest the place without depicting the exact action."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-episode-label",
+      "box": {
+        "x": 100,
+        "y": 77,
+        "w": 84,
+        "h": 5
+      },
+      "beat": "room-episode-label-two",
+      "role": "label",
+      "color": "ink-muted",
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Give the second episode’s supplied label.",
+        "example": "Episode 2",
+        "caveat": "Preserve the writer’s episode number or title."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-room-use",
+      "box": {
+        "x": 100,
+        "y": 83,
+        "w": 84,
+        "h": 23
+      },
+      "beat": "room-use-two",
+      "role": "body",
+      "color": "ink",
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 25,
+        "placeholder": "Say what different job the room has in the second episode.",
+        "example": "A piano is turned in to Lost Property. Davi needs it to fit in a drawer in the inventory system.",
+        "caveat": "Use the writer’s different action. Keep it with the second picture."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the first episode before the second and let each view carry its own action. Use the line to join the workplace across both views.",
+    "arrangements": [
+      {
+        "id": "room-before-name",
+        "name": "The counter enters first",
+        "why": "Let the two views establish the shared work surface before naming it. Keep the episode texts beneath the views they belong to.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 100,
+              "y": 58,
+              "w": 84,
+              "h": 15
+            }
+          },
+          {
+            "id": "picture-note",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 84,
+              "h": 6
+            },
+            "align": "left"
+          },
+          {
+            "id": "first-room-view",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 84,
+              "h": 48
+            }
+          },
+          {
+            "id": "second-room-view",
+            "box": {
+              "x": 100,
+              "y": 8,
+              "w": 84,
+              "h": 48
+            }
+          },
+          {
+            "id": "counter-line",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode-label",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "first-room-use",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 84,
+              "h": 24
+            }
+          },
+          {
+            "id": "second-episode-label",
+            "box": {
+              "x": 100,
+              "y": 74,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "second-room-use",
+            "box": {
+              "x": 100,
+              "y": 81,
+              "w": 84,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "along-the-sill",
+        "name": "One sill at two scales",
+        "why": "Open with a broad view. Bring the second task in tighter while keeping both views on the same lower edge.",
+        "layers": [
+          {
+            "id": "first-room-view",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 87,
+              "h": 51
+            }
+          },
+          {
+            "id": "second-room-view",
+            "box": {
+              "x": 104,
+              "y": 32,
+              "w": 80,
+              "h": 39
+            }
+          },
+          {
+            "id": "first-room-use",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 89,
+              "h": 23
+            }
+          },
+          {
+            "id": "second-episode-label",
+            "box": {
+              "x": 104,
+              "y": 77,
+              "w": 80,
+              "h": 5
+            }
+          },
+          {
+            "id": "second-room-use",
+            "box": {
+              "x": 104,
+              "y": 83,
+              "w": 80,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-workstations",
+        "name": "Two episodes down one counter",
+        "why": "Read down the shared counter line. Each room view stays beside its own episode label and action.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 110,
+              "h": 12
+            }
+          },
+          {
+            "id": "picture-note",
+            "box": {
+              "x": 120,
+              "y": 10,
+              "w": 64,
+              "h": 6
+            }
+          },
+          {
+            "id": "first-room-view",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 60,
+              "h": 36
+            }
+          },
+          {
+            "id": "second-room-view",
+            "box": {
+              "x": 8,
+              "y": 64,
+              "w": 60,
+              "h": 36
+            }
+          },
+          {
+            "id": "counter-line",
+            "box": {
+              "x": 74,
+              "y": 20,
+              "w": 1,
+              "h": 80
+            }
+          },
+          {
+            "id": "first-episode-label",
+            "box": {
+              "x": 82,
+              "y": 21,
+              "w": 85,
+              "h": 6
+            }
+          },
+          {
+            "id": "first-room-use",
+            "box": {
+              "x": 82,
+              "y": 29,
+              "w": 102,
+              "h": 26
+            }
+          },
+          {
+            "id": "second-episode-label",
+            "box": {
+              "x": 82,
+              "y": 65,
+              "w": 85,
+              "h": 6
+            }
+          },
+          {
+            "id": "second-room-use",
+            "box": {
+              "x": 82,
+              "y": 73,
+              "w": 102,
+              "h": 27
+            }
+          }
+        ]
+      },
+      {
+        "id": "second-task-fills-the-window",
+        "name": "More room for the second use",
+        "why": "Keep the first view close to the heading and give the second task the larger view. Both images meet the same sill line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 63,
+              "h": 15
+            }
+          },
+          {
+            "id": "picture-note",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 64,
+              "h": 6
+            },
+            "align": "left"
+          },
+          {
+            "id": "first-room-view",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 66,
+              "h": 38
+            }
+          },
+          {
+            "id": "second-room-view",
+            "box": {
+              "x": 80,
+              "y": 10,
+              "w": 104,
+              "h": 62
+            }
+          },
+          {
+            "id": "counter-line",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode-label",
+            "box": {
+              "x": 8,
+              "y": 77,
+              "w": 66,
+              "h": 5
+            }
+          },
+          {
+            "id": "first-room-use",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 68,
+              "h": 25
+            }
+          },
+          {
+            "id": "second-episode-label",
+            "box": {
+              "x": 80,
+              "y": 77,
+              "w": 104,
+              "h": 5
+            }
+          },
+          {
+            "id": "second-room-use",
+            "box": {
+              "x": 80,
+              "y": 82,
+              "w": 104,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-views-past-the-heading",
+        "name": "The room and its two uses",
+        "why": "Name the shared place on the left. Give the episode views and actions a single working surface beside it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 55,
+              "h": 19
+            }
+          },
+          {
+            "id": "picture-note",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 55,
+              "h": 7
+            },
+            "align": "left"
+          },
+          {
+            "id": "first-room-view",
+            "box": {
+              "x": 69,
+              "y": 18,
+              "w": 54,
+              "h": 32
+            }
+          },
+          {
+            "id": "second-room-view",
+            "box": {
+              "x": 130,
+              "y": 18,
+              "w": 54,
+              "h": 32
+            }
+          },
+          {
+            "id": "counter-line",
+            "box": {
+              "x": 69,
+              "y": 52,
+              "w": 115,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode-label",
+            "box": {
+              "x": 69,
+              "y": 57,
+              "w": 54,
+              "h": 5
+            }
+          },
+          {
+            "id": "first-room-use",
+            "box": {
+              "x": 69,
+              "y": 64,
+              "w": 54,
+              "h": 38
+            }
+          },
+          {
+            "id": "second-episode-label",
+            "box": {
+              "x": 130,
+              "y": 57,
+              "w": 54,
+              "h": 5
+            }
+          },
+          {
+            "id": "second-room-use",
+            "box": {
+              "x": 130,
+              "y": 64,
+              "w": 54,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-two-accounts-lead",
+        "name": "Episode notes before the images",
+        "why": "Name the two jobs before showing their shared workplace. Preserve the line below the two corresponding views.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 108,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-episode-label",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "first-room-use",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 84,
+              "h": 23
+            }
+          },
+          {
+            "id": "second-episode-label",
+            "box": {
+              "x": 100,
+              "y": 24,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "second-room-use",
+            "box": {
+              "x": 100,
+              "y": 31,
+              "w": 84,
+              "h": 23
+            }
+          },
+          {
+            "id": "first-room-view",
+            "box": {
+              "x": 8,
+              "y": 55,
+              "w": 84,
+              "h": 47
+            }
+          },
+          {
+            "id": "second-room-view",
+            "box": {
+              "x": 100,
+              "y": 55,
+              "w": 84,
+              "h": 47
+            }
+          },
+          {
+            "id": "counter-line",
+            "box": {
+              "x": 8,
+              "y": 104,
+              "w": 176,
+              "h": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "counter-in-an-inset",
+        "name": "An inset cut across the counter",
+        "why": "Bring the two views into one inset band and keep their notes directly below on the same reading edges.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 17,
+              "y": 8,
+              "w": 100,
+              "h": 15
+            }
+          },
+          {
+            "id": "picture-note",
+            "box": {
+              "x": 122,
+              "y": 13,
+              "w": 53,
+              "h": 6
+            }
+          },
+          {
+            "id": "first-room-view",
+            "box": {
+              "x": 17,
+              "y": 26,
+              "w": 75,
+              "h": 45
+            }
+          },
+          {
+            "id": "second-room-view",
+            "box": {
+              "x": 100,
+              "y": 26,
+              "w": 75,
+              "h": 45
+            }
+          },
+          {
+            "id": "counter-line",
+            "box": {
+              "x": 17,
+              "y": 72,
+              "w": 158,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-episode-label",
+            "box": {
+              "x": 17,
+              "y": 76,
+              "w": 75,
+              "h": 5
+            }
+          },
+          {
+            "id": "first-room-use",
+            "box": {
+              "x": 17,
+              "y": 83,
+              "w": 75,
+              "h": 23
+            }
+          },
+          {
+            "id": "second-episode-label",
+            "box": {
+              "x": 100,
+              "y": 76,
+              "w": 75,
+              "h": 5
+            }
+          },
+          {
+            "id": "second-room-use",
+            "box": {
+              "x": 100,
+              "y": 83,
+              "w": 75,
+              "h": 23
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

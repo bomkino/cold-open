@@ -1,0 +1,29 @@
+{
+  "work-sample-where-to-start": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "prior-title": {
+        "text": "Pool edge camera study"
+      },
+      "work-source": {
+        "text": "Illustrative camera study for The Pool at Six"
+      },
+      "work-sample-version": {
+        "text": "Proposed rehearsal setup"
+      },
+      "entry-label": {
+        "text": "Start here"
+      },
+      "work-sample-entry": {
+        "text": "When the watch leaves the frame"
+      },
+      "watch-label": {
+        "text": "Watch for"
+      },
+      "main-copy": {
+        "text": "Ludo’s reach staying readable at water level after his watch goes out of view."
+      }
+    },
+    "pictures": {}
+  }
+}

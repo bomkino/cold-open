@@ -19,7 +19,7 @@ function card(title: string, visual: HTMLElement, purpose: string): HTMLElement 
 
 function slotNotes(layout: Layout): HTMLDetailsElement {
   const details = make('details');
-  details.append(make('summary', undefined, 'Word budgets and notes'), make('p', undefined, layout.rationale.use_when), make('p', undefined, layout.rationale.avoid_when));
+  details.append(make('summary', undefined, 'Word limits and notes'), make('p', undefined, layout.rationale.use_when), make('p', undefined, layout.rationale.avoid_when));
   const slots = layout.layers.filter((layer): layer is SlotLayer => layer.type === 'text' && layer.teaching.maxWords > 0);
   if (slots.length) {
     const notes = make('ul');

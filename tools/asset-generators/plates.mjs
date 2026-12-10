@@ -37,14 +37,14 @@ const overlays = shapes.flatMap(({ id, ...geometry }) => Object.entries(neutral)
 ));
 
 const stills = [
-  { id: 'carbon-season', look: 'horizon', seed: 1977, colors: ['#191311', '#735547', '#e3b581'], description: 'Layered ridges under an amber sky.' },
+  { id: 'carbon-season', look: 'horizon', seed: 1977, colors: ['#171c23', '#555e60', '#bec3bf'], description: 'Layered ridges under a gray sky.' },
   { id: 'the-tide-has-a-timetable', look: 'mist', seed: 94, colors: ['#14202a', '#4e697b', '#b2b5ad'], description: 'Gray winter air low over the inlet.' },
   { id: 'the-window-for-exceptions', look: 'paper', seed: 38, colors: ['#554336', '#a88b6e', '#ecdcc0'], description: 'Warm paper with a soft fold across the bottom.' },
   { id: 'the-pool-at-six', look: 'water', seed: 612, colors: ['#0f2226', '#31656b', '#b8d8c3'], description: 'Dim turquoise reflections across a closed pool.' },
   { id: 'night-shift-at-the-spare-sky', look: 'scanlines', seed: 204, colors: ['#10101b', '#303759', '#a3b2de'], description: 'Blue light pulsing across a monitor.' },
   { id: 'juniper-and-the-weather-wardrobe', look: 'gradient-mesh', seed: 31, colors: ['#433553', '#9886a8', '#f3d5aa'], description: 'Lavender and warm light through the folds of a sheet.' },
   { id: 'a-voice-below-the-toll', look: 'light-leak', seed: 428, colors: ['#130e13', '#633024', '#ef9d59'], description: 'A strip of amber light receding into a dark tunnel.' },
-  { id: 'the-second-first-course', look: 'film-base', seed: 14, colors: ['#372c29', '#997463', '#f0c39d'], description: 'Warm light falling across the far wall of the kitchen.' },
+  { id: 'the-second-first-course', look: 'film-base', seed: 14, colors: ['#24292e', '#646d72', '#c8c4bb'], description: 'Working light over brushed steel and linen.' },
 ];
 
 function manifestEntry(id, folder, source, settings, bytes, description) {

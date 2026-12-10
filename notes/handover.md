@@ -16,7 +16,7 @@
 - Overnight work is on `codex/overnight-1`. The current task and evidence live in `codex/STATE.md`.
 - Paste, beat assignment, fit, editable PowerPoint and PDF all run in the browser. The site build is in `public/`; the current public Pages placeholder stays on `main`.
 - Verified during the run: a full 60-case native PowerPoint QA matrix, all nine site routes at four widths, and full master fit across all 26 pairs and three sizes. Refresh these after bank and art changes.
-- Current proof: eight first-five opening sequences, 353 reviewed original stills, and 183 authored masters with 1,519 retained alternatives. The samples bind authored geometry and source-specific pictures in `library/images/deck-art.json`. Each of the eight sample openings and the new eleven-page one-photo deck passed independent reading. The gallery uses each example film’s paper and type with the deck engine’s measured lines. The family reread continues.
+- Current proof: eight first-five opening sequences, 353 reviewed original stills, 70.34 MB of stills, and 190 authored masters with 1,544 retained alternatives. The samples bind authored geometry and source-specific pictures in `library/images/deck-art.json`. Each of the eight sample openings and the new eleven-page one-photo deck passed independent reading. The gallery uses each example film’s paper and type with the deck engine’s measured lines. The independent reread of thirty lower-scoring masters passed after seven corrections. Music treatment writing exports in its original three-page sequence.
 
 ## Rules that must survive
 

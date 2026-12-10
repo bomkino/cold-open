@@ -1,0 +1,978 @@
+{
+  "id": "music-video-cut-and-hold",
+  "family": "music-video",
+  "name": "Where the cut waits",
+  "beat": "music-video-cut-and-hold",
+  "purpose": "Locate the sound that starts a hold and the later cue that releases it.",
+  "rationale": {
+    "beat": "Locate the sound that starts a hold and the later cue that releases it.",
+    "why_this_composition": "A full color interval holds the screen direction between the sound and the exit. The release and next image read as one edit.",
+    "use_when": "Use when the track asks the viewer to wait through a change before the next cut.",
+    "avoid_when": "Use the refrain page when a movement returns in a different section.",
+    "pairs_with": [
+      "music-video-refrain-return",
+      "music-video-rehearsal-handoff"
+    ],
+    "teaches": "Name one audible start, what stays on screen, and the sound that releases the next image.",
+    "precedent": [
+      "https://helpx.adobe.com/premiere/desktop/organize-media/apply-labeling/overview-of-markers.html"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "music-video",
+    "copy-gated"
+  ],
+  "soul": "The black between images has an audible edge.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "hold-field",
+      "shape": "rect",
+      "box": {
+        "x": 55,
+        "y": 23,
+        "w": 76,
+        "h": 72
+      },
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 103,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Where the cut waits",
+        "example": "Where the cut waits",
+        "caveat": "Name the move this page lets the reader see or hear."
+      }
+    },
+    {
+      "type": "text",
+      "id": "track-version",
+      "beat": "music-edit-track-version",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 126,
+        "y": 9,
+        "w": 58,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 8,
+        "placeholder": "Edit track version",
+        "example": "Last Shift, rehearsal arrangement",
+        "caveat": "Use the track name and the specific version you are discussing. Name a rough version as rough."
+      }
+    },
+    {
+      "type": "text",
+      "id": "sound-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 31,
+        "w": 40,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Sound before the cut",
+        "example": "Sound before the cut",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "sound-before-cut",
+      "beat": "music-sound-before-cut",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 37,
+        "w": 40,
+        "h": 29
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 16,
+        "placeholder": "Name the sound that starts the held picture.",
+        "example": "The low organ drops out under the last word.",
+        "caveat": "Quote a supplied cue name or describe a sound in the specified track."
+      }
+    },
+    {
+      "type": "text",
+      "id": "hold-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "accent-ink",
+      "box": {
+        "x": 63,
+        "y": 34,
+        "w": 60,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Hold the picture",
+        "example": "Hold the picture",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "picture-held",
+      "beat": "music-video-cut-and-hold",
+      "role": "quote",
+      "color": "accent-ink",
+      "box": {
+        "x": 63,
+        "y": 41,
+        "w": 62,
+        "h": 50
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 8,
+        "maxWords": 24,
+        "placeholder": "Describe what stays on screen.",
+        "example": "Stay in the empty booth while one window light clicks off.",
+        "caveat": "Say what can be seen during the hold. Add a duration only if one has been supplied."
+      }
+    },
+    {
+      "type": "text",
+      "id": "release-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 139,
+        "y": 44,
+        "w": 45,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Release cue",
+        "example": "Release cue",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "release-cue",
+      "beat": "music-release-cue",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 139,
+        "y": 50,
+        "w": 45,
+        "h": 20
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 16,
+        "placeholder": "Name the sound that releases the cut.",
+        "example": "The bell comes back by itself.",
+        "caveat": "Identify an audible event the editor can find."
+      }
+    },
+    {
+      "type": "text",
+      "id": "next-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 139,
+        "y": 72,
+        "w": 45,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Next picture",
+        "example": "Next picture",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "next-picture",
+      "beat": "music-next-picture",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 139,
+        "y": 78,
+        "w": 45,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 18,
+        "placeholder": "Name the image that follows the release.",
+        "example": "The porter is already on the dry side of the glass.",
+        "caveat": "Keep the next image and its cue close enough to read as one decision."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Read sound, hold, release, and next image in order. The space around a line does not represent a duration.",
+    "arrangements": [
+      {
+        "id": "sound-over-wide-hold",
+        "name": "Put the track above the hold",
+        "why": "Read the incoming sound against the full width of the held image.",
+        "layers": [
+          {
+            "id": "hold-field",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 176,
+              "h": 38
+            }
+          },
+          {
+            "id": "sound-label",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 166,
+              "h": 4
+            }
+          },
+          {
+            "id": "sound-before-cut",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 166,
+              "h": 9
+            }
+          },
+          {
+            "id": "hold-label",
+            "box": {
+              "x": 16,
+              "y": 42,
+              "w": 157,
+              "h": 4
+            }
+          },
+          {
+            "id": "picture-held",
+            "box": {
+              "x": 16,
+              "y": 49,
+              "w": 157,
+              "h": 27
+            }
+          },
+          {
+            "id": "release-label",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 78,
+              "h": 4
+            }
+          },
+          {
+            "id": "release-cue",
+            "box": {
+              "x": 8,
+              "y": 87,
+              "w": 78,
+              "h": 17
+            }
+          },
+          {
+            "id": "next-label",
+            "box": {
+              "x": 96,
+              "y": 81,
+              "w": 86,
+              "h": 4
+            }
+          },
+          {
+            "id": "next-picture",
+            "box": {
+              "x": 96,
+              "y": 87,
+              "w": 86,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "resume-after-right-hold",
+        "name": "Hold at the right then cut below",
+        "why": "Carry the sound into a wide field and let the exit sit beneath it.",
+        "layers": [
+          {
+            "id": "hold-field",
+            "box": {
+              "x": 78,
+              "y": 22,
+              "w": 106,
+              "h": 54
+            }
+          },
+          {
+            "id": "sound-label",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 62,
+              "h": 4
+            }
+          },
+          {
+            "id": "sound-before-cut",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 62,
+              "h": 36
+            }
+          },
+          {
+            "id": "hold-label",
+            "box": {
+              "x": 86,
+              "y": 26,
+              "w": 92,
+              "h": 4
+            }
+          },
+          {
+            "id": "picture-held",
+            "box": {
+              "x": 86,
+              "y": 33,
+              "w": 92,
+              "h": 36
+            }
+          },
+          {
+            "id": "release-label",
+            "box": {
+              "x": 81,
+              "y": 78,
+              "w": 43,
+              "h": 4
+            }
+          },
+          {
+            "id": "release-cue",
+            "box": {
+              "x": 81,
+              "y": 84,
+              "w": 43,
+              "h": 21
+            }
+          },
+          {
+            "id": "next-label",
+            "box": {
+              "x": 131,
+              "y": 78,
+              "w": 53,
+              "h": 4
+            }
+          },
+          {
+            "id": "next-picture",
+            "box": {
+              "x": 131,
+              "y": 84,
+              "w": 53,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "sound-to-left-cut",
+        "name": "Cut to the right from the hold",
+        "why": "Organize the held direction below a short cue while both outgoing passages share one edge.",
+        "layers": [
+          {
+            "id": "hold-field",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 90,
+              "h": 54
+            }
+          },
+          {
+            "id": "sound-label",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 94,
+              "h": 4
+            }
+          },
+          {
+            "id": "sound-before-cut",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 94,
+              "h": 13
+            }
+          },
+          {
+            "id": "hold-label",
+            "box": {
+              "x": 16,
+              "y": 50,
+              "w": 74,
+              "h": 4
+            }
+          },
+          {
+            "id": "picture-held",
+            "box": {
+              "x": 16,
+              "y": 57,
+              "w": 74,
+              "h": 37
+            }
+          },
+          {
+            "id": "release-label",
+            "box": {
+              "x": 121,
+              "y": 53,
+              "w": 63,
+              "h": 4
+            }
+          },
+          {
+            "id": "release-cue",
+            "box": {
+              "x": 121,
+              "y": 59,
+              "w": 63,
+              "h": 17
+            }
+          },
+          {
+            "id": "next-label",
+            "box": {
+              "x": 121,
+              "y": 79,
+              "w": 63,
+              "h": 4
+            }
+          },
+          {
+            "id": "next-picture",
+            "box": {
+              "x": 121,
+              "y": 85,
+              "w": 63,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "sit-in-the-center",
+        "name": "Leave a wide pause in the middle",
+        "why": "Set the longer hold in the center and use two linked short exits.",
+        "layers": [
+          {
+            "id": "hold-field",
+            "box": {
+              "x": 22,
+              "y": 42,
+              "w": 148,
+              "h": 36
+            }
+          },
+          {
+            "id": "sound-label",
+            "box": {
+              "x": 22,
+              "y": 24,
+              "w": 144,
+              "h": 4
+            }
+          },
+          {
+            "id": "sound-before-cut",
+            "box": {
+              "x": 22,
+              "y": 30,
+              "w": 144,
+              "h": 10
+            }
+          },
+          {
+            "id": "hold-label",
+            "box": {
+              "x": 30,
+              "y": 47,
+              "w": 132,
+              "h": 4
+            }
+          },
+          {
+            "id": "picture-held",
+            "box": {
+              "x": 30,
+              "y": 54,
+              "w": 132,
+              "h": 24
+            }
+          },
+          {
+            "id": "release-label",
+            "box": {
+              "x": 23,
+              "y": 82,
+              "w": 68,
+              "h": 4
+            }
+          },
+          {
+            "id": "release-cue",
+            "box": {
+              "x": 23,
+              "y": 88,
+              "w": 68,
+              "h": 16
+            }
+          },
+          {
+            "id": "next-label",
+            "box": {
+              "x": 100,
+              "y": 82,
+              "w": 70,
+              "h": 4
+            }
+          },
+          {
+            "id": "next-picture",
+            "box": {
+              "x": 100,
+              "y": 88,
+              "w": 70,
+              "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "three-turns-with-long-exit",
+        "name": "Give the release a longer ending",
+        "why": "Make a mid-width pause, and leave enough space for the next image to read independently.",
+        "layers": [
+          {
+            "id": "hold-field",
+            "box": {
+              "x": 48,
+              "y": 23,
+              "w": 74,
+              "h": 77
+            }
+          },
+          {
+            "id": "sound-label",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 31,
+              "h": 4
+            }
+          },
+          {
+            "id": "sound-before-cut",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 31,
+              "h": 39
+            }
+          },
+          {
+            "id": "hold-label",
+            "box": {
+              "x": 56,
+              "y": 30,
+              "w": 62,
+              "h": 4
+            }
+          },
+          {
+            "id": "picture-held",
+            "box": {
+              "x": 56,
+              "y": 37,
+              "w": 62,
+              "h": 51
+            }
+          },
+          {
+            "id": "release-label",
+            "box": {
+              "x": 126,
+              "y": 44,
+              "w": 58,
+              "h": 4
+            }
+          },
+          {
+            "id": "release-cue",
+            "box": {
+              "x": 126,
+              "y": 50,
+              "w": 58,
+              "h": 18
+            }
+          },
+          {
+            "id": "next-label",
+            "box": {
+              "x": 126,
+              "y": 73,
+              "w": 58,
+              "h": 4
+            }
+          },
+          {
+            "id": "next-picture",
+            "box": {
+              "x": 126,
+              "y": 79,
+              "w": 58,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "hold-low-follow-through",
+        "name": "Read the cue high and the hold low",
+        "why": "Let the hold occupy the middle step, then land both decisions near its own edge.",
+        "layers": [
+          {
+            "id": "hold-field",
+            "box": {
+              "x": 42,
+              "y": 44,
+              "w": 141,
+              "h": 36
+            }
+          },
+          {
+            "id": "sound-label",
+            "box": {
+              "x": 39,
+              "y": 26,
+              "w": 140,
+              "h": 4
+            }
+          },
+          {
+            "id": "sound-before-cut",
+            "box": {
+              "x": 39,
+              "y": 32,
+              "w": 140,
+              "h": 12
+            }
+          },
+          {
+            "id": "hold-label",
+            "box": {
+              "x": 51,
+              "y": 49,
+              "w": 124,
+              "h": 4
+            }
+          },
+          {
+            "id": "picture-held",
+            "box": {
+              "x": 51,
+              "y": 56,
+              "w": 124,
+              "h": 23
+            }
+          },
+          {
+            "id": "release-label",
+            "box": {
+              "x": 40,
+              "y": 84,
+              "w": 64,
+              "h": 4
+            }
+          },
+          {
+            "id": "release-cue",
+            "box": {
+              "x": 40,
+              "y": 90,
+              "w": 64,
+              "h": 15
+            }
+          },
+          {
+            "id": "next-label",
+            "box": {
+              "x": 111,
+              "y": 84,
+              "w": 72,
+              "h": 4
+            }
+          },
+          {
+            "id": "next-picture",
+            "box": {
+              "x": 111,
+              "y": 90,
+              "w": 72,
+              "h": 15
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrow-incoming-edge",
+        "name": "Start in a narrow sound measure",
+        "why": "A thin incoming column gives way to a long hold and a single lower line of exit.",
+        "layers": [
+          {
+            "id": "hold-field",
+            "box": {
+              "x": 55,
+              "y": 26,
+              "w": 130,
+              "h": 50
+            }
+          },
+          {
+            "id": "sound-label",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 41,
+              "h": 4
+            }
+          },
+          {
+            "id": "sound-before-cut",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 41,
+              "h": 41
+            }
+          },
+          {
+            "id": "hold-label",
+            "box": {
+              "x": 63,
+              "y": 32,
+              "w": 114,
+              "h": 4
+            }
+          },
+          {
+            "id": "picture-held",
+            "box": {
+              "x": 63,
+              "y": 39,
+              "w": 114,
+              "h": 30
+            }
+          },
+          {
+            "id": "release-label",
+            "box": {
+              "x": 55,
+              "y": 83,
+              "w": 54,
+              "h": 4
+            }
+          },
+          {
+            "id": "release-cue",
+            "box": {
+              "x": 55,
+              "y": 89,
+              "w": 54,
+              "h": 17
+            }
+          },
+          {
+            "id": "next-label",
+            "box": {
+              "x": 116,
+              "y": 83,
+              "w": 67,
+              "h": 4
+            }
+          },
+          {
+            "id": "next-picture",
+            "box": {
+              "x": 116,
+              "y": 89,
+              "w": 67,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "hold-in-a-late-inset",
+        "name": "Enter a late inset for the held moment",
+        "why": "Bring the cue in near the same edge as the title, and use the right edge for both exits.",
+        "layers": [
+          {
+            "id": "hold-field",
+            "box": {
+              "x": 70,
+              "y": 35,
+              "w": 49,
+              "h": 60
+            }
+          },
+          {
+            "id": "sound-label",
+            "box": {
+              "x": 31,
+              "y": 31,
+              "w": 35,
+              "h": 4
+            }
+          },
+          {
+            "id": "sound-before-cut",
+            "box": {
+              "x": 31,
+              "y": 37,
+              "w": 35,
+              "h": 38
+            }
+          },
+          {
+            "id": "hold-label",
+            "box": {
+              "x": 78,
+              "y": 43,
+              "w": 38,
+              "h": 4
+            }
+          },
+          {
+            "id": "picture-held",
+            "box": {
+              "x": 78,
+              "y": 50,
+              "w": 38,
+              "h": 44
+            }
+          },
+          {
+            "id": "release-label",
+            "box": {
+              "x": 127,
+              "y": 38,
+              "w": 57,
+              "h": 4
+            }
+          },
+          {
+            "id": "release-cue",
+            "box": {
+              "x": 127,
+              "y": 44,
+              "w": 57,
+              "h": 23
+            }
+          },
+          {
+            "id": "next-label",
+            "box": {
+              "x": 127,
+              "y": 71,
+              "w": 57,
+              "h": 4
+            }
+          },
+          {
+            "id": "next-picture",
+            "box": {
+              "x": 127,
+              "y": 77,
+              "w": 57,
+              "h": 27
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

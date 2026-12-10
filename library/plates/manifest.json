@@ -884,15 +884,15 @@
         "look": "horizon",
         "seed": 1977,
         "colors": [
-          "#191311",
-          "#735547",
-          "#e3b581"
+          "#171c23",
+          "#555e60",
+          "#bec3bf"
         ],
         "grain": 0.17
       },
-      "bytes": 320541,
-      "sha256": "3d3cdb55548505aa656b39d58338deb2de3ab88ac99330b7b34cbc45e36c35fb",
-      "description": "Layered ridges under an amber sky."
+      "bytes": 292477,
+      "sha256": "4ed9728d3f12b727b84ab982977960b65a40d083dc3c6b700612bedae53a0fce",
+      "description": "Layered ridges under a gray sky."
     },
     {
       "id": "the-tide-has-a-timetable",
@@ -1045,15 +1045,15 @@
         "look": "film-base",
         "seed": 14,
         "colors": [
-          "#372c29",
-          "#997463",
-          "#f0c39d"
+          "#24292e",
+          "#646d72",
+          "#c8c4bb"
         ],
         "grain": 0.17
       },
-      "bytes": 375519,
-      "sha256": "de9865915e1224417ef5226d4ab90c8682ff15cf9c30d8347d3f2fc8ecd1c421",
-      "description": "Warm light falling across the far wall of the kitchen."
+      "bytes": 357956,
+      "sha256": "fbb9f972cac49475643af811c78a8c4bc1a8f5df039b496a45f35095f64c1c2d",
+      "description": "Working light over brushed steel and linen."
     }
   ]
 }

@@ -6,7 +6,7 @@
   "purpose": "Show the ordinary task and the moment it becomes another story.",
   "rationale": {
     "beat": "Show the ordinary task and the moment it becomes another story.",
-    "why_this_composition": "The episode begins high on the right. Its supplied turn moves left and changes scale so a reader sees the shift at a glance.",
+    "why_this_composition": "The ordinary task begins at the left margin. The discovery enters farther in and below it, with room for the whole reversal.",
     "use_when": "Use when the writing describes an episode and labels its actual discovery or reversal.",
     "avoid_when": "Use a single episode field when the turn is inseparable from the sequence.",
     "pairs_with": [
@@ -48,10 +48,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 82,
-        "y": 19,
-        "w": 100,
-        "h": 31
+        "x": 8,
+        "y": 13,
+        "w": 106,
+        "h": 30
       },
       "align": "left",
       "anchor": "top",
@@ -70,10 +70,10 @@
       "role": "display",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 53,
+        "x": 33,
+        "y": 46,
         "w": 124,
-        "h": 51
+        "h": 58
       },
       "align": "left",
       "anchor": "top",

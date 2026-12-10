@@ -1,0 +1,697 @@
+{
+  "id": "music-video-refrain-return",
+  "family": "music-video",
+  "name": "The refrain returns",
+  "beat": "music-video-refrain-return",
+  "purpose": "Show what changes when a movement comes back in the track.",
+  "rationale": {
+    "beat": "Show what changes when a movement comes back in the track.",
+    "why_this_composition": "Two reading fields share a starting height like matching viewpoints. A lower field gives the difference the force of a cut.",
+    "use_when": "Use when the track returns to a section and a performer or object changes what the viewer notices.",
+    "avoid_when": "Use the editing cue page for a single cut with no returning action.",
+    "pairs_with": [
+      "music-video-cut-and-hold",
+      "music-video-rehearsal-handoff"
+    ],
+    "teaches": "Write the first action and its return beside their actual section cues. End with the one thing that changes the frame.",
+    "precedent": [
+      "https://www.ableton.com/en/live-manual/12/arrangement-view/#launching-the-arrangement-with-locators",
+      "https://okgosandbox.org/upside-down-inside-out/"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "music-video",
+    "copy-gated"
+  ],
+  "soul": "The frame comes back and one ordinary thing is still there.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "change-field",
+      "shape": "rect",
+      "box": {
+        "x": 0,
+        "y": 73,
+        "w": 192,
+        "h": 35
+      },
+      "color": "accent"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 103,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "The refrain returns",
+        "example": "The refrain returns",
+        "caveat": "Name the move this page lets the reader see or hear."
+      }
+    },
+    {
+      "type": "text",
+      "id": "track-version",
+      "beat": "music-refrain-track-version",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 126,
+        "y": 9,
+        "w": 58,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 8,
+        "placeholder": "Refrain track version",
+        "example": "Last Shift, rehearsal arrangement",
+        "caveat": "Use the track name and the specific version you are discussing. Name a rough version as rough."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 29,
+        "w": 80,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "First refrain",
+        "example": "First refrain",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-refrain",
+      "beat": "music-first-refrain",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 36,
+        "w": 80,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 7,
+        "maxWords": 24,
+        "placeholder": "Describe the first refrain action.",
+        "example": "From across the yard, the porter drags an empty red crate under the white canopy.",
+        "caveat": "Name one action and the landmark that should stay in the frame."
+      }
+    },
+    {
+      "type": "text",
+      "id": "repeat-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 102,
+        "y": 29,
+        "w": 82,
+        "h": 4
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Repeated refrain",
+        "example": "Repeated refrain",
+        "caveat": "Use the label that matches this part of the treatment."
+      }
+    },
+    {
+      "type": "text",
+      "id": "repeated-refrain",
+      "beat": "music-repeated-refrain",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 102,
+        "y": 36,
+        "w": 82,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 7,
+        "maxWords": 24,
+        "placeholder": "Describe the repeated refrain action.",
+        "example": "Same camera. The porter leaves the crate by the doors and moves out of frame.",
+        "caveat": "Use a matching position when the camera repeats. Describe a new position if it changes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "refrain-change",
+      "beat": "music-video-refrain-return",
+      "role": "quote",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 80,
+        "w": 160,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 5,
+        "maxWords": 22,
+        "placeholder": "Say what changes when the action repeats.",
+        "example": "The crate stays. Beyond the glass, the coats begin to swing.",
+        "caveat": "Name one visible change. Keep it separate from the track timing."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep first refrain, repeated refrain, and the visible change in that reading order. Do not mirror the cues.",
+    "arrangements": [
+      {
+        "id": "inset-pair",
+        "name": "Two insets in the same register",
+        "why": "Use a paired inset when both descriptions need the same measure.",
+        "layers": [
+          {
+            "id": "first-label",
+            "box": {
+              "x": 18,
+              "y": 34,
+              "w": 66,
+              "h": 4
+            }
+          },
+          {
+            "id": "first-refrain",
+            "box": {
+              "x": 18,
+              "y": 41,
+              "w": 66,
+              "h": 22
+            }
+          },
+          {
+            "id": "repeat-label",
+            "box": {
+              "x": 105,
+              "y": 34,
+              "w": 66,
+              "h": 4
+            }
+          },
+          {
+            "id": "repeated-refrain",
+            "box": {
+              "x": 105,
+              "y": 41,
+              "w": 66,
+              "h": 23
+            }
+          },
+          {
+            "id": "change-field",
+            "box": {
+              "x": 23,
+              "y": 73,
+              "w": 146,
+              "h": 30
+            }
+          },
+          {
+            "id": "refrain-change",
+            "box": {
+              "x": 31,
+              "y": 77,
+              "w": 130,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "follow-the-return",
+        "name": "Follow the return across the page",
+        "why": "Give the repeated move room to enter lower than its first appearance.",
+        "layers": [
+          {
+            "id": "first-label",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 91,
+              "h": 4
+            }
+          },
+          {
+            "id": "first-refrain",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 91,
+              "h": 15
+            }
+          },
+          {
+            "id": "repeat-label",
+            "box": {
+              "x": 75,
+              "y": 47,
+              "w": 109,
+              "h": 4
+            }
+          },
+          {
+            "id": "repeated-refrain",
+            "box": {
+              "x": 75,
+              "y": 54,
+              "w": 109,
+              "h": 22
+            }
+          },
+          {
+            "id": "change-field",
+            "box": {
+              "x": 0,
+              "y": 77,
+              "w": 192,
+              "h": 31
+            }
+          },
+          {
+            "id": "refrain-change",
+            "box": {
+              "x": 82,
+              "y": 80,
+              "w": 105,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "read-through-the-middle",
+        "name": "Read one refrain into the next",
+        "why": "Follow a longer opening action with a short return and a low full-width change.",
+        "layers": [
+          {
+            "id": "first-label",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 101,
+              "h": 4
+            }
+          },
+          {
+            "id": "first-refrain",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 101,
+              "h": 26
+            }
+          },
+          {
+            "id": "repeat-label",
+            "box": {
+              "x": 122,
+              "y": 26,
+              "w": 62,
+              "h": 4
+            }
+          },
+          {
+            "id": "repeated-refrain",
+            "box": {
+              "x": 122,
+              "y": 33,
+              "w": 62,
+              "h": 34
+            }
+          },
+          {
+            "id": "change-field",
+            "box": {
+              "x": 0,
+              "y": 69,
+              "w": 192,
+              "h": 39
+            }
+          },
+          {
+            "id": "refrain-change",
+            "box": {
+              "x": 12,
+              "y": 76,
+              "w": 141,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "change-at-the-right",
+        "name": "Land on a change at the right",
+        "why": "Use the lower right for the portion of the repeated frame that changes.",
+        "layers": [
+          {
+            "id": "first-label",
+            "box": {
+              "x": 14,
+              "y": 28,
+              "w": 69,
+              "h": 4
+            }
+          },
+          {
+            "id": "first-refrain",
+            "box": {
+              "x": 14,
+              "y": 35,
+              "w": 69,
+              "h": 26
+            }
+          },
+          {
+            "id": "repeat-label",
+            "box": {
+              "x": 101,
+              "y": 28,
+              "w": 78,
+              "h": 4
+            }
+          },
+          {
+            "id": "repeated-refrain",
+            "box": {
+              "x": 101,
+              "y": 35,
+              "w": 78,
+              "h": 26
+            }
+          },
+          {
+            "id": "change-field",
+            "box": {
+              "x": 96,
+              "y": 64,
+              "w": 96,
+              "h": 44
+            }
+          },
+          {
+            "id": "refrain-change",
+            "box": {
+              "x": 104,
+              "y": 71,
+              "w": 80,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "change-at-the-left",
+        "name": "Return across the same edge",
+        "why": "Bring the eye back to the first edge for the object left in the frame.",
+        "layers": [
+          {
+            "id": "first-label",
+            "box": {
+              "x": 21,
+              "y": 27,
+              "w": 71,
+              "h": 4
+            }
+          },
+          {
+            "id": "first-refrain",
+            "box": {
+              "x": 21,
+              "y": 34,
+              "w": 71,
+              "h": 26
+            }
+          },
+          {
+            "id": "repeat-label",
+            "box": {
+              "x": 111,
+              "y": 27,
+              "w": 72,
+              "h": 4
+            }
+          },
+          {
+            "id": "repeated-refrain",
+            "box": {
+              "x": 111,
+              "y": 34,
+              "w": 72,
+              "h": 26
+            }
+          },
+          {
+            "id": "change-field",
+            "box": {
+              "x": 0,
+              "y": 63,
+              "w": 104,
+              "h": 45
+            }
+          },
+          {
+            "id": "refrain-change",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 88,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-longer-second-look",
+        "name": "Give the return a longer look",
+        "why": "Hold the first action short and give the repeated move a larger reading field.",
+        "layers": [
+          {
+            "id": "first-label",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 59,
+              "h": 4
+            }
+          },
+          {
+            "id": "first-refrain",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 59,
+              "h": 26
+            }
+          },
+          {
+            "id": "repeat-label",
+            "box": {
+              "x": 77,
+              "y": 31,
+              "w": 106,
+              "h": 4
+            }
+          },
+          {
+            "id": "repeated-refrain",
+            "box": {
+              "x": 77,
+              "y": 38,
+              "w": 106,
+              "h": 24
+            }
+          },
+          {
+            "id": "change-field",
+            "box": {
+              "x": 38,
+              "y": 72,
+              "w": 146,
+              "h": 36
+            }
+          },
+          {
+            "id": "refrain-change",
+            "box": {
+              "x": 46,
+              "y": 80,
+              "w": 128,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "wait-before-the-return",
+        "name": "Put a little wait before the return",
+        "why": "Set the first move well above the replay, then let the lower field carry the result.",
+        "layers": [
+          {
+            "id": "first-label",
+            "box": {
+              "x": 31,
+              "y": 23,
+              "w": 80,
+              "h": 4
+            }
+          },
+          {
+            "id": "first-refrain",
+            "box": {
+              "x": 31,
+              "y": 30,
+              "w": 80,
+              "h": 15
+            }
+          },
+          {
+            "id": "repeat-label",
+            "box": {
+              "x": 92,
+              "y": 45,
+              "w": 92,
+              "h": 4
+            }
+          },
+          {
+            "id": "repeated-refrain",
+            "box": {
+              "x": 92,
+              "y": 52,
+              "w": 92,
+              "h": 22
+            }
+          },
+          {
+            "id": "change-field",
+            "box": {
+              "x": 0,
+              "y": 78,
+              "w": 171,
+              "h": 30
+            }
+          },
+          {
+            "id": "refrain-change",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 147,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-quiet-arrival",
+        "name": "Bring both actions in early",
+        "why": "Let the viewer scan the short actions first and read the change after a wider pause.",
+        "layers": [
+          {
+            "id": "first-label",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 81,
+              "h": 4
+            }
+          },
+          {
+            "id": "first-refrain",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 81,
+              "h": 23
+            }
+          },
+          {
+            "id": "repeat-label",
+            "box": {
+              "x": 102,
+              "y": 21,
+              "w": 81,
+              "h": 4
+            }
+          },
+          {
+            "id": "repeated-refrain",
+            "box": {
+              "x": 102,
+              "y": 28,
+              "w": 81,
+              "h": 23
+            }
+          },
+          {
+            "id": "change-field",
+            "box": {
+              "x": 31,
+              "y": 67,
+              "w": 130,
+              "h": 36
+            }
+          },
+          {
+            "id": "refrain-change",
+            "box": {
+              "x": 39,
+              "y": 72,
+              "w": 113,
+              "h": 29
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

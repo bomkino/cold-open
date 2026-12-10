@@ -129,7 +129,8 @@
         "block": "raw-tide-photo-source"
       },
       "main-copy": {
-        "block": "raw-note"
+        "block": "raw-note",
+        "text": "I’d like to start by letting the ferry show up before we go inside."
       }
     },
     "pictures": {

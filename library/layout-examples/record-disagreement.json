@@ -1,0 +1,32 @@
+{
+  "archive-where-the-records-disagree": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": {
+        "text": "Proposed comparison"
+      },
+      "departure-reference": {
+        "block": "raw-archive",
+        "text": "Sunday departures"
+      },
+      "first-account-source": {
+        "text": "Ferry operator\nRecord to request"
+      },
+      "first-account": {
+        "text": "Read the time posted for one sailing."
+      },
+      "second-account-source": {
+        "text": "Nevin, deckhand\nInterview to request"
+      },
+      "second-account": {
+        "text": "Ask when that sailing left the landing."
+      },
+      "interval-heading": {
+        "text": "Unresolved interval"
+      },
+      "unresolved-interval": {
+        "text": "Match the sailing and landing first. The time from posted departure to cast-off is still unknown."
+      }
+    }
+  }
+}

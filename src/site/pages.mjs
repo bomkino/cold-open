@@ -60,13 +60,13 @@ export function home({ hero, sampleMarkup, otherSamples = [] }) {
       <form id="start-form" class="start-form" action="/build/">
         <label for="start-copy">Paste your writing</label>
         <textarea id="start-copy" rows="3" placeholder="A logline, a treatment, or whatever you have so far…" required></textarea>
-        <div class="start-actions"><button class="button button-amber" type="submit">Build my deck ${right}</button><a href="/build/?sample=the-pool-at-six">Try the sample ${arrow}</a></div>
+        <div class="start-actions"><button class="button button-amber" type="submit">Build my deck ${right}</button><a href="/build/?sample=the-pool-at-six">Try the sample writing ${arrow}</a></div>
       </form>
       <p class="privacy-line"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M5 10.5h14v10H5z"/></svg> Your writing stays in this browser.</p>
     </div>
     <figure class="hero-film">
       <a class="hero-still" href="/build/?sample=the-pool-at-six&amp;view=deck" aria-label="Open The Pool at Six sample deck">${image}<span class="still-title" aria-hidden="true">The Pool<br><i>at Six</i></span></a>
-      <figcaption><span>THE POOL AT SIX <span class="caption-middle">/ SHORT FILM</span></span><a href="#sample">View sample deck ${arrow}</a></figcaption>
+      <figcaption><span>THE POOL AT SIX <span class="caption-middle">/ SHORT FILM</span></span><a href="#sample">See the sample pages ${arrow}</a></figcaption>
     </figure>
   </section>
   <section id="sample" class="sample-band" aria-labelledby="sample-title">
@@ -96,15 +96,15 @@ export function editor() {
       </form>
     </section>
     <section id="assignments" class="editor-step" aria-labelledby="assignments-title" hidden>
-      <div class="step-heading"><div><h2 id="assignments-title" tabindex="-1">Review the assignments</h2><p>Change a section’s destination using its menu.</p></div><p id="assignment-count" class="step-status" role="status"></p></div>
+      <div class="step-heading"><div><h2 id="assignments-title" tabindex="-1">Where your writing goes</h2><p>Use the menu to move a section.</p></div><p id="assignment-count" class="step-status" role="status"></p></div>
       <div class="editor-body"><ol id="blocks" class="assignments"></ol><a class="button button-dark" href="#deck-settings">Choose deck settings ${right}</a></div>
     </section>
     <section id="deck-settings" class="editor-step" aria-labelledby="settings-title" hidden>
       <div class="step-heading"><div><h2 id="settings-title">Shape the deck</h2><p>Choose who will read it and how it should look.</p></div></div>
       <form id="settings-form" class="editor-body">
-        ${fieldSet('Structure', [select('deck-type', 'Deck type'), select('genre', 'Genre'), select('length', 'Length'), select('room', 'Where it will be read'), select('stills', 'Do you have stills?'), select('cast', 'Do you have cast attached?')])}
+        ${fieldSet('Structure', [select('deck-type', 'Deck type'), select('genre', 'Genre'), select('length', 'Length'), select('room', 'How will you share it?'), select('stills', 'Do you have stills?'), select('cast', 'Do you have cast attached?')])}
         ${fieldSet('Appearance', [select('palette', 'Palette'), select('pair', 'Font pair'), select('size', 'Type size'), select('mode', 'Light or dark')])}
-        <div id="pictures-field" class="local-pictures" hidden><label for="pictures">Add stills</label><p id="picture-help">Choose PNG, JPEG or WebP files. Each file fills one frame in order. Other frames show labeled stand-ins.</p><input id="pictures" type="file" accept="image/png,image/jpeg,image/webp" multiple aria-describedby="picture-help"><p id="picture-status" role="status"></p></div>
+        <div id="pictures-field" class="local-pictures" hidden><label for="pictures">Add stills</label><p id="picture-help">Add PNG, JPEG or WebP stills in the order you want them to appear. The preview labels any placeholder pictures.</p><input id="pictures" type="file" accept="image/png,image/jpeg,image/webp" multiple aria-describedby="picture-help"><p id="picture-status" role="status"></p></div>
         <button class="button button-amber" type="submit">Preview my deck ${right}</button>
       </form>
     </section>
@@ -113,8 +113,8 @@ export function editor() {
       <div class="editor-body">
         <p id="draft-status" class="draft-status" role="status" hidden></p>
         <div class="output-bar"><button id="pptx" class="button button-amber" type="button">Download PowerPoint <span aria-hidden="true">↓</span></button><button id="print" class="button button-dark" type="button">Print / save PDF</button><button id="share" class="button link-button" type="button" hidden>Get a share code</button><span id="export-status" role="status"></span></div>
-        <details id="import-guide" class="guide"><summary>Import the PowerPoint into Canva</summary><ol><li>Download the PowerPoint file above.</li><li>From your Canva home page, choose <strong>Upload</strong> and select the file.</li><li>Open the imported presentation. Check line breaks and fonts before you send it.</li></ol><p>Canva import and free-plan font availability are unverified. A Cold Open Canva app is in development.</p></details>
-        <div id="share-panel" class="share-panel" hidden><label class="field" for="share-code">Share code<input id="share-code" type="text" spellcheck="false" autocomplete="off"></label><button type="button" class="button button-dark" id="apply-code">Apply code</button><p>A code shares layout and styling choices. It leaves your writing and pictures in this browser.</p><p id="share-status" role="status"></p></div>
+        <details id="import-guide" class="guide"><summary>Import the PowerPoint into Canva</summary><ol><li>Download the PowerPoint file above.</li><li>From your Canva home page, choose <strong>Upload</strong> and select the file.</li><li>Open the imported presentation. Check line breaks and fonts before you send it.</li></ol><p>Canva import and free-plan font availability are unverified.</p></details>
+        <div id="share-panel" class="share-panel" hidden><label class="field" for="share-code">Share code<input id="share-code" type="text" spellcheck="false" autocomplete="off"></label><button type="button" class="button button-dark" id="apply-code">Apply code</button><p>This code shares layouts and styling. Paste the original writing and add the pictures before applying it.</p><p id="share-status" role="status"></p></div>
         <ol id="pages" class="deck-pages" aria-label="Deck pages"></ol>
       </div>
     </section>
@@ -138,7 +138,7 @@ export function catalog(kind) {
 export function tool(kind) {
   const scrim = kind === 'scrim';
   const title = scrim ? 'Scrim' : 'Backgrounds';
-  const description = scrim ? 'Give text room over a still. Choose where the picture gets darker or lighter.' : 'Make a background from your deck’s palette. Save its seed to recreate it later.';
+  const description = scrim ? 'Give text room over a still. Choose where the picture gets darker or lighter.' : 'Make a background from your deck’s palette. Save the page link to recreate it later.';
   return page({ path: `/${kind}/`, title, description, script: 'image-tools', body: `${intro('PICTURE TOOLS', title, description)}
   <section class="wrap image-tool" data-tool="${kind}" aria-label="${title} maker">
     <div id="tool-output" class="tool-output"><canvas id="tool-canvas" width="960" height="540" role="img" aria-label="${title} preview"></canvas></div>
@@ -152,10 +152,10 @@ export function tool(kind) {
 
 const lessons = [
   ['Open on a decision', '<p><strong>Cover.</strong> Use the title and, if you need it, a short line of context. Give a still enough space for the viewer to understand what they are looking at.</p><p><strong>Logline.</strong> In 20–35 words, name the person making a choice, what they want and what could stop them. Keep the ending for the synopsis.</p>'],
-  ['Tell the whole story', '<p><strong>Synopsis.</strong> In 60–120 words, tell us what starts the action, what changes it and where it ends. A pitch reader needs to know the ending.</p><p><strong>Story pages.</strong> Give each major turn 40–80 words. Show the choice, its cost and what that cost makes happen next.</p><p><strong>Characters.</strong> Give each person 20–45 words. Show what they want from someone else. Use a scene detail you could put on screen.</p>'],
-  ['Give the film a point of view', '<p><strong>Filmmaker’s note.</strong> In 45–90 words, connect the film to a choice you made about the story, camera or performance.</p><p><strong>World, tone and sound.</strong> Give each page 25–60 words. Name a rule of the world, describe a moment that sets the register, and say which sound we’ll hear and when it changes.</p><p><strong>References.</strong> Name one specific quality in each of one or two comparable films. Explain what the reference tells a reader about yours.</p>'],
+  ['Tell the whole story', '<p><strong>Synopsis.</strong> Give the setup, the turn and the ending. A few sentences can be enough for a short film.</p><p><strong>Story pages.</strong> Show the choice, its cost and what happens next.</p><p><strong>Characters.</strong> Show what each person wants from someone else. Use a detail you could put on screen.</p>'],
+  ['Give the film a point of view', '<p><strong>Filmmaker’s note.</strong> Use one observation to explain a choice about the story, camera or performance.</p><p><strong>World, tone and sound.</strong> Give each page one thing a reader can picture or hear. Name what changes when that detail enters the film.</p><p><strong>References.</strong> Say what each work helps you decide about your own film.</p>'],
   ['Adapt the deck to the format', '<p><strong>Series.</strong> Explain what keeps generating episodes in 35–70 words. Give the pilot its own turn and consequence. Keep later episode summaries to about 35 words each.</p><p><strong>Documentary.</strong> Say who has given access, which scenes you can film and what you’ll do when consent changes. Make clear what access still needs to be secured.</p><p><strong>Animation.</strong> Show a style frame and a second image where the character moves. Use the caption to explain what changes in timing, line or color.</p>'],
-  ['Make the pictures work together', '<p>Choose one grade for the deck. Keep skin tones, black levels and highlights consistent from still to still. Put titles in open space and keep type away from faces.</p><p>Use a wide frame for place and a tighter frame for a decision. Put the two together only if the reader gains something from the cut.</p>'],
+  ['Make the pictures work together', '<p>Keep skin tones, shadows and highlights consistent from still to still. Put titles in open space and keep type away from faces.</p><p>Use a wide frame for place and a tighter frame for a decision. Pair them when the second view changes what the reader understands.</p>'],
   ['Make a scrim by hand in Canva', '<p>Add a transparent-to-solid gradient over the image, turn its dark side toward the text and choose a color from the picture’s shadows. Try 60–75% opacity at the dark edge. Keep the subject clear.</p><p>For an overlay with a softer fade, make one in <a href="/scrim/">Scrim</a>, download the transparent PNG and place it between the image and the text.</p>'],
   ['Make the next step clear', '<p><strong>Facts and team.</strong> Set out the format, runtime and current stage. Give each key person a role and one relevant credit. Label casting references and confirmed attachments clearly.</p><p><strong>Ask and contact.</strong> Use 20–45 words to say what you need and what it would let you do next. Leave one working way to reach you.</p><p><strong>Festival or grant.</strong> State the premiere status and what the submitted version includes. For a grant, name the specific work it would fund and what you could deliver.</p>'],
   ['Check the deck before you send it', '<p>Read it once at thumbnail size to see the rhythm. Read it again at laptop size to check the words. Open the exported file on the device or in the app the recipient will use.</p><p>Check the project details against the script and grant form. Use the <a href="/layouts/">layout library</a> for a word budget and example for a specific page.</p>'],

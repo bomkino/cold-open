@@ -6,14 +6,14 @@
   "purpose": "Keep unassigned writing editable and clearly marked for review.",
   "rationale": {
     "beat": "Preserve copy that the picker couldn’t place or the filmmaker wants to revisit.",
-    "why_this_composition": "A margin marks the slide as a working proof. The body stays in one editable field, including any paragraphs that need another page.",
+    "why_this_composition": "Keep the original note in a readable column. Put the next action on the same reading step, with a short edit mark that belongs to that action.",
     "use_when": "Pasted material still needs a section assignment, or a maker wants to retain a passage for the next draft.",
     "avoid_when": "Give a finished pitch statement a reader-facing page as soon as you know its purpose.",
     "pairs_with": [
       "appendix-with-room",
       "start-here-editing"
     ],
-    "teaches": "Read the material before sending and move the parts you want to keep into their proper sections.",
+    "teaches": "Keep the note intact, then say what to move, test, or choose before the next draft.",
     "precedent": [
       "codex/PRECEDENTS.md#structure-and-copy",
       "codex/PRECEDENTS.md#look-and-taste"
@@ -38,7 +38,7 @@
   "tags": [
     "spares"
   ],
-  "soul": "The maker sees the original note and the instruction to place it before sending.",
+  "soul": "An original thought stays in the maker’s words. The next editorial action sits where a maker can act on it.",
   "background": "paper",
   "layers": [
     {
@@ -48,10 +48,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 21,
-        "y": 10,
-        "w": 162,
-        "h": 18
+        "x": 17,
+        "y": 11,
+        "w": 164,
+        "h": 16
       },
       "align": "left",
       "anchor": "top",
@@ -67,10 +67,10 @@
       "type": "shape",
       "id": "notes-rule",
       "box": {
-        "x": 12,
-        "y": 9,
+        "x": 124,
+        "y": 28,
         "w": 1,
-        "h": 91
+        "h": 7
       },
       "shape": "rect",
       "color": "accent"
@@ -82,10 +82,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 21,
-        "y": 32,
-        "w": 158,
-        "h": 59
+        "x": 17,
+        "y": 28,
+        "w": 101,
+        "h": 78
       },
       "align": "left",
       "anchor": "top",
@@ -101,313 +101,220 @@
       "type": "text",
       "id": "notes-action",
       "beat": "notes-action",
-      "role": "caption",
-      "color": "ink-muted",
+      "role": "body",
+      "color": "ink",
       "box": {
-        "x": 21,
-        "y": 94,
-        "w": 160,
-        "h": 9
+        "x": 130,
+        "y": 28,
+        "w": 54,
+        "h": 30
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 10,
-        "placeholder": "Move notes to the right pages before sending.",
-        "example": "Move notes to the right pages before sending.",
+        "placeholder": "Name the next edit before sending the deck.",
+        "example": "Choose which lost-property detail stays before export.",
         "caveat": "Keep this instruction in the working deck."
       }
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Keep every assigned paragraph editable. Make the review instruction distinct from the original writing.",
+    "rule": "Preserve the original paragraphs. Keep the next edit adjacent to the start or the close of the note, using a short mark so the instruction remains legible.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Continue on the reading edge",
-        "why": "A full field keeps paragraphs on the reading edge when a note runs onto a second page.",
+        "name": "One measure for the note and the next edit",
+        "why": "Set the working instruction above the original note. Leave the full lower reading field for the paragraphs that follow.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 8,
-              "w": 173,
-              "h": 17
+              "x": 12,
+              "y": 9,
+              "w": 159,
+              "h": 16
             }
           },
           {
             "id": "notes-rule",
             "box": {
-              "x": 8,
-              "y": 27,
-              "w": 174,
+              "x": 12,
+              "y": 30,
+              "w": 8,
               "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 32,
-              "w": 176,
-              "h": 63
+              "x": 12,
+              "y": 49,
+              "w": 112,
+              "h": 54
             }
           },
           {
             "id": "notes-action",
             "box": {
-              "x": 8,
-              "y": 97,
-              "w": 175,
-              "h": 8
+              "x": 25,
+              "y": 29,
+              "w": 110,
+              "h": 16
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Proof with larger binding margins",
-        "why": "A comfortable inset helps editors reviewing notes that can stand on their own.",
+        "name": "An inset note beside the maker’s instruction",
+        "why": "Keep the next action in the opening margin at the first line of the original note.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 29,
-              "y": 10,
-              "w": 151,
+              "x": 26,
+              "y": 9,
+              "w": 157,
               "h": 16
             }
           },
           {
             "id": "notes-rule",
             "box": {
-              "x": 22,
-              "y": 10,
-              "w": 1,
-              "h": 91
+              "x": 26,
+              "y": 34,
+              "w": 8,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 29,
-              "y": 29,
-              "w": 148,
-              "h": 64
+              "x": 77,
+              "y": 32,
+              "w": 106,
+              "h": 72
             }
           },
           {
             "id": "notes-action",
             "box": {
-              "x": 29,
-              "y": 95,
-              "w": 151,
-              "h": 9
+              "x": 26,
+              "y": 40,
+              "w": 44,
+              "h": 28
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "Review note in the margin",
-        "why": "Keep the instruction aside while the entire authored note reads as a continuous column.",
+        "name": "A heading beside the active measure",
+        "why": "Keep a short heading on the left. The edit instruction introduces the original material on one right-hand edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 42,
+              "y": 10,
+              "w": 49,
               "h": 28
             }
           },
           {
             "id": "notes-rule",
             "box": {
-              "x": 54,
-              "y": 8,
-              "w": 1,
-              "h": 92
+              "x": 63,
+              "y": 14,
+              "w": 7,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 61,
-              "y": 9,
-              "w": 123,
-              "h": 94
+              "x": 63,
+              "y": 34,
+              "w": 120,
+              "h": 69
             }
           },
           {
             "id": "notes-action",
             "box": {
-              "x": 8,
-              "y": 67,
-              "w": 42,
-              "h": 30
+              "x": 76,
+              "y": 12,
+              "w": 104,
+              "h": 18
             }
           }
         ]
       },
       {
         "id": "top-annotation",
-        "name": "Read the edit instruction first",
-        "why": "A reviewer can see the action before moving into a long pasted note.",
+        "name": "A close annotation beside the title",
+        "why": "Let the next action share the top reading line, then give a larger note its own uninterrupted column below.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 117,
+              "x": 19,
+              "y": 12,
+              "w": 93,
               "h": 18
             }
           },
           {
             "id": "notes-rule",
             "box": {
-              "x": 8,
-              "y": 32,
-              "w": 176,
-              "h": 1
+              "x": 113,
+              "y": 15,
+              "w": 1,
+              "h": 7
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 38,
-              "w": 176,
-              "h": 63
+              "x": 19,
+              "y": 36,
+              "w": 115,
+              "h": 68
             }
           },
           {
             "id": "notes-action",
             "box": {
-              "x": 128,
-              "y": 11,
-              "w": 56,
-              "h": 17
-            },
-            "align": "right"
+              "x": 119,
+              "y": 12,
+              "w": 64,
+              "h": 19
+            }
           }
         ]
       },
       {
         "id": "outer-margin",
-        "name": "Keep the outside margin open",
-        "why": "An outer sidebar holds the action and gets out of the way of the copy.",
+        "name": "A right-hand editorial margin",
+        "why": "Give the original note the left starting edge and connect its beginning to the working heading and action on the right.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 134,
-              "h": 16
-            }
-          },
-          {
-            "id": "notes-rule",
-            "box": {
-              "x": 143,
-              "y": 8,
-              "w": 1,
-              "h": 95
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 28,
-              "w": 128,
-              "h": 74
-            }
-          },
-          {
-            "id": "notes-action",
-            "box": {
-              "x": 151,
-              "y": 63,
-              "w": 33,
-              "h": 28
-            }
-          }
-        ]
-      },
-      {
-        "id": "folded-note",
-        "name": "A low reminder after the note",
-        "why": "Let the prose read continuously before a short reminder on its own lower line.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 7,
-              "w": 155,
-              "h": 17
-            }
-          },
-          {
-            "id": "notes-rule",
-            "box": {
-              "x": 8,
-              "y": 92,
-              "w": 176,
-              "h": 1
-            }
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 24,
-              "y": 27,
-              "w": 155,
-              "h": 62
-            }
-          },
-          {
-            "id": "notes-action",
-            "box": {
-              "x": 50,
-              "y": 96,
-              "w": 132,
-              "h": 8
-            },
-            "align": "right"
-          }
-        ]
-      },
-      {
-        "id": "editorial-postscript",
-        "name": "Original writing before the edit note",
-        "why": "Let the maker recognize the unassigned writing first and keep its next action as a separate footer.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 8,
-              "y": 83,
-              "w": 103,
+              "x": 136,
+              "y": 13,
+              "w": 48,
               "h": 19
             }
           },
           {
             "id": "notes-rule",
             "box": {
-              "x": 8,
-              "y": 79,
-              "w": 176,
+              "x": 136,
+              "y": 35,
+              "w": 8,
               "h": 1
             }
           },
@@ -415,65 +322,152 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 174,
-              "h": 66
+              "y": 31,
+              "w": 113,
+              "h": 72
             }
           },
           {
             "id": "notes-action",
             "box": {
-              "x": 116,
-              "y": 86,
-              "w": 68,
-              "h": 16
+              "x": 136,
+              "y": 42,
+              "w": 48,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "folded-note",
+        "name": "The next edit under the final line",
+        "why": "Anchor the last line of the original note just above the local mark. The action follows it without an empty footer.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 10,
+              "y": 44,
+              "w": 48,
+              "h": 29
+            }
+          },
+          {
+            "id": "notes-rule",
+            "box": {
+              "x": 66,
+              "y": 79,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 66,
+              "y": 8,
+              "w": 117,
+              "h": 68
             },
-            "align": "right"
+            "anchor": "bottom"
+          },
+          {
+            "id": "notes-action",
+            "box": {
+              "x": 80,
+              "y": 78,
+              "w": 103,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "editorial-postscript",
+        "name": "An action entered at the end",
+        "why": "Keep the original note above the working mark, with its closing line and the instruction one short beat apart.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 8,
+              "w": 157,
+              "h": 16
+            }
+          },
+          {
+            "id": "notes-rule",
+            "box": {
+              "x": 26,
+              "y": 81,
+              "w": 7,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 26,
+              "w": 116,
+              "h": 52
+            },
+            "anchor": "bottom"
+          },
+          {
+            "id": "notes-action",
+            "box": {
+              "x": 39,
+              "y": 80,
+              "w": 116,
+              "h": 22
+            }
           }
         ]
       },
       {
         "id": "outer-editorial-rail",
-        "name": "Working labels in the outer rail",
-        "why": "Set the editorial labels outside the reading area so a long extract takes the first line.",
+        "name": "The same measure steps into the next edit",
+        "why": "Set the next action on the editing edge right after the note. Shift the title outward to make the working field clear.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 149,
+              "x": 135,
               "y": 13,
-              "w": 35,
-              "h": 33
+              "w": 49,
+              "h": 23
             },
             "align": "right"
           },
           {
             "id": "notes-rule",
             "box": {
-              "x": 143,
-              "y": 9,
-              "w": 1,
-              "h": 93
+              "x": 12,
+              "y": 89,
+              "w": 8,
+              "h": 1
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 17,
-              "w": 127,
-              "h": 85
-            }
+              "x": 12,
+              "y": 16,
+              "w": 117,
+              "h": 70
+            },
+            "anchor": "bottom"
           },
           {
             "id": "notes-action",
             "box": {
-              "x": 150,
-              "y": 71,
-              "w": 34,
-              "h": 31
-            },
-            "align": "right"
+              "x": 24,
+              "y": 88,
+              "w": 105,
+              "h": 18
+            }
           }
         ]
       }

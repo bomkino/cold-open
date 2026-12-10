@@ -1,0 +1,946 @@
+{
+  "id": "work-sample-where-to-start",
+  "family": "festival-grant",
+  "name": "Where to start a work sample",
+  "beat": "previous-work",
+  "purpose": "Tell the reader which version of one work sample to open, where to begin, and what to watch for.",
+  "rationale": {
+    "beat": "The reader can find the intended excerpt in the supplied version and recognize the one thing the filmmaker wants to show.",
+    "why_this_composition": "Give the excerpt marker its own contrasting field and leave the source, version and title together on the page. A separate line tells the reader what to notice once the excerpt starts.",
+    "use_when": "Use when you can name the work, its source and version, and an exact time range or a recognizable point in the scene.",
+    "avoid_when": "Use a general previous-work page for a credit without an excerpt or for a group of titles.",
+    "pairs_with": [
+      "previous-work-evidence",
+      "festival-premiere-and-version",
+      "one-deliverable-in-frame"
+    ],
+    "teaches": "Match the cue to the version the reader can open. Put the one thing to watch for in the viewing note.",
+    "precedent": [
+      "TD-04",
+      "EG-10",
+      "codex/ideas/next-pages.md#pages-the-current-films-can-teach"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "festival-grant",
+    "copy-gated"
+  ],
+  "soul": "The page marks the exact moment to begin watching.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "entry-field",
+      "shape": "rect",
+      "color": "ink",
+      "box": {
+        "x": 0,
+        "y": 33,
+        "w": 152,
+        "h": 43
+      }
+    },
+    {
+      "type": "shape",
+      "id": "cue-rule",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 157,
+        "y": 33,
+        "w": 0.5,
+        "h": 43
+      },
+      "intentionalGridBreak": "The five-pixel cue rule marks the entry field without the weight of a second panel."
+    },
+    {
+      "type": "text",
+      "id": "prior-title",
+      "beat": "prior-title",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 5,
+        "w": 106,
+        "h": 11
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Name the earlier work you want the reader to open.",
+        "example": "Pool edge camera study",
+        "caveat": "Use the title that appears on the supplied source."
+      }
+    },
+    {
+      "type": "text",
+      "id": "work-source",
+      "beat": "work-source",
+      "role": "caption",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 18,
+        "w": 106,
+        "h": 11
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 16,
+        "placeholder": "Give the source or credit for this work sample.",
+        "example": "Illustrative camera study for The Pool at Six",
+        "caveat": "Identify where the reader can find the piece and disclose an illustrative study."
+      }
+    },
+    {
+      "type": "text",
+      "id": "work-sample-version",
+      "beat": "work-sample-version",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 126,
+        "y": 7,
+        "w": 58,
+        "h": 14
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Name the version you’re sending.",
+        "example": "Proposed rehearsal setup",
+        "caveat": "Keep the exact version from the supplied source. For a proposed test, name its status."
+      }
+    },
+    {
+      "type": "text",
+      "id": "entry-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "paper",
+      "box": {
+        "x": 8,
+        "y": 38,
+        "w": 45,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 3,
+        "placeholder": "Start here",
+        "example": "Start here",
+        "caveat": "Keep this label close to the excerpt marker."
+      }
+    },
+    {
+      "type": "text",
+      "id": "work-sample-entry",
+      "beat": "work-sample-entry",
+      "role": "title",
+      "color": "paper",
+      "box": {
+        "x": 8,
+        "y": 47,
+        "w": 132,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Give the exact range or a scene cue.",
+        "example": "When the watch leaves the frame",
+        "caveat": "Keep the supplied range as written and check it against this version. Describe the moment in words if you have a scene cue."
+      }
+    },
+    {
+      "type": "text",
+      "id": "watch-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 81,
+        "w": 43,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 3,
+        "placeholder": "Watch for",
+        "example": "Watch for",
+        "caveat": "Use this to introduce the single thing the reader should notice."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "previous-work",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 88,
+        "w": 146,
+        "h": 18
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 38,
+        "placeholder": "Say what the reader should watch for in that excerpt.",
+        "example": "Ludo’s reach staying readable at water level after his watch goes out of view.",
+        "caveat": "Choose one action, craft choice or cut that makes the earlier work relevant."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Move the cue field as the reader’s point of entry. Keep the title, source and version identifiable, and give the watch note its own measure.",
+    "arrangements": [
+      {
+        "id": "cue-first",
+        "name": "Open on the cue",
+        "why": "Let the reader see where to start, then give the source and watch note separate columns under the cue.",
+        "layers": [
+          {
+            "id": "entry-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 41
+            }
+          },
+          {
+            "id": "cue-rule",
+            "box": {
+              "x": 8,
+              "y": 45,
+              "w": 176,
+              "h": 0.5
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 8,
+              "y": 53,
+              "w": 78,
+              "h": 12
+            }
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 78,
+              "h": 15
+            }
+          },
+          {
+            "id": "work-sample-version",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 78,
+              "h": 13
+            }
+          },
+          {
+            "id": "entry-label",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 48,
+              "h": 5
+            }
+          },
+          {
+            "id": "work-sample-entry",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 164,
+              "h": 24
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "watch-label",
+            "box": {
+              "x": 98,
+              "y": 53,
+              "w": 86,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 98,
+              "y": 62,
+              "w": 86,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "enter-from-the-right",
+        "name": "Read in from the right",
+        "why": "Stack the source and version at the left. Open the cue on the right, with a line of viewing direction across the foot.",
+        "layers": [
+          {
+            "id": "entry-field",
+            "box": {
+              "x": 57,
+              "y": 0,
+              "w": 135,
+              "h": 75
+            }
+          },
+          {
+            "id": "cue-rule",
+            "box": {
+              "x": 51,
+              "y": 8,
+              "w": 0.5,
+              "h": 61
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 40,
+              "h": 17
+            }
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 40,
+              "h": 20
+            }
+          },
+          {
+            "id": "work-sample-version",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 40,
+              "h": 12
+            }
+          },
+          {
+            "id": "entry-label",
+            "box": {
+              "x": 66,
+              "y": 10,
+              "w": 58,
+              "h": 5
+            }
+          },
+          {
+            "id": "work-sample-entry",
+            "box": {
+              "x": 66,
+              "y": 19,
+              "w": 118,
+              "h": 49
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "watch-label",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 47,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 88,
+              "w": 147,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "start-in-the-left-field",
+        "name": "Start in the left field",
+        "why": "Let the cue occupy the broad left field and put the identifying information beside it. Leave the watch note in an open line below.",
+        "layers": [
+          {
+            "id": "entry-field",
+            "box": {
+              "x": 0,
+              "y": 13,
+              "w": 132,
+              "h": 53
+            }
+          },
+          {
+            "id": "cue-rule",
+            "box": {
+              "x": 136,
+              "y": 17,
+              "w": 0.5,
+              "h": 47
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 146,
+              "y": 9,
+              "w": 39,
+              "h": 19
+            }
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 146,
+              "y": 32,
+              "w": 39,
+              "h": 20
+            }
+          },
+          {
+            "id": "work-sample-version",
+            "box": {
+              "x": 146,
+              "y": 56,
+              "w": 39,
+              "h": 14
+            }
+          },
+          {
+            "id": "entry-label",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 48,
+              "h": 5
+            }
+          },
+          {
+            "id": "work-sample-entry",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 116,
+              "h": 33
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "watch-label",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 45,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 134,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "lower-edge-entry",
+        "name": "Put the entry at the foot",
+        "why": "Read what this sample is and what to look for first. The cue occupies the lower rail, where the reader finishes the page.",
+        "layers": [
+          {
+            "id": "entry-field",
+            "box": {
+              "x": 0,
+              "y": 65,
+              "w": 192,
+              "h": 43
+            }
+          },
+          {
+            "id": "cue-rule",
+            "box": {
+              "x": 8,
+              "y": 60,
+              "w": 176,
+              "h": 0.5
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 78,
+              "h": 12
+            }
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 78,
+              "h": 15
+            }
+          },
+          {
+            "id": "work-sample-version",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 78,
+              "h": 13
+            }
+          },
+          {
+            "id": "entry-label",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 48,
+              "h": 5
+            }
+          },
+          {
+            "id": "work-sample-entry",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 166,
+              "h": 25
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "watch-label",
+            "box": {
+              "x": 98,
+              "y": 7,
+              "w": 86,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 98,
+              "y": 16,
+              "w": 86,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-the-entry",
+        "name": "Frame the exact entry",
+        "why": "Inset a long cue field between the identifying information and the watch note. Start the eye at the short rule where the reader leaves the cue.",
+        "layers": [
+          {
+            "id": "entry-field",
+            "box": {
+              "x": 16,
+              "y": 28,
+              "w": 160,
+              "h": 47
+            }
+          },
+          {
+            "id": "cue-rule",
+            "box": {
+              "x": 16,
+              "y": 78,
+              "w": 27,
+              "h": 0.5
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 26,
+              "y": 6,
+              "w": 78,
+              "h": 17
+            }
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 111,
+              "y": 6,
+              "w": 73,
+              "h": 12
+            }
+          },
+          {
+            "id": "work-sample-version",
+            "box": {
+              "x": 111,
+              "y": 20,
+              "w": 73,
+              "h": 7
+            }
+          },
+          {
+            "id": "entry-label",
+            "box": {
+              "x": 25,
+              "y": 34,
+              "w": 61,
+              "h": 5
+            }
+          },
+          {
+            "id": "work-sample-entry",
+            "box": {
+              "x": 25,
+              "y": 43,
+              "w": 142,
+              "h": 28
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "watch-label",
+            "box": {
+              "x": 26,
+              "y": 82,
+              "w": 43,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 90,
+              "w": 143,
+              "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "cue-beside-the-watch-note",
+        "name": "Put the cue beside what to watch",
+        "why": "Keep the excerpt alone on the broad left side. Set the source above the viewing note in a single easy-to-scan column.",
+        "layers": [
+          {
+            "id": "entry-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 111,
+              "h": 108
+            }
+          },
+          {
+            "id": "cue-rule",
+            "box": {
+              "x": 117,
+              "y": 22,
+              "w": 0.5,
+              "h": 65
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 126,
+              "y": 7,
+              "w": 58,
+              "h": 14
+            }
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 126,
+              "y": 24,
+              "w": 58,
+              "h": 13
+            }
+          },
+          {
+            "id": "work-sample-version",
+            "box": {
+              "x": 126,
+              "y": 40,
+              "w": 58,
+              "h": 12
+            }
+          },
+          {
+            "id": "entry-label",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 60,
+              "h": 5
+            }
+          },
+          {
+            "id": "work-sample-entry",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 95,
+              "h": 66
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "watch-label",
+            "box": {
+              "x": 126,
+              "y": 56,
+              "w": 57,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 126,
+              "y": 64,
+              "w": 57,
+              "h": 39
+            }
+          }
+        ]
+      },
+      {
+        "id": "echo-the-cut-on-the-right",
+        "name": "Give the cue the far edge",
+        "why": "Let the work’s identity and viewing note lead to the far-side cue. Align the writing in that field to its exit edge.",
+        "layers": [
+          {
+            "id": "entry-field",
+            "box": {
+              "x": 76,
+              "y": 3,
+              "w": 116,
+              "h": 105
+            }
+          },
+          {
+            "id": "cue-rule",
+            "box": {
+              "x": 71,
+              "y": 19,
+              "w": 0.5,
+              "h": 67
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 59,
+              "h": 15
+            }
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 59,
+              "h": 14
+            }
+          },
+          {
+            "id": "work-sample-version",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 59,
+              "h": 12
+            }
+          },
+          {
+            "id": "entry-label",
+            "box": {
+              "x": 85,
+              "y": 16,
+              "w": 99,
+              "h": 5
+            },
+            "align": "right"
+          },
+          {
+            "id": "work-sample-entry",
+            "box": {
+              "x": 85,
+              "y": 25,
+              "w": 99,
+              "h": 64
+            },
+            "anchor": "center",
+            "align": "right"
+          },
+          {
+            "id": "watch-label",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 59,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 59,
+              "h": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "quiet-between-two-readings",
+        "name": "Leave a pause after the cue",
+        "why": "Hold the range at the very top beside its short label. Give the identifying information and watch note room to sit low without competing.",
+        "layers": [
+          {
+            "id": "entry-field",
+            "box": {
+              "x": 8,
+              "y": 0,
+              "w": 176,
+              "h": 32
+            }
+          },
+          {
+            "id": "cue-rule",
+            "box": {
+              "x": 8,
+              "y": 37,
+              "w": 0.5,
+              "h": 16
+            }
+          },
+          {
+            "id": "prior-title",
+            "box": {
+              "x": 18,
+              "y": 51,
+              "w": 103,
+              "h": 12
+            }
+          },
+          {
+            "id": "work-source",
+            "box": {
+              "x": 18,
+              "y": 67,
+              "w": 103,
+              "h": 14
+            }
+          },
+          {
+            "id": "work-sample-version",
+            "box": {
+              "x": 130,
+              "y": 51,
+              "w": 54,
+              "h": 15
+            }
+          },
+          {
+            "id": "entry-label",
+            "box": {
+              "x": 18,
+              "y": 4,
+              "w": 56,
+              "h": 5
+            }
+          },
+          {
+            "id": "work-sample-entry",
+            "box": {
+              "x": 18,
+              "y": 12,
+              "w": 155,
+              "h": 17
+            },
+            "anchor": "center"
+          },
+          {
+            "id": "watch-label",
+            "box": {
+              "x": 18,
+              "y": 85,
+              "w": 50,
+              "h": 5
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 92,
+              "w": 166,
+              "h": 14
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

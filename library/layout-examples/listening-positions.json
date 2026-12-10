@@ -1,0 +1,28 @@
+{
+  "sound-from-two-places": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "page-heading": {
+        "text": "One count, two answers"
+      },
+      "shared-cue": {
+        "block": "story-window",
+        "text": "Keir gives up the tape and starts counting aloud."
+      },
+      "first-position": {
+        "text": "At the handset"
+      },
+      "first-listening": {
+        "block": "story-window",
+        "text": "The live inspector finally answers her in his own voice."
+      },
+      "second-position": {
+        "text": "In the booth"
+      },
+      "second-listening": {
+        "block": "story-window",
+        "text": "She puts the receiver down only after somebody in the room answers her count."
+      }
+    }
+  }
+}

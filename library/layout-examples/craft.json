@@ -419,7 +419,8 @@
     "sample": "juniper-and-the-weather-wardrobe",
     "copy": {
       "page-heading": {
-        "block": "raw-frame-observation"
+        "block": "raw-frame-observation",
+        "text": "Where the cloth catches the light"
       },
       "main-copy": {
         "block": "raw-frame",
@@ -437,7 +438,8 @@
         "text": "Tone"
       },
       "main-copy": {
-        "block": "raw-tone"
+        "block": "raw-tone",
+        "text": "Let the silence after a very long policy sentence count as a joke."
       }
     },
     "pictures": {

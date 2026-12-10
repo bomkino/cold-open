@@ -1,7 +1,7 @@
 {
   "id": "fog-glass",
   "name": "Fog glass",
-  "purpose": "Ash-blue fields with an emerald signal. A clue has contrast without dominating the scene.",
+  "purpose": "Mist-gray glass, a violet grease-pencil mark, and blue light after dark. The mark sets one clue apart.",
   "genres": [
     "mystery"
   ],
@@ -9,85 +9,85 @@
     "day": {
       "paper": [
         0.94,
-        0.018,
-        226
+        0.009,
+        251
       ],
       "ink": [
-        0.175,
-        0.0208,
-        235
+        0.205,
+        0.014,
+        274
       ],
       "ink-muted": [
-        0.385,
-        0.048,
-        235
+        0.395,
+        0.028,
+        275
       ],
       "accent": [
-        0.4,
-        0.1,
-        156
+        0.435,
+        0.072,
+        292
       ],
       "accent-ink": [
         0.992,
-        0.006,
-        226
+        0.004,
+        251
       ],
       "picture-scrim": [
-        0.105,
-        0.024,
-        235
+        0.13,
+        0.018,
+        272
       ],
       "ink-on-picture": [
-        0.989,
-        0.008,
-        226
+        0.986,
+        0.006,
+        244
       ],
       "rule": [
-        0.67,
-        0.0243,
-        235
+        0.66,
+        0.022,
+        269
       ]
     },
     "night": {
       "paper": [
-        0.22,
-        0.026,
-        235
+        0.248,
+        0.023,
+        287
       ],
       "ink": [
-        0.954,
-        0.022,
-        226
+        0.956,
+        0.008,
+        235
       ],
       "ink-muted": [
-        0.745,
-        0.045,
-        226
+        0.758,
+        0.026,
+        244
       ],
       "accent": [
-        0.73,
-        0.1,
-        156
+        0.82,
+        0.057,
+        232
       ],
       "accent-ink": [
-        0.15,
-        0.016,
-        235
+        0.16,
+        0.021,
+        270
       ],
       "picture-scrim": [
-        0.105,
-        0.024,
-        235
+        0.11,
+        0.018,
+        277
       ],
       "ink-on-picture": [
-        0.989,
-        0.008,
-        226
+        0.986,
+        0.006,
+        244
       ],
       "rule": [
-        0.51,
-        0.040999999999999995,
-        235
+        0.55,
+        0.037,
+        252
       ]
     }
   }

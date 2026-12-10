@@ -222,6 +222,68 @@ test('a dialogue cover keeps each voice beside its own source', () => {
   checkCopy(plan, source);
 });
 
+test('a shared sound stays with the two positions the writer supplied', () => {
+  const source = copyIn([
+    'Shared sound cue: A count carries through the handset.',
+    'First listening position: At the handset',
+    'First listening note: The inspector finally answers on the line.',
+    'Second listening position: In the booth',
+    'Second listening note: A second voice answers in the room.',
+  ].join('\n\n')).blocks;
+  const plan = planDeck(defaults, source, bank, { recipe: recipe('short') });
+  const sound = plan.pages.find(({ beat }) => beat === 'sound')!;
+  assert.equal(sound.layout?.id, 'sound-from-two-places');
+  assert.equal(sound.copy['first-position'].text, 'At the handset');
+  assert.equal(sound.copy['second-position'].text, 'In the booth');
+  checkCopy(plan, source);
+});
+
+test('a work sample keeps an exact edit marker with the named version', () => {
+  const marker = '00:03:12;08–00:03:29;03';
+  const source = copyIn([
+    'Previous work title: Pool edge camera study',
+    'Previous work credit: Illustrative study for The Pool at Six',
+    'Previous work version: Proposed rehearsal setup',
+    `Previous work excerpt: ${marker}`,
+    'Previous work: Watch when the wrist leaves the frame.',
+  ].join('\n\n')).blocks;
+  const plan = planDeck(defaults, source, bank, { recipe: recipe('short') });
+  const work = plan.pages.find(({ beat }) => beat === 'previous-work')!;
+  assert.equal(work.layout?.id, 'work-sample-where-to-start');
+  assert.equal(work.copy['work-sample-entry'].text, marker);
+  assert.equal(work.copy['work-sample-version'].text, 'Proposed rehearsal setup');
+  checkCopy(plan, source);
+});
+
+test('a structured music treatment begins immediately after its supplied introduction', () => {
+  const source = copyIn([
+    'Title: Last Shift',
+    'Logline: A porter takes the final crate out of a winter yard.',
+    'Refrain track version: Last Shift, rehearsal arrangement',
+    'First refrain: The porter draws an empty red crate under the canopy.',
+    'Repeated refrain: The porter leaves the crate by the doors and walks off.',
+    'Refrain change: The crate stays while the coats behind the glass move.',
+    'Edit track version: Last Shift, rehearsal arrangement',
+    'Sound before cut: The low organ drops out.',
+    'Picture held: Stay in the booth as the last light clicks off.',
+    'Release cue: The bell comes back by itself.',
+    'Next picture: The porter waits on the other side of the glass.',
+    'Playback track version: Last Shift, rehearsal arrangement',
+    'Playback cue: The bare breath before the refrain.',
+    'Performer action: Let go of the crate at the painted line.',
+    'Camera condition: Keep the hand and the line in view together.',
+    'Alternate take: Hold the crate until the first bell.',
+  ].join('\n\n')).blocks;
+  for (const deckType of ['lookbook', 'proof-of-concept'] as const) {
+    const plan = planDeck({ ...defaults, deckType }, source, bank, { recipe: recipe(deckType) });
+    assert.deepEqual(plan.pages.map(({ beat }) => beat), [
+      'cover', 'logline', 'music-video-refrain-return', 'music-video-cut-and-hold', 'music-video-rehearsal-handoff',
+    ]);
+    assert.ok(plan.pages.every(({ layout, held, placements }) => layout && !held.length && placements.length));
+    checkCopy(plan, source);
+  }
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;

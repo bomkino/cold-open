@@ -6,7 +6,7 @@
   "purpose": "Introduce the ensemble as the subject of the film.",
   "rationale": {
     "beat": "Introduce the ensemble as the subject of the film.",
-    "why_this_composition": "Three matched, upright portraits meet the same top edge and share a continuous ground line. The narrow gaps join three separate moments into one wall, with the name given a clean paper register below.",
+    "why_this_composition": "Three matched upright portraits meet the same top edge and share a continuous ground line. Each crop holds its own eyes, head and posture. The title sits in the clean register below.",
     "use_when": "Three principal people carry the story as an ensemble and you can match their scale, eye height and lighting across portrait or head-and-shoulder frames.",
     "avoid_when": "One face should lead, the frames use visibly mismatched distance, or any picture is only a possible casting reference.",
     "pairs_with": [
@@ -56,8 +56,8 @@
       "anchor": "top",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.39
+        0.48,
+        0.49
       ],
       "artDirection": "Choose the first person in their own working or living space. Preserve one characteristic gesture and use a head scale the other two can match."
     },
@@ -75,8 +75,8 @@
       "anchor": "top",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.39
+        0.56,
+        0.48
       ],
       "artDirection": "Place the second person at the same eye height and head scale. Keep their individual gesture within the neighboring composition."
     },
@@ -94,8 +94,8 @@
       "anchor": "top",
       "fit": "cover",
       "focal": [
-        0.5,
-        0.39
+        0.53,
+        0.46
       ],
       "artDirection": "Place the third person on the same visual ground line, at the same head scale. Keep the lighting and distance consistent with the first two."
     },
@@ -123,34 +123,15 @@
     }
   ],
   "axes": {
-    "ratios": [
-      1.1,
-      1.22,
-      1.33
-    ],
-    "focals": [
-      [
-        0.5,
-        0.36
-      ],
-      [
-        0.5,
-        0.42
-      ],
-      [
-        0.5,
-        0.5
-      ]
-    ],
     "pictureCounts": [
       3
     ],
-    "rule": "Hold equal picture cells and a shared edge. The narrow gaps should still read as the gaps between three people in the same world. Adjust their eyes and head sizes together.",
+    "rule": "Keep all three portraits at the same scale within each arrangement. Compose each crop around its own head, eyes and gesture.",
     "arrangements": [
       {
         "id": "cast-after-the-name",
-        "name": "The group below the name",
-        "why": "Open with the name of the family or institution and introduce the three people as equals immediately underneath.",
+        "name": "The cast appears after the name",
+        "why": "Open with the title and reveal three people beneath it on the same line.",
         "layers": [
           {
             "id": "film-title",
@@ -171,8 +152,12 @@
               "w": 56,
               "h": 52
             },
-            "anchor": "bottom",
-            "aspect": 1.09
+            "aspect": 1.09,
+            "focal": [
+              0.48,
+              0.42
+            ],
+            "anchor": "bottom"
           },
           {
             "id": "ensemble-second",
@@ -182,8 +167,12 @@
               "w": 56,
               "h": 52
             },
-            "anchor": "bottom",
-            "aspect": 1.09
+            "aspect": 1.09,
+            "focal": [
+              0.57,
+              0.425
+            ],
+            "anchor": "bottom"
           },
           {
             "id": "ensemble-third",
@@ -193,15 +182,19 @@
               "w": 56,
               "h": 52
             },
-            "anchor": "bottom",
-            "aspect": 1.09
+            "aspect": 1.09,
+            "focal": [
+              0.53,
+              0.377
+            ],
+            "anchor": "bottom"
           }
         ]
       },
       {
         "id": "equal-portraits-in-a-column",
-        "name": "The group on a portrait rail",
-        "why": "Use three equally sized head-and-shoulders crops when the people can share a lateral sightline and the project name needs multiple lines.",
+        "name": "Three portraits in one column",
+        "why": "Keep the three faces visible in a wider crop. The title takes the paper beside their shared column.",
         "layers": [
           {
             "id": "film-title",
@@ -217,35 +210,305 @@
           {
             "id": "ensemble-first",
             "box": {
-              "x": 132,
+              "x": 128,
               "y": 8,
-              "w": 52,
+              "w": 56,
               "h": 28
             },
-            "anchor": "top",
-            "aspect": 1.75
+            "aspect": 1.42,
+            "focal": [
+              0.48,
+              0.338
+            ],
+            "align": "right",
+            "anchor": "center"
           },
           {
             "id": "ensemble-second",
             "box": {
-              "x": 132,
+              "x": 128,
               "y": 40,
-              "w": 52,
+              "w": 56,
               "h": 28
             },
-            "anchor": "center",
-            "aspect": 1.75
+            "aspect": 1.42,
+            "focal": [
+              0.57,
+              0.35
+            ],
+            "align": "right",
+            "anchor": "center"
           },
           {
             "id": "ensemble-third",
             "box": {
-              "x": 132,
+              "x": 128,
               "y": 72,
-              "w": 52,
+              "w": 56,
               "h": 28
             },
-            "anchor": "bottom",
-            "aspect": 1.75
+            "aspect": 1.42,
+            "focal": [
+              0.53,
+              0.287
+            ],
+            "align": "right",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "column-before-the-name",
+        "name": "The cast before the name",
+        "why": "Read down three views of one shared world before the title arrives on their right.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 76,
+              "y": 20,
+              "w": 108,
+              "h": 68
+            },
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "ensemble-first",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 61,
+              "h": 28
+            },
+            "aspect": 1.42,
+            "focal": [
+              0.48,
+              0.338
+            ],
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "ensemble-second",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 61,
+              "h": 28
+            },
+            "aspect": 1.42,
+            "focal": [
+              0.57,
+              0.35
+            ],
+            "align": "left",
+            "anchor": "center"
+          },
+          {
+            "id": "ensemble-third",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 61,
+              "h": 28
+            },
+            "aspect": 1.42,
+            "focal": [
+              0.53,
+              0.287
+            ],
+            "align": "left",
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "portraits-on-a-high-line",
+        "name": "Three upright prints on a high line",
+        "why": "Set three intact portraits into a frame of paper, then let their title begin at the first portrait’s edge.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 16,
+              "y": 75,
+              "w": 168,
+              "h": 25
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "ensemble-first",
+            "box": {
+              "x": 16,
+              "y": 9,
+              "w": 48,
+              "h": 60
+            },
+            "aspect": 0.8,
+            "focal": [
+              0.47,
+              0.467
+            ],
+            "anchor": "top"
+          },
+          {
+            "id": "ensemble-second",
+            "box": {
+              "x": 72,
+              "y": 9,
+              "w": 48,
+              "h": 60
+            },
+            "aspect": 0.8,
+            "focal": [
+              0.56,
+              0.446
+            ],
+            "anchor": "top"
+          },
+          {
+            "id": "ensemble-third",
+            "box": {
+              "x": 128,
+              "y": 9,
+              "w": 48,
+              "h": 60
+            },
+            "aspect": 0.8,
+            "focal": [
+              0.51,
+              0.438
+            ],
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "three-portraits-in-a-stepped-row",
+        "name": "Three portraits in a stepped row",
+        "why": "Keep all three heads the same scale and change the top line just enough to move between the people.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 18,
+              "y": 76,
+              "w": 166,
+              "h": 25
+            },
+            "align": "left",
+            "anchor": "top"
+          },
+          {
+            "id": "ensemble-first",
+            "box": {
+              "x": 18,
+              "y": 8,
+              "w": 48,
+              "h": 50
+            },
+            "aspect": 0.93,
+            "focal": [
+              0.47,
+              0.467
+            ],
+            "anchor": "center"
+          },
+          {
+            "id": "ensemble-second",
+            "box": {
+              "x": 72,
+              "y": 13,
+              "w": 48,
+              "h": 50
+            },
+            "aspect": 0.93,
+            "focal": [
+              0.56,
+              0.446
+            ],
+            "anchor": "center"
+          },
+          {
+            "id": "ensemble-third",
+            "box": {
+              "x": 126,
+              "y": 18,
+              "w": 48,
+              "h": 50
+            },
+            "aspect": 0.93,
+            "focal": [
+              0.51,
+              0.438
+            ],
+            "anchor": "center"
+          }
+        ]
+      },
+      {
+        "id": "a-high-name-above-a-low-wall",
+        "name": "The name above a low wall",
+        "why": "Set the title flush right above a low shared picture edge. Each person enters the same amount of space.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 35
+            },
+            "align": "right",
+            "anchor": "bottom"
+          },
+          {
+            "id": "ensemble-first",
+            "box": {
+              "x": 0,
+              "y": 52,
+              "w": 62,
+              "h": 56
+            },
+            "aspect": 1.08,
+            "focal": [
+              0.48,
+              0.42
+            ],
+            "anchor": "bottom"
+          },
+          {
+            "id": "ensemble-second",
+            "box": {
+              "x": 65,
+              "y": 52,
+              "w": 62,
+              "h": 56
+            },
+            "aspect": 1.08,
+            "focal": [
+              0.57,
+              0.425
+            ],
+            "anchor": "bottom"
+          },
+          {
+            "id": "ensemble-third",
+            "box": {
+              "x": 130,
+              "y": 52,
+              "w": 62,
+              "h": 56
+            },
+            "aspect": 1.08,
+            "focal": [
+              0.53,
+              0.377
+            ],
+            "anchor": "bottom"
           }
         ]
       }

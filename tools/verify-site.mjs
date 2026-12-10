@@ -97,6 +97,7 @@ try {
   await page.waitForURL((url) => url.pathname === '/build/' && url.searchParams.get('from') === 'home');
   await page.waitForFunction((expected) => document.querySelector('#source-copy')?.value === expected, writing, {timeout:10_000});
   assert.equal(await page.locator('#source-copy').inputValue(),writing);
+  await page.getByRole('button', {name:'Replace with sample writing', exact:true}).waitFor({state:'visible'});
   await page.locator('#sort-writing').press('Enter');
   await page.locator('#assignments').waitFor({state:'visible'});
   assert.equal(await page.locator('#blocks > li').count(),5);
@@ -263,6 +264,34 @@ try {
       await editor.close();
     }
     observations.push({journey:'Unassisted raw paste to editable PowerPoint for the eight sample projects',pasted});
+    const treatment = await newProof(corpus, 'music treatment export');
+    await treatment.goto(`${origin}/build/`, {waitUntil:'networkidle'});
+    await treatment.locator('#source-copy').fill([
+      'Title: Last Shift',
+      'Logline: A porter takes the final crate out of a winter yard.',
+      'Refrain track version: Last Shift, rehearsal arrangement',
+      'First refrain: The porter draws an empty crate under the canopy.',
+      'Repeated refrain: The porter leaves the crate at the doors and walks off.',
+      'Refrain change: The crate stays while the coats behind the doors move.',
+    ].join('\n\n'));
+    await treatment.locator('#sort-writing').press('Enter');
+    await treatment.locator('#assignments').waitFor({state:'visible'});
+    await treatment.locator('#deck-type').selectOption('lookbook');
+    await treatment.getByRole('button',{name:/preview my deck/i}).press('Enter');
+    await treatment.locator('#preview').waitFor({state:'visible'});
+    const treatmentPages = treatment.locator('#pages .co-slide');
+    assert.equal(await treatmentPages.count(),3);
+    assert.equal(await treatmentPages.nth(2).getAttribute('data-layout'), 'music-video-refrain-return');
+    assert.equal(await treatment.locator('#draft-status').isVisible(), false);
+    const awaitingTreatment = treatment.waitForEvent('download');
+    await treatment.locator('#pptx').press('Enter');
+    const treatmentFile = await awaitingTreatment;
+    const treatmentPath = `${artifact}/last-shift-treatment.pptx`;
+    await treatmentFile.saveAs(treatmentPath);
+    const {stdout:treatmentXml} = await exec('unzip', ['-p',treatmentPath,'ppt/slides/slide3.xml']);
+    assert.match(treatmentXml, /rehearsal arrangement/u);
+    observations.push({journey:'Pasted music treatment exports three supplied pages with no writing prompts',pages:3});
+    await treatment.close();
     await corpus.close();
   }
 

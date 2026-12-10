@@ -1,0 +1,1043 @@
+{
+  "id": "archive-where-the-records-disagree",
+  "family": "documentary",
+  "name": "The gap between two accounts",
+  "beat": "archive",
+  "purpose": "Put two attributed accounts of one departure beside the interval they leave open.",
+  "rationale": {
+    "beat": "Compare what two sources say or could establish about a specific departure.",
+    "why_this_composition": "The departure names the shared question above the source fields. A broken rule keeps the unresolved interval visibly between those fields.",
+    "use_when": "Two sources have something distinct to say about the same event, or a proposed comparison identifies which matching evidence is still needed.",
+    "avoid_when": "A detail of one object belongs on a single-source layout. Keep records apart if the events cannot plausibly be linked.",
+    "pairs_with": [
+      "archive-with-caption",
+      "access-at-the-next-stop"
+    ],
+    "teaches": "Attribute each account. Put the open interval in its own field and distinguish a planned source from a supplied one.",
+    "precedent": [
+      "codex/ideas/next-pages.md",
+      "codex/PRECEDENTS.md#structure-and-copy"
+    ]
+  },
+  "deckTypes": [
+    "documentary",
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "lookbook",
+    "festival",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary",
+    "copy-gated"
+  ],
+  "soul": "The broken line holds the time between the posted departure and the moment the ferry actually left.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "page-heading",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Departure comparison",
+        "example": "Proposed comparison",
+        "caveat": "State whether these are supplied accounts or a proposed comparison."
+      },
+      "box": {
+        "x": 16,
+        "y": 10,
+        "w": 159,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "departure-reference",
+      "type": "text",
+      "beat": "archive-trip",
+      "role": "title",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 9,
+        "placeholder": "Name the departure under review",
+        "example": "Sunday departures",
+        "caveat": "Use a date, landing or sailing identifier only when the supplied material supports it."
+      },
+      "box": {
+        "x": 16,
+        "y": 21,
+        "w": 159,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "first-account-source",
+      "type": "text",
+      "beat": "archive-account-a-source",
+      "role": "caption",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Name and date the first source",
+        "example": "Ferry operator\nRecord to request",
+        "caveat": "Identify the owner or speaker. Say when you still need to request the material."
+      },
+      "box": {
+        "x": 16,
+        "y": 44,
+        "w": 56,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "first-account",
+      "type": "text",
+      "beat": "archive-account-a",
+      "role": "subtitle",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 19,
+        "placeholder": "State what the first source says",
+        "example": "Read the time posted for one sailing.",
+        "caveat": "Quote only supplied words. A posted time establishes the schedule. Treat the time the ferry left as a separate fact."
+      },
+      "box": {
+        "x": 16,
+        "y": 54,
+        "w": 56,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "second-account-source",
+      "type": "text",
+      "beat": "archive-account-b-source",
+      "role": "caption",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Name and date the second source",
+        "example": "Nevin, deckhand\nInterview to request",
+        "caveat": "Identify this source independently and disclose a proposed interview."
+      },
+      "box": {
+        "x": 120,
+        "y": 44,
+        "w": 56,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "second-account",
+      "type": "text",
+      "beat": "archive-account-b",
+      "role": "subtitle",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 19,
+        "placeholder": "State what the second source says",
+        "example": "Ask when that sailing left the landing.",
+        "caveat": "Attribute the statement and say if the sailing has yet to be identified."
+      },
+      "box": {
+        "x": 120,
+        "y": 54,
+        "w": 56,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "first-record-line",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 16,
+        "y": 76,
+        "w": 55,
+        "h": 1
+      }
+    },
+    {
+      "id": "second-record-line",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 121,
+        "y": 76,
+        "w": 55,
+        "h": 1
+      }
+    },
+    {
+      "id": "interval-heading",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 5,
+        "placeholder": "Unresolved interval",
+        "example": "Unresolved interval",
+        "caveat": "Use a heading that makes the open status plain."
+      },
+      "box": {
+        "x": 72,
+        "y": 73,
+        "w": 48,
+        "h": 7
+      },
+      "align": "center",
+      "anchor": "top"
+    },
+    {
+      "id": "unresolved-interval",
+      "type": "text",
+      "beat": "archive-unresolved",
+      "role": "body",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 34,
+        "placeholder": "Name what remains unresolved",
+        "example": "Match the sailing and landing first. The time from posted departure to cast-off is still unknown.",
+        "caveat": "State the missing evidence and the next check. Use a duration only when both endpoints are known."
+      },
+      "box": {
+        "x": 62,
+        "y": 83,
+        "w": 68,
+        "h": 21
+      },
+      "align": "center",
+      "anchor": "top"
+    }
+  ],
+  "axes": {
+    "rule": "One departure heads the comparison. Preserve both attributions and the open interval as explicit parts of the same reading path.",
+    "arrangements": [
+      {
+        "id": "between-the-accounts",
+        "name": "An open middle",
+        "why": "Start both sources and the interval on one height. The short sides of the gap keep the missing account with the pair.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 14,
+              "y": 9,
+              "w": 161,
+              "h": 8
+            }
+          },
+          {
+            "id": "departure-reference",
+            "box": {
+              "x": 14,
+              "y": 23,
+              "w": 161,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-account-source",
+            "box": {
+              "x": 14,
+              "y": 48,
+              "w": 48,
+              "h": 10
+            }
+          },
+          {
+            "id": "first-account",
+            "box": {
+              "x": 14,
+              "y": 60,
+              "w": 48,
+              "h": 37
+            }
+          },
+          {
+            "id": "second-account-source",
+            "box": {
+              "x": 132,
+              "y": 48,
+              "w": 47,
+              "h": 10
+            }
+          },
+          {
+            "id": "second-account",
+            "box": {
+              "x": 132,
+              "y": 60,
+              "w": 47,
+              "h": 37
+            }
+          },
+          {
+            "id": "first-record-line",
+            "box": {
+              "x": 65,
+              "y": 48,
+              "w": 1,
+              "h": 26
+            }
+          },
+          {
+            "id": "second-record-line",
+            "box": {
+              "x": 127,
+              "y": 48,
+              "w": 1,
+              "h": 26
+            }
+          },
+          {
+            "id": "interval-heading",
+            "box": {
+              "x": 71,
+              "y": 48,
+              "w": 51,
+              "h": 9
+            },
+            "align": "left"
+          },
+          {
+            "id": "unresolved-interval",
+            "box": {
+              "x": 71,
+              "y": 60,
+              "w": 51,
+              "h": 38
+            },
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "accounts-on-a-shared-line",
+        "name": "A single line under the two accounts",
+        "why": "Give both accounts equal starts, then let the interval break the shared line just below.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 23,
+              "y": 13,
+              "w": 140,
+              "h": 8
+            }
+          },
+          {
+            "id": "departure-reference",
+            "box": {
+              "x": 23,
+              "y": 24,
+              "w": 140,
+              "h": 18
+            }
+          },
+          {
+            "id": "first-account-source",
+            "box": {
+              "x": 23,
+              "y": 46,
+              "w": 63,
+              "h": 9
+            }
+          },
+          {
+            "id": "first-account",
+            "box": {
+              "x": 23,
+              "y": 57,
+              "w": 63,
+              "h": 18
+            }
+          },
+          {
+            "id": "second-account-source",
+            "box": {
+              "x": 103,
+              "y": 46,
+              "w": 67,
+              "h": 9
+            }
+          },
+          {
+            "id": "second-account",
+            "box": {
+              "x": 103,
+              "y": 57,
+              "w": 67,
+              "h": 18
+            }
+          },
+          {
+            "id": "first-record-line",
+            "box": {
+              "x": 23,
+              "y": 79,
+              "w": 62,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-record-line",
+            "box": {
+              "x": 108,
+              "y": 79,
+              "w": 62,
+              "h": 1
+            }
+          },
+          {
+            "id": "interval-heading",
+            "box": {
+              "x": 24,
+              "y": 84,
+              "w": 61,
+              "h": 8
+            },
+            "align": "left"
+          },
+          {
+            "id": "unresolved-interval",
+            "box": {
+              "x": 92,
+              "y": 84,
+              "w": 78,
+              "h": 20
+            },
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "register-at-the-table",
+        "name": "Two entries on one register",
+        "why": "Put the source at the start of each row. Keep the open interval in view beside both entries.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 137,
+              "h": 8
+            }
+          },
+          {
+            "id": "departure-reference",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 137,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-account-source",
+            "box": {
+              "x": 8,
+              "y": 44,
+              "w": 39,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-account",
+            "box": {
+              "x": 53,
+              "y": 44,
+              "w": 62,
+              "h": 20
+            }
+          },
+          {
+            "id": "second-account-source",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 39,
+              "h": 12
+            }
+          },
+          {
+            "id": "second-account",
+            "box": {
+              "x": 53,
+              "y": 73,
+              "w": 62,
+              "h": 26
+            }
+          },
+          {
+            "id": "first-record-line",
+            "box": {
+              "x": 120,
+              "y": 44,
+              "w": 1,
+              "h": 18
+            }
+          },
+          {
+            "id": "second-record-line",
+            "box": {
+              "x": 120,
+              "y": 73,
+              "w": 1,
+              "h": 18
+            }
+          },
+          {
+            "id": "interval-heading",
+            "box": {
+              "x": 127,
+              "y": 47,
+              "w": 53,
+              "h": 8
+            },
+            "align": "left"
+          },
+          {
+            "id": "unresolved-interval",
+            "box": {
+              "x": 127,
+              "y": 62,
+              "w": 53,
+              "h": 37
+            },
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "question-between-inward-edges",
+        "name": "Two accounts facing the question",
+        "why": "Let the account text face toward the unsolved interval at the same reading height.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 36,
+              "y": 8,
+              "w": 120,
+              "h": 8
+            },
+            "align": "center"
+          },
+          {
+            "id": "departure-reference",
+            "box": {
+              "x": 36,
+              "y": 20,
+              "w": 120,
+              "h": 18
+            },
+            "align": "center"
+          },
+          {
+            "id": "first-account-source",
+            "box": {
+              "x": 7,
+              "y": 40,
+              "w": 58,
+              "h": 10
+            },
+            "align": "right"
+          },
+          {
+            "id": "first-account",
+            "box": {
+              "x": 7,
+              "y": 54,
+              "w": 58,
+              "h": 40
+            },
+            "align": "right"
+          },
+          {
+            "id": "second-account-source",
+            "box": {
+              "x": 127,
+              "y": 40,
+              "w": 58,
+              "h": 10
+            }
+          },
+          {
+            "id": "second-account",
+            "box": {
+              "x": 127,
+              "y": 54,
+              "w": 58,
+              "h": 40
+            }
+          },
+          {
+            "id": "first-record-line",
+            "box": {
+              "x": 67,
+              "y": 45,
+              "w": 1,
+              "h": 34
+            }
+          },
+          {
+            "id": "second-record-line",
+            "box": {
+              "x": 124,
+              "y": 45,
+              "w": 1,
+              "h": 34
+            }
+          },
+          {
+            "id": "interval-heading",
+            "box": {
+              "x": 72,
+              "y": 51,
+              "w": 49,
+              "h": 8
+            }
+          },
+          {
+            "id": "unresolved-interval",
+            "box": {
+              "x": 72,
+              "y": 64,
+              "w": 49,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "interrupted-register",
+        "name": "The question in a break in the register",
+        "why": "Read down the two accounts while the unresolved interval sits on the edge of the break between them.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 20,
+              "y": 7,
+              "w": 143,
+              "h": 8
+            }
+          },
+          {
+            "id": "departure-reference",
+            "box": {
+              "x": 20,
+              "y": 17,
+              "w": 143,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-account-source",
+            "box": {
+              "x": 20,
+              "y": 38,
+              "w": 43,
+              "h": 11
+            }
+          },
+          {
+            "id": "first-account",
+            "box": {
+              "x": 69,
+              "y": 38,
+              "w": 83,
+              "h": 18
+            }
+          },
+          {
+            "id": "second-account-source",
+            "box": {
+              "x": 20,
+              "y": 83,
+              "w": 43,
+              "h": 10
+            }
+          },
+          {
+            "id": "second-account",
+            "box": {
+              "x": 69,
+              "y": 83,
+              "w": 83,
+              "h": 19
+            }
+          },
+          {
+            "id": "first-record-line",
+            "box": {
+              "x": 20,
+              "y": 59,
+              "w": 43,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-record-line",
+            "box": {
+              "x": 107,
+              "y": 76,
+              "w": 45,
+              "h": 1
+            }
+          },
+          {
+            "id": "interval-heading",
+            "box": {
+              "x": 20,
+              "y": 65,
+              "w": 43,
+              "h": 10
+            },
+            "align": "left"
+          },
+          {
+            "id": "unresolved-interval",
+            "box": {
+              "x": 69,
+              "y": 60,
+              "w": 88,
+              "h": 16
+            },
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "from-posted-to-observed",
+        "name": "Reading across the interval",
+        "why": "Keep the first account high and the second lower. The unresolved note stays between their starts.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 8,
+              "w": 149,
+              "h": 8
+            }
+          },
+          {
+            "id": "departure-reference",
+            "box": {
+              "x": 9,
+              "y": 19,
+              "w": 149,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-account-source",
+            "box": {
+              "x": 9,
+              "y": 43,
+              "w": 53,
+              "h": 10
+            }
+          },
+          {
+            "id": "first-account",
+            "box": {
+              "x": 9,
+              "y": 55,
+              "w": 53,
+              "h": 33
+            }
+          },
+          {
+            "id": "second-account-source",
+            "box": {
+              "x": 126,
+              "y": 61,
+              "w": 57,
+              "h": 10
+            }
+          },
+          {
+            "id": "second-account",
+            "box": {
+              "x": 126,
+              "y": 73,
+              "w": 57,
+              "h": 28
+            }
+          },
+          {
+            "id": "first-record-line",
+            "box": {
+              "x": 9,
+              "y": 39,
+              "w": 53,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-record-line",
+            "box": {
+              "x": 126,
+              "y": 57,
+              "w": 57,
+              "h": 1
+            }
+          },
+          {
+            "id": "interval-heading",
+            "box": {
+              "x": 69,
+              "y": 49,
+              "w": 50,
+              "h": 8
+            },
+            "align": "left"
+          },
+          {
+            "id": "unresolved-interval",
+            "box": {
+              "x": 69,
+              "y": 61,
+              "w": 50,
+              "h": 39
+            },
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "visible-check-at-the-bottom",
+        "name": "A line where the accounts meet",
+        "why": "Start the sources together. Bring the open question across their shared lower reading edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 169,
+              "h": 8
+            }
+          },
+          {
+            "id": "departure-reference",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 169,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-account-source",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 63,
+              "h": 11
+            }
+          },
+          {
+            "id": "first-account",
+            "box": {
+              "x": 8,
+              "y": 56,
+              "w": 63,
+              "h": 22
+            }
+          },
+          {
+            "id": "second-account-source",
+            "box": {
+              "x": 83,
+              "y": 43,
+              "w": 92,
+              "h": 11
+            }
+          },
+          {
+            "id": "second-account",
+            "box": {
+              "x": 83,
+              "y": 56,
+              "w": 92,
+              "h": 22
+            }
+          },
+          {
+            "id": "first-record-line",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 72,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-record-line",
+            "box": {
+              "x": 83,
+              "y": 80,
+              "w": 92,
+              "h": 1
+            }
+          },
+          {
+            "id": "interval-heading",
+            "box": {
+              "x": 8,
+              "y": 87,
+              "w": 67,
+              "h": 8
+            },
+            "align": "left"
+          },
+          {
+            "id": "unresolved-interval",
+            "box": {
+              "x": 83,
+              "y": 86,
+              "w": 93,
+              "h": 19
+            },
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "id": "two-sources-and-an-open-margin",
+        "name": "Two sources by an open margin",
+        "why": "Set the two records beside one another. Put the unresolved interval in the outside index without lowering its type.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 16,
+              "w": 171,
+              "h": 8
+            }
+          },
+          {
+            "id": "departure-reference",
+            "box": {
+              "x": 12,
+              "y": 27,
+              "w": 171,
+              "h": 17
+            }
+          },
+          {
+            "id": "first-account-source",
+            "box": {
+              "x": 12,
+              "y": 52,
+              "w": 40,
+              "h": 13
+            }
+          },
+          {
+            "id": "first-account",
+            "box": {
+              "x": 12,
+              "y": 68,
+              "w": 40,
+              "h": 35
+            }
+          },
+          {
+            "id": "second-account-source",
+            "box": {
+              "x": 63,
+              "y": 52,
+              "w": 51,
+              "h": 13
+            }
+          },
+          {
+            "id": "second-account",
+            "box": {
+              "x": 63,
+              "y": 68,
+              "w": 51,
+              "h": 35
+            }
+          },
+          {
+            "id": "first-record-line",
+            "box": {
+              "x": 12,
+              "y": 47,
+              "w": 40,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-record-line",
+            "box": {
+              "x": 119,
+              "y": 52,
+              "w": 1,
+              "h": 34
+            }
+          },
+          {
+            "id": "interval-heading",
+            "box": {
+              "x": 126,
+              "y": 52,
+              "w": 57,
+              "h": 10
+            },
+            "align": "left"
+          },
+          {
+            "id": "unresolved-interval",
+            "box": {
+              "x": 126,
+              "y": 68,
+              "w": 57,
+              "h": 35
+            },
+            "align": "left"
+          }
+        ]
+      }
+    ]
+  }
+}

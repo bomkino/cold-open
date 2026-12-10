@@ -1,6 +1,7 @@
 import { createShareCodec } from '../code/index.js';
 import { toHex } from '../color/index.js';
 import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.js';
+import { sectionRules } from '../copyin/rules.js';
 import { resolve } from '../engine/index.js';
 import { assignSampleArt, preferredSampleVariant, samplePictureSlots } from '../engine/sample-art.js';
 import { fitPositionedText } from '../engine/text-fit.js';
@@ -19,7 +20,8 @@ const pptxButton = byId('pptx');
 const printButton = byId('print');
 const beats = [...new Set(['cover', 'logline', 'synopsis', ...namedBeats, 'other-notes'])];
 const names = new Map([['cover', 'Title / cover'], ['logline', 'Logline'], ['other-notes', 'Your other notes'], ['why-now', 'Why now'], ['comps', 'Comparisons'], ['creator-note', 'Filmmaker’s note']]);
-const beatName = (id) => names.get(id) ?? humanize(id);
+const headingNames = new Map(sectionRules.map(({ beat, names }) => [beat, humanize(names[0])]));
+const beatName = (id) => names.get(id) ?? headingNames.get(id) ?? humanize(id);
 const val = (id) => byId(id).value;
 const set = (id, value) => { byId(id).value = value; };
 const expose = (id, visible) => { byId(id).hidden = !visible; };
@@ -73,8 +75,12 @@ function clearPreview() {
 function setSource(text, id) {
     source.value = text;
     source.setCustomValidity('');
+    updateSampleWritingLabel();
     sampleId = id;
     clearPreview();
+}
+function updateSampleWritingLabel() {
+    byId('load-sample').textContent = source.value.trim() ? 'Replace with sample writing' : 'Use sample writing';
 }
 function readWriting(focus = true) {
     if (!source.value.trim()) {
@@ -92,9 +98,8 @@ function readWriting(focus = true) {
         const target = make('div', 'assignment-target');
         const control = make('label', 'field', `Section ${index + 1} goes to`);
         const menu = make('select');
-        const confidence = Math.round(block.confidence * 100);
         selectOptions(menu, options, block.beat);
-        const reason = make('p', undefined, `${confidence}% confidence. ${block.reason}`);
+        const reason = make('p', undefined, block.reason);
         menu.addEventListener('change', () => {
             if (result)
                 result = reclassifyBlock(result, block.id, menu.value);
@@ -238,7 +243,7 @@ function drawDeck(refocus) {
             const figure = make('figure');
             figure.append(slideFrame(slide, true));
             if (slide.boxes.some((box) => box.type === 'image' && box.asset?.src.startsWith('/assets/plates/'))) {
-                figure.append(make('figcaption', 'preview-note', 'Abstract picture stand-in. Replace it with a still when you have one.'));
+                figure.append(make('figcaption', 'preview-note', 'Placeholder image. Replace it with a still when you have one.'));
             }
             description.append(inspectPageButton(slide, `Page ${index + 1} · ${title}`));
             row.append(figure);
@@ -279,12 +284,12 @@ function drawDeck(refocus) {
     byId('print-deck').innerHTML = displayedSlides.map((slide) => renderSlide(slide)).join('');
     const hasHeldCopy = currentPlan.pages.some((page) => page.held.length > 0);
     const missing = slideRows.length - displayedSlides.length;
-    status('preview-status', `${displayedSlides.length} ${displayedSlides.length === 1 ? 'page' : 'pages'}${missing ? ` · ${missing} without a layout` : ''}`);
+    status('preview-status', `${sampleId ? 'Fictional sample deck · ' : ''}${displayedSlides.length} ${displayedSlides.length === 1 ? 'page' : 'pages'}${missing ? ` · ${missing} without a layout` : ''}`);
     updateDraftStatus();
     pptxButton.disabled = hasHeldCopy || !displayedSlides.length;
     printButton.disabled = pptxButton.disabled;
     byId('share').disabled = !displayedSlides.length;
-    status('export-status', hasHeldCopy ? 'Change the type size or the assignment to give every section a page before export.' : '');
+    status('export-status', hasHeldCopy ? 'Some writing still needs room. Move the flagged sections or try another type size to download the deck.' : '');
     if (refocus)
         slideRows[refocus.index].row.querySelectorAll('select')[refocus.field]?.focus({ preventScroll: true });
 }
@@ -434,7 +439,7 @@ async function exportPptx() {
         const { display, body } = style.pair.faces;
         const bytes = await renderPptx(slides, { title, theme: { name: style.palette.name, colors, fonts: { display: display.canva, body: body.canva } }, resolveImage: (src) => owned.get(src) ?? resolveLibraryImage(src) });
         download(bytes, `${file}.pptx`, 'application/vnd.openxmlformats-officedocument.presentationml.presentation');
-        status('export-status', `${slides.length} ${slides.length === 1 ? 'page' : 'pages'} downloaded.`);
+        status('export-status', 'PowerPoint download started.');
     }
     catch (error) {
         status('export-status', error instanceof Error ? error.message : 'The PowerPoint could not be downloaded.');
@@ -494,7 +499,7 @@ async function initialize() {
     });
     select('deck-type', catalog.recipes, 'short');
     select('genre', catalog.genres, 'drama');
-    select('length', [{ id: 'lean', name: 'Lean' }, { id: 'expansive', name: 'Expansive' }]);
+    select('length', [{ id: 'lean', name: 'Shorter' }, { id: 'expansive', name: 'More detailed' }]);
     select('room', [{ id: 'pitch-meeting', name: 'Pitch meeting' }, { id: 'email', name: 'Email' }, { id: 'festival-portal', name: 'Festival portal' }]);
     const booleans = [{ id: 'no', name: 'No' }, { id: 'yes', name: 'Yes' }];
     select('stills', booleans);
@@ -510,6 +515,7 @@ async function initialize() {
     byId('load-sample').addEventListener('click', () => useSample('the-pool-at-six', true));
     source.addEventListener('input', () => {
         source.setCustomValidity('');
+        updateSampleWritingLabel();
         sampleId = undefined;
         result = undefined;
         expose('assignments', false);

@@ -7059,6 +7059,30 @@
       "fallbackAsset": "commission-juniper-backlit-edge-study",
       "prompt": "Create one edge-to-edge original fictional frame from a stop-motion craft test for Juniper and the Weather Wardrobe, native exact horizontal 1.66:1 aperture (5:3 if needed), at least 1600 px on the long edge. A paper miniature tram-town laundry yard on a controlled tabletop set. Shot from tripoded 50mm at thirty centimeters above the model floor, looking square to the cord. One indigo cellulose tissue sheet hangs off a taut black clothes cord, lower edge lifted two finger widths toward the camera, held by two small plain beech pegs at upper left and upper right. Charcoal scored scratches on the neutral ash-gray ground, a narrow oatmeal plaster wall and one closed cream dryer window soft behind it on the back left. Thin real cut fibers, slight wrinkle of the indigo edge, faint tooth and subtle grain in the gray paint. No humans, no added sun flares, no letters, no signatures, panels, mattes, logos, or frame border. The whole frame obeys the cold winter look of the scene with clean neutral white highlights, indigo tissue and ash-gray darks. No yellow bias, mustard cast or amber veil over anything. Photograph a test with one daylight-balanced softbox behind the miniature, at a low grazing angle from the right. Its neutral light passes through the lifted edge of the indigo tissue, creating a localized pale cool blue seam that reveals its depth and cut fibers. Preserve dark indigo in the body of the sail and clean neutral whites on the pegs. The cream dryer window stays dark.",
       "notes": "Illustrative lighting study. Framing and staging differ between the two examples."
+    },
+    {
+      "id": "master-series-the-room-changes-use-first-room-view",
+      "film": "the-window-for-exceptions",
+      "beat": "episode",
+      "ratio": 1.66,
+      "layout": "series-the-room-changes-use",
+      "slot": "first-room-view",
+      "use": "master",
+      "fallbackAsset": "next-window-papers-waist-level",
+      "prompt": "One original fictional landscape still at native 1.66:1, 1600 pixels or wider. At a fictional municipal permit counter, two hands pass a blank form beneath a worn brass rail in cool window light. Keep the working light cool and neutral on paper, clothes and skin. Local color in the brass and the actual wood. No readable marks, brands, borders or identifiable people.",
+      "notes": "Illustrative view of the fictional counter. Match the reference landmark while allowing a different camera position."
+    },
+    {
+      "id": "master-series-the-room-changes-use-second-room-view",
+      "film": "the-window-for-exceptions",
+      "beat": "episode",
+      "ratio": 1.66,
+      "layout": "series-the-room-changes-use",
+      "slot": "second-room-view",
+      "use": "master",
+      "fallbackAsset": "next-window-permit-piano",
+      "prompt": "One original fictional landscape still at native 1.66:1, 1600 pixels or wider. From another angle on the fictional permit counter, an upright piano and metal intake trays crowd a brass-framed opening. Keep the working light cool and neutral on paper, clothes and skin. Local color in the brass and the actual wood. No readable marks, brands, borders or identifiable people.",
+      "notes": "Illustrative view of the fictional counter. Match the reference landmark while allowing a different camera position."
     }
   ]
 }

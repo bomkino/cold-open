@@ -1,0 +1,922 @@
+{
+  "id": "sound-from-two-places",
+  "family": "sound",
+  "name": "One sound heard from two positions",
+  "beat": "sound",
+  "purpose": "Follow a single audible event through two listening positions in the order the audience hears them.",
+  "rationale": {
+    "beat": "A sound begins once and the two places give it different consequences.",
+    "why_this_composition": "A single reading line starts at the cue and reaches both listening positions. Each position puts its own audible detail immediately beside its name.",
+    "use_when": "The treatment gives one cue and two separate things the audience hears from it, in a specific order.",
+    "avoid_when": "The views have no shared event or depend on a delay that the treatment does not establish.",
+    "pairs_with": [
+      "sound-after-picture",
+      "voice-hear-how-it-works"
+    ],
+    "teaches": "Name the shared sound, keep the listening positions in order, and preserve any source wording. The connecting stroke shows reading order only.",
+    "precedent": [
+      "codex/ideas/next-pages.md#pages-the-current-films-can-teach"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "sound",
+    "point-of-view",
+    "listening",
+    "copy-gated"
+  ],
+  "soul": "Keir counts once. The handset answers first, and the booth answers before she hangs up.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 156,
+        "h": 11
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 7,
+        "placeholder": "Heard from two places",
+        "example": "One count, two answers",
+        "caveat": "Choose a phrase that names the comparison in this scene."
+      }
+    },
+    {
+      "type": "text",
+      "id": "shared-cue",
+      "beat": "sound-shared-cue",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 22,
+        "w": 163,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 15,
+        "placeholder": "Give both listening positions one audible event to begin from.",
+        "example": "Keir gives up the tape and starts counting aloud.",
+        "caveat": "Use a sound in the treatment. Include a time only when one is supplied."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "cue-spine",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 12,
+        "y": 40,
+        "w": 1,
+        "h": 39
+      }
+    },
+    {
+      "type": "shape",
+      "id": "first-branch",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 12,
+        "y": 49,
+        "w": 13,
+        "h": 1
+      }
+    },
+    {
+      "type": "shape",
+      "id": "second-branch",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 12,
+        "y": 78,
+        "w": 43,
+        "h": 1
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-position",
+      "beat": "sound-position-a",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 31,
+        "y": 46,
+        "w": 66,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Name the first listening position.",
+        "example": "At the handset",
+        "caveat": "Give the place or the channel through which the sound is heard."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-listening",
+      "beat": "sound-listening-a",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 31,
+        "y": 57,
+        "w": 105,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 27,
+        "placeholder": "State what the audience hears first.",
+        "example": "The live inspector finally answers her in his own voice.",
+        "caveat": "Keep the original wording where it has been supplied."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-position",
+      "beat": "sound-position-b",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 61,
+        "y": 75,
+        "w": 69,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Name the next listening position.",
+        "example": "In the booth",
+        "caveat": "Use a place or channel the reader can distinguish from the first position."
+      }
+    },
+    {
+      "type": "text",
+      "id": "second-listening",
+      "beat": "sound-listening-b",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 61,
+        "y": 86,
+        "w": 91,
+        "h": 20
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 31,
+        "placeholder": "State what the audience hears next.",
+        "example": "She puts the receiver down only after somebody in the room answers her count.",
+        "caveat": "State intended sound as part of the scene unless the material documents a recording."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the shared cue first. Carry a single reading line to the labeled first and second positions without assigning a measured delay.",
+    "arrangements": [
+      {
+        "id": "the-second-answer-takes-a-step",
+        "name": "The answer steps across the page",
+        "why": "Read the first answer just below the source. Let the second land farther along the same stroke and stay under its position.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 10,
+              "y": 7,
+              "w": 148,
+              "h": 11
+            }
+          },
+          {
+            "id": "shared-cue",
+            "box": {
+              "x": 10,
+              "y": 20,
+              "w": 167,
+              "h": 18
+            }
+          },
+          {
+            "id": "cue-spine",
+            "box": {
+              "x": 11,
+              "y": 38,
+              "w": 1,
+              "h": 43
+            }
+          },
+          {
+            "id": "first-branch",
+            "box": {
+              "x": 11,
+              "y": 48,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-branch",
+            "box": {
+              "x": 11,
+              "y": 80,
+              "w": 65,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-position",
+            "box": {
+              "x": 24,
+              "y": 45,
+              "w": 90,
+              "h": 10
+            }
+          },
+          {
+            "id": "first-listening",
+            "box": {
+              "x": 24,
+              "y": 57,
+              "w": 115,
+              "h": 19
+            }
+          },
+          {
+            "id": "second-position",
+            "box": {
+              "x": 82,
+              "y": 77,
+              "w": 101,
+              "h": 10
+            }
+          },
+          {
+            "id": "second-listening",
+            "box": {
+              "x": 82,
+              "y": 89,
+              "w": 101,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-cue-keeps-its-own-margin",
+        "name": "A cue in the margin and two answers in a column",
+        "why": "Let a long shared cue keep its own measure. Both answers read vertically along the line to its right.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 60,
+              "h": 11
+            }
+          },
+          {
+            "id": "shared-cue",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 49,
+              "h": 65
+            }
+          },
+          {
+            "id": "cue-spine",
+            "box": {
+              "x": 62,
+              "y": 24,
+              "w": 1,
+              "h": 59
+            }
+          },
+          {
+            "id": "first-branch",
+            "box": {
+              "x": 62,
+              "y": 47,
+              "w": 6,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-branch",
+            "box": {
+              "x": 62,
+              "y": 82,
+              "w": 6,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-position",
+            "box": {
+              "x": 74,
+              "y": 44,
+              "w": 34,
+              "h": 14
+            }
+          },
+          {
+            "id": "first-listening",
+            "box": {
+              "x": 112,
+              "y": 44,
+              "w": 72,
+              "h": 23
+            }
+          },
+          {
+            "id": "second-position",
+            "box": {
+              "x": 74,
+              "y": 79,
+              "w": 34,
+              "h": 14
+            }
+          },
+          {
+            "id": "second-listening",
+            "box": {
+              "x": 112,
+              "y": 79,
+              "w": 72,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-answers-on-the-same-reading-edge",
+        "name": "Two listening notes on one edge",
+        "why": "Hold the two position names and their audible evidence together in stacked entries.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 6,
+              "w": 146,
+              "h": 12
+            }
+          },
+          {
+            "id": "shared-cue",
+            "box": {
+              "x": 18,
+              "y": 19,
+              "w": 160,
+              "h": 18
+            }
+          },
+          {
+            "id": "cue-spine",
+            "box": {
+              "x": 20,
+              "y": 37,
+              "w": 1,
+              "h": 36
+            }
+          },
+          {
+            "id": "first-branch",
+            "box": {
+              "x": 20,
+              "y": 47,
+              "w": 7,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-branch",
+            "box": {
+              "x": 20,
+              "y": 72,
+              "w": 7,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-position",
+            "box": {
+              "x": 33,
+              "y": 44,
+              "w": 142,
+              "h": 10
+            }
+          },
+          {
+            "id": "first-listening",
+            "box": {
+              "x": 33,
+              "y": 56,
+              "w": 139,
+              "h": 13
+            }
+          },
+          {
+            "id": "second-position",
+            "box": {
+              "x": 33,
+              "y": 70,
+              "w": 142,
+              "h": 10
+            }
+          },
+          {
+            "id": "second-listening",
+            "box": {
+              "x": 33,
+              "y": 82,
+              "w": 139,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-stroke-through-two-positions",
+        "name": "One line through two listening positions",
+        "why": "Read across the shared line from the first answer to the second. Each position enters directly beneath its own tick.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 152,
+              "h": 11
+            }
+          },
+          {
+            "id": "shared-cue",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 164,
+              "h": 20
+            }
+          },
+          {
+            "id": "cue-spine",
+            "box": {
+              "x": 23,
+              "y": 48,
+              "w": 146,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-branch",
+            "box": {
+              "x": 23,
+              "y": 48,
+              "w": 1,
+              "h": 8
+            }
+          },
+          {
+            "id": "second-branch",
+            "box": {
+              "x": 108,
+              "y": 48,
+              "w": 1,
+              "h": 8
+            }
+          },
+          {
+            "id": "first-position",
+            "box": {
+              "x": 23,
+              "y": 59,
+              "w": 77,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-listening",
+            "box": {
+              "x": 23,
+              "y": 73,
+              "w": 73,
+              "h": 30
+            }
+          },
+          {
+            "id": "second-position",
+            "box": {
+              "x": 108,
+              "y": 59,
+              "w": 70,
+              "h": 12
+            }
+          },
+          {
+            "id": "second-listening",
+            "box": {
+              "x": 108,
+              "y": 73,
+              "w": 74,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "closer-to-the-first-listener",
+        "name": "Start close, then hear across the room",
+        "why": "Put the first response close to the cue. Give the second its own descent along the widened reading edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 11,
+              "y": 10,
+              "w": 148,
+              "h": 11
+            }
+          },
+          {
+            "id": "shared-cue",
+            "box": {
+              "x": 11,
+              "y": 23,
+              "w": 165,
+              "h": 18
+            }
+          },
+          {
+            "id": "cue-spine",
+            "box": {
+              "x": 14,
+              "y": 41,
+              "w": 1,
+              "h": 49
+            }
+          },
+          {
+            "id": "first-branch",
+            "box": {
+              "x": 14,
+              "y": 52,
+              "w": 13,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-branch",
+            "box": {
+              "x": 14,
+              "y": 89,
+              "w": 69,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-position",
+            "box": {
+              "x": 33,
+              "y": 49,
+              "w": 42,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-listening",
+            "box": {
+              "x": 79,
+              "y": 49,
+              "w": 99,
+              "h": 24
+            }
+          },
+          {
+            "id": "second-position",
+            "box": {
+              "x": 89,
+              "y": 84,
+              "w": 35,
+              "h": 12
+            }
+          },
+          {
+            "id": "second-listening",
+            "box": {
+              "x": 132,
+              "y": 84,
+              "w": 51,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-line-hands-off-at-a-bend",
+        "name": "A turn between the two positions",
+        "why": "Let the line turn after the first response. Set the second answer just beyond that turn.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 11,
+              "y": 8,
+              "w": 153,
+              "h": 11
+            }
+          },
+          {
+            "id": "shared-cue",
+            "box": {
+              "x": 11,
+              "y": 21,
+              "w": 157,
+              "h": 17
+            }
+          },
+          {
+            "id": "cue-spine",
+            "box": {
+              "x": 14,
+              "y": 45,
+              "w": 94,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-branch",
+            "box": {
+              "x": 107,
+              "y": 45,
+              "w": 1,
+              "h": 36
+            }
+          },
+          {
+            "id": "second-branch",
+            "box": {
+              "x": 107,
+              "y": 80,
+              "w": 11,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-position",
+            "box": {
+              "x": 16,
+              "y": 50,
+              "w": 83,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-listening",
+            "box": {
+              "x": 16,
+              "y": 64,
+              "w": 83,
+              "h": 30
+            }
+          },
+          {
+            "id": "second-position",
+            "box": {
+              "x": 124,
+              "y": 76,
+              "w": 59,
+              "h": 10
+            }
+          },
+          {
+            "id": "second-listening",
+            "box": {
+              "x": 124,
+              "y": 89,
+              "w": 59,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-first-answer-and-then-the-room",
+        "name": "A first answer followed by the room",
+        "why": "Give the room more measure after the first source. Read both by following one stepped approach.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 38,
+              "y": 7,
+              "w": 143,
+              "h": 11
+            }
+          },
+          {
+            "id": "shared-cue",
+            "box": {
+              "x": 38,
+              "y": 20,
+              "w": 144,
+              "h": 18
+            }
+          },
+          {
+            "id": "cue-spine",
+            "box": {
+              "x": 41,
+              "y": 37,
+              "w": 1,
+              "h": 42
+            }
+          },
+          {
+            "id": "first-branch",
+            "box": {
+              "x": 41,
+              "y": 48,
+              "w": 8,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-branch",
+            "box": {
+              "x": 41,
+              "y": 78,
+              "w": 17,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-position",
+            "box": {
+              "x": 55,
+              "y": 45,
+              "w": 49,
+              "h": 12
+            }
+          },
+          {
+            "id": "first-listening",
+            "box": {
+              "x": 109,
+              "y": 45,
+              "w": 72,
+              "h": 24
+            }
+          },
+          {
+            "id": "second-position",
+            "box": {
+              "x": 64,
+              "y": 75,
+              "w": 45,
+              "h": 12
+            }
+          },
+          {
+            "id": "second-listening",
+            "box": {
+              "x": 115,
+              "y": 75,
+              "w": 66,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "an-opening-and-two-replies",
+        "name": "An opening and two replies on an inset line",
+        "why": "Put the cue at the upper edge. Bind the two points of listening to a shared inset spine below it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 31,
+              "y": 12,
+              "w": 146,
+              "h": 11
+            }
+          },
+          {
+            "id": "shared-cue",
+            "box": {
+              "x": 31,
+              "y": 26,
+              "w": 151,
+              "h": 18
+            }
+          },
+          {
+            "id": "cue-spine",
+            "box": {
+              "x": 34,
+              "y": 44,
+              "w": 1,
+              "h": 43
+            }
+          },
+          {
+            "id": "first-branch",
+            "box": {
+              "x": 34,
+              "y": 54,
+              "w": 9,
+              "h": 1
+            }
+          },
+          {
+            "id": "second-branch",
+            "box": {
+              "x": 34,
+              "y": 86,
+              "w": 9,
+              "h": 1
+            }
+          },
+          {
+            "id": "first-position",
+            "box": {
+              "x": 50,
+              "y": 51,
+              "w": 48,
+              "h": 15
+            }
+          },
+          {
+            "id": "first-listening",
+            "box": {
+              "x": 102,
+              "y": 51,
+              "w": 79,
+              "h": 27
+            }
+          },
+          {
+            "id": "second-position",
+            "box": {
+              "x": 50,
+              "y": 83,
+              "w": 48,
+              "h": 15
+            }
+          },
+          {
+            "id": "second-listening",
+            "box": {
+              "x": 102,
+              "y": 83,
+              "w": 79,
+              "h": 24
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

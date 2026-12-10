@@ -6,9 +6,9 @@
   "purpose": "Show how one audible cue carries across a cut.",
   "rationale": {
     "beat": "Follow a sound from one image into the next and say when the audience stops hearing it.",
-    "why_this_composition": "The cue runs on paper through the edge of a picture of its source. On the pool page the pump line crosses into the plant-room frame and ends only when the valve shuts.",
-    "use_when": "Use when the audience hears a sound before its source appears, or keeps hearing it after the picture changes.",
-    "avoid_when": "Avoid suggesting soundtrack rights or implying a waveform is recorded.",
+    "why_this_composition": "The cue starts beyond the square edge of an intact picture. A short editorial stroke continues across that edge to carry the sound into the open page.",
+    "use_when": "The audience keeps hearing a sound after the picture changes and needs to know where it stops.",
+    "avoid_when": "Use another layout for sounds heard before any picture or when the timing needs a recorded waveform.",
     "pairs_with": [
       "tone-beside-the-still"
     ],
@@ -36,7 +36,7 @@
   "tags": [
     "sound"
   ],
-  "soul": "The line about the valve crosses the visible picture edge, as the pump does across the cut.",
+  "soul": "The picture can stop at a clean edge before the pump does. The exact shutoff stays in the filmmaker’s words.",
   "background": "paper",
   "layers": [
     {
@@ -47,9 +47,9 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 10,
-        "w": 160,
-        "h": 12
+        "y": 9,
+        "w": 137,
+        "h": 16
       },
       "align": "left",
       "anchor": "top",
@@ -65,32 +65,32 @@
       "type": "image",
       "id": "sound-place",
       "box": {
-        "x": 58,
-        "y": 19,
-        "w": 134,
-        "h": 72
+        "x": 8,
+        "y": 29,
+        "w": 109,
+        "h": 46
       },
       "aspect": 2.39,
       "align": "left",
-      "anchor": "center",
+      "anchor": "top",
       "fit": "cover",
       "focal": [
-        0.55,
-        0.38
+        0.59,
+        0.46
       ],
-      "artDirection": "Show the object or room that makes this sound. Keep the source clear above or beyond the paper edge."
+      "artDirection": "Show the object or room that makes the sound. Keep the valve, hand, or mechanism that changes the cue within the visible frame."
     },
     {
       "type": "shape",
-      "id": "cue-paper",
+      "id": "cue-trace",
       "box": {
-        "x": 0,
-        "y": 62,
-        "w": 118,
-        "h": 42
+        "x": 111,
+        "y": 44,
+        "w": 23,
+        "h": 1
       },
       "shape": "rect",
-      "color": "paper"
+      "color": "accent"
     },
     {
       "type": "text",
@@ -99,10 +99,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 8,
-        "y": 68,
-        "w": 104,
-        "h": 32
+        "x": 126,
+        "y": 51,
+        "w": 56,
+        "h": 52
       },
       "align": "left",
       "anchor": "top",
@@ -116,159 +116,307 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "ratios": [
-      1.85,
-      2.39
-    ],
-    "rule": "Keep the sound legible across the frame edge. Leave the source recognizable and the cue on its paper field.",
+    "rule": "The image stays intact. Let the stroke cross the frame edge and set the words after that cut.",
     "arrangements": [
       {
         "id": "sound-after-wide-cut",
-        "name": "Picture first, then the lingering sound",
-        "why": "Start on the room and carry its sound below the lower edge of the frame.",
+        "name": "A wide frame and a cue after its cut",
+        "why": "Let a long image finish at its lower edge. Continue the cue across that cut on the left and keep the words in the open footer.",
         "layers": [
-          {
-            "id": "sound-place",
-            "box": {
-              "x": 8,
-              "y": 4,
-              "w": 176,
-              "h": 61
-            },
-            "aspect": 2.39,
-            "align": "center",
-            "anchor": "top"
-          },
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 65,
-              "w": 58,
+              "x": 15,
+              "y": 74,
+              "w": 53,
               "h": 15
             }
           },
           {
-            "id": "cue-paper",
+            "id": "sound-place",
             "box": {
-              "x": 63,
-              "y": 55,
-              "w": 129,
-              "h": 53
+              "x": 8,
+              "y": 5,
+              "w": 162,
+              "h": 68
+            }
+          },
+          {
+            "id": "cue-trace",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 1,
+              "h": 21
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 70,
-              "y": 68,
+              "x": 74,
+              "y": 75,
               "w": 109,
-              "h": 32
+              "h": 29
             }
           }
         ]
       },
       {
         "id": "heard-before-seen",
-        "name": "Hear the cue before seeing its source",
-        "why": "Put the audible cue above the first visible part of its source. The paper holding the cue reaches into the picture edge as the pump comes into view.",
+        "name": "A source up high with the cue below",
+        "why": "Show the source first and trail its sound into a lower line. Let the note run on a moderate measure just under the cut.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 8,
-              "y": 9,
-              "w": 125,
-              "h": 12
+              "x": 23,
+              "y": 6,
+              "w": 160,
+              "h": 15
             }
           },
           {
             "id": "sound-place",
             "box": {
-              "x": 53,
-              "y": 46,
-              "w": 139,
-              "h": 62
-            },
-            "aspect": 2.39,
-            "align": "left",
-            "anchor": "top",
-            "focal": [
-              0.57,
-              0.32
-            ]
+              "x": 23,
+              "y": 23,
+              "w": 135,
+              "h": 57
+            }
           },
           {
-            "id": "cue-paper",
+            "id": "cue-trace",
             "box": {
-              "x": 0,
-              "y": 23,
-              "w": 122,
-              "h": 32
+              "x": 24,
+              "y": 76,
+              "w": 1,
+              "h": 18
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 28,
-              "w": 109,
-              "h": 27
-            },
-            "anchor": "top"
+              "x": 30,
+              "y": 82,
+              "w": 112,
+              "h": 26
+            }
           }
         ]
       },
       {
         "id": "sound-in-the-next-room",
-        "name": "Carry the sound out of the room",
-        "why": "Hold the visible source in the left frame and carry its sound onto the open page.",
+        "name": "The cue holds in the next room",
+        "why": "Let the picture enter from the trim and stop before the next field. Walk into the sound on the carry stroke.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 9,
-              "w": 149,
-              "h": 12
+              "w": 153,
+              "h": 16
             }
           },
           {
             "id": "sound-place",
             "box": {
               "x": 0,
-              "y": 25,
-              "w": 124,
-              "h": 72
+              "y": 32,
+              "w": 102,
+              "h": 56
             },
-            "aspect": 1.85,
-            "align": "left",
-            "anchor": "top",
-            "focal": [
-              0.55,
-              0.43
-            ]
+            "aspect": 1.85
           },
           {
-            "id": "cue-paper",
+            "id": "cue-trace",
             "box": {
-              "x": 71,
-              "y": 70,
-              "w": 121,
-              "h": 38
+              "x": 95,
+              "y": 55,
+              "w": 30,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 112,
+              "y": 63,
+              "w": 72,
+              "h": 41
+            }
+          }
+        ]
+      },
+      {
+        "id": "cue-level-with-the-valve",
+        "name": "A tight view and an early cue",
+        "why": "Let a compact wide source hand the sound to a broader column almost immediately across its cut.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 37,
+              "y": 11,
+              "w": 132,
+              "h": 15
+            }
+          },
+          {
+            "id": "sound-place",
+            "box": {
+              "x": 15,
+              "y": 34,
+              "w": 87,
+              "h": 37
+            }
+          },
+          {
+            "id": "cue-trace",
+            "box": {
+              "x": 96,
+              "y": 40,
+              "w": 32,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 109,
+              "y": 47,
+              "w": 74,
+              "h": 55
+            }
+          }
+        ]
+      },
+      {
+        "id": "cue-after-the-low-cut",
+        "name": "A low frame with its sound held across",
+        "why": "Give a later shot room beneath the heading and set the cue beyond its right-hand edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 155,
+              "h": 15
+            }
+          },
+          {
+            "id": "sound-place",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 108,
+              "h": 46
+            }
+          },
+          {
+            "id": "cue-trace",
+            "box": {
+              "x": 109,
+              "y": 62,
+              "w": 33,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 119,
+              "y": 67,
+              "w": 67,
+              "h": 41
+            }
+          }
+        ]
+      },
+      {
+        "id": "cut-held-over-the-note",
+        "name": "A long image and a narrow cue below",
+        "why": "Set a wide image above the note, with the editorial trace crossing its lower edge in the right-hand field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 15,
+              "y": 8,
+              "w": 162,
+              "h": 15
+            }
+          },
+          {
+            "id": "sound-place",
+            "box": {
+              "x": 15,
+              "y": 21,
+              "w": 134,
+              "h": 57
+            }
+          },
+          {
+            "id": "cue-trace",
+            "box": {
+              "x": 68,
+              "y": 72,
+              "w": 1,
+              "h": 26
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 76,
-              "y": 74,
-              "w": 108,
-              "h": 29
+              "y": 81,
+              "w": 106,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "short-mark-across-the-cut",
+        "name": "The right edge of a short picture",
+        "why": "Read the sound after the cut in a tall column. Keep the mark short enough to show precisely where the picture ends.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 11,
+              "w": 166,
+              "h": 16
+            }
+          },
+          {
+            "id": "sound-place",
+            "box": {
+              "x": 29,
+              "y": 34,
+              "w": 84,
+              "h": 47
+            },
+            "aspect": 1.85
+          },
+          {
+            "id": "cue-trace",
+            "box": {
+              "x": 108,
+              "y": 49,
+              "w": 17,
+              "h": 1
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 122,
+              "y": 56,
+              "w": 57,
+              "h": 45
             }
           }
         ]
