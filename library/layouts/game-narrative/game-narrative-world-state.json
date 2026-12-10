@@ -1,0 +1,1181 @@
+{
+  "id": "game-narrative-world-state",
+  "family": "game-narrative",
+  "name": "The bench remembers",
+  "beat": "game-narrative-world-state",
+  "purpose": "Compare two states of the same place, what changes the state, and how long it stays changed.",
+  "rationale": {
+    "beat": "The player returns to a place and can see that a previous choice changed something there.",
+    "why_this_composition": "Both observations have the same width and share one horizontal line. The trigger and the length of the change sit below them.",
+    "use_when": "Use when one recognizable landmark looks, sounds, or behaves differently after a supplied player action.",
+    "avoid_when": "Use the rejoin page when the continuing difference belongs to two alternative actions at the same event.",
+    "pairs_with": [
+      "game-narrative-first-verb",
+      "game-narrative-rejoin"
+    ],
+    "teaches": "Describe the same landmark in both states, what triggers the change, how long the change persists, and the status of the evidence.",
+    "precedent": [
+      "https://docs.yarnspinner.dev/write-yarn-scripts/scripting-fundamentals/logic-and-variables",
+      "https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "game-narrative",
+    "copy-gated"
+  ],
+  "soul": "A full chalk circle becomes the half-circle a bag left behind.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "earlier-mark",
+      "box": {
+        "x": 8,
+        "y": 62,
+        "w": 84,
+        "h": 1
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "later-mark-line",
+      "box": {
+        "x": 100,
+        "y": 62,
+        "w": 51,
+        "h": 1
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "later-mark-end",
+      "box": {
+        "x": 157,
+        "y": 62,
+        "w": 27,
+        "h": 1
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 100,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Name the landmark",
+        "example": "The bench remembers",
+        "caveat": "Use the recurring landmark the player can recognize."
+      }
+    },
+    {
+      "type": "text",
+      "id": "evidence-status",
+      "beat": "game-evidence-status",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 112,
+        "y": 8,
+        "w": 72,
+        "h": 7
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 12,
+        "placeholder": "Name the evidence status.",
+        "example": "Proposed environment study",
+        "caveat": "Use the maker’s exact status. Identify a study as a study. Name the supplied build if the evidence actually comes from one."
+      }
+    },
+    {
+      "type": "text",
+      "id": "world-state-reference",
+      "beat": "game-world-state-reference",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 112,
+        "y": 16,
+        "w": 72,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 10,
+        "placeholder": "Supply a world state reference.",
+        "example": "Landing comparison, environment notes",
+        "caveat": "Leave this empty if there is no supplied source. Use the actual document, version, or build name."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "type": "text",
+      "id": "earlier-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 29,
+        "w": 84,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Earlier state",
+        "example": "Earlier state",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "earlier-state",
+      "beat": "game-narrative-world-state",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 36,
+        "w": 75,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 5,
+        "maxWords": 25,
+        "placeholder": "Describe the earlier state at one recognizable place.",
+        "example": "The empty bench is gray. Its left plank has one full white chalk circle.",
+        "caveat": "Include enough visible or audible detail for the reader to recognize it on return."
+      }
+    },
+    {
+      "type": "text",
+      "id": "later-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 100,
+        "y": 29,
+        "w": 84,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Later state",
+        "example": "Later state",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "later-state",
+      "beat": "game-later-world-state",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 100,
+        "y": 36,
+        "w": 75,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 5,
+        "maxWords": 25,
+        "placeholder": "Describe what is different at the same place.",
+        "example": "The passenger has sat here and set their bag on the chalk. Only a broken half-circle is left.",
+        "caveat": "Keep the earlier observation’s scale and name the evidence for any visible change."
+      }
+    },
+    {
+      "type": "text",
+      "id": "trigger-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 68,
+        "w": 84,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "What triggers it",
+        "example": "What triggers it",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "state-trigger",
+      "beat": "game-state-trigger",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 75,
+        "w": 84,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 17,
+        "placeholder": "Name the action or condition that makes the state change.",
+        "example": "The player previously held the seat during boarding.",
+        "caveat": "Use the writer’s actual trigger. Ask what the player can observe afterward."
+      }
+    },
+    {
+      "type": "text",
+      "id": "scope-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 100,
+        "y": 68,
+        "w": 84,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "How long it stays",
+        "example": "How long it stays",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "persistence-scope",
+      "beat": "game-persistence-scope",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 100,
+        "y": 75,
+        "w": 78,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 19,
+        "placeholder": "Say how long the changed state remains.",
+        "example": "The changed chalk mark remains through the next return to the landing.",
+        "caveat": "Use the actual scope, such as a visit, a session, or a save."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep earlier and later in the same type and measure. Name them in type so the change never depends on color.",
+    "arrangements": [
+      {
+        "id": "marks-above-the-work",
+        "name": "The marks enter first",
+        "why": "Put the unbroken and broken rules just above the observations they introduce.",
+        "layers": [
+          {
+            "id": "earlier-mark",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 84,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-line",
+            "box": {
+              "x": 100,
+              "y": 26,
+              "w": 51,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-end",
+            "box": {
+              "x": 157,
+              "y": 26,
+              "w": 27,
+              "h": 1
+            }
+          },
+          {
+            "id": "earlier-label",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "earlier-state",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 84,
+              "h": 24
+            }
+          },
+          {
+            "id": "later-label",
+            "box": {
+              "x": 100,
+              "y": 32,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-state",
+            "box": {
+              "x": 100,
+              "y": 39,
+              "w": 84,
+              "h": 24
+            }
+          },
+          {
+            "id": "trigger-label",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "state-trigger",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 84,
+              "h": 25
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 100,
+              "y": 72,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "persistence-scope",
+            "box": {
+              "x": 100,
+              "y": 79,
+              "w": 84,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-returns-on-one-spine",
+        "name": "Read down one landmark",
+        "why": "Give both observations the same wide measure on successive rows. Bring their trigger and scope together beneath them.",
+        "layers": [
+          {
+            "id": "earlier-mark",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 176,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-line",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 92,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-end",
+            "box": {
+              "x": 106,
+              "y": 75,
+              "w": 78,
+              "h": 1
+            }
+          },
+          {
+            "id": "earlier-label",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 32,
+              "h": 5
+            }
+          },
+          {
+            "id": "earlier-state",
+            "box": {
+              "x": 49,
+              "y": 26,
+              "w": 113,
+              "h": 20
+            }
+          },
+          {
+            "id": "later-label",
+            "box": {
+              "x": 8,
+              "y": 54,
+              "w": 32,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-state",
+            "box": {
+              "x": 49,
+              "y": 52,
+              "w": 113,
+              "h": 20
+            }
+          },
+          {
+            "id": "trigger-label",
+            "box": {
+              "x": 8,
+              "y": 79,
+              "w": 84,
+              "h": 4
+            }
+          },
+          {
+            "id": "state-trigger",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 84,
+              "h": 21
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 100,
+              "y": 79,
+              "w": 84,
+              "h": 4
+            }
+          },
+          {
+            "id": "persistence-scope",
+            "box": {
+              "x": 100,
+              "y": 85,
+              "w": 84,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-states",
+        "name": "An inset comparison",
+        "why": "Place both observations within one tighter span. Keep their conditions directly below each state.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 12,
+              "w": 89,
+              "h": 15
+            }
+          },
+          {
+            "id": "evidence-status",
+            "box": {
+              "x": 112,
+              "y": 12,
+              "w": 63,
+              "h": 7
+            }
+          },
+          {
+            "id": "world-state-reference",
+            "box": {
+              "x": 112,
+              "y": 20,
+              "w": 63,
+              "h": 8
+            }
+          },
+          {
+            "id": "earlier-label",
+            "box": {
+              "x": 18,
+              "y": 34,
+              "w": 73,
+              "h": 5
+            }
+          },
+          {
+            "id": "earlier-state",
+            "box": {
+              "x": 18,
+              "y": 41,
+              "w": 73,
+              "h": 24
+            }
+          },
+          {
+            "id": "later-label",
+            "box": {
+              "x": 101,
+              "y": 34,
+              "w": 74,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-state",
+            "box": {
+              "x": 101,
+              "y": 41,
+              "w": 74,
+              "h": 24
+            }
+          },
+          {
+            "id": "earlier-mark",
+            "box": {
+              "x": 18,
+              "y": 67,
+              "w": 73,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-line",
+            "box": {
+              "x": 101,
+              "y": 67,
+              "w": 44,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-end",
+            "box": {
+              "x": 150,
+              "y": 67,
+              "w": 25,
+              "h": 1
+            }
+          },
+          {
+            "id": "trigger-label",
+            "box": {
+              "x": 18,
+              "y": 73,
+              "w": 73,
+              "h": 5
+            }
+          },
+          {
+            "id": "state-trigger",
+            "box": {
+              "x": 18,
+              "y": 79,
+              "w": 73,
+              "h": 24
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 101,
+              "y": 73,
+              "w": 74,
+              "h": 5
+            }
+          },
+          {
+            "id": "persistence-scope",
+            "box": {
+              "x": 101,
+              "y": 79,
+              "w": 74,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-landmark-beside-them",
+        "name": "The shared place at the left",
+        "why": "Name the landmark from the side so both states and their conditions have separate, equal measures.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 46,
+              "h": 18
+            }
+          },
+          {
+            "id": "evidence-status",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 49,
+              "h": 10
+            }
+          },
+          {
+            "id": "world-state-reference",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 49,
+              "h": 9
+            }
+          },
+          {
+            "id": "earlier-label",
+            "box": {
+              "x": 63,
+              "y": 31,
+              "w": 56,
+              "h": 5
+            }
+          },
+          {
+            "id": "earlier-state",
+            "box": {
+              "x": 63,
+              "y": 38,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "later-label",
+            "box": {
+              "x": 128,
+              "y": 31,
+              "w": 56,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-state",
+            "box": {
+              "x": 128,
+              "y": 38,
+              "w": 56,
+              "h": 32
+            }
+          },
+          {
+            "id": "earlier-mark",
+            "box": {
+              "x": 63,
+              "y": 72,
+              "w": 56,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-line",
+            "box": {
+              "x": 128,
+              "y": 72,
+              "w": 30,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-end",
+            "box": {
+              "x": 163,
+              "y": 72,
+              "w": 21,
+              "h": 1
+            }
+          },
+          {
+            "id": "trigger-label",
+            "box": {
+              "x": 63,
+              "y": 78,
+              "w": 56,
+              "h": 5
+            }
+          },
+          {
+            "id": "state-trigger",
+            "box": {
+              "x": 63,
+              "y": 84,
+              "w": 56,
+              "h": 22
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 128,
+              "y": 78,
+              "w": 56,
+              "h": 5
+            }
+          },
+          {
+            "id": "persistence-scope",
+            "box": {
+              "x": 128,
+              "y": 84,
+              "w": 56,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-observations-first",
+        "name": "The observations lead",
+        "why": "Read the two states before naming the landmark beside the trigger and the length of the change.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 90,
+              "h": 15
+            }
+          },
+          {
+            "id": "evidence-status",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 86,
+              "h": 7
+            }
+          },
+          {
+            "id": "world-state-reference",
+            "box": {
+              "x": 105,
+              "y": 8,
+              "w": 79,
+              "h": 8
+            }
+          },
+          {
+            "id": "earlier-label",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "earlier-state",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 84,
+              "h": 27
+            }
+          },
+          {
+            "id": "later-label",
+            "box": {
+              "x": 100,
+              "y": 21,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-state",
+            "box": {
+              "x": 100,
+              "y": 28,
+              "w": 84,
+              "h": 27
+            }
+          },
+          {
+            "id": "earlier-mark",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 84,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-line",
+            "box": {
+              "x": 100,
+              "y": 57,
+              "w": 51,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-end",
+            "box": {
+              "x": 157,
+              "y": 57,
+              "w": 27,
+              "h": 1
+            }
+          },
+          {
+            "id": "trigger-label",
+            "box": {
+              "x": 100,
+              "y": 64,
+              "w": 84,
+              "h": 4
+            }
+          },
+          {
+            "id": "state-trigger",
+            "box": {
+              "x": 100,
+              "y": 70,
+              "w": 84,
+              "h": 15
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 100,
+              "y": 86,
+              "w": 84,
+              "h": 4
+            }
+          },
+          {
+            "id": "persistence-scope",
+            "box": {
+              "x": 100,
+              "y": 92,
+              "w": 84,
+              "h": 15
+            }
+          }
+        ]
+      },
+      {
+        "id": "full-width-scope",
+        "name": "One scope under both states",
+        "why": "Give the before and after equal width and let the trigger and the persistence read on one common edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 102,
+              "h": 15
+            }
+          },
+          {
+            "id": "earlier-label",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "earlier-state",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 84,
+              "h": 20
+            }
+          },
+          {
+            "id": "later-label",
+            "box": {
+              "x": 100,
+              "y": 25,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-state",
+            "box": {
+              "x": 100,
+              "y": 31,
+              "w": 84,
+              "h": 20
+            }
+          },
+          {
+            "id": "earlier-mark",
+            "box": {
+              "x": 8,
+              "y": 53,
+              "w": 84,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-line",
+            "box": {
+              "x": 100,
+              "y": 53,
+              "w": 51,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-end",
+            "box": {
+              "x": 157,
+              "y": 53,
+              "w": 27,
+              "h": 1
+            }
+          },
+          {
+            "id": "trigger-label",
+            "box": {
+              "x": 21,
+              "y": 59,
+              "w": 145,
+              "h": 4
+            }
+          },
+          {
+            "id": "state-trigger",
+            "box": {
+              "x": 21,
+              "y": 65,
+              "w": 145,
+              "h": 15
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 21,
+              "y": 82,
+              "w": 145,
+              "h": 4
+            }
+          },
+          {
+            "id": "persistence-scope",
+            "box": {
+              "x": 21,
+              "y": 88,
+              "w": 145,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-line-below",
+        "name": "The marks close the page",
+        "why": "Follow the two observations into their own conditions. End on the continuous and broken rules at the same height.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 95,
+              "h": 15
+            }
+          },
+          {
+            "id": "evidence-status",
+            "box": {
+              "x": 110,
+              "y": 10,
+              "w": 74,
+              "h": 7
+            }
+          },
+          {
+            "id": "world-state-reference",
+            "box": {
+              "x": 110,
+              "y": 19,
+              "w": 74,
+              "h": 8
+            }
+          },
+          {
+            "id": "earlier-label",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "earlier-state",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 84,
+              "h": 26
+            }
+          },
+          {
+            "id": "later-label",
+            "box": {
+              "x": 100,
+              "y": 33,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-state",
+            "box": {
+              "x": 100,
+              "y": 40,
+              "w": 84,
+              "h": 26
+            }
+          },
+          {
+            "id": "earlier-mark",
+            "box": {
+              "x": 8,
+              "y": 103,
+              "w": 84,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-line",
+            "box": {
+              "x": 100,
+              "y": 103,
+              "w": 51,
+              "h": 1
+            }
+          },
+          {
+            "id": "later-mark-end",
+            "box": {
+              "x": 157,
+              "y": 103,
+              "w": 27,
+              "h": 1
+            }
+          },
+          {
+            "id": "trigger-label",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "state-trigger",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 84,
+              "h": 24
+            }
+          },
+          {
+            "id": "scope-label",
+            "box": {
+              "x": 100,
+              "y": 70,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "persistence-scope",
+            "box": {
+              "x": 100,
+              "y": 76,
+              "w": 84,
+              "h": 24
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

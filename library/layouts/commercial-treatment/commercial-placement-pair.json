@@ -1,0 +1,1291 @@
+{
+  "id": "commercial-placement-pair",
+  "family": "commercial-treatment",
+  "name": "Two apertures, one action",
+  "beat": "commercial-placement",
+  "purpose": "Compare one action in horizontal and vertical placements and protect the shared qualifying line.",
+  "rationale": {
+    "beat": "Compare one action in horizontal and vertical placements and protect the shared qualifying line.",
+    "why_this_composition": "Two solid windows show the actual format proportions. The action text starts at one height, while the shared super and crop note stay nearby.",
+    "use_when": "A director needs to plan two framings before either output is ready.",
+    "avoid_when": "Use an annotated placement proof when actual approved safe zones or output files are available.",
+    "pairs_with": [
+      "commercial-claim-and-action",
+      "commercial-release-handoff"
+    ],
+    "teaches": "Name both planned placements and keep the same physical witness and readable super in each.",
+    "precedent": [
+      "https://support.google.com/google-ads/answer/13547298?hl=en",
+      "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/add-auto-reframe-effect-to-a-sequence.html"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "commercial-treatment",
+    "copy-gated"
+  ],
+  "soul": "The latch, thumb and bench stop enter the two exact format windows at the same height.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "horizontal-window",
+      "type": "shape",
+      "shape": "rect",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 35,
+        "w": 80,
+        "h": 45
+      }
+    },
+    {
+      "id": "vertical-window",
+      "type": "shape",
+      "shape": "rect",
+      "color": "ink",
+      "box": {
+        "x": 101,
+        "y": 24,
+        "w": 36,
+        "h": 64
+      }
+    },
+    {
+      "id": "page-heading",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Two apertures, one action",
+        "example": "Keep the stop in frame",
+        "caveat": "Name the physical detail both framing plans need to preserve."
+      },
+      "box": {
+        "x": 8,
+        "y": 7,
+        "w": 132,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "placement-source",
+      "type": "text",
+      "beat": "commercial-placement",
+      "role": "caption",
+      "color": "ink",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 14,
+        "placeholder": "Name the version and placement status",
+        "example": "Two planned framings of one action.",
+        "caveat": "State whether the views come from a cleared source or a planned insert."
+      },
+      "box": {
+        "x": 8,
+        "y": 21,
+        "w": 91,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "horizontal-label",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "paper",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "16:9 horizontal",
+        "example": "16:9 horizontal",
+        "caveat": "Name the decision or fixed delivery role shown in this field."
+      },
+      "box": {
+        "x": 13,
+        "y": 42,
+        "w": 70,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "horizontal-action",
+      "type": "text",
+      "beat": "commercial-horizontal-action",
+      "role": "body",
+      "color": "paper",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 22,
+        "placeholder": "Describe the horizontal frame",
+        "example": "Keep the latch and the bench stop in the same plane.",
+        "caveat": "Keep the action and its supporting condition in view."
+      },
+      "box": {
+        "x": 13,
+        "y": 50,
+        "w": 70,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "vertical-label",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "paper",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "9:16 vertical",
+        "example": "9:16 vertical",
+        "caveat": "Name the decision or fixed delivery role shown in this field."
+      },
+      "box": {
+        "x": 106,
+        "y": 42,
+        "w": 26,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "vertical-action",
+      "type": "text",
+      "beat": "commercial-vertical-action",
+      "role": "body",
+      "color": "paper",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 22,
+        "placeholder": "Describe the vertical frame",
+        "example": "Frame closer and keep the thumb and stop in the center.",
+        "caveat": "Check the intended placement before specifying any safe zone."
+      },
+      "box": {
+        "x": 106,
+        "y": 50,
+        "w": 26,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "super-rule",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 8,
+        "y": 90,
+        "w": 129,
+        "h": 1
+      }
+    },
+    {
+      "id": "super-label",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Shared super",
+        "example": "Shared super",
+        "caveat": "Name the decision or fixed delivery role shown in this field."
+      },
+      "box": {
+        "x": 8,
+        "y": 94,
+        "w": 34,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "readable-super",
+      "type": "text",
+      "beat": "commercial-readable-super",
+      "role": "subtitle",
+      "color": "ink",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 16,
+        "placeholder": "Enter the exact text both placements need",
+        "example": "Demonstration case, unloaded.",
+        "caveat": "Keep its exact wording and proximity in each placement."
+      },
+      "box": {
+        "x": 46,
+        "y": 94,
+        "w": 91,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "crop-label",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Crop decision",
+        "example": "Crop decision",
+        "caveat": "Name the decision or fixed delivery role shown in this field."
+      },
+      "box": {
+        "x": 143,
+        "y": 39,
+        "w": 41,
+        "h": 7
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "crop-decision",
+      "type": "text",
+      "beat": "commercial-crop-decision",
+      "role": "body",
+      "color": "ink",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 20,
+        "placeholder": "State when the alternate framing is needed",
+        "example": "Frame the vertical insert separately if the stop leaves the shot.",
+        "caveat": "Use supplied safe zones and confirm the placement before release."
+      },
+      "box": {
+        "x": 143,
+        "y": 50,
+        "w": 41,
+        "h": 40
+      },
+      "align": "left",
+      "anchor": "top"
+    }
+  ],
+  "axes": {
+    "rule": "Keep the horizontal and vertical windows at their true aspect ratios. Match the action start and keep the shared super visible.",
+    "arrangements": [
+      {
+        "id": "registered-at-the-top",
+        "name": "Both apertures from one top line",
+        "why": "Align the two upper edges. Keep the shared condition just below and the crop decision beside the tall frame.",
+        "layers": [
+          {
+            "id": "horizontal-window",
+            "box": {
+              "x": 11,
+              "y": 28,
+              "w": 80,
+              "h": 45
+            }
+          },
+          {
+            "id": "vertical-window",
+            "box": {
+              "x": 103,
+              "y": 28,
+              "w": 36,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 11,
+              "y": 6,
+              "w": 132,
+              "h": 12
+            }
+          },
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 11,
+              "y": 19,
+              "w": 115,
+              "h": 7
+            }
+          },
+          {
+            "id": "horizontal-label",
+            "box": {
+              "x": 16,
+              "y": 33,
+              "w": 70,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 16,
+              "y": 41,
+              "w": 70,
+              "h": 29
+            }
+          },
+          {
+            "id": "vertical-label",
+            "box": {
+              "x": 108,
+              "y": 33,
+              "w": 26,
+              "h": 5
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 108,
+              "y": 41,
+              "w": 26,
+              "h": 48
+            }
+          },
+          {
+            "id": "super-rule",
+            "box": {
+              "x": 11,
+              "y": 94,
+              "w": 128,
+              "h": 1
+            }
+          },
+          {
+            "id": "super-label",
+            "box": {
+              "x": 11,
+              "y": 97,
+              "w": 31,
+              "h": 7
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 48,
+              "y": 97,
+              "w": 92,
+              "h": 10
+            }
+          },
+          {
+            "id": "crop-label",
+            "box": {
+              "x": 147,
+              "y": 37,
+              "w": 36,
+              "h": 7
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 147,
+              "y": 49,
+              "w": 36,
+              "h": 42
+            }
+          }
+        ]
+      },
+      {
+        "id": "portrait-near-the-start",
+        "name": "The vertical aperture enters first",
+        "why": "Read the portrait framing first while the two action descriptions retain the same height.",
+        "layers": [
+          {
+            "id": "horizontal-window",
+            "box": {
+              "x": 55,
+              "y": 38,
+              "w": 80,
+              "h": 45
+            }
+          },
+          {
+            "id": "vertical-window",
+            "box": {
+              "x": 9,
+              "y": 24,
+              "w": 36,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 6,
+              "w": 126,
+              "h": 12
+            }
+          },
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 9,
+              "y": 19,
+              "w": 116,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-label",
+            "box": {
+              "x": 60,
+              "y": 41,
+              "w": 70,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 60,
+              "y": 49,
+              "w": 70,
+              "h": 31
+            }
+          },
+          {
+            "id": "vertical-label",
+            "box": {
+              "x": 14,
+              "y": 41,
+              "w": 26,
+              "h": 5
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 14,
+              "y": 49,
+              "w": 26,
+              "h": 36
+            }
+          },
+          {
+            "id": "super-rule",
+            "box": {
+              "x": 9,
+              "y": 90,
+              "w": 126,
+              "h": 1
+            }
+          },
+          {
+            "id": "super-label",
+            "box": {
+              "x": 9,
+              "y": 94,
+              "w": 32,
+              "h": 7
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 47,
+              "y": 94,
+              "w": 88,
+              "h": 10
+            }
+          },
+          {
+            "id": "crop-label",
+            "box": {
+              "x": 144,
+              "y": 35,
+              "w": 40,
+              "h": 7
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 144,
+              "y": 47,
+              "w": 40,
+              "h": 43
+            }
+          }
+        ]
+      },
+      {
+        "id": "paired-at-the-bottom",
+        "name": "Both apertures finish together",
+        "why": "Share the lower edge and align the start of the action. Start the framing check in the outside margin.",
+        "layers": [
+          {
+            "id": "horizontal-window",
+            "box": {
+              "x": 18,
+              "y": 43,
+              "w": 80,
+              "h": 45
+            }
+          },
+          {
+            "id": "vertical-window",
+            "box": {
+              "x": 108,
+              "y": 24,
+              "w": 36,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 7,
+              "w": 131,
+              "h": 12
+            }
+          },
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 18,
+              "y": 20,
+              "w": 82,
+              "h": 8
+            }
+          },
+          {
+            "id": "horizontal-label",
+            "box": {
+              "x": 23,
+              "y": 47,
+              "w": 70,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 23,
+              "y": 55,
+              "w": 70,
+              "h": 30
+            }
+          },
+          {
+            "id": "vertical-label",
+            "box": {
+              "x": 113,
+              "y": 47,
+              "w": 26,
+              "h": 5
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 113,
+              "y": 55,
+              "w": 26,
+              "h": 30
+            }
+          },
+          {
+            "id": "super-rule",
+            "box": {
+              "x": 18,
+              "y": 91,
+              "w": 126,
+              "h": 1
+            }
+          },
+          {
+            "id": "super-label",
+            "box": {
+              "x": 18,
+              "y": 95,
+              "w": 32,
+              "h": 8
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 55,
+              "y": 95,
+              "w": 89,
+              "h": 10
+            }
+          },
+          {
+            "id": "crop-label",
+            "box": {
+              "x": 151,
+              "y": 45,
+              "w": 33,
+              "h": 7
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 151,
+              "y": 56,
+              "w": 33,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-and-close",
+        "name": "The bigger landscape field",
+        "why": "Give the landscape plan more room and keep the vertical crop and shared qualifier attached to it.",
+        "layers": [
+          {
+            "id": "horizontal-window",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 96,
+              "h": 54
+            }
+          },
+          {
+            "id": "vertical-window",
+            "box": {
+              "x": 117,
+              "y": 19,
+              "w": 36,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 106,
+              "h": 12
+            }
+          },
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 104,
+              "h": 7
+            }
+          },
+          {
+            "id": "horizontal-label",
+            "box": {
+              "x": 13,
+              "y": 35,
+              "w": 86,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 13,
+              "y": 43,
+              "w": 86,
+              "h": 36
+            }
+          },
+          {
+            "id": "vertical-label",
+            "box": {
+              "x": 122,
+              "y": 35,
+              "w": 26,
+              "h": 5
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 122,
+              "y": 43,
+              "w": 26,
+              "h": 37
+            }
+          },
+          {
+            "id": "super-rule",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 145,
+              "h": 1
+            }
+          },
+          {
+            "id": "super-label",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 34,
+              "h": 6
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 8,
+              "y": 97,
+              "w": 76,
+              "h": 9
+            }
+          },
+          {
+            "id": "crop-label",
+            "box": {
+              "x": 93,
+              "y": 90,
+              "w": 90,
+              "h": 5
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 93,
+              "y": 96,
+              "w": 89,
+              "h": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "small-pair-with-an-open-margin",
+        "name": "A compact pair with room for the check",
+        "why": "Keep the ratio shapes compact and keep the vertical insert decision close to its edge.",
+        "layers": [
+          {
+            "id": "horizontal-window",
+            "box": {
+              "x": 18,
+              "y": 38,
+              "w": 64,
+              "h": 36
+            }
+          },
+          {
+            "id": "vertical-window",
+            "box": {
+              "x": 94,
+              "y": 26,
+              "w": 36,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 7,
+              "w": 111,
+              "h": 12
+            }
+          },
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 18,
+              "y": 20,
+              "w": 97,
+              "h": 8
+            }
+          },
+          {
+            "id": "horizontal-label",
+            "box": {
+              "x": 23,
+              "y": 40,
+              "w": 54,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 23,
+              "y": 48,
+              "w": 54,
+              "h": 23
+            }
+          },
+          {
+            "id": "vertical-label",
+            "box": {
+              "x": 99,
+              "y": 40,
+              "w": 26,
+              "h": 5
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 99,
+              "y": 48,
+              "w": 26,
+              "h": 39
+            }
+          },
+          {
+            "id": "super-rule",
+            "box": {
+              "x": 18,
+              "y": 91,
+              "w": 112,
+              "h": 1
+            }
+          },
+          {
+            "id": "super-label",
+            "box": {
+              "x": 18,
+              "y": 95,
+              "w": 34,
+              "h": 6
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 56,
+              "y": 95,
+              "w": 89,
+              "h": 10
+            }
+          },
+          {
+            "id": "crop-label",
+            "box": {
+              "x": 138,
+              "y": 39,
+              "w": 46,
+              "h": 7
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 138,
+              "y": 50,
+              "w": 46,
+              "h": 41
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-windows-and-a-low-super",
+        "name": "A shared super on the lower reading edge",
+        "why": "The stages face across the page. Let the super connect them under a single reading line.",
+        "layers": [
+          {
+            "id": "horizontal-window",
+            "box": {
+              "x": 66,
+              "y": 40,
+              "w": 80,
+              "h": 45
+            }
+          },
+          {
+            "id": "vertical-window",
+            "box": {
+              "x": 23,
+              "y": 24,
+              "w": 36,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 23,
+              "y": 5,
+              "w": 149,
+              "h": 11
+            }
+          },
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 23,
+              "y": 17,
+              "w": 112,
+              "h": 6
+            }
+          },
+          {
+            "id": "horizontal-label",
+            "box": {
+              "x": 71,
+              "y": 45,
+              "w": 70,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 71,
+              "y": 53,
+              "w": 70,
+              "h": 29
+            }
+          },
+          {
+            "id": "vertical-label",
+            "box": {
+              "x": 28,
+              "y": 45,
+              "w": 26,
+              "h": 5
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 28,
+              "y": 53,
+              "w": 26,
+              "h": 32
+            }
+          },
+          {
+            "id": "super-rule",
+            "box": {
+              "x": 23,
+              "y": 90,
+              "w": 123,
+              "h": 1
+            }
+          },
+          {
+            "id": "super-label",
+            "box": {
+              "x": 23,
+              "y": 95,
+              "w": 30,
+              "h": 7
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 60,
+              "y": 95,
+              "w": 86,
+              "h": 11
+            }
+          },
+          {
+            "id": "crop-label",
+            "box": {
+              "x": 152,
+              "y": 27,
+              "w": 32,
+              "h": 10
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 152,
+              "y": 41,
+              "w": 32,
+              "h": 46
+            }
+          }
+        ]
+      },
+      {
+        "id": "apertures-across-the-page",
+        "name": "Two apertures at the page edges",
+        "why": "Keep the matched action starts visible and place both edit notes in a shared foot band.",
+        "layers": [
+          {
+            "id": "horizontal-window",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 96,
+              "h": 54
+            }
+          },
+          {
+            "id": "vertical-window",
+            "box": {
+              "x": 146,
+              "y": 19,
+              "w": 36,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 130,
+              "h": 12
+            }
+          },
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 132,
+              "h": 8
+            }
+          },
+          {
+            "id": "horizontal-label",
+            "box": {
+              "x": 13,
+              "y": 36,
+              "w": 86,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 13,
+              "y": 44,
+              "w": 86,
+              "h": 36
+            }
+          },
+          {
+            "id": "vertical-label",
+            "box": {
+              "x": 151,
+              "y": 36,
+              "w": 26,
+              "h": 5
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 151,
+              "y": 44,
+              "w": 26,
+              "h": 36
+            }
+          },
+          {
+            "id": "super-rule",
+            "box": {
+              "x": 8,
+              "y": 86,
+              "w": 174,
+              "h": 1
+            }
+          },
+          {
+            "id": "super-label",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 32,
+              "h": 5
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 8,
+              "y": 96,
+              "w": 77,
+              "h": 11
+            }
+          },
+          {
+            "id": "crop-label",
+            "box": {
+              "x": 93,
+              "y": 90,
+              "w": 87,
+              "h": 5
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 93,
+              "y": 96,
+              "w": 88,
+              "h": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "both-frames-to-the-right",
+        "name": "An outer pair and its open left margin",
+        "why": "Collect both renderings at the right and keep the condition near the lower end of the pair.",
+        "layers": [
+          {
+            "id": "horizontal-window",
+            "box": {
+              "x": 42,
+              "y": 42,
+              "w": 80,
+              "h": 45
+            }
+          },
+          {
+            "id": "vertical-window",
+            "box": {
+              "x": 143,
+              "y": 24,
+              "w": 36,
+              "h": 64
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 42,
+              "y": 7,
+              "w": 138,
+              "h": 12
+            }
+          },
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 42,
+              "y": 20,
+              "w": 97,
+              "h": 8
+            }
+          },
+          {
+            "id": "horizontal-label",
+            "box": {
+              "x": 47,
+              "y": 45,
+              "w": 70,
+              "h": 5
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 47,
+              "y": 53,
+              "w": 70,
+              "h": 31
+            }
+          },
+          {
+            "id": "vertical-label",
+            "box": {
+              "x": 148,
+              "y": 45,
+              "w": 26,
+              "h": 5
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 148,
+              "y": 53,
+              "w": 26,
+              "h": 32
+            }
+          },
+          {
+            "id": "super-rule",
+            "box": {
+              "x": 42,
+              "y": 91,
+              "w": 137,
+              "h": 1
+            }
+          },
+          {
+            "id": "super-label",
+            "box": {
+              "x": 42,
+              "y": 94,
+              "w": 30,
+              "h": 6
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 77,
+              "y": 94,
+              "w": 100,
+              "h": 12
+            }
+          },
+          {
+            "id": "crop-label",
+            "box": {
+              "x": 7,
+              "y": 35,
+              "w": 32,
+              "h": 10
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 7,
+              "y": 48,
+              "w": 32,
+              "h": 39
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

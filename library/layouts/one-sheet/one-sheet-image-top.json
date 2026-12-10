@@ -3,9 +3,9 @@
   "family": "one-sheet",
   "name": "Picture-led one-sheet",
   "beat": "one-sheet",
-  "purpose": "A scope aperture sets the world in the top third.",
+  "purpose": "A wide still introduces the film before the premise, facts, and ask.",
   "rationale": {
-    "beat": "Use when one image tells the audience what kind of film this is.",
+    "beat": "A wide still introduces the film before the premise, facts, and ask.",
     "why_this_composition": "A scope aperture sets the world. The title and premise read together before a shorter column gives the format, ask and reply.",
     "use_when": "Use when one image tells the audience what kind of film this is.",
     "avoid_when": "Avoid fitting a whole treatment into this one page. Give the rest a companion page.",
@@ -121,7 +121,7 @@
         "minWords": 1,
         "maxWords": 15,
         "placeholder": "Give the essential format and stage.",
-        "example": "Short drama, 12 minutes",
+        "example": "Short drama, 12 minutes, revised script",
         "caveat": "Use current details."
       }
     },

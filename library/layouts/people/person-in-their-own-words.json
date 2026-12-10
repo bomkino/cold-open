@@ -7,13 +7,13 @@
   "rationale": {
     "beat": "Distinct speech reveals something the character profile alone cannot show.",
     "why_this_composition": "Set the spoken words above an optional small speaker credit and a short rule. A readable profile begins close enough to tell us why the line sounds that way.",
-    "use_when": "Use when the script supplies a short line attributable to this character.",
+    "use_when": "Use when a short line helps the reader hear how this character speaks.",
     "avoid_when": "If no line has been written, use the action-led profile with the supplied prose.",
     "pairs_with": [
       "person-in-action",
       "opening-attributed-voice"
     ],
-    "teaches": "Preserve the exact words and the speaker. A separately supplied name can use the smaller credit line.",
+    "teaches": "Keep supplied dialogue verbatim. Name the speaker and say if the line is illustrative.",
     "precedent": [
       "FD-14",
       "TY-01"
@@ -56,9 +56,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 39,
-        "placeholder": "Add one exact line with the speaker’s name.",
-        "example": "“Can somebody turn the light down?”\nIlven, fictional tunnel inspector",
-        "caveat": "Use the exact scripted words and supplied attribution."
+        "placeholder": "Give one line that lets the reader hear this person.",
+        "example": "“Can somebody turn the light down?”",
+        "caveat": "Keep supplied dialogue verbatim. Put the speaker and source in the credit."
       }
     },
     {
@@ -79,9 +79,9 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 10,
-        "placeholder": "Name the speaker.",
+        "placeholder": "Give the speaker and source.",
         "example": "Ilven, illustrative dialogue",
-        "caveat": "Supply a separate credit only when it belongs to the exact line."
+        "caveat": "If the line is invented for the pitch, label it as illustrative dialogue."
       }
     },
     {
@@ -113,9 +113,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 80,
-        "placeholder": "Give the whole profile and explain what it takes for this character to speak.",
-        "example": "Ilven Marric, 27, the last inspector inside, makes elaborate lunches he almost never finishes. His training taught him to keep his speech regular in an emergency. When Keir finds him, his first complete sentence is a request for somebody to turn the light down.",
-        "caveat": "Use the supplied profile. Describe what brings the character to say these words."
+        "placeholder": "Give the profile that puts this line in context.",
+        "example": "Ilven Marric, 27, the last inspector inside, makes elaborate lunches he almost never finishes. His training taught him to keep his speech regular in an emergency.",
+        "caveat": "Use the supplied profile. Keep any detail that explains what the character says or how they say it."
       }
     }
   ],

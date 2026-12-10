@@ -91,7 +91,7 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 8,
-        "placeholder": "Give the source or mockup status.",
+        "placeholder": "Give the first item’s source or mockup status.",
         "example": "Undated mockup",
         "caveat": "For an archive object, name its verified source and date. Identify a mockup or reconstruction as such."
       }
@@ -114,7 +114,7 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 8,
-        "placeholder": "Give the source or mockup status.",
+        "placeholder": "Give the second item’s source or mockup status.",
         "example": "Undated mockup",
         "caveat": "For an archive object, name its verified source and date. Identify a mockup or reconstruction as such."
       }
@@ -136,8 +136,8 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 85,
-        "placeholder": "Describe what the two pieces prove and the point where the record stops.",
-        "example": "The first sheet records departures through spring. The next surviving sheet picks up three months later. For the period between those dates, the film will use only the interviews that describe it.",
+        "placeholder": "Describe what each item shows and what evidence is still missing.",
+        "example": "The timetable card and punched ticket show the kinds of records the film would seek. We would need dated records from the ferry operator on either side of the gap before assigning times to it.",
         "caveat": "Clear reproduction rights and use a correctly redacted facsimile when personal information must be withheld. Keep identifying details out of editable copy."
       }
     }

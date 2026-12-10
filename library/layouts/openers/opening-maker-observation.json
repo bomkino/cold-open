@@ -78,8 +78,8 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 104,
-        "placeholder": "Start with something you noticed. Explain how it tells you where to put the audience.",
-        "example": "The sky on the night shift should qualify as somebody's industrial equipment. Give it the unglamorous problems that follow. A technician brings a warm drink to her console. She knows what her view is supposed to do. Let us sit close enough to see that view knock on a door she's walked past her whole life.",
+        "placeholder": "Start with something you noticed. Say what the detail tells you about the scene.",
+        "example": "I keep going back to the plant on her desk. If she didn't think this was a normal shift she'd have watered it before she put it in the box.",
         "caveat": "Say what you observed directly. Label a stand-in as a visual reference."
       }
     },

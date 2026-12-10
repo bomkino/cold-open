@@ -292,6 +292,80 @@ try {
     assert.match(treatmentXml, /rehearsal arrangement/u);
     observations.push({journey:'Pasted music treatment exports three supplied pages with no writing prompts',pages:3});
     await treatment.close();
+
+    const firstCourseArt = 'library/images/the-second-first-course/commission-commercial-latch';
+    const treatments = [
+      {
+        name:'The Working Latch', format:'lookbook', file:'commercial-treatment', pictures:[`${firstCourseArt}-upright.jpg`,`${firstCourseArt}-wide.jpg`],
+        pages:[
+          ['commercial-claim-and-action', {'Claim wording':'claim-wording','Claim status':'claim-status','Demonstration condition':'demonstration-condition','Demonstration action':'demonstration-action','Evidence source':'evidence-source'}],
+          ['commercial-placement-pair', {'Placement source':'placement-source','Horizontal action':'horizontal-action','Vertical action':'vertical-action','Readable super':'readable-super','Crop decision':'crop-decision'}],
+          ['commercial-release-handoff', {'Draft line':'draft-line','Approval status':'approval-status','Approval requirement':'approval-requirement','Fallback line':'fallback-line','Delivery instruction':'delivery-instruction'}],
+        ],
+      },
+      {
+        name:'An Open Line', format:'proof-of-concept', file:'audio-drama',
+        pages:[
+          ['audio-drama-first-sound', {'Opening sound':'opening-sound','Audio script status':'script-status','Speaker and position':'speaker-position','First spoken line':'first-spoken-line','Consequential sound':'consequential-sound'}],
+          ['audio-drama-cue-material', {'Target sound':'target-sound','Capture plan':'capture-plan','Built sound':'built-sound','Sound source status':'source-status','Listening check':'listening-check'}],
+          ['audio-drama-episode-return', {'Recurring sound':'recurring-sound','Episode cue status':'cue-status','Episode variation':'episode-variation','Outgoing sound':'outgoing-sound'}],
+        ],
+      },
+      {
+        name:'The Second Bell', format:'lookbook', file:'game-treatment',
+        pages:[
+          ['game-narrative-first-verb', {'Player action':'player-action','Interaction status':'interaction-status','Immediate response':'immediate-response','Later consequence':'later-consequence'}],
+          ['game-narrative-rejoin', {'Shared situation':'shared-situation','Branch status':'branch-status','Left choice':'left-choice','Right choice':'right-choice','Rejoin event':'rejoin-event','Persistent effect':'persistent-effect'}],
+          ['game-narrative-world-state', {'Earlier world state':'earlier-state','Evidence status':'evidence-status','Later world state':'later-state','State trigger':'state-trigger','Persistence scope':'persistence-scope'}],
+        ],
+      },
+    ];
+    for (const {name, format, file, pictures, pages} of treatments) {
+      const examples = JSON.parse(await readFile(`library/layout-examples/${file}.json`, 'utf8'));
+      const supplied = pages.map(([id, fields]) => Object.entries(fields).map(([heading, slot]) => [heading, examples[id].copy[slot].text]));
+      const work = await newProof(corpus, `${file} treatment export`);
+      await work.goto(`${origin}/build/`, {waitUntil:'networkidle'});
+      await work.locator('#source-copy').fill([
+        `Title: ${name}`, 'Logline: A production moves forward when one small action goes as planned.',
+        ...supplied.flatMap((fields) => fields.map(([heading, value]) => `${heading}: ${value}`)),
+      ].join('\n\n'));
+      await work.locator('#sort-writing').press('Enter');
+      await work.locator('#assignments').waitFor({state:'visible'});
+      await work.locator('#deck-type').selectOption(format);
+      await work.locator('#stills').selectOption('no');
+      await work.getByRole('button',{name:/preview my deck/i}).press('Enter');
+      await work.locator('#preview').waitFor({state:'visible'});
+      const slides = work.locator('#pages .co-slide');
+      assert.equal(await slides.count(),5);
+      const masters = async () => (await slides.evaluateAll((elements) => elements.map((slide) => slide.getAttribute('data-layout').split('.')[0]))).slice(2);
+      assert.deepEqual(await masters(),pages.map(([id]) => id));
+      if (pictures) {
+        await work.locator('#stills').selectOption('yes');
+        await work.locator('#pictures').setInputFiles(pictures);
+        await work.getByText('2 pictures ready.', {exact:true}).waitFor({state:'visible'});
+        await work.locator('#pages [data-layout^="commercial-placement-two-frames"] img').first().waitFor({state:'visible'});
+        assert.deepEqual(await masters(),['commercial-claim-and-action','commercial-placement-two-frames','commercial-release-handoff']);
+        assert.deepEqual(await slides.locator('img').evaluateAll((images) => images.map((image) => image.alt)), [
+          'commission-commercial-latch-wide.jpg', 'commission-commercial-latch-upright.jpg',
+        ]);
+      }
+      assert.equal(await work.locator('#draft-status').isVisible(),false);
+      const pending = work.waitForEvent('download');
+      await work.locator('#pptx').press('Enter');
+      const artifactPath = `${artifact}/${file}-from-writing.pptx`;
+      await (await pending).saveAs(artifactPath);
+      const frameCounts = await Promise.all(supplied.map(async (fields,index) => {
+        const {stdout:xml} = await exec('unzip',['-p',artifactPath,`ppt/slides/slide${index+3}.xml`]);
+        const editable = [...xml.matchAll(/<a:t(?:\s[^>]*)?>([^<]*)<\/a:t>/gu)].map(([,part]) => part).join(' ').replace(/\s+/gu,' ');
+        for (const [heading,value] of fields) {
+          assert.ok(editable.includes(value.replace(/&/gu,'&amp;').replace(/'/gu,'&apos;').replace(/\s+/gu,' ')),`${file} must preserve ${heading} as editable text.`);
+        }
+        return [...xml.matchAll(/<p:pic(?:\s|>)/gu)].length;
+      }));
+      assert.deepEqual(frameCounts,pictures ? [0,2,0] : [0,0,0]);
+      observations.push({journey:`${file} paste preserves the supplied treatment sequence and exports editable fields`,pages:5,frameCounts});
+      await work.close();
+    }
     await corpus.close();
   }
 

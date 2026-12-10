@@ -19,7 +19,7 @@ export function samplePictureSlots(layout, design, copy) {
     const cue = matchingCue(design, Object.values(copy));
     return cue ? { ...design.pictures, ...cue.pictures } : design.pictures;
 }
-/** Choose fictional sample art. Uploaded pictures keep the filmmaker's file order. */
+/** Choose art by its recorded slot and beat, then by the frame aperture. */
 export function assignSampleArt(layout, pictures, { preferred, slots, used = new Set() } = {}) {
     const bySource = new Map(pictures.map((picture) => [picture.src, picture]));
     const available = [...bySource.values()];

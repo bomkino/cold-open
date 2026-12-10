@@ -1,0 +1,840 @@
+{
+  "id": "commercial-release-handoff",
+  "family": "commercial-treatment",
+  "name": "What enters the cut",
+  "beat": "commercial-release",
+  "purpose": "State the current approval status and carry the draft and fallback to their correct destinations.",
+  "rationale": {
+    "beat": "State the current approval status and carry the draft and fallback to their correct destinations.",
+    "why_this_composition": "The two verbatim lines receive the same weight. Status and destination in words give the adjacent instructions different jobs.",
+    "use_when": "A draft line has a condition for approval and a supplied fallback for a review cut.",
+    "avoid_when": "Use the claim page for a planning-only demonstration.",
+    "pairs_with": [
+      "commercial-claim-and-action",
+      "commercial-placement-pair"
+    ],
+    "teaches": "Preserve the literal status and the exact wording. Put the fallback in the specified edit.",
+    "precedent": [
+      "https://www.ftc.gov/business-guidance/resources/com-disclosures-how-make-effective-disclosures-digital-advertising"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "commercial-treatment",
+    "copy-gated"
+  ],
+  "soul": "The draft stays visibly held at approval while the supplied fallback reaches a named review cut.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "page-heading",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "What enters the cut",
+        "example": "What enters the cut",
+        "caveat": "Name the decision or fixed delivery role shown in this field."
+      },
+      "box": {
+        "x": 17,
+        "y": 12,
+        "w": 153,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "approval-status",
+      "type": "text",
+      "beat": "commercial-approval-status",
+      "role": "subtitle",
+      "color": "ink",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 12,
+        "placeholder": "Enter the literal approval status",
+        "example": "Claim review pending.",
+        "caveat": "Use the supplied approval status in words."
+      },
+      "box": {
+        "x": 17,
+        "y": 28,
+        "w": 73,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "draft-line",
+      "type": "text",
+      "beat": "commercial-release",
+      "role": "title",
+      "color": "ink",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 20,
+        "placeholder": "Enter the exact line awaiting review",
+        "example": "One hand opens the latch.",
+        "caveat": "Preserve the current wording exactly."
+      },
+      "box": {
+        "x": 17,
+        "y": 42,
+        "w": 72,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "approval-requirement",
+      "type": "text",
+      "beat": "commercial-approval-requirement",
+      "role": "body",
+      "color": "ink",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 30,
+        "placeholder": "Name what has to be confirmed",
+        "example": "Confirm the wording and the unloaded demonstration condition before the line enters an export.",
+        "caveat": "Keep any approval condition with the draft line."
+      },
+      "box": {
+        "x": 17,
+        "y": 65,
+        "w": 73,
+        "h": 37
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "release-rule",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 95,
+        "y": 28,
+        "w": 1,
+        "h": 54
+      }
+    },
+    {
+      "id": "fallback-label",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Fallback for review",
+        "example": "Fallback for review",
+        "caveat": "Name the decision or fixed delivery role shown in this field."
+      },
+      "box": {
+        "x": 104,
+        "y": 29,
+        "w": 72,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "fallback-line",
+      "type": "text",
+      "beat": "commercial-fallback-line",
+      "role": "title",
+      "color": "ink",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 24,
+        "placeholder": "Enter the supplied fallback line",
+        "example": "A hand lifts the latch.",
+        "caveat": "Use the fallback as written and carry its stated destination."
+      },
+      "box": {
+        "x": 104,
+        "y": 42,
+        "w": 75,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "delivery-instruction",
+      "type": "text",
+      "beat": "commercial-delivery-instruction",
+      "role": "body",
+      "color": "ink",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 20,
+        "placeholder": "Name where the fallback goes",
+        "example": "Put the fallback beside the demonstration in the review cut.",
+        "caveat": "Keep review and release destinations explicit."
+      },
+      "box": {
+        "x": 104,
+        "y": 65,
+        "w": 75,
+        "h": 37
+      },
+      "align": "left",
+      "anchor": "top"
+    }
+  ],
+  "axes": {
+    "rule": "Keep status beside the draft and the delivery instruction with the fallback in every arrangement.",
+    "arrangements": [
+      {
+        "id": "the-review-cut-at-the-foot",
+        "name": "A review cut beneath the held line",
+        "why": "Read the approval and draft first. Bring the fallback in after a short change on the same edge.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 7,
+              "w": 142,
+              "h": 8
+            }
+          },
+          {
+            "id": "approval-status",
+            "box": {
+              "x": 12,
+              "y": 17,
+              "w": 137,
+              "h": 10
+            }
+          },
+          {
+            "id": "draft-line",
+            "box": {
+              "x": 12,
+              "y": 29,
+              "w": 149,
+              "h": 16
+            }
+          },
+          {
+            "id": "approval-requirement",
+            "box": {
+              "x": 12,
+              "y": 47,
+              "w": 152,
+              "h": 16
+            }
+          },
+          {
+            "id": "release-rule",
+            "box": {
+              "x": 12,
+              "y": 65,
+              "w": 115,
+              "h": 1
+            }
+          },
+          {
+            "id": "fallback-label",
+            "box": {
+              "x": 12,
+              "y": 69,
+              "w": 151,
+              "h": 6
+            }
+          },
+          {
+            "id": "fallback-line",
+            "box": {
+              "x": 12,
+              "y": 77,
+              "w": 153,
+              "h": 13
+            }
+          },
+          {
+            "id": "delivery-instruction",
+            "box": {
+              "x": 12,
+              "y": 92,
+              "w": 152,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "review-across-from-the-draft",
+        "name": "Two lines at one height",
+        "why": "Hold the qualifier close to the draft and put the review cut along the same horizontal line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 8,
+              "w": 150,
+              "h": 8
+            }
+          },
+          {
+            "id": "approval-status",
+            "box": {
+              "x": 26,
+              "y": 26,
+              "w": 70,
+              "h": 12
+            }
+          },
+          {
+            "id": "draft-line",
+            "box": {
+              "x": 26,
+              "y": 41,
+              "w": 70,
+              "h": 26
+            }
+          },
+          {
+            "id": "approval-requirement",
+            "box": {
+              "x": 26,
+              "y": 70,
+              "w": 70,
+              "h": 32
+            }
+          },
+          {
+            "id": "release-rule",
+            "box": {
+              "x": 101,
+              "y": 26,
+              "w": 1,
+              "h": 56
+            }
+          },
+          {
+            "id": "fallback-label",
+            "box": {
+              "x": 111,
+              "y": 27,
+              "w": 71,
+              "h": 8
+            }
+          },
+          {
+            "id": "fallback-line",
+            "box": {
+              "x": 111,
+              "y": 41,
+              "w": 72,
+              "h": 26
+            }
+          },
+          {
+            "id": "delivery-instruction",
+            "box": {
+              "x": 111,
+              "y": 70,
+              "w": 72,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "fallback-below-an-outside-mark",
+        "name": "One pending line and a low review destination",
+        "why": "Place the fallback and its destination together, across from the boundary of approval.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 161,
+              "h": 8
+            }
+          },
+          {
+            "id": "approval-status",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 151,
+              "h": 9
+            }
+          },
+          {
+            "id": "draft-line",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 146,
+              "h": 17
+            }
+          },
+          {
+            "id": "approval-requirement",
+            "box": {
+              "x": 8,
+              "y": 52,
+              "w": 91,
+              "h": 38
+            }
+          },
+          {
+            "id": "release-rule",
+            "box": {
+              "x": 104,
+              "y": 54,
+              "w": 1,
+              "h": 44
+            }
+          },
+          {
+            "id": "fallback-label",
+            "box": {
+              "x": 113,
+              "y": 55,
+              "w": 70,
+              "h": 7
+            }
+          },
+          {
+            "id": "fallback-line",
+            "box": {
+              "x": 113,
+              "y": 65,
+              "w": 70,
+              "h": 18
+            }
+          },
+          {
+            "id": "delivery-instruction",
+            "box": {
+              "x": 113,
+              "y": 86,
+              "w": 70,
+              "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-two-lines-under-the-status",
+        "name": "A status above the paired lines",
+        "why": "Use aligned draft and fallback starts. Keep the approval condition in the draft column.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 10,
+              "w": 113,
+              "h": 8
+            }
+          },
+          {
+            "id": "approval-status",
+            "box": {
+              "x": 9,
+              "y": 29,
+              "w": 78,
+              "h": 12
+            }
+          },
+          {
+            "id": "draft-line",
+            "box": {
+              "x": 9,
+              "y": 45,
+              "w": 77,
+              "h": 24
+            }
+          },
+          {
+            "id": "approval-requirement",
+            "box": {
+              "x": 9,
+              "y": 72,
+              "w": 77,
+              "h": 30
+            }
+          },
+          {
+            "id": "release-rule",
+            "box": {
+              "x": 92,
+              "y": 42,
+              "w": 1,
+              "h": 49
+            }
+          },
+          {
+            "id": "fallback-label",
+            "box": {
+              "x": 100,
+              "y": 30,
+              "w": 82,
+              "h": 8
+            }
+          },
+          {
+            "id": "fallback-line",
+            "box": {
+              "x": 100,
+              "y": 45,
+              "w": 82,
+              "h": 24
+            }
+          },
+          {
+            "id": "delivery-instruction",
+            "box": {
+              "x": 100,
+              "y": 72,
+              "w": 82,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "review-cut-as-the-exit",
+        "name": "One reading field into the review cut",
+        "why": "Walk the approval and fallback down two nearby rails. End at the review instruction.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 24,
+              "y": 7,
+              "w": 141,
+              "h": 7
+            }
+          },
+          {
+            "id": "approval-status",
+            "box": {
+              "x": 24,
+              "y": 17,
+              "w": 139,
+              "h": 11
+            }
+          },
+          {
+            "id": "draft-line",
+            "box": {
+              "x": 24,
+              "y": 30,
+              "w": 132,
+              "h": 17
+            }
+          },
+          {
+            "id": "approval-requirement",
+            "box": {
+              "x": 24,
+              "y": 49,
+              "w": 130,
+              "h": 18
+            }
+          },
+          {
+            "id": "release-rule",
+            "box": {
+              "x": 24,
+              "y": 69,
+              "w": 131,
+              "h": 1
+            }
+          },
+          {
+            "id": "fallback-label",
+            "box": {
+              "x": 52,
+              "y": 73,
+              "w": 116,
+              "h": 5
+            }
+          },
+          {
+            "id": "fallback-line",
+            "box": {
+              "x": 52,
+              "y": 80,
+              "w": 118,
+              "h": 13
+            }
+          },
+          {
+            "id": "delivery-instruction",
+            "box": {
+              "x": 52,
+              "y": 94,
+              "w": 127,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "fallback-held-close",
+        "name": "Keep the review line close to the exact wording",
+        "why": "Save the large type for editable lines. Let the next action sit immediately below each one.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 15,
+              "w": 159,
+              "h": 8
+            }
+          },
+          {
+            "id": "approval-status",
+            "box": {
+              "x": 9,
+              "y": 34,
+              "w": 85,
+              "h": 12
+            }
+          },
+          {
+            "id": "draft-line",
+            "box": {
+              "x": 9,
+              "y": 47,
+              "w": 84,
+              "h": 23
+            }
+          },
+          {
+            "id": "approval-requirement",
+            "box": {
+              "x": 9,
+              "y": 72,
+              "w": 84,
+              "h": 30
+            }
+          },
+          {
+            "id": "release-rule",
+            "box": {
+              "x": 98,
+              "y": 34,
+              "w": 1,
+              "h": 55
+            }
+          },
+          {
+            "id": "fallback-label",
+            "box": {
+              "x": 106,
+              "y": 35,
+              "w": 76,
+              "h": 8
+            }
+          },
+          {
+            "id": "fallback-line",
+            "box": {
+              "x": 106,
+              "y": 47,
+              "w": 76,
+              "h": 23
+            }
+          },
+          {
+            "id": "delivery-instruction",
+            "box": {
+              "x": 106,
+              "y": 72,
+              "w": 76,
+              "h": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-lines-two-instructions",
+        "name": "Two edit decisions in one register",
+        "why": "Use a status rail to index two separate rows. The exact lines and next actions share one long reading measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 151,
+              "h": 8
+            }
+          },
+          {
+            "id": "approval-status",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 48,
+              "h": 16
+            }
+          },
+          {
+            "id": "draft-line",
+            "box": {
+              "x": 59,
+              "y": 25,
+              "w": 119,
+              "h": 17
+            }
+          },
+          {
+            "id": "approval-requirement",
+            "box": {
+              "x": 59,
+              "y": 44,
+              "w": 115,
+              "h": 15
+            }
+          },
+          {
+            "id": "release-rule",
+            "box": {
+              "x": 59,
+              "y": 61,
+              "w": 112,
+              "h": 1
+            }
+          },
+          {
+            "id": "fallback-label",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 48,
+              "h": 10
+            }
+          },
+          {
+            "id": "fallback-line",
+            "box": {
+              "x": 59,
+              "y": 66,
+              "w": 117,
+              "h": 16
+            }
+          },
+          {
+            "id": "delivery-instruction",
+            "box": {
+              "x": 59,
+              "y": 86,
+              "w": 115,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "release-status-at-the-inset",
+        "name": "An inset approval rail",
+        "why": "Keep the approval words near the draft. The fallback concludes in its actual edit destination.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 45,
+              "y": 9,
+              "w": 137,
+              "h": 8
+            }
+          },
+          {
+            "id": "approval-status",
+            "box": {
+              "x": 45,
+              "y": 20,
+              "w": 136,
+              "h": 10
+            }
+          },
+          {
+            "id": "draft-line",
+            "box": {
+              "x": 45,
+              "y": 32,
+              "w": 136,
+              "h": 16
+            }
+          },
+          {
+            "id": "approval-requirement",
+            "box": {
+              "x": 45,
+              "y": 50,
+              "w": 132,
+              "h": 17
+            }
+          },
+          {
+            "id": "release-rule",
+            "box": {
+              "x": 39,
+              "y": 20,
+              "w": 1,
+              "h": 49
+            }
+          },
+          {
+            "id": "fallback-label",
+            "box": {
+              "x": 45,
+              "y": 71,
+              "w": 133,
+              "h": 6
+            }
+          },
+          {
+            "id": "fallback-line",
+            "box": {
+              "x": 45,
+              "y": 79,
+              "w": 136,
+              "h": 13
+            }
+          },
+          {
+            "id": "delivery-instruction",
+            "box": {
+              "x": 45,
+              "y": 94,
+              "w": 136,
+              "h": 11
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

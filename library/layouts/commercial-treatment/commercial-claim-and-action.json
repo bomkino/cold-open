@@ -1,0 +1,841 @@
+{
+  "id": "commercial-claim-and-action",
+  "family": "commercial-treatment",
+  "name": "Claim and action",
+  "beat": "commercial-claim",
+  "purpose": "Keep a proposed claim with the action, visible condition, and any supporting record.",
+  "rationale": {
+    "beat": "Keep a proposed claim with the action, visible condition, and any supporting record.",
+    "why_this_composition": "The status starts the claim group. The fixed bench line ends it and opens the separately named demonstration plan.",
+    "use_when": "A precise line depends on something the filmed action can visibly show.",
+    "avoid_when": "Put detailed test results on a supporting page and retain their exact reference with the claim.",
+    "pairs_with": [
+      "commercial-placement-pair",
+      "commercial-release-handoff"
+    ],
+    "teaches": "Paste the wording and status verbatim. Carry the visible condition and the supporting record through the treatment.",
+    "precedent": [
+      "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "commercial-treatment",
+    "copy-gated"
+  ],
+  "soul": "The same reading edge holds the exact line, approval status, and the fixed bench that makes the action possible.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "page-heading",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Claim and action",
+        "example": "Claim and action",
+        "caveat": "Name the decision or fixed delivery role shown in this field."
+      },
+      "box": {
+        "x": 24,
+        "y": 10,
+        "w": 144,
+        "h": 7
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "claim-status",
+      "type": "text",
+      "beat": "commercial-claim-status",
+      "role": "subtitle",
+      "color": "ink",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 10,
+        "placeholder": "State the claim’s review status",
+        "example": "Illustrative concept. Approval pending.",
+        "caveat": "Put the supplied status beside the exact claim."
+      },
+      "box": {
+        "x": 24,
+        "y": 19,
+        "w": 137,
+        "h": 10
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "claim-wording",
+      "type": "text",
+      "beat": "commercial-claim",
+      "role": "title",
+      "color": "ink",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 14,
+        "placeholder": "Enter the exact draft claim",
+        "example": "One hand opens the latch.",
+        "caveat": "Keep the line’s approved or draft wording exactly as supplied."
+      },
+      "box": {
+        "x": 24,
+        "y": 30,
+        "w": 149,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "demonstration-condition",
+      "type": "text",
+      "beat": "commercial-demonstration-condition",
+      "role": "body",
+      "color": "ink",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 24,
+        "placeholder": "Name the condition the demonstration depends on",
+        "example": "Unloaded demonstration case on a fixed bench.",
+        "caveat": "Put the condition within the same reading field as the claim."
+      },
+      "box": {
+        "x": 24,
+        "y": 47,
+        "w": 125,
+        "h": 15
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "bench-line",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 24,
+        "y": 64,
+        "w": 102,
+        "h": 1
+      }
+    },
+    {
+      "id": "demonstration-label",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 6,
+        "placeholder": "Demonstration plan",
+        "example": "Demonstration plan",
+        "caveat": "Name the decision or fixed delivery role shown in this field."
+      },
+      "box": {
+        "x": 24,
+        "y": 69,
+        "w": 105,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "demonstration-action",
+      "type": "text",
+      "beat": "commercial-demonstration-action",
+      "role": "body",
+      "color": "ink",
+      "teaching": {
+        "minWords": 8,
+        "maxWords": 32,
+        "placeholder": "Describe what the planned shot demonstrates",
+        "example": "A hand pushes the case gently against a bench stop, then lifts the latch with its thumb.",
+        "caveat": "State the complete physical action and the visible support."
+      },
+      "box": {
+        "x": 24,
+        "y": 77,
+        "w": 99,
+        "h": 27
+      },
+      "align": "left",
+      "anchor": "top"
+    },
+    {
+      "id": "evidence-source",
+      "type": "text",
+      "beat": "commercial-evidence-source",
+      "role": "caption",
+      "color": "ink",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 18,
+        "placeholder": "Name the supporting record and its status",
+        "example": "Test record pending.",
+        "caveat": "Use the supplied evidence reference or identify the pending record."
+      },
+      "hideWhenEmpty": true,
+      "box": {
+        "x": 131,
+        "y": 77,
+        "w": 45,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top"
+    }
+  ],
+  "axes": {
+    "rule": "Keep review status and limitation with the claim. Keep the evidence reference beside the planned action when supplied.",
+    "arrangements": [
+      {
+        "id": "on-the-same-reading-edge",
+        "name": "One reading edge for the claim and condition",
+        "why": "Stack the status, wording and condition tightly before the demonstration plan.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 152,
+              "h": 7
+            }
+          },
+          {
+            "id": "claim-status",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 149,
+              "h": 10
+            }
+          },
+          {
+            "id": "claim-wording",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 158,
+              "h": 16
+            }
+          },
+          {
+            "id": "demonstration-condition",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 119,
+              "h": 17
+            }
+          },
+          {
+            "id": "bench-line",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 121,
+              "h": 1
+            }
+          },
+          {
+            "id": "demonstration-label",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 100,
+              "h": 5
+            }
+          },
+          {
+            "id": "demonstration-action",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 110,
+              "h": 23
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 126,
+              "y": 81,
+              "w": 57,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "claim-across-from-the-act",
+        "name": "The claim faces the action",
+        "why": "Keep claim and condition on the left. Start the planned hand movement directly across.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 10,
+              "w": 147,
+              "h": 8
+            }
+          },
+          {
+            "id": "claim-status",
+            "box": {
+              "x": 18,
+              "y": 30,
+              "w": 82,
+              "h": 13
+            }
+          },
+          {
+            "id": "claim-wording",
+            "box": {
+              "x": 18,
+              "y": 45,
+              "w": 82,
+              "h": 20
+            }
+          },
+          {
+            "id": "demonstration-condition",
+            "box": {
+              "x": 18,
+              "y": 68,
+              "w": 82,
+              "h": 29
+            }
+          },
+          {
+            "id": "bench-line",
+            "box": {
+              "x": 105,
+              "y": 30,
+              "w": 1,
+              "h": 46
+            }
+          },
+          {
+            "id": "demonstration-label",
+            "box": {
+              "x": 114,
+              "y": 29,
+              "w": 68,
+              "h": 6
+            }
+          },
+          {
+            "id": "demonstration-action",
+            "box": {
+              "x": 114,
+              "y": 41,
+              "w": 68,
+              "h": 34
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 114,
+              "y": 82,
+              "w": 67,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "condition-carries-through",
+        "name": "Condition and action at the turn",
+        "why": "Let the limitation follow the headline and give the next move a wide offset line.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 30,
+              "y": 8,
+              "w": 147,
+              "h": 8
+            }
+          },
+          {
+            "id": "claim-status",
+            "box": {
+              "x": 30,
+              "y": 19,
+              "w": 137,
+              "h": 11
+            }
+          },
+          {
+            "id": "claim-wording",
+            "box": {
+              "x": 30,
+              "y": 32,
+              "w": 148,
+              "h": 16
+            }
+          },
+          {
+            "id": "demonstration-condition",
+            "box": {
+              "x": 30,
+              "y": 50,
+              "w": 134,
+              "h": 14
+            }
+          },
+          {
+            "id": "bench-line",
+            "box": {
+              "x": 30,
+              "y": 67,
+              "w": 76,
+              "h": 1
+            }
+          },
+          {
+            "id": "demonstration-label",
+            "box": {
+              "x": 49,
+              "y": 71,
+              "w": 94,
+              "h": 5
+            }
+          },
+          {
+            "id": "demonstration-action",
+            "box": {
+              "x": 49,
+              "y": 79,
+              "w": 99,
+              "h": 24
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 155,
+              "y": 79,
+              "w": 29,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "statement-in-an-inset-field",
+        "name": "An inset claim with the test beneath",
+        "why": "Start the status and claim from one inset rail. Let the plan sit close below the condition.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 50,
+              "y": 9,
+              "w": 121,
+              "h": 7
+            }
+          },
+          {
+            "id": "claim-status",
+            "box": {
+              "x": 50,
+              "y": 19,
+              "w": 121,
+              "h": 10
+            }
+          },
+          {
+            "id": "claim-wording",
+            "box": {
+              "x": 50,
+              "y": 30,
+              "w": 122,
+              "h": 17
+            }
+          },
+          {
+            "id": "demonstration-condition",
+            "box": {
+              "x": 50,
+              "y": 50,
+              "w": 109,
+              "h": 17
+            }
+          },
+          {
+            "id": "bench-line",
+            "box": {
+              "x": 44,
+              "y": 19,
+              "w": 1,
+              "h": 47
+            }
+          },
+          {
+            "id": "demonstration-label",
+            "box": {
+              "x": 50,
+              "y": 71,
+              "w": 100,
+              "h": 6
+            }
+          },
+          {
+            "id": "demonstration-action",
+            "box": {
+              "x": 50,
+              "y": 79,
+              "w": 97,
+              "h": 25
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 153,
+              "y": 79,
+              "w": 31,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "status-at-the-top-of-the-group",
+        "name": "Status with its exact line",
+        "why": "Put the approval status just above the claim and attach the condition on the same measure.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 16,
+              "w": 142,
+              "h": 7
+            }
+          },
+          {
+            "id": "claim-status",
+            "box": {
+              "x": 12,
+              "y": 27,
+              "w": 137,
+              "h": 10
+            }
+          },
+          {
+            "id": "claim-wording",
+            "box": {
+              "x": 12,
+              "y": 40,
+              "w": 149,
+              "h": 15
+            }
+          },
+          {
+            "id": "demonstration-condition",
+            "box": {
+              "x": 12,
+              "y": 57,
+              "w": 114,
+              "h": 14
+            }
+          },
+          {
+            "id": "bench-line",
+            "box": {
+              "x": 12,
+              "y": 73,
+              "w": 172,
+              "h": 1
+            }
+          },
+          {
+            "id": "demonstration-label",
+            "box": {
+              "x": 12,
+              "y": 77,
+              "w": 112,
+              "h": 6
+            }
+          },
+          {
+            "id": "demonstration-action",
+            "box": {
+              "x": 12,
+              "y": 85,
+              "w": 102,
+              "h": 19
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 123,
+              "y": 85,
+              "w": 58,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "line-and-test-across-the-gap",
+        "name": "A shared start for the line and the test",
+        "why": "The approval line leads into the claim on one side while the test occupies the adjoining reading field.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 167,
+              "h": 7
+            }
+          },
+          {
+            "id": "claim-status",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 94,
+              "h": 13
+            }
+          },
+          {
+            "id": "claim-wording",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 93,
+              "h": 20
+            }
+          },
+          {
+            "id": "demonstration-condition",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 94,
+              "h": 33
+            }
+          },
+          {
+            "id": "bench-line",
+            "box": {
+              "x": 106,
+              "y": 22,
+              "w": 1,
+              "h": 55
+            }
+          },
+          {
+            "id": "demonstration-label",
+            "box": {
+              "x": 113,
+              "y": 24,
+              "w": 70,
+              "h": 6
+            }
+          },
+          {
+            "id": "demonstration-action",
+            "box": {
+              "x": 113,
+              "y": 35,
+              "w": 69,
+              "h": 42
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 113,
+              "y": 82,
+              "w": 69,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "letter-over-the-bench",
+        "name": "A broad claim over the bench line",
+        "why": "Give the exact claim a wide measure, with a shorter qualifying line set just below it.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 32,
+              "y": 8,
+              "w": 143,
+              "h": 7
+            }
+          },
+          {
+            "id": "claim-status",
+            "box": {
+              "x": 32,
+              "y": 20,
+              "w": 151,
+              "h": 10
+            }
+          },
+          {
+            "id": "claim-wording",
+            "box": {
+              "x": 32,
+              "y": 34,
+              "w": 145,
+              "h": 17
+            }
+          },
+          {
+            "id": "demonstration-condition",
+            "box": {
+              "x": 32,
+              "y": 52,
+              "w": 114,
+              "h": 16
+            }
+          },
+          {
+            "id": "bench-line",
+            "box": {
+              "x": 32,
+              "y": 71,
+              "w": 114,
+              "h": 1
+            }
+          },
+          {
+            "id": "demonstration-label",
+            "box": {
+              "x": 44,
+              "y": 76,
+              "w": 102,
+              "h": 5
+            }
+          },
+          {
+            "id": "demonstration-action",
+            "box": {
+              "x": 44,
+              "y": 84,
+              "w": 103,
+              "h": 19
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 152,
+              "y": 84,
+              "w": 32,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "low-plan-beside-source",
+        "name": "A low plan and its supporting record",
+        "why": "Keep the top clinical and use the whole lower band for the planned demonstration.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 12,
+              "y": 8,
+              "w": 130,
+              "h": 8
+            }
+          },
+          {
+            "id": "claim-status",
+            "box": {
+              "x": 12,
+              "y": 21,
+              "w": 130,
+              "h": 11
+            }
+          },
+          {
+            "id": "claim-wording",
+            "box": {
+              "x": 12,
+              "y": 34,
+              "w": 155,
+              "h": 16
+            }
+          },
+          {
+            "id": "demonstration-condition",
+            "box": {
+              "x": 12,
+              "y": 52,
+              "w": 126,
+              "h": 16
+            }
+          },
+          {
+            "id": "bench-line",
+            "box": {
+              "x": 12,
+              "y": 70,
+              "w": 166,
+              "h": 1
+            }
+          },
+          {
+            "id": "demonstration-label",
+            "box": {
+              "x": 35,
+              "y": 76,
+              "w": 101,
+              "h": 5
+            }
+          },
+          {
+            "id": "demonstration-action",
+            "box": {
+              "x": 35,
+              "y": 84,
+              "w": 92,
+              "h": 20
+            }
+          },
+          {
+            "id": "evidence-source",
+            "box": {
+              "x": 135,
+              "y": 84,
+              "w": 44,
+              "h": 20
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

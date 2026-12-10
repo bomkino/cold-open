@@ -93,7 +93,7 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 10,
-        "placeholder": "Name and date the first source",
+        "placeholder": "Name the first source and give its date if known.",
         "example": "Ferry operator\nRecord to request",
         "caveat": "Identify the owner or speaker. Say when you still need to request the material."
       },
@@ -115,7 +115,7 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 19,
-        "placeholder": "State what the first source says",
+        "placeholder": "Quote the first account or say what you would check.",
         "example": "Read the time posted for one sailing.",
         "caveat": "Quote only supplied words. A posted time establishes the schedule. Treat the time the ferry left as a separate fact."
       },
@@ -137,7 +137,7 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 10,
-        "placeholder": "Name and date the second source",
+        "placeholder": "Name the second source and give its date if known.",
         "example": "Nevin, deckhand\nInterview to request",
         "caveat": "Identify this source independently and disclose a proposed interview."
       },
@@ -159,7 +159,7 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 19,
-        "placeholder": "State what the second source says",
+        "placeholder": "Quote the second account or say what you would ask.",
         "example": "Ask when that sailing left the landing.",
         "caveat": "Attribute the statement and say if the sailing has yet to be identified."
       },

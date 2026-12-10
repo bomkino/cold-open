@@ -1,0 +1,1622 @@
+{
+  "id": "game-narrative-rejoin",
+  "family": "game-narrative",
+  "name": "Two choices reach one landing",
+  "beat": "game-narrative-rejoin",
+  "purpose": "Show two different choices, their common event, and what each choice carries into it.",
+  "rationale": {
+    "beat": "The player can take either path. What they did still matters after the paths meet.",
+    "why_this_composition": "The two paths share a start and a baseline. A single field carries the event both reach and the difference that survives it.",
+    "use_when": "Use when the writing supplies two genuinely different choices and one named rejoin.",
+    "avoid_when": "Use a first-action page when there is one choice and one later effect.",
+    "pairs_with": [
+      "game-narrative-first-verb",
+      "game-narrative-world-state"
+    ],
+    "teaches": "State both choices and the common event. Put the surviving difference beside that event and give the source status.",
+    "precedent": [
+      "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
+      "https://gameaccessibilityguidelines.com/ensure-no-essential-information-is-conveyed-by-a-fixed-colour-alone/"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "game-narrative",
+    "copy-gated"
+  ],
+  "soul": "Two kinds of help meet at the same bell. On the next crossing the passenger returns the kind they received.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "entry-stem",
+      "box": {
+        "x": 95,
+        "y": 34,
+        "w": 1,
+        "h": 4
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "fork-span",
+      "box": {
+        "x": 43,
+        "y": 38,
+        "w": 107,
+        "h": 1
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "left-branch-stem",
+      "box": {
+        "x": 43,
+        "y": 38,
+        "w": 1,
+        "h": 4
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "right-branch-stem",
+      "box": {
+        "x": 149,
+        "y": 38,
+        "w": 1,
+        "h": 4
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "left-return-stem",
+      "box": {
+        "x": 43,
+        "y": 70,
+        "w": 1,
+        "h": 4
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "right-return-stem",
+      "box": {
+        "x": 149,
+        "y": 70,
+        "w": 1,
+        "h": 4
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "return-span",
+      "box": {
+        "x": 43,
+        "y": 73,
+        "w": 107,
+        "h": 1
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "return-stem",
+      "box": {
+        "x": 95,
+        "y": 73,
+        "w": 1,
+        "h": 4
+      },
+      "color": "rule",
+      "shape": "rect"
+    },
+    {
+      "type": "shape",
+      "id": "return-field",
+      "box": {
+        "x": 0,
+        "y": 77,
+        "w": 192,
+        "h": 31
+      },
+      "color": "accent",
+      "shape": "rect"
+    },
+    {
+      "type": "text",
+      "id": "branch-status",
+      "beat": "game-branch-status",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 7,
+        "w": 86,
+        "h": 7
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 10,
+        "placeholder": "State the branch map’s status.",
+        "example": "Proposed branch map",
+        "caveat": "Use the maker’s exact status. Name the build if the maker has confirmed both branches."
+      }
+    },
+    {
+      "type": "text",
+      "id": "branch-reference",
+      "beat": "game-branch-reference",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 103,
+        "y": 7,
+        "w": 81,
+        "h": 8
+      },
+      "align": "right",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 10,
+        "placeholder": "Supply a branch reference.",
+        "example": "Landing choices, paper route map",
+        "caveat": "Leave this empty if there is no supplied source. Use the actual document, version, or build name."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "type": "text",
+      "id": "shared-situation",
+      "beat": "game-narrative-rejoin",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 17,
+        "w": 176,
+        "h": 17
+      },
+      "align": "center",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 5,
+        "maxWords": 18,
+        "placeholder": "Name the situation both branches start in.",
+        "example": "The new ferry landing is slippery.",
+        "caveat": "Keep to the point before the paths differ."
+      }
+    },
+    {
+      "type": "text",
+      "id": "left-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 43,
+        "w": 84,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Left choice",
+        "example": "Left choice",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "left-choice",
+      "beat": "game-left-choice",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 49,
+        "w": 70,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 5,
+        "maxWords": 20,
+        "placeholder": "Give the left choice and what it lets the player do.",
+        "example": "Offer the passenger the bench while you wait for the next crossing.",
+        "caveat": "Keep this path’s immediate action distinct from the other path."
+      }
+    },
+    {
+      "type": "text",
+      "id": "right-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 100,
+        "y": 43,
+        "w": 84,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Right choice",
+        "example": "Right choice",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "right-choice",
+      "beat": "game-right-choice",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 100,
+        "y": 49,
+        "w": 70,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 5,
+        "maxWords": 20,
+        "placeholder": "Give the right choice and what it lets the player do.",
+        "example": "Carry their bags while they wait by the rail.",
+        "caveat": "Keep this path’s immediate action distinct from the other path."
+      }
+    },
+    {
+      "type": "text",
+      "id": "rejoin-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 81,
+        "w": 81,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Both paths",
+        "example": "Both paths",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "rejoin-event",
+      "beat": "game-rejoin-event",
+      "role": "body",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 87,
+        "w": 81,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 18,
+        "placeholder": "Give the event both paths reach.",
+        "example": "You both board at the second bell.",
+        "caveat": "Use the actual common destination or event. Keep a supplied cue in its original terms."
+      }
+    },
+    {
+      "type": "text",
+      "id": "effect-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "accent-ink",
+      "box": {
+        "x": 96,
+        "y": 81,
+        "w": 88,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "What carries over",
+        "example": "What carries over",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "persistent-effect",
+      "beat": "game-persistent-effect",
+      "role": "body",
+      "color": "accent-ink",
+      "box": {
+        "x": 96,
+        "y": 87,
+        "w": 76,
+        "h": 20
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 25,
+        "placeholder": "Name the difference that survives the common event.",
+        "example": "On the next crossing, the passenger saves you a seat if you offered one, or carries your bag if you carried theirs.",
+        "caveat": "Show what the player can observe after each choice. If the effect is hidden, give its status and say where it becomes visible."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "The shared situation stays above the two paths. The return and the surviving effect stay together underneath.",
+    "arrangements": [
+      {
+        "id": "one-shared-line",
+        "name": "One broad return",
+        "why": "Put the common event and what survives it on a single descending reading edge.",
+        "layers": [
+          {
+            "id": "entry-stem",
+            "box": {
+              "x": 96,
+              "y": 30,
+              "w": 1,
+              "h": 2
+            }
+          },
+          {
+            "id": "fork-span",
+            "box": {
+              "x": 49,
+              "y": 32,
+              "w": 95,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-branch-stem",
+            "box": {
+              "x": 49,
+              "y": 32,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-branch-stem",
+            "box": {
+              "x": 143,
+              "y": 32,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "left-return-stem",
+            "box": {
+              "x": 49,
+              "y": 64,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-return-stem",
+            "box": {
+              "x": 143,
+              "y": 64,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-span",
+            "box": {
+              "x": 49,
+              "y": 67,
+              "w": 95,
+              "h": 1
+            }
+          },
+          {
+            "id": "return-stem",
+            "box": {
+              "x": 96,
+              "y": 67,
+              "w": 1,
+              "h": 3
+            }
+          },
+          {
+            "id": "return-field",
+            "box": {
+              "x": 0,
+              "y": 70,
+              "w": 192,
+              "h": 38
+            }
+          },
+          {
+            "id": "left-label",
+            "box": {
+              "x": 8,
+              "y": 37,
+              "w": 82,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-choice",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 82,
+              "h": 21
+            }
+          },
+          {
+            "id": "right-label",
+            "box": {
+              "x": 101,
+              "y": 37,
+              "w": 83,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-choice",
+            "box": {
+              "x": 101,
+              "y": 43,
+              "w": 83,
+              "h": 21
+            }
+          },
+          {
+            "id": "shared-situation",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 165,
+              "h": 16
+            }
+          },
+          {
+            "id": "rejoin-label",
+            "box": {
+              "x": 8,
+              "y": 71,
+              "w": 168,
+              "h": 4
+            }
+          },
+          {
+            "id": "rejoin-event",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 168,
+              "h": 9
+            }
+          },
+          {
+            "id": "effect-label",
+            "box": {
+              "x": 8,
+              "y": 87,
+              "w": 168,
+              "h": 4
+            }
+          },
+          {
+            "id": "persistent-effect",
+            "box": {
+              "x": 8,
+              "y": 92,
+              "w": 168,
+              "h": 14
+            }
+          },
+          {
+            "id": "branch-status",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 86,
+              "h": 7
+            }
+          },
+          {
+            "id": "branch-reference",
+            "box": {
+              "x": 103,
+              "y": 5,
+              "w": 81,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "return-right",
+        "name": "The paths rejoin on the right",
+        "why": "Keep the split fully visible. Move the joined event and the surviving difference into one field on the far side.",
+        "layers": [
+          {
+            "id": "entry-stem",
+            "box": {
+              "x": 124,
+              "y": 33,
+              "w": 1,
+              "h": 3
+            }
+          },
+          {
+            "id": "fork-span",
+            "box": {
+              "x": 56,
+              "y": 36,
+              "w": 89,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-branch-stem",
+            "box": {
+              "x": 56,
+              "y": 36,
+              "w": 1,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-branch-stem",
+            "box": {
+              "x": 144,
+              "y": 36,
+              "w": 1,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-return-stem",
+            "box": {
+              "x": 56,
+              "y": 71,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-return-stem",
+            "box": {
+              "x": 144,
+              "y": 71,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-span",
+            "box": {
+              "x": 56,
+              "y": 74,
+              "w": 89,
+              "h": 1
+            }
+          },
+          {
+            "id": "return-stem",
+            "box": {
+              "x": 124,
+              "y": 74,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-field",
+            "box": {
+              "x": 61,
+              "y": 78,
+              "w": 131,
+              "h": 30
+            }
+          },
+          {
+            "id": "left-label",
+            "box": {
+              "x": 15,
+              "y": 42,
+              "w": 81,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-choice",
+            "box": {
+              "x": 15,
+              "y": 48,
+              "w": 81,
+              "h": 22
+            }
+          },
+          {
+            "id": "right-label",
+            "box": {
+              "x": 103,
+              "y": 42,
+              "w": 81,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-choice",
+            "box": {
+              "x": 103,
+              "y": 48,
+              "w": 81,
+              "h": 22
+            }
+          },
+          {
+            "id": "shared-situation",
+            "box": {
+              "x": 15,
+              "y": 17,
+              "w": 150,
+              "h": 17
+            }
+          },
+          {
+            "id": "rejoin-label",
+            "box": {
+              "x": 68,
+              "y": 80,
+              "w": 53,
+              "h": 4
+            }
+          },
+          {
+            "id": "rejoin-event",
+            "box": {
+              "x": 68,
+              "y": 86,
+              "w": 53,
+              "h": 19
+            }
+          },
+          {
+            "id": "effect-label",
+            "box": {
+              "x": 127,
+              "y": 80,
+              "w": 57,
+              "h": 4
+            }
+          },
+          {
+            "id": "persistent-effect",
+            "box": {
+              "x": 127,
+              "y": 86,
+              "w": 57,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrower-fork",
+        "name": "The paired paths in an inset",
+        "why": "Keep both paths on one baseline and center their rejoin in an inset field.",
+        "layers": [
+          {
+            "id": "entry-stem",
+            "box": {
+              "x": 96,
+              "y": 33,
+              "w": 1,
+              "h": 3
+            }
+          },
+          {
+            "id": "fork-span",
+            "box": {
+              "x": 55,
+              "y": 36,
+              "w": 84,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-branch-stem",
+            "box": {
+              "x": 55,
+              "y": 36,
+              "w": 1,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-branch-stem",
+            "box": {
+              "x": 138,
+              "y": 36,
+              "w": 1,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-return-stem",
+            "box": {
+              "x": 55,
+              "y": 71,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-return-stem",
+            "box": {
+              "x": 138,
+              "y": 71,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-span",
+            "box": {
+              "x": 55,
+              "y": 74,
+              "w": 84,
+              "h": 1
+            }
+          },
+          {
+            "id": "return-stem",
+            "box": {
+              "x": 96,
+              "y": 74,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-field",
+            "box": {
+              "x": 13,
+              "y": 78,
+              "w": 166,
+              "h": 29
+            }
+          },
+          {
+            "id": "left-label",
+            "box": {
+              "x": 22,
+              "y": 42,
+              "w": 66,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-choice",
+            "box": {
+              "x": 22,
+              "y": 48,
+              "w": 66,
+              "h": 23
+            }
+          },
+          {
+            "id": "right-label",
+            "box": {
+              "x": 105,
+              "y": 42,
+              "w": 66,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-choice",
+            "box": {
+              "x": 105,
+              "y": 48,
+              "w": 66,
+              "h": 23
+            }
+          },
+          {
+            "id": "branch-status",
+            "box": {
+              "x": 13,
+              "y": 6,
+              "w": 81,
+              "h": 7
+            }
+          },
+          {
+            "id": "branch-reference",
+            "box": {
+              "x": 105,
+              "y": 6,
+              "w": 74,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-situation",
+            "box": {
+              "x": 8,
+              "y": 15,
+              "w": 176,
+              "h": 18
+            }
+          },
+          {
+            "id": "rejoin-label",
+            "box": {
+              "x": 22,
+              "y": 80,
+              "w": 65,
+              "h": 5
+            }
+          },
+          {
+            "id": "rejoin-event",
+            "box": {
+              "x": 22,
+              "y": 86,
+              "w": 65,
+              "h": 18
+            }
+          },
+          {
+            "id": "effect-label",
+            "box": {
+              "x": 97,
+              "y": 80,
+              "w": 74,
+              "h": 5
+            }
+          },
+          {
+            "id": "persistent-effect",
+            "box": {
+              "x": 97,
+              "y": 86,
+              "w": 74,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "deeper-landing",
+        "name": "The shared event gets a deeper field",
+        "why": "Give the paths two clear starts and open a deeper common area for the joined event and its persistent effect.",
+        "layers": [
+          {
+            "id": "entry-stem",
+            "box": {
+              "x": 92,
+              "y": 30,
+              "w": 1,
+              "h": 1
+            }
+          },
+          {
+            "id": "fork-span",
+            "box": {
+              "x": 49,
+              "y": 31,
+              "w": 95,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-branch-stem",
+            "box": {
+              "x": 49,
+              "y": 31,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-branch-stem",
+            "box": {
+              "x": 143,
+              "y": 31,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "left-return-stem",
+            "box": {
+              "x": 49,
+              "y": 63,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-return-stem",
+            "box": {
+              "x": 143,
+              "y": 63,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-span",
+            "box": {
+              "x": 49,
+              "y": 66,
+              "w": 95,
+              "h": 1
+            }
+          },
+          {
+            "id": "return-stem",
+            "box": {
+              "x": 92,
+              "y": 66,
+              "w": 1,
+              "h": 3
+            }
+          },
+          {
+            "id": "return-field",
+            "box": {
+              "x": 0,
+              "y": 69,
+              "w": 192,
+              "h": 39
+            }
+          },
+          {
+            "id": "left-label",
+            "box": {
+              "x": 8,
+              "y": 36,
+              "w": 81,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-choice",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 81,
+              "h": 21
+            }
+          },
+          {
+            "id": "right-label",
+            "box": {
+              "x": 101,
+              "y": 36,
+              "w": 83,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-choice",
+            "box": {
+              "x": 101,
+              "y": 42,
+              "w": 83,
+              "h": 21
+            }
+          },
+          {
+            "id": "shared-situation",
+            "box": {
+              "x": 8,
+              "y": 14,
+              "w": 176,
+              "h": 16
+            }
+          },
+          {
+            "id": "rejoin-label",
+            "box": {
+              "x": 8,
+              "y": 73,
+              "w": 79,
+              "h": 5
+            }
+          },
+          {
+            "id": "rejoin-event",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 79,
+              "h": 24
+            }
+          },
+          {
+            "id": "effect-label",
+            "box": {
+              "x": 99,
+              "y": 73,
+              "w": 85,
+              "h": 5
+            }
+          },
+          {
+            "id": "persistent-effect",
+            "box": {
+              "x": 99,
+              "y": 80,
+              "w": 85,
+              "h": 24
+            }
+          },
+          {
+            "id": "branch-status",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 86,
+              "h": 7
+            }
+          },
+          {
+            "id": "branch-reference",
+            "box": {
+              "x": 103,
+              "y": 5,
+              "w": 81,
+              "h": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "routes-then-a-joint",
+        "name": "The rejoin sits close to the two choices",
+        "why": "Align the lower field to both choice starts and keep the joining lines close to where the actions are read.",
+        "layers": [
+          {
+            "id": "entry-stem",
+            "box": {
+              "x": 96,
+              "y": 32,
+              "w": 1,
+              "h": 3
+            }
+          },
+          {
+            "id": "fork-span",
+            "box": {
+              "x": 50,
+              "y": 35,
+              "w": 93,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-branch-stem",
+            "box": {
+              "x": 50,
+              "y": 35,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-branch-stem",
+            "box": {
+              "x": 142,
+              "y": 35,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "left-return-stem",
+            "box": {
+              "x": 50,
+              "y": 71,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-return-stem",
+            "box": {
+              "x": 142,
+              "y": 71,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-span",
+            "box": {
+              "x": 50,
+              "y": 74,
+              "w": 93,
+              "h": 1
+            }
+          },
+          {
+            "id": "return-stem",
+            "box": {
+              "x": 96,
+              "y": 74,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-field",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 176,
+              "h": 29
+            }
+          },
+          {
+            "id": "left-label",
+            "box": {
+              "x": 8,
+              "y": 40,
+              "w": 83,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-choice",
+            "box": {
+              "x": 8,
+              "y": 46,
+              "w": 83,
+              "h": 24
+            }
+          },
+          {
+            "id": "right-label",
+            "box": {
+              "x": 100,
+              "y": 40,
+              "w": 84,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-choice",
+            "box": {
+              "x": 100,
+              "y": 46,
+              "w": 84,
+              "h": 24
+            }
+          },
+          {
+            "id": "rejoin-label",
+            "box": {
+              "x": 12,
+              "y": 80,
+              "w": 76,
+              "h": 5
+            }
+          },
+          {
+            "id": "rejoin-event",
+            "box": {
+              "x": 12,
+              "y": 86,
+              "w": 76,
+              "h": 19
+            }
+          },
+          {
+            "id": "effect-label",
+            "box": {
+              "x": 97,
+              "y": 80,
+              "w": 81,
+              "h": 5
+            }
+          },
+          {
+            "id": "persistent-effect",
+            "box": {
+              "x": 97,
+              "y": 86,
+              "w": 81,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "leftward-join",
+        "name": "The shared destination returns left",
+        "why": "Keep both choices on the same level before the joined event leads into the open paper on the left.",
+        "layers": [
+          {
+            "id": "entry-stem",
+            "box": {
+              "x": 93,
+              "y": 34,
+              "w": 1,
+              "h": 3
+            }
+          },
+          {
+            "id": "fork-span",
+            "box": {
+              "x": 48,
+              "y": 37,
+              "w": 90,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-branch-stem",
+            "box": {
+              "x": 48,
+              "y": 37,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-branch-stem",
+            "box": {
+              "x": 137,
+              "y": 37,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "left-return-stem",
+            "box": {
+              "x": 48,
+              "y": 70,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-return-stem",
+            "box": {
+              "x": 137,
+              "y": 70,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-span",
+            "box": {
+              "x": 48,
+              "y": 73,
+              "w": 90,
+              "h": 1
+            }
+          },
+          {
+            "id": "return-stem",
+            "box": {
+              "x": 60,
+              "y": 73,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-field",
+            "box": {
+              "x": 0,
+              "y": 77,
+              "w": 150,
+              "h": 31
+            }
+          },
+          {
+            "id": "left-label",
+            "box": {
+              "x": 8,
+              "y": 42,
+              "w": 79,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-choice",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 79,
+              "h": 22
+            }
+          },
+          {
+            "id": "right-label",
+            "box": {
+              "x": 96,
+              "y": 42,
+              "w": 82,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-choice",
+            "box": {
+              "x": 96,
+              "y": 48,
+              "w": 82,
+              "h": 22
+            }
+          },
+          {
+            "id": "shared-situation",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 170,
+              "h": 16
+            }
+          },
+          {
+            "id": "rejoin-label",
+            "box": {
+              "x": 8,
+              "y": 80,
+              "w": 56,
+              "h": 5
+            }
+          },
+          {
+            "id": "rejoin-event",
+            "box": {
+              "x": 8,
+              "y": 86,
+              "w": 56,
+              "h": 20
+            }
+          },
+          {
+            "id": "effect-label",
+            "box": {
+              "x": 70,
+              "y": 80,
+              "w": 74,
+              "h": 5
+            }
+          },
+          {
+            "id": "persistent-effect",
+            "box": {
+              "x": 70,
+              "y": 86,
+              "w": 74,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "broad-choice-passage",
+        "name": "Two generous choice passages",
+        "why": "Put the shared situation above a tall branching area and keep the return statement together in a narrow band.",
+        "layers": [
+          {
+            "id": "entry-stem",
+            "box": {
+              "x": 96,
+              "y": 36,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "fork-span",
+            "box": {
+              "x": 51,
+              "y": 40,
+              "w": 92,
+              "h": 1
+            }
+          },
+          {
+            "id": "left-branch-stem",
+            "box": {
+              "x": 51,
+              "y": 40,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-branch-stem",
+            "box": {
+              "x": 142,
+              "y": 40,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "left-return-stem",
+            "box": {
+              "x": 51,
+              "y": 75,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "right-return-stem",
+            "box": {
+              "x": 142,
+              "y": 75,
+              "w": 1,
+              "h": 4
+            }
+          },
+          {
+            "id": "return-span",
+            "box": {
+              "x": 51,
+              "y": 78,
+              "w": 92,
+              "h": 1
+            }
+          },
+          {
+            "id": "return-stem",
+            "box": {
+              "x": 96,
+              "y": 78,
+              "w": 1,
+              "h": 3
+            }
+          },
+          {
+            "id": "return-field",
+            "box": {
+              "x": 0,
+              "y": 81,
+              "w": 192,
+              "h": 27
+            }
+          },
+          {
+            "id": "left-label",
+            "box": {
+              "x": 8,
+              "y": 45,
+              "w": 86,
+              "h": 5
+            }
+          },
+          {
+            "id": "left-choice",
+            "box": {
+              "x": 8,
+              "y": 51,
+              "w": 86,
+              "h": 24
+            }
+          },
+          {
+            "id": "right-label",
+            "box": {
+              "x": 99,
+              "y": 45,
+              "w": 85,
+              "h": 5
+            }
+          },
+          {
+            "id": "right-choice",
+            "box": {
+              "x": 99,
+              "y": 51,
+              "w": 85,
+              "h": 24
+            }
+          },
+          {
+            "id": "shared-situation",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 176,
+              "h": 17
+            }
+          },
+          {
+            "id": "rejoin-label",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 78,
+              "h": 4
+            }
+          },
+          {
+            "id": "rejoin-event",
+            "box": {
+              "x": 8,
+              "y": 87,
+              "w": 78,
+              "h": 19
+            }
+          },
+          {
+            "id": "effect-label",
+            "box": {
+              "x": 94,
+              "y": 82,
+              "w": 90,
+              "h": 4
+            }
+          },
+          {
+            "id": "persistent-effect",
+            "box": {
+              "x": 94,
+              "y": 87,
+              "w": 90,
+              "h": 19
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

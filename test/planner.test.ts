@@ -92,6 +92,32 @@ test('an opening cue can place one documentary participant before access', () =>
   checkCopy(plan, source);
 });
 
+test('a commercial placement keeps a supplied pair together and has a text plan for fewer pictures', () => {
+  const source = copyIn([
+    'Title: The Working Latch',
+    'Logline: One hand opens an unloaded case on a fixed bench.',
+    'Placement source: Illustrative framing studies',
+    'Horizontal action: Hold the thumb, latch and bench stop in the same plane.',
+    'Vertical action: In the upright frame, leave room for the stop beside the thumb.',
+    'Readable super: Demonstration case, unloaded.',
+    'Crop decision: Shoot the upright insert separately if the stop leaves the crop.',
+  ].join('\n\n')).blocks;
+  for (const deckType of ['lookbook', 'proof-of-concept'] as const) {
+    for (const pictureBudget of [0, 1, 2]) {
+      const plan = planDeck({ ...defaults, deckType, hasStills: pictureBudget > 0 }, source, bank, {
+        recipe: recipe(deckType), pictureBudget,
+      });
+      assert.deepEqual(plan.pages.map(({ beat }) => beat), ['cover', 'logline', 'commercial-placement']);
+      const [cover, logline, placement] = plan.pages;
+      assert.equal(placement.masterId, pictureBudget === 2 ? 'commercial-placement-two-frames' : 'commercial-placement-pair');
+      if (pictureBudget === 2) {
+        assert.ok([cover, logline].every(({ layout }) => layout?.layers.every(({ type }) => type !== 'image')));
+      }
+      checkCopy(plan, source);
+    }
+  }
+});
+
 test('pasted camera choices and picture credits reach their editable slots', () => {
   const source = copyIn([
     'Director bio: The director makes short dramas about shared spaces.',

@@ -77,7 +77,7 @@
         "minWords": 1,
         "maxWords": 61,
         "placeholder": "Give the item title, what it shows, and its current status.",
-        "example": "Location and sound test, completed before the preliminary schedule.",
+        "example": "Illustrative cloth movement frame for the proposed short movement test. The seam gives the animator one lift to follow before the rest of the fold moves.",
         "caveat": "Describe what the item actually demonstrates."
       }
     }

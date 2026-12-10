@@ -7,7 +7,7 @@
   "rationale": {
     "beat": "Use when a real archive item changes the question the film can answer.",
     "why_this_composition": "The item stays in full. A source caption sits against its edge, and the claim reads beside the evidence.",
-    "use_when": "Use when a real archive item changes the question the film can answer.",
+    "use_when": "Use when a record answers a question or a labeled mockup shows what you plan to look for.",
     "avoid_when": "Avoid showing material without a clear permission, attribution or use plan.",
     "pairs_with": [
       "access-and-limit",
@@ -121,8 +121,8 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 83,
-        "placeholder": "Name the record, what it shows, and its permission status.",
-        "example": "A printed schedule confirms the ferry used to run Sundays. Permission to reproduce it is pending.",
+        "placeholder": "Say what the item shows, what still needs checking, and whether you have permission to use it.",
+        "example": "This mockup shows the kind of card the film would seek. A dated timetable could show the Sunday schedule. Operator logs could tell us which trips ran.",
         "caveat": "Give the source and rights basis before publication."
       }
     }

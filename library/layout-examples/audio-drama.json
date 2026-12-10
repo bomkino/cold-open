@@ -1,0 +1,80 @@
+{
+  "audio-drama-first-sound": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "opening-sound": {
+        "text": "The toll booth window clicks shut. A second click comes through the inbound line."
+      },
+      "script-status": {
+        "text": "Illustrative script excerpt"
+      },
+      "speaker-position": {
+        "text": "KEIR, at the dispatch mic"
+      },
+      "first-spoken-line": {
+        "text": "I heard both of them."
+      },
+      "consequential-sound": {
+        "text": "The inbound line stays open. Someone sets a key on a metal sill."
+      }
+    },
+    "pictures": {}
+  },
+  "audio-drama-cue-material": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "target-sound": {
+        "text": "A second hollow click comes through the call before Keir speaks."
+      },
+      "capture-label": {
+        "text": "Capture"
+      },
+      "capture-plan": {
+        "text": "Record the booth catch from inside the room and then through the open hatch."
+      },
+      "source-status": {
+        "text": "Capture proposed. Permission pending."
+      },
+      "build-label": {
+        "text": "Build"
+      },
+      "built-sound": {
+        "text": "Put only the second click through a narrow handset speaker."
+      },
+      "check-label": {
+        "text": "Listen for"
+      },
+      "listening-check": {
+        "text": "The second click should still read through a single small speaker."
+      }
+    },
+    "pictures": {}
+  },
+  "audio-drama-episode-return": {
+    "sample": "a-voice-below-the-toll",
+    "copy": {
+      "cue-status": {
+        "text": "Proposed cue sequence"
+      },
+      "opening-label": {
+        "text": "At the opening"
+      },
+      "recurring-sound": {
+        "text": "A waiting line opens with low traffic and the first tape click."
+      },
+      "variation-label": {
+        "text": "This episode"
+      },
+      "episode-variation": {
+        "text": "This time the tape ends before the traffic fades. A new breath comes from the open line."
+      },
+      "outgoing-label": {
+        "text": "At the close"
+      },
+      "outgoing-sound": {
+        "text": "Let the empty line stay open while the front door closes."
+      }
+    },
+    "pictures": {}
+  }
+}

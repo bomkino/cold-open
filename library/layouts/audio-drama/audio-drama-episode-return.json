@@ -1,0 +1,928 @@
+{
+  "id": "audio-drama-episode-return",
+  "family": "audio-drama",
+  "name": "What each episode leaves ringing",
+  "beat": "audio-drama-episode-return",
+  "purpose": "Show a recurring opener, the event that changes it this episode, and the sound the next episode can pick up.",
+  "rationale": {
+    "beat": "A reader can identify the audible pattern and say why the returning cue means something different.",
+    "why_this_composition": "The opening and outgoing cues share a reading edge. A separate field steps forward for the change this episode, so it sits between the familiar sound and its return.",
+    "use_when": "Use when an episode reuses a recognizable sound and leaves a changed sound or event for the next episode.",
+    "avoid_when": "Use an episode outline for several plot turns or for a story without a returning cue.",
+    "pairs_with": [
+      "audio-drama-first-sound",
+      "audio-drama-cue-material",
+      "series-engine-different-outcomes"
+    ],
+    "teaches": "Name the literal opener and close. Say what actually changes here, and keep planned or illustrated cues labeled.",
+    "precedent": [
+      "https://www.thetruthpodcast.com/story/2025/10/22/here-i-am",
+      "https://www.w3.org/WAI/media/av/transcripts/",
+      "codex/ideas/treatment-families.md#audio-drama-treatment"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "audio-drama",
+    "copy-gated"
+  ],
+  "soul": "The last sound is familiar enough to carry forward and changed enough to make it matter.",
+  "background": "ink",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "variation-field",
+      "shape": "rect",
+      "color": "paper",
+      "box": {
+        "x": 28,
+        "y": 35,
+        "w": 146,
+        "h": 42
+      }
+    },
+    {
+      "type": "shape",
+      "id": "return-rule",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 9,
+        "y": 20,
+        "w": 0.5,
+        "h": 77
+      },
+      "intentionalGridBreak": "A five-pixel rule marks the reading edge without making a second field."
+    },
+    {
+      "type": "text",
+      "id": "cue-status",
+      "beat": "audio-episode-cue-status",
+      "role": "label",
+      "color": "paper",
+      "box": {
+        "x": 143,
+        "y": 8,
+        "w": 41,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 9,
+        "placeholder": "Identify the status of this cue sequence.",
+        "example": "Proposed cue sequence",
+        "caveat": "Name a proposed sequence as proposed and use the supplied status of any existing cut."
+      }
+    },
+    {
+      "type": "text",
+      "id": "opening-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "paper",
+      "box": {
+        "x": 15,
+        "y": 7,
+        "w": 55,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "At the opening",
+        "example": "At the opening",
+        "caveat": "Keep this label with the recurring sound."
+      }
+    },
+    {
+      "type": "text",
+      "id": "recurring-sound",
+      "beat": "audio-drama-episode-return",
+      "role": "body",
+      "color": "paper",
+      "box": {
+        "x": 15,
+        "y": 15,
+        "w": 124,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 20,
+        "placeholder": "Describe the opening sound that returns each episode.",
+        "example": "A waiting line opens with low traffic and the first tape click.",
+        "caveat": "Use an identifiable sound the listener can recognize."
+      }
+    },
+    {
+      "type": "text",
+      "id": "variation-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 37,
+        "y": 40,
+        "w": 59,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "This episode",
+        "example": "This episode",
+        "caveat": "Put this label beside the episode’s variation."
+      }
+    },
+    {
+      "type": "text",
+      "id": "episode-variation",
+      "beat": "audio-episode-variation",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 37,
+        "y": 49,
+        "w": 125,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 7,
+        "maxWords": 26,
+        "placeholder": "Name the new sound that changes the pattern in this episode.",
+        "example": "This time the tape ends before the traffic fades. A new breath comes from the open line.",
+        "caveat": "Describe the audible change and when it enters."
+      }
+    },
+    {
+      "type": "text",
+      "id": "outgoing-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "paper",
+      "box": {
+        "x": 15,
+        "y": 82,
+        "w": 49,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "At the close",
+        "example": "At the close",
+        "caveat": "Keep this label beside the sound that carries forward."
+      }
+    },
+    {
+      "type": "text",
+      "id": "outgoing-sound",
+      "beat": "audio-outgoing-sound",
+      "role": "body",
+      "color": "paper",
+      "box": {
+        "x": 15,
+        "y": 90,
+        "w": 124,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 18,
+        "placeholder": "Describe the sound this episode leaves for the next.",
+        "example": "Let the empty line stay open while the front door closes.",
+        "caveat": "Leave the listener with a cue that could return."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Set the recurring and outgoing cues on one reading edge. Move the variation as the distinct event between them.",
+    "arrangements": [
+      {
+        "id": "let-the-change-fill-the-middle",
+        "name": "Let the change fill the middle",
+        "why": "Hold the outer cues to the same margin. Give the episode change a full-width measure.",
+        "layers": [
+          {
+            "id": "variation-field",
+            "box": {
+              "x": 0,
+              "y": 32,
+              "w": 192,
+              "h": 45
+            }
+          },
+          {
+            "id": "return-rule",
+            "box": {
+              "x": 8,
+              "y": 13,
+              "w": 0.5,
+              "h": 89
+            }
+          },
+          {
+            "id": "cue-status",
+            "box": {
+              "x": 143,
+              "y": 7,
+              "w": 41,
+              "h": 13
+            }
+          },
+          {
+            "id": "opening-label",
+            "box": {
+              "x": 17,
+              "y": 6,
+              "w": 51,
+              "h": 5
+            }
+          },
+          {
+            "id": "recurring-sound",
+            "box": {
+              "x": 17,
+              "y": 13,
+              "w": 121,
+              "h": 17
+            }
+          },
+          {
+            "id": "variation-label",
+            "box": {
+              "x": 17,
+              "y": 39,
+              "w": 54,
+              "h": 5
+            }
+          },
+          {
+            "id": "episode-variation",
+            "box": {
+              "x": 17,
+              "y": 48,
+              "w": 158,
+              "h": 24
+            }
+          },
+          {
+            "id": "outgoing-label",
+            "box": {
+              "x": 17,
+              "y": 82,
+              "w": 57,
+              "h": 5
+            }
+          },
+          {
+            "id": "outgoing-sound",
+            "box": {
+              "x": 17,
+              "y": 90,
+              "w": 121,
+              "h": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "step-toward-the-new-sound",
+        "name": "Step toward the new sound",
+        "why": "Offset the change to the far right while the opening and closing stay on the near side.",
+        "layers": [
+          {
+            "id": "variation-field",
+            "box": {
+              "x": 64,
+              "y": 29,
+              "w": 128,
+              "h": 50
+            }
+          },
+          {
+            "id": "return-rule",
+            "box": {
+              "x": 9,
+              "y": 16,
+              "w": 0.5,
+              "h": 78
+            }
+          },
+          {
+            "id": "cue-status",
+            "box": {
+              "x": 143,
+              "y": 7,
+              "w": 41,
+              "h": 13
+            }
+          },
+          {
+            "id": "opening-label",
+            "box": {
+              "x": 16,
+              "y": 6,
+              "w": 50,
+              "h": 5
+            }
+          },
+          {
+            "id": "recurring-sound",
+            "box": {
+              "x": 16,
+              "y": 14,
+              "w": 119,
+              "h": 14
+            }
+          },
+          {
+            "id": "variation-label",
+            "box": {
+              "x": 73,
+              "y": 35,
+              "w": 56,
+              "h": 5
+            }
+          },
+          {
+            "id": "episode-variation",
+            "box": {
+              "x": 73,
+              "y": 44,
+              "w": 111,
+              "h": 28
+            }
+          },
+          {
+            "id": "outgoing-label",
+            "box": {
+              "x": 16,
+              "y": 85,
+              "w": 51,
+              "h": 5
+            }
+          },
+          {
+            "id": "outgoing-sound",
+            "box": {
+              "x": 16,
+              "y": 93,
+              "w": 119,
+              "h": 14
+            }
+          }
+        ]
+      },
+      {
+        "id": "return-to-the-outer-edge",
+        "name": "Return to the outer edge",
+        "why": "Move the familiar start and finish to the right. Let the change step out of that measure into the left field.",
+        "layers": [
+          {
+            "id": "variation-field",
+            "box": {
+              "x": 0,
+              "y": 27,
+              "w": 138,
+              "h": 51
+            }
+          },
+          {
+            "id": "return-rule",
+            "box": {
+              "x": 140,
+              "y": 23,
+              "w": 0.5,
+              "h": 59
+            }
+          },
+          {
+            "id": "cue-status",
+            "box": {
+              "x": 144,
+              "y": 7,
+              "w": 40,
+              "h": 13
+            }
+          },
+          {
+            "id": "opening-label",
+            "box": {
+              "x": 59,
+              "y": 5,
+              "w": 52,
+              "h": 5
+            }
+          },
+          {
+            "id": "recurring-sound",
+            "box": {
+              "x": 59,
+              "y": 11,
+              "w": 79,
+              "h": 16
+            }
+          },
+          {
+            "id": "variation-label",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 59,
+              "h": 5
+            }
+          },
+          {
+            "id": "episode-variation",
+            "box": {
+              "x": 8,
+              "y": 44,
+              "w": 120,
+              "h": 26
+            }
+          },
+          {
+            "id": "outgoing-label",
+            "box": {
+              "x": 59,
+              "y": 84,
+              "w": 54,
+              "h": 5
+            }
+          },
+          {
+            "id": "outgoing-sound",
+            "box": {
+              "x": 59,
+              "y": 92,
+              "w": 120,
+              "h": 15
+            }
+          }
+        ]
+      },
+      {
+        "id": "leave-room-before-the-close",
+        "name": "Leave room before the close",
+        "why": "Give the variation a high, inset field. The returning line has a more deliberate pause before it reaches the foot.",
+        "layers": [
+          {
+            "id": "variation-field",
+            "box": {
+              "x": 20,
+              "y": 28,
+              "w": 153,
+              "h": 40
+            }
+          },
+          {
+            "id": "return-rule",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 0.5,
+              "h": 83
+            }
+          },
+          {
+            "id": "cue-status",
+            "box": {
+              "x": 145,
+              "y": 7,
+              "w": 39,
+              "h": 14
+            }
+          },
+          {
+            "id": "opening-label",
+            "box": {
+              "x": 15,
+              "y": 6,
+              "w": 50,
+              "h": 5
+            }
+          },
+          {
+            "id": "recurring-sound",
+            "box": {
+              "x": 15,
+              "y": 14,
+              "w": 123,
+              "h": 13
+            }
+          },
+          {
+            "id": "variation-label",
+            "box": {
+              "x": 30,
+              "y": 33,
+              "w": 58,
+              "h": 5
+            }
+          },
+          {
+            "id": "episode-variation",
+            "box": {
+              "x": 30,
+              "y": 42,
+              "w": 133,
+              "h": 23
+            }
+          },
+          {
+            "id": "outgoing-label",
+            "box": {
+              "x": 15,
+              "y": 85,
+              "w": 50,
+              "h": 5
+            }
+          },
+          {
+            "id": "outgoing-sound",
+            "box": {
+              "x": 15,
+              "y": 93,
+              "w": 125,
+              "h": 13
+            }
+          }
+        ]
+      },
+      {
+        "id": "bring-the-change-forward",
+        "name": "Give the change a taller field",
+        "why": "Hold the new event in a tall right field. Keep the opening and close at the same left reading edge.",
+        "layers": [
+          {
+            "id": "variation-field",
+            "box": {
+              "x": 89,
+              "y": 13,
+              "w": 102,
+              "h": 85
+            }
+          },
+          {
+            "id": "return-rule",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 0.5,
+              "h": 67
+            }
+          },
+          {
+            "id": "cue-status",
+            "box": {
+              "x": 15,
+              "y": 6,
+              "w": 64,
+              "h": 12
+            }
+          },
+          {
+            "id": "opening-label",
+            "box": {
+              "x": 15,
+              "y": 23,
+              "w": 62,
+              "h": 5
+            }
+          },
+          {
+            "id": "recurring-sound",
+            "box": {
+              "x": 15,
+              "y": 31,
+              "w": 65,
+              "h": 26
+            }
+          },
+          {
+            "id": "variation-label",
+            "box": {
+              "x": 99,
+              "y": 27,
+              "w": 64,
+              "h": 5
+            }
+          },
+          {
+            "id": "episode-variation",
+            "box": {
+              "x": 99,
+              "y": 37,
+              "w": 82,
+              "h": 45
+            }
+          },
+          {
+            "id": "outgoing-label",
+            "box": {
+              "x": 15,
+              "y": 68,
+              "w": 64,
+              "h": 5
+            }
+          },
+          {
+            "id": "outgoing-sound",
+            "box": {
+              "x": 15,
+              "y": 76,
+              "w": 65,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "bring-the-pattern-back-at-the-right",
+        "name": "Hold the pattern at the right",
+        "why": "Keep both familiar cues at the right edge, with the variation occupying the larger left side.",
+        "layers": [
+          {
+            "id": "variation-field",
+            "box": {
+              "x": 0,
+              "y": 15,
+              "w": 104,
+              "h": 82
+            }
+          },
+          {
+            "id": "return-rule",
+            "box": {
+              "x": 109,
+              "y": 23,
+              "w": 0.5,
+              "h": 64
+            }
+          },
+          {
+            "id": "cue-status",
+            "box": {
+              "x": 117,
+              "y": 6,
+              "w": 65,
+              "h": 13
+            }
+          },
+          {
+            "id": "opening-label",
+            "box": {
+              "x": 117,
+              "y": 23,
+              "w": 65,
+              "h": 5
+            }
+          },
+          {
+            "id": "recurring-sound",
+            "box": {
+              "x": 117,
+              "y": 31,
+              "w": 65,
+              "h": 27
+            }
+          },
+          {
+            "id": "variation-label",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 63,
+              "h": 5
+            }
+          },
+          {
+            "id": "episode-variation",
+            "box": {
+              "x": 8,
+              "y": 38,
+              "w": 87,
+              "h": 45
+            }
+          },
+          {
+            "id": "outgoing-label",
+            "box": {
+              "x": 117,
+              "y": 70,
+              "w": 65,
+              "h": 5
+            }
+          },
+          {
+            "id": "outgoing-sound",
+            "box": {
+              "x": 117,
+              "y": 78,
+              "w": 65,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "listen-across-the-cut",
+        "name": "Listen across the cut",
+        "why": "Set the opening before a broad middle field and return to the same edge with the close below.",
+        "layers": [
+          {
+            "id": "variation-field",
+            "box": {
+              "x": 46,
+              "y": 36,
+              "w": 140,
+              "h": 40
+            }
+          },
+          {
+            "id": "return-rule",
+            "box": {
+              "x": 28,
+              "y": 15,
+              "w": 0.5,
+              "h": 86
+            }
+          },
+          {
+            "id": "cue-status",
+            "box": {
+              "x": 143,
+              "y": 7,
+              "w": 41,
+              "h": 13
+            }
+          },
+          {
+            "id": "opening-label",
+            "box": {
+              "x": 35,
+              "y": 6,
+              "w": 63,
+              "h": 5
+            }
+          },
+          {
+            "id": "recurring-sound",
+            "box": {
+              "x": 35,
+              "y": 14,
+              "w": 104,
+              "h": 17
+            }
+          },
+          {
+            "id": "variation-label",
+            "box": {
+              "x": 54,
+              "y": 42,
+              "w": 62,
+              "h": 5
+            }
+          },
+          {
+            "id": "episode-variation",
+            "box": {
+              "x": 54,
+              "y": 50,
+              "w": 123,
+              "h": 23
+            }
+          },
+          {
+            "id": "outgoing-label",
+            "box": {
+              "x": 35,
+              "y": 83,
+              "w": 60,
+              "h": 5
+            }
+          },
+          {
+            "id": "outgoing-sound",
+            "box": {
+              "x": 35,
+              "y": 91,
+              "w": 122,
+              "h": 15
+            }
+          }
+        ]
+      },
+      {
+        "id": "keep-an-open-lower-margin",
+        "name": "Hold the rhythm higher",
+        "why": "Pack the two familiar cues and the change into the upper part. Let the lower margin carry the silence after the close.",
+        "layers": [
+          {
+            "id": "variation-field",
+            "box": {
+              "x": 13,
+              "y": 32,
+              "w": 153,
+              "h": 38
+            }
+          },
+          {
+            "id": "return-rule",
+            "box": {
+              "x": 14,
+              "y": 13,
+              "w": 0.5,
+              "h": 74
+            }
+          },
+          {
+            "id": "cue-status",
+            "box": {
+              "x": 144,
+              "y": 6,
+              "w": 40,
+              "h": 13
+            }
+          },
+          {
+            "id": "opening-label",
+            "box": {
+              "x": 23,
+              "y": 5,
+              "w": 59,
+              "h": 5
+            }
+          },
+          {
+            "id": "recurring-sound",
+            "box": {
+              "x": 23,
+              "y": 13,
+              "w": 115,
+              "h": 16
+            }
+          },
+          {
+            "id": "variation-label",
+            "box": {
+              "x": 23,
+              "y": 37,
+              "w": 65,
+              "h": 5
+            }
+          },
+          {
+            "id": "episode-variation",
+            "box": {
+              "x": 23,
+              "y": 45,
+              "w": 132,
+              "h": 22
+            }
+          },
+          {
+            "id": "outgoing-label",
+            "box": {
+              "x": 23,
+              "y": 76,
+              "w": 57,
+              "h": 5
+            }
+          },
+          {
+            "id": "outgoing-sound",
+            "box": {
+              "x": 23,
+              "y": 84,
+              "w": 122,
+              "h": 17
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

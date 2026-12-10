@@ -13,7 +13,7 @@
       "story-ending-revealed",
       "synopsis-continuous"
     ],
-    "teaches": "Describe what is at stake and state exactly which outcome the deck leaves out.",
+    "teaches": "State what is at stake and name the last action this version shares.",
     "precedent": [
       "FD-02",
       "TD-02"
@@ -118,7 +118,7 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 35,
-        "placeholder": "Add the author’s wording about what is withheld.",
+        "placeholder": "Use the author’s wording for where this version stops.",
         "example": "This deck stops before the incident record is read aloud. The full treatment gives its wording.",
         "caveat": "Use this note only when the writer has asked to withhold that part."
       }

@@ -1,7 +1,7 @@
 {
   "id": "grant-purpose-field",
   "family": "festival-grant",
-  "name": "What the grant pays for",
+  "name": "What the grant would pay for",
   "beat": "grant",
   "purpose": "Tie the requested support to one tangible activity and give its outcome as a complete application response.",
   "rationale": {
@@ -9,7 +9,7 @@
     "why_this_composition": "The funded action anchors the layout. The exact answer and the site study sit close enough to explain what the funding would make possible.",
     "use_when": "An application asks for purpose and deliverables and one visual can clarify the work involved.",
     "avoid_when": "Leave an irrelevant illustration to the lookbook. When the image cannot establish the intended work, use the separate grant milestone page.",
-    "teaches": "Tie the request to one real activity. Explain its outputs and give the reviewer a reason to value that spend.",
+    "teaches": "Name the activity the request would support and give the reviewer one practical result.",
     "pairs_with": [
       "grant-what-changes",
       "one-deliverable-in-frame",
@@ -40,7 +40,7 @@
   "tags": [
     "festival-grant"
   ],
-  "soul": "The funded action and a small site study sit like the cover and swatch of a working production packet.",
+  "soul": "The location study sits beside the work the crew would do there.",
   "background": "paper",
   "layers": [
     {
@@ -82,9 +82,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 5,
-        "placeholder": "Funded action",
+        "placeholder": "Work this grant would support",
         "example": "Timed location rehearsal",
-        "caveat": "Use the activity the fund would support. Keep it conditional until funding is confirmed."
+        "caveat": "Name a specific activity. Keep its status clear in the response."
       }
     },
     {
@@ -105,7 +105,7 @@
         "minWords": 1,
         "maxWords": 58,
         "placeholder": "Explain what the grant would pay for and the practical result of that work.",
-        "example": "The short-film grant application covers the timed location rehearsal, water safety supervision, and captioning. The funded rehearsal would give the crew a locked camera plan and a practical run of the twelve-minute sequence.",
+        "example": "The request would cover a timed location rehearsal, water safety supervision, and captioning. The rehearsal would let the crew run the twelve-minute sequence and settle the camera plan.",
         "caveat": "Retain required wording and condition the result on the support."
       }
     },
@@ -126,7 +126,7 @@
         0.5,
         0.5
       ],
-      "artDirection": "Show the actual location or a clearly identified study for the funded work. Keep the proposed activity distinct from work already done."
+      "artDirection": "Show the actual location or a labeled study for the proposed work. Say when the activity is still ahead."
     }
   ],
   "axes": {
@@ -314,7 +314,7 @@
       {
         "id": "third-depth",
         "name": "Work between the study and its response",
-        "why": "Keep the funded work and site study together above the exact response.",
+        "why": "Keep the proposed work and site study together above the application response.",
         "layers": [
           {
             "id": "page-heading",

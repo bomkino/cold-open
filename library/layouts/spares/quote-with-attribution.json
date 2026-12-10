@@ -8,7 +8,7 @@
     "beat": "Use an exact line whose source, speaker and context the maker can name.",
     "why_this_composition": "A quieter credit follows the exact words on the same reading edge. The line between them stays short and close.",
     "use_when": "A participant’s own words, dialogue or a passage from an approved source says something the pitch needs.",
-    "avoid_when": "A character’s line can establish voice when it retains its fictional attribution. An endorsement needs its own verified source and context.",
+    "avoid_when": "Choose another page if readers need a fuller exchange to understand the line. Verify any endorsement and give its context.",
     "pairs_with": [
       "creator-open-letter",
       "sound-after-picture"
@@ -59,7 +59,7 @@
         "minWords": 1,
         "maxWords": 32,
         "placeholder": "Enter the exact quotation",
-        "example": "“You’ll have to turn the lights back on.”",
+        "example": "“I can wait.”",
         "caveat": "Retain the punctuation and give an accurate source for the line."
       }
     },
@@ -93,7 +93,7 @@
         "minWords": 1,
         "maxWords": 14,
         "placeholder": "Speaker and source",
-        "example": "Dialogue from the screenplay",
+        "example": "Ludo · The Pool at Six, supplied pool scene",
         "caveat": "Give the speaker and work or record. Label dialogue as fictional when needed."
       }
     }

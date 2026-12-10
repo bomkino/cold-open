@@ -1,0 +1,26 @@
+{
+  "commercial-placement-two-frames": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "placement-source": {
+        "text": "Illustrative framing studies"
+      },
+      "horizontal-action": {
+        "text": "Hold the thumb, latch and bench stop in the same plane."
+      },
+      "vertical-action": {
+        "text": "In the upright frame, leave room for the stop beside the thumb."
+      },
+      "readable-super": {
+        "text": "Demonstration case, unloaded."
+      },
+      "crop-decision": {
+        "text": "Shoot the upright insert separately if the stop leaves the crop."
+      }
+    },
+    "pictures": {
+      "horizontal-frame": "commission-commercial-latch-wide",
+      "vertical-frame": "commission-commercial-latch-upright"
+    }
+  }
+}

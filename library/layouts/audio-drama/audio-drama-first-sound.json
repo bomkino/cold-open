@@ -1,0 +1,742 @@
+{
+  "id": "audio-drama-first-sound",
+  "family": "audio-drama",
+  "name": "The sound has the first line",
+  "beat": "audio-drama-first-sound",
+  "purpose": "Let the reader hear an opening event, place the first speaker, and understand what a later sound changes.",
+  "rationale": {
+    "beat": "The reader hears the event before anyone explains it and knows where the first line comes from.",
+    "why_this_composition": "The opening sound gets the first reading edge. A slim rail places the speaker beside the exact line, with a stretch of paper before the sound that changes the listener’s understanding.",
+    "use_when": "Use for a short opening with a literal sound before speech and a second sound that changes what the listener knows.",
+    "avoid_when": "Give a long exchange or a sequence with several speakers a script excerpt.",
+    "pairs_with": [
+      "audio-drama-cue-material",
+      "sound-from-two-places",
+      "opening-scene-in-progress"
+    ],
+    "teaches": "Name the sounds people actually hear, where the voice comes from, and exactly what is said.",
+    "precedent": [
+      "https://downloads.bbc.co.uk/writersroom/scripts/bbcradioscene.pdf",
+      "https://www.w3.org/WAI/media/av/transcripts/",
+      "codex/ideas/treatment-families.md#audio-drama-treatment"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "audio-drama",
+    "copy-gated"
+  ],
+  "soul": "A listener hears the room, then the speaker, then the sound that makes the line mean more.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "speech-field",
+      "shape": "rect",
+      "color": "ink",
+      "box": {
+        "x": 0,
+        "y": 32,
+        "w": 192,
+        "h": 43
+      }
+    },
+    {
+      "type": "shape",
+      "id": "position-rule",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 51,
+        "y": 40,
+        "w": 0.5,
+        "h": 27
+      },
+      "intentionalGridBreak": "A five-pixel rule marks the reading edge without making a second field."
+    },
+    {
+      "type": "text",
+      "id": "opening-sound",
+      "beat": "audio-drama-first-sound",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 128,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 22,
+        "placeholder": "Describe the literal sound that opens the scene.",
+        "example": "The toll booth window clicks shut. A second click comes through the inbound line.",
+        "caveat": "Name what can be heard before anybody speaks."
+      }
+    },
+    {
+      "type": "text",
+      "id": "script-status",
+      "beat": "audio-script-status",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 143,
+        "y": 9,
+        "w": 41,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 10,
+        "placeholder": "Name the status or source of the script excerpt.",
+        "example": "Illustrative script excerpt",
+        "caveat": "Say when the passage is illustrative, proposed or from a specific script version."
+      }
+    },
+    {
+      "type": "text",
+      "id": "speaker-position",
+      "beat": "audio-speaker-position",
+      "role": "body",
+      "color": "paper",
+      "box": {
+        "x": 8,
+        "y": 41,
+        "w": 37,
+        "h": 24
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 10,
+        "placeholder": "Name the speaker and where the voice comes from.",
+        "example": "KEIR, at the dispatch mic",
+        "caveat": "Use the supplied name and a literal listening position."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-spoken-line",
+      "beat": "audio-first-spoken-line",
+      "role": "quote",
+      "color": "paper",
+      "box": {
+        "x": 61,
+        "y": 36,
+        "w": 120,
+        "h": 35
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 18,
+        "placeholder": "Paste the exact first line and any written breaks.",
+        "example": "I heard both of them.",
+        "caveat": "Preserve the words, line breaks and any written pause."
+      }
+    },
+    {
+      "type": "text",
+      "id": "consequential-sound",
+      "beat": "audio-consequential-sound",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 61,
+        "y": 84,
+        "w": 120,
+        "h": 21
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 22,
+        "placeholder": "Describe the later sound that changes the listener’s understanding.",
+        "example": "The inbound line stays open. Someone sets a key on a metal sill.",
+        "caveat": "Describe an audible event after the line. Keep its place in the sequence."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Move the speaker rail and the space after the line. Keep the literal opening first and the later sound last.",
+    "arrangements": [
+      {
+        "id": "inset-the-microphone",
+        "name": "Bring the microphone inside",
+        "why": "Inset the speaking field so the first and last sounds have paper on every side.",
+        "layers": [
+          {
+            "id": "speech-field",
+            "box": {
+              "x": 17,
+              "y": 32,
+              "w": 158,
+              "h": 45
+            }
+          },
+          {
+            "id": "position-rule",
+            "box": {
+              "x": 59,
+              "y": 40,
+              "w": 0.5,
+              "h": 28
+            }
+          },
+          {
+            "id": "opening-sound",
+            "box": {
+              "x": 17,
+              "y": 8,
+              "w": 124,
+              "h": 18
+            }
+          },
+          {
+            "id": "script-status",
+            "box": {
+              "x": 145,
+              "y": 10,
+              "w": 39,
+              "h": 13
+            }
+          },
+          {
+            "id": "speaker-position",
+            "box": {
+              "x": 24,
+              "y": 40,
+              "w": 31,
+              "h": 26
+            }
+          },
+          {
+            "id": "first-spoken-line",
+            "box": {
+              "x": 67,
+              "y": 37,
+              "w": 101,
+              "h": 35
+            }
+          },
+          {
+            "id": "consequential-sound",
+            "box": {
+              "x": 67,
+              "y": 85,
+              "w": 107,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "enter-the-voice-late",
+        "name": "Let the voice arrive late",
+        "why": "Start the two clicks early and let the voice enter from the far side of the page.",
+        "layers": [
+          {
+            "id": "speech-field",
+            "box": {
+              "x": 34,
+              "y": 29,
+              "w": 158,
+              "h": 48
+            }
+          },
+          {
+            "id": "position-rule",
+            "box": {
+              "x": 81,
+              "y": 40,
+              "w": 0.5,
+              "h": 28
+            }
+          },
+          {
+            "id": "opening-sound",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 128,
+              "h": 19
+            }
+          },
+          {
+            "id": "script-status",
+            "box": {
+              "x": 143,
+              "y": 7,
+              "w": 41,
+              "h": 13
+            }
+          },
+          {
+            "id": "speaker-position",
+            "box": {
+              "x": 42,
+              "y": 38,
+              "w": 35,
+              "h": 30
+            }
+          },
+          {
+            "id": "first-spoken-line",
+            "box": {
+              "x": 90,
+              "y": 34,
+              "w": 94,
+              "h": 38
+            }
+          },
+          {
+            "id": "consequential-sound",
+            "box": {
+              "x": 90,
+              "y": 84,
+              "w": 94,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "leave-the-later-sound-outside",
+        "name": "Let the last sound sit outside",
+        "why": "Keep the voice at the left. The later sound arrives in the exposed column beyond it.",
+        "layers": [
+          {
+            "id": "speech-field",
+            "box": {
+              "x": 0,
+              "y": 33,
+              "w": 132,
+              "h": 66
+            }
+          },
+          {
+            "id": "position-rule",
+            "box": {
+              "x": 40,
+              "y": 45,
+              "w": 0.5,
+              "h": 36
+            }
+          },
+          {
+            "id": "opening-sound",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 127,
+              "h": 19
+            }
+          },
+          {
+            "id": "script-status",
+            "box": {
+              "x": 143,
+              "y": 10,
+              "w": 41,
+              "h": 13
+            }
+          },
+          {
+            "id": "speaker-position",
+            "box": {
+              "x": 8,
+              "y": 45,
+              "w": 28,
+              "h": 36
+            }
+          },
+          {
+            "id": "first-spoken-line",
+            "box": {
+              "x": 48,
+              "y": 42,
+              "w": 77,
+              "h": 46
+            }
+          },
+          {
+            "id": "consequential-sound",
+            "box": {
+              "x": 143,
+              "y": 69,
+              "w": 42,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "name-the-position-before-speaking",
+        "name": "Name the position above the line",
+        "why": "Put the position on the upper edge of the speaking field for a line with deliberate written pauses.",
+        "layers": [
+          {
+            "id": "speech-field",
+            "box": {
+              "x": 23,
+              "y": 27,
+              "w": 169,
+              "h": 55
+            }
+          },
+          {
+            "id": "position-rule",
+            "box": {
+              "x": 31,
+              "y": 43,
+              "w": 151,
+              "h": 0.5
+            }
+          },
+          {
+            "id": "opening-sound",
+            "box": {
+              "x": 23,
+              "y": 5,
+              "w": 113,
+              "h": 19
+            }
+          },
+          {
+            "id": "script-status",
+            "box": {
+              "x": 143,
+              "y": 7,
+              "w": 42,
+              "h": 14
+            }
+          },
+          {
+            "id": "speaker-position",
+            "box": {
+              "x": 31,
+              "y": 32,
+              "w": 149,
+              "h": 9
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "first-spoken-line",
+            "box": {
+              "x": 31,
+              "y": 47,
+              "w": 151,
+              "h": 30
+            },
+            "anchor": "top"
+          },
+          {
+            "id": "consequential-sound",
+            "box": {
+              "x": 67,
+              "y": 89,
+              "w": 115,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "wait-low-for-the-line",
+        "name": "Hold before the voice",
+        "why": "Leave air after the opening event. Put the speaking rail low and let the last sound follow close behind.",
+        "layers": [
+          {
+            "id": "speech-field",
+            "box": {
+              "x": 0,
+              "y": 42,
+              "w": 192,
+              "h": 42
+            }
+          },
+          {
+            "id": "position-rule",
+            "box": {
+              "x": 53,
+              "y": 48,
+              "w": 0.5,
+              "h": 30
+            }
+          },
+          {
+            "id": "opening-sound",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 125,
+              "h": 18
+            }
+          },
+          {
+            "id": "script-status",
+            "box": {
+              "x": 143,
+              "y": 8,
+              "w": 41,
+              "h": 13
+            }
+          },
+          {
+            "id": "speaker-position",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 38,
+              "h": 31
+            }
+          },
+          {
+            "id": "first-spoken-line",
+            "box": {
+              "x": 62,
+              "y": 46,
+              "w": 121,
+              "h": 34
+            }
+          },
+          {
+            "id": "consequential-sound",
+            "box": {
+              "x": 61,
+              "y": 90,
+              "w": 121,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "listen-close-to-the-microphone",
+        "name": "Stay close to the microphone",
+        "why": "Use a long left rail and a narrow spoken measure. The second sound is heard well away from the voice.",
+        "layers": [
+          {
+            "id": "speech-field",
+            "box": {
+              "x": 0,
+              "y": 26,
+              "w": 145,
+              "h": 55
+            }
+          },
+          {
+            "id": "position-rule",
+            "box": {
+              "x": 48,
+              "y": 32,
+              "w": 0.5,
+              "h": 43
+            }
+          },
+          {
+            "id": "opening-sound",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 124,
+              "h": 18
+            }
+          },
+          {
+            "id": "script-status",
+            "box": {
+              "x": 150,
+              "y": 7,
+              "w": 34,
+              "h": 16
+            }
+          },
+          {
+            "id": "speaker-position",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 34,
+              "h": 41
+            }
+          },
+          {
+            "id": "first-spoken-line",
+            "box": {
+              "x": 57,
+              "y": 29,
+              "w": 80,
+              "h": 47
+            }
+          },
+          {
+            "id": "consequential-sound",
+            "box": {
+              "x": 84,
+              "y": 87,
+              "w": 99,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "listen-through-the-rail",
+        "name": "Read down the listening edge",
+        "why": "Bring the opening, voice and late sound onto a close left axis with the speaker position at the far end of the voice field.",
+        "layers": [
+          {
+            "id": "speech-field",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 176,
+              "h": 52
+            }
+          },
+          {
+            "id": "position-rule",
+            "box": {
+              "x": 132,
+              "y": 38,
+              "w": 0.5,
+              "h": 33
+            }
+          },
+          {
+            "id": "opening-sound",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 129,
+              "h": 19
+            }
+          },
+          {
+            "id": "script-status",
+            "box": {
+              "x": 144,
+              "y": 7,
+              "w": 40,
+              "h": 13
+            }
+          },
+          {
+            "id": "speaker-position",
+            "box": {
+              "x": 140,
+              "y": 37,
+              "w": 36,
+              "h": 36
+            }
+          },
+          {
+            "id": "first-spoken-line",
+            "box": {
+              "x": 15,
+              "y": 34,
+              "w": 111,
+              "h": 42
+            }
+          },
+          {
+            "id": "consequential-sound",
+            "box": {
+              "x": 15,
+              "y": 88,
+              "w": 129,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "let-the-voice-hang",
+        "name": "Hang on the last spoken beat",
+        "why": "Hold the voice in an inset right-hand field. Start the opening at the broad left and return to that column for the sound that follows.",
+        "layers": [
+          {
+            "id": "speech-field",
+            "box": {
+              "x": 38,
+              "y": 27,
+              "w": 145,
+              "h": 57
+            }
+          },
+          {
+            "id": "position-rule",
+            "box": {
+              "x": 82,
+              "y": 37,
+              "w": 0.5,
+              "h": 36
+            }
+          },
+          {
+            "id": "opening-sound",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 125,
+              "h": 18
+            }
+          },
+          {
+            "id": "script-status",
+            "box": {
+              "x": 145,
+              "y": 8,
+              "w": 39,
+              "h": 13
+            }
+          },
+          {
+            "id": "speaker-position",
+            "box": {
+              "x": 45,
+              "y": 37,
+              "w": 32,
+              "h": 35
+            }
+          },
+          {
+            "id": "first-spoken-line",
+            "box": {
+              "x": 90,
+              "y": 32,
+              "w": 86,
+              "h": 46
+            }
+          },
+          {
+            "id": "consequential-sound",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 141,
+              "h": 17
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

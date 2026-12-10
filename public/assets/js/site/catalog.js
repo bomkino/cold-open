@@ -20,7 +20,8 @@ function slotNotes(layout) {
             const { minWords, maxWords, placeholder, example, caveat } = slot.teaching;
             const item = make('li');
             const budget = maxWords === minWords ? `${maxWords} ${maxWords === 1 ? 'word' : 'words'}` : `${minWords}–${maxWords} words`;
-            item.append(make('strong', undefined, `${placeholder} · ${budget}. `), `For example, “${example}” ${caveat}`);
+            const exampleText = /^[“"]/u.test(example) ? example : `“${example}”`;
+            item.append(make('strong', undefined, `${placeholder} · ${budget}. `), `For example, ${exampleText} ${caveat}`);
             notes.append(item);
         }
         details.append(notes);

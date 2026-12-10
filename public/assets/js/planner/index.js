@@ -218,6 +218,7 @@ export function planDeck(answers, blocks, layouts, options) {
     const lookup = new Map(blocks.map(block => [block.id, block]));
     const suppliedPages = new Set(blocks.map(({ beat }) => supplementalPages.get(beat) ?? beat));
     const focusedTreatment = layouts.some(({ family, beat, deckTypes }) => treatmentFamilies.has(family) && suppliedPages.has(beat) && deckTypes.includes(answers.deckType));
+    const goals = goalsFor(answers, blocks, options.recipe, genre, focusedTreatment, options.opening);
     const candidates = new Map();
     let pictureBudget = options.pictureBudget;
     const forBeat = (beat) => {
@@ -225,13 +226,17 @@ export function planDeck(answers, blocks, layouts, options) {
             candidates.set(beat, candidatesFor(beat, layouts, answers, options));
         return candidates.get(beat) ?? [];
     };
+    // Keep both supplied frames available when a later comparison can use them together.
+    const pairedGoal = pictureBudget !== undefined && pictureBudget >= 2 ? goals.find((goal) => sortCandidates(goal.beat, goal.pieces, forBeat(goal.beat).filter(({ master }) => master.tags.includes('paired-pictures')), genre, answers, options).some(({ pictureSlots, result }) => pictureSlots === 2 && !result.rest.length)) : undefined;
+    let reservedPictures = pairedGoal ? 2 : 0;
     function paginate(goal, firstOnly = false) {
         let pieces = goal.pieces;
         let beat = goal.beat;
         let reason = goal.reason;
         let continuation = false;
         do {
-            const pageOptions = { ...options, pictureBudget };
+            const pageBudget = pictureBudget === undefined ? undefined : Math.max(0, pictureBudget - reservedPictures);
+            const pageOptions = { ...options, pictureBudget: pageBudget };
             let exact = sortCandidates(beat, pieces, forBeat(beat), genre, answers, pageOptions);
             if ((!exact.length || (pieces.length && !exact[0].result.words)) && pieces.length && beat !== 'other-notes' && !firstOnly) {
                 const notePieces = retarget(pieces, 'other-notes', lookup);
@@ -257,7 +262,7 @@ export function planDeck(answers, blocks, layouts, options) {
             }
             const exactPage = pagePieces(pieces, winner.result.placements);
             const viable = sortCandidates(beat, exactPage, forBeat(beat), genre, answers, pageOptions);
-            const ranked = choicesFor(viable, genre, answers, pictureBudget);
+            const ranked = choicesFor(viable, genre, answers, pageBudget);
             const selected = ranked[0];
             const chosen = viable.find(candidate => candidate.layout.id === selected.layout.id) ?? winner;
             // Alternate layouts must hold these same pieces, so switching choices never moves copy onto another page.
@@ -275,7 +280,9 @@ export function planDeck(answers, blocks, layouts, options) {
         } while (pieces.length);
         return [];
     }
-    for (const goal of goalsFor(answers, blocks, options.recipe, genre, focusedTreatment, options.opening)) {
+    for (const goal of goals) {
+        if (goal === pairedGoal)
+            reservedPictures = 0;
         if (goal.beat !== 'one-sheet') {
             paginate(goal);
         }

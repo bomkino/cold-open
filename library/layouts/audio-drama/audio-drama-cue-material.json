@@ -1,0 +1,1024 @@
+{
+  "id": "audio-drama-cue-material",
+  "family": "audio-drama",
+  "name": "What the crew can record",
+  "beat": "audio-drama-cue-material",
+  "purpose": "Describe the audible target, how to get the source, what to build, and how to test the result.",
+  "rationale": {
+    "beat": "The crew can name the event, the practical source or plan, the constructed effect, and a check for the mix.",
+    "why_this_composition": "A broad target line introduces two equally legible production measures. The source status stays with the capture plan. The listening check sits on a color rail after both steps.",
+    "use_when": "Use when an audible effect depends on both a source and a specific treatment in the mix.",
+    "avoid_when": "Use a short sound note for a listening impression without a production plan.",
+    "pairs_with": [
+      "audio-drama-first-sound",
+      "audio-drama-episode-return",
+      "sound-from-two-places"
+    ],
+    "teaches": "Write the audible target first. State permission or recording status with the source and use a listening check someone can repeat.",
+    "precedent": [
+      "https://podcasters.apple.com/support/893-audio-requirements",
+      "https://www.w3.org/WAI/media/av/transcripts/",
+      "codex/ideas/treatment-families.md#audio-drama-treatment"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "audio-drama",
+    "copy-gated"
+  ],
+  "soul": "The maker can tell which sound to gather, what to do to it, and whether it still works when played back.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "listening-field",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 0,
+        "y": 88,
+        "w": 192,
+        "h": 20
+      }
+    },
+    {
+      "type": "shape",
+      "id": "capture-rule",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 8,
+        "y": 33,
+        "w": 0.5,
+        "h": 48
+      },
+      "intentionalGridBreak": "A five-pixel rule marks the reading edge without making a second field."
+    },
+    {
+      "type": "text",
+      "id": "target-sound",
+      "beat": "audio-drama-cue-material",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 159,
+        "h": 19
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 5,
+        "maxWords": 22,
+        "placeholder": "Describe the one audible event the crew needs to achieve.",
+        "example": "A second hollow click comes through the call before Keir speaks.",
+        "caveat": "Name the audible result and where the audience hears it."
+      }
+    },
+    {
+      "type": "text",
+      "id": "capture-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 18,
+        "y": 34,
+        "w": 65,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Capture",
+        "example": "Capture",
+        "caveat": "Put this label beside the source or capture plan."
+      }
+    },
+    {
+      "type": "text",
+      "id": "capture-plan",
+      "beat": "audio-capture-plan",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 18,
+        "y": 43,
+        "w": 73,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 24,
+        "placeholder": "Describe the real source or how you will record it.",
+        "example": "Record the booth catch from inside the room and then through the open hatch.",
+        "caveat": "State whether this is a plan or an existing recording."
+      }
+    },
+    {
+      "type": "text",
+      "id": "source-status",
+      "beat": "audio-source-status",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 18,
+        "y": 70,
+        "w": 73,
+        "h": 13
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 14,
+        "placeholder": "Name the source’s permission and recording status.",
+        "example": "Capture proposed. Permission pending.",
+        "caveat": "State what still needs permission or confirmation."
+      }
+    },
+    {
+      "type": "text",
+      "id": "build-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 105,
+        "y": 34,
+        "w": 76,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Build",
+        "example": "Build",
+        "caveat": "Put this label beside the part made for the mix."
+      }
+    },
+    {
+      "type": "text",
+      "id": "built-sound",
+      "beat": "audio-built-sound",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 105,
+        "y": 43,
+        "w": 76,
+        "h": 32
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 24,
+        "placeholder": "Describe the part of the sound you will build.",
+        "example": "Put only the second click through a narrow handset speaker.",
+        "caveat": "Name the treatment the crew can actually apply."
+      }
+    },
+    {
+      "type": "text",
+      "id": "check-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 95,
+        "w": 29,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Listen for",
+        "example": "Listen for",
+        "caveat": "Keep this label beside the playback check."
+      }
+    },
+    {
+      "type": "text",
+      "id": "listening-check",
+      "beat": "audio-listening-check",
+      "role": "body",
+      "color": "accent-ink",
+      "box": {
+        "x": 44,
+        "y": 90,
+        "w": 139,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "center",
+      "teaching": {
+        "minWords": 4,
+        "maxWords": 20,
+        "placeholder": "Tell the crew what must still be audible at playback.",
+        "example": "The second click should still read through a single small speaker.",
+        "caveat": "Use a reproducible listening condition."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Move the listening check as its own field. Keep the source status with the capture and the built effect separately labeled.",
+    "arrangements": [
+      {
+        "id": "check-at-the-right",
+        "name": "Finish at the right bench",
+        "why": "Read capture and build together before crossing into a high column reserved for playback.",
+        "layers": [
+          {
+            "id": "listening-field",
+            "box": {
+              "x": 137,
+              "y": 0,
+              "w": 55,
+              "h": 108
+            }
+          },
+          {
+            "id": "capture-rule",
+            "box": {
+              "x": 8,
+              "y": 33,
+              "w": 0.5,
+              "h": 61
+            }
+          },
+          {
+            "id": "target-sound",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 121,
+              "h": 20
+            }
+          },
+          {
+            "id": "capture-label",
+            "box": {
+              "x": 14,
+              "y": 33,
+              "w": 54,
+              "h": 5
+            }
+          },
+          {
+            "id": "capture-plan",
+            "box": {
+              "x": 14,
+              "y": 41,
+              "w": 54,
+              "h": 28
+            }
+          },
+          {
+            "id": "source-status",
+            "box": {
+              "x": 14,
+              "y": 74,
+              "w": 54,
+              "h": 20
+            }
+          },
+          {
+            "id": "build-label",
+            "box": {
+              "x": 74,
+              "y": 33,
+              "w": 54,
+              "h": 5
+            }
+          },
+          {
+            "id": "built-sound",
+            "box": {
+              "x": 74,
+              "y": 41,
+              "w": 54,
+              "h": 39
+            }
+          },
+          {
+            "id": "check-label",
+            "box": {
+              "x": 145,
+              "y": 27,
+              "w": 39,
+              "h": 6
+            }
+          },
+          {
+            "id": "listening-check",
+            "box": {
+              "x": 145,
+              "y": 37,
+              "w": 39,
+              "h": 61
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "record-then-build",
+        "name": "Move down the bench",
+        "why": "Read the source and status on the first bench, the built effect on the next, and the playback check at the foot.",
+        "layers": [
+          {
+            "id": "listening-field",
+            "box": {
+              "x": 0,
+              "y": 86,
+              "w": 192,
+              "h": 22
+            }
+          },
+          {
+            "id": "capture-rule",
+            "box": {
+              "x": 8,
+              "y": 28,
+              "w": 0.5,
+              "h": 54
+            }
+          },
+          {
+            "id": "target-sound",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 169,
+              "h": 19
+            }
+          },
+          {
+            "id": "capture-label",
+            "box": {
+              "x": 16,
+              "y": 28,
+              "w": 63,
+              "h": 5
+            }
+          },
+          {
+            "id": "capture-plan",
+            "box": {
+              "x": 16,
+              "y": 36,
+              "w": 96,
+              "h": 21
+            }
+          },
+          {
+            "id": "source-status",
+            "box": {
+              "x": 120,
+              "y": 35,
+              "w": 61,
+              "h": 21
+            }
+          },
+          {
+            "id": "build-label",
+            "box": {
+              "x": 16,
+              "y": 59,
+              "w": 72,
+              "h": 5
+            }
+          },
+          {
+            "id": "built-sound",
+            "box": {
+              "x": 16,
+              "y": 67,
+              "w": 160,
+              "h": 16
+            }
+          },
+          {
+            "id": "check-label",
+            "box": {
+              "x": 8,
+              "y": 94,
+              "w": 35,
+              "h": 5
+            }
+          },
+          {
+            "id": "listening-check",
+            "box": {
+              "x": 48,
+              "y": 89,
+              "w": 135,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "leave-an-open-left-edge",
+        "name": "Give the playback check a quiet edge",
+        "why": "Bring capture and build inside the page before reading the check from an inset field below.",
+        "layers": [
+          {
+            "id": "listening-field",
+            "box": {
+              "x": 28,
+              "y": 82,
+              "w": 156,
+              "h": 24
+            }
+          },
+          {
+            "id": "capture-rule",
+            "box": {
+              "x": 25,
+              "y": 31,
+              "w": 0.5,
+              "h": 46
+            }
+          },
+          {
+            "id": "target-sound",
+            "box": {
+              "x": 25,
+              "y": 7,
+              "w": 151,
+              "h": 20
+            }
+          },
+          {
+            "id": "capture-label",
+            "box": {
+              "x": 33,
+              "y": 31,
+              "w": 64,
+              "h": 5
+            }
+          },
+          {
+            "id": "capture-plan",
+            "box": {
+              "x": 33,
+              "y": 39,
+              "w": 64,
+              "h": 25
+            }
+          },
+          {
+            "id": "source-status",
+            "box": {
+              "x": 33,
+              "y": 68,
+              "w": 68,
+              "h": 12
+            }
+          },
+          {
+            "id": "build-label",
+            "box": {
+              "x": 108,
+              "y": 31,
+              "w": 68,
+              "h": 5
+            }
+          },
+          {
+            "id": "built-sound",
+            "box": {
+              "x": 108,
+              "y": 39,
+              "w": 68,
+              "h": 30
+            }
+          },
+          {
+            "id": "check-label",
+            "box": {
+              "x": 35,
+              "y": 90,
+              "w": 30,
+              "h": 5
+            }
+          },
+          {
+            "id": "listening-check",
+            "box": {
+              "x": 70,
+              "y": 85,
+              "w": 108,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "check-after-the-built-effect",
+        "name": "Put the check under the treatment",
+        "why": "Leave source and permission exposed on paper. Attach the playback check to the end of the built-sound column.",
+        "layers": [
+          {
+            "id": "listening-field",
+            "box": {
+              "x": 96,
+              "y": 75,
+              "w": 96,
+              "h": 33
+            }
+          },
+          {
+            "id": "capture-rule",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 0.5,
+              "h": 62
+            }
+          },
+          {
+            "id": "target-sound",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 158,
+              "h": 19
+            }
+          },
+          {
+            "id": "capture-label",
+            "box": {
+              "x": 16,
+              "y": 30,
+              "w": 67,
+              "h": 5
+            }
+          },
+          {
+            "id": "capture-plan",
+            "box": {
+              "x": 16,
+              "y": 38,
+              "w": 68,
+              "h": 27
+            }
+          },
+          {
+            "id": "source-status",
+            "box": {
+              "x": 16,
+              "y": 70,
+              "w": 69,
+              "h": 19
+            }
+          },
+          {
+            "id": "build-label",
+            "box": {
+              "x": 103,
+              "y": 30,
+              "w": 78,
+              "h": 5
+            }
+          },
+          {
+            "id": "built-sound",
+            "box": {
+              "x": 103,
+              "y": 38,
+              "w": 80,
+              "h": 29
+            }
+          },
+          {
+            "id": "check-label",
+            "box": {
+              "x": 103,
+              "y": 80,
+              "w": 44,
+              "h": 5
+            }
+          },
+          {
+            "id": "listening-check",
+            "box": {
+              "x": 103,
+              "y": 88,
+              "w": 80,
+              "h": 17
+            }
+          }
+        ]
+      },
+      {
+        "id": "give-capture-its-own-measure",
+        "name": "Read the recording plan first",
+        "why": "Give the source a wider column and align the built effect on a narrow far bench. Run the check underneath.",
+        "layers": [
+          {
+            "id": "listening-field",
+            "box": {
+              "x": 0,
+              "y": 84,
+              "w": 192,
+              "h": 24
+            }
+          },
+          {
+            "id": "capture-rule",
+            "box": {
+              "x": 8,
+              "y": 29,
+              "w": 0.5,
+              "h": 50
+            }
+          },
+          {
+            "id": "target-sound",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 155,
+              "h": 19
+            }
+          },
+          {
+            "id": "capture-label",
+            "box": {
+              "x": 16,
+              "y": 29,
+              "w": 89,
+              "h": 5
+            }
+          },
+          {
+            "id": "capture-plan",
+            "box": {
+              "x": 16,
+              "y": 37,
+              "w": 103,
+              "h": 23
+            }
+          },
+          {
+            "id": "source-status",
+            "box": {
+              "x": 16,
+              "y": 65,
+              "w": 103,
+              "h": 14
+            }
+          },
+          {
+            "id": "build-label",
+            "box": {
+              "x": 130,
+              "y": 29,
+              "w": 53,
+              "h": 5
+            }
+          },
+          {
+            "id": "built-sound",
+            "box": {
+              "x": 130,
+              "y": 37,
+              "w": 53,
+              "h": 41
+            }
+          },
+          {
+            "id": "check-label",
+            "box": {
+              "x": 8,
+              "y": 92,
+              "w": 34,
+              "h": 5
+            }
+          },
+          {
+            "id": "listening-check",
+            "box": {
+              "x": 45,
+              "y": 86,
+              "w": 139,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "make-the-check-first-in-the-margin",
+        "name": "Keep playback in the left margin",
+        "why": "Set the check apart in a left-hand field and place both production steps directly below the target on the right.",
+        "layers": [
+          {
+            "id": "listening-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 56,
+              "h": 108
+            }
+          },
+          {
+            "id": "capture-rule",
+            "box": {
+              "x": 64,
+              "y": 35,
+              "w": 0.5,
+              "h": 62
+            }
+          },
+          {
+            "id": "target-sound",
+            "box": {
+              "x": 65,
+              "y": 7,
+              "w": 118,
+              "h": 23
+            }
+          },
+          {
+            "id": "capture-label",
+            "box": {
+              "x": 71,
+              "y": 35,
+              "w": 52,
+              "h": 5
+            }
+          },
+          {
+            "id": "capture-plan",
+            "box": {
+              "x": 71,
+              "y": 43,
+              "w": 52,
+              "h": 32
+            }
+          },
+          {
+            "id": "source-status",
+            "box": {
+              "x": 71,
+              "y": 78,
+              "w": 52,
+              "h": 19
+            }
+          },
+          {
+            "id": "build-label",
+            "box": {
+              "x": 130,
+              "y": 35,
+              "w": 53,
+              "h": 5
+            }
+          },
+          {
+            "id": "built-sound",
+            "box": {
+              "x": 130,
+              "y": 43,
+              "w": 53,
+              "h": 44
+            }
+          },
+          {
+            "id": "check-label",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 41,
+              "h": 5
+            }
+          },
+          {
+            "id": "listening-check",
+            "box": {
+              "x": 8,
+              "y": 37,
+              "w": 40,
+              "h": 61
+            },
+            "anchor": "top"
+          }
+        ]
+      },
+      {
+        "id": "put-the-check-on-the-next-line",
+        "name": "Make space before listening back",
+        "why": "Leave an interval after the two production measures. Center the check on its own low horizontal rail.",
+        "layers": [
+          {
+            "id": "listening-field",
+            "box": {
+              "x": 13,
+              "y": 75,
+              "w": 166,
+              "h": 30
+            }
+          },
+          {
+            "id": "capture-rule",
+            "box": {
+              "x": 16,
+              "y": 27,
+              "w": 0.5,
+              "h": 37
+            }
+          },
+          {
+            "id": "target-sound",
+            "box": {
+              "x": 16,
+              "y": 5,
+              "w": 153,
+              "h": 19
+            }
+          },
+          {
+            "id": "capture-label",
+            "box": {
+              "x": 23,
+              "y": 27,
+              "w": 66,
+              "h": 5
+            }
+          },
+          {
+            "id": "capture-plan",
+            "box": {
+              "x": 23,
+              "y": 35,
+              "w": 67,
+              "h": 20
+            }
+          },
+          {
+            "id": "source-status",
+            "box": {
+              "x": 23,
+              "y": 58,
+              "w": 68,
+              "h": 14
+            }
+          },
+          {
+            "id": "build-label",
+            "box": {
+              "x": 102,
+              "y": 27,
+              "w": 68,
+              "h": 5
+            }
+          },
+          {
+            "id": "built-sound",
+            "box": {
+              "x": 102,
+              "y": 35,
+              "w": 72,
+              "h": 27
+            }
+          },
+          {
+            "id": "check-label",
+            "box": {
+              "x": 23,
+              "y": 81,
+              "w": 47,
+              "h": 5
+            }
+          },
+          {
+            "id": "listening-check",
+            "box": {
+              "x": 23,
+              "y": 91,
+              "w": 143,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-shifts-one-playback",
+        "name": "Join the check to the source side",
+        "why": "Keep the built effect separate on the right and let the playback check return to the left at the end.",
+        "layers": [
+          {
+            "id": "listening-field",
+            "box": {
+              "x": 0,
+              "y": 77,
+              "w": 111,
+              "h": 31
+            }
+          },
+          {
+            "id": "capture-rule",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 0.5,
+              "h": 35
+            }
+          },
+          {
+            "id": "target-sound",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 158,
+              "h": 20
+            }
+          },
+          {
+            "id": "capture-label",
+            "box": {
+              "x": 15,
+              "y": 32,
+              "w": 86,
+              "h": 5
+            }
+          },
+          {
+            "id": "capture-plan",
+            "box": {
+              "x": 15,
+              "y": 40,
+              "w": 86,
+              "h": 20
+            }
+          },
+          {
+            "id": "source-status",
+            "box": {
+              "x": 15,
+              "y": 63,
+              "w": 87,
+              "h": 11
+            }
+          },
+          {
+            "id": "build-label",
+            "box": {
+              "x": 123,
+              "y": 32,
+              "w": 58,
+              "h": 5
+            }
+          },
+          {
+            "id": "built-sound",
+            "box": {
+              "x": 123,
+              "y": 40,
+              "w": 60,
+              "h": 55
+            }
+          },
+          {
+            "id": "check-label",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 44,
+              "h": 5
+            }
+          },
+          {
+            "id": "listening-check",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 93,
+              "h": 17
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

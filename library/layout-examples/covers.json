@@ -184,7 +184,7 @@
     "sample": "carbon-season",
     "copy": {
       "item-source": {
-        "block": "raw-cover-record"
+        "text": "Illustrative carbon-transfer study for Larkreach, 1977"
       },
       "film-title": {
         "block": "cover"

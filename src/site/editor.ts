@@ -216,7 +216,8 @@ function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePictur
   const copy = option?.copy ?? page.copy;
   const proof = sampleId ? catalog.sampleDesigns[sampleId]?.pages[page.beat] : undefined;
   const slots = samplePictureSlots(layout, proof, copy);
-  const attachments = sampleArt ? assignSampleArt(layout, available, { slots, used: next.used }) : pictureAssignments(layout, available);
+  const matchApertures = sampleArt || layout.tags.includes('paired-pictures');
+  const attachments = matchApertures ? assignSampleArt(layout, available, { slots, used: next.used }) : pictureAssignments(layout, available);
   for (const picture of Object.values(attachments)) {
     if (!sampleArt || !picture.standIn) next.used.add(picture.src);
     if (picture.standIn) continue;

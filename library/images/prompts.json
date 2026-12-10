@@ -7083,6 +7083,30 @@
       "fallbackAsset": "next-window-permit-piano",
       "prompt": "One original fictional landscape still at native 1.66:1, 1600 pixels or wider. From another angle on the fictional permit counter, an upright piano and metal intake trays crowd a brass-framed opening. Keep the working light cool and neutral on paper, clothes and skin. Local color in the brass and the actual wood. No readable marks, brands, borders or identifiable people.",
       "notes": "Illustrative view of the fictional counter. Match the reference landmark while allowing a different camera position."
+    },
+    {
+      "id": "master-commercial-placement-two-frames-horizontal-frame",
+      "film": "the-second-first-course",
+      "beat": "commercial-placement",
+      "ratio": 1.7777777777777777,
+      "layout": "commercial-placement-two-frames",
+      "slot": "horizontal-frame",
+      "use": "master",
+      "fallbackAsset": "commission-commercial-latch-wide",
+      "prompt": "One original fictional film-treatment studio still from a practical concept test, no lettering. An unbranded charcoal molded hard case with a small matte stainless flip latch rests flat on a well-used neutral brushed-steel service-kitchen workbench. A bolted rectangular gray bench stop is physically flush against the case corner, visible to the right of the latch. One adult's plain pale gray work-shirt cuff enters and a single normal hand starts lifting the latch with the side of their thumb. Photograph the exact instant when the empty case stays seated on the workbench and the catch has just started to rise. The frame clearly contains all three relevant details: the thumb, complete hinge and latch, and the rigid bench stop touching the case. Fifty millimeter lens at bench height, real marks in the steel, one ordinary cool window on the left. Neutral white seam highlights, natural skin, medium cool deep gray shadows. No global yellow, orange or teal color wash. Fine low-contrast texture, nothing dazzling or slick. No second hand, people elsewhere, eyes, tattoo, logo, text, graphic labels, frame border or panel. Native landscape 16:9, at least 1600 pixels wide. Seat the latch at the center with the bench edge extending left and right. The open side of the bench still shows the stop contact on the right. Both the hand and the hinge are well within the middle half of the photo. Give the bench context and keep the complete contacting edges visible.",
+      "notes": "A fictional illustrative framing study. Preserve the visible bench stop and whole latch."
+    },
+    {
+      "id": "master-commercial-placement-two-frames-vertical-frame",
+      "film": "the-second-first-course",
+      "beat": "commercial-placement",
+      "ratio": 0.5625,
+      "layout": "commercial-placement-two-frames",
+      "slot": "vertical-frame",
+      "use": "master",
+      "fallbackAsset": "commission-commercial-latch-upright",
+      "prompt": "One original fictional film-treatment studio still from a practical concept test, no lettering. An unbranded charcoal molded hard case with a small matte stainless flip latch rests flat on a well-used neutral brushed-steel service-kitchen workbench. A bolted rectangular gray bench stop is physically flush against the case corner, visible to the right of the latch. One adult's plain pale gray work-shirt cuff enters and a single normal hand starts lifting the latch with the side of their thumb. Photograph the exact instant when the empty case stays seated on the workbench and the catch has just started to rise. The frame clearly contains all three relevant details: the thumb, complete hinge and latch, and the rigid bench stop touching the case. Fifty millimeter lens at bench height, real marks in the steel, one ordinary cool window on the left. Neutral white seam highlights, natural skin, medium cool deep gray shadows. No global yellow, orange or teal color wash. Fine low-contrast texture, nothing dazzling or slick. No second hand, people elsewhere, eyes, tattoo, logo, text, graphic labels, frame border or panel. Native vertical 9:16, at least 1600 pixels tall. The thumb, hinge, and bench stop share a level just below the center of the portrait. Move close enough to emphasize the latch but leave generous room on both sides of the three points, with steel bench below and the ordinary darker corner of the kitchen up top. Hands and props should be convincing at native size.",
+      "notes": "A fictional illustrative framing study. Preserve the visible bench stop and whole latch."
     }
   ]
 }

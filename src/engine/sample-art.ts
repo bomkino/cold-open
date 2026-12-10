@@ -42,7 +42,7 @@ export function samplePictureSlots(layout: Layout, design: SamplePageArt | undef
   return cue ? { ...design.pictures, ...cue.pictures } : design.pictures;
 }
 
-/** Choose fictional sample art. Uploaded pictures keep the filmmaker's file order. */
+/** Choose art by its recorded slot and beat, then by the frame aperture. */
 export function assignSampleArt<T extends SamplePicture>(
   layout: Layout,
   pictures: readonly T[],

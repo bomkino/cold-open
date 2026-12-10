@@ -37,7 +37,7 @@
     "source-needed",
     "archive"
   ],
-  "soul": "The title starts where a first register entry might begin, while the real artifact stays whole and unmarked.",
+  "soul": "The title starts where a register entry would begin. The pictured object stays whole, with no type over it.",
   "background": "paper",
   "layers": [
     {
@@ -77,7 +77,7 @@
         "minWords": 2,
         "maxWords": 14,
         "placeholder": "Identify the object and source",
-        "example": "Maintenance log kept by the night crew",
+        "example": "Illustrative carbon-transfer study for Larkreach, 1977",
         "caveat": "Identify a recreation as such. Use a supplied credit or permission status when it matters."
       }
     },

@@ -32,9 +32,15 @@ Use **Recurring room** and **Recurring room picture source** to name a shared pl
 
 Choose Lookbook or Proof of concept for a music-video treatment. The deck opens with the introduction you supply, then continues with your treatment pages. Use **Refrain track version**, **First refrain**, **Repeated refrain**, and **Refrain change** for a picture that returns. Use **Edit track version**, **Sound before cut**, **Picture held**, **Release cue**, and **Next picture** to describe an edit. Use **Playback track version**, **Playback cue**, **Performer action**, and **Camera condition** for a rehearsal. Add **Alternate take** when you have a second approach.
 
+The same formats accept other treatments. Each page needs the material and its supplied status. In a commercial treatment, use **Claim wording**, **Claim status**, **Demonstration condition**, and **Demonstration action** to keep the claim beside its test. Use **Placement source**, **Horizontal action**, **Vertical action**, **Readable super**, and **Crop decision** for a framing comparison. The deck can reserve two uploads for that page and match them to the wide and upright frames by shape. With fewer uploads, the comparison can read as a text plan. For the edit, use **Draft line**, **Approval status**, **Approval requirement**, **Fallback line**, and **Delivery instruction**.
+
+For audio drama, use **Opening sound**, **Audio script status**, **Speaker and position**, **First spoken line**, and **Consequential sound** to keep a written cue and the spoken line together. For the recording, use **Target sound**, **Capture plan**, **Built sound**, **Sound source status**, and **Listening check**. **Recurring sound**, **Episode cue status**, **Episode variation**, and **Outgoing sound** trace a cue through an episode.
+
+For a game pitch, use **Player action**, **Interaction status**, **Immediate response**, and **Later consequence**. Give a branch **Shared situation**, **Branch status**, **Left choice**, **Right choice**, **Rejoin event**, and **Persistent effect**. On a page about a changing place, use **Earlier world state**, **Later world state**, **Evidence status**, **State trigger**, and **Persistence scope**. Describe a change the player can recognize.
+
 For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. A continuous **Comparisons** passage can stay in one reading field.
 
-Each choice and recipe page gives a reason. The current data contains 148 Copy In rules, 129 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 195 Copy In rules, 129 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

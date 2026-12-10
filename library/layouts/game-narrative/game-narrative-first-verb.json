@@ -1,0 +1,646 @@
+{
+  "id": "game-narrative-first-verb",
+  "family": "game-narrative",
+  "name": "The player’s first action",
+  "beat": "game-narrative-first-verb",
+  "purpose": "Lead with one player verb and show its immediate response and later consequence.",
+  "rationale": {
+    "beat": "One action gives the reader a concrete entry into the game.",
+    "why_this_composition": "The action starts high. The immediate response moves to a second reading edge. A lower field gives the later observation its own place.",
+    "use_when": "Use when the same supplied action has a response the player can observe and a consequence they can recognize later.",
+    "avoid_when": "Use the rejoin page when two different choices lead to the same event.",
+    "pairs_with": [
+      "game-narrative-rejoin",
+      "game-narrative-world-state"
+    ],
+    "teaches": "Give the action, immediate response, later consequence, and source status in the writer’s words.",
+    "precedent": [
+      "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
+      "https://docs.yarnspinner.dev/write-yarn-scripts/scripting-fundamentals/logic-and-variables"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "game-narrative",
+    "copy-gated"
+  ],
+  "soul": "The first action leaves the bench empty. The consequence comes back as another person deciding to wait.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "later-field",
+      "box": {
+        "x": 86,
+        "y": 73,
+        "w": 106,
+        "h": 35
+      },
+      "color": "accent",
+      "shape": "rect"
+    },
+    {
+      "type": "text",
+      "id": "interaction-status",
+      "beat": "game-interaction-status",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 96,
+        "h": 7
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 2,
+        "maxWords": 12,
+        "placeholder": "State the interaction’s status.",
+        "example": "Proposed interaction",
+        "caveat": "Use the maker’s exact status. Identify the build if the interaction is playable."
+      }
+    },
+    {
+      "type": "text",
+      "id": "interaction-reference",
+      "beat": "game-interaction-reference",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 109,
+        "y": 8,
+        "w": 75,
+        "h": 8
+      },
+      "align": "right",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 10,
+        "placeholder": "Supply an interaction reference.",
+        "example": "Boarding interaction, paper draft",
+        "caveat": "Leave this empty if there is no supplied source. Use the actual document, version, or build name."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "type": "text",
+      "id": "player-action",
+      "beat": "game-narrative-first-verb",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 18,
+        "w": 111,
+        "h": 23
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 12,
+        "placeholder": "Open with one action the player can take.",
+        "example": "Keep the bench seat free.",
+        "caveat": "Use a verb the player can carry out. Keep proposed controls in the maker’s terms."
+      }
+    },
+    {
+      "type": "text",
+      "id": "response-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 52,
+        "y": 44,
+        "w": 89,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Immediate response",
+        "example": "Immediate response",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "immediate-response",
+      "beat": "game-immediate-response",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 52,
+        "y": 50,
+        "w": 103,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 5,
+        "maxWords": 22,
+        "placeholder": "Describe what the player can observe immediately.",
+        "example": "The traveler with the insulated bag can sit when the ferry boards.",
+        "caveat": "Give a visible or audible result. Use timing only if the source supplies it."
+      }
+    },
+    {
+      "type": "text",
+      "id": "consequence-label",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "accent-ink",
+      "box": {
+        "x": 94,
+        "y": 77,
+        "w": 90,
+        "h": 5
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Later consequence",
+        "example": "Later consequence",
+        "caveat": "Use a short label that identifies what the supplied passage describes."
+      }
+    },
+    {
+      "type": "text",
+      "id": "later-consequence",
+      "beat": "game-later-consequence",
+      "role": "body",
+      "color": "accent-ink",
+      "box": {
+        "x": 94,
+        "y": 83,
+        "w": 76,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 6,
+        "maxWords": 25,
+        "placeholder": "Give one consequence beyond the immediate response.",
+        "example": "At the other landing the traveler waits with you instead of going straight to the steps.",
+        "caveat": "Describe a later observation or choice the player can recognize."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the action first, then the immediate response, then the later consequence. The distance between them gives no clock.",
+    "arrangements": [
+      {
+        "id": "three-turns",
+        "name": "Three actions across a descent",
+        "why": "Let the immediate response take a separate reading edge before the later effect reaches the far side.",
+        "layers": [
+          {
+            "id": "player-action",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 60,
+              "h": 40
+            }
+          },
+          {
+            "id": "response-label",
+            "box": {
+              "x": 73,
+              "y": 31,
+              "w": 54,
+              "h": 5
+            }
+          },
+          {
+            "id": "immediate-response",
+            "box": {
+              "x": 73,
+              "y": 37,
+              "w": 54,
+              "h": 34
+            }
+          },
+          {
+            "id": "later-field",
+            "box": {
+              "x": 133,
+              "y": 44,
+              "w": 59,
+              "h": 64
+            }
+          },
+          {
+            "id": "consequence-label",
+            "box": {
+              "x": 139,
+              "y": 49,
+              "w": 45,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-consequence",
+            "box": {
+              "x": 139,
+              "y": 56,
+              "w": 45,
+              "h": 47
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-spine",
+        "name": "One leading edge",
+        "why": "Follow the verb and the first response on one edge before the later outcome opens out below.",
+        "layers": [
+          {
+            "id": "player-action",
+            "box": {
+              "x": 8,
+              "y": 17,
+              "w": 131,
+              "h": 24
+            }
+          },
+          {
+            "id": "response-label",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 110,
+              "h": 5
+            }
+          },
+          {
+            "id": "immediate-response",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 110,
+              "h": 23
+            }
+          },
+          {
+            "id": "later-field",
+            "box": {
+              "x": 0,
+              "y": 74,
+              "w": 148,
+              "h": 34
+            }
+          },
+          {
+            "id": "consequence-label",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 132,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-consequence",
+            "box": {
+              "x": 8,
+              "y": 84,
+              "w": 132,
+              "h": 21
+            }
+          }
+        ]
+      },
+      {
+        "id": "wait-across-the-page",
+        "name": "The consequence enters across the page",
+        "why": "Read the verb and what it does on the left, then cross the space to the later result.",
+        "layers": [
+          {
+            "id": "player-action",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 117,
+              "h": 21
+            }
+          },
+          {
+            "id": "response-label",
+            "box": {
+              "x": 8,
+              "y": 47,
+              "w": 77,
+              "h": 5
+            }
+          },
+          {
+            "id": "immediate-response",
+            "box": {
+              "x": 8,
+              "y": 53,
+              "w": 77,
+              "h": 37
+            }
+          },
+          {
+            "id": "later-field",
+            "box": {
+              "x": 100,
+              "y": 55,
+              "w": 84,
+              "h": 53
+            }
+          },
+          {
+            "id": "consequence-label",
+            "box": {
+              "x": 108,
+              "y": 61,
+              "w": 76,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-consequence",
+            "box": {
+              "x": 108,
+              "y": 68,
+              "w": 76,
+              "h": 35
+            }
+          }
+        ]
+      },
+      {
+        "id": "consequence-at-the-foot",
+        "name": "The later event at the foot",
+        "why": "Keep the action and response above one full-width consequence with room to address the whole room.",
+        "layers": [
+          {
+            "id": "player-action",
+            "box": {
+              "x": 8,
+              "y": 16,
+              "w": 110,
+              "h": 24
+            }
+          },
+          {
+            "id": "response-label",
+            "box": {
+              "x": 75,
+              "y": 43,
+              "w": 104,
+              "h": 5
+            }
+          },
+          {
+            "id": "immediate-response",
+            "box": {
+              "x": 75,
+              "y": 49,
+              "w": 104,
+              "h": 25
+            }
+          },
+          {
+            "id": "later-field",
+            "box": {
+              "x": 0,
+              "y": 78,
+              "w": 192,
+              "h": 30
+            }
+          },
+          {
+            "id": "consequence-label",
+            "box": {
+              "x": 8,
+              "y": 81,
+              "w": 176,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-consequence",
+            "box": {
+              "x": 8,
+              "y": 87,
+              "w": 176,
+              "h": 18
+            }
+          }
+        ]
+      },
+      {
+        "id": "three-inset-starts",
+        "name": "Three inset reading starts",
+        "why": "Give the verb a large opening measure and let the response and consequence each start a little farther in.",
+        "layers": [
+          {
+            "id": "interaction-status",
+            "box": {
+              "x": 20,
+              "y": 8,
+              "w": 85,
+              "h": 7
+            }
+          },
+          {
+            "id": "player-action",
+            "box": {
+              "x": 20,
+              "y": 19,
+              "w": 118,
+              "h": 24
+            }
+          },
+          {
+            "id": "response-label",
+            "box": {
+              "x": 65,
+              "y": 46,
+              "w": 99,
+              "h": 5
+            }
+          },
+          {
+            "id": "immediate-response",
+            "box": {
+              "x": 65,
+              "y": 52,
+              "w": 99,
+              "h": 23
+            }
+          },
+          {
+            "id": "later-field",
+            "box": {
+              "x": 103,
+              "y": 76,
+              "w": 81,
+              "h": 30
+            }
+          },
+          {
+            "id": "consequence-label",
+            "box": {
+              "x": 109,
+              "y": 80,
+              "w": 69,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-consequence",
+            "box": {
+              "x": 109,
+              "y": 86,
+              "w": 69,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "short-return-field",
+        "name": "The later turn in a short field",
+        "why": "Keep the setup close to the title. Put the later outcome lower in a left-led field when it has more to say.",
+        "layers": [
+          {
+            "id": "player-action",
+            "box": {
+              "x": 31,
+              "y": 16,
+              "w": 125,
+              "h": 23
+            }
+          },
+          {
+            "id": "response-label",
+            "box": {
+              "x": 52,
+              "y": 43,
+              "w": 113,
+              "h": 5
+            }
+          },
+          {
+            "id": "immediate-response",
+            "box": {
+              "x": 52,
+              "y": 49,
+              "w": 113,
+              "h": 19
+            }
+          },
+          {
+            "id": "later-field",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 115,
+              "h": 36
+            }
+          },
+          {
+            "id": "consequence-label",
+            "box": {
+              "x": 15,
+              "y": 73,
+              "w": 101,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-consequence",
+            "box": {
+              "x": 15,
+              "y": 79,
+              "w": 101,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "wide-action-small-reply",
+        "name": "A wide first action",
+        "why": "Let the short instruction lead across the page. Give the first response and the later effect their own places below.",
+        "layers": [
+          {
+            "id": "player-action",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 176,
+              "h": 22
+            }
+          },
+          {
+            "id": "response-label",
+            "box": {
+              "x": 13,
+              "y": 49,
+              "w": 81,
+              "h": 5
+            }
+          },
+          {
+            "id": "immediate-response",
+            "box": {
+              "x": 13,
+              "y": 55,
+              "w": 81,
+              "h": 33
+            }
+          },
+          {
+            "id": "later-field",
+            "box": {
+              "x": 104,
+              "y": 60,
+              "w": 80,
+              "h": 46
+            }
+          },
+          {
+            "id": "consequence-label",
+            "box": {
+              "x": 112,
+              "y": 64,
+              "w": 64,
+              "h": 5
+            }
+          },
+          {
+            "id": "later-consequence",
+            "box": {
+              "x": 112,
+              "y": 71,
+              "w": 64,
+              "h": 32
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

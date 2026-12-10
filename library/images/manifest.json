@@ -5646,5 +5646,37 @@
     "source": "https://raw.githubusercontent.com/bomkino/cold-open/refs/heads/codex/overnight-1/library/images/juniper-and-the-weather-wardrobe/commission-juniper-backlit-edge-study.jpg",
     "date": "2026-12-09",
     "kind": "generated, fictional"
+  },
+  {
+    "id": "commission-commercial-latch-wide",
+    "film": "the-second-first-course",
+    "beat": "commercial-placement",
+    "alt": "A thumb touches the latch on an unloaded charcoal case beside a bolted bench stop in the wide study.",
+    "prompt": "One original fictional film-treatment studio still from a practical concept test, no lettering. An unbranded charcoal molded hard case with a small matte stainless flip latch rests flat on a well-used neutral brushed-steel service-kitchen workbench. A bolted rectangular gray bench stop is physically flush against the case corner, visible to the right of the latch. One adult's plain pale gray work-shirt cuff enters and a single normal hand starts lifting the latch with the side of their thumb. Photograph the exact instant when the empty case stays seated on the workbench and the catch has just started to rise. The frame clearly contains all three relevant details: the thumb, complete hinge and latch, and the rigid bench stop touching the case. Fifty millimeter lens at bench height, real marks in the steel, one ordinary cool window on the left. Neutral white seam highlights, natural skin, medium cool deep gray shadows. No global yellow, orange or teal color wash. Fine low-contrast texture, nothing dazzling or slick. No second hand, people elsewhere, eyes, tattoo, logo, text, graphic labels, frame border or panel. Native landscape 16:9, at least 1600 pixels wide. Seat the latch at the center with the bench edge extending left and right. The open side of the bench still shows the stop contact on the right. Both the hand and the hinge are well within the middle half of the photo. Give the bench context and keep the complete contacting edges visible.",
+    "file": "library/images/the-second-first-course/commission-commercial-latch-wide.jpg",
+    "width": 1672,
+    "height": 941,
+    "license": "CC0-1.0",
+    "tool": "OpenAI ImageGen",
+    "sha256": "e52a1a7ab41fe15298630ce165316f05d29c566fb5bad429236f6578029a410d",
+    "source": "https://raw.githubusercontent.com/bomkino/cold-open/refs/heads/codex/overnight-1/library/images/the-second-first-course/commission-commercial-latch-wide.jpg",
+    "date": "2026-12-10",
+    "kind": "generated, fictional"
+  },
+  {
+    "id": "commission-commercial-latch-upright",
+    "film": "the-second-first-course",
+    "beat": "commercial-placement",
+    "alt": "The upright study keeps the thumb, raised catch and bolted bench stop visible against brushed steel.",
+    "prompt": "One original fictional film-treatment studio still from a practical concept test, no lettering. An unbranded charcoal molded hard case with a small matte stainless flip latch rests flat on a well-used neutral brushed-steel service-kitchen workbench. A bolted rectangular gray bench stop is physically flush against the case corner, visible to the right of the latch. One adult's plain pale gray work-shirt cuff enters and a single normal hand starts lifting the latch with the side of their thumb. Photograph the exact instant when the empty case stays seated on the workbench and the catch has just started to rise. The frame clearly contains all three relevant details: the thumb, complete hinge and latch, and the rigid bench stop touching the case. Fifty millimeter lens at bench height, real marks in the steel, one ordinary cool window on the left. Neutral white seam highlights, natural skin, medium cool deep gray shadows. No global yellow, orange or teal color wash. Fine low-contrast texture, nothing dazzling or slick. No second hand, people elsewhere, eyes, tattoo, logo, text, graphic labels, frame border or panel. Native vertical 9:16, at least 1600 pixels tall. The thumb, hinge, and bench stop share a level just below the center of the portrait. Move close enough to emphasize the latch but leave generous room on both sides of the three points, with steel bench below and the ordinary darker corner of the kitchen up top. Hands and props should be convincing at native size.",
+    "file": "library/images/the-second-first-course/commission-commercial-latch-upright.jpg",
+    "width": 941,
+    "height": 1672,
+    "license": "CC0-1.0",
+    "tool": "OpenAI ImageGen",
+    "sha256": "bb62592c019d31d2ffd046645a9595bdc112d04b57ac487691c252ce76a9c197",
+    "source": "https://raw.githubusercontent.com/bomkino/cold-open/refs/heads/codex/overnight-1/library/images/the-second-first-course/commission-commercial-latch-upright.jpg",
+    "date": "2026-12-10",
+    "kind": "generated, fictional"
   }
 ]

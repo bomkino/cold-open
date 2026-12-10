@@ -1,9 +1,9 @@
 {
-  "masters": 190,
-  "proposed": 9450,
-  "kept": 1544,
-  "rejected": 7906,
-  "typesChecked": 1882149,
+  "masters": 200,
+  "proposed": 9526,
+  "kept": 1650,
+  "rejected": 7876,
+  "typesChecked": 1900282,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -241,6 +241,282 @@
       "rejected": [
         {
           "id": "turnaround-state.o-read-the-change-between-the-poses",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "audio-drama-cue-material",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "audio-drama-cue-material.o-give-capture-its-own-measure",
+          "score": 103.61
+        },
+        {
+          "id": "audio-drama-cue-material.o-record-then-build",
+          "score": 103.57
+        },
+        {
+          "id": "audio-drama-cue-material.o-two-shifts-one-playback",
+          "score": 102.53
+        },
+        {
+          "id": "audio-drama-cue-material.o-check-after-the-built-effect",
+          "score": 101.39
+        },
+        {
+          "id": "audio-drama-cue-material.o-make-the-check-first-in-the-margin",
+          "score": 100.87
+        },
+        {
+          "id": "audio-drama-cue-material.o-check-at-the-right",
+          "score": 100.31
+        },
+        {
+          "id": "audio-drama-cue-material.o-put-the-check-on-the-next-line",
+          "score": 99.55
+        }
+      ],
+      "rejected": [
+        {
+          "id": "audio-drama-cue-material.o-leave-an-open-left-edge",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "audio-drama-episode-return",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "audio-drama-episode-return.o-bring-the-pattern-back-at-the-right",
+          "score": 97.92
+        },
+        {
+          "id": "audio-drama-episode-return.o-let-the-change-fill-the-middle",
+          "score": 97.73
+        },
+        {
+          "id": "audio-drama-episode-return.o-bring-the-change-forward",
+          "score": 97.55
+        },
+        {
+          "id": "audio-drama-episode-return.o-keep-an-open-lower-margin",
+          "score": 96.35
+        },
+        {
+          "id": "audio-drama-episode-return.o-step-toward-the-new-sound",
+          "score": 96.25
+        },
+        {
+          "id": "audio-drama-episode-return.o-listen-across-the-cut",
+          "score": 96.24
+        },
+        {
+          "id": "audio-drama-episode-return.o-return-to-the-outer-edge",
+          "score": 96.15
+        }
+      ],
+      "rejected": [
+        {
+          "id": "audio-drama-episode-return.o-leave-room-before-the-close",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "audio-drama-first-sound",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "audio-drama-first-sound.o-listen-through-the-rail",
+          "score": 102.64
+        },
+        {
+          "id": "audio-drama-first-sound.o-let-the-voice-hang",
+          "score": 101.89
+        },
+        {
+          "id": "audio-drama-first-sound.o-wait-low-for-the-line",
+          "score": 101.49
+        },
+        {
+          "id": "audio-drama-first-sound.o-listen-close-to-the-microphone",
+          "score": 101.43
+        },
+        {
+          "id": "audio-drama-first-sound.o-leave-the-later-sound-outside",
+          "score": 100.27
+        },
+        {
+          "id": "audio-drama-first-sound.o-inset-the-microphone",
+          "score": 99.72
+        },
+        {
+          "id": "audio-drama-first-sound.o-name-the-position-before-speaking",
+          "score": 99.23
+        }
+      ],
+      "rejected": [
+        {
+          "id": "audio-drama-first-sound.o-enter-the-voice-late",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "commercial-claim-and-action",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "commercial-claim-and-action.o-line-and-test-across-the-gap",
+          "score": 105.37
+        },
+        {
+          "id": "commercial-claim-and-action.o-on-the-same-reading-edge",
+          "score": 101.12
+        },
+        {
+          "id": "commercial-claim-and-action.o-claim-across-from-the-act",
+          "score": 101.08
+        },
+        {
+          "id": "commercial-claim-and-action.o-condition-carries-through",
+          "score": 100.26
+        },
+        {
+          "id": "commercial-claim-and-action.o-low-plan-beside-source",
+          "score": 99.9
+        },
+        {
+          "id": "commercial-claim-and-action.o-letter-over-the-bench",
+          "score": 99.56
+        },
+        {
+          "id": "commercial-claim-and-action.o-status-at-the-top-of-the-group",
+          "score": 98.75
+        }
+      ],
+      "rejected": [
+        {
+          "id": "commercial-claim-and-action.o-statement-in-an-inset-field",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "commercial-placement-pair",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "commercial-placement-pair.o-registered-at-the-top",
+          "score": 99.19
+        },
+        {
+          "id": "commercial-placement-pair.o-portrait-near-the-start",
+          "score": 98.91
+        },
+        {
+          "id": "commercial-placement-pair.o-both-frames-to-the-right",
+          "score": 98.62
+        },
+        {
+          "id": "commercial-placement-pair.o-apertures-across-the-page",
+          "score": 98.35
+        },
+        {
+          "id": "commercial-placement-pair.o-paired-at-the-bottom",
+          "score": 97.83
+        },
+        {
+          "id": "commercial-placement-pair.o-small-pair-with-an-open-margin",
+          "score": 97.51
+        },
+        {
+          "id": "commercial-placement-pair.o-two-windows-and-a-low-super",
+          "score": 97.33
+        }
+      ],
+      "rejected": [
+        {
+          "id": "commercial-placement-pair.o-wide-and-close",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "commercial-placement-two-frames",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "commercial-placement-two-frames.o-narrow-before-portrait",
+          "score": 118.12
+        },
+        {
+          "id": "commercial-placement-two-frames.o-state-the-crop-first",
+          "score": 118.12
+        },
+        {
+          "id": "commercial-placement-two-frames.o-action-under-both",
+          "score": 117.12
+        },
+        {
+          "id": "commercial-placement-two-frames.o-full-views-before-copy",
+          "score": 116
+        },
+        {
+          "id": "commercial-placement-two-frames.o-wording-on-first-edge",
+          "score": 115.66
+        },
+        {
+          "id": "commercial-placement-two-frames.o-inset-editions",
+          "score": 114.4
+        }
+      ],
+      "rejected": [
+        {
+          "id": "commercial-placement-two-frames.o-full-width-and-upright",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "commercial-release-handoff",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "commercial-release-handoff.o-fallback-held-close",
+          "score": 104.47
+        },
+        {
+          "id": "commercial-release-handoff.o-the-two-lines-under-the-status",
+          "score": 103.85
+        },
+        {
+          "id": "commercial-release-handoff.o-review-across-from-the-draft",
+          "score": 103.04
+        },
+        {
+          "id": "commercial-release-handoff.o-the-review-cut-at-the-foot",
+          "score": 102.38
+        },
+        {
+          "id": "commercial-release-handoff.o-fallback-below-an-outside-mark",
+          "score": 102.19
+        },
+        {
+          "id": "commercial-release-handoff.o-two-lines-two-instructions",
+          "score": 101.85
+        },
+        {
+          "id": "commercial-release-handoff.o-review-cut-as-the-exit",
+          "score": 101.61
+        }
+      ],
+      "rejected": [
+        {
+          "id": "commercial-release-handoff.o-release-status-at-the-inset",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -10478,6 +10754,114 @@
       ]
     },
     {
+      "master": "game-narrative-first-verb",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "game-narrative-first-verb.o-consequence-at-the-foot",
+          "score": 102.3
+        },
+        {
+          "id": "game-narrative-first-verb.o-wide-action-small-reply",
+          "score": 101.57
+        },
+        {
+          "id": "game-narrative-first-verb.o-wait-across-the-page",
+          "score": 99.72
+        },
+        {
+          "id": "game-narrative-first-verb.o-short-return-field",
+          "score": 99.56
+        },
+        {
+          "id": "game-narrative-first-verb.o-one-spine",
+          "score": 98.77
+        },
+        {
+          "id": "game-narrative-first-verb.o-three-turns",
+          "score": 97.69
+        }
+      ],
+      "rejected": [
+        {
+          "id": "game-narrative-first-verb.o-three-inset-starts",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "game-narrative-rejoin",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "game-narrative-rejoin.o-one-shared-line",
+          "score": 105.47
+        },
+        {
+          "id": "game-narrative-rejoin.o-deeper-landing",
+          "score": 105.34
+        },
+        {
+          "id": "game-narrative-rejoin.o-broad-choice-passage",
+          "score": 105.31
+        },
+        {
+          "id": "game-narrative-rejoin.o-routes-then-a-joint",
+          "score": 105.13
+        },
+        {
+          "id": "game-narrative-rejoin.o-narrower-fork",
+          "score": 102.72
+        },
+        {
+          "id": "game-narrative-rejoin.o-leftward-join",
+          "score": 102.1
+        }
+      ],
+      "rejected": [
+        {
+          "id": "game-narrative-rejoin.o-return-right",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "game-narrative-world-state",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "game-narrative-world-state.o-full-width-scope",
+          "score": 104.73
+        },
+        {
+          "id": "game-narrative-world-state.o-the-line-below",
+          "score": 104.7
+        },
+        {
+          "id": "game-narrative-world-state.o-marks-above-the-work",
+          "score": 104.52
+        },
+        {
+          "id": "game-narrative-world-state.o-two-returns-on-one-spine",
+          "score": 103.01
+        },
+        {
+          "id": "game-narrative-world-state.o-inset-states",
+          "score": 102.02
+        },
+        {
+          "id": "game-narrative-world-state.o-the-observations-first",
+          "score": 101.29
+        }
+      ],
+      "rejected": [
+        {
+          "id": "game-narrative-world-state.o-the-landmark-beside-them",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
       "master": "music-video-cut-and-hold",
       "proposed": 8,
       "kept": [
@@ -15982,6 +16366,10 @@
           "score": 116.12
         },
         {
+          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
+          "score": 116.12
+        },
+        {
           "id": "series-episode-closed-case.r2m1o-evidence-before-case",
           "score": 116.12
         },
@@ -16086,10 +16474,6 @@
         {
           "id": "series-episode-closed-case.r2m1o-case-ends-at-image",
           "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
-          "reason": "Thumbnail too close to series-episode-closed-case.r0m1o-evidence-before-case."
         },
         {
           "id": "series-episode-closed-case.r1o-evidence-before-case",
@@ -18111,23 +18495,23 @@
       "kept": [
         {
           "id": "quote-with-attribution.o-voice-across-the-gutter",
-          "score": 105.51
+          "score": 107.51
         },
         {
           "id": "quote-with-attribution.o-quotation-low",
-          "score": 104.24
+          "score": 106.24
+        },
+        {
+          "id": "quote-with-attribution.o-centered-voice",
+          "score": 105
         },
         {
           "id": "quote-with-attribution.o-directly-before-the-cut",
           "score": 104.18
         },
         {
-          "id": "quote-with-attribution.o-centered-voice",
-          "score": 103
-        },
-        {
           "id": "quote-with-attribution.o-source-kept-near",
-          "score": 99.07
+          "score": 101.07
         }
       ],
       "rejected": [
@@ -20958,48 +21342,204 @@
       "proposed": 335,
       "kept": [
         {
-          "id": "wild-one-object-returns.a0o-object-becomes-a-detail",
-          "score": 118.16
+          "id": "wild-one-object-returns.d0a0o-object-becomes-a-detail",
+          "score": 123.06
         },
         {
-          "id": "wild-one-object-returns.a1o-object-becomes-a-detail",
-          "score": 118.16
+          "id": "wild-one-object-returns.d0a1o-object-becomes-a-detail",
+          "score": 123.06
         },
         {
-          "id": "wild-one-object-returns.r0a0o-object-becomes-a-detail",
-          "score": 118.16
+          "id": "wild-one-object-returns.r0d0a0o-object-becomes-a-detail",
+          "score": 123.06
         },
         {
-          "id": "wild-one-object-returns.r0a1o-object-becomes-a-detail",
-          "score": 118.16
+          "id": "wild-one-object-returns.r0d0a1o-object-becomes-a-detail",
+          "score": 123.06
         },
         {
-          "id": "wild-one-object-returns.r1a0o-object-becomes-a-detail",
-          "score": 118.16
+          "id": "wild-one-object-returns.r1d0a0o-object-becomes-a-detail",
+          "score": 123.06
         },
         {
-          "id": "wild-one-object-returns.r1a1o-object-becomes-a-detail",
-          "score": 118.16
+          "id": "wild-one-object-returns.r1d0a1o-object-becomes-a-detail",
+          "score": 123.06
         },
         {
-          "id": "wild-one-object-returns.r2a0o-object-becomes-a-detail",
-          "score": 118.16
+          "id": "wild-one-object-returns.r2d0a0o-object-becomes-a-detail",
+          "score": 123.06
         },
         {
-          "id": "wild-one-object-returns.r2a1o-object-becomes-a-detail",
-          "score": 118.16
+          "id": "wild-one-object-returns.r2d0a1o-object-becomes-a-detail",
+          "score": 123.06
         },
         {
-          "id": "wild-one-object-returns.r0",
-          "score": 114.16
+          "id": "wild-one-object-returns.r0d0",
+          "score": 122.71
         },
         {
-          "id": "wild-one-object-returns.r1",
-          "score": 114.16
+          "id": "wild-one-object-returns.r1d0",
+          "score": 122.71
         },
         {
-          "id": "wild-one-object-returns.r1a1",
-          "score": 114.16
+          "id": "wild-one-object-returns.r1d0a1",
+          "score": 122.71
+        },
+        {
+          "id": "wild-one-object-returns.r2d0",
+          "score": 122.71
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a1",
+          "score": 122.71
+        },
+        {
+          "id": "wild-one-object-returns.d0a0o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.d0a1o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.d0o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a0o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a1o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a0o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a1o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a0o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a1o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-cue-before-the-object",
+          "score": 120.75
+        },
+        {
+          "id": "wild-one-object-returns.d0a0o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.d0a1o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a0o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a0o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a1o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a0o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a1o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-equal-distance",
+          "score": 119.9
+        },
+        {
+          "id": "wild-one-object-returns.d0a0o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.d0a1o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.d0o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a0o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a1o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a0o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a1o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a0o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a1o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-across-a-cut",
+          "score": 115.73
+        },
+        {
+          "id": "wild-one-object-returns.d0a0o-big-before",
+          "score": 115.68
+        },
+        {
+          "id": "wild-one-object-returns.d0a1o-big-before",
+          "score": 115.68
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a0o-big-before",
+          "score": 115.68
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a0o-big-before",
+          "score": 115.68
         }
       ],
       "rejected": [
@@ -21532,10 +22072,6 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "wild-one-object-returns.d0",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
           "id": "wild-one-object-returns.o-across-a-cut",
           "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
         },
@@ -21596,48 +22132,12 @@
           "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "wild-one-object-returns.d0a0",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a1",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
-        },
-        {
           "id": "wild-one-object-returns.d2o-across-a-cut",
           "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.d2o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0o-across-a-cut",
@@ -21660,10 +22160,6 @@
           "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "wild-one-object-returns.r1d0",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
           "id": "wild-one-object-returns.r1o-across-a-cut",
           "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
         },
@@ -21684,10 +22180,6 @@
           "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "wild-one-object-returns.r2d0",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
           "id": "wild-one-object-returns.r2o-across-a-cut",
           "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
         },
@@ -21706,54 +22198,6 @@
         {
           "id": "wild-one-object-returns.r2o-equal-distance",
           "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a0o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a0o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a0o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a1o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a1o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.d0a1o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.d2a0o-across-a-cut",
@@ -21812,38 +22256,6 @@
           "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "wild-one-object-returns.r0d0a0",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a1",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
-        },
-        {
           "id": "wild-one-object-returns.r0d2o-across-a-cut",
           "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
         },
@@ -21890,38 +22302,6 @@
         {
           "id": "wild-one-object-returns.r1a1o-equal-distance",
           "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a0",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a1",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1d2o-across-a-cut",
@@ -21972,92 +22352,12 @@
           "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "wild-one-object-returns.r2d0a0",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1",
-          "reason": "Fit: main-copy/L/public-sans, 45.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
-        },
-        {
           "id": "wild-one-object-returns.r2d2o-across-a-cut",
           "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2d2o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a0o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a0o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a0o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a1o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a1o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a1o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0d2a0o-across-a-cut",
@@ -22076,54 +22376,6 @@
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "wild-one-object-returns.r1d0a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a0o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a0o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a0o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a1o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a1o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a1o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
-        },
-        {
           "id": "wild-one-object-returns.r1d2a0o-across-a-cut",
           "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
         },
@@ -22138,54 +22390,6 @@
         {
           "id": "wild-one-object-returns.r1d2a1o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a0o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a0o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a0o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1o-cue-before-the-object",
-          "reason": "Fit: main-copy/L/public-sans, 185.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1o-equal-distance",
-          "reason": "Fit: main-copy/L/public-sans, 175.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1o-object-becomes-a-detail",
-          "reason": "Fit: main-copy/L/lora, 12.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2d2a0o-across-a-cut",
@@ -22204,20 +22408,140 @@
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.d0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.d0",
+          "reason": "Thumbnail too close to wild-one-object-returns."
+        },
+        {
+          "id": "wild-one-object-returns.d0a0",
+          "reason": "Thumbnail too close to wild-one-object-returns."
+        },
+        {
+          "id": "wild-one-object-returns.d0a1",
+          "reason": "Thumbnail too close to wild-one-object-returns."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a0",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a1",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a0",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a0",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
+        },
+        {
+          "id": "wild-one-object-returns.d0o-equal-distance",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a1o-equal-distance."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a1o-equal-distance",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-equal-distance."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-equal-distance",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-equal-distance."
+        },
+        {
+          "id": "wild-one-object-returns.a0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.a1o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a1o-object-becomes-a-detail."
+        },
+        {
           "id": "wild-one-object-returns.o-object-becomes-a-detail",
-          "reason": "Thumbnail too close to wild-one-object-returns.a0o-object-becomes-a-detail."
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r0a0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r0a1o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a1o-object-becomes-a-detail."
         },
         {
           "id": "wild-one-object-returns.r0o-object-becomes-a-detail",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0a0o-object-becomes-a-detail."
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r1a0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r1a1o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a1o-object-becomes-a-detail."
         },
         {
           "id": "wild-one-object-returns.r1o-object-becomes-a-detail",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1a0o-object-becomes-a-detail."
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r2a0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r2a1o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a1o-object-becomes-a-detail."
         },
         {
           "id": "wild-one-object-returns.r2o-object-becomes-a-detail",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2a0o-object-becomes-a-detail."
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.d0o-big-before",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a1o-big-before."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a1o-big-before",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-before."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-big-before",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-before."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-big-before",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a1o-big-before."
+        },
+        {
+          "id": "wild-one-object-returns.d0o-big-after",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-big-after."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-big-after",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-after."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-big-after",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-big-after."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-big-after",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-big-after."
         },
         {
           "id": "wild-one-object-returns.a0",
@@ -22228,20 +22552,40 @@
           "reason": "Thumbnail too close to wild-one-object-returns."
         },
         {
+          "id": "wild-one-object-returns.r0",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
+        },
+        {
           "id": "wild-one-object-returns.r0a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0."
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
         },
         {
           "id": "wild-one-object-returns.r0a1",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0."
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
+        },
+        {
+          "id": "wild-one-object-returns.r1",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
         },
         {
           "id": "wild-one-object-returns.r1a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1."
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
+        },
+        {
+          "id": "wild-one-object-returns.r1a1",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a1."
+        },
+        {
+          "id": "wild-one-object-returns.r2",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
         },
         {
           "id": "wild-one-object-returns.r2a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2."
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
+        },
+        {
+          "id": "wild-one-object-returns.r2a1",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a1."
         },
         {
           "id": "wild-one-object-returns.d2",
@@ -22257,46 +22601,86 @@
         },
         {
           "id": "wild-one-object-returns.r0d2",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0."
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
         },
         {
           "id": "wild-one-object-returns.r0d2a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0."
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
         },
         {
           "id": "wild-one-object-returns.r0d2a1",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0."
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
         },
         {
           "id": "wild-one-object-returns.r1d2",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1."
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
         },
         {
           "id": "wild-one-object-returns.r1d2a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1."
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
         },
         {
           "id": "wild-one-object-returns.r1d2a1",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1a1."
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a1."
         },
         {
           "id": "wild-one-object-returns.r2d2",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2."
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
         },
         {
           "id": "wild-one-object-returns.r2d2a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2."
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
         },
         {
           "id": "wild-one-object-returns.r2d2a1",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2a1."
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a1."
         },
         {
-          "id": "wild-one-object-returns.r2",
+          "id": "wild-one-object-returns.r1d0a1o-big-before",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
-          "id": "wild-one-object-returns.r2a1",
+          "id": "wild-one-object-returns.r2d0a0o-big-before",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a1o-big-before",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-big-before",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.d0a0o-big-after",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.d0a1o-big-after",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a0o-big-after",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a1o-big-after",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a0o-big-after",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a1o-big-after",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a0o-big-after",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a1o-big-after",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]

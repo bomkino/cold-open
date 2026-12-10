@@ -1,0 +1,682 @@
+{
+  "id": "commercial-placement-two-frames",
+  "family": "commercial-treatment",
+  "name": "One action in two apertures",
+  "beat": "commercial-placement",
+  "purpose": "Show what the same demonstration needs to keep visible in 16:9 and 9:16.",
+  "rationale": {
+    "beat": "The reader sees what survives when the frame becomes narrow.",
+    "why_this_composition": "A horizontal field shows the working setup. The adjacent upright crop holds the hand and the stop. Text brings the condition and framing decision back to those visible details.",
+    "use_when": "Both pictures show how the intended action can be framed for the two placements.",
+    "avoid_when": "Use the text plan when the available material cannot show what stays visible in both frames.",
+    "teaches": "Compare the actual apertures. State the condition and keep the final framing decision with the views.",
+    "pairs_with": [
+      "commercial-placement-pair",
+      "commercial-claim-and-action"
+    ],
+    "precedent": [
+      "https://support.google.com/google-ads/answer/13547298?hl=en",
+      "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/add-auto-reframe-effect-to-a-sequence.html"
+    ]
+  },
+  "deckTypes": [
+    "lookbook",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "commercial-treatment",
+    "copy-gated",
+    "paired-pictures"
+  ],
+  "soul": "A thumb catches the viewer’s eye in both pictures. The plain steel stop is the test of each frame.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "text",
+      "id": "placement-source",
+      "beat": "commercial-placement",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 6,
+        "w": 103,
+        "h": 11
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 10,
+        "placeholder": "Name the source of these framings.",
+        "example": "Illustrative framing studies",
+        "caveat": "Say whether these are planned views, a rehearsal, or cleared footage."
+      }
+    },
+    {
+      "type": "image",
+      "id": "horizontal-frame",
+      "box": {
+        "x": 8,
+        "y": 21,
+        "w": 96,
+        "h": 54
+      },
+      "aspect": 1.7777777777777777,
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "align": "left",
+      "anchor": "top",
+      "artDirection": "Show the hand, latch and stop at the same visible scale along one edge of the bench."
+    },
+    {
+      "type": "text",
+      "id": "horizontal-action",
+      "beat": "commercial-horizontal-action",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 77,
+        "w": 96,
+        "h": 14
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 22,
+        "placeholder": "Say what the wide frame must hold.",
+        "example": "Hold the thumb, latch and bench stop in the same plane.",
+        "caveat": "Describe the pictured action or identify a framing you still intend to test."
+      }
+    },
+    {
+      "type": "image",
+      "id": "vertical-frame",
+      "box": {
+        "x": 114,
+        "y": 9,
+        "w": 43,
+        "h": 77
+      },
+      "aspect": 0.5625,
+      "fit": "contain",
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "align": "left",
+      "anchor": "top",
+      "artDirection": "Keep the thumb, lifted catch and stop within an upright frame and leave room for the actual placement."
+    },
+    {
+      "type": "text",
+      "id": "vertical-action",
+      "beat": "commercial-vertical-action",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 114,
+        "y": 88,
+        "w": 70,
+        "h": 16
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 20,
+        "placeholder": "Say what the upright frame must hold.",
+        "example": "In the upright frame, leave room for the stop beside the thumb.",
+        "caveat": "Name what should stay readable in the new framing."
+      }
+    },
+    {
+      "type": "text",
+      "id": "readable-super",
+      "beat": "commercial-readable-super",
+      "role": "label",
+      "color": "ink",
+      "box": {
+        "x": 162,
+        "y": 25,
+        "w": 22,
+        "h": 51
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 12,
+        "placeholder": "Use the exact on-frame wording.",
+        "example": "Demonstration case, unloaded.",
+        "caveat": "Keep the condition with the framing and identify proposed wording."
+      }
+    },
+    {
+      "type": "text",
+      "id": "crop-decision",
+      "beat": "commercial-crop-decision",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 93,
+        "w": 98,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 20,
+        "placeholder": "Give the framing decision.",
+        "example": "Shoot the upright insert separately if the stop leaves the crop.",
+        "caveat": "Describe the next step the crew can test."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep the wide and tall pictures in the same reading order. Let the supplied condition point to the action.",
+    "arrangements": [
+      {
+        "id": "full-width-and-upright",
+        "name": "The two openings meet",
+        "why": "Put the widest reading edge beside a tall, narrow field.",
+        "layers": [
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 107,
+              "h": 11
+            }
+          },
+          {
+            "id": "horizontal-frame",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 103,
+              "h": 58
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 8,
+              "y": 78,
+              "w": 103,
+              "h": 14
+            }
+          },
+          {
+            "id": "vertical-frame",
+            "box": {
+              "x": 120,
+              "y": 6,
+              "w": 41,
+              "h": 73
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 120,
+              "y": 82,
+              "w": 64,
+              "h": 21
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 165,
+              "y": 27,
+              "w": 19,
+              "h": 48
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 8,
+              "y": 94,
+              "w": 105,
+              "h": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "state-the-crop-first",
+        "name": "Read the crop decision first",
+        "why": "Keep the exact decision by the source before looking at the frames.",
+        "layers": [
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 108,
+              "h": 11
+            }
+          },
+          {
+            "id": "horizontal-frame",
+            "box": {
+              "x": 8,
+              "y": 30,
+              "w": 95,
+              "h": 54
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 8,
+              "y": 86,
+              "w": 97,
+              "h": 17
+            }
+          },
+          {
+            "id": "vertical-frame",
+            "box": {
+              "x": 116,
+              "y": 16,
+              "w": 40,
+              "h": 72
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 116,
+              "y": 90,
+              "w": 68,
+              "h": 15
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 161,
+              "y": 23,
+              "w": 22,
+              "h": 60
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 8,
+              "y": 18,
+              "w": 102,
+              "h": 11
+            }
+          }
+        ]
+      },
+      {
+        "id": "full-views-before-copy",
+        "name": "Let the pictures meet the eye first",
+        "why": "Hold the demonstration in both apertures before reading the source and notes.",
+        "layers": [
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 8,
+              "y": 63,
+              "w": 106,
+              "h": 12
+            }
+          },
+          {
+            "id": "horizontal-frame",
+            "box": {
+              "x": 8,
+              "y": 5,
+              "w": 102,
+              "h": 58
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 8,
+              "y": 77,
+              "w": 101,
+              "h": 16
+            }
+          },
+          {
+            "id": "vertical-frame",
+            "box": {
+              "x": 119,
+              "y": 16,
+              "w": 41,
+              "h": 73
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 119,
+              "y": 91,
+              "w": 65,
+              "h": 15
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 119,
+              "y": 5,
+              "w": 65,
+              "h": 9
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 8,
+              "y": 95,
+              "w": 104,
+              "h": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-editions",
+        "name": "Two inset prints",
+        "why": "Use a smaller comparison when the reader needs room for the framing notes.",
+        "layers": [
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 25,
+              "y": 8,
+              "w": 123,
+              "h": 12
+            }
+          },
+          {
+            "id": "horizontal-frame",
+            "box": {
+              "x": 25,
+              "y": 23,
+              "w": 75,
+              "h": 44
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 25,
+              "y": 70,
+              "w": 76,
+              "h": 19
+            }
+          },
+          {
+            "id": "vertical-frame",
+            "box": {
+              "x": 113,
+              "y": 16,
+              "w": 35,
+              "h": 64
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 113,
+              "y": 91,
+              "w": 71,
+              "h": 15
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 113,
+              "y": 81,
+              "w": 71,
+              "h": 8
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 25,
+              "y": 92,
+              "w": 80,
+              "h": 12
+            }
+          }
+        ]
+      },
+      {
+        "id": "wording-on-first-edge",
+        "name": "Bring the condition to the first edge",
+        "why": "Name the on-frame condition before moving through the two pictures.",
+        "layers": [
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 103,
+              "h": 12
+            }
+          },
+          {
+            "id": "horizontal-frame",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 100,
+              "h": 57
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 8,
+              "y": 90,
+              "w": 97,
+              "h": 16
+            }
+          },
+          {
+            "id": "vertical-frame",
+            "box": {
+              "x": 115,
+              "y": 7,
+              "w": 42,
+              "h": 75
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 115,
+              "y": 85,
+              "w": 69,
+              "h": 18
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 103,
+              "h": 8
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 160,
+              "y": 22,
+              "w": 24,
+              "h": 57
+            }
+          }
+        ]
+      },
+      {
+        "id": "action-under-both",
+        "name": "Start the notes below both pictures",
+        "why": "Put both descriptions on a common lower baseline and hold the qualified wording by the tall aperture.",
+        "layers": [
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 100,
+              "h": 11
+            }
+          },
+          {
+            "id": "horizontal-frame",
+            "box": {
+              "x": 8,
+              "y": 21,
+              "w": 104,
+              "h": 59
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 8,
+              "y": 83,
+              "w": 101,
+              "h": 15
+            }
+          },
+          {
+            "id": "vertical-frame",
+            "box": {
+              "x": 123,
+              "y": 14,
+              "w": 37,
+              "h": 66
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 116,
+              "y": 83,
+              "w": 68,
+              "h": 19
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 164,
+              "y": 26,
+              "w": 20,
+              "h": 46
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 8,
+              "y": 99,
+              "w": 104,
+              "h": 7
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrow-before-portrait",
+        "name": "Open a gap between the framings",
+        "why": "Leave the right edge free so the source can identify the upright study separately.",
+        "layers": [
+          {
+            "id": "placement-source",
+            "box": {
+              "x": 9,
+              "y": 8,
+              "w": 105,
+              "h": 12
+            }
+          },
+          {
+            "id": "horizontal-frame",
+            "box": {
+              "x": 9,
+              "y": 22,
+              "w": 87,
+              "h": 49
+            }
+          },
+          {
+            "id": "horizontal-action",
+            "box": {
+              "x": 9,
+              "y": 74,
+              "w": 87,
+              "h": 12
+            }
+          },
+          {
+            "id": "vertical-frame",
+            "box": {
+              "x": 118,
+              "y": 9,
+              "w": 48,
+              "h": 85
+            }
+          },
+          {
+            "id": "vertical-action",
+            "box": {
+              "x": 116,
+              "y": 95,
+              "w": 68,
+              "h": 11
+            }
+          },
+          {
+            "id": "readable-super",
+            "box": {
+              "x": 9,
+              "y": 87,
+              "w": 87,
+              "h": 8
+            }
+          },
+          {
+            "id": "crop-decision",
+            "box": {
+              "x": 9,
+              "y": 97,
+              "w": 90,
+              "h": 9
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

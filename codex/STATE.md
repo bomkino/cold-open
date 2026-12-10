@@ -36,10 +36,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The twenty-fifth cull keeps 1,544 choices across 190 masters and 16 families. Both revised cover crops cleared independent reading. The independent reread of the thirty weakest masters passed each score after seven exact follow-up proofs. The Music video family’s two short reference endings were revised and passed its fit review.
+- 5.4 and 12.1: The twenty-sixth cull keeps 1,650 choices across 200 masters and 19 families. Both revised cover crops cleared independent reading. The independent reread of the thirty weakest masters passed each score after seven exact follow-up proofs. The commercial, audio drama and narrative game treatment pages passed their native reread.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
-- Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room now have their own pages. Music video supports three pages. Complete specialist writing starts after the supplied introduction. Commercial, Audio Drama and Narrative Game are in independent working scopes.
+- Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
+- Deep 3 and 4: A4 and US Letter one-sheets have passed separate native browser and PowerPoint proofs in an isolated scope. The stacked reading view passed the eleven-page browser proof at 320, 390 and 1,280 px. Integrate both into the next checkpoint.
 
 ## Phases
 
@@ -63,8 +64,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [x] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
-  - [x] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 17/16 · world 23/16 · sound 6/4 · facts 17/14 · documentary 12/8 · festival 10/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 12 · proof 3 · one-sheet 3 · music video 3.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,544 kept in the twenty-fifth cull, every master has at least five
+  - [x] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 17/16 · world 23/16 · sound 6/4 · facts 17/14 · documentary 12/8 · festival 10/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 12 · proof 3 · one-sheet 3 · music video 3 · commercial 4 · audio drama 3 · narrative game 3.
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,650 kept in the twenty-sixth cull, every master has at least five
   - [x] family gauntlets cleared · Native family rounds and exact follow-up proofs recorded in the bank review.
   - [x] 5.4 whole-bank gauntlet · [x] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -74,7 +75,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [x] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 353/240 · [x] finished sample deck picture review
+  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 355/240 · [x] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -87,7 +88,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [ ] clean clone · [ ] full matrix · [ ] privacy and license · [ ] accessibility · [ ] blind audit answered
 - [ ] **14. Morning report** (Sol)
   - [ ] codex/MORNING.md · [ ] handover · [ ] PR description
-- [ ] **Deep queue** (Section 8): next item = 1
+- [ ] **Deep queue** (Section 8): item 1 cleared at the 200-master stretch, with 1,650 variants and 355 stills toward the other stretch counts. Item 2 complete. Items 3 and 4 in integration.
 
 ## Tracks running
 
@@ -254,6 +255,10 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-10 00:34 UTC · 5.3, 11, 12 and Deep 2 · The 190 masters and 1,544 choices passed the measured gallery captures and the nine-route browser suite. A music-video paste created exactly its three supplied pages without unrelated writing prompts. The featured 24-page selectable-text PDF is 3,492,916 bytes. The native suite exported 1,434 slides across 60 decks with zero fit or export failures. The full matrix checked 2,711,748 measured boxes and 208,596 Chromium boxes without any findings. [Music treatment](reviews/bank/music-treatment.jpg)
 
 - 2026-12-10 00:36 UTC · 6 and 12.3 · The new day palette surfaces separate Fog Glass from River Bend and Sodium Street from Window Light. The Toll’s night cover and logline rendered byte-identically. The two revised abstract kitchen and valley plates use neutral working light. All eight featured cover JPEGs kept their bytes during the native resave. [Encoding check](reviews/pictures/encoding-check.jpg)
+
+- 2026-12-10 00:55 UTC · 5, 7, 8b, 11 and Deep 2 · The three new treatment families passed independent reading after exact changes to commercial qualifier measures, audio cue and source line breaks, and narrative cause and effect. The 200-master bank kept 1,650 of 9,526 proposed choices. The complete fit run measured 2,795,208 boxes plus 215,016 in Chromium with zero findings. The browser exported all supplied fields and both commercial pictures. The 60 native deck exports held 1,434 slides with zero failures. [Treatment review](reviews/bank/treatment-pass.md)
+
+- 2026-12-10 00:55 UTC · 12.4 · An independent review screened 3,028 teaching fields across 190 layouts, read the ten later masters and checked 18 Word limits and notes panels in Chromium. The repairs keep enough evidence beside archive claims, distinguish actual and imagined dialogue, and put the existing revised-script stage on the sample one-sheet. All eight raw pastes match the earlier snapshot exactly. Small control and guide wording changes are in the next working checkpoint.
 
 ## Blocked
 

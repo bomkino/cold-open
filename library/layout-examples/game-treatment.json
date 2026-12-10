@@ -1,0 +1,95 @@
+{
+  "game-narrative-first-verb": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "interaction-status": {
+        "text": "Proposed interaction"
+      },
+      "player-action": {
+        "text": "Keep the bench seat free."
+      },
+      "response-label": {
+        "text": "Immediate response"
+      },
+      "immediate-response": {
+        "text": "The traveler with the insulated bag can sit when the ferry boards."
+      },
+      "consequence-label": {
+        "text": "Later consequence"
+      },
+      "later-consequence": {
+        "text": "At the other landing the traveler waits with you instead of going straight to the steps."
+      }
+    }
+  },
+  "game-narrative-rejoin": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "branch-status": {
+        "text": "Proposed branch map"
+      },
+      "shared-situation": {
+        "text": "The new ferry landing is slippery."
+      },
+      "left-label": {
+        "text": "Left choice"
+      },
+      "left-choice": {
+        "text": "Offer the passenger the bench while you wait for the next crossing."
+      },
+      "right-label": {
+        "text": "Right choice"
+      },
+      "right-choice": {
+        "text": "Carry their bags while they wait by the rail."
+      },
+      "rejoin-label": {
+        "text": "Both paths"
+      },
+      "rejoin-event": {
+        "text": "You both board at the second bell."
+      },
+      "effect-label": {
+        "text": "What carries over"
+      },
+      "persistent-effect": {
+        "text": "On the next crossing, the passenger saves you a seat if you offered one, or carries your bag if you carried theirs."
+      }
+    }
+  },
+  "game-narrative-world-state": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": {
+        "text": "The bench remembers"
+      },
+      "evidence-status": {
+        "text": "Proposed environment study"
+      },
+      "earlier-label": {
+        "text": "Earlier state"
+      },
+      "earlier-state": {
+        "text": "The empty bench is gray. Its left plank has one full white chalk circle."
+      },
+      "later-label": {
+        "text": "Later state"
+      },
+      "later-state": {
+        "text": "The passenger has sat here and set their bag on the chalk. Only a broken half-circle is left."
+      },
+      "trigger-label": {
+        "text": "What triggers it"
+      },
+      "state-trigger": {
+        "text": "The player previously held the seat during boarding."
+      },
+      "scope-label": {
+        "text": "How long it stays"
+      },
+      "persistence-scope": {
+        "text": "The changed chalk mark remains through the next return to the landing."
+      }
+    }
+  }
+}

@@ -7,14 +7,14 @@
   "rationale": {
     "beat": "Reveal the relationship by the distance and timing between two voices.",
     "why_this_composition": "The reply moves a little farther into the same field. A short pause makes it a response. The project name follows both voices on the common margin.",
-    "use_when": "Two exact lines make the exchange understandable and their order matters. The supplied scene gives both speakers context.",
-    "avoid_when": "One speaker is unknown, the lines were paraphrased, or the exchange relies on an unshown visual cue.",
+    "use_when": "A brief exchange reveals how two people relate. The second line can be supplied or labeled as imagined.",
+    "avoid_when": "Choose another cover if an action the reader cannot see is needed to understand the exchange.",
     "pairs_with": [
       "relationships-two-wants",
       "character-in-relation",
       "story-before-dawn"
     ],
-    "teaches": "Choose the shortest complete exchange. Preserve the original wording and put each speaker’s name on the same line if needed.",
+    "teaches": "Keep supplied dialogue verbatim. Label an imagined reply and name the speakers if needed.",
     "precedent": [
       "Studio precedents: Type",
       "Original cover concept: Two people speaking"
@@ -62,9 +62,9 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 4,
-        "placeholder": "Source label",
+        "placeholder": "Source of the first line",
         "example": "Supplied line",
-        "caveat": "Name the source of this line accurately."
+        "caveat": "Say whether it comes from the script or a transcript if the distinction matters."
       }
     },
     {
@@ -85,7 +85,7 @@
         "minWords": 1,
         "maxWords": 16,
         "placeholder": "The first person’s exact line",
-        "example": "Can you hold your breath?",
+        "example": "It has to fit in a drawer.",
         "caveat": "Use the script or transcript. Name the speaker when the reader cannot infer who is speaking."
       }
     },
@@ -107,9 +107,9 @@
       "teaching": {
         "minWords": 0,
         "maxWords": 4,
-        "placeholder": "Source label",
+        "placeholder": "Source of the reply",
         "example": "Imagined reply",
-        "caveat": "Name the source of this line accurately."
+        "caveat": "Label an imagined reply so the reader knows how it was written."
       }
     },
     {
@@ -129,9 +129,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 12,
-        "placeholder": "The second person’s exact reply",
-        "example": "I have been.",
-        "caveat": "Preserve the exact reply. Give it context on the next page if the exchange is ambiguous."
+        "placeholder": "The second person’s reply",
+        "example": "How deep is the drawer?",
+        "caveat": "Keep a supplied reply verbatim. If you write an example reply, label it as imagined."
       }
     },
     {
@@ -152,7 +152,7 @@
         "minWords": 1,
         "maxWords": 8,
         "placeholder": "Your film title",
-        "example": "The Second First Course",
+        "example": "The Window for Exceptions",
         "caveat": "Use the title as it appears on the script or project file."
       }
     }

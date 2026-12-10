@@ -6,7 +6,7 @@
   "purpose": "Compare two lighting studies and name the next test the crew can judge from the image.",
   "rationale": {
     "beat": "The reader sees two effects at the same size and can say what the crew will try next.",
-    "why_this_composition": "Equal apertures and short observations let the reader compare the same kind of detail in both pictures. A separate color field carries the next test and gives the pictures a source note.",
+    "why_this_composition": "Two pictures at the same size and crop let the reader compare the same detail. A separate color field holds the next test and picture credit.",
     "use_when": "Use when two lighting studies show a useful difference and one more test could settle a choice.",
     "avoid_when": "Use a single-frame page for one study. Use a blocking or location page when the useful difference is where people move.",
     "pairs_with": [
@@ -112,7 +112,7 @@
         0.5,
         0.5
       ],
-      "artDirection": "Show the second lighting study at the same aperture as the first. Preserve the full frame and the same kind of visible detail."
+      "artDirection": "Show the second study at the same size and crop as the first. Keep the detail the crew will inspect in view."
     },
     {
       "type": "text",
@@ -204,7 +204,7 @@
     }
   ],
   "axes": {
-    "rule": "Move the decision around the comparison. Keep both pictures at the same aperture and scale, in first-to-second order.",
+    "rule": "Move the test instructions around the comparison. Keep the pictures at the same size and crop and in their original order.",
     "arrangements": [
       {
         "id": "lead-with-the-call",

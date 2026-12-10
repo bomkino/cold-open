@@ -1,0 +1,89 @@
+{
+  "commercial-claim-and-action": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": {
+        "text": "Claim and action"
+      },
+      "claim-status": {
+        "text": "Illustrative concept. Approval pending."
+      },
+      "claim-wording": {
+        "text": "One hand opens the latch."
+      },
+      "demonstration-condition": {
+        "text": "Unloaded demonstration case on a fixed bench."
+      },
+      "demonstration-label": {
+        "text": "Demonstration plan"
+      },
+      "demonstration-action": {
+        "text": "A hand pushes the case gently against a bench stop, then lifts the latch with its thumb."
+      },
+      "evidence-source": {
+        "text": "Test record pending."
+      }
+    }
+  },
+  "commercial-placement-pair": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": {
+        "text": "Keep the stop in frame"
+      },
+      "placement-source": {
+        "text": "Two planned framings of one action."
+      },
+      "horizontal-label": {
+        "text": "16:9 horizontal"
+      },
+      "horizontal-action": {
+        "text": "Keep the latch and the bench stop in the same plane."
+      },
+      "vertical-label": {
+        "text": "9:16 vertical"
+      },
+      "vertical-action": {
+        "text": "Frame closer and keep the thumb and stop in the center."
+      },
+      "super-label": {
+        "text": "Shared super"
+      },
+      "readable-super": {
+        "text": "Demonstration case, unloaded."
+      },
+      "crop-label": {
+        "text": "Crop decision"
+      },
+      "crop-decision": {
+        "text": "Frame the vertical insert separately if the stop leaves the shot."
+      }
+    }
+  },
+  "commercial-release-handoff": {
+    "sample": "the-second-first-course",
+    "copy": {
+      "page-heading": {
+        "text": "What enters the cut"
+      },
+      "approval-status": {
+        "text": "Claim review pending."
+      },
+      "draft-line": {
+        "text": "One hand opens the latch."
+      },
+      "approval-requirement": {
+        "text": "Confirm the wording and the unloaded demonstration condition before the line enters an export."
+      },
+      "fallback-label": {
+        "text": "Fallback for review"
+      },
+      "fallback-line": {
+        "text": "A hand lifts the latch."
+      },
+      "delivery-instruction": {
+        "text": "Put the fallback beside the demonstration in the review cut."
+      }
+    }
+  }
+}

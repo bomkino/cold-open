@@ -3,11 +3,11 @@
   "family": "world-look",
   "name": "One threshold",
   "beat": "world",
-  "purpose": "Use an Academy frame for a boundary that one person must cross.",
+  "purpose": "Use a 4:3 frame for a boundary that one person must cross.",
   "rationale": {
-    "beat": "Use an Academy frame for a boundary that one person must cross.",
+    "beat": "Use a 4:3 frame for a boundary that one person must cross.",
     "why_this_composition": "A tall central picture is held between two exposed paper edges. Its caption starts at the picture’s left edge and carries the specific rule of entry.",
-    "use_when": "The door, turnstile or counter itself is a complete unit of action and fits inside 1.33.",
+    "use_when": "Use when a 4:3 frame can show the whole doorway, turnstile, or counter and the action at it.",
     "avoid_when": "A wide crossing or a second doorway beyond the crop would make the single threshold feel false.",
     "pairs_with": [
       "look-location-on-the-way",
@@ -110,7 +110,7 @@
       false,
       true
     ],
-    "rule": "Keep the 1.33 composition intact with side paper visible. Move the hold vertically inside its well.",
+    "rule": "Keep the 4:3 picture intact with paper visible at each side. Move the picture up or down.",
     "arrangements": [
       {
         "id": "near-the-door",
