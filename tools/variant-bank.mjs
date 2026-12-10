@@ -1,6 +1,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { contrast, toHex } from '../src/color/index.ts';
+import { layoutGeometry, layoutStage } from '../src/engine/grid.ts';
 import { fitPositionedText, isLoneShortWord } from '../src/engine/text-fit.ts';
 import { hashDistance, proposeVariants, thumbnailHash } from '../src/variants/index.ts';
 import { fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
@@ -12,12 +13,13 @@ import { captureProof } from './native-proof.mjs';
 import { readJson } from './schema.mjs';
 import { sampleArtSources } from './sample-art.mjs';
 
-const thumb = { w: 112, h: 63, columns: 8 };
+const thumbnailWidth = 112;
 const renderOrigin = 'http://cold-open-review.local';
 const importantText = new Set(['display', 'title', 'quote']);
 let typesChecked = 0;
 
 function textGate(library, fonts, samples, pairs, layout, cache, example) {
+  const { grid } = layoutGeometry(layout, library.canvas, library.grid);
   let slack = Infinity;
   let checked = 0;
   for (const layer of layout.layers) {
@@ -31,8 +33,8 @@ function textGate(library, fonts, samples, pairs, layout, cache, example) {
     const set = new Set(pairs.map((pair) => pair.faces[faceRole].preview));
     for (const scale of library.scales) for (const path of set) for (const text of texts) {
       const style = scale.roles[layer.role];
-      const w = layer.box.w * library.grid.step;
-      const h = layer.box.h * library.grid.step;
+      const w = layer.box.w * grid.step;
+      const h = layer.box.h * grid.step;
       const key = JSON.stringify([path, w, h, style, layer.role, text]);
       let fit = cache.get(key);
       if (!fit) {
@@ -83,6 +85,8 @@ async function localReviewContext(browser) {
 }
 
 async function hashSlides(context, slides) {
+  const { width, height } = slides[0];
+  const thumb = { w: thumbnailWidth, h: Math.ceil(thumbnailWidth * height / width), columns: 8 };
   const output = [];
   for (let start = 0; start < slides.length; start += 64) {
     const batch = slides.slice(start, start + 64);
@@ -160,7 +164,6 @@ async function run() {
   const generated = await readJson('library/plates/manifest.json');
   const stills = generated.stills.map((asset) => ({ ...asset, file: `library/plates/${asset.file}`,
     film: asset.project ?? asset.id, width: asset.width ?? 832, height: asset.height ?? 468, alt: asset.description }));
-  const stage = { x: 0, y: 0, w: library.canvas.width / library.grid.step, h: library.canvas.height / library.grid.step };
   const browser = await chromium.launch({ headless: true });
   const context = await localReviewContext(browser);
   const index = {};
@@ -172,6 +175,7 @@ async function run() {
   const palette = library.palettes.find((item) => item.id === 'pool-light') ?? library.palettes[0];
   try {
     for (const master of masters) {
+      const stage = layoutStage(master, library.canvas, library.grid);
       const { candidates, same } = proposeVariants(master, stage);
       const example = examples[master.id];
       const sample = projectFor(master, library.samples, example);

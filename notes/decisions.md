@@ -29,3 +29,7 @@
 - 2026-12-09 The Tide gallery describes two independent bench views at different tides. The test of an edited matching image stayed in the scratch proofs. The public library keeps the one-pass picture rule. (Codex, overnight)
 
 - 2026-12-09 Track the count of supplied stills when selecting the defaults. A filmmaker with a single photograph gets one visual opening and can choose a paired layout when their evidence calls for it. The planned copy keeps its existing fit and source ranges. (Codex, overnight)
+
+- 2026-12-10 Derive both portrait formats from the same grid calculation and give each paper its own lead and continuation. Scale the complete native page in print so lower boxes survive Chromium’s pagination, and convert the same geometry to physical units for PowerPoint. (Codex, overnight)
+
+- 2026-12-10 The phone reading view uses the existing resolved writing and picture apertures. The still palette is calculated in the browser and applies through the same color roles as the library. Share codes continue to refer to the built-in library choices. (Codex, overnight)

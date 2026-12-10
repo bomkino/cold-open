@@ -36,11 +36,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The twenty-sixth cull keeps 1,650 choices across 200 masters and 19 families. Both revised cover crops cleared independent reading. The independent reread of the thirty weakest masters passed each score after seven exact follow-up proofs. The commercial, audio drama and narrative game treatment pages passed their native reread.
+- 5.4 and 12.1: The twenty-seventh cull keeps 1,689 choices across 206 masters and 20 families. Both revised cover crops cleared independent reading. The independent reread of the thirty weakest masters passed each score after seven exact follow-up proofs. The specialist treatment and portrait pages passed independent native reading.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
-- Deep 3 and 4: A4 and US Letter one-sheets have passed separate native browser and PowerPoint proofs in an isolated scope. The stacked reading view passed the eleven-page browser proof at 320, 390 and 1,280 px. Integrate both into the next checkpoint.
+- Deep 3 through 5: Six portrait masters passed the independent reading pass. The browser printed selectable four-page editions at A4 and US Letter and exported matching editable PowerPoints. The stacked reading view passed the eleven-page proof at 320, 390 and 1,280 px. A separate upload supplied preview colors in day and night. The deck checker and the new genres and styles are in the next working checkpoint.
 
 ## Phases
 
@@ -64,8 +64,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] 4.1 engine · [x] 4.1b own text measurer · [x] 4.2 HTML renderer · [x] 4.3 preview fonts · [x] 4.4 fit · [x] 4.5 checks (schema, grid, min type, contrast, fit, lone words, privacy, license, determinism) · [x] 4.6 contact sheet · [x] failing fixtures
 - [x] **5. The layout bank** (Sol xhigh + designers)
   - [x] 5.1 families and LAYOUT_GUIDE v1
-  - [x] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 17/16 · world 23/16 · sound 6/4 · facts 17/14 · documentary 12/8 · festival 10/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 12 · proof 3 · one-sheet 3 · music video 3 · commercial 4 · audio drama 3 · narrative game 3.
-  - [x] 5.3 variant generator · sameness hash · quality score · cull log · 1,650 kept in the twenty-sixth cull, every master has at least five
+  - [x] 5.2 masters authored: covers 26/24 · openers 12/10 · story 18/16 · people 17/16 · world 23/16 · sound 6/4 · facts 17/14 · documentary 12/8 · festival 10/8 · spares 11/8 · wildcards 10/10 · animation 7 · series 12 · proof 3 · landscape one-sheet 3 · portrait one-sheet 6 · music video 3 · commercial 4 · audio drama 3 · narrative game 3.
+  - [x] 5.3 variant generator · sameness hash · quality score · cull log · every master has at least five
   - [x] family gauntlets cleared · Native family rounds and exact follow-up proofs recorded in the bank review.
   - [x] 5.4 whole-bank gauntlet · [x] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
@@ -82,13 +82,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] SDK types · [x] payloads · [x] Canva limits respected · [x] typecheck + fixtures + docs
 - [x] **11. Site** (Sol xhigh)
   - [x] home · [x] picker · [x] layouts · [x] palettes and type · [x] Scrim · [x] backgrounds · [x] learn · [x] about and license · [x] 4 widths reviewed · [x] linkcheck
-- [ ] **12. Polish** (Astra critique, Sol execution)
-  - [x] paste flow · [x] weakest 30 masters · [x] type · [x] palettes and plates · [ ] copy · [x] site · [x] master contact sheet
+- [x] **12. Polish** (Astra critique, Sol execution)
+  - [x] paste flow · [x] weakest 30 masters · [x] type · [x] palettes and plates · [x] copy · [x] site · [x] master contact sheet. Repeat the final batch at the scheduled polish gate.
 - [ ] **13. QA and audit** (Sol, Astra blind audit)
   - [ ] clean clone · [ ] full matrix · [ ] privacy and license · [ ] accessibility · [ ] blind audit answered
 - [ ] **14. Morning report** (Sol)
   - [ ] codex/MORNING.md · [ ] handover · [ ] PR description
-- [ ] **Deep queue** (Section 8): item 1 cleared at the 200-master stretch, with 1,650 variants and 355 stills toward the other stretch counts. Item 2 complete. Items 3 and 4 in integration.
+- [ ] **Deep queue** (Section 8): items 1 through 5 complete. The bank reached the 200-master stretch. The variant count and 355 stills are moving toward the other stretch counts. Items 6 through 8 are in the working checkpoint. The contributor and snapshot tools are in independent scopes.
 
 ## Tracks running
 
@@ -107,7 +107,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Browser editor handed back nine routes and editable files for all eight samples.
 - Two designers delivered further family sets; reviewed evidence and fixes are landing.
 - Variant builder is improving actual composition changes after the first cull.
-- 347 generated stills in the manifest. Engine art selection respects the film, authored frame, aperture, and previous use. The checked library cap is 80 MB.
+- 355 generated stills in the manifest. Engine art selection respects the film, authored frame, aperture, and previous use. The checked library cap is 80 MB.
 - Covers, story and people, facts and application pages are being revised against the new print standard. A fresh critic is ranking the weakest across the bank.
 
 ## Evidence log
@@ -260,11 +260,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-10 00:55 UTC · 12.4 · An independent review screened 3,028 teaching fields across 190 layouts, read the ten later masters and checked 18 Word limits and notes panels in Chromium. The repairs keep enough evidence beside archive claims, distinguish actual and imagined dialogue, and put the existing revised-script stage on the sample one-sheet. All eight raw pastes match the earlier snapshot exactly. Small control and guide wording changes are in the next working checkpoint.
 
+- 2026-12-10 01:20 UTC · Deep 3 through 5 and 12.4 · Six portrait masters and 40 choices use the native A4 and US Letter grids. Both four-page PDFs preserve selectable writing including the lead contact. The native PowerPoints use their paper dimensions. The phone view retained all 11 supplied passages and the single crop at 320, 390, and 1,280 px. The local palette picker applied two measured color modes. The remaining location, casting, tool and picker copy is now direct. The portrait-only fit recheck measured 14,664 boxes and 1,128 in Chromium without findings after giving the reply arrangement’s facts box 24 px more height. The full recheck measured 2,809,248 boxes plus 216,096 in Chromium with zero fit exceptions. The browser verified nine routes at four widths, and the export matrix verified 1,434 editable slides in 60 decks. [Print, reading and palette review](reviews/site/print-and-reading.md)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- Family visual revisions are in progress. The hosted recovery schedule was active at 22:15 UTC. The connector returned no run history. The local monitor confirmed checkpoint `6df0424` at 22:20 UTC. In-account Canva verification is outside the run.
+- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `65deba6` at 01:19 UTC. In-account Canva and physical printing are unverified.
 
 ## Left over
 

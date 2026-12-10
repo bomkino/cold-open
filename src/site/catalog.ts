@@ -60,8 +60,8 @@ function sourceLabel(slide: Slide, title: string, illustrative: boolean): string
   const abstract = photos.filter((box) => box.type === 'image' && box.asset?.src.startsWith('/assets/plates/')).length;
   const copy = illustrative ? ' · Illustrative copy' : '';
   if (!photos.length) return illustrative ? `${title}${copy}` : '';
-  if (abstract === photos.length) return `${title} · Abstract stand-ins${copy}`;
-  return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract stand-ins' : ''}${copy}`;
+  if (abstract === photos.length) return `${title} · Abstract placeholder images${copy}`;
+  return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract placeholder images' : ''}${copy}`;
 }
 
 function layoutCatalog(catalog: Catalog, layouts: Layout[], galleryLines: GalleryLines): void {

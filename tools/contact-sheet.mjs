@@ -2,6 +2,7 @@ import { mkdir, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import { basename } from 'node:path';
 import { chromium } from 'playwright';
 import { contrast } from '../src/color/index.ts';
+import { layoutStage } from '../src/engine/grid.ts';
 import { assignSampleArt } from '../src/engine/sample-art.ts';
 import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
 import { applyVariant } from '../src/variants/index.ts';
@@ -150,7 +151,7 @@ async function pictureContrast(page, layout, slide) {
 }
 
 export async function contactSheet(page, rows, target, { tileWidth = 480, columns = 3, quality = 82 } = {}) {
-  const tileHeight = tileWidth * 9 / 16;
+  const tileHeight = rows.some(({ width, height }) => height > width) ? tileWidth * 1.2 : tileWidth * 9 / 16;
   const titleHeight = 30;
   const gap = 12;
   const rim = 16;
@@ -160,7 +161,7 @@ export async function contactSheet(page, rows, target, { tileWidth = 480, column
   await page.setViewportSize({ width, height });
   await page.setContent(`<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
     body{margin:${rim}px;display:grid;grid-template-columns:repeat(${columns},${tileWidth}px);gap:${gap}px;background:#ede9dd;color:#202923;font:15px system-ui}
-    figure{margin:0;height:${tileHeight + titleHeight}px}img{display:block}figcaption{margin-top:6px}
+    figure{margin:0;height:${tileHeight + titleHeight}px}img{display:block;object-fit:contain}figcaption{margin-top:6px}
   </style></head><body>${tiles}</body></html>`);
   await settled(page);
   for (let compression = quality; compression >= 36; compression -= 6) {
@@ -191,12 +192,14 @@ async function main() {
   const selection = familySelection ?? (argument === 'variants' ? undefined : argument);
   const matches = selection ? library.layouts.filter((layout) => layout.family === selection || layout.id === selection) : library.layouts;
   if (!matches.length) throw new Error(`No masters match ${argument}.`);
-  const stage = { x: 0, y: 0, w: library.canvas.width / library.grid.step, h: library.canvas.height / library.grid.step };
   let layouts = matches;
   if (argument === 'variants') {
     const scoped = familySelection && process.argv.includes('--scoped') ? `build/renders/bank/cull-${familySelection}` : undefined;
     const bank = await readJson(scoped ? `${scoped}/variant-index.json` : 'library/variant-index.json');
-    const entries = matches.flatMap((layout) => (bank[layout.id] ?? []).map((variant) => applyVariant(layout, variant, stage)));
+    const entries = matches.flatMap((layout) => {
+      const stage = layoutStage(layout, library.canvas, library.grid);
+      return (bank[layout.id] ?? []).map((variant) => applyVariant(layout, variant, stage));
+    });
     const audit = familySelection ? await readJson(scoped ? `${scoped}/cull.json` : 'codex/reviews/bank/cull.json') : undefined;
     const scores = new Map(audit?.audit.flatMap(({ kept }) => kept.map(({ id, score }) => [id, score])));
     const weakest = familySelection ? [...entries].sort((a, b) => (scores.get(a.id) ?? Infinity) - (scores.get(b.id) ?? Infinity) || a.id.localeCompare(b.id)).slice(0, 12) : [];
@@ -232,7 +235,7 @@ async function main() {
   await Promise.all([mkdir(root, { recursive: true }), mkdir(output, { recursive: true })]);
   const browser = await chromium.launch({ headless: true });
   try {
-    const context = await browser.newContext({ viewport: { width: library.canvas.width, height: library.canvas.height } });
+    const context = await browser.newContext();
     await routeAssets(context);
     const sheetPage = await context.newPage();
     const findings = [];
@@ -260,6 +263,7 @@ async function main() {
         // Chromium can keep stale image tiles when replacing a proof in a reused page.
         const page = await context.newPage();
         try {
+          await page.setViewportSize({ width: proof.width, height: proof.height });
           await page.setContent(articleHtml(proof));
           await settled(page);
           await captureProof(page, file);
@@ -296,7 +300,7 @@ async function main() {
         } finally {
           await page.close();
         }
-        images.push({ id: `${layout.id} / ${mode}`, file });
+        images.push({ id: `${layout.id} / ${mode}`, file, width: proof.width, height: proof.height });
       }
       for (let index = 0; index < images.length; index += 12) {
         const name = `${pass}-${String(index / 12 + 1).padStart(2, '0')}.jpg`;

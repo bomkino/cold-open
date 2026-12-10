@@ -1,0 +1,126 @@
+{
+  "one-sheet-a4-decision": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": {
+        "block": "cover",
+        "text": "The Pool at Six"
+      },
+      "premise": {
+        "block": "logline",
+        "text": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him."
+      },
+      "facts": {
+        "block": "raw-facts",
+        "text": "Short / 12 minutes / drama / revised script / microbudget / pool and bus stop."
+      },
+      "ask": {
+        "block": "raw-ask",
+        "text": "Producer and pool access for a morning. Start with rehearsal before putting a camera in the water."
+      },
+      "contact": {
+        "block": "raw-contact",
+        "text": "pool-at-six@example.com"
+      }
+    }
+  },
+  "one-sheet-a4-evidence": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": {
+        "block": "cover",
+        "text": "The Pool at Six"
+      },
+      "premise": {
+        "block": "logline",
+        "text": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him."
+      },
+      "facts": {
+        "block": "raw-facts",
+        "text": "Short / 12 minutes / drama / revised script / microbudget / pool and bus stop."
+      },
+      "ask": {
+        "block": "raw-ask",
+        "text": "Producer and pool access for a morning. Start with rehearsal before putting a camera in the water."
+      },
+      "contact": {
+        "block": "raw-contact",
+        "text": "pool-at-six@example.com"
+      }
+    },
+    "pictures": {
+      "evidence-still": "next-pool-last-length-underwater"
+    }
+  },
+  "one-sheet-letter-decision": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": {
+        "block": "cover",
+        "text": "The Pool at Six"
+      },
+      "premise": {
+        "block": "logline",
+        "text": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him."
+      },
+      "facts": {
+        "block": "raw-facts",
+        "text": "Short / 12 minutes / drama / revised script / microbudget / pool and bus stop."
+      },
+      "ask": {
+        "block": "raw-ask",
+        "text": "Producer and pool access for a morning. Start with rehearsal before putting a camera in the water."
+      },
+      "contact": {
+        "block": "raw-contact",
+        "text": "pool-at-six@example.com"
+      }
+    }
+  },
+  "one-sheet-letter-evidence": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "film-title": {
+        "block": "cover",
+        "text": "The Pool at Six"
+      },
+      "premise": {
+        "block": "logline",
+        "text": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him."
+      },
+      "facts": {
+        "block": "raw-facts",
+        "text": "Short / 12 minutes / drama / revised script / microbudget / pool and bus stop."
+      },
+      "ask": {
+        "block": "raw-ask",
+        "text": "Producer and pool access for a morning. Start with rehearsal before putting a camera in the water."
+      },
+      "contact": {
+        "block": "raw-contact",
+        "text": "pool-at-six@example.com"
+      }
+    },
+    "pictures": {
+      "evidence-still": "next-pool-mara-person-in-action"
+    }
+  },
+  "one-sheet-a4-continuation": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "additional-writing": {
+        "block": "synopsis-long",
+        "text": "Mara arrives to clean Brookstep Pool for the last time and finds her brother Ludo waiting in the dark. She kept postponing his swimming lesson through school, a bad winter, and thirty years of shifts. When Ludo dives into the deep end, she realizes he learned without her. The lesson he came for is hers. A guard doing the final count and a locksmith waiting outside become the first witnesses to an unplanned morning swim. At six Mara shuts the pump off herself. Outside, the four of them wait for the first bus with wet hair."
+      }
+    }
+  },
+  "one-sheet-letter-continuation": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "additional-writing": {
+        "block": "synopsis-long",
+        "text": "Mara arrives to clean Brookstep Pool for the last time and finds her brother Ludo waiting in the dark. She kept postponing his swimming lesson through school, a bad winter, and thirty years of shifts. When Ludo dives into the deep end, she realizes he learned without her. The lesson he came for is hers. A guard doing the final count and a locksmith waiting outside become the first witnesses to an unplanned morning swim. At six Mara shuts the pump off herself. Outside, the four of them wait for the first bus with wet hair."
+      }
+    }
+  }
+}

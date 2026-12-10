@@ -54,8 +54,8 @@ function sourceLabel(slide, title, illustrative) {
     if (!photos.length)
         return illustrative ? `${title}${copy}` : '';
     if (abstract === photos.length)
-        return `${title} · Abstract stand-ins${copy}`;
-    return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract stand-ins' : ''}${copy}`;
+        return `${title} · Abstract placeholder images${copy}`;
+    return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract placeholder images' : ''}${copy}`;
 }
 function layoutCatalog(catalog, layouts, galleryLines) {
     const family = byId('family-filter');

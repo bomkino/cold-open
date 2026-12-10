@@ -1,0 +1,412 @@
+{
+  "id": "one-sheet-letter-continuation",
+  "paper": "letter",
+  "family": "one-sheet-portrait",
+  "name": "Continuation · US Letter",
+  "beat": "other-notes",
+  "purpose": "Keep the writing that needs more room on the same paper.",
+  "rationale": {
+    "beat": "Keep the writing that needs more room on the same paper.",
+    "why_this_composition": "Leave a quiet line below the continuation heading. Read the remaining writing in one unbroken field at the selected size.",
+    "use_when": "Keep source copy available when the one-sheet needs a second page.",
+    "avoid_when": "Put a self-contained new pitch on its own title and premise sheet.",
+    "pairs_with": [
+      "one-sheet-letter-decision"
+    ],
+    "teaches": "Keep the writer’s words in the same order on a page with room to read them.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "one-sheet",
+    "portrait",
+    "letter"
+  ],
+  "soul": "Keep the writer’s words in the same order on a page with room to read them.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "continuation-heading",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 19,
+        "w": 231,
+        "h": 32
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 1,
+        "placeholder": "Continuation",
+        "example": "Continuation",
+        "caveat": "Use this heading for writing carried from the lead sheet."
+      }
+    },
+    {
+      "id": "continuation-rule",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 12,
+        "y": 59,
+        "w": 231,
+        "h": 0.3
+      },
+      "intentionalGridBreak": "Use a print hairline thinner than one fine-grid step."
+    },
+    {
+      "id": "additional-writing",
+      "type": "text",
+      "beat": "other-notes",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 76,
+        "w": 199,
+        "h": 235
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 205,
+        "placeholder": "Keep the remaining writing.",
+        "example": "Start with rehearsal before putting a camera in the water.",
+        "caveat": "Continue in the original words at the selected reading size."
+      }
+    }
+  ],
+  "axes": {
+    "arrangements": [
+      {
+        "id": "narrow-measure",
+        "name": "A shorter line",
+        "why": "Use a restrained measure for compact prose and scene writing.",
+        "layers": [
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 12,
+              "y": 76,
+              "w": 166,
+              "h": 235
+            }
+          }
+        ]
+      },
+      {
+        "id": "offset-reading",
+        "name": "An offset field",
+        "why": "Read the note one column farther in when the lead closes on the left.",
+        "layers": [
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 71,
+              "y": 76,
+              "w": 172,
+              "h": 235
+            }
+          }
+        ]
+      },
+      {
+        "id": "full-measure",
+        "name": "Room for more writing",
+        "why": "Give the remaining draft the full measure.",
+        "layers": [
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 12,
+              "y": 76,
+              "w": 231,
+              "h": 239
+            }
+          }
+        ]
+      },
+      {
+        "id": "close-lead",
+        "name": "Continue under the heading",
+        "why": "Start sooner to keep more of a passage together.",
+        "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 12,
+              "y": 15,
+              "w": 231,
+              "h": 31
+            }
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 12,
+              "y": 50,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 12,
+              "y": 64,
+              "w": 215,
+              "h": 251
+            }
+          }
+        ]
+      },
+      {
+        "id": "quiet-start",
+        "name": "Leave a pause",
+        "why": "Keep a short continuation separate from its heading with a clean pause.",
+        "layers": [
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 12,
+              "y": 70,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 12,
+              "y": 91,
+              "w": 199,
+              "h": 218
+            }
+          }
+        ]
+      },
+      {
+        "id": "open-inner-edge",
+        "name": "An open inner margin",
+        "why": "Leave a place to clip a printed copy without losing the reading edge.",
+        "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 29,
+              "y": 19,
+              "w": 214,
+              "h": 32
+            }
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 29,
+              "y": 59,
+              "w": 214,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 29,
+              "y": 76,
+              "w": 199,
+              "h": 235
+            }
+          }
+        ]
+      },
+      {
+        "id": "lower-collection",
+        "name": "A low heading",
+        "why": "Let a short carried note start farther down in a print packet.",
+        "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 12,
+              "y": 48,
+              "w": 231,
+              "h": 32
+            }
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 12,
+              "y": 89,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 12,
+              "y": 104,
+              "w": 199,
+              "h": 207
+            }
+          }
+        ]
+      },
+      {
+        "id": "side-heading",
+        "name": "Heading beside the note",
+        "why": "Keep the continuation heading in the margin so a carried passage can begin beside it and run the length of the sheet.",
+        "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 12,
+              "y": 21,
+              "w": 103,
+              "h": 33
+            }
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 122,
+              "y": 19,
+              "w": 0.3,
+              "h": 287
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 135,
+              "y": 21,
+              "w": 108,
+              "h": 288
+            }
+          }
+        ]
+      },
+      {
+        "id": "centered-heading",
+        "name": "A centered break",
+        "why": "Let a short continuation open with a clear full-paper pause before the copy starts.",
+        "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 12,
+              "y": 28,
+              "w": 231,
+              "h": 32
+            },
+            "align": "center"
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 101,
+              "y": 68,
+              "w": 54,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 36,
+              "y": 92,
+              "w": 183,
+              "h": 217
+            }
+          }
+        ]
+      },
+      {
+        "id": "far-side-heading",
+        "name": "Heading at the outer edge",
+        "why": "Put the continuation heading against the right paper edge and keep the passage reading left to right below it.",
+        "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 12,
+              "y": 21,
+              "w": 231,
+              "h": 32
+            },
+            "align": "right"
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 130,
+              "y": 60,
+              "w": 113,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 12,
+              "y": 85,
+              "w": 157,
+              "h": 225
+            }
+          }
+        ]
+      },
+      {
+        "id": "for-a-short-note",
+        "name": "Space for a short note",
+        "why": "Use a deeper top margin when the few carried paragraphs can travel as a quiet insert.",
+        "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 12,
+              "y": 70,
+              "w": 231,
+              "h": 32
+            }
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 12,
+              "y": 114,
+              "w": 113,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 71,
+              "y": 134,
+              "w": 172,
+              "h": 177
+            }
+          }
+        ]
+      }
+    ],
+    "rule": "Move a real reading field to give the supplied writing or picture the right amount of room."
+  }
+}

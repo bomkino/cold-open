@@ -6,11 +6,15 @@ The source stays intact. Each block has an exact character range and an optional
 
 ## Planning pages
 
-The ten recipes in [library/recipes](../library/recipes/) set the order before the genre, room, and answers make changes. A genre can move an existing page, ask for an extra page, or remove an empty optional page. Supplied material stays with the plan. For example, comedy gives its tone page the first turn after the cover. Documentary puts access and consent before the story. The one-sheet starts with one summary page and keeps overflow after it.
+The ten recipes in [library/recipes](../library/recipes/) set the order before the genre, room, and answers make changes. A genre can move an existing page, ask for an extra page, or remove an empty optional page. Supplied material stays with the plan. For example, comedy puts the tone page right after the cover. Documentary puts access and consent before the story. The one-sheet starts with one summary page and keeps overflow after it.
 
-For a long section, the editor tries a roomier layout or continues it on the next page at the same type size. The layouts offered for a page carry the same passages. If part of the writing still needs room, the preview shows it. Move that section or try another type size to restore the download.
+For a long section, the editor tries a roomier layout or continues it on the next page at the same type size. The layouts offered for a page carry the same passages. If part of the writing still needs room, the preview shows it. Move that section or try another type size to restore the download. Choose **Read deck** to read the same writing and pictures in a single column on a phone.
 
-Specific labels can open more expressive layouts. Use **Final action** after **Synopsis**, **Episode turn** after the episode it changes, or **Access limits** alongside **Access**. Use **Next season** and **Later seasons** after **Future seasons** to show how an idea grows. Continuous layouts keep the same copy together in a reading field.
+For an A4 or US Letter page, choose **One-sheet** and set **Paper size**. The builder keeps extra writing on continuation pages of the same size. **Print / save PDF** uses the selected paper.
+
+Open **Use colors from a still** in Appearance to preview day and night colors drawn from your picture. Choose **Use these colors** to apply them to the deck. The still stays as you supplied it. Select a library palette before generating a share code for page choices.
+
+Specific labels can open more expressive layouts. Use **Final action** after **Synopsis**, **Episode turn** after the episode it changes, or **Access limits** alongside **Access**. Use **Next season** and **Later seasons** after **Future seasons** to show how an idea grows. Continuous layouts keep the copy together in one passage.
 
 Use **Cold open line**, **Cover sound**, or **Cover fact** when the cover needs an actual line or cue. Use **Cover record** to credit the object pictured on the cover. On archive pages, **First record source**, **First record date**, **Second record source**, and **Second record date** keep each source beside its own picture.
 
@@ -24,7 +28,7 @@ Use **Lighting study A** and **Lighting study B** to describe what each frame sh
 
 Use **Shared sound cue** for the event two listeners hear. Use **First listening position** and **First listening note** to name the position and what can be heard there. Repeat with **Second listening position** and **Second listening note**.
 
-Use **Previous work title**, **Previous work credit**, and **Previous work version** to identify the work you’re sending. **Previous work excerpt** accepts a scene cue or the exact time range in that version. Use **Previous work** to say what the reader should watch for.
+Use **Previous work title**, **Previous work credit**, and **Previous work version** to identify the work you’re sending. Use **Previous work excerpt** for the scene cue or the exact time range in that version. Use **Previous work** to say what the reader should watch for.
 
 Use **Departure under review** to give two documentary accounts a common subject. Keep **First account** with **First account source** and **Second account** with **Second account source**. Use **Unresolved interval** to describe the gap that remains.
 
@@ -38,7 +42,7 @@ For audio drama, use **Opening sound**, **Audio script status**, **Speaker and p
 
 For a game pitch, use **Player action**, **Interaction status**, **Immediate response**, and **Later consequence**. Give a branch **Shared situation**, **Branch status**, **Left choice**, **Right choice**, **Rejoin event**, and **Persistent effect**. On a page about a changing place, use **Earlier world state**, **Later world state**, **Evidence status**, **State trigger**, and **Persistence scope**. Describe a change the player can recognize.
 
-For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. A continuous **Comparisons** passage can stay in one reading field.
+For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. Use **Comparisons** when the references read as one passage.
 
 Each choice and recipe page gives a reason. The current data contains 195 Copy In rules, 129 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 

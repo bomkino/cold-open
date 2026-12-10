@@ -1,0 +1,471 @@
+{
+  "id": "one-sheet-letter-evidence",
+  "paper": "letter",
+  "family": "one-sheet-portrait",
+  "name": "The evidence print · US Letter",
+  "beat": "one-sheet",
+  "purpose": "Let a single upright still hold the right side of a US Letter pitch.",
+  "rationale": {
+    "beat": "Let a single upright still hold the right side of a US Letter pitch.",
+    "why_this_composition": "Set the title once across the top, then read the premise and facts down the left. The picture continues alongside them. Separate the request and contact below.",
+    "use_when": "Use an upright view that makes the daily work or defining action visible.",
+    "avoid_when": "Use the decision sheet if the premise needs a long line or the still only works wide.",
+    "pairs_with": [
+      "one-sheet-letter-continuation"
+    ],
+    "teaches": "Give the image and the reading column enough room for their own detail.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "one-sheet",
+    "portrait",
+    "letter"
+  ],
+  "soul": "Give the image and the reading column enough room for their own detail.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "film-title",
+      "type": "text",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 15,
+        "w": 231,
+        "h": 53
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Add the film title.",
+        "example": "The Pool at Six",
+        "caveat": "Use the title a reader should remember."
+      }
+    },
+    {
+      "id": "premise",
+      "type": "text",
+      "beat": "logline",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 84,
+        "w": 113,
+        "h": 96
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 38,
+        "placeholder": "Add the premise.",
+        "example": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him.",
+        "caveat": "Give the central action and what makes the choice difficult."
+      }
+    },
+    {
+      "id": "facts",
+      "type": "text",
+      "beat": "facts",
+      "role": "credits",
+      "color": "ink-muted",
+      "box": {
+        "x": 12,
+        "y": 190,
+        "w": 113,
+        "h": 52
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 22,
+        "placeholder": "Add the practical facts.",
+        "example": "Short / 12 minutes / drama / revised script / microbudget / pool and bus stop.",
+        "caveat": "Give the format, running time and current stage."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "id": "evidence-still",
+      "type": "image",
+      "box": {
+        "x": 130,
+        "y": 83,
+        "w": 113,
+        "h": 169
+      },
+      "aspect": 0.6686,
+      "focal": [
+        0.51,
+        0.5
+      ],
+      "align": "center",
+      "anchor": "top",
+      "fit": "cover",
+      "artDirection": "Choose a vertical gesture that remains readable alongside the working copy. Keep hands and any necessary object clear."
+    },
+    {
+      "id": "reply-rule",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 12,
+        "y": 256,
+        "w": 231,
+        "h": 0.3
+      },
+      "intentionalGridBreak": "Use a print hairline thinner than one fine-grid step."
+    },
+    {
+      "id": "ask",
+      "type": "text",
+      "beat": "ask",
+      "role": "credits",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 268,
+        "w": 231,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 28,
+        "placeholder": "Give the reader one next step.",
+        "example": "Producer and pool access for a morning. Start with rehearsal before putting a camera in the water.",
+        "caveat": "Name what the reader can help arrange and what it would let you do."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "id": "contact",
+      "type": "text",
+      "beat": "contact",
+      "role": "credits",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 301,
+        "w": 231,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 14,
+        "placeholder": "Add a reply address.",
+        "example": "pool-at-six@example.com",
+        "caveat": "Give one reliable way to reply."
+      },
+      "hideWhenEmpty": true
+    }
+  ],
+  "axes": {
+    "arrangements": [
+      {
+        "id": "wider-picture",
+        "name": "A wider frame",
+        "why": "Protect a figure whose action needs lateral room.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 84,
+              "w": 103,
+              "h": 96
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 190,
+              "w": 103,
+              "h": 52
+            }
+          },
+          {
+            "id": "evidence-still",
+            "box": {
+              "x": 120,
+              "y": 84,
+              "w": 123,
+              "h": 168
+            },
+            "aspect": 0.732
+          }
+        ]
+      },
+      {
+        "id": "longer-column",
+        "name": "Give the premise measure",
+        "why": "Move the picture outward to hold a longer premise in one field.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 84,
+              "w": 125,
+              "h": 98
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 192,
+              "w": 125,
+              "h": 50
+            }
+          },
+          {
+            "id": "evidence-still",
+            "box": {
+              "x": 144,
+              "y": 83,
+              "w": 99,
+              "h": 169
+            },
+            "aspect": 0.59
+          }
+        ]
+      },
+      {
+        "id": "lower-image",
+        "name": "Pair the image with the facts",
+        "why": "Let the premise begin alone and hold the lower picture next to the working note.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 84,
+              "w": 231,
+              "h": 54
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 156,
+              "w": 113,
+              "h": 82
+            }
+          },
+          {
+            "id": "evidence-still",
+            "box": {
+              "x": 130,
+              "y": 145,
+              "w": 113,
+              "h": 107
+            },
+            "aspect": 1.056,
+            "focal": [
+              0.51,
+              0.56
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shorter-open",
+        "name": "Open the left column",
+        "why": "Put the premise farther down beside a tall photograph with clear shape.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 104,
+              "w": 113,
+              "h": 79
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 195,
+              "w": 113,
+              "h": 43
+            }
+          },
+          {
+            "id": "evidence-still",
+            "box": {
+              "x": 130,
+              "y": 78,
+              "w": 113,
+              "h": 169
+            },
+            "aspect": 0.6686
+          }
+        ]
+      },
+      {
+        "id": "picture-left",
+        "name": "The still opens at the left",
+        "why": "Lead with the upright evidence and read the premise and facts along its right edge.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 130,
+              "y": 84,
+              "w": 113,
+              "h": 96
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 130,
+              "y": 190,
+              "w": 113,
+              "h": 52
+            }
+          },
+          {
+            "id": "evidence-still",
+            "box": {
+              "x": 12,
+              "y": 83,
+              "w": 113,
+              "h": 169
+            }
+          }
+        ]
+      },
+      {
+        "id": "tall-title",
+        "name": "Room for a tall title",
+        "why": "Move the lower composition down for a longer title and keep the reply open.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 12,
+              "y": 12,
+              "w": 231,
+              "h": 69
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 94,
+              "w": 113,
+              "h": 89
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 192,
+              "w": 113,
+              "h": 55
+            }
+          },
+          {
+            "id": "evidence-still",
+            "box": {
+              "x": 130,
+              "y": 91,
+              "w": 113,
+              "h": 161
+            },
+            "aspect": 0.702
+          }
+        ]
+      },
+      {
+        "id": "request-moment",
+        "name": "More breathing room for the request",
+        "why": "Raise the still and the facts to give the reply area air.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 79,
+              "w": 113,
+              "h": 90
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 177,
+              "w": 113,
+              "h": 57
+            }
+          },
+          {
+            "id": "evidence-still",
+            "box": {
+              "x": 130,
+              "y": 77,
+              "w": 113,
+              "h": 160
+            },
+            "aspect": 0.706
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 244,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 12,
+              "y": 255,
+              "w": 231,
+              "h": 35
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 12,
+              "y": 299,
+              "w": 231,
+              "h": 17
+            }
+          }
+        ]
+      }
+    ],
+    "rule": "Move a real reading field to give the supplied writing or picture the right amount of room."
+  }
+}

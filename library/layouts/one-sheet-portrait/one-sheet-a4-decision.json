@@ -1,0 +1,770 @@
+{
+  "id": "one-sheet-a4-decision",
+  "paper": "a4",
+  "family": "one-sheet-portrait",
+  "name": "The decision sheet · A4",
+  "beat": "one-sheet",
+  "purpose": "Carry a film from its title and premise to one practical request on A4.",
+  "rationale": {
+    "beat": "Carry a film from its title and premise to one practical request on A4.",
+    "why_this_composition": "Set the premise on a broad left measure. Turn inward for the production facts, then return to the title edge for the request and contact.",
+    "use_when": "Send to someone who can make a call about the project after one read.",
+    "avoid_when": "Use the evidence print if a still would make the request easier to understand.",
+    "pairs_with": [
+      "one-sheet-a4-continuation"
+    ],
+    "teaches": "Leave a real pause before asking the reader for something.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "one-sheet",
+    "portrait",
+    "a4"
+  ],
+  "soul": "Leave a real pause before asking the reader for something.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "film-title",
+      "type": "text",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 10,
+        "y": 13,
+        "w": 190,
+        "h": 44
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Add the film title.",
+        "example": "The Pool at Six",
+        "caveat": "Use the title a reader should remember."
+      }
+    },
+    {
+      "id": "title-mark",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 10,
+        "y": 66,
+        "w": 43,
+        "h": 0.25
+      },
+      "intentionalGridBreak": "Use a print hairline thinner than one fine-grid step."
+    },
+    {
+      "id": "premise",
+      "type": "text",
+      "beat": "logline",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 10,
+        "y": 80,
+        "w": 141,
+        "h": 51
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 44,
+        "placeholder": "Add the premise.",
+        "example": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him.",
+        "caveat": "Give the central action and what makes the choice difficult."
+      }
+    },
+    {
+      "id": "facts",
+      "type": "text",
+      "beat": "facts",
+      "role": "credits",
+      "color": "ink-muted",
+      "box": {
+        "x": 53,
+        "y": 147,
+        "w": 147,
+        "h": 36
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 26,
+        "placeholder": "Add the practical facts.",
+        "example": "Short / 12 minutes / drama / revised script / microbudget / pool and bus stop.",
+        "caveat": "Give the format, running time and current stage."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "id": "reply-rule",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 10,
+        "y": 197,
+        "w": 190,
+        "h": 0.25
+      },
+      "intentionalGridBreak": "Use a print hairline thinner than one fine-grid step."
+    },
+    {
+      "id": "ask",
+      "type": "text",
+      "beat": "ask",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 10,
+        "y": 209,
+        "w": 141,
+        "h": 38
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 28,
+        "placeholder": "Give the reader one next step.",
+        "example": "Producer and pool access for a morning. Start with rehearsal before putting a camera in the water.",
+        "caveat": "Name what the reader can help arrange and what it would let you do."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "id": "contact",
+      "type": "text",
+      "beat": "contact",
+      "role": "credits",
+      "color": "ink",
+      "box": {
+        "x": 10,
+        "y": 260,
+        "w": 190,
+        "h": 22
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 14,
+        "placeholder": "Add a reply address.",
+        "example": "pool-at-six@example.com",
+        "caveat": "Give one reliable way to reply."
+      },
+      "hideWhenEmpty": true
+    }
+  ],
+  "axes": {
+    "arrangements": [
+      {
+        "id": "long-title",
+        "name": "A title with room",
+        "why": "Let a longer title finish before the premise begins.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 10,
+              "y": 10,
+              "w": 190,
+              "h": 63
+            }
+          },
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 10,
+              "y": 81,
+              "w": 43,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 10,
+              "y": 93,
+              "w": 141,
+              "h": 48
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 59,
+              "y": 151,
+              "w": 141,
+              "h": 38
+            }
+          }
+        ]
+      },
+      {
+        "id": "premise-across",
+        "name": "Premise across the sheet",
+        "why": "Let a longer setup read at a broad measure.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 10,
+              "y": 80,
+              "w": 190,
+              "h": 51
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 108,
+              "y": 147,
+              "w": 92,
+              "h": 37
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 10,
+              "y": 211,
+              "w": 190,
+              "h": 37
+            }
+          }
+        ]
+      },
+      {
+        "id": "ask-first",
+        "name": "Request at the fold",
+        "why": "Put a time-sensitive request just below the premise.",
+        "layers": [
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 10,
+              "y": 142,
+              "w": 190,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 10,
+              "y": 153,
+              "w": 141,
+              "h": 36
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 59,
+              "y": 207,
+              "w": 141,
+              "h": 37
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 59,
+              "y": 259,
+              "w": 141,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "practical-pair",
+        "name": "Facts beside the request",
+        "why": "Read the production facts and requested action together.",
+        "layers": [
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 10,
+              "y": 169,
+              "w": 190,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 10,
+              "y": 185,
+              "w": 92,
+              "h": 51
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 108,
+              "y": 185,
+              "w": 92,
+              "h": 52
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 253,
+              "w": 190,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "continuous-spine",
+        "name": "A continuous spine",
+        "why": "Align all five fields for a fast downward scan.",
+        "layers": [
+          {
+            "id": "facts",
+            "box": {
+              "x": 10,
+              "y": 139,
+              "w": 141,
+              "h": 43
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 10,
+              "y": 188,
+              "w": 141,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 10,
+              "y": 202,
+              "w": 141,
+              "h": 42
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 254,
+              "w": 190,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "detail-before-reply",
+        "name": "Room for production details",
+        "why": "Hold qualifications with the facts above the reply.",
+        "layers": [
+          {
+            "id": "facts",
+            "box": {
+              "x": 59,
+              "y": 133,
+              "w": 141,
+              "h": 62
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 10,
+              "y": 205,
+              "w": 190,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 10,
+              "y": 216,
+              "w": 190,
+              "h": 36
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 263,
+              "w": 190,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "title-on-the-turn",
+        "name": "Title toward the outer edge",
+        "why": "Let the title face the open side of the sheet before the left-to-right reading resumes.",
+        "layers": [
+          {
+            "id": "film-title",
+            "align": "right"
+          },
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 157,
+              "y": 66,
+              "w": 43,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 59,
+              "y": 80,
+              "w": 141,
+              "h": 51
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 10,
+              "y": 148,
+              "w": 141,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "upper-request",
+        "name": "A quicker request",
+        "why": "Keep the reader’s practical decision close to the premise, with the reference details below.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 59,
+              "y": 76,
+              "w": 141,
+              "h": 54
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 59,
+              "y": 138,
+              "w": 141,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 59,
+              "y": 150,
+              "w": 141,
+              "h": 43
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 10,
+              "y": 215,
+              "w": 141,
+              "h": 32
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 265,
+              "w": 190,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "margin-reply",
+        "name": "The reply at the edge",
+        "why": "Set the way to respond apart from the request, aligned to the other paper edge.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 10,
+              "y": 83,
+              "w": 141,
+              "h": 48
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 10,
+              "y": 151,
+              "w": 141,
+              "h": 37
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 59,
+              "y": 198,
+              "w": 141,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 59,
+              "y": 214,
+              "w": 141,
+              "h": 37
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 59,
+              "y": 261,
+              "w": 141,
+              "h": 19
+            },
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "id": "centered-letter",
+        "name": "A formal address",
+        "why": "Give a short pitch the centered rhythm of a letter, with the reply on the same axis.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 10,
+              "y": 15,
+              "w": 190,
+              "h": 44
+            },
+            "align": "center"
+          },
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 83,
+              "y": 66,
+              "w": 44,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 33,
+              "y": 80,
+              "w": 144,
+              "h": 51
+            },
+            "align": "center"
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 33,
+              "y": 146,
+              "w": 144,
+              "h": 36
+            },
+            "align": "center"
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 45,
+              "y": 197,
+              "w": 120,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 33,
+              "y": 211,
+              "w": 144,
+              "h": 40
+            },
+            "align": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 262,
+              "w": 190,
+              "h": 20
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "facts-in-the-margin",
+        "name": "Facts open the sheet",
+        "why": "For a practical reader, let a short format and stage line sit above the main pitch as a running head.",
+        "layers": [
+          {
+            "id": "facts",
+            "box": {
+              "x": 10,
+              "y": 12,
+              "w": 190,
+              "h": 23
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 10,
+              "y": 44,
+              "w": 190,
+              "h": 44
+            }
+          },
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 10,
+              "y": 96,
+              "w": 43,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 10,
+              "y": 112,
+              "w": 141,
+              "h": 48
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 10,
+              "y": 175,
+              "w": 190,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 10,
+              "y": 191,
+              "w": 190,
+              "h": 47
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 251,
+              "w": 190,
+              "h": 23
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-reply-column",
+        "name": "A reply beside the pitch",
+        "why": "Keep the premise on the left and make the practical request and its address one adjacent reading group.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 10,
+              "y": 87,
+              "w": 92,
+              "h": 91
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 10,
+              "y": 199,
+              "w": 92,
+              "h": 39
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 105,
+              "y": 82,
+              "w": 0.25,
+              "h": 158
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 116,
+              "y": 93,
+              "w": 84,
+              "h": 82
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 116,
+              "y": 184,
+              "w": 84,
+              "h": 39
+            }
+          }
+        ]
+      }
+    ],
+    "rule": "Move a real reading field to give the supplied writing or picture the right amount of room."
+  }
+}

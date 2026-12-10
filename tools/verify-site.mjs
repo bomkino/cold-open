@@ -5,6 +5,7 @@ import { extname, join, resolve, relative } from 'node:path';
 import { promisify } from 'node:util';
 import { chromium } from 'playwright';
 import { toHex } from '../src/color/index.ts';
+import { verifyPortraits } from './verify-portrait.mjs';
 
 const exec = promisify(execFile);
 const artifact = 'build/site-proof';
@@ -207,6 +208,65 @@ try {
   }));
   assert.deepEqual(completeSparseFrames, [1, ...Array(10).fill(0)]);
   observations.push({journey:'The complete one-photo draft carries character and long tone copy without stand-ins or writing prompts',pages:contents.length,pictures:completeSparseFrames});
+  await sparse.getByRole('button', {name:'Read deck',exact:true}).press('Enter');
+  const reading = sparse.getByRole('list', { name:'Deck reading view' });
+  await reading.waitFor({state:'visible'});
+  assert.equal(await sparse.locator('#pages').isVisible(), false);
+  const articles = reading.getByRole('article');
+  assert.equal(await articles.count(),contents.length);
+  for (const [index, section] of sparseSource.split('\n\n').entries()) {
+    const text = section.replace(/^[^:]+: /u, '');
+    assert.ok((await articles.nth(index).textContent()).replace(/\s+/gu,' ').includes(text));
+  }
+  assert.equal(await reading.locator('img').count(),1);
+  const readingSizes = [];
+  for (const width of [320,390,1280]) {
+    await sparse.setViewportSize({ width,height:844 });
+    const reflow = await reading.evaluate((list) => ({
+      overflow: document.documentElement.scrollWidth > innerWidth + 1 || list.scrollWidth > list.clientWidth + 1,
+      body: Math.min(...[...list.querySelectorAll('[data-role="body"]')].map((element) => parseFloat(getComputedStyle(element).fontSize))),
+      layoutControls: document.getElementById('layout-view').getAttribute('aria-pressed'),
+    }));
+    assert.equal(reflow.overflow,false,`The built deck overflows the reading view at ${width}px.`);
+    assert.ok(reflow.body >= 18,`Reading text is only ${reflow.body}px at ${width}px.`);
+    assert.equal(reflow.layoutControls,'false');
+    readingSizes.push({width,body:reflow.body});
+    if (width === 390) {
+      await reading.locator('article').first().scrollIntoViewIfNeeded();
+      await reading.locator('img').evaluate((image) => image.decode());
+      await sparse.screenshot({path:`${artifact}/editor-reading-mobile.jpg`,type:'jpeg',quality:87,animations:'disabled'});
+    }
+  }
+  const readingDownload = sparse.waitForEvent('download');
+  await sparse.locator('#pptx').press('Enter');
+  const readingPath = `${artifact}/the-plate-between-us-from-reading-view.pptx`;
+  await (await readingDownload).saveAs(readingPath);
+  assert.deepEqual(await readFile(readingPath),await readFile(completeSparsePath),'The reading view does not change the editable presentation.');
+  await sparse.getByRole('button', {name:'Layouts', exact:true}).press('Enter');
+  assert.equal(await reading.isVisible(),false);
+  assert.equal(await sparsePages.count(),contents.length);
+  observations.push({journey:'Reading view keeps all writing and the source crop, at phone reading size, with unchanged editable export',pages:contents.length,readingSizes});
+
+  await sparse.setViewportSize({width:390,height:844});
+  await sparse.getByText('Use colors from a still', {exact:true}).click();
+  await sparse.locator('#palette-still').setInputFiles('library/images/the-second-first-course/commission-commercial-latch-wide.jpg');
+  await sparse.getByText('Day and night colors are ready.', {exact:true}).waitFor({state:'visible'});
+  const colorSamples = sparse.locator('#still-palette-preview .still-palette-sample');
+  const papers = await colorSamples.evaluateAll((samples) => samples.map((sample) => sample.style.backgroundColor));
+  assert.equal(papers.length,2);
+  assert.notEqual(papers[0],papers[1]);
+  await sparse.getByRole('button', {name:'Use these colors',exact:true}).press('Enter');
+  assert.equal(await sparse.locator('#palette').inputValue(),'still-palette');
+  await sparse.locator('#share-palette-note').waitFor({state:'visible'});
+  assert.equal(await sparse.locator('#share').isEnabled(),false);
+  assert.equal(await sparsePages.first().evaluate((slide) => slide.style.backgroundColor), papers[(await sparse.locator('#mode').inputValue()) === 'day' ? 0 : 1]);
+  assert.deepEqual(await sparsePages.locator('img').evaluateAll((images) => images.map((image) => image.alt)), ['commission-course-between-two-hands.jpg']);
+  await sparse.locator('#still-palette-preview').scrollIntoViewIfNeeded();
+  await sparse.screenshot({path:`${artifact}/editor-still-palette-mobile.jpg`,type:'jpeg',quality:87,animations:'disabled'});
+  await sparse.locator('#palette').selectOption('pool-light');
+  await sparse.locator('#share-palette-note').waitFor({state:'hidden'});
+  assert.equal(await sparse.locator('#share').isEnabled(),true);
+  observations.push({journey:'Extract and apply a palette from a local still and return to the library palette',papers});
   await sparse.close();
   const scrim = await newProof(context, 'mobile scrim adjustment');
   await scrim.goto(`${origin}/scrim/`, {waitUntil:'networkidle'});
@@ -430,6 +490,7 @@ try {
     observations.push({journey:'Every featured slide prints as native-size PDF with selectable text',slides,bytes:bytes.length});
   }
   await sample.close();
+  if (process.argv.includes('--pdf')) observations.push(await verifyPortraits(browser, newProof, origin, artifact));
   const inspectedSamples = [];
   for (const [id, design] of Object.entries(designs)) {
     const display = await newProof(sampleContext,id);

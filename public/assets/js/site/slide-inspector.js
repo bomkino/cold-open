@@ -9,7 +9,7 @@ function createInspector() {
     const zoom = make('div', 'slide-inspector-zoom');
     zoom.setAttribute('role', 'group');
     zoom.setAttribute('aria-label', 'Zoom');
-    const fit = make('button', 'button button-outline', 'Fit');
+    const fit = make('button', 'button button-outline', 'Fit screen');
     const native = make('button', 'button button-outline', '100%');
     const close = make('button', 'button button-outline', 'Close');
     fit.type = native.type = close.type = 'button';

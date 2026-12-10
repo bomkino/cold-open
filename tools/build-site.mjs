@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { resolve } from '../build/compiled/engine/index.js';
 import { fitPositionedText } from '../build/compiled/engine/text-fit.js';
 import { readFontMetrics } from '../build/compiled/engine/text-metrics.js';
-import { escapeHtml, fontStyles, renderSlide, slideStyles } from '../build/compiled/render-html/index.js';
+import { escapeHtml, fontStyles, printPageStyles, renderSlide, slideStyles } from '../build/compiled/render-html/index.js';
 import { genres } from '../build/compiled/planner/index.js';
 import { gallerySlide } from '../build/compiled/site/shared.js';
 import { about, catalog, editor, home, learn, tool } from '../src/site/pages.mjs';
@@ -189,7 +189,7 @@ const fontCredits = [...sources].filter((path) => path.endsWith('/OFL.txt')).map
   name: escapeHtml(names.get(dirname(path)) ?? basename(dirname(path)).replaceAll('-', ' ')), url: `/${path}`,
 })).sort((a, b) => a.name.localeCompare(b.name));
 const imageCredits = Object.keys(imageData).length
-  ? '<p>Sample stills were generated for Cold Open and are shared under CC0 1.0. The procedural stand-ins are made with Cold Open’s background tool.</p>'
+  ? '<p>Sample stills were generated for Cold Open and are shared under CC0 1.0. The abstract placeholder images are made with Cold Open’s background tool.</p>'
   : '<p>The sample decks use original stand-ins from Cold Open’s background tool, released under CC0 1.0.</p>';
 
 const modules = ['engine', 'color', 'copyin', 'planner', 'code', 'variants', 'render-html', 'render-pptx', 'scrim', 'backdrop', 'site'];
@@ -202,7 +202,7 @@ await Promise.all([
   copy('LICENSE', 'licenses/CC0.txt'),
   copy('library/schema/layout.schema.json', 'data/layout.schema.json'),
   copy('library/examples/layout.json', 'data/example-layout.json'),
-  write('assets/site.css', `${await readFile(fromRoot('src/site/site.css'), 'utf8')}\n${slideStyles}`),
+  write('assets/site.css', `${await readFile(fromRoot('src/site/site.css'), 'utf8')}\n${slideStyles}\n${printPageStyles}`),
   writeJson('data/catalog.json', siteCatalog),
   writeJson('data/layout-lines.json', layoutLines),
   writeJson('data/layouts.json', layouts),

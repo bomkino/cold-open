@@ -1,3 +1,4 @@
+import { paperSizes } from '../engine/grid.ts';
 import { placeImage } from '../engine/resolve.ts';
 import type { PositionedBox, PositionedImage, PositionedText, Rect, Slide } from '../engine/types.ts';
 
@@ -31,6 +32,20 @@ export const slideStyles = `
 .co-image{overflow:hidden}
 .co-image>img{position:absolute;max-width:none;display:block}
 .co-image-missing{background:#283636}
+`;
+
+// Print zoom scales the layout before the browser divides it into physical pages.
+export const printPageStyles = `${Object.entries(paperSizes).map(([paper, { css, printScale }]) => `
+@page cold-open-${paper}{size:${css.width} ${css.height};margin:0}
+@media print {
+  .co-print-page[data-paper="${paper}"]{page:cold-open-${paper};width:${css.width};height:${css.height}}
+  .co-print-page[data-paper="${paper}"] .co-slide{position:absolute;inset:0 auto auto 0;zoom:${printScale}}
+}`).join('')}
+@media print {
+  .co-print-page{position:relative;overflow:hidden;break-after:page}
+  .co-print-page:not([data-paper]){page:cold-open-deck}
+  .co-print-page:last-child{break-after:auto}
+}
 `;
 
 export function fontStyles(slides: readonly Slide[], options: HtmlOptions = {}): string {
@@ -83,15 +98,25 @@ export function renderSlide(slide: Slide, options: HtmlOptions = {}): string {
   return `<article class="co-slide" data-layout="${escapeHtml(slide.id)}" aria-label="${escapeHtml(slide.title)}" style="${size}">${slide.boxes.map((box) => layerMarkup(box, options)).join('')}</article>`;
 }
 
+export function renderPrintPages(slides: readonly Slide[], options: HtmlOptions = {}): string {
+  return slides.map((slide) => {
+    const edition = slide.paper ? ` data-paper="${slide.paper}"` : '';
+    return `<div class="co-print-page"${edition}>${renderSlide(slide, options)}</div>`;
+  }).join('\n');
+}
+
 export function renderDeck(slides: readonly Slide[], title: string, options: HtmlOptions = {}): string {
-  const width = slides[0]?.width ?? 1920;
-  const height = slides[0]?.height ?? 1080;
+  const hasPaper = slides.some(({ paper }) => paper);
+  const landscape = slides.find(({ paper }) => !paper);
+  const width = landscape?.width ?? 1920;
+  const height = landscape?.height ?? 1080;
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${escapeHtml(title)}</title>
 <style>${fontStyles(slides, options)}
 ${slideStyles}
 html,body{margin:0}body{display:grid;justify-content:start;gap:18px;background:#252522}
-@page{size:${px(width)} ${px(height)};margin:0}
-@media print{body{display:block;background:none}.co-slide{break-after:page}.co-slide:last-child{break-after:auto}}
-</style></head><body>${slides.map((slide) => renderSlide(slide, options)).join('\n')}</body></html>`;
+@page${hasPaper ? ' cold-open-deck' : ''}{size:${px(width)} ${px(height)};margin:0}
+@media print{body{display:block;background:none}${hasPaper ? '' : '.co-slide{break-after:page}.co-slide:last-child{break-after:auto}'}}
+${hasPaper ? printPageStyles : ''}
+</style></head><body>${hasPaper ? renderPrintPages(slides, options) : slides.map((slide) => renderSlide(slide, options)).join('\n')}</body></html>`;
 }

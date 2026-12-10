@@ -1,19 +1,22 @@
 import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
-import { deriveGrid, inside, inPixels } from '../src/engine/grid.ts';
+import { deriveGrid, inside, inPixels, layoutGeometry, paperSizes } from '../src/engine/grid.ts';
 import { contrast, toHex } from '../src/color/index.ts';
+import { paletteContrastPairs } from '../src/color/still-palette.ts';
 import { readJson } from './schema.mjs';
 import { loadFaces, loadLibrary } from './library.mjs';
 import { imageSize } from './image-size.mjs';
 import { compileLayoutExamples } from './layout-examples.mjs';
 
-export const contrastPairs = [
-  ['ink', 'paper', 4.5], ['ink-muted', 'paper', 4.5], ['accent', 'paper', 3],
-  ['accent-ink', 'accent', 4.5], ['ink-on-picture', 'picture-scrim', 4.5],
-];
+export const contrastPairs = paletteContrastPairs;
 
-export function auditLayout(layout, canvas, grid) {
+export function auditLayout(layout, fallbackCanvas, fallbackGrid) {
+  const { canvas, grid } = layoutGeometry(layout, fallbackCanvas, fallbackGrid);
   const issues = [];
+  if (layout.paper && (layout.deckTypes.some((type) => type !== 'one-sheet') ||
+      !['one-sheet', 'other-notes'].includes(layout.beat))) {
+    issues.push('A portrait layout needs a One-sheet or continuation beat.');
+  }
   const ids = new Set();
   for (const layer of layout.layers) {
     if (ids.has(layer.id)) issues.push(`${layer.id} is duplicated.`);
@@ -137,7 +140,7 @@ async function auditPicturePrompts(layouts) {
 
 export async function checkLibrary() {
   const library = await loadLibrary();
-  deriveGrid(library.canvas, library.grid);
+  for (const { canvas, grid } of [library, ...Object.values(paperSizes)]) deriveGrid(canvas, grid);
   const issues = await auditManifests();
   const { minimum, issues: paletteIssues } = auditPalettes(library.palettes);
   issues.push(...paletteIssues);

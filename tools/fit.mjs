@@ -1,5 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
+import { layoutStage } from '../src/engine/grid.ts';
 import { fitPositionedText, isLoneShortWord } from '../src/engine/text-fit.ts';
 import { fontStyles, renderSlide, slideStyles } from '../src/render-html/index.ts';
 import { applyVariant } from '../src/variants/index.ts';
@@ -17,7 +18,6 @@ if (!layouts.length) throw new Error('No matching layouts for the fit audit.');
 const firstPalette = library.palettes.find(({ id }) => id === 'pool-light');
 const styles = ['instrument-dm','barlow-work'].map((id) => library.pairs.find((pair) => pair.id === id));
 const metrics = await loadFaces(library.pairs);
-const stage = { x: 0, y: 0, w: library.canvas.width / library.grid.step, h: library.canvas.height / library.grid.step };
 const origin = 'http://cold-open-contacts.local';
 const tight = new Set(['display', 'title', 'quote']);
 const report = { layoutCount: layouts.length, ownBoxes: 0, browserBoxes: 0, zeroSlack: 0, differences: [], overflows: [], loneWords: [], outOfBudget: 0 };
@@ -87,6 +87,7 @@ try {
   const variantIndex = includeVariants ? await readJson('library/variant-index.json') : {};
   const batch = [];
   for (const master of layouts) {
+    const stage = layoutStage(master, library.canvas, library.grid);
     const cases = [master,...(variantIndex[master.id] ?? []).map((item) => applyVariant(master, item, stage))];
     for (const layout of cases) {
       const projects = library.samples.filter((sample) => layout.deckTypes.includes(sample.deckType));

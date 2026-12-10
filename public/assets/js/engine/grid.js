@@ -1,3 +1,26 @@
+export const paperSizes = {
+    a4: {
+        name: 'A4',
+        canvas: { width: 1260, height: 1782 },
+        grid: { step: 6, margin: 60, gutter: 36, columns: 4, baseline: 6 },
+        css: { width: '210mm', height: '297mm' },
+        printScale: 96 / (25.4 * 6),
+    },
+    letter: {
+        name: 'US Letter',
+        canvas: { width: 1275, height: 1650 },
+        grid: { step: 5, margin: 60, gutter: 25, columns: 4, baseline: 15 },
+        css: { width: '8.5in', height: '11in' },
+        printScale: 96 / 150,
+    },
+};
+export function layoutGeometry(layout, canvas, grid) {
+    return layout.paper ? paperSizes[layout.paper] : { canvas, grid };
+}
+export function layoutStage(layout, canvas, grid) {
+    const geometry = layoutGeometry(layout, canvas, grid);
+    return { x: 0, y: 0, w: geometry.canvas.width / geometry.grid.step, h: geometry.canvas.height / geometry.grid.step };
+}
 export function deriveGrid(canvas, grid) {
     const values = [canvas.width, canvas.height, grid.step, grid.margin, grid.gutter, grid.columns, grid.baseline];
     if (values.some((value) => !Number.isSafeInteger(value) || value <= 0)) {

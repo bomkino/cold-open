@@ -4,22 +4,24 @@ import { toHex } from '../color/index.ts';
 import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.ts';
 import type { CopyInResult } from '../copyin/index.ts';
 import { sectionRules } from '../copyin/rules.ts';
-import { resolve } from '../engine/index.ts';
-import type { DeckType, FontPair, ImageAsset, Layout, Mode, Palette, Scale, Size, Slide } from '../engine/index.ts';
+import { layoutStage, paperSizes, resolve } from '../engine/index.ts';
+import type { DeckType, FontPair, ImageAsset, Layout, Mode, Palette, Paper, Scale, Size, Slide } from '../engine/index.ts';
 import { assignSampleArt, preferredSampleVariant, samplePictureSlots } from '../engine/sample-art.ts';
 import { fitPositionedText } from '../engine/text-fit.ts';
 import { readFontMetrics } from '../engine/text-metrics.ts';
 import type { FontMetrics } from '../engine/text-metrics.ts';
 import { planDeck } from '../planner/index.ts';
 import type { DeckPlan, LayoutChoice, MasterChoice, PlannedPage, PlannerAnswers } from '../planner/index.ts';
-import { renderSlide } from '../render-html/index.ts';
+import { renderPrintPages } from '../render-html/index.ts';
 import type { PptxImage } from '../render-pptx/index.ts';
 import { applyVariant } from '../variants/index.ts';
 import type { VariantChoice } from '../variants/index.ts';
+import { readingPages } from './deck-reading.ts';
 import { takeDraft } from './draft.ts';
 import { availablePlates, byId, colorRoles, download, getCatalog, getLayouts, humanize, make, pictureAssignments, readData, sampleAssets, selectOptions, setFonts, slideFrame } from './shared.ts';
 import type { Catalog, Option, SitePicture } from './shared.ts';
 import { inspectPageButton } from './slide-inspector.ts';
+import { bindStillPalette } from './still-palette.ts';
 
 const source = byId<HTMLTextAreaElement>('source-copy');
 const settings = byId<HTMLFormElement>('settings-form');
@@ -49,6 +51,8 @@ let codec: ShareCodec;
 let result: CopyInResult | undefined;
 let currentPlan: DeckPlan | undefined;
 let displayedSlides: Slide[] = [];
+let reading = false;
+let stillPalette: Palette | undefined;
 let localPictures: LocalPicture[] = [];
 let sampleId: string | undefined;
 let planRequest = 0;
@@ -90,7 +94,22 @@ function clearPreview(): void {
   buildButton.disabled = false;
   buildButton.firstChild!.textContent = 'Preview my deck ';
   byId('pages').replaceChildren();
+  showDeckView(false);
   byId('print-deck').replaceChildren();
+}
+
+function showDeckView(readingView: boolean): void {
+  reading = readingView;
+  byId('layout-view').setAttribute('aria-pressed', String(!reading));
+  byId('reading-view').setAttribute('aria-pressed', String(reading));
+  status('preview-instructions', reading ? 'Switch to Layouts to adjust a page.' : 'Choose a layout on any page, then download the deck.');
+  expose('pages', !reading);
+  expose('reading-pages', reading);
+  const list = byId('reading-pages');
+  if (reading) {
+    const colors = activeStyle.palette.colors[activeStyle.mode];
+    list.replaceChildren(readingPages(displayedSlides, { paper: toHex(colors.paper), ink: toHex(colors.ink), muted: toHex(colors['ink-muted']) }));
+  } else list.replaceChildren();
 }
 
 function setSource(text: string, id?: string): void {
@@ -153,6 +172,7 @@ function useSample(id: string, focus: boolean): void {
   if (!sample) return;
   setSource(sample.raw, sample.id);
   set('deck-type', sample.deckType);
+  syncPaperField();
   set('genre', sample.genre);
   set('stills', 'yes');
   syncPicturesField();
@@ -163,12 +183,25 @@ function useSample(id: string, focus: boolean): void {
 }
 
 function currentStyle(): SelectedStyle {
+  const paletteId = val('palette');
   return {
-    palette: catalog.palettes.find(({ id }) => id === val('palette'))!,
+    palette: stillPalette?.id === paletteId ? stillPalette : catalog.palettes.find(({ id }) => id === paletteId)!,
     pair: catalog.pairs.find(({ id }) => id === val('pair'))!,
     scale: catalog.scales.find(({ id }) => id === val('size'))!,
     mode: val('mode') as Mode,
   };
+}
+
+function applyStillPalette(palette: Palette): void {
+  const menu = byId<HTMLSelectElement>('palette');
+  if (!stillPalette) {
+    const option = make('option', undefined, palette.name);
+    option.value = palette.id;
+    menu.append(option);
+  }
+  stillPalette = palette;
+  menu.value = palette.id;
+  if (currentPlan) void buildDeck(false);
 }
 
 function getAnswers(): PlannerAnswers {
@@ -235,9 +268,10 @@ function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePictur
   return slide;
 }
 
-function choiceField(label: string, options: readonly Option[], value: string, action: (value: string) => void): HTMLLabelElement {
+function choiceField(label: string, page: number, options: readonly Option[], value: string, action: (value: string) => void): HTMLLabelElement {
   const field = make('label', 'field', label);
   const menu = make('select');
+  menu.setAttribute('aria-label', `${label} for page ${page}`);
   field.append(menu);
   selectOptions(menu, options, value);
   menu.addEventListener('change', () => action(menu.value));
@@ -278,8 +312,7 @@ function drawDeck(refocus?: { index: number; field: number }): void {
       const current = choices.get(page.id);
       const master = page.options.find((option) => option.master.id === current?.master) ?? page.options[0];
       const alternatives = choicesFor(master);
-      const indexLabel = `page ${index + 1}`;
-      const layoutField = choiceField(`Layout for ${indexLabel}`, page.options.map((option) => ({ id: option.master.id, name: option.master.name })), master.master.id, (id) => {
+      const layoutField = choiceField('Layout', index + 1, page.options.map((option) => ({ id: option.master.id, name: option.master.name })), master.master.id, (id) => {
         const pick = page.options.find((option) => option.master.id === id)!;
         choices.set(page.id, { master: id, layout: pick.layout.id });
         drawDeck({ index, field: 0 });
@@ -288,7 +321,7 @@ function drawDeck(refocus?: { index: number; field: number }): void {
       if (alternatives.length > 1) {
         const variant = alternatives.map(({ layout }) => ({ id: layout.id, name: layout.id === master.master.id ? 'Original' : layout.name }));
         const preferred = current?.layout ?? master.layout.id;
-        ui.append(choiceField(`Variant for ${indexLabel}`, variant, preferred, (id) => {
+        ui.append(choiceField('Arrangement', index + 1, variant, preferred, (id) => {
           choices.set(page.id, { master: master.master.id, layout: id });
           drawDeck({ index, field: 1 });
         }));
@@ -302,14 +335,18 @@ function drawDeck(refocus?: { index: number; field: number }): void {
   displayedSlides = slideRows.flatMap(({ slide }) => slide ? [slide] : []);
   setFonts(displayedSlides);
   byId('pages').replaceChildren(...slideRows.map(({ row }) => row));
-  byId('print-deck').innerHTML = displayedSlides.map((slide) => renderSlide(slide)).join('');
+  showDeckView(reading);
+  byId('print-deck').innerHTML = renderPrintPages(displayedSlides);
   const hasHeldCopy = currentPlan.pages.some((page) => page.held.length > 0);
   const missing = slideRows.length - displayedSlides.length;
   status('preview-status', `${sampleId ? 'Fictional sample deck · ' : ''}${displayedSlides.length} ${displayedSlides.length === 1 ? 'page' : 'pages'}${missing ? ` · ${missing} without a layout` : ''}`);
   updateDraftStatus();
   pptxButton.disabled = hasHeldCopy || !displayedSlides.length;
   printButton.disabled = pptxButton.disabled;
-  byId<HTMLButtonElement>('share').disabled = !displayedSlides.length;
+  const localPalette = activeStyle.palette.id === stillPalette?.id;
+  byId<HTMLButtonElement>('share').disabled = !displayedSlides.length || localPalette;
+  expose('share-palette-note', localPalette);
+  if (localPalette) expose('share-panel', false);
   status('export-status', hasHeldCopy ? 'Some writing still needs room. Move the flagged sections or try another type size to download the deck.' : '');
   if (refocus) slideRows[refocus.index].row.querySelectorAll('select')[refocus.field]?.focus({ preventScroll: true });
 }
@@ -336,10 +373,13 @@ async function buildDeck(focus = true, shared?: ShareChoices): Promise<void> {
     const preferredMasters = design && answers.hasStills && !localPictures.length
       ? Object.fromEntries(Object.entries(design.pages).map(([beat, proof]) => [beat, proof.layout])) : undefined;
     const available = preferredMasters?.cover === 'cover-at-the-waterline' ? layouts : layouts.filter(({ id }) => id !== 'cover-at-the-waterline');
-    const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, variants, preferredMasters,
+    const paper = selectedPaper();
+    const sampleStills = paper && sampleId ? sampleAssets(catalog, sampleId).filter(({ standIn }) => !standIn).length : 0;
+    const pictureBudget = preferredMasters ? undefined : answers.hasStills ? localPictures.length || sampleStills : 0;
+    const plan = planDeck(answers, result.blocks, available, { recipe, mode: style.mode, paper, variants, preferredMasters,
       preferredVariant: preferredMasters ? (beat, pieces) => preferredSampleVariant(design?.pages[beat], pieces) : undefined,
       opening: design?.opening,
-      pictureBudget: preferredMasters ? undefined : answers.hasStills ? localPictures.length : 0,
+      pictureBudget,
       paletteIds: catalog.palettes.map(({ id }) => id), pairIds: catalog.pairs.map(({ id }) => id),
       fits: (layout, copy) => getSlide(layout, copy, style).boxes.every((box) => {
         if (box.type !== 'text' || box.placeholder) return true;
@@ -379,6 +419,13 @@ async function buildDeck(focus = true, shared?: ShareChoices): Promise<void> {
     }
   }
 }
+
+function selectedPaper(): Paper | undefined {
+  const paper = val('paper');
+  return val('deck-type') === 'one-sheet' && (paper === 'a4' || paper === 'letter') ? paper : undefined;
+}
+
+function syncPaperField(): void { expose('paper-field', val('deck-type') === 'one-sheet'); }
 
 function syncPicturesField(): void { expose('pictures-field', val('stills') === 'yes'); }
 
@@ -476,6 +523,9 @@ function applyShareCode(): void {
   try {
     const settings = codec.decode(byId<HTMLInputElement>('share-code').value);
     set('deck-type', settings.deckType);
+    const first = layouts.find(({ id }) => id === settings.pages[0]?.masterId);
+    set('paper', first?.paper ?? 'landscape');
+    syncPaperField();
     set('genre', settings.genre);
     set('palette', settings.palette);
     set('pair', settings.pair);
@@ -492,15 +542,17 @@ async function initialize(): Promise<void> {
   catalog = library;
   layouts = bank;
   const { canvas, grid } = catalog;
-  const stage = { x: 0, y: 0, w: canvas.width / grid.step, h: canvas.height / grid.step };
-  variants = Object.fromEntries(layouts.filter(({ id }) => index[id]?.length).map((master) => [
-    master.id, index[master.id].map((choice) => applyVariant(master, choice, stage)),
-  ]));
+  variants = Object.fromEntries(layouts.filter(({ id }) => index[id]?.length).map((master) => {
+    const stage = layoutStage(master, canvas, grid);
+    return [master.id, index[master.id].map((choice) => applyVariant(master, choice, stage))];
+  }));
   codec = createShareCodec({ libraryVersion: 1, deckTypes: catalog.recipes.map(({ id }) => id), genres: catalog.genres.map(({ id }) => id),
     palettes: catalog.palettes.map(({ id }) => id), pairs: catalog.pairs.map(({ id }) => id),
     masters: layouts.map(({ id }) => ({ id, variants: variants[id]?.map(({ id }) => id) })),
   });
   select('deck-type', catalog.recipes, 'short');
+  select('paper', [{ id: 'landscape', name: 'Landscape' }, ...Object.entries(paperSizes).map(([id, { name }]) => ({ id, name }))]);
+  syncPaperField();
   select('genre', catalog.genres, 'drama');
   select('length', [{ id: 'lean', name: 'Shorter' }, { id: 'expansive', name: 'More detailed' }]);
   select('room', [{ id: 'pitch-meeting', name: 'Pitch meeting' }, { id: 'email', name: 'Email' }, { id: 'festival-portal', name: 'Festival portal' }]);
@@ -527,12 +579,16 @@ async function initialize(): Promise<void> {
   });
   settings.addEventListener('submit', (event) => { event.preventDefault(); void buildDeck(); });
   settings.addEventListener('change', (event) => {
-    if (event.target === picturesInput) return;
+    if (event.target === picturesInput || (event.target as HTMLElement).id === 'palette-still') return;
+    if ((event.target as HTMLElement).id === 'deck-type') syncPaperField();
     if ((event.target as HTMLElement).id === 'stills') syncPicturesField();
     if ((event.target as HTMLElement).id === 'genre') applyGenreDefaults();
     if (currentPlan) void buildDeck(false);
   });
+  bindStillPalette(applyStillPalette);
   picturesInput.addEventListener('change', () => { void choosePictures(); });
+  byId('layout-view').addEventListener('click', () => showDeckView(false));
+  byId('reading-view').addEventListener('click', () => showDeckView(true));
   pptxButton.addEventListener('click', () => { void exportPptx(); });
   printButton.addEventListener('click', async () => {
     await document.fonts.ready;

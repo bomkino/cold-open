@@ -1,9 +1,9 @@
 {
-  "masters": 200,
-  "proposed": 9526,
-  "kept": 1650,
-  "rejected": 7876,
-  "typesChecked": 1900282,
+  "masters": 206,
+  "proposed": 9587,
+  "kept": 1689,
+  "rejected": 7898,
+  "typesChecked": 1909831,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -10982,6 +10982,298 @@
       ]
     },
     {
+      "master": "one-sheet-a4-continuation",
+      "proposed": 9,
+      "kept": [
+        {
+          "id": "one-sheet-a4-continuation.o-high-start",
+          "score": 108.64
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-quiet-start",
+          "score": 104.39
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-lower-collection",
+          "score": 103.34
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-narrow-measure",
+          "score": 100.89
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-right-measure",
+          "score": 100.89
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-edge-heading",
+          "score": 99.02
+        }
+      ],
+      "rejected": [
+        {
+          "id": "one-sheet-a4-continuation.o-full-measure",
+          "reason": "Thumbnail too close to one-sheet-a4-continuation."
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-open-inner-edge",
+          "reason": "Thumbnail too close to one-sheet-a4-continuation."
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-compact-note",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "one-sheet-a4-decision",
+      "proposed": 12,
+      "kept": [
+        {
+          "id": "one-sheet-a4-decision.o-detail-before-reply",
+          "score": 103.86
+        },
+        {
+          "id": "one-sheet-a4-decision.o-long-title",
+          "score": 102.5
+        },
+        {
+          "id": "one-sheet-a4-decision.o-facts-in-the-margin",
+          "score": 102.08
+        },
+        {
+          "id": "one-sheet-a4-decision.o-centered-letter",
+          "score": 101.67
+        },
+        {
+          "id": "one-sheet-a4-decision.o-the-reply-column",
+          "score": 101.46
+        },
+        {
+          "id": "one-sheet-a4-decision.o-title-on-the-turn",
+          "score": 101.15
+        },
+        {
+          "id": "one-sheet-a4-decision.o-upper-request",
+          "score": 100.46
+        },
+        {
+          "id": "one-sheet-a4-decision.o-practical-pair",
+          "score": 100.42
+        }
+      ],
+      "rejected": [
+        {
+          "id": "one-sheet-a4-decision.o-premise-across",
+          "reason": "Thumbnail too close to one-sheet-a4-decision."
+        },
+        {
+          "id": "one-sheet-a4-decision.o-ask-first",
+          "reason": "Thumbnail too close to one-sheet-a4-decision.o-detail-before-reply."
+        },
+        {
+          "id": "one-sheet-a4-decision.o-continuous-spine",
+          "reason": "Thumbnail too close to one-sheet-a4-decision."
+        },
+        {
+          "id": "one-sheet-a4-decision.o-margin-reply",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "one-sheet-a4-evidence",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "one-sheet-a4-evidence.o-image-by-title",
+          "score": 121.06
+        },
+        {
+          "id": "one-sheet-a4-evidence.o-longer-reply",
+          "score": 120.55
+        },
+        {
+          "id": "one-sheet-a4-evidence.o-room-for-premise",
+          "score": 120.12
+        },
+        {
+          "id": "one-sheet-a4-evidence.o-expanded-frame",
+          "score": 119.03
+        },
+        {
+          "id": "one-sheet-a4-evidence.o-image-to-the-edge",
+          "score": 118.8
+        },
+        {
+          "id": "one-sheet-a4-evidence.o-lower-photo",
+          "score": 117.36
+        }
+      ],
+      "rejected": [
+        {
+          "id": "one-sheet-a4-evidence.o-narrow-scene",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "one-sheet-letter-continuation",
+      "proposed": 11,
+      "kept": [
+        {
+          "id": "one-sheet-letter-continuation.o-close-lead",
+          "score": 107.77
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-centered-heading",
+          "score": 103.58
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-lower-collection",
+          "score": 102.52
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-offset-reading",
+          "score": 100.9
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-far-side-heading",
+          "score": 98.41
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-for-a-short-note",
+          "score": 97.47
+        }
+      ],
+      "rejected": [
+        {
+          "id": "one-sheet-letter-continuation.o-full-measure",
+          "reason": "Thumbnail too close to one-sheet-letter-continuation."
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-open-inner-edge",
+          "reason": "Thumbnail too close to one-sheet-letter-continuation."
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-quiet-start",
+          "reason": "Thumbnail too close to one-sheet-letter-continuation."
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-narrow-measure",
+          "reason": "Thumbnail too close to one-sheet-letter-continuation."
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-side-heading",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "one-sheet-letter-decision",
+      "proposed": 15,
+      "kept": [
+        {
+          "id": "one-sheet-letter-decision.o-tall-title",
+          "score": 103.3
+        },
+        {
+          "id": "one-sheet-letter-decision.o-center-opening",
+          "score": 102.76
+        },
+        {
+          "id": "one-sheet-letter-decision.o-facts-as-masthead",
+          "score": 102.45
+        },
+        {
+          "id": "one-sheet-letter-decision.o-reply-rail",
+          "score": 101.56
+        },
+        {
+          "id": "one-sheet-letter-decision.o-reply-to-the-center",
+          "score": 101.36
+        },
+        {
+          "id": "one-sheet-letter-decision.o-lead-with-reply",
+          "score": 101.32
+        },
+        {
+          "id": "one-sheet-letter-decision.o-lower-turn",
+          "score": 101.32
+        },
+        {
+          "id": "one-sheet-letter-decision.o-heading-to-edge",
+          "score": 100.98
+        }
+      ],
+      "rejected": [
+        {
+          "id": "one-sheet-letter-decision.o-premise-full-width",
+          "reason": "Thumbnail too close to one-sheet-letter-decision."
+        },
+        {
+          "id": "one-sheet-letter-decision.o-facts-as-ledger",
+          "reason": "Thumbnail too close to one-sheet-letter-decision."
+        },
+        {
+          "id": "one-sheet-letter-decision.o-request-measure",
+          "reason": "Thumbnail too close to one-sheet-letter-decision."
+        },
+        {
+          "id": "one-sheet-letter-decision.o-compact-pitch",
+          "reason": "Thumbnail too close to one-sheet-letter-decision."
+        },
+        {
+          "id": "one-sheet-letter-decision.o-focused-reply",
+          "reason": "Thumbnail too close to one-sheet-letter-decision."
+        },
+        {
+          "id": "one-sheet-letter-decision.o-one-pass",
+          "reason": "Thumbnail too close to one-sheet-letter-decision.o-lower-turn."
+        },
+        {
+          "id": "one-sheet-letter-decision.o-address-under-title",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "one-sheet-letter-evidence",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "one-sheet-letter-evidence.o-wider-picture",
+          "score": 116.03
+        },
+        {
+          "id": "one-sheet-letter-evidence.o-tall-title",
+          "score": 115.75
+        },
+        {
+          "id": "one-sheet-letter-evidence.o-request-moment",
+          "score": 115.21
+        },
+        {
+          "id": "one-sheet-letter-evidence.o-picture-left",
+          "score": 115.18
+        },
+        {
+          "id": "one-sheet-letter-evidence.o-longer-column",
+          "score": 113.81
+        },
+        {
+          "id": "one-sheet-letter-evidence.o-shorter-open",
+          "score": 113.79
+        }
+      ],
+      "rejected": [
+        {
+          "id": "one-sheet-letter-evidence.o-lower-image",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
       "master": "one-sheet-image-top",
       "proposed": 7,
       "kept": [
@@ -16366,10 +16658,6 @@
           "score": 116.12
         },
         {
-          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
-          "score": 116.12
-        },
-        {
           "id": "series-episode-closed-case.r2m1o-evidence-before-case",
           "score": 116.12
         },
@@ -16474,6 +16762,10 @@
         {
           "id": "series-episode-closed-case.r2m1o-case-ends-at-image",
           "reason": "Identical layer geometry and styling."
+        },
+        {
+          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
+          "reason": "Thumbnail too close to series-episode-closed-case.r0m1o-evidence-before-case."
         },
         {
           "id": "series-episode-closed-case.r1o-evidence-before-case",

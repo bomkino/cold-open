@@ -1,5 +1,5 @@
 import { toHex } from '../color/index.js';
-import { deriveGrid, inPixels, inside } from './grid.js';
+import { deriveGrid, inPixels, inside, layoutGeometry } from './grid.js';
 export function frameAperture(cell, layer) {
     const w = Math.min(cell.w, cell.h * layer.aspect);
     const h = w / layer.aspect;
@@ -34,7 +34,8 @@ function includes(outer, inner) {
         inner.y + inner.h <= outer.y + outer.h;
 }
 export function resolve(options) {
-    const { layout, canvas, grid, typeRoles, palette, fontPair, scale, mode } = options;
+    const { layout, typeRoles, palette, fontPair, scale, mode } = options;
+    const { canvas, grid } = layoutGeometry(layout, options.canvas, options.grid);
     deriveGrid(canvas, grid);
     if (!layout.modes.includes(mode))
         throw new Error(`${layout.id} does not support ${mode}.`);
@@ -75,5 +76,5 @@ export function resolve(options) {
             teaching: layer.teaching, placeholder: !copy?.text,
         };
     });
-    return { id: layout.id, title: options.title ?? layout.name, width: canvas.width, height: canvas.height, background, boxes };
+    return { id: layout.id, ...(layout.paper ? { paper: layout.paper } : {}), title: options.title ?? layout.name, width: canvas.width, height: canvas.height, background, boxes };
 }

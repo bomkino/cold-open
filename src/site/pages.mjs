@@ -102,20 +102,29 @@ export function editor() {
     <section id="deck-settings" class="editor-step" aria-labelledby="settings-title" hidden>
       <div class="step-heading"><div><h2 id="settings-title">Shape the deck</h2><p>Choose who will read it and how it should look.</p></div></div>
       <form id="settings-form" class="editor-body">
-        ${fieldSet('Structure', [select('deck-type', 'Deck type'), select('genre', 'Genre'), select('length', 'Length'), select('room', 'How will you share it?'), select('stills', 'Do you have stills?'), select('cast', 'Do you have cast attached?')])}
+        ${fieldSet('Structure', [select('deck-type', 'Deck type'), '<label class="field" id="paper-field" for="paper" hidden>Paper size<select id="paper" name="paper"></select></label>', select('genre', 'Genre'), select('length', 'Length'), select('room', 'How will you share it?'), select('stills', 'Do you have stills?'), select('cast', 'Do you have cast attached?')])}
         ${fieldSet('Appearance', [select('palette', 'Palette'), select('pair', 'Font pair'), select('size', 'Type size'), select('mode', 'Light or dark')])}
+        <details class="still-palette"><summary>Use colors from a still</summary><div>
+          <label class="field" for="palette-still">Still for palette<input id="palette-still" type="file" accept="image/png,image/jpeg,image/webp"></label>
+          <div id="still-palette-preview" class="still-palette-preview" aria-label="Day and night samples" hidden></div>
+          <button id="apply-still-palette" class="button button-outline" type="button" hidden>Use these colors</button>
+          <p id="still-palette-status" class="muted" role="status"></p>
+        </div></details>
         <div id="pictures-field" class="local-pictures" hidden><label for="pictures">Add stills</label><p id="picture-help">Add PNG, JPEG or WebP stills in the order you want them to appear. The preview labels any placeholder pictures.</p><input id="pictures" type="file" accept="image/png,image/jpeg,image/webp" multiple aria-describedby="picture-help"><p id="picture-status" role="status"></p></div>
         <button class="button button-amber" type="submit">Preview my deck ${right}</button>
       </form>
     </section>
     <section id="preview" class="editor-step" aria-labelledby="preview-title" hidden>
-      <div class="step-heading"><div><h2 id="preview-title" tabindex="-1">Deck preview</h2><p>Choose a layout on any page, then download the deck.</p></div><p id="preview-status" class="step-status" role="status"></p></div>
+      <div class="step-heading"><div><h2 id="preview-title" tabindex="-1">Deck preview</h2><p id="preview-instructions">Choose a layout on any page, then download the deck.</p></div><p id="preview-status" class="step-status" role="status"></p></div>
       <div class="editor-body">
         <p id="draft-status" class="draft-status" role="status" hidden></p>
         <div class="output-bar"><button id="pptx" class="button button-amber" type="button">Download PowerPoint <span aria-hidden="true">↓</span></button><button id="print" class="button button-dark" type="button">Print / save PDF</button><button id="share" class="button link-button" type="button" hidden>Get a share code</button><span id="export-status" role="status"></span></div>
+        <p id="share-palette-note" class="muted" hidden>Choose a library palette to share these page choices. Your still palette stays in this browser.</p>
         <details id="import-guide" class="guide"><summary>Import the PowerPoint into Canva</summary><ol><li>Download the PowerPoint file above.</li><li>From your Canva home page, choose <strong>Upload</strong> and select the file.</li><li>Open the imported presentation. Check line breaks and fonts before you send it.</li></ol><p>Canva import and free-plan font availability are unverified.</p></details>
         <div id="share-panel" class="share-panel" hidden><label class="field" for="share-code">Share code<input id="share-code" type="text" spellcheck="false" autocomplete="off"></label><button type="button" class="button button-dark" id="apply-code">Apply code</button><p>This code shares layouts and styling. Paste the original writing and add the pictures before applying it.</p><p id="share-status" role="status"></p></div>
+        <div class="preview-view" role="group" aria-label="Deck view"><button id="layout-view" type="button" aria-controls="pages" aria-pressed="true">Layouts</button><button id="reading-view" type="button" aria-controls="reading-pages" aria-pressed="false">Read deck</button></div>
         <ol id="pages" class="deck-pages" aria-label="Deck pages"></ol>
+        <ol id="reading-pages" class="deck-reading" aria-label="Deck reading view" role="list" hidden></ol>
       </div>
     </section>
     <noscript><p>Enable JavaScript to build a deck in your browser.</p></noscript>
@@ -126,7 +135,7 @@ export function catalog(kind) {
   const info = {
     layouts: ['Layouts', 'LAYOUT LIBRARY', 'Find a page for the next beat in your deck. Each layout comes with a word budget and notes on when to use it.'],
     palettes: ['Palettes', 'COLOR LIBRARY', 'See each palette on the same page in day and night. Choose the one that feels at home in your film.'],
-    type: ['Type', 'TYPE LIBRARY', 'See what each pair does at title and reading sizes on a real deck page.'],
+    type: ['Type', 'TYPE LIBRARY', 'See what each pair does at title and reading sizes on a sample deck page.'],
   }[kind];
   return page({ path: `/${kind}/`, title: info[0], description: info[2], script: 'catalog', body: `${intro(info[1], info[0], info[2])}
   <section class="wrap catalog" data-catalog="${kind}" aria-label="${info[0]} library">
@@ -143,7 +152,7 @@ export function tool(kind) {
   <section class="wrap image-tool" data-tool="${kind}" aria-label="${title} maker">
     <div id="tool-output" class="tool-output"><canvas id="tool-canvas" width="960" height="540" role="img" aria-label="${title} preview"></canvas></div>
     <form id="tool-form" class="tool-controls">
-      ${scrim ? `<label class="field" for="image">Picture<input id="image" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="drop-help"></label><p id="drop-help" class="muted">Choose a file or drop it on the preview.</p>${select('style', 'Style')}<label class="field" for="tint">Color<input id="tint" type="color" value="#16211e"></label><label class="field" for="strength"><span class="range-heading"><span id="strength-label">Strength</span><span id="strength-value" aria-hidden="true">70%</span></span><input id="strength" type="range" min="0" max="100" value="70" aria-labelledby="strength-label"></label><label class="check-field"><input id="grain" type="checkbox" checked> Fine grain</label>` : `${select('palette', 'Palette')}${select('mode', 'Light or dark')}${select('style', 'Look')}<label class="field" for="seed">Seed<input id="seed" type="number" min="0" max="4294967295" value="62" required></label>`}
+      ${scrim ? `<label class="field" for="image">Picture<input id="image" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="drop-help"></label><p id="drop-help" class="muted">Choose a file or drop it on the preview.</p>${select('style', 'Fade shape')}<label class="field" for="tint">Color<input id="tint" type="color" value="#16211e"></label><label class="field" for="strength"><span class="range-heading"><span id="strength-label">Strength</span><span id="strength-value" aria-hidden="true">70%</span></span><input id="strength" type="range" min="0" max="100" value="70" aria-labelledby="strength-label"></label><label class="check-field"><input id="grain" type="checkbox" checked> Fine grain</label>` : `${select('palette', 'Palette')}${select('mode', 'Light or dark')}${select('style', 'Look')}<label class="field" for="seed">Seed<input id="seed" type="number" min="0" max="4294967295" value="62" required></label>`}
       <div class="tool-actions"><button type="button" id="save-image" class="button button-amber">Download ${scrim ? 'picture' : 'background'} ↓</button>${scrim ? '<button type="button" id="save-overlay" class="button button-dark">Download overlay ↓</button>' : ''}</div>
       <p id="tool-status" class="muted" role="status"></p>
     </form>
@@ -157,7 +166,8 @@ const lessons = [
   ['Adapt the deck to the format', '<p><strong>Series.</strong> Explain what keeps generating episodes in 35–70 words. Give the pilot its own turn and consequence. Keep later episode summaries to about 35 words each.</p><p><strong>Documentary.</strong> Say who has given access, which scenes you can film and what you’ll do when consent changes. Make clear what access still needs to be secured.</p><p><strong>Animation.</strong> Show a style frame and a second image where the character moves. Use the caption to explain what changes in timing, line or color.</p>'],
   ['Make the pictures work together', '<p>Keep skin tones, shadows and highlights consistent from still to still. Put titles in open space and keep type away from faces.</p><p>Use a wide frame for place and a tighter frame for a decision. Pair them when the second view changes what the reader understands.</p>'],
   ['Make a scrim by hand in Canva', '<p>Add a transparent-to-solid gradient over the image, turn its dark side toward the text and choose a color from the picture’s shadows. Try 60–75% opacity at the dark edge. Keep the subject clear.</p><p>For an overlay with a softer fade, make one in <a href="/scrim/">Scrim</a>, download the transparent PNG and place it between the image and the text.</p>'],
-  ['Make the next step clear', '<p><strong>Facts and team.</strong> Set out the format, runtime and current stage. Give each key person a role and one relevant credit. Label casting references and confirmed attachments clearly.</p><p><strong>Ask and contact.</strong> Use 20–45 words to say what you need and what it would let you do next. Leave one working way to reach you.</p><p><strong>Festival or grant.</strong> State the premiere status and what the submitted version includes. For a grant, name the specific work it would fund and what you could deliver.</p>'],
+  ['Make the next step clear', '<p><strong>Facts and team.</strong> Set out the format, runtime and current stage. Give each key person a role and one relevant credit. Label casting references and name the people who have agreed to take part.</p><p><strong>Ask and contact.</strong> Use 20–45 words to say what you need and what it would let you do next. Leave one working way to reach you.</p><p><strong>Festival or grant.</strong> State the premiere status and what the submitted version includes. For a grant, name the specific work it would fund and what you could deliver.</p>'],
+  ['Make a one-sheet for paper', '<p>Choose One-sheet and select A4 or US Letter in the builder. Put the title and premise first, then add the facts that matter, one request and a way to reply. Choose the evidence print if a still helps the reader understand the film.</p><p>Extra writing carries onto continuation sheets at the same size. Open Print / save PDF and choose Save as PDF using the original scale.</p>'],
   ['Check the deck before you send it', '<p>Read it once at thumbnail size to see the rhythm. Read it again at laptop size to check the words. Open the exported file on the device or in the app the recipient will use.</p><p>Check the project details against the script and grant form. Use the <a href="/layouts/">layout library</a> for a word budget and example for a specific page.</p>'],
 ];
 

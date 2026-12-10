@@ -1,5 +1,7 @@
 import { strict as assert } from 'node:assert';
 import { test } from 'node:test';
+import { paperSizes } from '../src/engine/grid.ts';
+import type { Slide } from '../src/engine/types.ts';
 import { renderPptx } from '../src/render-pptx/index.ts';
 import { options, slides } from '../tools/verify-pptx-fixture.ts';
 
@@ -92,4 +94,28 @@ test('PPTX rejects missing images, wrong image types, and mixed slide sizes', as
   }), /PPTX image "bands.jpg" must contain PNG or JPEG/);
   await assert.rejects(renderPptx([slides[0], { ...slides[1], width: 640 }]), /same canvas size/);
   await assert.rejects(renderPptx([]), /needs at least one slide/);
+});
+
+test('portrait PPTX preserves paper dimensions and scales native editable shapes', async () => {
+  const text = slides[0].boxes.find(box => box.type === 'text');
+  assert.ok(text?.type === 'text');
+  const editions = [
+    { paper: 'a4', size: [7560000, 10692000], x: 360000, font: 1701, step: 6 },
+    { paper: 'letter', size: [7772400, 10058400], x: 304800, font: 1728, step: 5 },
+  ] as const;
+  for (const { paper, size, x, font, step } of editions) {
+    const slide: Slide = { ...slides[0], ...paperSizes[paper].canvas, paper, boxes: [{ ...text, size: 36, x: step * 10 }] };
+    const bytes = await renderPptx([slide, slide]);
+    assert.deepEqual(await renderPptx([slide, slide]), bytes);
+    const files = zipContents(bytes);
+    const xml = (file: string) => new TextDecoder().decode(files.get(file));
+    assert.ok(xml('ppt/presentation.xml').includes(`<p:sldSz cx="${size[0]}" cy="${size[1]}"/>`));
+    for (const index of [1, 2]) {
+      const content = xml(`ppt/slides/slide${index}.xml`);
+      assert.ok(content.includes(`<a:off x="${x}"`));
+      assert.ok(content.includes(`<a:rPr sz="${font}"`));
+      assert.match(content, /txBox="1"/);
+    }
+    await assert.rejects(renderPptx([slide, { ...slide, paper: undefined }]), /same canvas size/);
+  }
 });

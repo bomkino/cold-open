@@ -1,4 +1,5 @@
-import type { Slide } from '../engine/types.ts';
+import { paperSizes } from '../engine/grid.ts';
+import type { PositionedBox, Slide } from '../engine/types.ts';
 import { picture, solidShape, textBox } from './drawing.ts';
 import {
   appProperties, contentTypes, coreProperties, defaultTheme, notesMaster, notesSlide,
@@ -53,13 +54,20 @@ async function gatherMedia(slides: readonly Slide[], options: PptxOptions): Prom
   return new Map(media);
 }
 
-function slideParts(slide: Slide, number: number, media: ReadonlyMap<string, Media>): Map<string, string> {
+function physicalBox(box: PositionedBox, scale: number): PositionedBox {
+  if (scale === 1) return box;
+  const bounds = { x: box.x * scale, y: box.y * scale, w: box.w * scale, h: box.h * scale };
+  return box.type === 'text' ? { ...box, ...bounds, size: box.size * scale } : { ...box, ...bounds };
+}
+
+function slideParts(slide: Slide, number: number, media: ReadonlyMap<string, Media>, scale: number): Map<string, string> {
   const links: Relationship[] = [
     ['rId1', 'slideLayout', '../slideLayouts/slideLayout1.xml'],
     ['rId2', 'notesSlide', `../notesSlides/notesSlide${number}.xml`],
   ];
   const imageLinks = new Map<string, string>();
-  const shapes = slide.boxes.map((box, index) => {
+  const shapes = slide.boxes.map((logical, index) => {
+    const box = physicalBox(logical, scale);
     const id = index + 2;
     if (box.type === 'text') return textBox(box, id);
     if (box.type === 'shape') return solidShape(box, id);
@@ -92,11 +100,12 @@ function slideParts(slide: Slide, number: number, media: ReadonlyMap<string, Med
 export async function renderPptx(slides: readonly Slide[], options: PptxOptions = {}): Promise<Uint8Array<ArrayBuffer>> {
   const first = slides[0];
   if (!first) throw new RangeError('A PPTX needs at least one slide.');
-  if (slides.some((slide) => slide.width !== first.width || slide.height !== first.height)) {
+  if (slides.some((slide) => slide.paper !== first.paper || slide.width !== first.width || slide.height !== first.height)) {
     throw new RangeError('All slides in a PPTX must use the same canvas size.');
   }
-  const width = emu(first.width);
-  const height = emu(first.height);
+  const scale = first.paper ? paperSizes[first.paper].printScale : 1;
+  const width = emu(first.width * scale);
+  const height = emu(first.height * scale);
   if (width < 914400 || height < 914400 || width > 51206400 || height > 51206400) {
     throw new RangeError('PPTX canvas sides must be between 96 and 5376 px.');
   }
@@ -133,7 +142,7 @@ export async function renderPptx(slides: readonly Slide[], options: PptxOptions 
     ['ppt/theme/theme1.xml', theme(options.theme ?? defaultTheme(first))],
   ]);
   slides.forEach((slide, index) => {
-    for (const [path, xml] of slideParts(slide, index + 1, media)) entries.set(path, xml);
+    for (const [path, xml] of slideParts(slide, index + 1, media, scale)) entries.set(path, xml);
   });
   for (const item of media.values()) entries.set(`ppt/media/${item.path}`, item.bytes);
   return storeZip(entries);

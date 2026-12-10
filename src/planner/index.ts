@@ -1,6 +1,6 @@
 import { namedBeats } from '../copyin/index.ts';
 import { supplementalPages } from '../copyin/rules.ts';
-import type { DeckRecipe, DeckType, Layout, Mode, RecipePage, SampleBlock } from '../engine/types.ts';
+import type { DeckRecipe, DeckType, Layout, Mode, Paper, RecipePage, SampleBlock } from '../engine/types.ts';
 import { allocate, pagePieces } from './fit.ts';
 import type { Allocation, CopyPlacement, FitCheck, LayoutCopy, TextPiece } from './fit.ts';
 import { genres } from './genres.ts';
@@ -25,6 +25,7 @@ export type OpeningBeat = string | { beat: string; cue: string };
 export interface PlannerOptions {
   recipe: DeckRecipe;
   mode?: Mode;
+  paper?: Paper;
   variants?: Readonly<Record<string, readonly Layout[]>>;
   paletteIds?: readonly string[];
   pairIds?: readonly string[];
@@ -189,13 +190,16 @@ function candidatesFor(
 ): Candidate[] {
   const aliases = slotAliases[beat] ?? [];
   const offered = [beat, ...aliases];
+  const paper = answers.deckType === 'one-sheet' ? options.paper : undefined;
   const allowed = (layout: Layout) => layout.deckTypes.includes(answers.deckType) &&
-    (!options.mode || layout.modes.includes(options.mode));
+    layout.paper === paper && (!options.mode || layout.modes.includes(options.mode));
+  const withinPictureBudget = (layout: Layout) => !paper || options.pictureBudget !== 0 || !countPictureSlots(layout);
   return layouts.flatMap(master => {
     if (!offered.includes(master.beat) || !allowed(master)) return [];
     if (master.tags.includes('source-needed') && options.preferredMasters?.[beat] !== master.id) return [];
     const variants = options.variants?.[master.id] ?? [];
-    return [master, ...variants.filter(variant => variant.beat === master.beat && allowed(variant))].map(layout => ({ master, layout }));
+    return [master, ...variants.filter(variant => variant.beat === master.beat && allowed(variant))]
+      .filter(withinPictureBudget).map(layout => ({ master, layout }));
   });
 }
 

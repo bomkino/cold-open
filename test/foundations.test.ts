@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { contrast, toHex } from '../src/color/index.ts';
-import { deriveGrid } from '../src/engine/grid.ts';
+import { deriveGrid, layoutStage, paperSizes } from '../src/engine/grid.ts';
 import { focalCrop, frameAperture, placeImage } from '../src/engine/resolve.ts';
 
 const canvas = { width: 1920, height: 1080 };
@@ -39,4 +39,16 @@ test('contain keeps the layer aperture anchored and places the full asymmetric s
   const placed = placeImage({ width: 210, height: 300 }, aperture, [1, 1], 'contain');
   assert.deepEqual(placed.target, { x: 680, y: 100, w: 420, h: 600 });
   assert.deepEqual(placed.source, { x: 0, y: 0, w: 210, h: 300 });
+});
+
+test('portrait formats derive whole native grids with accurate paper ratios', () => {
+  const a4 = paperSizes.a4;
+  const letter = paperSizes.letter;
+  assert.equal(a4.canvas.width / a4.canvas.height, 210 / 297);
+  assert.equal(letter.canvas.width / letter.canvas.height, 8.5 / 11);
+  assert.equal(deriveGrid(a4.canvas, a4.grid).column, 258);
+  assert.equal(deriveGrid(letter.canvas, letter.grid).column, 270);
+  assert.deepEqual(layoutStage({ paper: 'a4' }, canvas, grid), { x: 0, y: 0, w: 210, h: 297 });
+  assert.deepEqual(layoutStage({ paper: 'letter' }, canvas, grid), { x: 0, y: 0, w: 255, h: 330 });
+  assert.deepEqual(layoutStage({}, canvas, grid), { x: 0, y: 0, w: 192, h: 108 });
 });

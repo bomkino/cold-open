@@ -357,6 +357,30 @@
     }
   ],
   "prompts": [
+      {
+        "id": "master-one-sheet-a4-evidence-still",
+        "film": "generic",
+        "beat": "one-sheet",
+        "ratio": 1.85,
+        "layout": "one-sheet-a4-evidence",
+        "slot": "evidence-still",
+        "fallbackAsset": "next-pool-last-length-underwater",
+        "use": "master",
+        "prompt": "A horizontal film still near 1.85:1. Show an action and its observer in the same frame. In the fictional municipal pool, Ludo reaches forward below the surface while Mara watches from the deck. Keep the action readable across the frame with neutral tile, blue-green water and no type or logos.",
+        "notes": "Uses an existing reviewed still from The Pool at Six in the gallery."
+      },
+      {
+        "id": "master-one-sheet-letter-evidence-still",
+        "film": "generic",
+        "beat": "one-sheet",
+        "ratio": 0.6686,
+        "layout": "one-sheet-letter-evidence",
+        "slot": "evidence-still",
+        "fallbackAsset": "next-pool-mara-person-in-action",
+        "use": "master",
+        "prompt": "An upright still near 2:3. Show a person in a decisive physical action. In the fictional pool plant room, Mara reaches over the pipe to shut down the pump. Keep both the gesture and the object in frame. Use neutral metal and clean local light with no type or logos.",
+        "notes": "Uses an existing reviewed still from The Pool at Six in the gallery."
+      },
     {
       "id": "pool-threshold",
       "film": "the-pool-at-six",

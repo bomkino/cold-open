@@ -15,8 +15,9 @@
 
 - Overnight work is on `codex/overnight-1`. The current task and evidence live in `codex/STATE.md`.
 - Paste, beat assignment, fit, editable PowerPoint and PDF all run in the browser. The site build is in `public/`; the current public Pages placeholder stays on `main`.
+- One-sheet now includes A4 and US Letter with editable copies and same-paper continuation. Read deck stacks the built writing and pictures on a phone. To use colors from a still with a share code, choose a built-in palette before sharing your page choices.
 - Verified during the run: a full 60-case native PowerPoint QA matrix, all nine site routes at four widths, and full master fit across all 26 pairs and three sizes. Refresh these after bank and art changes.
-- Current proof: eight first-five opening sequences, 355 reviewed original stills, 70.81 MB of stills, and 200 authored masters with 1,650 retained alternatives. The samples bind authored geometry and source-specific pictures in `library/images/deck-art.json`. The gallery uses each example film’s paper and type with the deck engine’s measured lines. The weakest-thirty reread and the commercial, audio drama and game family reads all passed after corrections. The new treatment pages keep their supplied status and source text editable.
+- Current proof: eight first-five opening sequences, 355 reviewed original stills, 70.81 MB of stills, and 206 authored masters with 1,689 retained alternatives. The samples bind authored geometry and source-specific pictures in `library/images/deck-art.json`. The gallery uses each example film’s paper and type with the deck engine’s measured lines. The weakest-thirty reread, specialist treatments, and six portrait studies passed independent reading after corrections. The new pages keep supplied status and source text editable.
 
 ## Rules that must survive
 

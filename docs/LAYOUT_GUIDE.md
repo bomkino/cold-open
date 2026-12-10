@@ -5,11 +5,11 @@ Start with a page that gives the reader a reason to turn. Follow a quiet picture
 ## Choose from the material
 
 - **Read the page alone.** The first thing you notice should be particular to that film or to the decision on the page. A visible gap can delay a reply, separate one status from another, or hold the room after the action. Give every gap a job.
-- **Read the sequence.** Alternate long and short measures, pictures and voices, tension and quiet. Carry a margin, object, or color across a cut when the next page changes what it means. When the same heading, rule, and paragraph keep turning up, find a different composition for the next beat.
+- **Read the sequence.** Alternate longer and shorter lines, pictures and voices, tension and quiet. Carry a margin, object, or color across a cut when the next page changes what it means. When the same heading, rule, and paragraph keep turning up, find a different composition for the next beat.
 - **Cover.** Pick the detail the film actually has. A restrained title card can carry a strong name. A place, object or group needs an original still that earns the frame. Use a text-led cover until you have the picture.
 - **Opening pages.** Give the premise, point of view and early obstacle their own beats. An episode pitch can show the series engine soon after the audience understands the pilot. A documentary can establish access and ethics before moving into story.
-- **Type and images.** Choose S for dense reading, M for a room or a shared screen and L for projection. Keep a face clear of type. Use one grade per deck and a different still for each new idea.
-- **Variants.** Open the original, then compare the variants that fit your copy. A different aperture can protect a subject, a wider measure can hold a longer sentence, and a mirrored frame can put a look or movement in the right direction. Keep the variant when the source material gives it a job.
+- **Type and images.** Choose S for dense reading, M for a room or a shared screen and L for projection. Keep a face clear of type. Keep the picture colors consistent and choose a different still for each new idea.
+- **Variants.** Open the original, then compare the variants that fit your copy. A different frame shape can protect a subject, a wider text area can hold a longer sentence, and a mirrored frame can put a look or movement in the right direction. Keep the variant when the source material gives it a job.
 - **Before handing over.** Read the deck at thumbnail size and at full width. Check word fit, attribution, status of roles and permission to use every picture. Look at the PowerPoint import on the platform you will use.
 
 ## Families
@@ -33,7 +33,8 @@ Start with a page that gives the reader a reason to turn. Follow a quiet picture
 | Narrative game | One playable action, what happens immediately after it, and what stays changed. | [First action](../library/layouts/game-narrative/game-narrative-first-verb.json), then [Two paths meet](../library/layouts/game-narrative/game-narrative-rejoin.json) for the consequence that survives the rejoin. | [Rendered page](../codex/reviews/bank/examples/game-narrative.jpg) |
 | Proof of concept | What you can make now and what it will demonstrate. | [What the short will prove](../library/layouts/proof/a-testable-scene.json) for a scene with a specific test. Use [Two studies, one next test](../library/layouts/proof/proof-two-lighting-studies.json) to attach each observation to its image and state the decision it supports. | [Rendered page](../codex/reviews/bank/examples/proof.jpg) |
 | One-sheet | A short premise, project facts, the ask and a way to reply. | [Pitch on one page](../library/layouts/one-sheet/one-sheet-spine.json). Keep fuller copy in companion pages. | [Rendered page](../codex/reviews/bank/examples/one-sheet.jpg) |
-| Spares | Room to edit, an appendix, or a pause between sections. | [Your other notes](../library/layouts/spares/notes-for-the-maker.json) for recoverable copy, and [A clean break](../library/layouts/spares/divider-plain.json) for a real section change. | [Rendered page](../codex/reviews/bank/examples/spares.jpg) |
+| Portrait one-sheets | The same decision in a sheet a reader can print at A4 or US Letter. | Choose a [decision sheet](../library/layouts/one-sheet-portrait/one-sheet-a4-decision.json) for writing and an [evidence print](../library/layouts/one-sheet-portrait/one-sheet-letter-evidence.json) when a still carries part of the pitch. | [Rendered page](../codex/reviews/bank/examples/one-sheet-portrait.jpg) |
+| Spares | Room to edit, an appendix, or a pause between sections. | [Your other notes](../library/layouts/spares/notes-for-the-maker.json) for writing that still needs a place, and [A clean break](../library/layouts/spares/divider-plain.json) for a real section change. | [Rendered page](../codex/reviews/bank/examples/spares.jpg) |
 | Wildcards | One deliberate move that makes the reader experience something about the film. | Look for a master whose written reason matches the actual scene or material. Skip it if the source could not support the gesture. | [Rendered page](../codex/reviews/bank/examples/wildcards.jpg) |
 
 [Master wall](../codex/reviews/bank/master-wall.jpg) · [One hundred retained variants](../codex/reviews/bank/variants-wall.jpg)
@@ -44,4 +45,10 @@ Each file names a beat, explains the composition, gives a use and an avoid case,
 
 Optional slots can stay visually empty with `hideWhenEmpty`. The slot keeps its example and teaching notes in the library and appears in the deck when the writer supplies its copy.
 
-To add a master, set its boxes in 10 px grid units, put its layers in reading order, use type and color roles, and verify every scale. A picture cell meets the grid; the aperture inside it keeps the intended film ratio. Set a focal point, and reserve `contain` for records, maps, posters and drawings that lose meaning when cropped. See the [layout schema](../library/schema/layout.schema.json) and [working example](../library/examples/layout.json).
+To add a master, set its boxes in the format’s fine-grid units, put its layers in reading order, use type and color roles, and verify every scale. A picture cell meets the grid; the aperture inside it keeps the intended film ratio. Set a focal point, and reserve `contain` for records, maps, posters and drawings that lose meaning when cropped. See the [layout schema](../library/schema/layout.schema.json) and [working example](../library/examples/layout.json).
+
+## Portrait one-sheets
+
+Set `paper` to `a4` or `letter` and use the One-sheet recipe. A4 uses a 210 × 297 field in 6 px units. US Letter uses a 255 × 330 field in 5 px units. Both derive four columns through the same grid calculation as the 1920 × 1080 landscape library. Each portrait composition follows its own paper proportions and keeps the title, premise, facts, ask and contact in distinct writing slots.
+
+The decision sheet keeps its focus on the writing. The evidence print uses one still to carry part of the story. Use a same-paper `other-notes` layout to carry the remaining copy. The builder’s print action uses the physical dimensions of the selected paper. [Portrait masters](../library/layouts/one-sheet-portrait) · [Paper and grid tokens](../src/engine/grid.ts)

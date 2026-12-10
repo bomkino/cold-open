@@ -1,0 +1,879 @@
+{
+  "id": "one-sheet-letter-decision",
+  "paper": "letter",
+  "family": "one-sheet-portrait",
+  "name": "The decision sheet · US Letter",
+  "beat": "one-sheet",
+  "purpose": "Lead with the film and set the facts beside the request on US Letter.",
+  "rationale": {
+    "beat": "Lead with the film and set the facts beside the request on US Letter.",
+    "why_this_composition": "Open on the title and a three-column premise. Let facts and request share a lower baseline. Close with a single contact line.",
+    "use_when": "Send one page when the recipient needs to read the film and make a practical decision.",
+    "avoid_when": "Use the evidence print when the reader needs to see a particular action or place.",
+    "pairs_with": [
+      "one-sheet-letter-continuation"
+    ],
+    "teaches": "Put the information that earns a reply on the same reading step as the request.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "one-sheet",
+    "portrait",
+    "letter"
+  ],
+  "soul": "Put the information that earns a reply on the same reading step as the request.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "film-title",
+      "type": "text",
+      "beat": "title",
+      "role": "display",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 15,
+        "w": 231,
+        "h": 53
+      },
+      "align": "left",
+      "anchor": "bottom",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 8,
+        "placeholder": "Add the film title.",
+        "example": "The Pool at Six",
+        "caveat": "Use the title a reader should remember."
+      }
+    },
+    {
+      "id": "title-mark",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 12,
+        "y": 77,
+        "w": 54,
+        "h": 0.3
+      },
+      "intentionalGridBreak": "Use a print hairline thinner than one fine-grid step."
+    },
+    {
+      "id": "premise",
+      "type": "text",
+      "beat": "logline",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 91,
+        "w": 172,
+        "h": 66
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 44,
+        "placeholder": "Add the premise.",
+        "example": "On the last morning of a neighborhood pool, the cleaner who has spent thirty years keeping it open has twelve minutes to give her brother the swim she owes him.",
+        "caveat": "Give the central action and what makes the choice difficult."
+      }
+    },
+    {
+      "id": "reply-rule",
+      "type": "shape",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 12,
+        "y": 176,
+        "w": 231,
+        "h": 0.3
+      },
+      "intentionalGridBreak": "Use a print hairline thinner than one fine-grid step."
+    },
+    {
+      "id": "facts",
+      "type": "text",
+      "beat": "facts",
+      "role": "credits",
+      "color": "ink-muted",
+      "box": {
+        "x": 12,
+        "y": 191,
+        "w": 113,
+        "h": 65
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 26,
+        "placeholder": "Add the practical facts.",
+        "example": "Short / 12 minutes / drama / revised script / microbudget / pool and bus stop.",
+        "caveat": "Give the format, running time and current stage."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "id": "ask",
+      "type": "text",
+      "beat": "ask",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 130,
+        "y": 191,
+        "w": 113,
+        "h": 65
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 28,
+        "placeholder": "Give the reader one next step.",
+        "example": "Producer and pool access for a morning. Start with rehearsal before putting a camera in the water.",
+        "caveat": "Name what the reader can help arrange and what it would let you do."
+      },
+      "hideWhenEmpty": true
+    },
+    {
+      "id": "contact",
+      "type": "text",
+      "beat": "contact",
+      "role": "credits",
+      "color": "ink",
+      "box": {
+        "x": 12,
+        "y": 279,
+        "w": 231,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 14,
+        "placeholder": "Add a reply address.",
+        "example": "pool-at-six@example.com",
+        "caveat": "Give one reliable way to reply."
+      },
+      "hideWhenEmpty": true
+    }
+  ],
+  "axes": {
+    "arrangements": [
+      {
+        "id": "tall-title",
+        "name": "A lifted title",
+        "why": "Set a second title line above a shorter pause.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 12,
+              "y": 12,
+              "w": 231,
+              "h": 73
+            }
+          },
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 12,
+              "y": 94,
+              "w": 54,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 105,
+              "w": 172,
+              "h": 59
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 178,
+              "w": 231,
+              "h": 0.3
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-pass",
+        "name": "A single reading edge",
+        "why": "Move the practical fields into one line of reading when they are short.",
+        "layers": [
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 179,
+              "w": 172,
+              "h": 33
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 219,
+              "w": 172,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 12,
+              "y": 231,
+              "w": 172,
+              "h": 37
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 12,
+              "y": 283,
+              "w": 231,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "facts-as-ledger",
+        "name": "Wider facts",
+        "why": "Give venue, runtime and stage more space when the request can be concise.",
+        "layers": [
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 191,
+              "w": 128,
+              "h": 65
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 147,
+              "y": 191,
+              "w": 96,
+              "h": 65
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 12,
+              "y": 272,
+              "w": 231,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "request-measure",
+        "name": "A wide request",
+        "why": "Leave facts to the left and give the request the broader line.",
+        "layers": [
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 191,
+              "w": 97,
+              "h": 65
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 116,
+              "y": 191,
+              "w": 127,
+              "h": 65
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 116,
+              "y": 278,
+              "w": 127,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "premise-full-width",
+        "name": "A wide premise",
+        "why": "Let longer scene-setting lines travel the full width of the sheet.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 91,
+              "w": 231,
+              "h": 66
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 171,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 186,
+              "w": 113,
+              "h": 65
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 130,
+              "y": 186,
+              "w": 113,
+              "h": 65
+            }
+          }
+        ]
+      },
+      {
+        "id": "lower-turn",
+        "name": "Lower the practical turn",
+        "why": "Leave a clean pause after the pitch when the practical details are simple.",
+        "layers": [
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 195,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 207,
+              "w": 113,
+              "h": 59
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 130,
+              "y": 207,
+              "w": 113,
+              "h": 59
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 12,
+              "y": 284,
+              "w": 231,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "compact-pitch",
+        "name": "Close the working fields",
+        "why": "Keep a concise pitch and its practical fields near one another.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 84,
+              "w": 172,
+              "h": 58
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 158,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 173,
+              "w": 113,
+              "h": 62
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 130,
+              "y": 173,
+              "w": 113,
+              "h": 62
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 12,
+              "y": 250,
+              "w": 231,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-to-edge",
+        "name": "A right-hand title",
+        "why": "Give a short title balance against a left-reading premise.",
+        "layers": [
+          {
+            "id": "film-title",
+            "align": "right"
+          },
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 189,
+              "y": 77,
+              "w": 54,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 71,
+              "y": 91,
+              "w": 172,
+              "h": 66
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 71,
+              "y": 279,
+              "w": 172,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "focused-reply",
+        "name": "A closer reply",
+        "why": "Keep the contact under the requested action while the facts stay in their own field.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 93,
+              "w": 160,
+              "h": 63
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 167,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 181,
+              "w": 94,
+              "h": 64
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 117,
+              "y": 181,
+              "w": 126,
+              "h": 62
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 117,
+              "y": 254,
+              "w": 126,
+              "h": 27
+            }
+          }
+        ]
+      },
+      {
+        "id": "center-opening",
+        "name": "A centered opening",
+        "why": "Give a short title and premise balance before the facts and ask return to their own columns.",
+        "layers": [
+          {
+            "id": "film-title",
+            "box": {
+              "x": 12,
+              "y": 13,
+              "w": 231,
+              "h": 53
+            },
+            "align": "center"
+          },
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 101,
+              "y": 77,
+              "w": 54,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 40,
+              "y": 91,
+              "w": 175,
+              "h": 64
+            },
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "id": "lead-with-reply",
+        "name": "Request before the facts",
+        "why": "Bring a dated request forward and group the reply address with the practical reference details.",
+        "layers": [
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 161,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 12,
+              "y": 178,
+              "w": 172,
+              "h": 54
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 251,
+              "w": 113,
+              "h": 54
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 130,
+              "y": 254,
+              "w": 113,
+              "h": 51
+            }
+          }
+        ]
+      },
+      {
+        "id": "facts-as-masthead",
+        "name": "Facts in the top line",
+        "why": "Give a screening or production reader the format and stage before the title and premise.",
+        "layers": [
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 13,
+              "w": 231,
+              "h": 27
+            }
+          },
+          {
+            "id": "film-title",
+            "box": {
+              "x": 12,
+              "y": 51,
+              "w": 231,
+              "h": 53
+            }
+          },
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 12,
+              "y": 111,
+              "w": 54,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 126,
+              "w": 172,
+              "h": 62
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 203,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 12,
+              "y": 217,
+              "w": 231,
+              "h": 43
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 12,
+              "y": 281,
+              "w": 231,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-rail",
+        "name": "A reply rail beside the pitch",
+        "why": "Let the premise read down the left, with the ask and reply forming one practical group on the facing edge.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 98,
+              "w": 113,
+              "h": 100
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 223,
+              "w": 113,
+              "h": 61
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 128,
+              "y": 91,
+              "w": 0.3,
+              "h": 187
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 140,
+              "y": 106,
+              "w": 103,
+              "h": 85
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 140,
+              "y": 205,
+              "w": 103,
+              "h": 36
+            }
+          }
+        ]
+      },
+      {
+        "id": "address-under-title",
+        "name": "Start with the way to reply",
+        "why": "For a handoff inside a production team, put the project and reply address together, then leave room for the words they will act on.",
+        "layers": [
+          {
+            "id": "title-mark",
+            "box": {
+              "x": 12,
+              "y": 82,
+              "w": 54,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 71,
+              "y": 76,
+              "w": 172,
+              "h": 27
+            }
+          },
+          {
+            "id": "premise",
+            "box": {
+              "x": 71,
+              "y": 121,
+              "w": 172,
+              "h": 65
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 208,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 222,
+              "w": 113,
+              "h": 62
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 130,
+              "y": 222,
+              "w": 113,
+              "h": 62
+            }
+          }
+        ]
+      },
+      {
+        "id": "reply-to-the-center",
+        "name": "A centered request",
+        "why": "Let the title and facts hold the margins while the next action has its own centered reading measure.",
+        "layers": [
+          {
+            "id": "premise",
+            "box": {
+              "x": 12,
+              "y": 90,
+              "w": 172,
+              "h": 66
+            }
+          },
+          {
+            "id": "facts",
+            "box": {
+              "x": 12,
+              "y": 170,
+              "w": 172,
+              "h": 37
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 12,
+              "y": 216,
+              "w": 231,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 42,
+              "y": 230,
+              "w": 171,
+              "h": 49
+            },
+            "align": "center"
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 12,
+              "y": 288,
+              "w": 231,
+              "h": 25
+            },
+            "align": "right"
+          }
+        ]
+      }
+    ],
+    "rule": "Move a real reading field to give the supplied writing or picture the right amount of room."
+  }
+}

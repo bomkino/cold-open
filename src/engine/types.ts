@@ -1,5 +1,6 @@
 export type Mode = 'day' | 'night';
 export type Size = 'S' | 'M' | 'L';
+export type Paper = 'a4' | 'letter';
 export type DeckType = 'short' | 'feature' | 'series' | 'limited-series' | 'documentary' | 'animation' | 'lookbook' | 'festival' | 'proof-of-concept' | 'one-sheet';
 export type TypeRole = 'display' | 'title' | 'subtitle' | 'body' | 'caption' | 'label' | 'stat' | 'quote' | 'folio' | 'credits';
 export type ColorRole = 'paper' | 'ink' | 'ink-muted' | 'accent' | 'accent-ink' | 'picture-scrim' | 'ink-on-picture' | 'rule';
@@ -160,6 +161,7 @@ export interface VariantAxes {
 
 export interface Layout {
   id: string;
+  paper?: Paper;
   family: string;
   name: string;
   beat: string;
@@ -225,6 +227,7 @@ export type PositionedBox = PositionedText | PositionedImage | PositionedShape;
 
 export interface Slide {
   id: string;
+  paper?: Paper;
   title: string;
   width: number;
   height: number;

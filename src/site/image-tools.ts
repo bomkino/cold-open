@@ -4,7 +4,8 @@ import { toHex } from '../color/index.ts';
 import type { Mode } from '../engine/index.ts';
 import { exportScrimPng, renderScrim, scrimStyles } from '../scrim/index.ts';
 import type { Raster, ScrimOptions } from '../scrim/index.ts';
-import { byId, download, getCatalog, humanize, make, sampleAssets, selectOptions } from './shared.ts';
+import { measureImage, rasterize } from './image-raster.ts';
+import { byId, download, getCatalog, humanize, sampleAssets, selectOptions } from './shared.ts';
 import type { Catalog } from './shared.ts';
 
 const form = byId<HTMLFormElement>('tool-form');
@@ -20,21 +21,7 @@ let library: Catalog;
 let raf = 0;
 
 const modeChoices = [{ id: 'night', name: 'Night' }, { id: 'day', name: 'Day' }];
-
-function measure(image: HTMLImageElement, maximum: number): { width: number; height: number } {
-  const scale = Math.min(1, maximum / Math.max(image.naturalWidth, image.naturalHeight));
-  return { width: Math.max(1, Math.round(image.naturalWidth * scale)), height: Math.max(1, Math.round(image.naturalHeight * scale)) };
-}
-
-function rasterize(image: HTMLImageElement, maximum: number): Raster {
-  const output = make('canvas');
-  const { width, height } = measure(image, maximum);
-  output.width = width;
-  output.height = height;
-  const ctx = output.getContext('2d', { willReadFrequently: true })!;
-  ctx.drawImage(image, 0, 0, width, height);
-  return ctx.getImageData(0, 0, width, height);
-}
+const fadeNames = { bottom: 'Bottom edge', side: 'Left side', corner: 'Bottom-left corner', radial: 'Circular fade', duotone: 'Two-tone fade' };
 
 async function setPicture(path: string, objectUrl = false): Promise<void> {
   const request = ++pictureRequest;
@@ -102,7 +89,7 @@ async function save(overlay = false): Promise<void> {
   await new Promise((resolve) => window.setTimeout(resolve, 25));
   try {
     if (isScrim) {
-      const dimensions = source ? measure(source, 1920) : { width: 1920, height: 1080 };
+      const dimensions = source ? measureImage(source, 1920) : { width: 1920, height: 1080 };
       const picture = source && !overlay ? rasterize(source, 1920) : undefined;
       const png = exportScrimPng(scrimOptions(dimensions.width, dimensions.height), picture);
       download(png, `cold-open-scrim${overlay ? '-overlay' : ''}.png`, 'image/png');
@@ -110,7 +97,7 @@ async function save(overlay = false): Promise<void> {
       const options = backdropOptions(1920, 1080);
       download(exportBackdropPng(options), `${options.look}-${options.seed}.png`, 'image/png');
     }
-    notice.textContent = 'PNG downloaded.';
+    notice.textContent = 'PNG download started.';
   } catch (error) {
     notice.textContent = error instanceof Error ? error.message : 'The PNG could not be downloaded.';
   } finally {
@@ -121,7 +108,8 @@ async function save(overlay = false): Promise<void> {
 
 async function start(): Promise<void> {
   library = await getCatalog();
-  const styles = (isScrim ? scrimStyles : backdropLooks).map((id) => ({ id, name: humanize(id) }));
+  const styles = isScrim ? scrimStyles.map((id) => ({ id, name: fadeNames[id] }))
+    : backdropLooks.map((id) => ({ id, name: humanize(id) }));
   if (isScrim) {
     selectOptions(byId<HTMLSelectElement>('style'), styles, 'bottom');
     const input = byId<HTMLInputElement>('image');

@@ -7,6 +7,7 @@ import { promisify } from 'node:util';
 import { chromium } from 'playwright';
 import { toHex } from '../src/color/index.ts';
 import { copyIn } from '../src/copyin/index.ts';
+import { layoutStage } from '../src/engine/grid.ts';
 import { assignSampleArt, preferredSampleVariant, samplePictureSlots } from '../src/engine/sample-art.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { planDeck } from '../src/planner/index.ts';
@@ -45,10 +46,10 @@ const select = (entries, id) => {
   return entry;
 };
 const { canvas, grid } = library;
-const stage = { x: 0, y: 0, w: canvas.width / grid.step, h: canvas.height / grid.step };
-const variants = Object.fromEntries(library.layouts.map((master) => [
-  master.id, (variantIndex[master.id] ?? []).map((choice) => applyVariant(master, choice, stage)),
-]));
+const variants = Object.fromEntries(library.layouts.map((master) => {
+  const stage = layoutStage(master, canvas, grid);
+  return [master.id, (variantIndex[master.id] ?? []).map((choice) => applyVariant(master, choice, stage))];
+}));
 const metrics = await loadFaces(styles.map(({ pair }) => select(library.pairs, pair)));
 const imageBytes = new Map();
 const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');

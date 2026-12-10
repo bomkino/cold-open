@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { copyIn, copyInRuleCount, countWords } from '../src/copyin/index.ts';
 import { createShareCodec } from '../src/code/index.ts';
-import { resolve } from '../src/engine/index.ts';
+import { paperSizes, resolve } from '../src/engine/index.ts';
 import { preferredSampleVariant } from '../src/engine/sample-art.ts';
 import { fitPositionedText } from '../src/engine/text-fit.ts';
 import { readFontMetrics } from '../src/engine/text-metrics.ts';
@@ -517,5 +517,58 @@ test('one sheet uses matched slots and moves excess writing into an appendix pag
   for (const block of blocks) {
     const placed = plan.pages.flatMap(page => page.placements).filter(part => part.sourceId === block.id).map(part => part.text).join('');
     assert.ok(placed.endsWith(block.text), block.beat);
+  }
+});
+
+test('portrait one-sheets fit the five supplied fields and continue exact source on the same paper', () => {
+  const answers: PlannerAnswers = { ...defaults, deckType: 'one-sheet' };
+  const setup = { mode: 'day' as const, canvas, grid, typeRoles, fontPair: pairs[0], palette: palettes[0] };
+  const fonts = new Map(Object.values(setup.fontPair.faces).map(face =>
+    [face.preview, readFontMetrics(readFileSync(new URL(`../${face.preview.replace(/\.woff2$/, '.ttf')}`, import.meta.url)))]));
+  const lead = [
+    'Title: The Pool at Six', 'Premise: A cleaner has one last morning to teach her brother to swim.',
+    'Facts: Short drama, 12 minutes, revised script.', 'Ask: Pool access for a rehearsal.',
+    'Contact: pool-at-six@example.com',
+  ].join('\n');
+  const long = `Story: ${'Mara leaves the towel beside the drain and listens for the pump. '.repeat(47)}`;
+  const unfit = `Story: ${'UnbrokenText'.repeat(450)}`;
+  for (const paper of ['a4', 'letter'] as const) for (const scale of scales.values()) {
+    const fits: NonNullable<Parameters<typeof planDeck>[3]['fits']> = (layout, copy) =>
+      resolve({ ...setup, scale, layout, copy }).boxes.every(box =>
+        box.type !== 'text' || box.placeholder || fitPositionedText(box, fonts.get(box.fontFile)!).fits);
+    const options = { recipe: recipe('one-sheet'), paper, fits, pictureBudget: 0 };
+    const blocks = copyIn(lead).blocks;
+    const compact = planDeck(answers, blocks, bank, options);
+    assert.equal(compact.pages.length, 1);
+    const sheet = compact.pages[0];
+    assert.equal(sheet.layout?.id, `one-sheet-${paper}-decision`);
+    assert.equal(sheet.placements.length, 5);
+    const { width, height, boxes } = resolve({ ...setup, layout: sheet.layout!, scale, copy: sheet.copy });
+    assert.deepEqual({ width, height }, paperSizes[paper].canvas);
+    assert.equal(boxes.filter(box => box.type === 'text' && !box.placeholder).length, 5);
+    assert.ok(boxes.every(box => box.type !== 'text' || box.sourceIds.length === 1));
+    checkCopy(compact, blocks);
+    const pictured = planDeck({ ...answers, hasStills: true }, blocks, bank, { ...options, pictureBudget: 1 });
+    assert.equal(pictured.pages[0].layout?.id, `one-sheet-${paper}-evidence`);
+    checkCopy(pictured, blocks);
+
+    const sparse = copyIn(lead.split('\n').slice(0, 2).join('\n')).blocks;
+    const sparsePage = planDeck(answers, sparse, bank, options).pages[0];
+    const visibleCopy = resolve({ ...setup, layout: sparsePage.layout!, scale, copy: sparsePage.copy }).boxes
+      .filter(box => box.type === 'text').map(box => box.id);
+    assert.deepEqual(visibleCopy, ['film-title', 'premise']);
+
+    const continued = copyIn(`${lead}\n\n${long}`).blocks;
+    const draft = planDeck(answers, continued, bank, options);
+    assert.ok(draft.pages.length >= 3);
+    assert.ok(draft.pages.slice(1).every(page => page.beat === 'other-notes' && page.layout?.paper === paper));
+    assert.ok(draft.pages.every(page => !page.held.length));
+    checkCopy(draft, continued);
+
+    const unable = copyIn(`${lead}\n\n${unfit}`).blocks;
+    const held = planDeck(answers, unable, bank, options);
+    assert.equal(held.pages.filter(page => page.held.length).length, 1);
+    assert.ok(held.pages.flatMap(page => page.held).some(piece => piece.sourceId === unable.at(-1)?.id));
+    checkCopy(held, unable);
   }
 });

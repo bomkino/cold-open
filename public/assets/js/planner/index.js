@@ -102,15 +102,18 @@ function recommended(ids, available) {
 function candidatesFor(beat, layouts, answers, options) {
     const aliases = slotAliases[beat] ?? [];
     const offered = [beat, ...aliases];
+    const paper = answers.deckType === 'one-sheet' ? options.paper : undefined;
     const allowed = (layout) => layout.deckTypes.includes(answers.deckType) &&
-        (!options.mode || layout.modes.includes(options.mode));
+        layout.paper === paper && (!options.mode || layout.modes.includes(options.mode));
+    const withinPictureBudget = (layout) => !paper || options.pictureBudget !== 0 || !countPictureSlots(layout);
     return layouts.flatMap(master => {
         if (!offered.includes(master.beat) || !allowed(master))
             return [];
         if (master.tags.includes('source-needed') && options.preferredMasters?.[beat] !== master.id)
             return [];
         const variants = options.variants?.[master.id] ?? [];
-        return [master, ...variants.filter(variant => variant.beat === master.beat && allowed(variant))].map(layout => ({ master, layout }));
+        return [master, ...variants.filter(variant => variant.beat === master.beat && allowed(variant))]
+            .filter(withinPictureBudget).map(layout => ({ master, layout }));
     });
 }
 function preferredIndex(ids, candidate) {
