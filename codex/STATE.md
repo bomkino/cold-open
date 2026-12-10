@@ -39,7 +39,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The current cull keeps 1,718 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and three subsequent batches passed each six-line score. The browser selects continuous or structured Impact and Budget pages from the writing actually supplied.
+- 5.4 and 12.1: The current cull keeps 1,717 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and the later source, reading, and phrase batches passed each six-line score. The browser selects continuous or structured Impact and Budget pages from the writing actually supplied.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
@@ -95,7 +95,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Tracks running
 
-- The independent phrase reading passed twelve authored scenes, pitches, and print examples. The final polish pass checks landmark continuity on the Night Shift cover, the threshold's aperture note, the visible tissue edge in the grant example, and one inner break on the Carbon season conclusion.
+- The independent landmark reading passed four revised pages. The next pass puts the one-sheet request above its practical details in the type hierarchy, aligns the grain and light of the sample deck with its Gallery proofs, and brings the revised cloth direction into the empty-field teaching example.
 - The Gallery contains 362 original stills under the 80 MB cap. Three new scene studies and an existing ferry view passed the native aperture review.
 - The 60-case PowerPoint matrix and nine-route browser suite passed at the last checkpoint. The Canva adapter is checked as source only.
 
@@ -266,6 +266,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-10 03:16 UTC · 12.1 and Deep 11 · Ten revised pages passed independent native reading. A four-page browser export carries the exact title and folios in editable A4 and Letter PowerPoint and PDF. The quote and future-season paste passed native readback. All 212 Gallery renders, 169 tests, 40 goldens, 60 editable exports, 36 route-and-width pairs, and 195 links passed. Full fit measured 3,509,730 boxes and 233,982 in Chromium without findings. All 212 masters retained five or more alternatives. [Identity and reading](reviews/bank/identity-and-reading.md)
 
 - 2026-12-10 03:22 UTC · 12.2 and Deep 11 · Fourteen complete phrases replace short endings on twelve examples. All passed the independent native read and 15,300 scoped font, size, mode, and arrangement proofs. The exact 212-page Gallery, 169 tests, 40 goldens, 60 editable PowerPoint decks, and nine-route browser pass were green. Full fit checked 3,508,650 boxes and 233,910 in Chromium without findings. The cull retains 1,718 variants and a floor of five. [Phrase reading](reviews/bank/phrase-reading.md)
+
+- 2026-12-10 03:30 UTC · 12.1–12.3, 12.6 and Deep 11 · Night Shift keeps the red handle, blue horizon, and rounded trim across the cut. The actual browser opening uses that cover. The threshold guide, tissue direction, and season endpoint also passed a native reread. All 212 Gallery renders, 29 scoped variants, 169 tests, 40 goldens, 60 native decks, and nine routes at four widths passed. Full fit checked 3,508,110 boxes and 233,874 in Chromium without findings. A clean asset rebuild preflight on the earlier checkpoint left the clone clean. [Landmark and endpoint](reviews/bank/landmark-and-endpoint.md)
 
 ## Blocked
 

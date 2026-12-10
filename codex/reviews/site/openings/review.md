@@ -18,3 +18,5 @@ The browser captured five consecutive pages for each fictional project at 1920 Ã
 All eight openings passed the independent executive test over the review rounds. The Night Shift cover passed after a cold reference window faced the reflected kitchen and a girl's red shoe carried into the lift sequence. Tide passed after the first regular's shopping trip stood on its own page before the access terms. Course passed after its native proof was recaptured and its two kitchen images kept the same person and setting. The compositor now renders each native slide separately and assembles contacts from those captures.
 
 All eight covers passed as full-size digital print compositions. Physical prints remain unverified.
+
+The final Night Shift cover brings the rounded steel frame and red handhold into both views. The browser captured the updated cover and its following four pages. [Eight covers](../sample-covers.jpg) Â· [Night Shift opening](sample-sequence-night-shift-at-the-spare-sky.jpg)

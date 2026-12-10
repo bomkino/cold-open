@@ -59,7 +59,7 @@
       "anchor": "center",
       "fit": "cover",
       "focal": [
-        0.5,
+        0.64,
         0.48
       ],
       "artDirection": "Use the place before the irreversible change. Keep one landmark and its horizon at the same height as in the next shot."
@@ -79,7 +79,7 @@
       "fit": "cover",
       "focal": [
         0.57,
-        0.48
+        0.58
       ],
       "artDirection": "Show the same place immediately after the change. Use the extra width to show the extent of it and keep the common landmark visible."
     },

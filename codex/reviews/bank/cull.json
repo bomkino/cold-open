@@ -1,9 +1,9 @@
 {
   "masters": 212,
   "proposed": 9471,
-  "kept": 1718,
-  "rejected": 7753,
-  "typesChecked": 2098832,
+  "kept": 1717,
+  "rejected": 7754,
+  "typesChecked": 2099330,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -17015,11 +17015,7 @@
         },
         {
           "id": "series-season-endpoint.d2o-the-ending-opens-out",
-          "score": 106.12
-        },
-        {
-          "id": "series-season-endpoint.d2",
-          "score": 106.06
+          "score": 105.51
         }
       ],
       "rejected": [
@@ -17056,12 +17052,12 @@
           "reason": "Fit: accumulation/L/libre-baskerville, 25.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "series-season-endpoint.d0o-the-end-has-a-horizon",
-          "reason": "Fit: accumulation/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "id": "series-season-endpoint.d0o-before-and-after-endpoint",
+          "reason": "Fit: irreversible-outcome/L/work-sans, 28.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "series-season-endpoint.o-the-end-has-a-horizon",
-          "reason": "Thumbnail too close to series-season-endpoint.d2o-the-end-has-a-horizon."
+          "id": "series-season-endpoint.d0o-the-end-has-a-horizon",
+          "reason": "Fit: accumulation/L/public-sans, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "series-season-endpoint.o-before-and-after-endpoint",
@@ -17072,6 +17068,10 @@
           "reason": "Thumbnail too close to series-season-endpoint.d2o-end-in-tight-detail."
         },
         {
+          "id": "series-season-endpoint.o-the-end-has-a-horizon",
+          "reason": "Thumbnail too close to series-season-endpoint.d2o-the-end-has-a-horizon."
+        },
+        {
           "id": "series-season-endpoint.o-accumulation-to-closure",
           "reason": "Thumbnail too close to series-season-endpoint.d2o-accumulation-to-closure."
         },
@@ -17080,15 +17080,15 @@
           "reason": "Thumbnail too close to series-season-endpoint.d2o-the-ending-opens-out."
         },
         {
+          "id": "series-season-endpoint.d2",
+          "reason": "Thumbnail too close to series-season-endpoint."
+        },
+        {
           "id": "series-season-endpoint.d0o-end-in-tight-detail",
           "reason": "Thumbnail too close to series-season-endpoint.d2o-end-in-tight-detail."
         },
         {
           "id": "series-season-endpoint.d0o-the-ending-opens-out",
-          "reason": "Thumbnail too close to series-season-endpoint.d0o-before-and-after-endpoint."
-        },
-        {
-          "id": "series-season-endpoint.d0o-before-and-after-endpoint",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]

@@ -16,3 +16,4 @@
 14. Make the connection from pasted copy to a page visible and correctable. Offer the options that fit the current slot and image count. [CA-01, CA-02, CA-05](README.md)
 15. Judge the neutral surfaces and faces before the accent. A warm lamp can stay warm where it falls while white tiles and nearby gray materials retain a believable baseline. [CG-12](README.md)
 16. Learn from a print’s optical staging. Give the primary action its own scale and put practical details where they belong. One ordinary artifact can set the page’s whole composition. [EG-03, TD-15](README.md)
+17. Brief what happens just before the shutter, where the one practical light falls, and what the frame leaves out. Keep the same ordinary landmark in view when two frames show one place changing. [Cinematic Stills](https://github.com/bomkino/cinematic-stills)
