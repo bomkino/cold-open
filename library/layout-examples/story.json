@@ -110,7 +110,7 @@
       },
       "second-event": {
         "block": "story-rehearsal",
-        "text": "Time the intervals where the timetables leave a blank, especially the stretch between two stops on a school morning."
+        "text": "Time the intervals where the timetables leave a blank,\nespecially the stretch between two stops on a school morning."
       },
       "third-time": {
         "block": "story-last-run",

@@ -3,7 +3,7 @@
     "sample": "a-voice-below-the-toll",
     "copy": {
       "opening-sound": {
-        "text": "The toll booth window clicks shut. A second click comes through the inbound line."
+        "text": "The toll booth window clicks shut.\nA second click comes through the inbound line."
       },
       "script-status": {
         "text": "Illustrative script excerpt"
@@ -66,7 +66,7 @@
         "text": "This episode"
       },
       "episode-variation": {
-        "text": "This time the tape ends before the traffic fades. A new breath comes from the open line."
+        "text": "This time the tape ends before the traffic fades.\nA new breath comes from the open line."
       },
       "outgoing-label": {
         "text": "At the close"

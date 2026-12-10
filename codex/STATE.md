@@ -95,7 +95,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Tracks running
 
-- Twelve authored scenes, pitches, and print examples are in the next reading batch. The work keeps fourteen phrases together while preserving their words. The next exact Gallery and variant proofs are running.
+- The independent phrase reading passed twelve authored scenes, pitches, and print examples. The final polish pass checks landmark continuity on the Night Shift cover, the threshold's aperture note, the visible tissue edge in the grant example, and one inner break on the Carbon season conclusion.
 - The Gallery contains 362 original stills under the 80 MB cap. Three new scene studies and an existing ferry view passed the native aperture review.
 - The 60-case PowerPoint matrix and nine-route browser suite passed at the last checkpoint. The Canva adapter is checked as source only.
 
@@ -264,6 +264,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-10 02:50 UTC · 8b, 12.5 and Deep 11 · Carbon’s handoff, Window’s permit counter, and Night Shift’s reflection passed the native crop proof. The Tide maker’s note uses an existing shore view. There are 362 original JPEGs at 72,504,412 bytes. The updated 40 image baselines, all 212 Gallery views, all 166 tests, 60 editable exports, nine routes at four widths, and all 18 extra phone-width and enlarged-text checks passed. The small-screen Scrim file picker fits at 320 px. Full fit checked 3,415,410 metric boxes and 227,694 Chromium boxes without findings. [Actions in the frame](reviews/pictures/actions-in-frame.md)
 
 - 2026-12-10 03:16 UTC · 12.1 and Deep 11 · Ten revised pages passed independent native reading. A four-page browser export carries the exact title and folios in editable A4 and Letter PowerPoint and PDF. The quote and future-season paste passed native readback. All 212 Gallery renders, 169 tests, 40 goldens, 60 editable exports, 36 route-and-width pairs, and 195 links passed. Full fit measured 3,509,730 boxes and 233,982 in Chromium without findings. All 212 masters retained five or more alternatives. [Identity and reading](reviews/bank/identity-and-reading.md)
+
+- 2026-12-10 03:22 UTC · 12.2 and Deep 11 · Fourteen complete phrases replace short endings on twelve examples. All passed the independent native read and 15,300 scoped font, size, mode, and arrangement proofs. The exact 212-page Gallery, 169 tests, 40 goldens, 60 editable PowerPoint decks, and nine-route browser pass were green. Full fit checked 3,508,650 boxes and 233,910 in Chromium without findings. The cull retains 1,718 variants and a floor of five. [Phrase reading](reviews/bank/phrase-reading.md)
 
 ## Blocked
 

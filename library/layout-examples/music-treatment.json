@@ -79,7 +79,7 @@
         "text": "Performer action"
       },
       "performer-action": {
-        "text": "Stop the crate against the painted line and let go before the bell."
+        "text": "Stop the crate against the painted line\nand let go before the bell."
       },
       "camera-label": {
         "text": "Camera condition"
@@ -88,7 +88,7 @@
         "text": "Stay low enough to see the hand release and the crate touch the line."
       },
       "alternate-take": {
-        "text": "For a second take, hold the crate until the bell begins. Compare the two gestures."
+        "text": "For a second take, hold the crate until the bell begins.\nCompare the two gestures."
       }
     }
   }

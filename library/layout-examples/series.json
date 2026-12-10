@@ -79,7 +79,7 @@
       },
       "main-copy": {
         "block": "series-engine",
-        "text": "An applicant walks in with one plain request.\n\nNell follows it to the shelf where two departments left each other contradictory instructions. The staff has until closing to get a result somebody can sign for. People in the line remember the city better than the records do, so the queue becomes the only department that can settle it."
+        "text": "An applicant walks in with one plain request.\n\nNell follows it to the shelf where two departments left each other contradictory instructions. The staff has until closing to get a result somebody can sign for. People in the line remember the city better than the records do,\nso the queue becomes the only department that can settle it."
       }
     }
   },
@@ -161,11 +161,12 @@
         "text": "The season’s endpoint"
       },
       "accumulation": {
-        "block": "episode-five"
+        "block": "episode-five",
+        "text": "Noll brings the original survey, a folded sheet gone soft at the corners. The makers of the new street agreed to build for the families on the autumn count and ignored the ones who returned under the winter arrangements. Mera asks for a hearing on the new street,\nwhile the houses still have numbers anyone can change."
       },
       "irreversible-outcome": {
         "block": "episode-six",
-        "text": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree. When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it. The reservoir begins to fill in the distance. At the end the former neighbors ask someone to read their names once more."
+        "text": "The residents carry chairs out to the street. Mera reads the two lists with a pause wherever they disagree. When Ula crosses over to read the forwarding addresses, Noll starts a third list with the unfinished house numbers on it. The reservoir begins to fill in the distance.\nAt the end the former neighbors ask someone to read their names once more."
       }
     }
   }

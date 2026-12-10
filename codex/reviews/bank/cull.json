@@ -3,7 +3,7 @@
   "proposed": 9471,
   "kept": 1718,
   "rejected": 7753,
-  "typesChecked": 2097472,
+  "typesChecked": 2098832,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -16107,7 +16107,7 @@
         },
         {
           "id": "proof-two-lighting-studies.o-see-before-naming-the-test",
-          "score": 116.44
+          "score": 114.44
         },
         {
           "id": "proof-two-lighting-studies.o-hold-the-call-in-the-center",
@@ -16582,15 +16582,15 @@
           "score": 99.44
         },
         {
-          "id": "series-engine-turn.o-rule-opens-the-page",
-          "score": 97.01
-        },
-        {
           "id": "series-engine-turn.o-routine-at-the-threshold",
           "score": 96.68
         }
       ],
       "rejected": [
+        {
+          "id": "series-engine-turn.o-rule-opens-the-page",
+          "reason": "Thumbnail too close to series-engine-turn."
+        },
         {
           "id": "series-engine-turn.o-routine-in-an-outer-field",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
@@ -17006,16 +17006,20 @@
           "score": 108.82
         },
         {
-          "id": "series-season-endpoint.d2o-accumulation-to-closure",
-          "score": 108.3
-        },
-        {
           "id": "series-season-endpoint.d2o-end-in-tight-detail",
           "score": 107.65
         },
         {
+          "id": "series-season-endpoint.d2o-accumulation-to-closure",
+          "score": 106.3
+        },
+        {
           "id": "series-season-endpoint.d2o-the-ending-opens-out",
           "score": 106.12
+        },
+        {
+          "id": "series-season-endpoint.d2",
+          "score": 106.06
         }
       ],
       "rejected": [
@@ -17045,11 +17049,15 @@
         },
         {
           "id": "series-season-endpoint.d0",
-          "reason": "Fit: accumulation/L/libre-baskerville, 37.7 px overflow, 0 missing glyphs."
+          "reason": "Fit: accumulation/L/work-sans, 37.7 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "series-season-endpoint.d0o-accumulation-to-closure",
+          "reason": "Fit: accumulation/L/libre-baskerville, 25.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "series-season-endpoint.d0o-the-end-has-a-horizon",
-          "reason": "Fit: accumulation/L/work-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: accumulation/L/public-sans, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "series-season-endpoint.o-the-end-has-a-horizon",
@@ -17062,10 +17070,6 @@
         {
           "id": "series-season-endpoint.o-end-in-tight-detail",
           "reason": "Thumbnail too close to series-season-endpoint.d2o-end-in-tight-detail."
-        },
-        {
-          "id": "series-season-endpoint.d2",
-          "reason": "Thumbnail too close to series-season-endpoint."
         },
         {
           "id": "series-season-endpoint.o-accumulation-to-closure",
@@ -17082,10 +17086,6 @@
         {
           "id": "series-season-endpoint.d0o-the-ending-opens-out",
           "reason": "Thumbnail too close to series-season-endpoint.d0o-before-and-after-endpoint."
-        },
-        {
-          "id": "series-season-endpoint.d0o-accumulation-to-closure",
-          "reason": "Thumbnail too close to series-season-endpoint.d2o-accumulation-to-closure."
         },
         {
           "id": "series-season-endpoint.d0o-before-and-after-endpoint",
