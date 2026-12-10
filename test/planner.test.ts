@@ -454,7 +454,6 @@ test('an impact comparison and a budget condition keep their own supplied fields
   checkCopy(plan, source);
 });
 
-
 test('plain impact and budget passages use continuous reading pages', () => {
   const blocks = copyIn([
     'Title: At the Landing',
@@ -466,6 +465,30 @@ test('plain impact and budget passages use continuous reading pages', () => {
   const plan = planDeck(answers, blocks, bank, options);
   assert.equal(plan.pages.find(({ beat }) => beat === 'impact')?.masterId, 'impact-next-person');
   assert.notEqual(plan.pages.find(({ beat }) => beat === 'budget')?.masterId, 'budget-the-second-session');
+  checkCopy(plan, blocks);
+});
+
+test('artistic approach stays with the documentary method across continuation pages', () => {
+  const approach = [
+    'Hold the camera at bench height on each crossing. At every stop let the sound lead into the next picture.',
+    'Record the last part of the journey from the road when the cabin remains unavailable. State where the viewpoint changes.',
+    'Use the waiting time that the passengers actually experience to set the pace. Keep any gap where a connection is missed.',
+  ].join(' ');
+  const blocks = copyIn([
+    'Title: At the Landing',
+    'Synopsis: Passengers retrace the journey after a ferry crossing ends.',
+    `## Artistic Approach\n\n${Array(4).fill(approach).join('\n\n')}`,
+    'Visual references: Look for weather that makes the road marking visible.',
+  ].join('\n\n')).blocks;
+  assert.deepEqual(blocks.map(({ beat }) => beat), ['cover', 'synopsis', 'artistic-approach', 'visual']);
+
+  const answers = { ...defaults, deckType: 'documentary' as const };
+  const plan = planDeck(answers, blocks, bank, { recipe: recipe(answers.deckType), pictureBudget: 0 });
+  const pages = plan.pages.filter(({ beat }) => beat === 'artistic-approach');
+  assert.ok(pages.length > 1);
+  assert.ok(pages.every(({ masterId, held }) => masterId === 'artistic-approach-what-the-film-can-see' && !held.length));
+  assert.ok(plan.pages.findIndex(({ beat }) => beat === 'synopsis') < plan.pages.indexOf(pages[0]));
+  assert.ok(plan.pages.findIndex(({ beat }) => beat === 'visual') > plan.pages.indexOf(pages.at(-1)!));
   checkCopy(plan, blocks);
 });
 

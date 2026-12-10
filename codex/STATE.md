@@ -37,11 +37,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The current cull keeps 1,715 of 9,582 proposals across 210 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and ten revised decision pages passed each six-line score. The latest browser proof selects continuous or structured Impact and Budget pages from the writing actually supplied.
+- 5.4 and 12.1: The current cull keeps 1,723 of 9,590 proposals across 211 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and ten revised decision pages passed each six-line score. The latest browser proof selects continuous or structured Impact and Budget pages from the writing actually supplied.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
-- Deep 3 through 10: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 212 Copy In rules, one-file contributor check, and 40 golden PNGs passed their native proofs. The next weakest-page review is in progress.
+- Deep 3 through 10: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 213 Copy In rules, one-file contributor check, and 40 golden PNGs passed their native proofs. The current ten-page review identified a cropped wear ring, uncertain tide framing, and an unnamed quiet cue. Separate work covers the next read of those pages and the opening or people pages.
 
 ## Phases
 
@@ -269,11 +269,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-10 02:03 UTC · Deep 11 · Ten revised decision pages passed independent native reading. The 210 authored masters painted without text, contrast or short final-line findings. The separate plain and complete Impact and Budget browser pastes both export editable supplied writing. The nine-route browser suite, all 162 tests, the 60-deck native matrix and all 40 golden snapshots passed. Full fit measured 3,341,070 boxes and 222,738 in Chromium with zero findings. Four original stills passed their exact aperture review and bring the library to 359 images at 71,777,617 bytes. [Decision pages](reviews/bank/decision-pages.md) · [Picture crops](reviews/pictures/meaningful-gallery-crops.jpg)
 
+- 2026-12-10 02:16 UTC · Deep 1 and 11 · The documentary Artistic Approach kit retains seven arrangements and passed its six visual scores. Shared browser fit kept all 268 pasted words in four editable pages. A gallery opening brings eight films into the first set while preserving the family and deck filters. All 163 tests, 211 native gallery pages, 60 PowerPoint exports and nine routes at four widths passed. Full fit measured 3,353,310 metric boxes and 223,554 Chromium boxes with zero findings. [Artistic Approach and gallery](reviews/bank/artistic-approach.md)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `cee0ffe` at 01:59 UTC. In-account Canva and physical printing are unverified.
+- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `a32a586` at 02:14 UTC. In-account Canva and physical printing are unverified.
 
 ## Left over
 

@@ -79,6 +79,19 @@ try {
         if (bytes) assert.ok(bytes < 1_000_000,`${name} weighs ${bytes} bytes before fonts.`);
         observations.push({path,viewport,...inspection,bytesBeforeFonts:bytes});
         if (keep.has(path)) await page.screenshot({path:`${artifact}/${name}.jpg`,type:'jpeg',quality:85,animations:'disabled'});
+        if (path === '/layouts/' && viewport.width === 390) {
+          const gallery = page.locator('#catalog-list [data-layout]');
+          await gallery.first().waitFor();
+          assert.equal(await gallery.first().getAttribute('data-layout'), 'cover-the-cold-open');
+          assert.equal(await gallery.nth(1).getAttribute('data-layout'), 'creator-first-underwater');
+          const count = await gallery.count();
+          await page.locator('#family-filter').selectOption('animation');
+          assert.ok(await gallery.count() < count);
+          assert.match(await gallery.first().getAttribute('data-layout'), /^animated-|^style-frame-/u);
+          await page.locator('#family-filter').selectOption('all');
+          assert.equal(await gallery.count(), count);
+          assert.equal(await gallery.first().getAttribute('data-layout'), 'cover-the-cold-open');
+        }
       } finally {
         await page.close();
       }
@@ -324,6 +337,40 @@ try {
       await editor.close();
     }
     observations.push({journey:'Unassisted raw paste to editable PowerPoint for the eight sample projects',pasted});
+    const approach = await newProof(corpus, 'directorial method export');
+    const observation = 'Hold the camera at bench height on each crossing. Let the road recording carry the next leg of the trip. Leave the interval where a passenger waits for a connection, then follow the walk to the shelter.';
+    const condition = 'Say where the viewpoint moves if cabin access changes.';
+    const method = [...Array(7).fill(observation), condition].join('\n\n');
+    const readingText = (text) => text.replaceAll('\u200b', '').replace(/\s+/gu, ' ').trim();
+    await approach.goto(`${origin}/build/`, {waitUntil:'networkidle'});
+    await approach.locator('#source-copy').fill([
+      'Title: At the Landing',
+      'Synopsis: Passengers retrace the journey after a ferry crossing ends.',
+      `Artistic Approach: ${method}`,
+      'Visual references: Look for weather that makes the road marking visible.',
+    ].join('\n\n'));
+    await approach.locator('#sort-writing').press('Enter');
+    await approach.locator('#assignments').waitFor({state:'visible'});
+    await approach.locator('#deck-type').selectOption('documentary');
+    await approach.locator('#stills').selectOption('no');
+    await approach.getByRole('button',{name:/preview my deck/i}).press('Enter');
+    await approach.locator('#preview').waitFor({state:'visible'});
+    const approachPage = approach.locator('#pages [data-layout^="artistic-approach-what-the-film-can-see"]');
+    const continuation = await approachPage.locator('[data-layer="main-copy"]').allTextContents();
+    assert.ok(continuation.length > 1);
+    assert.equal(readingText(continuation.join(' ')), readingText(method));
+    const awaitingApproach = approach.waitForEvent('download');
+    await approach.locator('#pptx').press('Enter');
+    const approachFile = `${artifact}/documentary-artistic-approach.pptx`;
+    await (await awaitingApproach).saveAs(approachFile);
+    await exec('unzip', ['-tqq', approachFile]);
+    const { stdout: methodXml } = await exec('unzip', ['-p', approachFile, 'ppt/slides/slide*.xml']);
+    const editableMethod = readingText(methodXml.replace(/<[^>]+>/gu, ' '));
+    assert.match(editableMethod, /Hold the camera at bench height/u);
+    assert.match(editableMethod, /if cabin access changes/u);
+    observations.push({journey:'Artistic Approach keeps the whole filmmaking method across editable continuation pages',pages:continuation.length,words:readingText(method).split(' ').length});
+    await approach.close();
+
     const treatment = await newProof(corpus, 'music treatment export');
     await treatment.goto(`${origin}/build/`, {waitUntil:'networkidle'});
     await treatment.locator('#source-copy').fill([

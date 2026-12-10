@@ -23,6 +23,11 @@
       "reason": "Give the filmmaker’s reason for pursuing this material."
     },
     {
+      "beat": "artistic-approach",
+      "reason": "Explain the filmmaking choices the application asks you to describe.",
+      "optional": true
+    },
+    {
       "beat": "festival",
       "reason": "Make premiere and programming information easy to check.",
       "optional": true

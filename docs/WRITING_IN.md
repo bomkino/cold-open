@@ -50,11 +50,11 @@ Use **Budget driver** to name what could change the estimate in up to four words
 
 Choose **Essay Film** to lead with the filmmaker’s position, then read the supplied evidence before the inquiry develops. Choose **Dance Film** to put the camera rule before a movement the reader can follow. Add a rehearsal or sound section when you have it. [Stories We Tell](https://www.nfb.ca/film/stories_we_tell/) · [Pas de deux](https://www.nfb.ca/film/pas_de_deux/)
 
-Copy In also recognizes application headings including **Connection and Point of View**, **Accountability and Community Care**, **Fundraising Strategy**, **Funding Detail**, and **Grant Impact**. Keep proposed, pending, and confirmed work in the wording you supply. [Sundance Documentary Fund proposal checklist](https://live-sundance-org.pantheonsite.io/wp-content/uploads/2026/05/Proposal-Checklist-2027-Sundance-Institute-Documentary-Fund-Application.pdf)
+Use **Artistic Approach** to connect filming, listening, or editing choices with what the audience can learn. Keep a different set of images or influences under **Visual References**. Copy In also recognizes **Connection and Point of View**, **Accountability and Community Care**, **Fundraising Strategy**, **Funding Detail**, and **Grant Impact**. Keep proposed, pending, and confirmed work in the wording you supply. [Sundance Documentary Fund proposal checklist](https://live-sundance-org.pantheonsite.io/wp-content/uploads/2026/05/Proposal-Checklist-2027-Sundance-Institute-Documentary-Fund-Application.pdf) · [Chicken & Egg development grant](https://chickeneggpics.org/programs/research-and-development-grant)
 
 For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. Use **Comparisons** when the references read as one passage.
 
-Each choice and recipe page gives a reason. The current data contains 212 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 213 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 177 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

@@ -64,15 +64,29 @@ function sourceLabel(slide: Slide, title: string, illustrative: boolean): string
   return `${title} · Fictional ${photos.length - abstract === 1 ? 'still' : 'stills'}${abstract ? ' and abstract placeholder images' : ''}${copy}`;
 }
 
+const galleryOpening = [
+  'cover-the-cold-open',
+  'creator-first-underwater',
+  'story-choice-transfer',
+  'world-how-the-room-works',
+  'cover-change-of-material',
+  'witness-voice-in-frame',
+  'voice-hear-how-it-works',
+  'wild-unsent-reply',
+];
+
 function layoutCatalog(catalog: Catalog, layouts: Layout[], galleryLines: GalleryLines): void {
   const family = byId<HTMLSelectElement>('family-filter');
   const deck = byId<HTMLSelectElement>('deck-filter');
+  const rank = new Map(galleryOpening.map((id, index) => [id, index]));
+  const opening = layouts.toSorted((a, b) => (rank.get(a.id) ?? rank.size) - (rank.get(b.id) ?? rank.size));
   selectOptions(family, [{ id: 'all', name: 'All families' }, ...Array.from(new Set(layouts.map(({ family }) => family))).sort().map((id) => ({ id, name: humanize(id) }))]);
   selectOptions(deck, [{ id: 'all', name: 'All deck types' }, ...catalog.recipes]);
   const show = () => {
     const slides: Slide[] = [];
-    const filtered = layouts.filter((layout) => (family.value === 'all' || layout.family === family.value) &&
-      (deck.value === 'all' || layout.deckTypes.some((id) => id === deck.value)));
+    const filtered = family.value === 'all' && deck.value === 'all' ? opening :
+      layouts.filter((layout) => (family.value === 'all' || layout.family === family.value) &&
+        (deck.value === 'all' || layout.deckTypes.some((id) => id === deck.value)));
     list.replaceChildren(...filtered.map((layout, index) => {
       const example = catalog.layoutExamples[layout.id];
       const featured = catalog.samples.find(({ id }) => id === example?.sample) ?? exampleProject(catalog, layout, index, deck.value);

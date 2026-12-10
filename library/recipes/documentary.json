@@ -28,6 +28,11 @@
       "reason": "Describe the planned encounter and its stakes."
     },
     {
+      "beat": "artistic-approach",
+      "reason": "Connect choices in filming and editing to what the viewer can learn.",
+      "optional": true
+    },
+    {
       "beat": "story",
       "reason": "Give the structure with enough room for what real events may do.",
       "optional": true

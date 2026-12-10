@@ -2,6 +2,7 @@
 
 *One line per decision, newest first: the date, the decision, why, and who made it. Write it the moment it's made. A decision without its reason gets re-argued. For a decision that's hard to undo, add what it costs if it's wrong.*
 
+- 2026-12-10 Give Artistic Approach its own continuous writing page after the documentary synopsis. The section connects the filmmaking method to what the viewer can learn. Open the library on eight distinct existing examples so the first screen shows more than an alphabetically early family. (Codex, overnight)
 - 2026-12-10 Keep the plain Impact and Budget masters as continuous reading pages. Offer the screening comparison and budget decision when the relevant fields are present. Use the project title and the final folio on every Letter continuation. (Codex, overnight)
 - 2026-12-09 Review every page at the scale of a poster and as a beat in the sequence. Look for a deliberate first read, a reason for the negative space, and one idea specific to this source. A budget spread and an application field need distinct reading rhythms even when both are mostly words. (Kay, 2026-12-09; applied by Codex)
 - 2026-12-09 Give each sample cover the image and typography its own story asks for. The Window opens on a drawer and a piano. Juniper gives the moving sheet the tall field. Carbon on pale paper shows the physical register. Keep the designed source and exact layout bindings in the shared sample data, so the browser and the export harness use the same cues. (Codex, overnight)

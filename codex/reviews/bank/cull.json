@@ -1,9 +1,9 @@
 {
-  "masters": 210,
-  "proposed": 9582,
-  "kept": 1715,
+  "masters": 211,
+  "proposed": 9590,
+  "kept": 1723,
   "rejected": 7867,
-  "typesChecked": 2094388,
+  "typesChecked": 2095252,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -8241,6 +8241,46 @@
         },
         {
           "id": "archive-with-caption.o-record-and-source-below",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "artistic-approach-what-the-film-can-see",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "artistic-approach-what-the-film-can-see.o-horizontal-sill",
+          "score": 100.43
+        },
+        {
+          "id": "artistic-approach-what-the-film-can-see.o-unbroken-measure",
+          "score": 99.58
+        },
+        {
+          "id": "artistic-approach-what-the-film-can-see.o-far-edge",
+          "score": 98.12
+        },
+        {
+          "id": "artistic-approach-what-the-film-can-see.o-raised-rail",
+          "score": 97.53
+        },
+        {
+          "id": "artistic-approach-what-the-film-can-see.o-upright-leaf",
+          "score": 97.53
+        },
+        {
+          "id": "artistic-approach-what-the-film-can-see.o-cut-at-the-bench",
+          "score": 97.05
+        },
+        {
+          "id": "artistic-approach-what-the-film-can-see.o-flush-stile",
+          "score": 96.58
+        }
+      ],
+      "rejected": [
+        {
+          "id": "artistic-approach-what-the-film-can-see.o-narrow-column",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -16742,6 +16782,10 @@
           "score": 116.12
         },
         {
+          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
+          "score": 116.12
+        },
+        {
           "id": "series-episode-closed-case.r2m1o-evidence-before-case",
           "score": 116.12
         },
@@ -16846,10 +16890,6 @@
         {
           "id": "series-episode-closed-case.r2m1o-case-ends-at-image",
           "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
-          "reason": "Thumbnail too close to series-episode-closed-case.r0m1o-evidence-before-case."
         },
         {
           "id": "series-episode-closed-case.r1o-evidence-before-case",

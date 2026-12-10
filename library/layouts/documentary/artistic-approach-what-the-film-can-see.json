@@ -1,0 +1,378 @@
+{
+  "id": "artistic-approach-what-the-film-can-see",
+  "family": "documentary",
+  "name": "What the film can see",
+  "beat": "artistic-approach",
+  "purpose": "Give a filmmaker space to explain how a practical decision in the filming or edit changes what the audience can know.",
+  "rationale": {
+    "beat": "A filmmaking method connects a choice about observation to the evidence that choice makes available.",
+    "why_this_composition": "A title held at the edge of a solid field sets a fixed point. The prose has its own measure and room to name the rule, what it reveals, and where it must give way.",
+    "use_when": "A filming, listening, research, or editing rule shapes the evidence the audience receives.",
+    "avoid_when": "A list of visual references or a summary of access alone needs its own page.",
+    "pairs_with": [
+      "access-along-the-replacement-route",
+      "archive-where-the-records-disagree"
+    ],
+    "teaches": "Describe one repeatable choice, what the viewer can learn from it, and the condition under which the crew will change it.",
+    "precedent": [
+      "https://live-sundance-org.pantheonsite.io/wp-content/uploads/2026/05/Proposal-Checklist-2027-Sundance-Institute-Documentary-Fund-Application.pdf",
+      "https://chickeneggpics.org/programs/research-and-development-grant"
+    ]
+  },
+  "deckTypes": [
+    "documentary",
+    "feature",
+    "short",
+    "series",
+    "limited-series",
+    "lookbook",
+    "festival",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary",
+    "words-only"
+  ],
+  "soul": "The fixed title edge gives the filmmaker a place to stand while the prose accounts for what lies outside the view.",
+  "background": "paper",
+  "layers": [
+    {
+      "id": "heading-field",
+      "type": "shape",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 0,
+        "y": 17,
+        "w": 70,
+        "h": 44
+      },
+      "opacity": 1
+    },
+    {
+      "id": "page-heading",
+      "type": "text",
+      "beat": "page-heading",
+      "role": "display",
+      "color": "accent-ink",
+      "box": {
+        "x": 8,
+        "y": 23,
+        "w": 59,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 4,
+        "placeholder": "Artistic approach",
+        "example": "Artistic approach",
+        "caveat": "Name the section in the language the rest of your deck uses."
+      }
+    },
+    {
+      "id": "main-copy",
+      "type": "text",
+      "beat": "artistic-approach",
+      "role": "body",
+      "color": "ink",
+      "box": {
+        "x": 79,
+        "y": 34,
+        "w": 105,
+        "h": 66
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 110,
+        "placeholder": "Name a filming or editing rule. Say what it lets the audience learn and when you would change it.",
+        "example": "Hold the camera at the same bench height on both crossings so we can compare who can see the landing. If the cabin layout changes where we can stand, keep the listening position and tell the viewer when the viewpoint moves.",
+        "caveat": "Use one coherent passage per page. Keep proposed methods and access limits in the writer’s own words."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Read the heading before the continuous note. Keep the note on paper and let the heading surface carry the change in the page’s shape.",
+    "arrangements": [
+      {
+        "id": "horizontal-sill",
+        "name": "A horizontal title band",
+        "why": "Set the title across the width, then leave the note one steady field beneath it.",
+        "layers": [
+          {
+            "id": "heading-field",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 21
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 14,
+              "y": 10,
+              "w": 164,
+              "h": 16
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 41,
+              "y": 35,
+              "w": 110,
+              "h": 64
+            }
+          }
+        ]
+      },
+      {
+        "id": "flush-stile",
+        "name": "A flush left margin",
+        "why": "Put the fixed heading at the outside edge and let the reading begin after a clear gap.",
+        "layers": [
+          {
+            "id": "heading-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 71,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 21,
+              "w": 59,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 82,
+              "y": 34,
+              "w": 102,
+              "h": 65
+            }
+          }
+        ]
+      },
+      {
+        "id": "far-edge",
+        "name": "A title at the far edge",
+        "why": "Let the high corner announce the section before the reading starts on the opposite edge.",
+        "layers": [
+          {
+            "id": "heading-field",
+            "box": {
+              "x": 111,
+              "y": 0,
+              "w": 81,
+              "h": 40
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 118,
+              "y": 6,
+              "w": 65,
+              "h": 26
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 17,
+              "y": 44,
+              "w": 114,
+              "h": 63
+            }
+          }
+        ]
+      },
+      {
+        "id": "unbroken-measure",
+        "name": "One aligned measure",
+        "why": "Use one reading edge from the title into a wider passage for a longer proposal.",
+        "layers": [
+          {
+            "id": "heading-field",
+            "box": {
+              "x": 34,
+              "y": 12,
+              "w": 124,
+              "h": 21
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 40,
+              "y": 14,
+              "w": 112,
+              "h": 17
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 40,
+              "y": 38,
+              "w": 118,
+              "h": 63
+            }
+          }
+        ]
+      },
+      {
+        "id": "raised-rail",
+        "name": "A step into the note",
+        "why": "Set the title up and left, then move down one step to the larger reading field.",
+        "layers": [
+          {
+            "id": "heading-field",
+            "box": {
+              "x": 12,
+              "y": 9,
+              "w": 76,
+              "h": 32
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 19,
+              "y": 12,
+              "w": 64,
+              "h": 27
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 58,
+              "y": 45,
+              "w": 123,
+              "h": 57
+            }
+          }
+        ]
+      },
+      {
+        "id": "cut-at-the-bench",
+        "name": "Reading beside the title",
+        "why": "Keep the close title at the far edge so a shorter note has a steadier measure to its left.",
+        "layers": [
+          {
+            "id": "heading-field",
+            "box": {
+              "x": 113,
+              "y": 13,
+              "w": 71,
+              "h": 46
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 119,
+              "y": 19,
+              "w": 61,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 10,
+              "y": 27,
+              "w": 97,
+              "h": 73
+            }
+          }
+        ]
+      },
+      {
+        "id": "upright-leaf",
+        "name": "A full-height title field",
+        "why": "Keep the note at the entry edge and let the title hold the outer edge of the canvas.",
+        "layers": [
+          {
+            "id": "heading-field",
+            "box": {
+              "x": 118,
+              "y": 0,
+              "w": 74,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 126,
+              "y": 15,
+              "w": 60,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 14,
+              "y": 29,
+              "w": 96,
+              "h": 73
+            }
+          }
+        ]
+      },
+      {
+        "id": "narrow-column",
+        "name": "A closer reading measure",
+        "why": "Leave a broad gap between the name of the section and the note. Read the narrower column at a slower pace.",
+        "layers": [
+          {
+            "id": "heading-field",
+            "box": {
+              "x": 12,
+              "y": 13,
+              "w": 70,
+              "h": 44
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 20,
+              "w": 59,
+              "h": 34
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 92,
+              "y": 28,
+              "w": 91,
+              "h": 74
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
