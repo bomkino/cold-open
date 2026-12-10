@@ -110,7 +110,7 @@ export function articleHtml(slide) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>html,body{margin:0}${slideStyles}${fontStyles([slide], { fontUrl: url })}</style></head><body>${renderSlide(slide, {assetUrl: url})}</body></html>`;
 }
 
-async function pictureContrast(page, layout, slide) {
+export async function pictureContrast(page, layout, slide) {
   const ids = new Set(layout.layers.filter((layer) => layer.type === 'text' && layer.color === 'ink-on-picture').map(({id})=>id));
   const pictures = slide.boxes.filter(({ type, asset }) => type === 'image' && asset);
   for (const box of slide.boxes) {

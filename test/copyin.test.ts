@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
-import { copyIn, reclassifyBlock } from '../src/copyin/index.ts';
+import { copyIn, copyInRuleCount, reclassifyBlock } from '../src/copyin/index.ts';
 import type { CopyInResult } from '../src/copyin/index.ts';
 import type { SampleProject } from '../src/engine/types.ts';
 
@@ -48,6 +48,38 @@ test('handles Markdown structure, document text, multibyte copy, and mixed line 
     ['other-notes', null, 'Ask'],
   ]);
   checkSource(result);
+});
+
+test('Sundance documentary proposal headings keep the writer’s labels, passages, and funding status', () => {
+  const sections = [
+    ['Film Summary', 'synopsis', 'The film follows one crossing. We still do not know why the crew waited.'],
+    ['TOPIC SUMMARY', 'themes', 'The crossing connects the island clinic with the mainland.'],
+    ['Filmmaker Statement(s)', 'creator-note', 'Director\nI remember waiting by the ramp.\n\nProducer\nI want to hear how the crew remembers it.'],
+    ['Connection and Point of View', 'creator-note', 'I rode the boat as a child. I return as a listener.'],
+    ['Accountability and Community Care', 'ethics', 'Permission pending. Participants can stop a recording when they wish.'],
+    ['Audience Consideration', 'audience', 'Begin with a screening for people on both banks.'],
+    ['Intended Impact', 'impact', 'We hope the film starts a conversation about the waiting room.'],
+    ['Fundraising Strategy', 'financing', 'The producer will approach local arts groups.'],
+    ['Funding Detail (USD)', 'financing', 'Town arts fund | to apply\nCo-op | applied\nCommunity foundation | confirmed'],
+    ['Grant Impact', 'grant', 'A grant would pay for the first pass of interview transcripts.'],
+    ['Director’s Previous Work', 'previous-work', 'An earlier short stays with the person left on shore.'],
+    ['Current Sample', 'grant', 'The assembly contains the ramp sequence. Crew interviews are still pending.'],
+  ];
+  const result = copyIn(sections.map(([label, , text]) => `## ${label}\n\n${text}`).join('\n\n'));
+  assert.deepEqual(result.blocks.map(({ label, beat, text }) => [label, beat, text]), sections);
+  assert.notEqual(result.blocks[0].reason, result.blocks[1].reason);
+  assert.notEqual(result.blocks[2].reason, result.blocks[3].reason);
+  assert.notEqual(result.blocks[7].reason, result.blocks[8].reason);
+  assert.notEqual(result.blocks[9].reason, result.blocks[11].reason);
+  assert.ok(copyInRuleCount >= 200);
+  checkSource(result);
+
+  for (const label of ['Filmmaker Statement', 'Filmmaker Statements']) {
+    const singularOrPlural = copyIn(`${label}: We work from the bank.`);
+    assert.equal(singularOrPlural.blocks[0].beat, 'creator-note');
+    assert.equal(singularOrPlural.blocks[0].label, label);
+    checkSource(singularOrPlural);
+  }
 });
 
 test('an isolated title-case first line above prose can supply the cover', () => {

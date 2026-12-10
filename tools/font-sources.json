@@ -14,6 +14,30 @@
       "subset": true
     },
     {
+      "id": "atkinson-hyperlegible-next",
+      "staticRelease": {
+        "repository": "googlefonts/atkinson-hyperlegible-next",
+        "revision": "7925f50f649b3813257faf2f4c0b381011f434f1",
+        "files": [
+          {
+            "file": "OFL.txt",
+            "path": "OFL.txt",
+            "sha256": "09636801ed3e868736cc359bb1c819c5ef76529cbb41473cb1f602ef166dad0a"
+          },
+          {
+            "file": "regular.woff2",
+            "path": "fonts/webfonts/AtkinsonHyperlegibleNext-Regular.woff2",
+            "sha256": "378aea0f5c1d179f4e0b5382c06bfc87571b98cfcc4fd1352bc979e2e2259c54"
+          },
+          {
+            "file": "regular.ttf",
+            "path": "fonts/ttf/AtkinsonHyperlegibleNext-Regular.ttf",
+            "sha256": "88ed5c31a71584c7772963b02d04bef1eb7e3d2e9c8b9cb204339b1f82cf432c"
+          }
+        ]
+      }
+    },
+    {
       "id": "barlow-condensed",
       "directory": "barlowcondensed",
       "regular": "BarlowCondensed-Regular.ttf",
@@ -36,6 +60,30 @@
       "directory": "dmsans",
       "regular": "DMSans[opsz,wght].ttf",
       "subset": true
+    },
+    {
+      "id": "fraunces-72pt-soft",
+      "staticRelease": {
+        "repository": "undercasetype/Fraunces",
+        "revision": "7ccdec31c6028118dce3e47fe864e3744460371d",
+        "files": [
+          {
+            "file": "OFL.txt",
+            "path": "OFL.txt",
+            "sha256": "6732d6cc72c5d09292ff754dc1f39d9ea14918f74e87a17afa3f00a5120c3d48"
+          },
+          {
+            "file": "regular.woff2",
+            "path": "fonts/webfonts/Fraunces72ptSoft-Regular.woff2",
+            "sha256": "687180d468629ad210794ccdb3e9fecd5f6de55f20ef73bf34442ed1c77a6713"
+          },
+          {
+            "file": "regular.ttf",
+            "path": "fonts/ttf/Fraunces72ptSoft-Regular.ttf",
+            "sha256": "9f767b96cacf83bdc9b475cc002c21b0d0683443dcd62bc603314545d67e09ba"
+          }
+        ]
+      }
     },
     {
       "id": "ibm-plex-mono",

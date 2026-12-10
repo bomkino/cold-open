@@ -89,7 +89,7 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 11,
-        "placeholder": "Give the film title at the level of the scene.",
+        "placeholder": "Film title",
         "example": "The Pool at Six",
         "caveat": "Keep editable letters on the dark edge and recheck with your final picture."
       }

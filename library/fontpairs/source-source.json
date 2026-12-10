@@ -1,0 +1,39 @@
+{
+  "id": "source-source",
+  "name": "Source Serif 4 / Source Serif 4",
+  "purpose": "Use one serif voice for the title and a sustained argument. The change in size sets the reading order, with mono reserved for exact source details.",
+  "genres": [
+    "essay-film",
+    "festival-arthouse",
+    "documentary"
+  ],
+  "faces": {
+    "display": {
+      "google": "Source Serif 4",
+      "canva": "Source Serif 4",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/source-serif-4/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Source Serif 4",
+      "canva": "Source Serif 4",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/source-serif-4/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

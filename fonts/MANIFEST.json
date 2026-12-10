@@ -36,6 +36,24 @@
     "license": "OFL-1.1"
   },
   {
+    "file": "fonts/atkinson-hyperlegible-next/OFL.txt",
+    "source": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/OFL.txt",
+    "sha256": "09636801ed3e868736cc359bb1c819c5ef76529cbb41473cb1f602ef166dad0a",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/atkinson-hyperlegible-next/regular.woff2",
+    "source": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/fonts/webfonts/AtkinsonHyperlegibleNext-Regular.woff2",
+    "sha256": "378aea0f5c1d179f4e0b5382c06bfc87571b98cfcc4fd1352bc979e2e2259c54",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/atkinson-hyperlegible-next/regular.ttf",
+    "source": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/fonts/ttf/AtkinsonHyperlegibleNext-Regular.ttf",
+    "sha256": "88ed5c31a71584c7772963b02d04bef1eb7e3d2e9c8b9cb204339b1f82cf432c",
+    "license": "OFL-1.1"
+  },
+  {
     "file": "fonts/barlow-condensed/OFL.txt",
     "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/barlowcondensed/OFL.txt",
     "sha256": "10b0e6bb43166a50fbe7cde2895bd7f703738a5da843acb5c97c95dc9ea26817",
@@ -105,6 +123,24 @@
     "file": "fonts/dm-sans/regular.ttf",
     "source": "https://raw.githubusercontent.com/google/fonts/1179807583d55291a13604e30b6affd988d08bb4/ofl/dmsans/DMSans%5Bopsz%2Cwght%5D.ttf",
     "sha256": "f1744ed2f900a9e4ce5b27a9abd6c9cc82889a7852bb6e7cfeefac6106b18c46",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/fraunces-72pt-soft/OFL.txt",
+    "source": "https://raw.githubusercontent.com/undercasetype/Fraunces/7ccdec31c6028118dce3e47fe864e3744460371d/OFL.txt",
+    "sha256": "6732d6cc72c5d09292ff754dc1f39d9ea14918f74e87a17afa3f00a5120c3d48",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/fraunces-72pt-soft/regular.woff2",
+    "source": "https://raw.githubusercontent.com/undercasetype/Fraunces/7ccdec31c6028118dce3e47fe864e3744460371d/fonts/webfonts/Fraunces72ptSoft-Regular.woff2",
+    "sha256": "687180d468629ad210794ccdb3e9fecd5f6de55f20ef73bf34442ed1c77a6713",
+    "license": "OFL-1.1"
+  },
+  {
+    "file": "fonts/fraunces-72pt-soft/regular.ttf",
+    "source": "https://raw.githubusercontent.com/undercasetype/Fraunces/7ccdec31c6028118dce3e47fe864e3744460371d/fonts/ttf/Fraunces72ptSoft-Regular.ttf",
+    "sha256": "9f767b96cacf83bdc9b475cc002c21b0d0683443dcd62bc603314545d67e09ba",
     "license": "OFL-1.1"
   },
   {

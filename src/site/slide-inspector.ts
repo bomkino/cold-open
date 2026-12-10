@@ -70,11 +70,15 @@ function createInspector() {
 
 let openInspector: ReturnType<typeof createInspector> | undefined;
 
+export function inspectSlide(slide: Slide, title: string, trigger: HTMLButtonElement): void {
+  (openInspector ??= createInspector())(slide, title, trigger);
+}
+
 export function inspectPageButton(slide: Slide, title: string): HTMLButtonElement {
   const button = make('button', 'button button-outline slide-inspector-trigger', 'Inspect page');
   button.type = 'button';
   button.setAttribute('aria-haspopup', 'dialog');
   button.setAttribute('aria-label', `Inspect page · ${title}`);
-  button.addEventListener('click', () => (openInspector ??= createInspector())(slide, title, button));
+  button.addEventListener('click', () => inspectSlide(slide, title, button));
   return button;
 }

@@ -1,0 +1,96 @@
+{
+  "id": "gray-card",
+  "name": "Gray card",
+  "purpose": "Neutral values keep a source’s own color readable. Use for archive comparisons, lighting proofs and credited stills.",
+  "genres": [
+    "documentary",
+    "essay-film",
+    "period"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.956,
+        0,
+        0
+      ],
+      "ink": [
+        0.165,
+        0,
+        0
+      ],
+      "ink-muted": [
+        0.393,
+        0,
+        0
+      ],
+      "accent": [
+        0.377,
+        0,
+        0
+      ],
+      "accent-ink": [
+        0.986,
+        0,
+        0
+      ],
+      "rule": [
+        0.615,
+        0,
+        0
+      ],
+      "picture-scrim": [
+        0.105,
+        0,
+        0
+      ],
+      "ink-on-picture": [
+        0.985,
+        0,
+        0
+      ]
+    },
+    "night": {
+      "paper": [
+        0.205,
+        0,
+        0
+      ],
+      "ink": [
+        0.968,
+        0,
+        0
+      ],
+      "ink-muted": [
+        0.778,
+        0,
+        0
+      ],
+      "accent": [
+        0.766,
+        0,
+        0
+      ],
+      "accent-ink": [
+        0.155,
+        0,
+        0
+      ],
+      "rule": [
+        0.545,
+        0,
+        0
+      ],
+      "picture-scrim": [
+        0.105,
+        0,
+        0
+      ],
+      "ink-on-picture": [
+        0.985,
+        0,
+        0
+      ]
+    }
+  }
+}

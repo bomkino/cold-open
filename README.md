@@ -19,6 +19,6 @@ Any local static file server can serve `public/`. The built site uses route dire
 
 ## The library
 
-Layouts, palettes, fonts, type scales and templates for different decks live in `library/`. Layout JSON links geometry to editable copy and pictures. The HTML, PowerPoint and Canva renderers share that structure. [Layout guide](docs/LAYOUT_GUIDE.md) · [Writing in](docs/WRITING_IN.md) · [References](references/README.md)
+Layouts, palettes, fonts, type scales and templates for different decks live in `library/`. Layout JSON links geometry to editable copy and pictures. The HTML, PowerPoint and Canva renderers share that structure. [Layout guide](docs/LAYOUT_GUIDE.md) · [Writing in](docs/WRITING_IN.md) · [References](references/README.md) · [Contributing](CONTRIBUTING.md)
 
-Cold Open’s original code, layouts and images are dedicated to the public domain under CC0 1.0. The bundled fonts come from Google Fonts under the SIL Open Font License. Each font folder includes its license and the sources are recorded in a manifest. [CC0 1.0](LICENSE) · [Font manifest](fonts/MANIFEST.json)
+Cold Open’s original code, layouts and images are dedicated to the public domain under CC0 1.0. The bundled fonts come from pinned SIL Open Font License releases. Each font folder includes its license and the sources are recorded in a manifest. [CC0 1.0](LICENSE) · [Font manifest](fonts/MANIFEST.json)

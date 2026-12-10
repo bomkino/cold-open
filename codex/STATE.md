@@ -36,11 +36,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The twenty-seventh cull keeps 1,689 choices across 206 masters and 20 families. Both revised cover crops cleared independent reading. The independent reread of the thirty weakest masters passed each score after seven exact follow-up proofs. The specialist treatment and portrait pages passed independent native reading.
+- 5.4 and 12.1: The twenty-eighth cull keeps 1,688 choices across 206 masters and 20 families after adding four palettes and four font pairs to the gate. Both revised cover crops cleared independent reading. The independent reread of the thirty weakest masters passed each score after seven exact follow-up proofs. The specialist treatment and portrait pages passed independent native reading.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
-- Deep 3 through 5: Six portrait masters passed the independent reading pass. The browser printed selectable four-page editions at A4 and US Letter and exported matching editable PowerPoints. The stacked reading view passed the eleven-page proof at 320, 390 and 1,280 px. A separate upload supplied preview colors in day and night. The deck checker and the new genres and styles are in the next working checkpoint.
+- Deep 3 through 9: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 205 Copy In rules and one-file contributor check passed their native proofs. The next working checkpoint adds 40 golden PNGs. The next weakest-page reread is underway.
 
 ## Phases
 
@@ -69,9 +69,9 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] family gauntlets cleared · Native family rounds and exact follow-up proofs recorded in the bank review.
   - [x] 5.4 whole-bank gauntlet · [x] LAYOUT_GUIDE final
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
-  - [x] 36 palettes · [x] 26 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [x] specimen and palette sheets
+  - [x] 40 palettes · [x] 30 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [x] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
-  - [x] recipes (9 + one-sheet) · [x] genre logic (18/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (over 120) · [x] share code · [x] paste test (found/misplaced/lost)
+  - [x] recipes (9 + one-sheet) · [x] genre logic (20/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (205 Copy In and 152 genre decisions) · [x] share code · [x] paste test (found/misplaced/lost)
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [x] **8b. Placeholder pictures** (Sol prompter, imagers)
@@ -88,7 +88,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [ ] clean clone · [ ] full matrix · [ ] privacy and license · [ ] accessibility · [ ] blind audit answered
 - [ ] **14. Morning report** (Sol)
   - [ ] codex/MORNING.md · [ ] handover · [ ] PR description
-- [ ] **Deep queue** (Section 8): items 1 through 5 complete. The bank reached the 200-master stretch. The variant count and 355 stills are moving toward the other stretch counts. Items 6 through 8 are in the working checkpoint. The contributor and snapshot tools are in independent scopes.
+- [ ] **Deep queue** (Section 8): items 1 through 9 complete. The bank reached the 200-master stretch. The variant count and 355 stills are moving toward the other stretch counts. Item 10 passed separate verification and is in the next checkpoint. Item 11 began with an independent ten-page ranking.
 
 ## Tracks running
 
@@ -261,6 +261,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - 2026-12-10 00:55 UTC · 12.4 · An independent review screened 3,028 teaching fields across 190 layouts, read the ten later masters and checked 18 Word limits and notes panels in Chromium. The repairs keep enough evidence beside archive claims, distinguish actual and imagined dialogue, and put the existing revised-script stage on the sample one-sheet. All eight raw pastes match the earlier snapshot exactly. Small control and guide wording changes are in the next working checkpoint.
 
 - 2026-12-10 01:20 UTC · Deep 3 through 5 and 12.4 · Six portrait masters and 40 choices use the native A4 and US Letter grids. Both four-page PDFs preserve selectable writing including the lead contact. The native PowerPoints use their paper dimensions. The phone view retained all 11 supplied passages and the single crop at 320, 390, and 1,280 px. The local palette picker applied two measured color modes. The remaining location, casting, tool and picker copy is now direct. The portrait-only fit recheck measured 14,664 boxes and 1,128 in Chromium without findings after giving the reply arrangement’s facts box 24 px more height. The full recheck measured 2,809,248 boxes plus 216,096 in Chromium with zero fit exceptions. The browser verified nine routes at four widths, and the export matrix verified 1,434 editable slides in 60 decks. [Print, reading and palette review](reviews/site/print-and-reading.md)
+
+- 2026-12-10 01:35 UTC · Deep 6 through 9 · The ordinary editor checks its fitted deck, flags its three unfinished writing fields and uses the saved PDF's exact 3,492,986 bytes. The issue action returns keyboard focus after inspection. The full bank fit measured 3,240,720 boxes and 216,048 in Chromium with zero findings. The 40 palettes and 30 pairs passed 270 native specimens. The two new genres passed actual browser opening order, and 4,800 planner cases passed resolution and share round trips. The one-file contributor check passed real landscape and both portrait proofs. The automated accessibility run passed 28 checks at 390 and 1,280 px. [Deck check](reviews/site/deck-check.jpg) · [Style review](reviews/specimens/style-expansion.md)
 
 ## Blocked
 

@@ -310,6 +310,82 @@ test('a structured music treatment begins immediately after its supplied introdu
   }
 });
 
+test('Essay Film puts the maker’s position and any attributed records before the inquiry', () => {
+  const essay = [
+    'Title: Both Banks',
+    'Logline: I return to a ferry ramp to find out what it means for a boat to wait.',
+    'Filmmaker Statement: I used to think a slow crossing meant a delay. As a child I watched the gangway without asking who decided when it moved. I can travel when I like now, but the people bringing bread and medicine plan a day around the ramp. I want to notice who was allowed to wait indoors and who stayed outside, and to say where I was standing when I remember it.',
+    'Film Summary: I cross the river and return to the waiting room on foot. The film ends at the door between the room and the ramp, with the reason for the wait still open.',
+    'Story: A crossing takes me away from the waiting room. On the return, I ask who could see the ramp from inside.',
+  ];
+  const records = [
+    'Departure under review: The final crossing',
+    'First account source: Ramp attendant’s notebook, permission pending.',
+    'First account: The attendant notes that the ferry waited for the bread cart.',
+    'Second account source: Deckhand’s interview, transcript approved.',
+    'Second account: The deckhand recalls waiting for the landing to clear.',
+    'Unresolved interval: Neither account establishes whether the cart reached the gate.',
+  ];
+  const answers = { ...defaults, deckType: 'documentary' as const, genre: 'essay-film' };
+  const options = { recipe: recipe(answers.deckType), pictureBudget: 0 };
+  const observation = copyIn(essay.join('\n\n')).blocks;
+  const observed = planDeck(answers, observation, bank, options);
+  assert.deepEqual(observed.pages.slice(0, 5).map(({ beat }) => beat), ['cover', 'logline', 'creator-note', 'synopsis', 'story']);
+  assert.ok(observed.pages.every(({ beat }) => beat !== 'archive' && beat !== 'previous-work'));
+  checkCopy(observed, observation);
+
+  const source = copyIn([...essay, ...records].join('\n\n')).blocks;
+  const documented = planDeck(answers, source, bank, options);
+  assert.deepEqual(documented.pages.slice(0, 6).map(({ beat }) => beat), ['cover', 'logline', 'creator-note', 'archive', 'synopsis', 'story']);
+  const archive = documented.pages[3];
+  assert.equal(archive.masterId, 'archive-where-the-records-disagree');
+  assert.equal(archive.copy['first-account-source'].text, 'Ramp attendant’s notebook, permission pending.');
+  assert.equal(archive.copy['second-account-source'].text, 'Deckhand’s interview, transcript approved.');
+  assert.equal(archive.copy['unresolved-interval'].text, 'Neither account establishes whether the cart reached the gate.');
+  assert.deepEqual(documented.warnings, []);
+  assert.ok(documented.pages.every(({ held }) => !held.length));
+  checkCopy(documented, source);
+
+  const experimental = planDeck({ ...answers, genre: 'experimental' }, source, bank, options).pages.map(({ beat }) => beat);
+  assert.ok(experimental.indexOf('archive') > experimental.indexOf('synopsis'));
+});
+
+test('Dance Film opens on a camera rule and movement, adding sound and rehearsal only when supplied', () => {
+  const movement = [
+    'Title: On the Landing',
+    'Logline: Two dancers share the work of carrying a chair down a single step.',
+    'Visuals: Hold the camera level with the landing. Keep both heels and the front legs of the chair in view so the transfer of weight reads in the same frame.',
+    'Camera change heading: As the chair lowers',
+    'Camera change: Track the first dancer’s heel once the front legs pass the edge of the step.',
+    'Story: The first dancer drops a heel to the lower step. The second takes the chair’s weight until both of the first dancer’s feet are flat. Together they lower the chair.',
+    'Character: The dancer on the landing receives the weight before taking another step.',
+  ];
+  const rehearsal = [
+    'Sound: Once the chair sits flat, the scrape cuts out. Keep the stairwell’s hollow room tone over the cut.',
+    'Proof of concept: In a proposed rehearsal, check whether both heels and the moment the chair changes hands stay in frame.',
+    'Test scene name: Transfer on the stair',
+    'Proof image source: Proposed rehearsal. No footage recorded.',
+  ];
+  const answers = { ...defaults, deckType: 'lookbook' as const, genre: 'dance-film' };
+  const options = { recipe: recipe(answers.deckType), pictureBudget: 0 };
+  const source = copyIn(movement.join('\n\n')).blocks;
+  const untested = planDeck(answers, source, bank, options);
+  assert.deepEqual(untested.pages.slice(0, 5).map(({ beat }) => beat), ['cover', 'logline', 'visual', 'story', 'character']);
+  assert.ok(untested.pages.every(({ beat }) => beat !== 'sound' && beat !== 'proof' && !beat.startsWith('music-video')));
+  assert.equal(untested.pages[2].masterId, 'look-reference-in-words');
+  assert.ok(untested.pages.slice(0, 5).every(({ layout }) => layout?.layers.every(({ type }) => type !== 'image')));
+  checkCopy(untested, source);
+
+  const fullerSource = copyIn([...movement, ...rehearsal].join('\n\n')).blocks;
+  const proposed = planDeck(answers, fullerSource, bank, options);
+  assert.deepEqual(proposed.pages.slice(0, 7).map(({ beat }) => beat), ['cover', 'logline', 'visual', 'story', 'sound', 'proof', 'character']);
+  assert.equal(proposed.pages[5].masterId, 'a-testable-scene');
+  assert.equal(proposed.pages[5].copy['proof-frame-source'].text, 'Proposed rehearsal. No footage recorded.');
+  assert.deepEqual(proposed.warnings, []);
+  assert.ok(proposed.pages.every(({ held }) => !held.length));
+  checkCopy(proposed, fullerSource);
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;
@@ -326,9 +402,9 @@ function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   }
 }
 
-test('ten recipes and eighteen genre profiles contain reasoned rules', () => {
+test('ten recipes and twenty genre profiles contain reasoned rules', () => {
   assert.equal(recipes.length, 10);
-  assert.equal(genres.length, 18);
+  assert.equal(genres.length, 20);
   assert.equal(new Set(recipes.map(recipe => recipe.id)).size, recipes.length);
   assert.equal(new Set(genres.map(genre => genre.id)).size, genres.length);
   for (const recipe of recipes) {
@@ -379,7 +455,7 @@ test('all answers plan, resolve, and round-trip against the layout library', () 
       assert.deepEqual(codec.decode(codec.encode(share)), share);
       checked++;
     }
-  assert.equal(checked, 4320);
+  assert.equal(checked, 4800);
 });
 
 test('each sample plans with the words and contextual labels intact', () => {

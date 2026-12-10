@@ -14,6 +14,8 @@ For an A4 or US Letter page, choose **One-sheet** and set **Paper size**. The bu
 
 Open **Use colors from a still** in Appearance to preview day and night colors drawn from your picture. Choose **Use these colors** to apply them to the deck. The still stays as you supplied it. Select a library palette before generating a share code for page choices.
 
+Choose **Check deck** before export to read any fit, contrast, repeated picture, or folio findings for the current preview. The report distinguishes sampled contrast from flat color checks. To check file size, save the PDF and choose it in the report. The browser reads its exact size locally.
+
 Specific labels can open more expressive layouts. Use **Final action** after **Synopsis**, **Episode turn** after the episode it changes, or **Access limits** alongside **Access**. Use **Next season** and **Later seasons** after **Future seasons** to show how an idea grows. Continuous layouts keep the copy together in one passage.
 
 Use **Cold open line**, **Cover sound**, or **Cover fact** when the cover needs an actual line or cue. Use **Cover record** to credit the object pictured on the cover. On archive pages, **First record source**, **First record date**, **Second record source**, and **Second record date** keep each source beside its own picture.
@@ -42,9 +44,13 @@ For audio drama, use **Opening sound**, **Audio script status**, **Speaker and p
 
 For a game pitch, use **Player action**, **Interaction status**, **Immediate response**, and **Later consequence**. Give a branch **Shared situation**, **Branch status**, **Left choice**, **Right choice**, **Rejoin event**, and **Persistent effect**. On a page about a changing place, use **Earlier world state**, **Later world state**, **Evidence status**, **State trigger**, and **Persistence scope**. Describe a change the player can recognize.
 
+Choose **Essay Film** to lead with the filmmaker’s position, then read the supplied evidence before the inquiry develops. Choose **Dance Film** to put the camera rule before a movement the reader can follow. Add a rehearsal or sound section when you have it. [Stories We Tell](https://www.nfb.ca/film/stories_we_tell/) · [Pas de deux](https://www.nfb.ca/film/pas_de_deux/)
+
+Copy In also recognizes application headings including **Connection and Point of View**, **Accountability and Community Care**, **Fundraising Strategy**, **Funding Detail**, and **Grant Impact**. Keep proposed, pending, and confirmed work in the wording you supply. [Sundance Documentary Fund proposal checklist](https://live-sundance-org.pantheonsite.io/wp-content/uploads/2026/05/Proposal-Checklist-2027-Sundance-Institute-Documentary-Fund-Application.pdf)
+
 For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. Use **Comparisons** when the references read as one passage.
 
-Each choice and recipe page gives a reason. The current data contains 195 Copy In rules, 129 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 205 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 
@@ -66,4 +72,4 @@ The expected block texts, labels, and beats are stored beside each sample's raw 
 
 A `CO1-` code carries the library version, deck type, genre, palette, font pair, size, mode, and each page’s layout and variant. Share the code to pass on those choices. The pasted writing and pictures stay in your own copy. The payload is case-insensitive and avoids common lookalikes. A checksum checks for transcription errors, and a catalog signature checks that the code opens against the matching library.
 
-The codec tests 4,000 seeded combinations. The planner tests all 4,320 combinations of the six answers against the layout library, renders the planned pages as HTML, and round-trips those choices through the codec. The eight pasted projects also fit with actual font metrics at all three sizes and both starter font pairs.
+The codec tests 4,000 seeded combinations. The planner tests all 4,800 combinations of the six answers against the layout library, renders the planned pages as HTML, and round-trips those choices through the codec. The eight pasted projects also fit with actual font metrics at all three sizes and both starter font pairs.

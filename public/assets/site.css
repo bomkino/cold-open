@@ -933,6 +933,35 @@ form legend {
   color: var(--muted);
 }
 
+.slide-check {
+  border: 1px solid var(--line);
+  margin-block: .65rem 1rem;
+  padding: clamp(.85rem, 2vw, 1.25rem);
+  background: var(--white);
+  overflow-wrap: anywhere;
+}
+
+.slide-check p + p, .slide-check ul, .slide-check > section {
+  margin-top: .5rem;
+}
+
+.slide-check ul {
+  padding-inline-start: 1.15rem;
+}
+
+.slide-check li + li {
+  margin-top: .45rem;
+}
+
+.slide-check li .button {
+  margin-inline-start: .4rem;
+}
+
+.slide-check > section {
+  border-block-start: 1px solid var(--line);
+  padding-top: .65rem;
+}
+
 .guide {
   padding: .7rem 0;
   border-block-end: 1px solid var(--line);

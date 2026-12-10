@@ -426,6 +426,40 @@ try {
       observations.push({journey:`${file} paste preserves the supplied treatment sequence and exports editable fields`,pages:5,frameCounts});
       await work.close();
     }
+    const genreCases = [
+      { genre:'essay-film', format:'documentary', palette:'margin-ink', pair:'source-source', writing:[
+        'Title: Both Banks',
+        'Logline: I return to a ferry ramp to find out what it means for a boat to wait.',
+        'Connection and Point of View: I watched the gangway as a child. I can say where I stood and what I thought I was seeing.',
+        'Film Summary: I cross the river and return to the waiting room on foot. The reason for the wait stays open.',
+      ], opening:['Both Banks','what it means for a boat to wait','I watched the gangway as a child','I cross the river and return'] },
+      { genre:'dance-film', format:'lookbook', palette:'far-row', pair:'barlow-work', writing:[
+        'Title: On the Landing',
+        'Logline: Two dancers share the work of carrying a chair down a single step.',
+        'Visuals: Hold the camera level with the landing. Keep both heels and the front legs of the chair in view.',
+        'Story: The first dancer drops a heel to the lower step. Then they lower the chair together.',
+      ], opening:['On the Landing','Two dancers share','Hold the camera level','The first dancer drops a heel'] },
+    ];
+    for (const {genre, format, palette, pair, writing, opening} of genreCases) {
+      const work = await newProof(corpus, `${genre} reading order`);
+      await work.goto(`${origin}/build/`,{waitUntil:'networkidle'});
+      await work.locator('#source-copy').fill(writing.join('\n\n'));
+      await work.locator('#sort-writing').press('Enter');
+      await work.locator('#assignments').waitFor({state:'visible'});
+      await work.locator('#deck-type').selectOption(format);
+      await work.locator('#genre').selectOption(genre);
+      await work.getByRole('button',{name:/preview my deck/i}).press('Enter');
+      await work.locator('#preview').waitFor({state:'visible'});
+      assert.equal(await work.locator('#palette').inputValue(),palette);
+      assert.equal(await work.locator('#pair').inputValue(),pair);
+      const contents = await work.locator('#pages .co-slide').allTextContents();
+      for (const [index, line] of opening.entries()) {
+        assert.ok(contents[index].replace(/\s+/gu,' ').includes(line),`${genre} must keep its opening in the intended order.`);
+      }
+      assert.equal(await work.locator('#pptx').isEnabled(),true);
+      observations.push({journey:`${genre} builds its own opening from the pasted source and uses its intended style`,palette,pair});
+      await work.close();
+    }
     await corpus.close();
   }
 
@@ -488,6 +522,31 @@ try {
     assert.match(info,/^Page size:\s+1440 x 810 pts/m);
     assert.match(words,/Then Mara cuts the pool[’']s pump\./);
     observations.push({journey:'Every featured slide prints as native-size PDF with selectable text',slides,bytes:bytes.length});
+    await sample.emulateMedia({media:'screen'});
+    await sample.setViewportSize({width:390,height:844});
+    await sample.getByRole('button',{name:'Check deck',exact:true}).press('Enter');
+    await sample.getByText(new RegExp(`^${slides} of ${slides} pages checked\\.`)).waitFor({state:'visible'});
+    const pdfInput = sample.locator('#slide-check-pdf');
+    await pdfInput.setInputFiles(path);
+    const count = bytes.length.toLocaleString('en-US');
+    await sample.waitForFunction((value) => document.getElementById('slide-check-pdf-size').textContent.includes(`${value} bytes`),count);
+    assert.match(await sample.locator('#slide-check-pdf-size').textContent(),/Within the 5 MB small-file target.*Under the 20 MB email limit/u);
+    const issues = await sample.locator('#slide-check-issues li').evaluateAll((rows) => rows.map(({dataset}) => ({code:dataset.code,page:dataset.page,level:dataset.level})));
+    assert.equal(issues.filter(({code}) => code === 'writing-prompt').length,
+      await sample.locator('#pages .co-copy[data-empty-beat]:not([data-empty-beat="page-heading"]):not([data-role="folio"])').count());
+    const issueLink = sample.locator('.slide-check-inspect').first();
+    if (await issueLink.count()) {
+      await issueLink.press('Enter');
+      const inspector = sample.getByRole('dialog', {name:/Page \d+ ·/});
+      await inspector.waitFor({state:'visible'});
+      await sample.keyboard.press('Escape');
+      await inspector.waitFor({state:'hidden'});
+      assert.equal(await issueLink.evaluate((button) => button === document.activeElement),true,'Closing the inspector returns to the issue it was opened from.');
+    }
+    await sample.locator('#slide-check-status').scrollIntoViewIfNeeded();
+    await sample.screenshot({path:`${artifact}/editor-slide-check-mobile.jpg`,type:'jpeg',quality:88,animations:'disabled'});
+    assert.equal(await sample.evaluate(() => document.documentElement.scrollWidth),390);
+    observations.push({journey:'The editor checks the actual deck and reads the exact size of the saved PDF on a phone',slides,bytes:bytes.length,issues});
   }
   await sample.close();
   if (process.argv.includes('--pdf')) observations.push(await verifyPortraits(browser, newProof, origin, artifact));

@@ -1,0 +1,96 @@
+{
+  "id": "margin-ink",
+  "name": "Margin ink",
+  "purpose": "Blue ink gives the filmmaker’s line a distinct presence on neutral paper. A raspberry mark can point to the turn in an argument.",
+  "genres": [
+    "essay-film",
+    "festival-arthouse",
+    "drama"
+  ],
+  "colors": {
+    "day": {
+      "paper": [
+        0.969,
+        0.006,
+        249
+      ],
+      "ink": [
+        0.288,
+        0.148,
+        261
+      ],
+      "ink-muted": [
+        0.385,
+        0.086,
+        235
+      ],
+      "accent": [
+        0.448,
+        0.154,
+        5
+      ],
+      "accent-ink": [
+        0.981,
+        0.009,
+        336
+      ],
+      "rule": [
+        0.6,
+        0.071,
+        246
+      ],
+      "picture-scrim": [
+        0.11,
+        0.037,
+        246
+      ],
+      "ink-on-picture": [
+        0.981,
+        0.011,
+        249
+      ]
+    },
+    "night": {
+      "paper": [
+        0.188,
+        0.018,
+        256
+      ],
+      "ink": [
+        0.885,
+        0.084,
+        244
+      ],
+      "ink-muted": [
+        0.752,
+        0.052,
+        243
+      ],
+      "accent": [
+        0.78,
+        0.126,
+        348
+      ],
+      "accent-ink": [
+        0.155,
+        0.037,
+        265
+      ],
+      "rule": [
+        0.546,
+        0.098,
+        244
+      ],
+      "picture-scrim": [
+        0.11,
+        0.037,
+        246
+      ],
+      "ink-on-picture": [
+        0.981,
+        0.011,
+        249
+      ]
+    }
+  }
+}

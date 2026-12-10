@@ -1,0 +1,39 @@
+{
+  "id": "archivo-source",
+  "name": "Archivo Narrow / Source Serif 4",
+  "purpose": "A compact heading keeps a cut version, source name or time range on the same reading edge. Source Serif 4 gives the account beneath it room to read.",
+  "genres": [
+    "essay-film",
+    "period",
+    "documentary"
+  ],
+  "faces": {
+    "display": {
+      "google": "Archivo Narrow",
+      "canva": "Archivo Narrow",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/archivo-narrow/regular.woff2",
+      "weight": 400,
+      "availability": "Named in Canva’s public typography resources. Free plan and exact weight unverified."
+    },
+    "body": {
+      "google": "Source Serif 4",
+      "canva": "Source Serif 4",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/source-serif-4/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

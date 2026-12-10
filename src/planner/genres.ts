@@ -211,6 +211,43 @@ export const genres: readonly GenreProfile[] = [
     palette: { ids: ['far-row', 'print-dust'], reason: 'A controlled range of colors leaves space for the original grade.' },
     pair: { ids: ['newsreader-spectral', 'instrument-dm'], reason: 'Serif titles and durable prose read with the steadiness of an exhibition note.' },
   },
+  {
+    id: 'essay-film', name: 'Essay Film',
+    add: [
+      { beat: 'creator-note', after: 'logline', reason: 'Give the filmmaker’s stake and position after the question and before the reader meets the evidence.' },
+      { beat: 'synopsis', after: 'creator-note', reason: 'Describe how the inquiry develops and identify what the film still has to find out.' },
+    ],
+    remove: [{ beat: 'comps', reason: 'Leave room for the inquiry to establish its own terms. Keep any comparisons the filmmaker supplied.' }],
+    pacing: [
+      { beat: 'previous-work', after: 'synopsis', reason: 'Keep a supplied earlier work with the section it helps explain and retain its version and entry point.' },
+      { beat: 'visual', after: 'synopsis', reason: 'Let a supplied image carry the last thought that grew out of the inquiry.' },
+      { beat: 'sound', after: 'synopsis', reason: 'Give a supplied sound or silence its place after the argument has moved.' },
+      { beat: 'story', after: 'synopsis', reason: 'Follow the changes in the argument after introducing the film’s construction.' },
+      { beat: 'archive', after: 'creator-note', reason: 'Place any attributed records after the filmmaker’s position and before the inference. Leave their limits visible.' },
+    ],
+    families: { ids: ['documentary', 'openers', 'story', 'festival-grant'], reason: 'Give the filmmaker’s voice, attributed evidence, and the developing inquiry their own reading positions.' },
+    masters: { ids: ['creator-open-letter', 'archive-where-the-records-disagree', 'synopsis-continuous', 'work-sample-where-to-start'], reason: 'Use sustained prose for the filmmaker and keep a source’s limits visible beside its account.' },
+    palette: { ids: ['margin-ink', 'carbon-paper', 'print-dust'], reason: 'Color in the ink gives the filmmaker’s voice a presence on a quiet paper surface.' },
+    pair: { ids: ['source-source', 'newsreader-spectral', 'source-public'], reason: 'A steady editorial face carries the filmmaker’s voice through a long passage.' },
+  },
+  {
+    id: 'dance-film', name: 'Dance Film',
+    add: [
+      { beat: 'visual', after: 'logline', reason: 'State the rule for the camera in relation to a visible movement before showing the sequence.' },
+      { beat: 'story', after: 'visual', reason: 'Follow one transfer of weight, gesture, or change of distance through the space.' },
+    ],
+    remove: [{ beat: 'comps', reason: 'Give the physical action the first demonstration. Keep any supplied references.' }],
+    pacing: [
+      { beat: 'creator-note', after: 'story', reason: 'Give the filmmaker room to explain the movement once the reader can picture it.' },
+      { beat: 'character', after: 'story', reason: 'Introduce the performer’s role after the action makes their relationship clear.' },
+      { beat: 'proof', after: 'story', reason: 'Put a supplied rehearsal or camera test after the movement and identify what the crew can observe.' },
+      { beat: 'sound', after: 'story', reason: 'Follow the movement with any supplied room sound, breath, score, or silence.' },
+    ],
+    families: { ids: ['world-look', 'openers', 'story', 'proof'], reason: 'Keep the performer, camera, and space readable in the order the movement happens.' },
+    masters: { ids: ['look-lens-blocking', 'look-reference-in-words', 'opening-scene-in-progress', 'story-before-dawn', 'a-testable-scene'], reason: 'Explain how a gesture changes through the frame, using a written movement note when no stills are available.' },
+    palette: { ids: ['far-row', 'orchid-stock', 'window-light'], reason: 'A controlled stage color leaves space for the body and the floor to define the image.' },
+    pair: { ids: ['barlow-work', 'fraunces-work', 'newsreader-public'], reason: 'Open reading type keeps the camera rule and movement sequence readable at a glance.' },
+  },
 ];
 
 export const genreRuleCount = genres.reduce((total, genre) => total + genre.add.length + genre.remove.length + genre.pacing.length + 4, 0);

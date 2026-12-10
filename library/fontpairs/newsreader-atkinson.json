@@ -1,0 +1,39 @@
+{
+  "id": "newsreader-atkinson",
+  "name": "Newsreader / Atkinson Hyperlegible Next",
+  "purpose": "An editorial title leads to prose with distinct letter and numeral shapes. Use it when a route, access condition or source code needs a close read.",
+  "genres": [
+    "documentary",
+    "period",
+    "adventure"
+  ],
+  "faces": {
+    "display": {
+      "google": "Newsreader",
+      "canva": "Newsreader",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/newsreader/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Atkinson Hyperlegible Next",
+      "canva": "Atkinson Hyperlegible Next",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/atkinson-hyperlegible-next/regular.woff2",
+      "weight": 400,
+      "availability": "Official static 400 release files under SIL OFL 1.1. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

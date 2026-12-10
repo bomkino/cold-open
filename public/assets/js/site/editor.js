@@ -3,6 +3,7 @@ import { toHex } from '../color/index.js';
 import { copyIn, namedBeats, reclassifyBlock } from '../copyin/index.js';
 import { sectionRules } from '../copyin/rules.js';
 import { layoutStage, paperSizes, resolve } from '../engine/index.js';
+import { isWritingPrompt } from '../engine/slide-check.js';
 import { assignSampleArt, preferredSampleVariant, samplePictureSlots } from '../engine/sample-art.js';
 import { fitPositionedText } from '../engine/text-fit.js';
 import { readFontMetrics } from '../engine/text-metrics.js';
@@ -12,7 +13,8 @@ import { applyVariant } from '../variants/index.js';
 import { readingPages } from './deck-reading.js';
 import { takeDraft } from './draft.js';
 import { availablePlates, byId, colorRoles, download, getCatalog, getLayouts, humanize, make, pictureAssignments, readData, sampleAssets, selectOptions, setFonts, slideFrame } from './shared.js';
-import { inspectPageButton } from './slide-inspector.js';
+import { inspectPageButton, inspectSlide } from './slide-inspector.js';
+import { setupSlideCheck } from './slide-check.js';
 import { bindStillPalette } from './still-palette.js';
 const source = byId('source-copy');
 const settings = byId('settings-form');
@@ -20,9 +22,14 @@ const buildButton = settings.querySelector('button[type=submit]');
 const picturesInput = byId('pictures');
 const pptxButton = byId('pptx');
 const printButton = byId('print');
+const checkButton = byId('check-deck');
 const beats = [...new Set(['cover', 'logline', 'synopsis', ...namedBeats, 'other-notes'])];
 const names = new Map([['cover', 'Title / cover'], ['logline', 'Logline'], ['other-notes', 'Your other notes'], ['why-now', 'Why now'], ['comps', 'Comparisons'], ['creator-note', 'Filmmaker’s note']]);
-const headingNames = new Map(sectionRules.map(({ beat, names }) => [beat, humanize(names[0])]));
+const headingNames = new Map();
+for (const { beat, names: labels } of sectionRules) {
+    if (!headingNames.has(beat))
+        headingNames.set(beat, humanize(labels[0]));
+}
 const beatName = (id) => names.get(id) ?? headingNames.get(id) ?? humanize(id);
 const val = (id) => byId(id).value;
 const set = (id, value) => { byId(id).value = value; };
@@ -36,6 +43,8 @@ let codec;
 let result;
 let currentPlan;
 let displayedSlides = [];
+let checkedPages = [];
+let invalidateCheck;
 let reading = false;
 let stillPalette;
 let localPictures = [];
@@ -52,7 +61,7 @@ function select(id, options, value) {
     selectOptions(byId(id), options, value);
 }
 function updateDraftStatus() {
-    const counts = displayedSlides.map(({ boxes }) => boxes.filter((box) => box.type === 'text' && box.placeholder && box.teaching.maxWords > 0 && box.beat !== 'page-heading' && box.role !== 'folio').length);
+    const counts = displayedSlides.map(({ boxes }) => boxes.filter(isWritingPrompt).length);
     const pages = counts.filter(Boolean).length;
     const prompts = counts.reduce((total, count) => total + count, 0);
     const promptLabel = prompts === 1 ? 'a writing prompt' : 'writing prompts';
@@ -66,6 +75,9 @@ function clearPreview() {
     planRequest++;
     currentPlan = undefined;
     displayedSlides = [];
+    checkedPages = [];
+    checkButton.disabled = true;
+    invalidateCheck?.();
     choices.clear();
     expose('preview', false);
     expose('share-panel', false);
@@ -247,7 +259,10 @@ function slideFor(page, pictures, plates, next, sampleArt) {
                 box.lines = result.lines;
         }
     }
-    return slide;
+    const fixed = Object.entries(slots ?? {});
+    const intentionalPictureLayers = new Set(fixed.filter(([slot, src]) => attachments[slot]?.src === src &&
+        fixed.some(([other, picture]) => other !== slot && picture === src && attachments[other]?.src === src)).map(([slot]) => slot));
+    return { slide, intentionalPictureLayers };
 }
 function choiceField(label, page, options, value, action) {
     const field = make('label', 'field', label);
@@ -261,6 +276,7 @@ function choiceField(label, page, options, value, action) {
 function drawDeck(refocus) {
     if (!currentPlan)
         return;
+    invalidateCheck?.();
     const film = catalog.samples.find(({ genre }) => genre === val('genre')) ?? catalog.samples.find(({ deckType }) => deckType === val('deck-type'));
     const plates = availablePlates(catalog, sampleId ?? film?.id ?? 'the-pool-at-six');
     const wantsStills = val('stills') === 'yes';
@@ -268,7 +284,8 @@ function drawDeck(refocus) {
     const pictures = usingLocal ? localPictures.map(({ asset }) => asset) : wantsStills && sampleId ? sampleAssets(catalog, sampleId) : [];
     const next = { index: 0, used: new Set() };
     const slideRows = currentPlan.pages.map((page, index) => {
-        const slide = slideFor(page, pictures, plates, next, Boolean(sampleId) && wantsStills && !usingLocal);
+        const resolved = slideFor(page, pictures, plates, next, Boolean(sampleId) && wantsStills && !usingLocal);
+        const slide = resolved?.slide;
         const row = make('li', 'deck-page');
         const ui = make('div', 'deck-page-details');
         const description = make('div');
@@ -311,8 +328,9 @@ function drawDeck(refocus) {
             ui.append(make('p', 'choice-reason', selected.reason));
         }
         row.append(ui);
-        return { row, slide };
+        return { row, slide, intentionalPictureLayers: resolved?.intentionalPictureLayers, held: page.held.length };
     });
+    checkedPages = slideRows.map(({ slide, intentionalPictureLayers, held }, index) => ({ number: index + 1, slide, intentionalPictureLayers, held }));
     displayedSlides = slideRows.flatMap(({ slide }) => slide ? [slide] : []);
     setFonts(displayedSlides);
     byId('pages').replaceChildren(...slideRows.map(({ row }) => row));
@@ -324,6 +342,7 @@ function drawDeck(refocus) {
     updateDraftStatus();
     pptxButton.disabled = hasHeldCopy || !displayedSlides.length;
     printButton.disabled = pptxButton.disabled;
+    checkButton.disabled = !checkedPages.length;
     const localPalette = activeStyle.palette.id === stillPalette?.id;
     byId('share').disabled = !displayedSlides.length || localPalette;
     expose('share-palette-note', localPalette);
@@ -345,6 +364,8 @@ async function buildDeck(focus = true, shared) {
     if (currentPlan) {
         pptxButton.disabled = true;
         printButton.disabled = true;
+        checkButton.disabled = true;
+        invalidateCheck?.();
         status('export-status', 'Updating the preview…');
     }
     alert('');
@@ -589,6 +610,17 @@ async function initialize() {
             void buildDeck(false);
     });
     bindStillPalette(applyStillPalette);
+    invalidateCheck = setupSlideCheck({
+        button: checkButton,
+        output: byId('slide-check'),
+        snapshot: () => ({ pages: checkedPages, metrics: activeMetrics,
+            pictureBytes: new Map(localPictures.map(({ asset, contents }) => [asset.src, contents.bytes])) }),
+        inspectPage: (number, trigger) => {
+            const slide = checkedPages[number - 1]?.slide;
+            if (slide)
+                inspectSlide(slide, `Page ${number} · ${slide.title}`, trigger);
+        },
+    });
     picturesInput.addEventListener('change', () => { void choosePictures(); });
     byId('layout-view').addEventListener('click', () => showDeckView(false));
     byId('reading-view').addEventListener('click', () => showDeckView(true));

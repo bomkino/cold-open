@@ -1,9 +1,9 @@
 {
   "masters": 206,
   "proposed": 9587,
-  "kept": 1689,
-  "rejected": 7898,
-  "typesChecked": 1909831,
+  "kept": 1688,
+  "rejected": 7899,
+  "typesChecked": 2089125,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -6166,10 +6166,6 @@
           "score": 115.85
         },
         {
-          "id": "cover-rule-and-exception.f0e0o-the-rule-ends-at-the-trim",
-          "score": 115.85
-        },
-        {
           "id": "cover-rule-and-exception.e0",
           "score": 113.48
         },
@@ -6666,6 +6662,10 @@
         {
           "id": "cover-rule-and-exception.o-a-column-of-repetition",
           "reason": "Thumbnail too close to cover-rule-and-exception.f0o-a-column-of-repetition."
+        },
+        {
+          "id": "cover-rule-and-exception.f0e0o-the-rule-ends-at-the-trim",
+          "reason": "Thumbnail too close to cover-rule-and-exception.e0o-the-rule-ends-at-the-trim."
         },
         {
           "id": "cover-rule-and-exception.f1e0o-the-rule-ends-at-the-trim",

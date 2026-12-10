@@ -1,0 +1,40 @@
+{
+  "id": "fraunces-work",
+  "name": "Fraunces 72pt Soft / Work Sans",
+  "purpose": "Broad, soft serifs give a movement or material-led title an immediate shape. Work Sans keeps directions to the crew clear.",
+  "genres": [
+    "dance-film",
+    "animation",
+    "coming-of-age"
+  ],
+  "faces": {
+    "display": {
+      "google": "Fraunces",
+      "canva": "Fraunces 72pt Soft",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/fraunces-72pt-soft/regular.woff2",
+      "weight": 400,
+      "previewFamily": "Fraunces 72pt Soft",
+      "availability": "Official static 400 release files under SIL OFL 1.1. Canva family name, weight and free plan unverified."
+    },
+    "body": {
+      "google": "Work Sans",
+      "canva": "Work Sans",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/work-sans/regular.woff2",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    },
+    "mono": {
+      "google": "IBM Plex Mono",
+      "canva": "IBM Plex Mono",
+      "canva_verified": false,
+      "license": "OFL-1.1",
+      "preview": "fonts/ibm-plex-mono/regular.ttf",
+      "weight": 400,
+      "availability": "OFL family with a Google Fonts specimen. Canva family name, weight and free plan unverified."
+    }
+  }
+}

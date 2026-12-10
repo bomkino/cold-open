@@ -63,11 +63,14 @@ function createInspector() {
     };
 }
 let openInspector;
+export function inspectSlide(slide, title, trigger) {
+    (openInspector ??= createInspector())(slide, title, trigger);
+}
 export function inspectPageButton(slide, title) {
     const button = make('button', 'button button-outline slide-inspector-trigger', 'Inspect page');
     button.type = 'button';
     button.setAttribute('aria-haspopup', 'dialog');
     button.setAttribute('aria-label', `Inspect page · ${title}`);
-    button.addEventListener('click', () => (openInspector ??= createInspector())(slide, title, button));
+    button.addEventListener('click', () => inspectSlide(slide, title, button));
     return button;
 }

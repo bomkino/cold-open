@@ -4,7 +4,7 @@ import { jsonFiles, readJson } from './schema.mjs';
 
 const normalizeSpace = (text) => text.trim().replace(/\s+/gu, ' ');
 
-export async function compileLayoutExamples(layouts, samples, images) {
+export async function compileLayoutExamples(layouts, samples, images, onlyIds) {
   const files = await jsonFiles('library/layout-examples').catch((error) => {
     if (error.code !== 'ENOENT') throw error;
     return [];
@@ -14,6 +14,7 @@ export async function compileLayoutExamples(layouts, samples, images) {
   const bySample = new Map(samples.map((sample) => [sample.id, sample]));
   const byImage = new Map(images.map((image) => [image.id, image]));
   for (const file of files) for (const [id, example] of Object.entries(await readJson(file))) {
+    if (onlyIds && !onlyIds.has(id)) continue;
     if (Object.hasOwn(examples, id)) throw new Error(`${file}: duplicate layout example ${id}.`);
     const layout = byLayout.get(id);
     const sample = bySample.get(example.sample);
