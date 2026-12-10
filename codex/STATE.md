@@ -11,10 +11,9 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 ## Run
 
 - RUN_START: 2026-12-09 18:04:02 UTC
-- Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
-- Run ends: 2026-12-10 06:04:02 UTC
-- Hourly recovery heartbeat scheduled in this thread, 20:04 UTC through the cutoff. It reads checkpoints and reports a stale run or the morning report. The active session owns edits and pushes.
-- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. It confirmed the current branch at 03:12 UTC.
+- Kay shortened the run on 2026-12-10. Finish the current Gallery step, run the clean clone and privacy and license checks, write the report, then stop by 04:00 UTC (09:30 IST).
+- The hourly recovery heartbeat was paused after Kay shortened the run. The provider recorded no executions before the pause.
+- The independent local checkpoint monitor recorded branch hashes and state age every five minutes. It confirmed `beea32e` at 03:32 UTC.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
@@ -39,7 +38,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The current cull keeps 1,717 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and the later source, reading, and phrase batches passed each six-line score. The browser selects continuous or structured Impact and Budget pages from the writing actually supplied.
+- 5.4: The current cull keeps 1,719 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and the later source, reading, and phrase batches passed each six-line score. The browser selects continuous or structured Impact and Budget pages from the writing actually supplied.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
@@ -85,17 +84,17 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [x] SDK types · [x] payloads · [x] Canva limits respected · [x] typecheck + fixtures + docs
 - [x] **11. Site** (Sol xhigh)
   - [x] home · [x] picker · [x] layouts · [x] palettes and type · [x] Scrim · [x] backgrounds · [x] learn · [x] about and license · [x] 4 widths reviewed · [x] linkcheck
-- [x] **12. Polish** (Astra critique, Sol execution)
-  - [x] paste flow · [x] weakest 30 masters · [x] type · [x] palettes and plates · [x] copy · [x] site · [x] master contact sheet. Repeat the final batch at the scheduled polish gate.
-- [ ] **13. QA and audit** (Sol, Astra blind audit)
-  - [ ] clean clone · [ ] full matrix · [ ] privacy and license · [ ] accessibility · [ ] blind audit answered
-- [ ] **14. Morning report** (Sol)
-  - [ ] codex/MORNING.md · [ ] handover · [ ] PR description
+- **12. Formal polish** was skipped at Kay’s direction. Earlier design, reading, and fit reviews are recorded with their checkpoints.
+- [ ] **13. Closing audit**
+  - [ ] 13.1 clean clone · [ ] 13.3 privacy and license. Kay limited the closing audit to these two checks.
+- [ ] **14. Morning report**
+  - [ ] codex/MORNING.md · [ ] current state · [ ] handover
 - [ ] **Deep queue** (Section 8): items 1 through 10 complete. The bank reached the 200-master stretch. The variant count and 362 stills are moving toward the other stretch counts. Item 11 repeats independent weakest-page reviews, source checks, and native proofs.
 
 ## Tracks running
 
-- The independent landmark reading passed four revised pages. The next pass puts the one-sheet request above its practical details in the type hierarchy, aligns the grain and light of the sample deck with its Gallery proofs, and brings the revised cloth direction into the empty-field teaching example.
+- The current Gallery step is complete. The one-sheet puts the request first in its rail, Kett stands in the actual open lift, and the teaching caption names the visible tissue edge. The Gallery and its goldens use the Night Shift sample's own paper and type.
+- The closing audit will run the clean checkout and the privacy and license checks on the pushed checkpoint.
 - The Gallery contains 362 original stills under the 80 MB cap. Three new scene studies and an existing ferry view passed the native aperture review.
 - The 60-case PowerPoint matrix and nine-route browser suite passed at the last checkpoint. The Canva adapter is checked as source only.
 
@@ -269,11 +268,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-10 03:30 UTC · 12.1–12.3, 12.6 and Deep 11 · Night Shift keeps the red handle, blue horizon, and rounded trim across the cut. The actual browser opening uses that cover. The threshold guide, tissue direction, and season endpoint also passed a native reread. All 212 Gallery renders, 29 scoped variants, 169 tests, 40 goldens, 60 native decks, and nine routes at four widths passed. Full fit checked 3,508,110 boxes and 233,874 in Chromium without findings. A clean asset rebuild preflight on the earlier checkpoint left the clone clean. [Landmark and endpoint](reviews/bank/landmark-and-endpoint.md)
 
+- 2026-12-10 03:40 UTC · Current Gallery step · Four native examples passed an independent reading. The delivered cover's browser capture is pixel-identical to its previous approved proof. The three reading changes passed 5,040 scoped combinations. All 212 Gallery renders, 169 tests, 40 goldens, 60 native exports, 36 route-and-width pairs, and 195 links passed. Full fit measured 3,512,880 boxes and 234,192 in Chromium without findings. [Practical reading](reviews/bank/practical-reading.md)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `24a8134` at 03:12 UTC. In-account Canva and physical printing are unverified.
+- No execution appeared in the hosted recovery schedule before it was paused. In-account Canva and physical printing are unverified.
 
 ## Left over
 

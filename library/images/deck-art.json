@@ -116,6 +116,12 @@
     }
   },
   "night-shift-at-the-spare-sky": {
+    "style": {
+      "palette": "glass-orbit",
+      "pair": "barlow-work",
+      "size": "M",
+      "mode": "night"
+    },
     "pages": {
       "cover": {
         "layout": "cover-before-and-after",

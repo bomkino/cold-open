@@ -77,7 +77,7 @@
         "minWords": 1,
         "maxWords": 61,
         "placeholder": "Give the item title, what it shows, and its current status.",
-        "example": "Illustrative cloth movement frame for the proposed short movement test. The seam gives the animator one lift to follow before the rest of the fold moves.",
+        "example": "Illustrative cloth study for the proposed movement test.\nFollow the bright edge first as the fold starts to lift.",
         "caveat": "Describe what the item actually demonstrates."
       }
     }

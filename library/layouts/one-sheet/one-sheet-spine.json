@@ -6,13 +6,13 @@
   "purpose": "The title and premise run down a broad left spine.",
   "rationale": {
     "beat": "Use when someone needs to understand and share the film from a single page.",
-    "why_this_composition": "Set the premise immediately below the film title. Format, request, and reply follow on a shorter rail beside the pitch.",
+    "why_this_composition": "Set the premise immediately below the film title. The request is the largest line in a shorter rail, between the production facts and the reply.",
     "use_when": "Use when someone needs to understand and share the film from a single page.",
     "avoid_when": "Avoid cutting important authored detail to fit. Preserve it in companion slides or choose a longer recipe.",
     "pairs_with": [
       "notes-for-the-maker"
     ],
-    "teaches": "Make the title and premise a group. Use the rail to give readers a concrete next step.",
+    "teaches": "Make the title and premise a group. Give the request more reading space than the facts or contact address.",
     "precedent": [
       "original"
     ]
@@ -90,7 +90,7 @@
         "x": 122,
         "y": 35,
         "w": 1,
-        "h": 66
+        "h": 68
       },
       "shape": "rect",
       "color": "rule"
@@ -100,7 +100,7 @@
       "id": "facts",
       "beat": "facts",
       "role": "caption",
-      "color": "ink",
+      "color": "ink-muted",
       "box": {
         "x": 131,
         "y": 42,
@@ -121,13 +121,13 @@
       "type": "text",
       "id": "ask",
       "beat": "ask",
-      "role": "caption",
+      "role": "body",
       "color": "ink",
       "box": {
         "x": 131,
-        "y": 60,
+        "y": 59,
         "w": 53,
-        "h": 22
+        "h": 30
       },
       "align": "left",
       "anchor": "top",
@@ -144,12 +144,12 @@
       "id": "contact",
       "beat": "contact",
       "role": "caption",
-      "color": "ink",
+      "color": "ink-muted",
       "box": {
         "x": 131,
-        "y": 85,
+        "y": 92,
         "w": 53,
-        "h": 15
+        "h": 11
       },
       "align": "left",
       "anchor": "top",
@@ -163,7 +163,7 @@
     }
   ],
   "axes": {
-    "rule": "Keep the title and premise together. Give the current facts, request, and reply the same order in every arrangement.",
+    "rule": "Keep the title and premise together. Give the request a larger type role and preserve the order of facts, request, and reply.",
     "arrangements": [
       {
         "id": "contact-rail",
@@ -194,7 +194,7 @@
               "x": 129,
               "y": 40,
               "w": 1,
-              "h": 55
+              "h": 64
             }
           },
           {
@@ -212,16 +212,16 @@
               "x": 138,
               "y": 59,
               "w": 46,
-              "h": 19
+              "h": 30
             }
           },
           {
             "id": "contact",
             "box": {
               "x": 138,
-              "y": 80,
+              "y": 92,
               "w": 46,
-              "h": 14
+              "h": 12
             }
           }
         ]
@@ -253,36 +253,36 @@
             "id": "rail",
             "box": {
               "x": 130,
-              "y": 49,
+              "y": 40,
               "w": 1,
-              "h": 47
+              "h": 64
             }
           },
           {
             "id": "facts",
             "box": {
               "x": 136,
-              "y": 52,
+              "y": 44,
               "w": 48,
-              "h": 13
+              "h": 14
             }
           },
           {
             "id": "ask",
             "box": {
               "x": 136,
-              "y": 67,
+              "y": 60,
               "w": 48,
-              "h": 16
+              "h": 29
             }
           },
           {
             "id": "contact",
             "box": {
               "x": 136,
-              "y": 85,
+              "y": 92,
               "w": 48,
-              "h": 13
+              "h": 12
             }
           }
         ]
@@ -332,9 +332,9 @@
             "id": "ask",
             "box": {
               "x": 61,
-              "y": 77,
+              "y": 76,
               "w": 61,
-              "h": 22
+              "h": 27
             }
           },
           {
@@ -393,18 +393,18 @@
             "id": "ask",
             "box": {
               "x": 112,
-              "y": 64,
+              "y": 63,
               "w": 72,
-              "h": 17
+              "h": 23
             }
           },
           {
             "id": "contact",
             "box": {
               "x": 112,
-              "y": 85,
+              "y": 89,
               "w": 72,
-              "h": 15
+              "h": 14
             }
           }
         ]
@@ -459,7 +459,7 @@
               "x": 20,
               "y": 80,
               "w": 152,
-              "h": 9
+              "h": 12
             },
             "align": "center"
           },
@@ -467,7 +467,7 @@
             "id": "contact",
             "box": {
               "x": 20,
-              "y": 92,
+              "y": 94,
               "w": 152,
               "h": 10
             },
@@ -572,18 +572,18 @@
             "id": "facts",
             "box": {
               "x": 123,
-              "y": 40,
+              "y": 38,
               "w": 61,
-              "h": 18
+              "h": 16
             }
           },
           {
             "id": "ask",
             "box": {
               "x": 123,
-              "y": 63,
+              "y": 56,
               "w": 61,
-              "h": 20
+              "h": 27
             }
           },
           {
