@@ -49,9 +49,13 @@
   "opening-attributed-voice": {
     "sample": "the-pool-at-six",
     "copy": {
+      "voice-attribution": {
+        "block": "raw-story",
+        "text": "LUDO"
+      },
       "voice-and-source": {
         "block": "raw-story",
-        "text": "LUDO\nI can wait."
+        "text": "I can wait."
       }
     }
   },
@@ -130,7 +134,8 @@
     "sample": "the-pool-at-six",
     "copy": {
       "scene-excerpt": {
-        "block": "raw-story"
+        "block": "raw-story",
+        "text": "INT. BROOKSTEP POOL - BEFORE DAWN\n\nMara counts four towels on the bench.\nLudo sits on the starting block.\n\n                          LUDO\n                  I can wait.\n\nMara takes the padlock off the ladder."
       }
     },
     "pictures": {

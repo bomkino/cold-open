@@ -415,6 +415,37 @@ try {
     observations.push({journey:'A captioned visual comparison keeps the two differently shaped uploads in supplied order through PowerPoint export'});
     await comparison.close();
 
+    const sourceFields = await newProof(corpus, 'quote source and season handoff');
+    await sourceFields.goto(`${origin}/build/`, {waitUntil:'networkidle'});
+    await sourceFields.locator('#source-copy').fill([
+      'Title: At the Window',
+      'Quote: It has to fit in a drawer.',
+      'Attribution: Nell, scripted.',
+      'Continuing responsibility: Keep one place open for overlooked requests.',
+      'Future seasons: Open satellite counters in a public greenhouse.',
+    ].join('\n\n'));
+    await sourceFields.locator('#sort-writing').press('Enter');
+    await sourceFields.locator('#assignments').waitFor({state:'visible'});
+    await sourceFields.locator('#deck-type').selectOption('series');
+    await sourceFields.locator('#stills').selectOption('no');
+    await sourceFields.getByRole('button',{name:/preview my deck/i}).press('Enter');
+    await sourceFields.locator('#preview').waitFor({state:'visible'});
+    const attribution = sourceFields.locator('#pages [data-layer="voice-attribution"], #pages [data-layer="attribution"]');
+    assert.equal(await attribution.textContent(), 'Nell, scripted.');
+    const handoff = sourceFields.locator('#pages [data-layout^="series-future-season-handoff"]');
+    assert.equal(readingText(await handoff.locator('[data-layer="point-of-origin"]').textContent()), 'Keep one place open for overlooked requests.');
+    const awaitingFields = sourceFields.waitForEvent('download');
+    await sourceFields.locator('#pptx').press('Enter');
+    const sourceFieldsFile = `${artifact}/quote-and-future-season.pptx`;
+    await (await awaitingFields).saveAs(sourceFieldsFile);
+    await exec('unzip', ['-tqq', sourceFieldsFile]);
+    const { stdout: sourceFieldsXml } = await exec('unzip', ['-p', sourceFieldsFile, 'ppt/slides/slide*.xml']);
+    const exportedFields = readingText(sourceFieldsXml.replace(/<[^>]+>/gu, ' '));
+    assert.match(exportedFields, /Nell, scripted\./u);
+    assert.match(exportedFields, /Keep one place open for overlooked requests\./u);
+    observations.push({journey:'Quote attribution and first-season responsibility reach their own editable fields'});
+    await sourceFields.close();
+
     const treatment = await newProof(corpus, 'music treatment export');
     await treatment.goto(`${origin}/build/`, {waitUntil:'networkidle'});
     await treatment.locator('#source-copy').fill([

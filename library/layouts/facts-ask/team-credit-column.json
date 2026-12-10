@@ -6,7 +6,7 @@
   "purpose": "Make each named role and its production responsibility readable on its own line.",
   "rationale": {
     "beat": "Use when creative roles help the reader assess the project.",
-    "why_this_composition": "Keep the people and responsibilities in a single reading column, with one credit per line. The section title gives the list its context.",
+    "why_this_composition": "A standing heading introduces the crew. One reading edge and a paragraph for each role let their responsibilities arrive in order.",
     "use_when": "Use when creative roles help the reader assess the project.",
     "avoid_when": "Avoid credit order that implies an unconfirmed attachment.",
     "pairs_with": [
@@ -47,10 +47,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 21,
+        "x": 8,
         "y": 12,
-        "w": 145,
-        "h": 14
+        "w": 42,
+        "h": 17
       },
       "align": "left",
       "anchor": "top",
@@ -66,10 +66,10 @@
       "type": "shape",
       "id": "credit-rule",
       "box": {
-        "x": 21,
-        "y": 29,
-        "w": 64,
-        "h": 1
+        "x": 50,
+        "y": 31,
+        "w": 1,
+        "h": 32
       },
       "shape": "rect",
       "color": "rule"
@@ -81,10 +81,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 21,
-        "y": 34,
-        "w": 150,
-        "h": 63
+        "x": 57,
+        "y": 35,
+        "w": 127,
+        "h": 66
       },
       "align": "left",
       "anchor": "top",
@@ -98,7 +98,7 @@
     }
   ],
   "axes": {
-    "rule": "Keep each credit in the same reading measure and give separate people separate lines.",
+    "rule": "Keep the supplied roles in one writing field and use the rule to mark its entry.",
     "arrangements": [
       {
         "id": "reading-edge",

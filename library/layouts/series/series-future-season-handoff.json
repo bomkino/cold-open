@@ -28,7 +28,8 @@
   ],
   "tags": [
     "series",
-    "future-seasons"
+    "future-seasons",
+    "copy-gated"
   ],
   "soul": "The new material picks up the reading line at the point where it passes out of the original maker’s hands.",
   "background": "paper",
@@ -82,7 +83,7 @@
       "align": "left",
       "anchor": "top",
       "teaching": {
-        "minWords": 0,
+        "minWords": 1,
         "maxWords": 34,
         "placeholder": "Name the first season’s unfinished responsibility.",
         "example": "The same counter settles problems no other department can sign for.",
@@ -96,10 +97,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 73,
+        "x": 70,
         "y": 44,
-        "w": 111,
-        "h": 53
+        "w": 114,
+        "h": 60
       },
       "align": "left",
       "anchor": "top",

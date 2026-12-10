@@ -6,7 +6,7 @@
   "purpose": "Show how a depth rule gives an animated action meaning.",
   "rationale": {
     "beat": "Show how a depth rule gives an animated action meaning.",
-    "why_this_composition": "The complete frame establishes the place. A close crop keeps two visible edges of depth in one field beside it.",
+    "why_this_composition": "The complete frame establishes the place. A close crop brings the near textile and the doorway together so the overlap is easy to see.",
     "use_when": "Use a finished source frame with foreground, middle distance, and background. Bring closer the edges that show what can pass between them.",
     "avoid_when": "Choose another composition if a crop would remove the visible relationship between the layers.",
     "pairs_with": [
@@ -91,7 +91,7 @@
       "anchor": "bottom",
       "fit": "cover",
       "focal": [
-        0.71,
+        0.36,
         0.53
       ],
       "artDirection": "Crop the same finished scene around an edge in the middle distance and a visible marker behind it. Keep the foreground overlap if it helps explain the depth."

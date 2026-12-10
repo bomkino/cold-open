@@ -3,17 +3,17 @@
   "family": "wildcards",
   "name": "An object comes back changed",
   "beat": "story",
-  "purpose": "Use two sightings of the same object to tell one beat of time.",
+  "purpose": "Connect two moments through an object that returns or an echo of its shape.",
   "rationale": {
-    "beat": "Use two sightings of the same object to tell one beat of time.",
-    "why_this_composition": "The original view sits high and small. Its changed counterpart takes up most of the right side. Beneath both, the story occupies a horizontal field running from the first image.",
-    "use_when": "The same prop or object reappears with a visible change that marks a real action between two scenes.",
-    "avoid_when": "Two similar objects or an invisible change can read as an error in continuity.",
+    "beat": "Follow a visible object or repeated kind of object across a cut.",
+    "why_this_composition": "The first sighting enters high and small. The second takes the broader field. The note has room to name the link between them and what changes.",
+    "use_when": "A prop returns with a visible change, or two similar objects can carry a deliberate visual echo.",
+    "avoid_when": "A claim about the same prop needs a recognizable shared feature in both views.",
     "pairs_with": [
       "look-design-at-arm-length",
       "story-before-dawn"
     ],
-    "teaches": "Name the action that changed it or the moment someone realizes it has changed.",
+    "teaches": "Point to the change the viewer can see. Signal when two independent studies compare related objects.",
     "precedent": [
       "codex/PRECEDENTS.md#pictures"
     ]
@@ -35,9 +35,10 @@
     "story",
     "time-lapse",
     "prop",
-    "continuity"
+    "continuity",
+    "paired-pictures"
   ],
-  "soul": "A small earlier sighting takes on its meaning after the object returns at the larger scale.",
+  "soul": "A small first sighting gains a different weight when its shape reappears.",
   "background": "paper",
   "layers": [
     {
@@ -45,9 +46,9 @@
       "id": "object-first-seen",
       "box": {
         "x": 8,
-        "y": 8,
+        "y": 6,
         "w": 73,
-        "h": 52
+        "h": 48
       },
       "aspect": 1.33,
       "align": "left",
@@ -57,16 +58,16 @@
         0.5,
         0.5
       ],
-      "artDirection": "Show the specific object in its original state and retain the clue a viewer can recognize later."
+      "artDirection": "Show the earlier state or the first of two related objects. Hold the feature the viewer should remember."
     },
     {
       "type": "image",
       "id": "object-has-returned",
       "box": {
         "x": 88,
-        "y": 8,
+        "y": 6,
         "w": 96,
-        "h": 52
+        "h": 48
       },
       "aspect": 1.85,
       "align": "right",
@@ -76,7 +77,53 @@
         0.5,
         0.5
       ],
-      "artDirection": "Show the same object after the visible change. Keep its identifying feature in frame."
+      "artDirection": "Show the later state or another object of the same kind. Leave its distinctive feature visible."
+    },
+    {
+      "type": "text",
+      "id": "return-first-sighting",
+      "beat": "return-first-sighting",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 55,
+        "w": 73,
+        "h": 6
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Name what this study shows.",
+        "example": "Warm light at the steps",
+        "caveat": "Use a visible cue to identify the earlier sighting."
+      }
+    },
+    {
+      "type": "text",
+      "id": "return-second-sighting",
+      "beat": "return-second-sighting",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 88,
+        "y": 55,
+        "w": 96,
+        "h": 6
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Name what this study shows.",
+        "example": "Closed threshold at dawn",
+        "caveat": "Identify the later view or a separate study as supplied."
+      }
     },
     {
       "type": "text",
@@ -95,9 +142,9 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 33,
-        "placeholder": "Tell what changes between the two sightings.",
-        "example": "Amber light spills through the pool door before the swim. At dawn the same wire-glass door is shut. The tiled steps and steel rail let us recognize it.",
-        "caveat": "Use a short continuous note. Describe the visible change before explaining its significance."
+        "placeholder": "Name the visual echo and say what changes.",
+        "example": "Two independent studies of the pool threshold. Warm light spills across the wet steps before the swim. At dawn the closed door catches cooler light.",
+        "caveat": "Use a continuous note. Name the same object only when a shared feature makes the match visible."
       }
     }
   ],
@@ -116,7 +163,7 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep the first sighting smaller and earlier in reading order. Keep the matching part of the object in both crops.",
+    "rule": "Keep the first sighting smaller and earlier in reading order. Each supplied caption stays near its image.",
     "arrangements": [
       {
         "id": "equal-distance",
@@ -145,9 +192,27 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 78,
+              "y": 79,
               "w": 176,
               "h": 25
+            }
+          },
+          {
+            "id": "return-first-sighting",
+            "box": {
+              "x": 8,
+              "y": 71,
+              "w": 82,
+              "h": 6
+            }
+          },
+          {
+            "id": "return-second-sighting",
+            "box": {
+              "x": 102,
+              "y": 71,
+              "w": 82,
+              "h": 6
             }
           }
         ]
@@ -179,9 +244,27 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 78,
+              "y": 82,
               "w": 176,
-              "h": 26
+              "h": 22
+            }
+          },
+          {
+            "id": "return-first-sighting",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 107,
+              "h": 6
+            }
+          },
+          {
+            "id": "return-second-sighting",
+            "box": {
+              "x": 125,
+              "y": 65,
+              "w": 59,
+              "h": 6
             }
           }
         ]
@@ -213,9 +296,27 @@
             "id": "main-copy",
             "box": {
               "x": 22,
-              "y": 77,
+              "y": 80,
               "w": 162,
-              "h": 26
+              "h": 24
+            }
+          },
+          {
+            "id": "return-first-sighting",
+            "box": {
+              "x": 8,
+              "y": 72,
+              "w": 61,
+              "h": 6
+            }
+          },
+          {
+            "id": "return-second-sighting",
+            "box": {
+              "x": 79,
+              "y": 72,
+              "w": 105,
+              "h": 6
             }
           }
         ]
@@ -251,6 +352,24 @@
               "w": 176,
               "h": 24
             }
+          },
+          {
+            "id": "return-first-sighting",
+            "box": {
+              "x": 8,
+              "y": 98,
+              "w": 70,
+              "h": 6
+            }
+          },
+          {
+            "id": "return-second-sighting",
+            "box": {
+              "x": 111,
+              "y": 98,
+              "w": 73,
+              "h": 6
+            }
           }
         ]
       },
@@ -281,9 +400,27 @@
             "id": "main-copy",
             "box": {
               "x": 109,
-              "y": 48,
+              "y": 51,
               "w": 75,
-              "h": 55
+              "h": 53
+            }
+          },
+          {
+            "id": "return-first-sighting",
+            "box": {
+              "x": 8,
+              "y": 82,
+              "w": 91,
+              "h": 6
+            }
+          },
+          {
+            "id": "return-second-sighting",
+            "box": {
+              "x": 112,
+              "y": 43,
+              "w": 72,
+              "h": 6
             }
           }
         ]
@@ -315,9 +452,27 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 68,
+              "y": 75,
               "w": 79,
-              "h": 34
+              "h": 29
+            }
+          },
+          {
+            "id": "return-first-sighting",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 67,
+              "h": 6
+            }
+          },
+          {
+            "id": "return-second-sighting",
+            "box": {
+              "x": 97,
+              "y": 100,
+              "w": 87,
+              "h": 6
             }
           }
         ]

@@ -145,11 +145,12 @@
         "text": "After the first season"
       },
       "point-of-origin": {
-        "block": "series-engine",
-        "text": "An applicant walks in with one plain request. Nell follows it to the shelf where two departments left each other contradictory instructions."
+        "block": "episode-six",
+        "text": "The auditor agrees to put both cases on the schedule, then asks Nell where to take a number."
       },
       "future-progression": {
-        "block": "future-seasons"
+        "block": "future-seasons",
+        "text": "The second season opens satellite counters in a bowling alley and a public greenhouse, with staff still sharing a printer downtown. A round of elections makes the counter the only piece of government that opens on time. By the third season, Nell trains a replacement who sees all the exceptions as precedent."
       }
     }
   },

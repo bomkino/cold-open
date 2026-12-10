@@ -7,7 +7,7 @@
   "purpose": "Carry a film from its title and premise to one practical request on A4.",
   "rationale": {
     "beat": "Carry a film from its title and premise to one practical request on A4.",
-    "why_this_composition": "Set the premise on a broad left measure. Turn inward for the production facts, then return to the title edge for the request and contact.",
+    "why_this_composition": "Set the premise on a broad left measure. Read the format, running time and stage from the same edge, then let one rule open the request and its reply address.",
     "use_when": "Send to someone who can make a call about the project after one read.",
     "avoid_when": "Use the evidence print if a still would make the request easier to understand.",
     "pairs_with": [
@@ -30,7 +30,7 @@
     "portrait",
     "a4"
   ],
-  "soul": "Leave a real pause before asking the reader for something.",
+  "soul": "The premise and practical facts read together. The rule opens a second reading where the filmmaker makes one clear request.",
   "background": "paper",
   "layers": [
     {
@@ -97,10 +97,10 @@
       "role": "credits",
       "color": "ink-muted",
       "box": {
-        "x": 53,
-        "y": 147,
+        "x": 10,
+        "y": 137,
         "w": 147,
-        "h": 36
+        "h": 34
       },
       "align": "left",
       "anchor": "top",
@@ -120,7 +120,7 @@
       "color": "rule",
       "box": {
         "x": 10,
-        "y": 197,
+        "y": 178,
         "w": 190,
         "h": 0.25
       },
@@ -134,9 +134,9 @@
       "color": "ink",
       "box": {
         "x": 10,
-        "y": 209,
+        "y": 190,
         "w": 141,
-        "h": 38
+        "h": 43
       },
       "align": "left",
       "anchor": "top",
@@ -157,7 +157,7 @@
       "color": "ink",
       "box": {
         "x": 10,
-        "y": 260,
+        "y": 247,
         "w": 190,
         "h": 22
       },
@@ -178,7 +178,7 @@
       {
         "id": "long-title",
         "name": "A title with room",
-        "why": "Let a longer title finish before the premise begins.",
+        "why": "Let a longer title finish before a full-width premise begins.",
         "layers": [
           {
             "id": "film-title",
@@ -203,7 +203,7 @@
             "box": {
               "x": 10,
               "y": 93,
-              "w": 141,
+              "w": 190,
               "h": 48
             }
           },
@@ -214,6 +214,33 @@
               "y": 151,
               "w": 141,
               "h": 38
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 10,
+              "y": 197,
+              "w": 190,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 10,
+              "y": 209,
+              "w": 141,
+              "h": 38
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 260,
+              "w": 190,
+              "h": 22
             }
           }
         ]
@@ -248,6 +275,24 @@
               "y": 211,
               "w": 190,
               "h": 37
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 10,
+              "y": 197,
+              "w": 190,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 260,
+              "w": 190,
+              "h": 22
             }
           }
         ]
@@ -458,6 +503,33 @@
               "y": 148,
               "w": 141,
               "h": 36
+            }
+          },
+          {
+            "id": "reply-rule",
+            "box": {
+              "x": 10,
+              "y": 197,
+              "w": 190,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "ask",
+            "box": {
+              "x": 10,
+              "y": 209,
+              "w": 141,
+              "h": 38
+            }
+          },
+          {
+            "id": "contact",
+            "box": {
+              "x": 10,
+              "y": 260,
+              "w": 190,
+              "h": 22
             }
           }
         ]

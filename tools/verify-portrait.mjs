@@ -71,14 +71,12 @@ export async function verifyPortraits(browser, newProof, origin, artifact) {
       const before = slotsByPage[0].slots;
       assert.ok(Object.values(fields).every(text => before.some(slot => normalize(slot) === text)));
       assert.ok(slotsByPage.at(-1).slots.some(slot => normalize(slot).endsWith('Mara takes the last bus home.')));
-      if (paper === 'letter') {
-        assert.equal(slotsByPage[0].folio,undefined);
-        for (const [index, printed] of slotsByPage.slice(1).entries()) {
-          assert.equal(normalize(printed.runningHead),fields['film-title']);
-          assert.equal(normalize(printed.folio),`${String(index + 2).padStart(2,'0')} / ${String(slotsByPage.length).padStart(2,'0')}`);
-        }
-        await preview.nth(1).screenshot({path:`${artifact}/one-sheet-letter-continuation.jpg`,type:'jpeg',quality:87,animations:'disabled'});
+      assert.equal(slotsByPage[0].folio,undefined);
+      for (const [index, printed] of slotsByPage.slice(1).entries()) {
+        assert.equal(normalize(printed.runningHead),fields['film-title']);
+        assert.equal(normalize(printed.folio),`${String(index + 2).padStart(2,'0')} / ${String(slotsByPage.length).padStart(2,'0')}`);
       }
+      await preview.nth(1).screenshot({path:`${artifact}/one-sheet-${paper}-continuation.jpg`,type:'jpeg',quality:87,animations:'disabled'});
 
       await leadSlide.screenshot({path:`${artifact}/one-sheet-${paper}-preview.jpg`,type:'jpeg',quality:87,animations:'disabled'});
       const download = page.waitForEvent('download');
@@ -91,6 +89,10 @@ export async function verifyPortraits(browser, newProof, origin, artifact) {
       for (let index = 0; index < slotsByPage.length; index++) {
         const { stdout: xml } = await exec('unzip', ['-p', pptx, `ppt/slides/slide${index + 1}.xml`]);
         assert.equal(xml.match(/txBox="1"/g)?.length, slotsByPage[index].slots.length);
+        if (index > 0) {
+          assert.ok(xml.includes(`>${slotsByPage[index].runningHead}<`), `${paper} running title on page ${index + 1}`);
+          assert.ok(xml.includes(`>${slotsByPage[index].folio}<`), `${paper} folio on page ${index + 1}`);
+        }
       }
 
       await page.emulateMedia({ media: 'print' });
@@ -113,12 +115,10 @@ export async function verifyPortraits(browser, newProof, origin, artifact) {
         assert.doesNotMatch(selected, /Preview my deck|Paste your writing|Download PowerPoint/);
       }
       await page.emulateMedia({ media: 'screen' });
-      if (paper === 'letter') {
-        await page.getByRole('button',{name:'Check deck',exact:true}).press('Enter');
-        const count = slotsByPage.length - 1;
-        await page.getByText(new RegExp(`${count} numeric folios checked\\.`)).waitFor({state:'visible'});
-        assert.equal(await page.locator('#slide-check-issues [data-code="folio"]').count(),0);
-      }
+      await page.getByRole('button',{name:'Check deck',exact:true}).press('Enter');
+      const count = slotsByPage.length - 1;
+      await page.getByText(new RegExp(`${count} numeric folios checked\\.`)).waitFor({state:'visible'});
+      assert.equal(await page.locator('#slide-check-issues [data-code="folio"]').count(),0);
       await page.locator('#source-copy').fill(`${lead}\n\nStory: ${'UnbrokenText'.repeat(450)}`);
       await page.locator('#sort-writing').click();
       await page.locator('#settings-form button[type=submit]').click();

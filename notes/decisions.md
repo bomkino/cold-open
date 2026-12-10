@@ -2,6 +2,7 @@
 
 *One line per decision, newest first: the date, the decision, why, and who made it. Write it the moment it's made. A decision without its reason gets re-argued. For a decision that's hard to undo, add what it costs if it's wrong.*
 
+- 2026-12-10 Put the project title and final folio on A4 continuation just as on Letter. Give supplied speakers, unfinished season work, and separate illustrative viewpoints their own fields so a reader can identify the source. (Codex, overnight)
 - 2026-12-10 Keep a documented two-still comparison together when its fields are supplied. Its caption order follows the uploads. Match shapes by aperture when the commercial treatment calls for assigned wide and upright frames. (Codex, overnight)
 - 2026-12-10 Give Artistic Approach its own continuous writing page after the documentary synopsis. The section connects the filmmaking method to what the viewer can learn. Open the library on eight distinct existing examples so the first screen shows more than an alphabetically early family. (Codex, overnight)
 - 2026-12-10 Keep the plain Impact and Budget masters as continuous reading pages. Offer the screening comparison and budget decision when the relevant fields are present. Use the project title and the final folio on every Letter continuation. (Codex, overnight)

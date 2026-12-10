@@ -550,6 +550,71 @@ test('opening format can carry the supplied runtime and stage as editable facts'
   checkCopy(plan, blocks);
 });
 
+test('a supplied attribution travels with its exact quote', () => {
+  const blocks = copyIn('Title: Last Morning\n\nQuote: I can wait.\n\nAttribution: Ludo.').blocks;
+  assert.deepEqual(blocks.map(({ beat }) => beat), ['cover', 'quote', 'attribution']);
+  const options = { recipe: recipe(defaults.deckType), pictureBudget: 0 };
+  const plan = planDeck(defaults, blocks, bank, options);
+  const quote = plan.pages.find(({ beat }) => beat === 'quote');
+  assert.ok(quote);
+  assert.deepEqual(Object.values(quote.copy).map(({ text }) => text).sort(), ['I can wait.', 'Ludo.']);
+  checkCopy(plan, blocks);
+
+  const inline = copyIn('Title: Last Morning\n\nQuote: “I can wait.” Ludo, in the rehearsal excerpt.').blocks;
+  checkCopy(planDeck(defaults, inline, bank, options), inline);
+});
+
+test('a named continuing responsibility leads into the next season', () => {
+  const writing = 'Title: The Window\n\nFuture seasons: Open satellite counters in a public greenhouse.';
+  const answers = { ...defaults, deckType: 'series' as const };
+  const options = { recipe: recipe(answers.deckType), pictureBudget: 0 };
+  const plain = copyIn(writing).blocks;
+  const single = planDeck(answers, plain, bank, options);
+  assert.ok(single.pages.every(({ masterId }) => masterId !== 'series-future-season-handoff'));
+  checkCopy(single, plain);
+
+  const full = copyIn(`${writing}\n\nContinuing responsibility: Keep one place open for overlooked requests.`).blocks;
+  const plan = planDeck(answers, full, bank, options);
+  const page = plan.pages.find(({ beat }) => beat === 'future-seasons');
+  assert.equal(page?.masterId, 'series-future-season-handoff');
+  assert.equal(page?.copy['point-of-origin'].text, 'Keep one place open for overlooked requests.');
+  assert.equal(page?.copy['future-progression'].text, 'Open satellite counters in a public greenhouse.');
+  checkCopy(plan, full);
+});
+
+test('pose, threshold, and costume captions stay with their paired studies', () => {
+  const cases = [
+    {
+      deckType: 'animation' as const, beat: 'turnaround', master: 'turnaround-state',
+      primary: 'Turnaround: The sail changes as Juniper turns.',
+      first: 'First pose study: The sail hangs.',
+      second: 'Second pose study: The sail rises.',
+    },
+    {
+      deckType: 'short' as const, beat: 'story', master: 'wild-one-object-returns',
+      primary: 'Story: Two views of the same threshold in the film.',
+      first: 'First sighting caption: Warm light on the steps.',
+      second: 'Second sighting caption: A closed door at dawn.',
+    },
+    {
+      deckType: 'lookbook' as const, beat: 'visual', master: 'look-costume-through-use',
+      primary: 'Visual approach: Follow the repair as the sleeve bends.',
+      first: 'Whole costume caption: The full coat silhouette.',
+      second: 'Costume detail caption: The repair at the cuff.',
+    },
+  ];
+  for (const { deckType, beat, master, primary, first, second } of cases) {
+    const source = copyIn(['Title: The Next View', primary, first, second].join('\n\n')).blocks;
+    const plan = planDeck({ ...defaults, deckType, hasStills: true }, source, bank, {
+      recipe: recipe(deckType), pictureBudget: 2,
+    });
+    const page = plan.pages.find((candidate) => candidate.beat === beat);
+    assert.equal(page?.masterId, master);
+    assert.equal(Object.keys(page?.copy ?? {}).length, 3);
+    checkCopy(plan, source);
+  }
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;

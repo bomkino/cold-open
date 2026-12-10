@@ -164,7 +164,13 @@
     "sample": "the-pool-at-six",
     "copy": {
       "main-copy": {
-        "text": "Amber light spills through the pool door before the swim. At dawn the same wire-glass door is shut. The tiled steps and steel rail let us recognize it."
+        "text": "Two independent studies of the pool threshold. Warm light crosses the wet steps. By dawn the door is closed."
+      },
+      "return-first-sighting": {
+        "text": "Warm light at the steps"
+      },
+      "return-second-sighting": {
+        "text": "Closed threshold at dawn"
       }
     },
     "pictures": {

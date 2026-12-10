@@ -10,13 +10,15 @@ The ten recipes in [library/recipes](../library/recipes/) set the order before t
 
 For a long section, the editor tries a roomier layout or continues it on the next page at the same type size. The layouts offered for a page carry the same passages. If part of the writing still needs room, the preview shows it. Move that section or try another type size to restore the download. Choose **Read deck** to read the same writing and pictures in a single column on a phone.
 
-For an A4 or US Letter page, choose **One-sheet** and set **Paper size**. The builder keeps extra writing on continuation pages of the same size. US Letter continuation pages can carry the supplied title and show their place in the finished deck. **Print / save PDF** uses the selected paper.
+For an A4 or US Letter page, choose **One-sheet** and set **Paper size**. The builder keeps extra writing on continuation pages of the same size. Each continuation can carry the supplied title and show its place in the finished deck. **Print / save PDF** uses the selected paper.
 
 Open **Use colors from a still** in Appearance to preview day and night colors drawn from your picture. Choose **Use these colors** to apply them to the deck. The still stays as you supplied it. Select a library palette before generating a share code for page choices.
 
 Choose **Check deck** before export to read any fit, contrast, repeated picture, or folio findings for the current preview. The report distinguishes sampled contrast from flat color checks. To check file size, save the PDF and choose it in the report. The browser reads its exact size locally.
 
 Specific labels can open more expressive layouts. Use **Final action** after **Synopsis**, **Episode turn** after the episode it changes, or **Access limits** alongside **Access**. Use **Next season** and **Later seasons** after **Future seasons** to show how an idea grows. Continuous layouts keep the copy together in one passage.
+
+Use **Continuing responsibility** for the unfinished work that the next season inherits. Use **Attribution** or **Quote speaker** beside an exact **Quote** to give its author or source its own field. A quotation and its attribution can also stay together in one passage.
 
 Use **Cold open line**, **Cover sound**, or **Cover fact** when the cover needs an actual line or cue. Use **Cover record** to credit the object pictured on the cover. On archive pages, **First record source**, **First record date**, **Second record source**, and **Second record date** keep each source beside its own picture.
 
@@ -31,6 +33,8 @@ Use **Lighting study A** and **Lighting study B** to describe what each frame sh
 Use **Shared sound cue** for the event two listeners hear. Use **First listening position** and **First listening note** to name the position and what can be heard there. Repeat with **Second listening position** and **Second listening note**.
 
 Use **Sound** for a cut or a passage that goes quiet. Use **What stays audible** when the writing names a sound that survives the cut. For a pair of visual studies, supply **First still caption** and **Second still caption** and upload the stills in that same order. **Still comparison source** gives the status or origin of both.
+
+Use **First pose study** and **Second pose study** with **Turnaround**. **Whole costume caption** and **Costume detail caption** travel with **Visual approach**. Use **First sighting caption** and **Second sighting caption** with **Story** to identify an object at two moments.
 
 Use **Facts** for the film’s format or for a single continuous note. You can also give **Opening runtime**, **Opening production stage**, **Opening genre**, **Opening budget context**, and **Opening locations** their own fields.
 
@@ -58,7 +62,7 @@ Use **Artistic Approach** to connect filming, listening, or editing choices with
 
 For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. Use **Comparisons** when the references read as one passage.
 
-Each choice and recipe page gives a reason. The current data contains 222 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 177 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 230 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 177 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

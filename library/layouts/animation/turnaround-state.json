@@ -1,19 +1,19 @@
 {
   "id": "turnaround-state",
   "family": "animation",
-  "name": "Before and after the movement",
+  "name": "A movement in two studies",
   "beat": "turnaround",
-  "purpose": "Two contained views share a ground line.",
+  "purpose": "Let two drawings show how a shape takes up a force.",
   "rationale": {
-    "beat": "Use when the shapes only make sense as a small sequence.",
-    "why_this_composition": "Two complete views share a scale. The reader can compare what moved against what held its place.",
-    "use_when": "Use when the shapes only make sense as a small sequence.",
-    "avoid_when": "Avoid two different poses that conceal continuity errors.",
+    "beat": "Compare the shape under two states of one movement.",
+    "why_this_composition": "Two complete drawings share a reading edge. Named studies help the reader trace the changing outline from one drawing to the next.",
+    "use_when": "Use to compare two useful shapes, such as two poses or the same material responding to a force.",
+    "avoid_when": "Use a continuous sequence if the story depends on seeing every position between the two drawings.",
     "pairs_with": [
       "style-frame-action",
       "animation-method-material"
     ],
-    "teaches": "Keep the standing plane and the familiar reference in both pictures. Use a matching size for both original poses.",
+    "teaches": "Name a shape change the viewer can see. State whether the drawings share a fixed reference or were made independently.",
     "precedent": [
       "original"
     ]
@@ -35,9 +35,10 @@
     "night"
   ],
   "tags": [
-    "animation"
+    "animation",
+    "paired-pictures"
   ],
-  "soul": "A contained ground line honors the movement without cropping its cause.",
+  "soul": "Two complete outlines give the movement a place to begin and somewhere to go.",
   "background": "paper",
   "layers": [
     {
@@ -55,9 +56,9 @@
       "fit": "contain",
       "focal": [
         0.5,
-        0.5
+        1
       ],
-      "artDirection": "The first original pose before the change."
+      "artDirection": "Show an intact drawing of the first visible state, with the support or ground in view."
     },
     {
       "type": "image",
@@ -74,9 +75,55 @@
       "fit": "contain",
       "focal": [
         0.5,
-        0.5
+        1
       ],
-      "artDirection": "The next original pose after the change."
+      "artDirection": "Show the different state with the complete changing outline and its support in view."
+    },
+    {
+      "type": "text",
+      "id": "turnaround-pose-a",
+      "beat": "turnaround-pose-a",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 72,
+        "w": 84,
+        "h": 6
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Name what this study shows.",
+        "example": "Sagging sail study",
+        "caveat": "Describe the shape visible in the first drawing."
+      }
+    },
+    {
+      "type": "text",
+      "id": "turnaround-pose-b",
+      "beat": "turnaround-pose-b",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 100,
+        "y": 72,
+        "w": 84,
+        "h": 6
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Name what this study shows.",
+        "example": "Lifted sail study",
+        "caveat": "Describe what the second drawing actually shows."
+      }
     },
     {
       "type": "text",
@@ -86,7 +133,7 @@
       "color": "ink",
       "box": {
         "x": 8,
-        "y": 75,
+        "y": 80,
         "w": 176,
         "h": 24
       },
@@ -95,14 +142,14 @@
       "teaching": {
         "minWords": 1,
         "maxWords": 69,
-        "placeholder": "Describe the important change in posture, costume or shape.",
-        "example": "The coat lifts before the body turns, so the wind arrives first.",
-        "caveat": "Keep the intended drawing proportions and avoid a substitute character."
+        "placeholder": "Describe what the shape does under each condition.",
+        "example": "Two independent studies of a sail under tension. The slack edge hangs. In the other drawing the lifted cloth pulls away from the post.",
+        "caveat": "Name independent studies when the landmarks or drawing positions change."
       }
     }
   ],
   "axes": {
-    "rule": "Read the first pose before the second. Preserve the complete views at the same size and keep the note clear of both pictures.",
+    "rule": "Keep each outline complete and each supplied caption close to its drawing. Leave a clear field for the note.",
     "arrangements": [
       {
         "id": "two-poses-on-a-stacked-edge",
@@ -113,9 +160,9 @@
             "id": "view-a",
             "box": {
               "x": 8,
-              "y": 7,
+              "y": 6,
               "w": 78,
-              "h": 44
+              "h": 41
             },
             "aspect": 1.777,
             "align": "center",
@@ -125,9 +172,9 @@
             "id": "view-b",
             "box": {
               "x": 8,
-              "y": 54,
+              "y": 56,
               "w": 78,
-              "h": 44
+              "h": 41
             },
             "aspect": 1.777,
             "align": "center",
@@ -142,6 +189,24 @@
               "h": 85
             },
             "anchor": "center"
+          },
+          {
+            "id": "turnaround-pose-a",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 78,
+              "h": 6
+            }
+          },
+          {
+            "id": "turnaround-pose-b",
+            "box": {
+              "x": 8,
+              "y": 98,
+              "w": 78,
+              "h": 7
+            }
           }
         ]
       },
@@ -178,9 +243,27 @@
             "id": "main-copy",
             "box": {
               "x": 32,
-              "y": 75,
+              "y": 78,
               "w": 152,
-              "h": 28
+              "h": 26
+            }
+          },
+          {
+            "id": "turnaround-pose-a",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 83,
+              "h": 6
+            }
+          },
+          {
+            "id": "turnaround-pose-b",
+            "box": {
+              "x": 101,
+              "y": 70,
+              "w": 83,
+              "h": 6
             }
           }
         ]
@@ -206,7 +289,7 @@
             "id": "view-b",
             "box": {
               "x": 122,
-              "y": 67,
+              "y": 66,
               "w": 62,
               "h": 35
             },
@@ -218,11 +301,29 @@
             "id": "main-copy",
             "box": {
               "x": 32,
-              "y": 43,
+              "y": 47,
               "w": 128,
-              "h": 22
+              "h": 19
             },
             "anchor": "center"
+          },
+          {
+            "id": "turnaround-pose-a",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 62,
+              "h": 6
+            }
+          },
+          {
+            "id": "turnaround-pose-b",
+            "box": {
+              "x": 122,
+              "y": 102,
+              "w": 62,
+              "h": 6
+            }
           }
         ]
       },
@@ -235,9 +336,9 @@
             "id": "view-a",
             "box": {
               "x": 0,
-              "y": 55,
+              "y": 54,
               "w": 94,
-              "h": 53
+              "h": 46
             },
             "aspect": 1.777,
             "align": "center",
@@ -247,9 +348,9 @@
             "id": "view-b",
             "box": {
               "x": 98,
-              "y": 55,
+              "y": 54,
               "w": 94,
-              "h": 53
+              "h": 46
             },
             "aspect": 1.777,
             "align": "center",
@@ -262,6 +363,24 @@
               "y": 8,
               "w": 176,
               "h": 42
+            }
+          },
+          {
+            "id": "turnaround-pose-a",
+            "box": {
+              "x": 8,
+              "y": 101,
+              "w": 86,
+              "h": 6
+            }
+          },
+          {
+            "id": "turnaround-pose-b",
+            "box": {
+              "x": 98,
+              "y": 101,
+              "w": 86,
+              "h": 6
             }
           }
         ]
@@ -304,6 +423,24 @@
               "h": 90
             },
             "anchor": "center"
+          },
+          {
+            "id": "turnaround-pose-a",
+            "box": {
+              "x": 8,
+              "y": 50,
+              "w": 49,
+              "h": 6
+            }
+          },
+          {
+            "id": "turnaround-pose-b",
+            "box": {
+              "x": 61,
+              "y": 50,
+              "w": 49,
+              "h": 6
+            }
           }
         ]
       },
@@ -340,9 +477,27 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 58,
+              "y": 61,
               "w": 88,
-              "h": 41
+              "h": 39
+            }
+          },
+          {
+            "id": "turnaround-pose-a",
+            "box": {
+              "x": 8,
+              "y": 53,
+              "w": 78,
+              "h": 6
+            }
+          },
+          {
+            "id": "turnaround-pose-b",
+            "box": {
+              "x": 106,
+              "y": 99,
+              "w": 78,
+              "h": 6
             }
           }
         ]
@@ -385,6 +540,24 @@
               "h": 44
             },
             "anchor": "center"
+          },
+          {
+            "id": "turnaround-pose-a",
+            "box": {
+              "x": 5,
+              "y": 61,
+              "w": 63,
+              "h": 6
+            }
+          },
+          {
+            "id": "turnaround-pose-b",
+            "box": {
+              "x": 124,
+              "y": 87,
+              "w": 63,
+              "h": 6
+            }
           }
         ]
       }

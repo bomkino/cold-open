@@ -1,9 +1,9 @@
 {
   "masters": 212,
   "proposed": 9471,
-  "kept": 1721,
-  "rejected": 7750,
-  "typesChecked": 2077273,
+  "kept": 1718,
+  "rejected": 7753,
+  "typesChecked": 2097472,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -215,32 +215,32 @@
       "kept": [
         {
           "id": "turnaround-state.o-two-poses-on-a-stacked-edge",
-          "score": 122.33
-        },
-        {
-          "id": "turnaround-state.o-the-later-pose-steps-down",
-          "score": 121.17
+          "score": 116.45
         },
         {
           "id": "turnaround-state.o-the-turn-lands-farther-away",
-          "score": 119.54
+          "score": 114.75
+        },
+        {
+          "id": "turnaround-state.o-the-later-pose-steps-down",
+          "score": 114.19
         },
         {
           "id": "turnaround-state.o-read-before-comparing",
-          "score": 115.23
-        },
-        {
-          "id": "turnaround-state.o-upright-study-pair",
-          "score": 109.14
+          "score": 112.18
         },
         {
           "id": "turnaround-state.o-opposite-edges-one-change",
-          "score": 108.78
+          "score": 105.88
+        },
+        {
+          "id": "turnaround-state.o-read-the-change-between-the-poses",
+          "score": 105.66
         }
       ],
       "rejected": [
         {
-          "id": "turnaround-state.o-read-the-change-between-the-poses",
+          "id": "turnaround-state.o-upright-study-pair",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -9850,6 +9850,10 @@
           "score": 103.03
         },
         {
+          "id": "team-credit-column.o-credits-before-the-side-label",
+          "score": 102.8
+        },
+        {
           "id": "team-credit-column.o-responsibility-field-low",
           "score": 102.01
         },
@@ -9858,16 +9862,16 @@
           "score": 101.08
         },
         {
+          "id": "team-credit-column.o-roster-before-the-imprint",
+          "score": 101.02
+        },
+        {
           "id": "team-credit-column.o-credit-status-beside-work",
           "score": 100.03
         },
         {
           "id": "team-credit-column.o-inset-page",
           "score": 99.44
-        },
-        {
-          "id": "team-credit-column.o-crew-at-the-lower-edge",
-          "score": 99.1
         },
         {
           "id": "team-credit-column.o-role-column-with-outer-label",
@@ -9880,12 +9884,8 @@
       ],
       "rejected": [
         {
-          "id": "team-credit-column.o-credits-before-the-side-label",
-          "reason": "Thumbnail too close to team-credit-column.o-reading-edge."
-        },
-        {
-          "id": "team-credit-column.o-roster-before-the-imprint",
-          "reason": "Thumbnail too close to team-credit-column."
+          "id": "team-credit-column.o-crew-at-the-lower-edge",
+          "reason": "Fit: main-copy/L/libre-baskerville, 11.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "team-credit-column.o-screen-credits-at-the-outer-foot",
@@ -11010,39 +11010,39 @@
       "proposed": 9,
       "kept": [
         {
-          "id": "one-sheet-a4-continuation.o-high-start",
-          "score": 108.64
+          "id": "one-sheet-a4-continuation.o-full-measure",
+          "score": 109.05
         },
         {
-          "id": "one-sheet-a4-continuation.o-quiet-start",
-          "score": 104.39
+          "id": "one-sheet-a4-continuation.o-high-start",
+          "score": 107.21
         },
         {
           "id": "one-sheet-a4-continuation.o-lower-collection",
-          "score": 103.34
+          "score": 103.35
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-quiet-start",
+          "score": 103.05
         },
         {
           "id": "one-sheet-a4-continuation.o-narrow-measure",
-          "score": 100.89
-        },
-        {
-          "id": "one-sheet-a4-continuation.o-right-measure",
-          "score": 100.89
-        },
-        {
-          "id": "one-sheet-a4-continuation.o-edge-heading",
-          "score": 99.02
-        }
-      ],
-      "rejected": [
-        {
-          "id": "one-sheet-a4-continuation.o-full-measure",
-          "reason": "Thumbnail too close to one-sheet-a4-continuation."
+          "score": 101.24
         },
         {
           "id": "one-sheet-a4-continuation.o-open-inner-edge",
-          "reason": "Thumbnail too close to one-sheet-a4-continuation."
+          "score": 100.41
         },
+        {
+          "id": "one-sheet-a4-continuation.o-edge-heading",
+          "score": 99.45
+        },
+        {
+          "id": "one-sheet-a4-continuation.o-right-measure",
+          "score": 99.19
+        }
+      ],
+      "rejected": [
         {
           "id": "one-sheet-a4-continuation.o-compact-note",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
@@ -11054,16 +11054,20 @@
       "proposed": 12,
       "kept": [
         {
+          "id": "one-sheet-a4-decision.o-long-title",
+          "score": 104.34
+        },
+        {
           "id": "one-sheet-a4-decision.o-detail-before-reply",
           "score": 103.86
         },
         {
-          "id": "one-sheet-a4-decision.o-long-title",
-          "score": 102.5
-        },
-        {
           "id": "one-sheet-a4-decision.o-facts-in-the-margin",
           "score": 102.08
+        },
+        {
+          "id": "one-sheet-a4-decision.o-premise-across",
+          "score": 102.01
         },
         {
           "id": "one-sheet-a4-decision.o-centered-letter",
@@ -11088,16 +11092,12 @@
       ],
       "rejected": [
         {
-          "id": "one-sheet-a4-decision.o-premise-across",
-          "reason": "Thumbnail too close to one-sheet-a4-decision."
-        },
-        {
           "id": "one-sheet-a4-decision.o-ask-first",
           "reason": "Thumbnail too close to one-sheet-a4-decision.o-detail-before-reply."
         },
         {
           "id": "one-sheet-a4-decision.o-continuous-spine",
-          "reason": "Thumbnail too close to one-sheet-a4-decision."
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
           "id": "one-sheet-a4-decision.o-margin-reply",
@@ -12222,33 +12222,33 @@
       "proposed": 7,
       "kept": [
         {
-          "id": "opening-attributed-voice.o-one-voice-at-the-edge",
-          "score": 106.8
+          "id": "opening-attributed-voice.o-centered-testimony",
+          "score": 108.07
         },
         {
-          "id": "opening-attributed-voice.o-voice-with-a-quiet-start",
-          "score": 104.75
+          "id": "opening-attributed-voice.o-voice-before-the-rule",
+          "score": 107.65
+        },
+        {
+          "id": "opening-attributed-voice.o-one-voice-at-the-edge",
+          "score": 107.45
+        },
+        {
+          "id": "opening-attributed-voice.o-voice-near-the-exit",
+          "score": 107.36
         },
         {
           "id": "opening-attributed-voice.o-a-narrow-voice-across-the-room",
-          "score": 103.52
-        },
-        {
-          "id": "opening-attributed-voice.o-centered-testimony",
-          "score": 101.73
-        },
-        {
-          "id": "opening-attributed-voice.o-source-after-the-silence",
-          "score": 101.14
+          "score": 105.6
         }
       ],
       "rejected": [
         {
-          "id": "opening-attributed-voice.o-voice-before-the-rule",
-          "reason": "Thumbnail too close to opening-attributed-voice.o-source-after-the-silence."
+          "id": "opening-attributed-voice.o-source-after-the-silence",
+          "reason": "Thumbnail too close to opening-attributed-voice."
         },
         {
-          "id": "opening-attributed-voice.o-voice-near-the-exit",
+          "id": "opening-attributed-voice.o-voice-with-a-quiet-start",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -13154,14 +13154,6 @@
       "proposed": 23,
       "kept": [
         {
-          "id": "opening-scene-in-progress.o-scene-after-the-cut",
-          "score": 118
-        },
-        {
-          "id": "opening-scene-in-progress.r0o-scene-after-the-cut",
-          "score": 118
-        },
-        {
           "id": "opening-scene-in-progress.o-scene-after-its-location",
           "score": 115.56
         },
@@ -13172,6 +13164,10 @@
         {
           "id": "opening-scene-in-progress.r2o-scene-after-its-location",
           "score": 115.56
+        },
+        {
+          "id": "opening-scene-in-progress.r0",
+          "score": 113
         },
         {
           "id": "opening-scene-in-progress.r2",
@@ -13196,10 +13192,6 @@
         {
           "id": "opening-scene-in-progress.r0o-scene-on-the-page-edge",
           "score": 111.03
-        },
-        {
-          "id": "opening-scene-in-progress.r1o-scene-on-the-page-edge",
-          "score": 111.03
         }
       ],
       "rejected": [
@@ -13216,35 +13208,43 @@
           "reason": "Identical layer geometry and styling."
         },
         {
+          "id": "opening-scene-in-progress.o-scene-above-the-cut",
+          "reason": "Fit: scene-excerpt/L/public-sans, 34.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "opening-scene-in-progress.o-scene-after-the-cut",
+          "reason": "Fit: scene-excerpt/L/public-sans, 4.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "opening-scene-in-progress.r0o-scene-above-the-cut",
+          "reason": "Fit: scene-excerpt/L/public-sans, 34.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "opening-scene-in-progress.r0o-scene-after-the-cut",
+          "reason": "Fit: scene-excerpt/L/public-sans, 4.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "opening-scene-in-progress.r1o-scene-above-the-cut",
+          "reason": "Fit: scene-excerpt/L/public-sans, 34.2 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "opening-scene-in-progress.r1o-scene-after-the-cut",
-          "reason": "Thumbnail too close to opening-scene-in-progress.r0o-scene-after-the-cut."
+          "reason": "Fit: scene-excerpt/L/public-sans, 4.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "opening-scene-in-progress.r1o-scene-after-its-location",
           "reason": "Thumbnail too close to opening-scene-in-progress.r0o-scene-after-its-location."
         },
         {
-          "id": "opening-scene-in-progress.r0",
-          "reason": "Thumbnail too close to opening-scene-in-progress."
-        },
-        {
           "id": "opening-scene-in-progress.r1o-scene-in-a-long-reading-measure",
           "reason": "Thumbnail too close to opening-scene-in-progress.r0o-scene-in-a-long-reading-measure."
         },
         {
-          "id": "opening-scene-in-progress.r1o-scene-above-the-cut",
-          "reason": "Thumbnail too close to opening-scene-in-progress.r0o-scene-above-the-cut."
+          "id": "opening-scene-in-progress.r1o-scene-on-the-page-edge",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
           "id": "opening-scene-in-progress.r2o-scene-on-the-page-edge",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "opening-scene-in-progress.o-scene-above-the-cut",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "opening-scene-in-progress.r0o-scene-above-the-cut",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -16618,10 +16618,6 @@
           "score": 116.12
         },
         {
-          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
-          "score": 116.12
-        },
-        {
           "id": "series-episode-closed-case.r2m1o-evidence-before-case",
           "score": 116.12
         },
@@ -16726,6 +16722,10 @@
         {
           "id": "series-episode-closed-case.r2m1o-case-ends-at-image",
           "reason": "Identical layer geometry and styling."
+        },
+        {
+          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
+          "reason": "Thumbnail too close to series-episode-closed-case.r0m1o-evidence-before-case."
         },
         {
           "id": "series-episode-closed-case.r1o-evidence-before-case",
@@ -16920,10 +16920,6 @@
         {
           "id": "series-future-season-handoff.d0o-inheritance-and-return",
           "score": 100.21
-        },
-        {
-          "id": "series-future-season-handoff.d0o-handoff-as-margin-note",
-          "score": 99.8
         }
       ],
       "rejected": [
@@ -16956,12 +16952,12 @@
           "reason": "Fit: future-progression/L/work-sans, 49.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "series-future-season-handoff.o-inheritance-and-return",
-          "reason": "Thumbnail too close to series-future-season-handoff.d2o-inheritance-and-return."
-        },
-        {
           "id": "series-future-season-handoff.d2",
           "reason": "Thumbnail too close to series-future-season-handoff."
+        },
+        {
+          "id": "series-future-season-handoff.o-inheritance-and-return",
+          "reason": "Thumbnail too close to series-future-season-handoff.d2o-inheritance-and-return."
         },
         {
           "id": "series-future-season-handoff.o-late-season-turn",
@@ -16980,12 +16976,16 @@
           "reason": "Thumbnail too close to series-future-season-handoff.d2o-wide-context-narrow-handoff."
         },
         {
-          "id": "series-future-season-handoff.d0o-late-season-turn",
-          "reason": "Thumbnail too close to series-future-season-handoff.d2o-late-season-turn."
+          "id": "series-future-season-handoff.d0o-handoff-as-margin-note",
+          "reason": "Thumbnail too close to series-future-season-handoff.d2o-handoff-as-margin-note."
         },
         {
           "id": "series-future-season-handoff.d0",
           "reason": "Thumbnail too close to series-future-season-handoff."
+        },
+        {
+          "id": "series-future-season-handoff.d0o-late-season-turn",
+          "reason": "Thumbnail too close to series-future-season-handoff.d2o-late-season-turn."
         },
         {
           "id": "series-future-season-handoff.d0o-origin-opens-the-page",
@@ -21582,204 +21582,204 @@
       "proposed": 335,
       "kept": [
         {
-          "id": "wild-one-object-returns.d0a0o-object-becomes-a-detail",
-          "score": 123.06
-        },
-        {
-          "id": "wild-one-object-returns.d0a1o-object-becomes-a-detail",
-          "score": 123.06
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a0o-object-becomes-a-detail",
-          "score": 123.06
-        },
-        {
-          "id": "wild-one-object-returns.r0d0a1o-object-becomes-a-detail",
-          "score": 123.06
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a0o-object-becomes-a-detail",
-          "score": 123.06
-        },
-        {
-          "id": "wild-one-object-returns.r1d0a1o-object-becomes-a-detail",
-          "score": 123.06
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a0o-object-becomes-a-detail",
-          "score": 123.06
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1o-object-becomes-a-detail",
-          "score": 123.06
-        },
-        {
           "id": "wild-one-object-returns.r0d0",
-          "score": 122.71
+          "score": 117.63
         },
         {
           "id": "wild-one-object-returns.r1d0",
-          "score": 122.71
+          "score": 117.63
         },
         {
           "id": "wild-one-object-returns.r1d0a1",
-          "score": 122.71
+          "score": 117.63
         },
         {
           "id": "wild-one-object-returns.r2d0",
-          "score": 122.71
+          "score": 117.63
         },
         {
           "id": "wild-one-object-returns.r2d0a1",
-          "score": 122.71
+          "score": 117.63
         },
         {
           "id": "wild-one-object-returns.d0a0o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.d0a1o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.d0o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r0d0a0o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r0d0a1o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r0d0o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r1d0a0o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r1d0a1o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r1d0o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r2d0a0o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r2d0a1o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.r2d0o-cue-before-the-object",
-          "score": 120.75
+          "score": 117.55
         },
         {
           "id": "wild-one-object-returns.d0a0o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
           "id": "wild-one-object-returns.d0a1o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
           "id": "wild-one-object-returns.r0d0a0o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
           "id": "wild-one-object-returns.r1d0a0o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
           "id": "wild-one-object-returns.r1d0a1o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
           "id": "wild-one-object-returns.r1d0o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
           "id": "wild-one-object-returns.r2d0a0o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
           "id": "wild-one-object-returns.r2d0a1o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
           "id": "wild-one-object-returns.r2d0o-equal-distance",
-          "score": 119.9
+          "score": 116.67
         },
         {
-          "id": "wild-one-object-returns.d0a0o-across-a-cut",
-          "score": 115.73
+          "id": "wild-one-object-returns.d0a0o-object-becomes-a-detail",
+          "score": 115.99
         },
         {
-          "id": "wild-one-object-returns.d0a1o-across-a-cut",
-          "score": 115.73
+          "id": "wild-one-object-returns.d0a1o-object-becomes-a-detail",
+          "score": 115.99
         },
         {
-          "id": "wild-one-object-returns.d0o-across-a-cut",
-          "score": 115.73
+          "id": "wild-one-object-returns.r0d0a0o-object-becomes-a-detail",
+          "score": 115.99
         },
         {
-          "id": "wild-one-object-returns.r0d0a0o-across-a-cut",
-          "score": 115.73
+          "id": "wild-one-object-returns.r0d0a1o-object-becomes-a-detail",
+          "score": 115.99
         },
         {
-          "id": "wild-one-object-returns.r0d0a1o-across-a-cut",
-          "score": 115.73
+          "id": "wild-one-object-returns.r1d0a0o-object-becomes-a-detail",
+          "score": 115.99
         },
         {
-          "id": "wild-one-object-returns.r0d0o-across-a-cut",
-          "score": 115.73
+          "id": "wild-one-object-returns.r1d0a1o-object-becomes-a-detail",
+          "score": 115.99
         },
         {
-          "id": "wild-one-object-returns.r1d0a0o-across-a-cut",
-          "score": 115.73
+          "id": "wild-one-object-returns.r2d0a0o-object-becomes-a-detail",
+          "score": 115.99
         },
         {
-          "id": "wild-one-object-returns.r1d0a1o-across-a-cut",
-          "score": 115.73
-        },
-        {
-          "id": "wild-one-object-returns.r1d0o-across-a-cut",
-          "score": 115.73
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a0o-across-a-cut",
-          "score": 115.73
-        },
-        {
-          "id": "wild-one-object-returns.r2d0a1o-across-a-cut",
-          "score": 115.73
-        },
-        {
-          "id": "wild-one-object-returns.r2d0o-across-a-cut",
-          "score": 115.73
+          "id": "wild-one-object-returns.r2d0a1o-object-becomes-a-detail",
+          "score": 115.99
         },
         {
           "id": "wild-one-object-returns.d0a0o-big-before",
-          "score": 115.68
+          "score": 113.1
         },
         {
           "id": "wild-one-object-returns.d0a1o-big-before",
-          "score": 115.68
+          "score": 113.1
         },
         {
           "id": "wild-one-object-returns.r0d0a0o-big-before",
-          "score": 115.68
+          "score": 113.1
         },
         {
           "id": "wild-one-object-returns.r1d0a0o-big-before",
-          "score": 115.68
+          "score": 113.1
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a1o-big-before",
+          "score": 113.1
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a0o-big-before",
+          "score": 113.1
+        },
+        {
+          "id": "wild-one-object-returns.r2d0a1o-big-before",
+          "score": 113.1
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-big-before",
+          "score": 113.1
+        },
+        {
+          "id": "wild-one-object-returns.d0a0o-across-a-cut",
+          "score": 112.89
+        },
+        {
+          "id": "wild-one-object-returns.d0a1o-across-a-cut",
+          "score": 112.89
+        },
+        {
+          "id": "wild-one-object-returns.d0o-across-a-cut",
+          "score": 112.89
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a0o-across-a-cut",
+          "score": 112.89
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a1o-across-a-cut",
+          "score": 112.89
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-across-a-cut",
+          "score": 112.89
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a0o-across-a-cut",
+          "score": 112.89
+        },
+        {
+          "id": "wild-one-object-returns.r1d0a1o-across-a-cut",
+          "score": 112.89
         }
       ],
       "rejected": [
@@ -21817,22 +21817,6 @@
         },
         {
           "id": "wild-one-object-returns.d1o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2o-object-becomes-a-detail",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -21896,38 +21880,6 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "wild-one-object-returns.d2a0o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2a0o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2a0o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2a0o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2a1o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2a1o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2a1o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.d2a1o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "wild-one-object-returns.r0d1a0",
           "reason": "Identical layer geometry and styling."
         },
@@ -21957,22 +21909,6 @@
         },
         {
           "id": "wild-one-object-returns.r0d1o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2o-object-becomes-a-detail",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -22008,22 +21944,6 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "wild-one-object-returns.r1d2o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "wild-one-object-returns.r2d1a0",
           "reason": "Identical layer geometry and styling."
         },
@@ -22053,22 +21973,6 @@
         },
         {
           "id": "wild-one-object-returns.r2d1o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2o-object-becomes-a-detail",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -22120,38 +22024,6 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "wild-one-object-returns.r0d2a0o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2a0o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2a0o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2a0o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2a1o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2a1o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2a1o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r0d2a1o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "wild-one-object-returns.r1d1a0o-across-a-cut",
           "reason": "Identical layer geometry and styling."
         },
@@ -22197,38 +22069,6 @@
         },
         {
           "id": "wild-one-object-returns.r1d1a1o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2a0o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2a0o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2a0o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2a0o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2a1o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2a1o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2a1o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r1d2a1o-object-becomes-a-detail",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -22280,48 +22120,16 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "wild-one-object-returns.r2d2a0o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2a0o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2a0o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2a0o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2a1o-big-after",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2a1o-big-before",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2a1o-equal-distance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "wild-one-object-returns.r2d2a1o-object-becomes-a-detail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "wild-one-object-returns.o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.o-cue-before-the-object",
@@ -22333,15 +22141,15 @@
         },
         {
           "id": "wild-one-object-returns.a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.a0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.a0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.a0o-cue-before-the-object",
@@ -22353,15 +22161,15 @@
         },
         {
           "id": "wild-one-object-returns.a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.a1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.a1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.a1o-cue-before-the-object",
@@ -22373,23 +22181,35 @@
         },
         {
           "id": "wild-one-object-returns.d2o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.d2o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.d2o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.d2o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.d2o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0o-cue-before-the-object",
@@ -22401,15 +22221,15 @@
         },
         {
           "id": "wild-one-object-returns.r1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1o-cue-before-the-object",
@@ -22421,15 +22241,15 @@
         },
         {
           "id": "wild-one-object-returns.r2o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2o-cue-before-the-object",
@@ -22441,31 +22261,55 @@
         },
         {
           "id": "wild-one-object-returns.d2a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.d2a0o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.d2a0o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.d2a0o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.d2a0o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.d2a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.d2a1o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.d2a1o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.d2a1o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.d2a1o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r0a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0a0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0a0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0a0o-cue-before-the-object",
@@ -22477,15 +22321,15 @@
         },
         {
           "id": "wild-one-object-returns.r0a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0a1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0a1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0a1o-cue-before-the-object",
@@ -22497,23 +22341,35 @@
         },
         {
           "id": "wild-one-object-returns.r0d2o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r0d2o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r0d2o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0d2o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.r0d2o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r1a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1a0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1a0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1a0o-cue-before-the-object",
@@ -22525,15 +22381,15 @@
         },
         {
           "id": "wild-one-object-returns.r1a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1a1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1a1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1a1o-cue-before-the-object",
@@ -22545,23 +22401,35 @@
         },
         {
           "id": "wild-one-object-returns.r1d2o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r1d2o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r1d2o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1d2o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.r1d2o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r2a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2a0o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2a0o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2a0o-cue-before-the-object",
@@ -22573,15 +22441,15 @@
         },
         {
           "id": "wild-one-object-returns.r2a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2a1o-big-after",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2a1o-big-before",
-          "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2a1o-cue-before-the-object",
@@ -22593,75 +22461,143 @@
         },
         {
           "id": "wild-one-object-returns.r2d2o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r2d2o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r2d2o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2d2o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.r2d2o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r0d2a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r0d2a0o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r0d2a0o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0d2a0o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.r0d2a0o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r0d2a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r0d2a1o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r0d2a1o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r0d2a1o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.r0d2a1o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r1d2a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r1d2a0o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r1d2a0o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1d2a0o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.r1d2a0o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r1d2a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r1d2a1o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r1d2a1o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r1d2a1o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.r1d2a1o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r2d2a0o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r2d2a0o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r2d2a0o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2d2a0o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
+          "id": "wild-one-object-returns.r2d2a0o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
+        },
+        {
           "id": "wild-one-object-returns.r2d2a1o-across-a-cut",
-          "reason": "Fit: main-copy/L/public-sans, 94.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 144.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r2d2a1o-big-after",
+          "reason": "Fit: main-copy/L/public-sans, 145.9 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "wild-one-object-returns.r2d2a1o-big-before",
+          "reason": "Fit: main-copy/L/public-sans, 165.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.r2d2a1o-cue-before-the-object",
           "reason": "Fit: main-copy/L/public-sans, 125.9 px overflow, 0 missing glyphs."
         },
         {
-          "id": "wild-one-object-returns.d0o-object-becomes-a-detail",
-          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-object-becomes-a-detail."
-        },
-        {
-          "id": "wild-one-object-returns.r0d0o-object-becomes-a-detail",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-object-becomes-a-detail."
-        },
-        {
-          "id": "wild-one-object-returns.r1d0o-object-becomes-a-detail",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-object-becomes-a-detail."
-        },
-        {
-          "id": "wild-one-object-returns.r2d0o-object-becomes-a-detail",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-object-becomes-a-detail."
+          "id": "wild-one-object-returns.r2d2a1o-equal-distance",
+          "reason": "Fit: main-copy/L/public-sans, 135.9 px overflow, 0 missing glyphs."
         },
         {
           "id": "wild-one-object-returns.d0",
@@ -22702,6 +22638,66 @@
         {
           "id": "wild-one-object-returns.r0d0o-equal-distance",
           "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-equal-distance."
+        },
+        {
+          "id": "wild-one-object-returns.d0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-object-becomes-a-detail."
+        },
+        {
+          "id": "wild-one-object-returns.a0",
+          "reason": "Thumbnail too close to wild-one-object-returns."
+        },
+        {
+          "id": "wild-one-object-returns.a1",
+          "reason": "Thumbnail too close to wild-one-object-returns."
+        },
+        {
+          "id": "wild-one-object-returns.r0",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
+        },
+        {
+          "id": "wild-one-object-returns.r0a0",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
+        },
+        {
+          "id": "wild-one-object-returns.r0a1",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
+        },
+        {
+          "id": "wild-one-object-returns.r1",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
+        },
+        {
+          "id": "wild-one-object-returns.r1a0",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
+        },
+        {
+          "id": "wild-one-object-returns.r1a1",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a1."
+        },
+        {
+          "id": "wild-one-object-returns.r2",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
+        },
+        {
+          "id": "wild-one-object-returns.r2a0",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
+        },
+        {
+          "id": "wild-one-object-returns.r2a1",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a1."
         },
         {
           "id": "wild-one-object-returns.a0o-object-becomes-a-detail",
@@ -22752,80 +22748,52 @@
           "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.d0o-big-before",
-          "reason": "Thumbnail too close to wild-one-object-returns.d0a1o-big-before."
+          "id": "wild-one-object-returns.d2a0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.r0d0a1o-big-before",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-before."
+          "id": "wild-one-object-returns.d2a1o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a1o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.r0d0o-big-before",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-before."
+          "id": "wild-one-object-returns.d2o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.r1d0o-big-before",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a1o-big-before."
+          "id": "wild-one-object-returns.r0d2a0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.d0o-big-after",
-          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-big-after."
+          "id": "wild-one-object-returns.r0d2a1o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a1o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.r0d0o-big-after",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-after."
+          "id": "wild-one-object-returns.r0d2o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.r1d0o-big-after",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-big-after."
+          "id": "wild-one-object-returns.r1d2a0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.r2d0o-big-after",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-big-after."
+          "id": "wild-one-object-returns.r1d2a1o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a1o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.a0",
-          "reason": "Thumbnail too close to wild-one-object-returns."
+          "id": "wild-one-object-returns.r1d2o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.a1",
-          "reason": "Thumbnail too close to wild-one-object-returns."
+          "id": "wild-one-object-returns.r2d2a0o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.r0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
+          "id": "wild-one-object-returns.r2d2a1o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a1o-object-becomes-a-detail."
         },
         {
-          "id": "wild-one-object-returns.r0a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
-        },
-        {
-          "id": "wild-one-object-returns.r0a1",
-          "reason": "Thumbnail too close to wild-one-object-returns.r0d0."
-        },
-        {
-          "id": "wild-one-object-returns.r1",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
-        },
-        {
-          "id": "wild-one-object-returns.r1a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1d0."
-        },
-        {
-          "id": "wild-one-object-returns.r1a1",
-          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a1."
-        },
-        {
-          "id": "wild-one-object-returns.r2",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
-        },
-        {
-          "id": "wild-one-object-returns.r2a0",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2d0."
-        },
-        {
-          "id": "wild-one-object-returns.r2a1",
-          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a1."
+          "id": "wild-one-object-returns.r2d2o-object-becomes-a-detail",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-object-becomes-a-detail."
         },
         {
           "id": "wild-one-object-returns.d2",
@@ -22876,19 +22844,51 @@
           "reason": "Thumbnail too close to wild-one-object-returns.r2d0a1."
         },
         {
-          "id": "wild-one-object-returns.r1d0a1o-big-before",
+          "id": "wild-one-object-returns.d0o-big-before",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a1o-big-before."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0a1o-big-before",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-before."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-big-before",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-before."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-big-before",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-big-before."
+        },
+        {
+          "id": "wild-one-object-returns.d0o-big-after",
+          "reason": "Thumbnail too close to wild-one-object-returns.d0a0o-big-after."
+        },
+        {
+          "id": "wild-one-object-returns.r0d0o-big-after",
+          "reason": "Thumbnail too close to wild-one-object-returns.r0d0a0o-big-after."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-big-after",
+          "reason": "Thumbnail too close to wild-one-object-returns.r1d0a0o-big-after."
+        },
+        {
+          "id": "wild-one-object-returns.r2d0o-big-after",
+          "reason": "Thumbnail too close to wild-one-object-returns.r2d0a0o-big-after."
+        },
+        {
+          "id": "wild-one-object-returns.r1d0o-across-a-cut",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
-          "id": "wild-one-object-returns.r2d0a0o-big-before",
+          "id": "wild-one-object-returns.r2d0a0o-across-a-cut",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
-          "id": "wild-one-object-returns.r2d0a1o-big-before",
+          "id": "wild-one-object-returns.r2d0a1o-across-a-cut",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
-          "id": "wild-one-object-returns.r2d0o-big-before",
+          "id": "wild-one-object-returns.r2d0o-across-a-cut",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
@@ -23967,48 +23967,32 @@
       "kept": [
         {
           "id": "look-costume-through-use.f0m1o-matching-at-upper-edge",
-          "score": 116.92
+          "score": 116.09
         },
         {
           "id": "look-costume-through-use.f0o-matching-at-upper-edge",
-          "score": 116.92
+          "score": 116.09
         },
         {
           "id": "look-costume-through-use.f0m1",
-          "score": 114.45
-        },
-        {
-          "id": "look-costume-through-use.f0m1o-seam-before-figure",
-          "score": 111.52
-        },
-        {
-          "id": "look-costume-through-use.f0o-seam-before-figure",
-          "score": 111.52
+          "score": 113.44
         },
         {
           "id": "look-costume-through-use.f0m1o-cloth-under-the-note",
-          "score": 110.24
+          "score": 108.95
         },
         {
           "id": "look-costume-through-use.f0o-cloth-under-the-note",
-          "score": 110.24
+          "score": 108.95
         },
         {
-          "id": "look-costume-through-use.f0m1o-garment-as-entrance",
-          "score": 103.66
-        },
-        {
-          "id": "look-costume-through-use.f0o-garment-as-entrance",
-          "score": 103.66
+          "id": "look-costume-through-use.f0m1o-details-on-the-table",
+          "score": 104.19
         }
       ],
       "rejected": [
         {
           "id": "look-costume-through-use.d1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.d2",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -24052,23 +24036,7 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "look-costume-through-use.d2m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.d2o-garment-as-entrance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.d2o-matching-at-upper-edge",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "look-costume-through-use.f0d1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f0d2",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -24077,10 +24045,6 @@
         },
         {
           "id": "look-costume-through-use.f1d1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f1d2",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -24188,14 +24152,6 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "look-costume-through-use.d2m1o-garment-as-entrance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.d2m1o-matching-at-upper-edge",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "look-costume-through-use.f0d0m0",
           "reason": "Identical layer geometry and styling."
         },
@@ -24229,18 +24185,6 @@
         },
         {
           "id": "look-costume-through-use.f0d2m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f0d2m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f0d2o-garment-as-entrance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f0d2o-matching-at-upper-edge",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -24297,18 +24241,6 @@
         },
         {
           "id": "look-costume-through-use.f1d2m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f1d2m1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f1d2o-garment-as-entrance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f1d2o-matching-at-upper-edge",
           "reason": "Identical layer geometry and styling."
         },
         {
@@ -24412,14 +24344,6 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "look-costume-through-use.f0d2m1o-garment-as-entrance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f0d2m1o-matching-at-upper-edge",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "look-costume-through-use.f1d0m0o-cloth-under-the-note",
           "reason": "Identical layer geometry and styling."
         },
@@ -24500,20 +24424,20 @@
           "reason": "Identical layer geometry and styling."
         },
         {
-          "id": "look-costume-through-use.f1d2m1o-garment-as-entrance",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "look-costume-through-use.f1d2m1o-matching-at-upper-edge",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
           "id": "look-costume-through-use.d0",
-          "reason": "Fit: main-copy/L/work-sans, 37.7 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 39.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.o-seam-before-figure",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.d0m1",
-          "reason": "Fit: main-copy/L/work-sans, 37.7 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 39.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.d0o-cloth-under-the-note",
@@ -24525,23 +24449,55 @@
         },
         {
           "id": "look-costume-through-use.d0o-garment-as-entrance",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.d0o-matching-at-upper-edge",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 21.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.d0o-seam-before-figure",
-          "reason": "Fit: main-copy/L/libre-baskerville, 39.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.d2o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.d2o-seam-before-figure",
+          "reason": "Fit: main-copy/L/libre-baskerville, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f0d0",
-          "reason": "Fit: main-copy/L/work-sans, 37.7 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 39.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f0o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f0o-seam-before-figure",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1d0",
-          "reason": "Fit: main-copy/L/work-sans, 37.7 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 39.4 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f1o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f1o-seam-before-figure",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.m1o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.m1o-seam-before-figure",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.d0m1o-cloth-under-the-note",
@@ -24553,19 +24509,27 @@
         },
         {
           "id": "look-costume-through-use.d0m1o-garment-as-entrance",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.d0m1o-matching-at-upper-edge",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 21.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.d0m1o-seam-before-figure",
-          "reason": "Fit: main-copy/L/libre-baskerville, 39.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.d2m1o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.d2m1o-seam-before-figure",
+          "reason": "Fit: main-copy/L/libre-baskerville, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f0d0m1",
-          "reason": "Fit: main-copy/L/work-sans, 37.7 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 39.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f0d0o-cloth-under-the-note",
@@ -24577,19 +24541,35 @@
         },
         {
           "id": "look-costume-through-use.f0d0o-garment-as-entrance",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f0d0o-matching-at-upper-edge",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 21.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f0d0o-seam-before-figure",
-          "reason": "Fit: main-copy/L/libre-baskerville, 39.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f0d2o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f0d2o-seam-before-figure",
+          "reason": "Fit: main-copy/L/libre-baskerville, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f0m1o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f0m1o-seam-before-figure",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1d0m1",
-          "reason": "Fit: main-copy/L/work-sans, 37.7 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 39.4 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1d0o-cloth-under-the-note",
@@ -24601,15 +24581,31 @@
         },
         {
           "id": "look-costume-through-use.f1d0o-garment-as-entrance",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1d0o-matching-at-upper-edge",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 21.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1d0o-seam-before-figure",
-          "reason": "Fit: main-copy/L/libre-baskerville, 39.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f1d2o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f1d2o-seam-before-figure",
+          "reason": "Fit: main-copy/L/libre-baskerville, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f1m1o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f1m1o-seam-before-figure",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f0d0m1o-cloth-under-the-note",
@@ -24621,15 +24617,23 @@
         },
         {
           "id": "look-costume-through-use.f0d0m1o-garment-as-entrance",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f0d0m1o-matching-at-upper-edge",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 21.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f0d0m1o-seam-before-figure",
-          "reason": "Fit: main-copy/L/libre-baskerville, 39.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f0d2m1o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f0d2m1o-seam-before-figure",
+          "reason": "Fit: main-copy/L/libre-baskerville, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1d0m1o-cloth-under-the-note",
@@ -24641,15 +24645,23 @@
         },
         {
           "id": "look-costume-through-use.f1d0m1o-garment-as-entrance",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1d0m1o-matching-at-upper-edge",
-          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 21.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1d0m1o-seam-before-figure",
-          "reason": "Fit: main-copy/L/libre-baskerville, 39.4 px overflow, 0 missing glyphs."
+          "reason": "Fit: main-copy/L/public-sans, 41.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f1d2m1o-garment-as-entrance",
+          "reason": "Fit: main-copy/L/public-sans, 1.2 px overflow, 0 missing glyphs."
+        },
+        {
+          "id": "look-costume-through-use.f1d2m1o-seam-before-figure",
+          "reason": "Fit: main-copy/L/libre-baskerville, 1.2 px overflow, 0 missing glyphs."
         },
         {
           "id": "look-costume-through-use.f1m1o-matching-at-upper-edge",
@@ -24665,6 +24677,30 @@
         },
         {
           "id": "look-costume-through-use.o-matching-at-upper-edge",
+          "reason": "Thumbnail too close to look-costume-through-use.f0o-matching-at-upper-edge."
+        },
+        {
+          "id": "look-costume-through-use.d2m1o-matching-at-upper-edge",
+          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-matching-at-upper-edge."
+        },
+        {
+          "id": "look-costume-through-use.d2o-matching-at-upper-edge",
+          "reason": "Thumbnail too close to look-costume-through-use.f0o-matching-at-upper-edge."
+        },
+        {
+          "id": "look-costume-through-use.f0d2m1o-matching-at-upper-edge",
+          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-matching-at-upper-edge."
+        },
+        {
+          "id": "look-costume-through-use.f0d2o-matching-at-upper-edge",
+          "reason": "Thumbnail too close to look-costume-through-use.f0o-matching-at-upper-edge."
+        },
+        {
+          "id": "look-costume-through-use.f1d2m1o-matching-at-upper-edge",
+          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-matching-at-upper-edge."
+        },
+        {
+          "id": "look-costume-through-use.f1d2o-matching-at-upper-edge",
           "reason": "Thumbnail too close to look-costume-through-use.f0o-matching-at-upper-edge."
         },
         {
@@ -24684,44 +24720,28 @@
           "reason": "Thumbnail too close to look-costume-through-use.f0m1."
         },
         {
-          "id": "look-costume-through-use.f1m1o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-seam-before-figure."
+          "id": "look-costume-through-use.d2",
+          "reason": "Thumbnail too close to look-costume-through-use."
         },
         {
-          "id": "look-costume-through-use.f1o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0o-seam-before-figure."
+          "id": "look-costume-through-use.d2m1",
+          "reason": "Thumbnail too close to look-costume-through-use.f0m1."
         },
         {
-          "id": "look-costume-through-use.m1o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-seam-before-figure."
+          "id": "look-costume-through-use.f0d2",
+          "reason": "Thumbnail too close to look-costume-through-use."
         },
         {
-          "id": "look-costume-through-use.o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0o-seam-before-figure."
+          "id": "look-costume-through-use.f0d2m1",
+          "reason": "Thumbnail too close to look-costume-through-use.f0m1."
         },
         {
-          "id": "look-costume-through-use.d2m1o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-seam-before-figure."
+          "id": "look-costume-through-use.f1d2",
+          "reason": "Thumbnail too close to look-costume-through-use."
         },
         {
-          "id": "look-costume-through-use.d2o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0o-seam-before-figure."
-        },
-        {
-          "id": "look-costume-through-use.f0d2m1o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-seam-before-figure."
-        },
-        {
-          "id": "look-costume-through-use.f0d2o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0o-seam-before-figure."
-        },
-        {
-          "id": "look-costume-through-use.f1d2m1o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-seam-before-figure."
-        },
-        {
-          "id": "look-costume-through-use.f1d2o-seam-before-figure",
-          "reason": "Thumbnail too close to look-costume-through-use.f0o-seam-before-figure."
+          "id": "look-costume-through-use.f1d2m1",
+          "reason": "Thumbnail too close to look-costume-through-use.f0m1."
         },
         {
           "id": "look-costume-through-use.f1m1o-cloth-under-the-note",
@@ -24764,22 +24784,6 @@
           "reason": "Thumbnail too close to look-costume-through-use.f0o-cloth-under-the-note."
         },
         {
-          "id": "look-costume-through-use.f1m1o-garment-as-entrance",
-          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-garment-as-entrance."
-        },
-        {
-          "id": "look-costume-through-use.f1o-garment-as-entrance",
-          "reason": "Thumbnail too close to look-costume-through-use.f0o-garment-as-entrance."
-        },
-        {
-          "id": "look-costume-through-use.m1o-garment-as-entrance",
-          "reason": "Thumbnail too close to look-costume-through-use.f0m1o-garment-as-entrance."
-        },
-        {
-          "id": "look-costume-through-use.o-garment-as-entrance",
-          "reason": "Thumbnail too close to look-costume-through-use.f0o-garment-as-entrance."
-        },
-        {
           "id": "look-costume-through-use.f1m1o-details-on-the-table",
           "reason": "Thumbnail too close to look-costume-through-use.f0m1o-details-on-the-table."
         },
@@ -24818,10 +24822,6 @@
         {
           "id": "look-costume-through-use.f1d2o-details-on-the-table",
           "reason": "Thumbnail too close to look-costume-through-use.f0o-details-on-the-table."
-        },
-        {
-          "id": "look-costume-through-use.f0m1o-details-on-the-table",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         },
         {
           "id": "look-costume-through-use.f0o-details-on-the-table",

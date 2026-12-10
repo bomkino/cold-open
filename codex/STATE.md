@@ -14,7 +14,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - Polish starts by: 2026-12-10 04:04:02 UTC; QA by 05:19:02 UTC; report by 05:44:02 UTC
 - Run ends: 2026-12-10 06:04:02 UTC
 - Hourly recovery heartbeat scheduled in this thread, 20:04 UTC through the cutoff. It reads checkpoints and reports a stale run or the morning report. The active session owns edits and pushes.
-- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. Verified locally at 23:09 UTC after reconnection.
+- Independent local checkpoint monitor records the branch hash and state age every five minutes until cutoff. It confirmed the current branch at 03:12 UTC.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
 - Push works: yes. First commit `944a005` created `codex/overnight-1` on origin.
 - Subagents: explicit model and effort on the built-in spawn route. Two Astra xhigh probes answered; their runtime could report the GPT-6 family only.
@@ -39,11 +39,11 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The current cull keeps 1,721 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review, ten revised decision pages, and eleven later source and reading pages passed each six-line score. The latest browser proof selects continuous or structured Impact and Budget pages from the writing actually supplied.
+- 5.4 and 12.1: The current cull keeps 1,718 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and three subsequent batches passed each six-line score. The browser selects continuous or structured Impact and Budget pages from the writing actually supplied.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
-- Deep 3 through 10: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 222 Copy In rules, one-file contributor check, and 40 golden PNGs passed their native proofs. The second weakest-page batch restores the visible wear ring, labels the separate tide viewpoints, and gives a surviving sound its own field when supplied.
+- Deep 3 through 10: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 230 Copy In rules, one-file contributor check, and 40 golden PNGs passed their native proofs. Both portrait formats print the film title and final folios. The last browser paste keeps a supplied speaker, their quote, and a season's unresolved responsibility in editable fields.
 
 ## Phases
 
@@ -74,7 +74,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **6. Palettes, pairs, sizes** (Sol xhigh)
   - [x] 40 palettes · [x] 30 pairs · [x] fonts-to-verify.md · [x] S/M/L tuned · [x] specimen and palette sheets
 - [x] **7. Writing in** (Sol builders, Astra ideas)
-  - [x] recipes (9 + one-sheet) · [x] genre logic (20/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (222 Copy In and 152 genre decisions) · [x] share code · [x] paste test (found/misplaced/lost)
+  - [x] recipes (9 + one-sheet) · [x] genre logic (20/16) · [x] Copy In · [x] length-aware choice · [x] planner · [x] rules (230 Copy In and 152 genre decisions) · [x] share code · [x] paste test (found/misplaced/lost)
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [x] **8b. Placeholder pictures** (Sol prompter, imagers)
@@ -95,7 +95,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Tracks running
 
-- The third weakest-page review targets attribution, truthful illustrative states, and the title and folio on a loose A4 page. Design work and the independent native reading are in progress.
+- Twelve authored scenes, pitches, and print examples are in the next reading batch. The work keeps fourteen phrases together while preserving their words. The next exact Gallery and variant proofs are running.
 - The Gallery contains 362 original stills under the 80 MB cap. Three new scene studies and an existing ferry view passed the native aperture review.
 - The 60-case PowerPoint matrix and nine-route browser suite passed at the last checkpoint. The Canva adapter is checked as source only.
 
@@ -263,11 +263,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-10 02:50 UTC · 8b, 12.5 and Deep 11 · Carbon’s handoff, Window’s permit counter, and Night Shift’s reflection passed the native crop proof. The Tide maker’s note uses an existing shore view. There are 362 original JPEGs at 72,504,412 bytes. The updated 40 image baselines, all 212 Gallery views, all 166 tests, 60 editable exports, nine routes at four widths, and all 18 extra phone-width and enlarged-text checks passed. The small-screen Scrim file picker fits at 320 px. Full fit checked 3,415,410 metric boxes and 227,694 Chromium boxes without findings. [Actions in the frame](reviews/pictures/actions-in-frame.md)
 
+- 2026-12-10 03:16 UTC · 12.1 and Deep 11 · Ten revised pages passed independent native reading. A four-page browser export carries the exact title and folios in editable A4 and Letter PowerPoint and PDF. The quote and future-season paste passed native readback. All 212 Gallery renders, 169 tests, 40 goldens, 60 editable exports, 36 route-and-width pairs, and 195 links passed. Full fit measured 3,509,730 boxes and 233,982 in Chromium without findings. All 212 masters retained five or more alternatives. [Identity and reading](reviews/bank/identity-and-reading.md)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `c4e7201` at 02:47 UTC. In-account Canva and physical printing are unverified.
+- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `24a8134` at 03:12 UTC. In-account Canva and physical printing are unverified.
 
 ## Left over
 

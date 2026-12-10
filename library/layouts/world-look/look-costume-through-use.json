@@ -3,17 +3,17 @@
   "family": "world-look",
   "name": "Clothes after the work",
   "beat": "visual",
-  "purpose": "Show costume as changing evidence of what a person has done.",
+  "purpose": "Connect the full garment with a detail that shows how it is used.",
   "rationale": {
-    "beat": "Show costume as changing evidence of what a person has done.",
-    "why_this_composition": "A tall full-garment image takes up a narrow vertical field. The second crop sits well to its right at the height of the part that carries wear, leaving the rest for a note.",
-    "use_when": "A hem, seam, pocket or sleeve changes through an action the script follows.",
-    "avoid_when": "A standalone fashion reference gives little evidence about time or use.",
+    "beat": "Read what a garment does in use alongside its full silhouette.",
+    "why_this_composition": "A tall whole-garment study gives the silhouette room. The closer view at its side puts the relevant part within reach of the eye.",
+    "use_when": "A hem, seam, pocket or sleeve helps explain what a character is doing or how the garment has been used.",
+    "avoid_when": "A time sequence needs matching costume states and supporting source information.",
     "pairs_with": [
       "look-design-at-arm-length",
       "character-in-relation"
     ],
-    "teaches": "Name what the audience learns from a stain, repair, weight or posture.",
+    "teaches": "Name what the audience learns from a stain, repair, weight or posture. Clarify when the complete garment and detail are separate studies.",
     "precedent": [
       "codex/PRECEDENTS.md#pictures"
     ]
@@ -34,9 +34,10 @@
   "tags": [
     "world-look",
     "visual",
-    "costume"
+    "costume",
+    "paired-pictures"
   ],
-  "soul": "A complete garment and the part a character changes stay visible at once.",
+  "soul": "The whole garment and one detail the body puts to work stay visible at once.",
   "background": "paper",
   "layers": [
     {
@@ -46,7 +47,7 @@
         "x": 8,
         "y": 8,
         "w": 65,
-        "h": 94
+        "h": 88
       },
       "aspect": 0.75,
       "align": "left",
@@ -75,7 +76,53 @@
         0.5,
         0.5
       ],
-      "artDirection": "Frame the worn or wet edge after a specific action, leaving enough around it to identify the garment."
+      "artDirection": "Hold the garment detail clearly in use. If it depicts a separate study, supply that distinction in the note."
+    },
+    {
+      "type": "text",
+      "id": "costume-whole-study",
+      "beat": "costume-whole-study",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 96,
+        "w": 65,
+        "h": 7
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Name what this study shows.",
+        "example": "Whole coat study",
+        "caveat": "Name the type of garment study or source as supplied."
+      }
+    },
+    {
+      "type": "text",
+      "id": "costume-detail-study",
+      "beat": "costume-detail-study",
+      "role": "caption",
+      "color": "ink",
+      "box": {
+        "x": 94,
+        "y": 52,
+        "w": 90,
+        "h": 6
+      },
+      "align": "right",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 7,
+        "placeholder": "Name what this study shows.",
+        "example": "Cuff repair in use",
+        "caveat": "Describe the part in use without assuming the pictures are the same garment state."
+      }
     },
     {
       "type": "text",
@@ -85,9 +132,9 @@
       "color": "ink",
       "box": {
         "x": 94,
-        "y": 51,
+        "y": 60,
         "w": 90,
-        "h": 15
+        "h": 13
       },
       "align": "left",
       "anchor": "top",
@@ -107,16 +154,16 @@
       "color": "ink",
       "box": {
         "x": 94,
-        "y": 67,
+        "y": 75,
         "w": 90,
-        "h": 35
+        "h": 29
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
         "maxWords": 52,
-        "placeholder": "Explain what one visible change in the garment reveals.",
+        "placeholder": "Explain what the part in use tells us about the garment.",
         "example": "The trousers soak up water from the bottom. We see how long she has been standing on the submerged step before anyone asks.",
         "caveat": "Call an unworn sample or dress study a reference. A pictured person implies neither casting nor attachment."
       }
@@ -142,7 +189,7 @@
       "standard",
       "expansive"
     ],
-    "rule": "Keep a portrait aperture for the garment and a lateral view of its changed detail.",
+    "rule": "Keep a portrait aperture for the garment and a lateral view of the detail. Put supplied captions by their respective pictures.",
     "arrangements": [
       {
         "id": "seam-before-figure",
@@ -171,7 +218,7 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 59,
+              "y": 65,
               "w": 110,
               "h": 13
             }
@@ -180,9 +227,27 @@
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 74,
+              "y": 80,
               "w": 110,
-              "h": 29
+              "h": 24
+            }
+          },
+          {
+            "id": "costume-whole-study",
+            "box": {
+              "x": 131,
+              "y": 101,
+              "w": 53,
+              "h": 6
+            }
+          },
+          {
+            "id": "costume-detail-study",
+            "box": {
+              "x": 8,
+              "y": 58,
+              "w": 110,
+              "h": 6
             }
           }
         ]
@@ -198,7 +263,7 @@
               "x": 0,
               "y": 0,
               "w": 65,
-              "h": 108
+              "h": 99
             }
           },
           {
@@ -214,18 +279,36 @@
             "id": "page-heading",
             "box": {
               "x": 75,
-              "y": 58,
+              "y": 65,
               "w": 109,
-              "h": 14
+              "h": 13
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 75,
-              "y": 74,
+              "y": 80,
               "w": 109,
-              "h": 28
+              "h": 24
+            }
+          },
+          {
+            "id": "costume-whole-study",
+            "box": {
+              "x": 8,
+              "y": 100,
+              "w": 57,
+              "h": 6
+            }
+          },
+          {
+            "id": "costume-detail-study",
+            "box": {
+              "x": 75,
+              "y": 57,
+              "w": 109,
+              "h": 6
             }
           }
         ]
@@ -257,18 +340,36 @@
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 74,
+              "y": 78,
               "w": 51,
-              "h": 26
+              "h": 24
             }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 66,
-              "y": 74,
+              "y": 78,
               "w": 118,
-              "h": 28
+              "h": 26
+            }
+          },
+          {
+            "id": "costume-whole-study",
+            "box": {
+              "x": 20,
+              "y": 70,
+              "w": 40,
+              "h": 6
+            }
+          },
+          {
+            "id": "costume-detail-study",
+            "box": {
+              "x": 76,
+              "y": 66,
+              "w": 108,
+              "h": 6
             }
           }
         ]
@@ -313,6 +414,24 @@
               "w": 105,
               "h": 29
             }
+          },
+          {
+            "id": "costume-whole-study",
+            "box": {
+              "x": 122,
+              "y": 100,
+              "w": 62,
+              "h": 6
+            }
+          },
+          {
+            "id": "costume-detail-study",
+            "box": {
+              "x": 8,
+              "y": 103,
+              "w": 105,
+              "h": 5
+            }
           }
         ]
       },
@@ -327,7 +446,7 @@
               "x": 111,
               "y": 0,
               "w": 81,
-              "h": 108
+              "h": 99
             }
           },
           {
@@ -355,6 +474,24 @@
               "y": 23,
               "w": 96,
               "h": 39
+            }
+          },
+          {
+            "id": "costume-whole-study",
+            "box": {
+              "x": 111,
+              "y": 100,
+              "w": 73,
+              "h": 6
+            }
+          },
+          {
+            "id": "costume-detail-study",
+            "box": {
+              "x": 8,
+              "y": 103,
+              "w": 95,
+              "h": 5
             }
           }
         ]

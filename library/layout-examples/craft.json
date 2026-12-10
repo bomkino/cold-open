@@ -6,7 +6,7 @@
         "text": "The folds and the hill"
       },
       "main-copy": {
-        "text": "Give each plane its own edge. The sheet comes over the frame nearest us, the doorway holds the middle, and the hill stays loose beyond it."
+        "text": "Give each plane its own edge. The sheet comes over the frame nearest us,\nthe doorway holds the middle, and the hill stays loose beyond it."
       }
     },
     "pictures": {
@@ -152,7 +152,13 @@
         "text": "The mended cuff"
       },
       "main-copy": {
-        "text": "The blue repair interrupts the ochre cuff. When the sleeve bends, the patch bends with it."
+        "text": "The whole coat gives Juniper her outline. A separate sleeve study shows the blue repair flexing with the cuff as she reaches."
+      },
+      "costume-whole-study": {
+        "text": "Whole coat study"
+      },
+      "costume-detail-study": {
+        "text": "Cuff repair in use"
       }
     },
     "pictures": {
@@ -473,7 +479,13 @@
     "sample": "juniper-and-the-weather-wardrobe",
     "copy": {
       "main-copy": {
-        "text": "Juniper stays beside the post. The first frame holds the sag. Then the sail opens upward while her silhouette and the post stay on the same line."
+        "text": "Two independent drawings. The slack cloth hangs low in one. In the other, its edge lifts past the post."
+      },
+      "turnaround-pose-a": {
+        "text": "Sagging sail study"
+      },
+      "turnaround-pose-b": {
+        "text": "Lifted sail study"
       }
     },
     "pictures": {

@@ -4,16 +4,16 @@
   "family": "one-sheet-portrait",
   "name": "Continuation · A4",
   "beat": "other-notes",
-  "purpose": "Keep the writing that needs more room on the same paper.",
+  "purpose": "Carry the rest of the writing onto A4 with a project title and numbered folio.",
   "rationale": {
     "beat": "Keep the writing that needs more room on the same paper.",
-    "why_this_composition": "Leave a quiet line below the continuation heading. Read the remaining writing in one unbroken field at the selected size.",
+    "why_this_composition": "The small continuation label and the project title read on the same edge as the lead sheet. Its short hairline marks the move into one continuous field of writing, and the outside folio locates the loose sheet.",
     "use_when": "Keep source copy available when the one-sheet needs a second page.",
     "avoid_when": "Put a self-contained new pitch on its own title and premise sheet.",
     "pairs_with": [
       "one-sheet-a4-decision"
     ],
-    "teaches": "Keep the writer’s words in the same order on a page with room to read them.",
+    "teaches": "Keep the writer’s words in order. Use the project’s full title and the number of the sheet in the finished deck.",
     "precedent": [
       "original"
     ]
@@ -30,20 +30,20 @@
     "portrait",
     "a4"
   ],
-  "soul": "Keep the writer’s words in the same order on a page with room to read them.",
+  "soul": "The title, spare hairline and outside folio let a loose A4 sheet read as part of the same proposal.",
   "background": "paper",
   "layers": [
     {
       "id": "continuation-heading",
       "type": "text",
       "beat": "page-heading",
-      "role": "title",
-      "color": "ink",
+      "role": "label",
+      "color": "ink-muted",
       "box": {
         "x": 10,
-        "y": 16,
+        "y": 15,
         "w": 190,
-        "h": 28
+        "h": 8
       },
       "align": "left",
       "anchor": "top",
@@ -56,14 +56,37 @@
       }
     },
     {
+      "type": "text",
+      "id": "running-head",
+      "beat": "deck-running-title",
+      "role": "title",
+      "color": "ink",
+      "box": {
+        "x": 10,
+        "y": 28,
+        "w": 190,
+        "h": 28
+      },
+      "align": "left",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 18,
+        "placeholder": "Project title",
+        "example": "The Pool at Six",
+        "caveat": "Use the supplied title if it fits the running head."
+      }
+    },
+    {
       "id": "continuation-rule",
       "type": "shape",
       "shape": "rect",
       "color": "rule",
       "box": {
         "x": 10,
-        "y": 53,
-        "w": 190,
+        "y": 65,
+        "w": 43,
         "h": 0.25
       },
       "intentionalGridBreak": "Use a print hairline thinner than one fine-grid step."
@@ -76,9 +99,9 @@
       "color": "ink",
       "box": {
         "x": 10,
-        "y": 66,
-        "w": 170,
-        "h": 214
+        "y": 76,
+        "w": 184,
+        "h": 197
       },
       "align": "left",
       "anchor": "top",
@@ -89,22 +112,74 @@
         "example": "Start with rehearsal before putting a camera in the water.",
         "caveat": "Continue in the original words at the selected reading size."
       }
+    },
+    {
+      "type": "text",
+      "id": "print-folio",
+      "beat": "deck-folio",
+      "role": "folio",
+      "color": "ink-muted",
+      "box": {
+        "x": 155,
+        "y": 280,
+        "w": 45,
+        "h": 7
+      },
+      "align": "right",
+      "anchor": "top",
+      "hideWhenEmpty": true,
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 4,
+        "placeholder": "Page number",
+        "example": "02 / 02",
+        "caveat": "Use the number of this sheet in the finished deck."
+      }
     }
   ],
   "axes": {
     "arrangements": [
       {
         "id": "narrow-measure",
-        "name": "A shorter line",
-        "why": "Use shorter lines for a note that needs an easier reading pace.",
+        "name": "A formal reading column",
+        "why": "Center the masthead on the whole sheet and give a short note balanced margins.",
         "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 10,
+              "y": 15,
+              "w": 190,
+              "h": 8
+            },
+            "align": "center"
+          },
+          {
+            "id": "running-head",
+            "box": {
+              "x": 10,
+              "y": 28,
+              "w": 190,
+              "h": 28
+            },
+            "align": "center"
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 83,
+              "y": 65,
+              "w": 44,
+              "h": 0.25
+            }
+          },
           {
             "id": "additional-writing",
             "box": {
-              "x": 10,
-              "y": 66,
-              "w": 141,
-              "h": 214
+              "x": 38,
+              "y": 80,
+              "w": 134,
+              "h": 193
             }
           }
         ]
@@ -112,55 +187,91 @@
       {
         "id": "right-measure",
         "name": "A second reading edge",
-        "why": "Start the note at the second column when the preceding sheet turns inward.",
+        "why": "Follow an inward turn on the lead sheet with a reading column that starts on the second grid line.",
         "layers": [
           {
             "id": "additional-writing",
             "box": {
               "x": 59,
-              "y": 66,
+              "y": 79,
               "w": 141,
-              "h": 214
+              "h": 194
             }
           }
         ]
       },
       {
         "id": "full-measure",
-        "name": "Room for more writing",
-        "why": "Use the full margin span for a longer passage.",
-        "layers": [
-          {
-            "id": "additional-writing",
-            "box": {
-              "x": 10,
-              "y": 66,
-              "w": 190,
-              "h": 218
-            }
-          }
-        ]
-      },
-      {
-        "id": "high-start",
-        "name": "Close to the heading",
-        "why": "Begin the continuation sooner when a longer passage should stay in one field.",
+        "name": "The rule at the foot",
+        "why": "Set a compact masthead above the full paper measure, then close a long passage above the ruled footer.",
         "layers": [
           {
             "id": "continuation-heading",
             "box": {
               "x": 10,
-              "y": 12,
+              "y": 10,
               "w": 190,
-              "h": 27
+              "h": 6
+            }
+          },
+          {
+            "id": "running-head",
+            "box": {
+              "x": 10,
+              "y": 18,
+              "w": 190,
+              "h": 25
+            }
+          },
+          {
+            "id": "additional-writing",
+            "box": {
+              "x": 10,
+              "y": 47,
+              "w": 190,
+              "h": 226
             }
           },
           {
             "id": "continuation-rule",
             "box": {
               "x": 10,
-              "y": 45,
+              "y": 275,
               "w": 190,
+              "h": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "high-start",
+        "name": "An early reading edge",
+        "why": "Start the header and body higher so a longer passage can stay together.",
+        "layers": [
+          {
+            "id": "continuation-heading",
+            "box": {
+              "x": 10,
+              "y": 10,
+              "w": 190,
+              "h": 8
+            }
+          },
+          {
+            "id": "running-head",
+            "box": {
+              "x": 10,
+              "y": 22,
+              "w": 190,
+              "h": 28
+            }
+          },
+          {
+            "id": "continuation-rule",
+            "box": {
+              "x": 10,
+              "y": 54,
+              "w": 43,
               "h": 0.25
             }
           },
@@ -168,9 +279,9 @@
             "id": "additional-writing",
             "box": {
               "x": 10,
-              "y": 57,
-              "w": 183,
-              "h": 225
+              "y": 63,
+              "w": 184,
+              "h": 210
             }
           }
         ]
@@ -178,24 +289,15 @@
       {
         "id": "quiet-start",
         "name": "A longer pause",
-        "why": "Give the carried note a separate reading step below the heading.",
+        "why": "Leave open paper below the project title before a shorter continuation.",
         "layers": [
-          {
-            "id": "continuation-rule",
-            "box": {
-              "x": 10,
-              "y": 61,
-              "w": 190,
-              "h": 0.25
-            }
-          },
           {
             "id": "additional-writing",
             "box": {
               "x": 10,
-              "y": 81,
-              "w": 170,
-              "h": 199
+              "y": 99,
+              "w": 177,
+              "h": 174
             }
           }
         ]
@@ -203,41 +305,50 @@
       {
         "id": "open-inner-edge",
         "name": "An open inner margin",
-        "why": "Move the reading field inward and keep a clear edge for a bound handout.",
+        "why": "Stand the title and body on the second reading edge and leave an open margin beside the upright.",
         "layers": [
           {
             "id": "continuation-heading",
             "box": {
-              "x": 22,
-              "y": 16,
-              "w": 178,
+              "x": 45,
+              "y": 15,
+              "w": 155,
+              "h": 8
+            }
+          },
+          {
+            "id": "running-head",
+            "box": {
+              "x": 45,
+              "y": 28,
+              "w": 155,
               "h": 28
             }
           },
           {
             "id": "continuation-rule",
             "box": {
-              "x": 22,
-              "y": 53,
-              "w": 178,
-              "h": 0.25
+              "x": 17,
+              "y": 76,
+              "w": 0.25,
+              "h": 72
             }
           },
           {
             "id": "additional-writing",
             "box": {
-              "x": 22,
-              "y": 66,
-              "w": 171,
-              "h": 214
+              "x": 45,
+              "y": 76,
+              "w": 155,
+              "h": 197
             }
           }
         ]
       },
       {
         "id": "lower-collection",
-        "name": "A low heading",
-        "why": "Give a short continuation the extra white space of a separate sheet.",
+        "name": "An open top margin",
+        "why": "Let a short continuation begin lower on the sheet, with the project title and passage still on the same edge.",
         "layers": [
           {
             "id": "continuation-heading",
@@ -245,6 +356,15 @@
               "x": 10,
               "y": 40,
               "w": 190,
+              "h": 8
+            }
+          },
+          {
+            "id": "running-head",
+            "box": {
+              "x": 10,
+              "y": 52,
+              "w": 190,
               "h": 28
             }
           },
@@ -252,8 +372,8 @@
             "id": "continuation-rule",
             "box": {
               "x": 10,
-              "y": 81,
-              "w": 190,
+              "y": 89,
+              "w": 43,
               "h": 0.25
             }
           },
@@ -261,9 +381,9 @@
             "id": "additional-writing",
             "box": {
               "x": 10,
-              "y": 94,
-              "w": 170,
-              "h": 186
+              "y": 102,
+              "w": 181,
+              "h": 171
             }
           }
         ]
@@ -271,14 +391,24 @@
       {
         "id": "edge-heading",
         "name": "A right-hand heading",
-        "why": "Mark the continuation at the outside edge, then give the note a shorter, inward measure.",
+        "why": "Face the masthead and short reading column toward the same outside edge.",
         "layers": [
           {
             "id": "continuation-heading",
             "box": {
-              "x": 59,
-              "y": 18,
-              "w": 141,
+              "x": 10,
+              "y": 15,
+              "w": 190,
+              "h": 8
+            },
+            "align": "right"
+          },
+          {
+            "id": "running-head",
+            "box": {
+              "x": 10,
+              "y": 28,
+              "w": 190,
               "h": 28
             },
             "align": "right"
@@ -286,9 +416,9 @@
           {
             "id": "continuation-rule",
             "box": {
-              "x": 108,
-              "y": 56,
-              "w": 92,
+              "x": 157,
+              "y": 65,
+              "w": 43,
               "h": 0.25
             }
           },
@@ -296,9 +426,9 @@
             "id": "additional-writing",
             "box": {
               "x": 59,
-              "y": 80,
+              "y": 75,
               "w": 141,
-              "h": 204
+              "h": 198
             }
           }
         ]
@@ -306,29 +436,20 @@
       {
         "id": "compact-note",
         "name": "A compact reading field",
-        "why": "Give a short continuation a narrow first column so a long letter-like line never obscures the next step.",
+        "why": "Keep a short note close to the inside edge and leave a large open margin beside it.",
         "layers": [
-          {
-            "id": "continuation-rule",
-            "box": {
-              "x": 10,
-              "y": 55,
-              "w": 92,
-              "h": 0.25
-            }
-          },
           {
             "id": "additional-writing",
             "box": {
               "x": 10,
-              "y": 72,
+              "y": 84,
               "w": 121,
-              "h": 213
+              "h": 189
             }
           }
         ]
       }
     ],
-    "rule": "Move a real reading field to give the supplied writing or picture the right amount of room."
+    "rule": "Keep the title, label and numbered footer easy to find. Change the body measure and the pause above it to suit the remaining writing."
   }
 }
