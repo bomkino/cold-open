@@ -117,9 +117,16 @@
   "one-sheet-letter-continuation": {
     "sample": "the-pool-at-six",
     "copy": {
+      "running-head": {
+        "block": "cover",
+        "text": "The Pool at Six"
+      },
       "additional-writing": {
         "block": "synopsis-long",
         "text": "Mara arrives to clean Brookstep Pool for the last time and finds her brother Ludo waiting in the dark. She kept postponing his swimming lesson through school, a bad winter, and thirty years of shifts. When Ludo dives into the deep end, she realizes he learned without her. The lesson he came for is hers. A guard doing the final count and a locksmith waiting outside become the first witnesses to an unplanned morning swim. At six Mara shuts the pump off herself. Outside, the four of them wait for the first bus with wet hair."
+      },
+      "print-folio": {
+        "text": "02 / 02"
       }
     }
   }

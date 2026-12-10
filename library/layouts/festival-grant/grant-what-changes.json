@@ -6,7 +6,7 @@
   "purpose": "Give a panel the starting point and the practical change funding would make.",
   "rationale": {
     "beat": "Place one concrete thing already in hand alongside the work still to be paid for and what finishing it would make possible.",
-    "why_this_composition": "Give work in hand and work if funded parallel labels and a shared reading start. The current item is named at full weight beside the longer outcome.",
+    "why_this_composition": "Name the work already in hand at full weight. Restart on the same reading edge below it for the result the grant would make possible.",
     "use_when": "The grant asks how its money moves the project from its current stage to a specific next stage.",
     "avoid_when": "A grant with its own ordered form needs to keep that order. In-kind conversations and hoped-for access need wording that records where they really stand.",
     "pairs_with": [
@@ -26,7 +26,7 @@
     "milestone",
     "readiness"
   ],
-  "soul": "The revised script and the camera plan a rehearsal would earn register as two visible stages of the same film.",
+  "soul": "Two words name a script the reviewer could ask to see. The longer conditional field names the test that still needs support.",
   "layers": [
     {
       "type": "text",
@@ -35,9 +35,9 @@
       "role": "caption",
       "color": "ink",
       "box": {
-        "x": 24,
-        "y": 15,
-        "w": 128,
+        "x": 8,
+        "y": 10,
+        "w": 108,
         "h": 9
       },
       "align": "left",
@@ -59,9 +59,9 @@
       "align": "left",
       "anchor": "top",
       "box": {
-        "x": 24,
-        "y": 31,
-        "w": 44,
+        "x": 8,
+        "y": 24,
+        "w": 62,
         "h": 8
       },
       "teaching": {
@@ -76,13 +76,13 @@
       "type": "text",
       "id": "work-in-hand",
       "beat": "grant-evidence",
-      "role": "title",
+      "role": "display",
       "color": "ink",
       "box": {
-        "x": 24,
-        "y": 43,
-        "w": 46,
-        "h": 32
+        "x": 8,
+        "y": 33,
+        "w": 172,
+        "h": 21
       },
       "align": "left",
       "anchor": "top",
@@ -98,13 +98,14 @@
       "type": "shape",
       "id": "baseline-rule",
       "box": {
-        "x": 75,
-        "y": 31,
-        "w": 1,
-        "h": 26
+        "x": 8,
+        "y": 58,
+        "w": 121,
+        "h": 0.3
       },
       "shape": "rect",
-      "color": "rule"
+      "color": "rule",
+      "intentionalGridBreak": "The three-pixel line marks the change of status without becoming a third field."
     },
     {
       "type": "text",
@@ -115,9 +116,9 @@
       "align": "left",
       "anchor": "top",
       "box": {
-        "x": 84,
-        "y": 31,
-        "w": 96,
+        "x": 8,
+        "y": 65,
+        "w": 106,
         "h": 8
       },
       "teaching": {
@@ -135,10 +136,10 @@
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 84,
-        "y": 43,
-        "w": 88,
-        "h": 58
+        "x": 8,
+        "y": 75,
+        "w": 116,
+        "h": 28
       },
       "align": "left",
       "anchor": "top",
@@ -146,579 +147,499 @@
         "minWords": 1,
         "maxWords": 91,
         "placeholder": "Say what the money pays for and name the result a reviewer could check.",
-        "example": "The funded rehearsal would give the crew\na locked camera plan and a practical run\nof the twelve-minute sequence.",
+        "example": "The funded rehearsal would give the crew a locked camera plan\nand a practical run of the twelve-minute sequence.",
         "caveat": "State the outcome as funded work and use a concrete result the project can deliver."
       }
     }
   ],
   "axes": {
-    "rule": "Keep the baseline and the funded result as two readable states. Use the mark at their meeting point.",
+    "rule": "Keep work in hand legible before reading what funding would make possible. The shared edge joins their reading order.",
     "arrangements": [
       {
         "id": "baseline-up-top",
-        "name": "Work in hand above the outcome",
-        "why": "Name the current item first and bring the outcome close below on the same reading edge.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 19,
-              "y": 10,
-              "w": 146,
-              "h": 9
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "baseline-label",
-            "box": {
-              "x": 19,
-              "y": 24,
-              "w": 91,
-              "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "work-in-hand",
-            "box": {
-              "x": 19,
-              "y": 34,
-              "w": 105,
-              "h": 14
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "baseline-rule",
-            "box": {
-              "x": 19,
-              "y": 50,
-              "w": 15,
-              "h": 1
-            }
-          },
-          {
-            "id": "grant-result-label",
-            "box": {
-              "x": 19,
-              "y": 56,
-              "w": 95,
-              "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 19,
-              "y": 67,
-              "w": 96,
-              "h": 36
-            },
-            "align": "left",
-            "anchor": "top"
-          }
-        ]
-      },
-      {
-        "id": "result-steps-forward",
-        "name": "Ready beside proposed",
-        "why": "Give the existing item and the proposed progress the same top line across a short boundary.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 11,
-              "y": 20,
-              "w": 145,
-              "h": 9
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "baseline-label",
-            "box": {
-              "x": 11,
-              "y": 35,
-              "w": 55,
-              "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "work-in-hand",
-            "box": {
-              "x": 11,
-              "y": 46,
-              "w": 54,
-              "h": 35
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "baseline-rule",
-            "box": {
-              "x": 70,
-              "y": 35,
-              "w": 1,
-              "h": 31
-            }
-          },
-          {
-            "id": "grant-result-label",
-            "box": {
-              "x": 78,
-              "y": 35,
-              "w": 101,
-              "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 78,
-              "y": 46,
-              "w": 96,
-              "h": 56
-            },
-            "align": "left",
-            "anchor": "top"
-          }
-        ]
-      },
-      {
-        "id": "question-and-result",
-        "name": "The outcome beside the script",
-        "why": "Keep the funded result prominent and give the existing work its own equally clear start opposite.",
-        "layers": [
-          {
-            "id": "page-heading",
-            "box": {
-              "x": 20,
-              "y": 9,
-              "w": 147,
-              "h": 9
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "baseline-label",
-            "box": {
-              "x": 126,
-              "y": 28,
-              "w": 56,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "work-in-hand",
-            "box": {
-              "x": 126,
-              "y": 40,
-              "w": 56,
-              "h": 43
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "baseline-rule",
-            "box": {
-              "x": 120,
-              "y": 28,
-              "w": 1,
-              "h": 39
-            }
-          },
-          {
-            "id": "grant-result-label",
-            "box": {
-              "x": 20,
-              "y": 28,
-              "w": 96,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 20,
-              "y": 40,
-              "w": 94,
-              "h": 61
-            },
-            "align": "left",
-            "anchor": "top"
-          }
-        ]
-      },
-      {
-        "id": "baseline-quiet",
-        "name": "Two states above and below",
-        "why": "Give the result the upper reading field while keeping work in hand close enough to compare.",
+        "name": "Early transition to the funded work",
+        "why": "Keep the top short so the funded work can take the longest reading field.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
               "x": 8,
               "y": 8,
-              "w": 156,
+              "w": 118,
               "h": 9
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           },
           {
             "id": "baseline-label",
             "box": {
               "x": 8,
-              "y": 69,
-              "w": 93,
+              "y": 18,
+              "w": 68,
               "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           },
           {
             "id": "work-in-hand",
             "box": {
               "x": 8,
-              "y": 79,
-              "w": 115,
-              "h": 23
-            },
-            "align": "left",
-            "anchor": "top"
+              "y": 26,
+              "w": 174,
+              "h": 18
+            }
           },
           {
             "id": "baseline-rule",
             "box": {
               "x": 8,
-              "y": 66,
-              "w": 15,
-              "h": 1
+              "y": 46,
+              "w": 127,
+              "h": 0.3
             }
           },
           {
             "id": "grant-result-label",
             "box": {
               "x": 8,
-              "y": 22,
-              "w": 120,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
+              "y": 53,
+              "w": 105,
+              "h": 7
+            }
           },
           {
             "id": "main-copy",
             "box": {
               "x": 8,
-              "y": 33,
-              "w": 109,
+              "y": 63,
+              "w": 127,
+              "h": 41
+            }
+          }
+        ]
+      },
+      {
+        "id": "result-steps-forward",
+        "name": "The result gets the longer line",
+        "why": "Give the grant condition and its consequence a broad low field for a longer application answer.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 153,
+              "h": 9
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 74,
+              "h": 8
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 8,
+              "y": 37,
+              "w": 155,
+              "h": 17
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 167,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 8,
+              "y": 65,
+              "w": 95,
+              "h": 7
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 74,
+              "w": 169,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "question-and-result",
+        "name": "A short turn between two states",
+        "why": "Set the states at one inset and keep the measure short when the planned action is concise.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 31,
+              "y": 10,
+              "w": 129,
+              "h": 9
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 31,
+              "y": 27,
+              "w": 87,
+              "h": 7
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 31,
+              "y": 36,
+              "w": 142,
+              "h": 17
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 31,
+              "y": 57,
+              "w": 29,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 31,
+              "y": 63,
+              "w": 115,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 31,
+              "y": 74,
+              "w": 113,
               "h": 31
-            },
-            "align": "left",
-            "anchor": "top"
+            }
+          }
+        ]
+      },
+      {
+        "id": "baseline-quiet",
+        "name": "Two states low on the page",
+        "why": "Use a lower reading start when neighboring pages carry more activity at the top.",
+        "layers": [
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 14,
+              "w": 138,
+              "h": 9
+            }
+          },
+          {
+            "id": "baseline-label",
+            "box": {
+              "x": 9,
+              "y": 43,
+              "w": 82,
+              "h": 7
+            }
+          },
+          {
+            "id": "work-in-hand",
+            "box": {
+              "x": 9,
+              "y": 52,
+              "w": 155,
+              "h": 16
+            }
+          },
+          {
+            "id": "baseline-rule",
+            "box": {
+              "x": 9,
+              "y": 70,
+              "w": 129,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "grant-result-label",
+            "box": {
+              "x": 9,
+              "y": 75,
+              "w": 124,
+              "h": 6
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 9,
+              "y": 82,
+              "w": 129,
+              "h": 24
+            }
           }
         ]
       },
       {
         "id": "offset-evidence",
-        "name": "A script with a production step beside it",
-        "why": "Set both headings and both values at the same heights. Leave the result enough width to read quickly.",
+        "name": "The same reading start on an inset",
+        "why": "Keep a long left margin while the written result and present work share an edge.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 32,
-              "y": 12,
-              "w": 145,
+              "x": 62,
+              "y": 10,
+              "w": 121,
               "h": 9
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           },
           {
             "id": "baseline-label",
             "box": {
-              "x": 32,
-              "y": 27,
-              "w": 45,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 62,
+              "y": 22,
+              "w": 75,
+              "h": 7
+            }
           },
           {
             "id": "work-in-hand",
             "box": {
-              "x": 32,
-              "y": 38,
-              "w": 45,
-              "h": 31
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 62,
+              "y": 32,
+              "w": 120,
+              "h": 19
+            }
           },
           {
             "id": "baseline-rule",
             "box": {
-              "x": 82,
-              "y": 27,
-              "w": 1,
-              "h": 35
+              "x": 62,
+              "y": 55,
+              "w": 119,
+              "h": 0.3
             }
           },
           {
             "id": "grant-result-label",
             "box": {
-              "x": 91,
-              "y": 27,
-              "w": 92,
+              "x": 62,
+              "y": 61,
+              "w": 108,
               "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 91,
-              "y": 38,
-              "w": 90,
-              "h": 64
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 62,
+              "y": 71,
+              "w": 118,
+              "h": 33
+            }
           }
         ]
       },
       {
         "id": "close-to-the-ask",
-        "name": "Two states near the same line",
-        "why": "Keep the opening quiet and use the same start for the label and result on both sides.",
+        "name": "The funded result beside its label",
+        "why": "Carry the status label down the left edge and use the next column for a short proposed action.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 19,
-              "y": 26,
-              "w": 151,
+              "x": 23,
+              "y": 11,
+              "w": 128,
               "h": 9
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           },
           {
             "id": "baseline-label",
             "box": {
-              "x": 19,
-              "y": 41,
-              "w": 47,
+              "x": 23,
+              "y": 28,
+              "w": 86,
               "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           },
           {
             "id": "work-in-hand",
             "box": {
-              "x": 19,
-              "y": 51,
-              "w": 47,
-              "h": 32
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 23,
+              "y": 40,
+              "w": 157,
+              "h": 20
+            }
           },
           {
             "id": "baseline-rule",
             "box": {
-              "x": 72,
-              "y": 41,
-              "w": 1,
-              "h": 29
+              "x": 23,
+              "y": 65,
+              "w": 154,
+              "h": 0.3
             }
           },
           {
             "id": "grant-result-label",
             "box": {
-              "x": 79,
-              "y": 41,
-              "w": 98,
-              "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 23,
+              "y": 74,
+              "w": 32,
+              "h": 8
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 79,
-              "y": 51,
-              "w": 93,
-              "h": 53
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 64,
+              "y": 73,
+              "w": 115,
+              "h": 31
+            }
           }
         ]
       },
       {
         "id": "worked-stage-note",
-        "name": "A paired development entry",
-        "why": "Use an inset heading and give the physical script and rehearsal the same reading step.",
+        "name": "A paired application field",
+        "why": "Set an existing item alongside the related action when the reviewer needs to compare the two directly.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 33,
-              "y": 17,
-              "w": 143,
-              "h": 9
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 8,
+              "y": 14,
+              "w": 165,
+              "h": 8
+            }
           },
           {
             "id": "baseline-label",
             "box": {
-              "x": 33,
+              "x": 8,
               "y": 34,
-              "w": 46,
-              "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
+              "w": 76,
+              "h": 8
+            }
           },
           {
             "id": "work-in-hand",
             "box": {
-              "x": 33,
-              "y": 46,
-              "w": 46,
-              "h": 31
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 8,
+              "y": 45,
+              "w": 76,
+              "h": 36
+            }
           },
           {
             "id": "baseline-rule",
             "box": {
-              "x": 84,
+              "x": 90,
               "y": 34,
-              "w": 1,
-              "h": 31
+              "w": 0.3,
+              "h": 49
             }
           },
           {
             "id": "grant-result-label",
             "box": {
-              "x": 92,
+              "x": 99,
               "y": 34,
-              "w": 91,
-              "h": 7
-            },
-            "align": "left",
-            "anchor": "top"
+              "w": 83,
+              "h": 8
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 92,
-              "y": 46,
-              "w": 90,
-              "h": 56
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 99,
+              "y": 45,
+              "w": 83,
+              "h": 58
+            }
           }
         ]
       },
       {
         "id": "upcoming-work-near-ready-work",
-        "name": "One column for what changes",
-        "why": "Read the work in hand first and then follow the same line into the proposed work.",
+        "name": "Work and condition in a compact sequence",
+        "why": "Bring both states closer for a fast read while the fields keep the conditions distinct.",
         "layers": [
           {
             "id": "page-heading",
             "box": {
-              "x": 58,
-              "y": 9,
-              "w": 116,
+              "x": 35,
+              "y": 16,
+              "w": 137,
               "h": 9
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           },
           {
             "id": "baseline-label",
             "box": {
-              "x": 58,
-              "y": 23,
-              "w": 117,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 35,
+              "y": 29,
+              "w": 76,
+              "h": 7
+            }
           },
           {
             "id": "work-in-hand",
             "box": {
-              "x": 58,
-              "y": 34,
-              "w": 111,
-              "h": 15
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 35,
+              "y": 37,
+              "w": 143,
+              "h": 18
+            }
           },
           {
             "id": "baseline-rule",
             "box": {
-              "x": 58,
-              "y": 52,
-              "w": 15,
-              "h": 1
+              "x": 35,
+              "y": 56,
+              "w": 145,
+              "h": 0.3
             }
           },
           {
             "id": "grant-result-label",
             "box": {
-              "x": 58,
-              "y": 57,
-              "w": 111,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 35,
+              "y": 62,
+              "w": 116,
+              "h": 7
+            }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 58,
-              "y": 68,
-              "w": 111,
-              "h": 35
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 35,
+              "y": 72,
+              "w": 137,
+              "h": 32
+            }
           }
         ]
       }

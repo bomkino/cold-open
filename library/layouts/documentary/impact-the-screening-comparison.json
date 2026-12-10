@@ -1,0 +1,721 @@
+{
+  "id": "impact-the-screening-comparison",
+  "family": "documentary",
+  "name": "Impact · the screening comparison",
+  "beat": "impact",
+  "purpose": "Make a possible use of the film concrete for someone in the audience.",
+  "rationale": {
+    "beat": "The reader can picture who might use the film and what they could discuss there.",
+    "why_this_composition": "An inverse field holds the invitation or the complete impact passage. Separately supplied observations get three equal reading positions beside it.",
+    "use_when": "Use when the film has a clear audience who can put it to work.",
+    "avoid_when": "Avoid claiming changes in legislation, behavior or opinion before evidence exists.",
+    "pairs_with": [
+      "outreach-first-room",
+      "ask-with-room"
+    ],
+    "teaches": "Name the audience and a possible use. Keep observations in the words of the writer or the people they describe.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept",
+    "one-sheet"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "documentary",
+    "copy-gated"
+  ],
+  "soul": "A tentative screening gives people somewhere to put their own questions.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "screening-field",
+      "shape": "rect",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 108
+      },
+      "color": "ink"
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "subtitle",
+      "color": "paper",
+      "box": {
+        "x": 8,
+        "y": 8,
+        "w": 48,
+        "h": 12
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Impact",
+        "example": "After the screening",
+        "caveat": "Name the possible use or gathering."
+      }
+    },
+    {
+      "type": "text",
+      "id": "main-copy",
+      "beat": "impact",
+      "role": "body",
+      "color": "paper",
+      "box": {
+        "x": 8,
+        "y": 25,
+        "w": 48,
+        "h": 76
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 125,
+        "placeholder": "Name what a particular audience could use this film to discuss.",
+        "example": "A screening near a landing could give passengers a place to compare\n\nhow long they wait,\nwhich parts of the route they have to walk,\nand where they can find shelter.",
+        "caveat": "Keep a proposed use conditional and keep an unsplit passage together."
+      }
+    },
+    {
+      "type": "text",
+      "id": "observation-one",
+      "beat": "impact-observation-one",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 78,
+        "y": 35,
+        "w": 106,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Add the first supplied observation.",
+        "example": "how long they wait,",
+        "caveat": "Use the supplied words for one question people could discuss."
+      }
+    },
+    {
+      "type": "text",
+      "id": "observation-two",
+      "beat": "impact-observation-two",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 78,
+        "y": 59,
+        "w": 106,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Add the second supplied observation.",
+        "example": "which parts of the route they have to walk,",
+        "caveat": "Use the supplied words for a distinct question or consideration."
+      }
+    },
+    {
+      "type": "text",
+      "id": "observation-three",
+      "beat": "impact-observation-three",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 78,
+        "y": 83,
+        "w": 106,
+        "h": 17
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 18,
+        "placeholder": "Add the third supplied observation.",
+        "example": "and where they can find shelter.",
+        "caveat": "Use the supplied words and leave possible effects conditional."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "Keep unsplit impact copy in one reading field. Give separately supplied observations equal, ordered positions where they fit.",
+    "arrangements": [
+      {
+        "id": "reading-edge",
+        "name": "Open with the complete invitation",
+        "why": "Make the opening passage a wide reading. Set the optional observations below on one baseline.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 69
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 105,
+              "h": 10
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 174,
+              "h": 44
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 8,
+              "y": 77,
+              "w": 52,
+              "h": 24
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 70,
+              "y": 77,
+              "w": 52,
+              "h": 24
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 132,
+              "y": 77,
+              "w": 52,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "inset-page",
+        "name": "Inset the screening proposition",
+        "why": "Give the invitation its own depth. Leave a separate right-hand measure for each supplied observation.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 14,
+              "y": 10,
+              "w": 103,
+              "h": 88
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 22,
+              "y": 16,
+              "w": 87,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 22,
+              "y": 32,
+              "w": 87,
+              "h": 62
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 126,
+              "y": 42,
+              "w": 58,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 126,
+              "y": 64,
+              "w": 58,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 126,
+              "y": 86,
+              "w": 58,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "heading-rail",
+        "name": "Keep a longer passage on the left",
+        "why": "Use the full height for an intact passage. Stack any supplied observations in their order alongside it.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 122,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 107,
+              "h": 11
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 24,
+              "w": 105,
+              "h": 79
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 130,
+              "y": 34,
+              "w": 54,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 130,
+              "y": 60,
+              "w": 54,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 130,
+              "y": 86,
+              "w": 54,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "effect-at-the-entry",
+        "name": "Let the invitation sit above the details",
+        "why": "Lift one contained proposition into the upper field before giving the possible discussion three equal measures.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 25,
+              "y": 0,
+              "w": 143,
+              "h": 60
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 35,
+              "y": 8,
+              "w": 119,
+              "h": 8
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 35,
+              "y": 20,
+              "w": 121,
+              "h": 36
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 15,
+              "y": 68,
+              "w": 50,
+              "h": 32
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 71,
+              "y": 68,
+              "w": 50,
+              "h": 32
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 127,
+              "y": 68,
+              "w": 50,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "working-note-on-the-right",
+        "name": "Hold the invitation at the right",
+        "why": "Keep the supplied discussion beside a broad proposition and allow more space for the full passage.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 82,
+              "y": 0,
+              "w": 110,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 90,
+              "y": 9,
+              "w": 94,
+              "h": 12
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 90,
+              "y": 27,
+              "w": 94,
+              "h": 76
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 8,
+              "y": 39,
+              "w": 67,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 8,
+              "y": 62,
+              "w": 67,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 8,
+              "y": 85,
+              "w": 67,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "reading-from-the-outer-edge",
+        "name": "Keep the proposal in an inset column",
+        "why": "Leave paper on every side of the proposition and give each supplied note a separate reading position.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 10,
+              "y": 14,
+              "w": 72,
+              "h": 82
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 18,
+              "y": 18,
+              "w": 55,
+              "h": 13
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 18,
+              "y": 33,
+              "w": 56,
+              "h": 59
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 95,
+              "y": 43,
+              "w": 89,
+              "h": 19
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 95,
+              "y": 64,
+              "w": 89,
+              "h": 19
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 95,
+              "y": 85,
+              "w": 89,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "discussion-across-the-field",
+        "name": "Move the observations to the spare column",
+        "why": "Give a full proposal the broad upper field while preserving three compact measures beside it.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 134,
+              "h": 70
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 119,
+              "h": 11
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 117,
+              "h": 41
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 138,
+              "y": 36,
+              "w": 46,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 138,
+              "y": 61,
+              "w": 46,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 138,
+              "y": 86,
+              "w": 46,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "handoff-at-reading-edge",
+        "name": "Set the invitation against a wider edge",
+        "why": "Give the proposition a slightly wider inverse field. Carry the other readings down an open edge.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 77,
+              "h": 108
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 61,
+              "h": 14
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 61,
+              "h": 69
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 92,
+              "y": 42,
+              "w": 92,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 92,
+              "y": 64,
+              "w": 92,
+              "h": 20
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 92,
+              "y": 86,
+              "w": 92,
+              "h": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "proposition-after-the-pause",
+        "name": "Leave room around the opening text",
+        "why": "Keep the invitation in a low wide inset and bring the compact observations into a parallel column.",
+        "layers": [
+          {
+            "id": "screening-field",
+            "box": {
+              "x": 18,
+              "y": 21,
+              "w": 106,
+              "h": 87
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 26,
+              "y": 25,
+              "w": 90,
+              "h": 11
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 26,
+              "y": 37,
+              "w": 90,
+              "h": 66
+            }
+          },
+          {
+            "id": "observation-one",
+            "box": {
+              "x": 134,
+              "y": 48,
+              "w": 50,
+              "h": 18
+            }
+          },
+          {
+            "id": "observation-two",
+            "box": {
+              "x": 134,
+              "y": 67,
+              "w": 50,
+              "h": 18
+            }
+          },
+          {
+            "id": "observation-three",
+            "box": {
+              "x": 134,
+              "y": 86,
+              "w": 50,
+              "h": 18
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -386,6 +386,89 @@ test('Dance Film opens on a camera rule and movement, adding sound and rehearsal
   checkCopy(proposed, fullerSource);
 });
 
+test('a separate invitation and next action get their own reading positions when supplied', () => {
+  const writing = [
+    'Title: The Last Length',
+    'Audience: For people who learned to swim in a public pool and the people who kept it open for them.',
+    'Ask: We are looking for a short film producer and one pool with an uninterrupted morning of access.',
+  ];
+  const additions = [
+    'First invitation: Local swimming clubs and public pool staff are the first groups we would invite.',
+    'Next action: The next step is a timed rehearsal on the deck with the four performers.',
+  ];
+  const answers = { ...defaults, deckType: 'lookbook' as const };
+  const options = { recipe: recipe(answers.deckType), pictureBudget: 0 };
+  const plain = copyIn(writing.join('\n\n')).blocks;
+  const plainPlan = planDeck(answers, plain, bank, options);
+  assert.ok(plainPlan.pages.every(({ masterId }) => masterId !== 'audience-first-invitation' && masterId !== 'ask-morning-and-rehearsal'));
+  checkCopy(plainPlan, plain);
+  const complete = copyIn([...writing,...additions].join('\n\n')).blocks;
+  const plan = planDeck(answers, complete, bank, options);
+  const audience = plan.pages.find(({ beat }) => beat === 'audience');
+  const ask = plan.pages.find(({ beat }) => beat === 'ask');
+  assert.equal(audience?.masterId,'audience-first-invitation');
+  assert.equal(audience?.copy['first-invitation'].text,'Local swimming clubs and public pool staff are the first groups we would invite.');
+  assert.equal(ask?.masterId,'ask-morning-and-rehearsal');
+  assert.equal(ask?.copy['next-action'].text,'The next step is a timed rehearsal on the deck with the four performers.');
+  checkCopy(plan, complete);
+});
+
+test('working notes can carry a separate supplied edit without requiring a prompt', () => {
+  const writing = 'Title: Before the Doors Open\n\nOther notes: maybe begin with the lost and found laid out like evidence.';
+  const answers = { ...defaults, deckType: 'lookbook' as const };
+  const options = { recipe: recipe(answers.deckType), pictureBudget: 0 };
+  const original = copyIn(writing).blocks;
+  const originalPlan = planDeck(answers, original, bank, options);
+  assert.ok(originalPlan.pages.every(({ copy }) => !Object.hasOwn(copy, 'notes-action')));
+  checkCopy(originalPlan, original);
+  const complete = copyIn(`${writing}\n\nNext edit: Keep the sock in the opening.`).blocks;
+  const plan = planDeck(answers, complete, bank, options);
+  const note = plan.pages.find(({ beat }) => beat === 'other-notes');
+  assert.equal(note?.masterId,'notes-for-the-maker');
+  assert.equal(note?.copy['notes-action'].text,'Keep the sock in the opening.');
+  checkCopy(plan, complete);
+});
+
+test('an impact comparison and a budget condition keep their own supplied fields', () => {
+  const source = copyIn([
+    'Title: At the Landing',
+    'Impact: A screening near a landing could give passengers a place to compare',
+    'First impact observation: how long they wait,',
+    'Second impact observation: which parts of the route they have to walk,',
+    'Third impact observation: and where they can find shelter.',
+    'Working band: Test the microbudget estimate against an uninterrupted morning at the pool.',
+    'Budget driver: Second session',
+    'Budget: If a supervised rehearsal or water work needs a second session, revisit the working band before quoting it.',
+  ].join('\n\n')).blocks;
+  const answers = { ...defaults, deckType: 'documentary' as const };
+  const plan = planDeck(answers, source, bank, { recipe: recipe(answers.deckType), pictureBudget: 0 });
+  const impact = plan.pages.find(({ beat }) => beat === 'impact');
+  const budget = plan.pages.find(({ beat }) => beat === 'budget');
+  assert.equal(impact?.masterId, 'impact-the-screening-comparison');
+  assert.deepEqual(['one','two','three'].map((order) => impact?.copy[`observation-${order}`].text), [
+    'how long they wait,', 'which parts of the route they have to walk,', 'and where they can find shelter.',
+  ]);
+  assert.equal(budget?.masterId, 'budget-the-second-session');
+  assert.equal(budget?.copy['budget-driver'].text, 'Second session');
+  assert.match(budget?.copy['main-copy'].text ?? '', /revisit the working band/);
+  checkCopy(plan, source);
+});
+
+
+test('plain impact and budget passages use continuous reading pages', () => {
+  const blocks = copyIn([
+    'Title: At the Landing',
+    'Impact: Passengers should be able to compare how they get home.',
+    'Budget: Allow for an uninterrupted morning of access.',
+  ].join('\n\n')).blocks;
+  const answers = { ...defaults, deckType: 'documentary' as const };
+  const options = { recipe: recipe(answers.deckType), pictureBudget: 0 };
+  const plan = planDeck(answers, blocks, bank, options);
+  assert.equal(plan.pages.find(({ beat }) => beat === 'impact')?.masterId, 'impact-next-person');
+  assert.notEqual(plan.pages.find(({ beat }) => beat === 'budget')?.masterId, 'budget-the-second-session');
+  checkCopy(plan, blocks);
+});
+
 function checkCopy(plan: DeckPlan, blocks: readonly PlanBlock[]) {
   for (const block of blocks) {
     const labeled = block.label ? `${block.label}\n${block.text}` : block.text;

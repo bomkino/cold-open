@@ -1,0 +1,429 @@
+{
+  "id": "audience-first-invitation",
+  "family": "facts-ask",
+  "name": "The first invitation",
+  "beat": "audience",
+  "purpose": "Put the experience the audience recognizes ahead of the people who can receive the first invitation.",
+  "rationale": {
+    "beat": "The reader understands why these people might respond and how the film would reach them first.",
+    "why_this_composition": "Large type holds the recognizable experience. A lower field carries the first invitation at a different scale.",
+    "use_when": "The writing names a shared experience and a separate group the filmmaker would invite.",
+    "avoid_when": "Use Audience in context for a single paragraph or an invitation the filmmaker has yet to specify.",
+    "pairs_with": [
+      "audience-next-to-story",
+      "ask-with-room"
+    ],
+    "teaches": "Name the experience before naming the group. Keep planned outreach in the conditional wording you can support.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask",
+    "copy-gated"
+  ],
+  "soul": "The experience has the length of a memory. The invitation brings it back to the people who can act.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "invitation-field",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 98,
+        "y": 64,
+        "w": 94,
+        "h": 44
+      },
+      "opacity": 1
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 8,
+        "y": 7,
+        "w": 76,
+        "h": 7
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "Audience",
+        "example": "Audience",
+        "caveat": "Name the beat in a short heading."
+      }
+    },
+    {
+      "type": "text",
+      "id": "shared-experience",
+      "beat": "audience",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 8,
+        "y": 24,
+        "w": 130,
+        "h": 33
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 27,
+        "placeholder": "Name the experience they share.",
+        "example": "For people who learned to swim in a public pool and the people who kept it open for them.",
+        "caveat": "Describe something the audience can recognize in its own life."
+      }
+    },
+    {
+      "type": "text",
+      "id": "first-invitation",
+      "beat": "audience-first-invitation",
+      "role": "body",
+      "color": "accent-ink",
+      "box": {
+        "x": 108,
+        "y": 76,
+        "w": 75,
+        "h": 26
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 37,
+        "placeholder": "Name the first group you would invite.",
+        "example": "Local swimming clubs and public pool staff are the first groups we would invite.",
+        "caveat": "Keep the planned invitation in the conditional tense."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "The two supplied passages keep their sequence. Each arrangement changes how the second line meets the first.",
+    "arrangements": [
+      {
+        "id": "take-the-far-side",
+        "name": "The invitation on the far side",
+        "why": "Read a narrower description, then meet the invitation across a generous opening.",
+        "layers": [
+          {
+            "id": "invitation-field",
+            "box": {
+              "x": 113,
+              "y": 32,
+              "w": 79,
+              "h": 60
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 68,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-experience",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 96,
+              "h": 45
+            }
+          },
+          {
+            "id": "first-invitation",
+            "box": {
+              "x": 121,
+              "y": 54,
+              "w": 62,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "follow-the-bottom-edge",
+        "name": "The invitation below the full line",
+        "why": "Give a long audience description a wide field before the invitation takes the bottom edge.",
+        "layers": [
+          {
+            "id": "invitation-field",
+            "box": {
+              "x": 0,
+              "y": 73,
+              "w": 192,
+              "h": 35
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 87,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-experience",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 160,
+              "h": 36
+            }
+          },
+          {
+            "id": "first-invitation",
+            "box": {
+              "x": 34,
+              "y": 80,
+              "w": 116,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "return-to-the-left",
+        "name": "The invitation returns to the left",
+        "why": "Read the shared experience higher on the right before the invitation crosses back to the entry side.",
+        "layers": [
+          {
+            "id": "invitation-field",
+            "box": {
+              "x": 0,
+              "y": 60,
+              "w": 104,
+              "h": 48
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 84,
+              "y": 8,
+              "w": 93,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-experience",
+            "box": {
+              "x": 77,
+              "y": 21,
+              "w": 103,
+              "h": 35
+            }
+          },
+          {
+            "id": "first-invitation",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 86,
+              "h": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "envelope-at-the-foot",
+        "name": "The invitation set at the margin",
+        "why": "Give a short invitation a compact place after a long description of the reader.",
+        "layers": [
+          {
+            "id": "invitation-field",
+            "box": {
+              "x": 117,
+              "y": 68,
+              "w": 75,
+              "h": 39
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 78,
+              "h": 7
+            }
+          },
+          {
+            "id": "shared-experience",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 162,
+              "h": 35
+            }
+          },
+          {
+            "id": "first-invitation",
+            "box": {
+              "x": 126,
+              "y": 77,
+              "w": 57,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "practical-field",
+        "name": "The invitation on one working edge",
+        "why": "Keep both passages near the same visual line when the filmmaker has a precise contact plan.",
+        "layers": [
+          {
+            "id": "invitation-field",
+            "box": {
+              "x": 0,
+              "y": 59,
+              "w": 149,
+              "h": 49
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 7,
+              "w": 70,
+              "h": 8
+            }
+          },
+          {
+            "id": "shared-experience",
+            "box": {
+              "x": 8,
+              "y": 22,
+              "w": 139,
+              "h": 33
+            }
+          },
+          {
+            "id": "first-invitation",
+            "box": {
+              "x": 8,
+              "y": 76,
+              "w": 121,
+              "h": 26
+            }
+          }
+        ]
+      },
+      {
+        "id": "raised-corner",
+        "name": "The invitation lifted in the corner",
+        "why": "A lower description meets the earlier address when the group matters as soon as the page opens.",
+        "layers": [
+          {
+            "id": "invitation-field",
+            "box": {
+              "x": 110,
+              "y": 0,
+              "w": 82,
+              "h": 59
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 73,
+              "h": 9
+            }
+          },
+          {
+            "id": "shared-experience",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 95,
+              "h": 49
+            }
+          },
+          {
+            "id": "first-invitation",
+            "box": {
+              "x": 118,
+              "y": 18,
+              "w": 65,
+              "h": 33
+            }
+          }
+        ]
+      },
+      {
+        "id": "held-in-the-middle",
+        "name": "The invitation after the center",
+        "why": "Set the experience in a more open center and the practical plan on a broad inset field.",
+        "layers": [
+          {
+            "id": "invitation-field",
+            "box": {
+              "x": 33,
+              "y": 69,
+              "w": 128,
+              "h": 37
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 33,
+              "y": 9,
+              "w": 90,
+              "h": 7
+            }
+          },
+          {
+            "id": "shared-experience",
+            "box": {
+              "x": 33,
+              "y": 26,
+              "w": 126,
+              "h": 35
+            }
+          },
+          {
+            "id": "first-invitation",
+            "box": {
+              "x": 43,
+              "y": 78,
+              "w": 109,
+              "h": 22
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

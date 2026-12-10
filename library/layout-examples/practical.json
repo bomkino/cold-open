@@ -41,7 +41,11 @@
       },
       "main-copy": {
         "block": "raw-access",
-        "text": "The operator is provisionally open to filming\nthe crossing, pending cabin layout.\n\nOte, Vela, Ari and Nevin each choose\nwhich parts we can see."
+        "text": "The operator is provisionally open to filming\nthe crossing, pending cabin layout."
+      },
+      "participant-boundary": {
+        "block": "raw-access",
+        "text": "Ote, Vela, Ari and Nevin each choose\nwhich parts we can see."
       },
       "access-limit": {
         "block": "raw-access-limits",
@@ -377,7 +381,7 @@
       },
       "main-copy": {
         "block": "grant",
-        "text": "The funded rehearsal would give the crew\na locked camera plan and a practical run\nof the twelve-minute sequence."
+        "text": "The funded rehearsal would give the crew a locked camera plan\nand a practical run of the twelve-minute sequence."
       }
     }
   },
@@ -586,7 +590,44 @@
       }
     },
     "pictures": {
-      "context": "next-tide-mood-pole-b-place"
+      "context": "tide-witness-from-the-bench"
+    }
+  },
+  "impact-the-screening-comparison": {
+    "sample": "the-tide-has-a-timetable",
+    "copy": {
+      "page-heading": {
+        "text": "After the screening"
+      },
+      "main-copy": {
+        "text": "A screening near a landing could give passengers a place to compare"
+      },
+      "observation-one": {
+        "text": "how long they wait,"
+      },
+      "observation-two": {
+        "text": "which parts of the route they have to walk,"
+      },
+      "observation-three": {
+        "text": "and where they can find shelter."
+      }
+    }
+  },
+  "budget-the-second-session": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "page-heading": {
+        "text": "Working estimate"
+      },
+      "estimate-basis": {
+        "text": "Test the microbudget estimate against one uninterrupted morning at the pool."
+      },
+      "budget-driver": {
+        "text": "Second session"
+      },
+      "main-copy": {
+        "text": "If a supervised rehearsal or water work needs a second session, revisit the working band before quoting it."
+      }
     }
   }
 }

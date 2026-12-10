@@ -1,19 +1,19 @@
 {
   "id": "series-engine-different-outcomes",
   "family": "series",
-  "name": "One rule, different outcomes",
+  "name": "One rule, two beginnings",
   "beat": "series-engine",
-  "purpose": "Test the engine against concrete examples of how episodes can differ.",
+  "purpose": "Show the procedure that returns each episode beside two situations that can set it in motion.",
   "rationale": {
-    "beat": "The same on-screen rule can produce sharply different incidents.",
-    "why_this_composition": "The recurring premise opens in a short field, with the two cases beginning alongside its consequence so the reader can apply the rule to both.",
-    "use_when": "Use with a written engine and at least two concrete story examples that use it.",
-    "avoid_when": "For a single demonstration, use the pilot and leave the series claim on its own page.",
+    "beat": "A recurring procedure gives different episode premises a common starting point.",
+    "why_this_composition": "Give the shared rule one band across the top, then let two episode openings begin on the same line beneath it.",
+    "use_when": "Use when the writer has a recurring rule and two supplied episode beginnings.",
+    "avoid_when": "Use the pilot page to trace one episode through its final choice.",
     "pairs_with": [
       "series-engine-turn",
       "series-episode-ledger"
     ],
-    "teaches": "Name the conditions that recur, then give two cases with visibly different problems.",
+    "teaches": "State what comes back each episode, then show the distinct situations that set it in motion.",
     "precedent": [
       "FD-05",
       "FD-11"
@@ -30,17 +30,17 @@
     "series",
     "series-engine"
   ],
-  "soul": "The rule enters once, then two very different requests meet it on the same reading edge.",
+  "soul": "Two different requests can arrive at the same counter.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
       "id": "rule-field",
       "box": {
-        "x": 8,
-        "y": 8,
-        "w": 110,
-        "h": 47
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 50
       },
       "shape": "rect",
       "color": "accent"
@@ -52,145 +52,92 @@
       "role": "subtitle",
       "color": "accent-ink",
       "box": {
-        "x": 14,
-        "y": 10,
-        "w": 98,
-        "h": 43
+        "x": 8,
+        "y": 9,
+        "w": 144,
+        "h": 38
       },
       "align": "left",
       "anchor": "center",
       "teaching": {
         "minWords": 1,
         "maxWords": 85,
-        "placeholder": "Explain the series rule in one paragraph, including what varies from episode to episode.",
+        "placeholder": "Explain the procedure that returns each episode.",
         "example": "An applicant walks in with one plain request. Nell follows it to the shelf where two departments left each other contradictory instructions. The staff has until closing to get a result somebody can sign for. People in the line remember the city better than the records do, so the queue becomes the only department that can settle it.",
-        "caveat": "Keep the engine in the maker’s words. Keep examples grounded in supplied material."
+        "caveat": "Keep the recurring rule in the maker’s words."
       }
     },
     {
       "type": "text",
       "id": "example-one",
       "beat": "engine-example-one",
-      "role": "body",
+      "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 124,
-        "y": 17,
-        "w": 60,
-        "h": 29
-      },
-      "align": "left",
-      "anchor": "bottom",
-      "teaching": {
-        "minWords": 0,
-        "maxWords": 60,
-        "placeholder": "Give the first example from your episode material.",
-        "example": "An applicant wants to move the bus stop’s painted line out from under a plum tree. Different departments send him back to the same counter.",
-        "caveat": "Use a specific example from the episode material."
-      }
-    },
-    {
-      "type": "shape",
-      "id": "case-divider",
-      "box": {
-        "x": 124,
-        "y": 49,
-        "w": 34,
-        "h": 1
-      },
-      "shape": "rect",
-      "color": "rule"
-    },
-    {
-      "type": "text",
-      "id": "example-two",
-      "beat": "engine-example-two",
-      "role": "body",
-      "color": "ink",
-      "box": {
-        "x": 124,
-        "y": 53,
-        "w": 54,
-        "h": 44
+        "x": 8,
+        "y": 66,
+        "w": 74,
+        "h": 34
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 0,
         "maxWords": 60,
-        "placeholder": "Give a second application with a different consequence.",
-        "example": "Lost Property receives a piano. A courier sits down to play it while the staff decide what to call it in the inventory.",
-        "caveat": "Make the departure from the first incident specific."
+        "placeholder": "Give one supplied episode beginning.",
+        "example": "A tree raises a question about where a bus can stop.",
+        "caveat": "Choose a specific situation from the episode material."
+      }
+    },
+    {
+      "type": "shape",
+      "id": "case-divider",
+      "box": {
+        "x": 8,
+        "y": 58,
+        "w": 176,
+        "h": 0.25
+      },
+      "shape": "rect",
+      "color": "rule",
+      "intentionalGridBreak": "Keep the paper rule thin enough to separate text without competing with it."
+    },
+    {
+      "type": "text",
+      "id": "example-two",
+      "beat": "engine-example-two",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 110,
+        "y": 66,
+        "w": 74,
+        "h": 34
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 60,
+        "placeholder": "Give a second supplied episode beginning.",
+        "example": "A piano in Lost Property needs to fit in a drawer.",
+        "caveat": "Choose a situation that makes a different demand on the same rule."
       }
     }
   ],
   "axes": {
-    "rule": "Give the shared procedure the first reading position. Keep both examples close enough to read as its outcomes.",
+    "rule": "Open with the shared procedure, then give the two situations equal reading weight.",
     "arrangements": [
       {
-        "id": "examples-as-entries",
-        "name": "Two cases beside the rule",
-        "why": "Start with the repeatable request at the left. Put both cases just across from it on the same reading edge.",
-        "layers": [
-          {
-            "id": "rule-field",
-            "box": {
-              "x": 8,
-              "y": 14,
-              "w": 94,
-              "h": 86
-            }
-          },
-          {
-            "id": "shared-rule",
-            "box": {
-              "x": 14,
-              "y": 20,
-              "w": 82,
-              "h": 72
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "example-one",
-            "box": {
-              "x": 110,
-              "y": 26,
-              "w": 74,
-              "h": 33
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "case-divider",
-            "box": {
-              "x": 110,
-              "y": 61,
-              "w": 53,
-              "h": 1
-            }
-          },
-          {
-            "id": "example-two",
-            "box": {
-              "x": 110,
-              "y": 64,
-              "w": 74,
-              "h": 37
-            }
-          }
-        ]
-      },
-      {
         "id": "return-to-the-rule",
-        "name": "Shared rule above two cases",
-        "why": "State the procedure before letting the cases branch into equally legible measures.",
+        "name": "The inset pair",
+        "why": "Give a long recurring procedure a wide upper measure before the two openings share the lower page.",
         "layers": [
           {
             "id": "rule-field",
             "box": {
               "x": 8,
-              "y": 7,
+              "y": 8,
               "w": 176,
               "h": 46
             }
@@ -199,154 +146,44 @@
             "id": "shared-rule",
             "box": {
               "x": 15,
-              "y": 12,
-              "w": 161,
-              "h": 34
-            },
-            "anchor": "top"
+              "y": 13,
+              "w": 162,
+              "h": 37
+            }
           },
           {
             "id": "example-one",
             "box": {
               "x": 8,
-              "y": 60,
+              "y": 65,
               "w": 80,
-              "h": 42
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "case-divider",
-            "box": {
-              "x": 94,
-              "y": 59,
-              "w": 1,
-              "h": 18
+              "h": 35
             }
           },
           {
             "id": "example-two",
             "box": {
-              "x": 99,
-              "y": 60,
-              "w": 85,
-              "h": 42
+              "x": 104,
+              "y": 65,
+              "w": 80,
+              "h": 35
             }
-          }
-        ]
-      },
-      {
-        "id": "one-case-then-the-rule",
-        "name": "Two cases follow a standing rule",
-        "why": "Read the common procedure once and follow the two tests down the same edge.",
-        "layers": [
-          {
-            "id": "rule-field",
-            "box": {
-              "x": 8,
-              "y": 8,
-              "w": 140,
-              "h": 38
-            }
-          },
-          {
-            "id": "shared-rule",
-            "box": {
-              "x": 14,
-              "y": 12,
-              "w": 128,
-              "h": 32
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "example-one",
-            "box": {
-              "x": 20,
-              "y": 50,
-              "w": 157,
-              "h": 24
-            },
-            "anchor": "top"
           },
           {
             "id": "case-divider",
             "box": {
-              "x": 20,
-              "y": 76,
-              "w": 71,
-              "h": 1
-            }
-          },
-          {
-            "id": "example-two",
-            "box": {
-              "x": 20,
-              "y": 79,
-              "w": 157,
-              "h": 24
-            }
-          }
-        ]
-      },
-      {
-        "id": "pattern-beside-two-separate-returns",
-        "name": "Rule beside a wider case pair",
-        "why": "Hold the rule in an inset field and leave more of the width for the two consequences.",
-        "layers": [
-          {
-            "id": "rule-field",
-            "box": {
-              "x": 8,
-              "y": 19,
-              "w": 78,
-              "h": 79
-            }
-          },
-          {
-            "id": "shared-rule",
-            "box": {
-              "x": 14,
-              "y": 24,
-              "w": 66,
-              "h": 68
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "example-one",
-            "box": {
-              "x": 95,
-              "y": 26,
-              "w": 89,
-              "h": 31
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "case-divider",
-            "box": {
-              "x": 95,
-              "y": 58,
-              "w": 61,
-              "h": 1
-            }
-          },
-          {
-            "id": "example-two",
-            "box": {
-              "x": 95,
-              "y": 62,
-              "w": 89,
-              "h": 38
+              "x": 96,
+              "y": 63,
+              "w": 0.25,
+              "h": 29
             }
           }
         ]
       },
       {
         "id": "a-rule-on-the-long-edge",
-        "name": "Delivery rule across the long edge",
-        "why": "Open with the weekly procedure on a full-width strip. Give the different cases two separate starts below it.",
+        "name": "A taller opening band",
+        "why": "Hold a longer statement of the rule above two concise openings.",
         "layers": [
           {
             "id": "rule-field",
@@ -354,61 +191,268 @@
               "x": 0,
               "y": 0,
               "w": 192,
-              "h": 56
+              "h": 59
             }
           },
           {
             "id": "shared-rule",
             "box": {
-              "x": 26,
-              "y": 10,
-              "w": 148,
-              "h": 39
+              "x": 23,
+              "y": 9,
+              "w": 146,
+              "h": 43
             },
-            "anchor": "top"
+            "anchor": "center"
           },
           {
             "id": "example-one",
             "box": {
-              "x": 20,
-              "y": 64,
-              "w": 71,
-              "h": 39
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "case-divider",
-            "box": {
-              "x": 97,
-              "y": 63,
-              "w": 1,
-              "h": 17
+              "x": 23,
+              "y": 72,
+              "w": 70,
+              "h": 29
             }
           },
           {
             "id": "example-two",
             "box": {
-              "x": 104,
-              "y": 64,
-              "w": 80,
-              "h": 39
+              "x": 103,
+              "y": 72,
+              "w": 70,
+              "h": 29
+            }
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 23,
+              "y": 65,
+              "w": 150,
+              "h": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "examples-as-entries",
+        "name": "Two full-width entries",
+        "why": "Give both opening situations a wide line when they need more description.",
+        "layers": [
+          {
+            "id": "rule-field",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 176,
+              "h": 42
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 16,
+              "y": 10,
+              "w": 160,
+              "h": 34
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 16,
+              "y": 54,
+              "w": 158,
+              "h": 20
+            }
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 16,
+              "y": 77,
+              "w": 158,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 16,
+              "y": 81,
+              "w": 158,
+              "h": 20
             }
           }
         ]
       },
       {
         "id": "cases-flank-the-premise",
-        "name": "Two requests beneath the weekly rule",
-        "why": "Give the procedure an inset entry. Let the two requests begin together below it, where their differences are easiest to compare.",
+        "name": "An inset rule above the cases",
+        "why": "Let the two situations start outside a centered rule field so the shared procedure reads as one statement.",
         "layers": [
           {
             "id": "rule-field",
             "box": {
-              "x": 26,
-              "y": 8,
-              "w": 140,
+              "x": 23,
+              "y": 9,
+              "w": 146,
+              "h": 47
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 30,
+              "y": 14,
+              "w": 132,
+              "h": 37
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 8,
+              "y": 67,
+              "w": 80,
+              "h": 32
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 104,
+              "y": 67,
+              "w": 80,
+              "h": 32
+            }
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 96,
+              "y": 64,
+              "w": 0.25,
+              "h": 32
+            }
+          }
+        ]
+      },
+      {
+        "id": "rule-into-two-requests",
+        "name": "A shared rule at the margin",
+        "why": "Let a simple recurring rule read at the left edge before two openings sit in the wider field below.",
+        "layers": [
+          {
+            "id": "rule-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 126,
               "h": 52
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 110,
+              "h": 40
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 23,
+              "y": 66,
+              "w": 72,
+              "h": 35
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 106,
+              "y": 66,
+              "w": 72,
+              "h": 35
+            }
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 23,
+              "y": 58,
+              "w": 155,
+              "h": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "pattern-beside-two-separate-returns",
+        "name": "A rule on the far edge",
+        "why": "Hold a narrow statement of the rule at the right before setting the two episode openings on one common baseline.",
+        "layers": [
+          {
+            "id": "rule-field",
+            "box": {
+              "x": 56,
+              "y": 0,
+              "w": 136,
+              "h": 54
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 64,
+              "y": 9,
+              "w": 120,
+              "h": 40
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 8,
+              "y": 69,
+              "w": 80,
+              "h": 31
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 104,
+              "y": 69,
+              "w": 80,
+              "h": 31
+            }
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 8,
+              "y": 61,
+              "w": 176,
+              "h": 0.25
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-case-then-the-rule",
+        "name": "Two entries under the far edge",
+        "why": "Use two broad opening entries when both need to keep their detail in one run of text.",
+        "layers": [
+          {
+            "id": "rule-field",
+            "box": {
+              "x": 25,
+              "y": 8,
+              "w": 159,
+              "h": 43
             }
           },
           {
@@ -416,91 +460,139 @@
             "box": {
               "x": 33,
               "y": 13,
-              "w": 126,
-              "h": 42
-            },
-            "anchor": "top"
+              "w": 143,
+              "h": 34
+            }
           },
           {
             "id": "example-one",
             "box": {
-              "x": 24,
-              "y": 67,
-              "w": 69,
-              "h": 35
-            },
-            "anchor": "top"
+              "x": 29,
+              "y": 58,
+              "w": 144,
+              "h": 18
+            }
           },
           {
             "id": "case-divider",
             "box": {
-              "x": 99,
-              "y": 65,
-              "w": 1,
-              "h": 18
+              "x": 29,
+              "y": 78,
+              "w": 144,
+              "h": 0.25
             }
           },
           {
             "id": "example-two",
             "box": {
-              "x": 106,
-              "y": 67,
-              "w": 72,
-              "h": 36
+              "x": 29,
+              "y": 82,
+              "w": 144,
+              "h": 18
             }
           }
         ]
       },
       {
-        "id": "rule-into-two-requests",
-        "name": "Two cases drop from the rule",
-        "why": "Start with the shared rule above. Put the separate requests along one indented edge so they both read as consequences.",
+        "id": "a-compact-opening",
+        "name": "A compact reading field",
+        "why": "Bring the two situations close under a short rule so the relationship is clear at a glance.",
         "layers": [
           {
             "id": "rule-field",
             "box": {
-              "x": 27,
-              "y": 12,
-              "w": 157,
-              "h": 42
+              "x": 8,
+              "y": 8,
+              "w": 176,
+              "h": 41
             }
           },
           {
             "id": "shared-rule",
             "box": {
-              "x": 34,
-              "y": 17,
-              "w": 143,
+              "x": 15,
+              "y": 13,
+              "w": 162,
               "h": 32
-            },
-            "anchor": "top"
+            }
           },
           {
             "id": "example-one",
             "box": {
-              "x": 52,
-              "y": 60,
-              "w": 132,
-              "h": 18
-            },
-            "anchor": "top"
-          },
-          {
-            "id": "case-divider",
-            "box": {
-              "x": 52,
-              "y": 81,
-              "w": 40,
-              "h": 1
+              "x": 15,
+              "y": 58,
+              "w": 77,
+              "h": 39
             }
           },
           {
             "id": "example-two",
             "box": {
-              "x": 52,
-              "y": 86,
-              "w": 132,
-              "h": 19
+              "x": 108,
+              "y": 58,
+              "w": 77,
+              "h": 39
+            }
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 99,
+              "y": 55,
+              "w": 0.25,
+              "h": 28
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-long-rule",
+        "name": "A full-height procedure",
+        "why": "Keep a long series rule in its own field while each concise example keeps the same lower measure.",
+        "layers": [
+          {
+            "id": "rule-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 63
+            }
+          },
+          {
+            "id": "shared-rule",
+            "box": {
+              "x": 8,
+              "y": 9,
+              "w": 145,
+              "h": 48
+            }
+          },
+          {
+            "id": "example-one",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 80,
+              "h": 26
+            }
+          },
+          {
+            "id": "example-two",
+            "box": {
+              "x": 104,
+              "y": 75,
+              "w": 80,
+              "h": 26
+            }
+          },
+          {
+            "id": "case-divider",
+            "box": {
+              "x": 8,
+              "y": 70,
+              "w": 176,
+              "h": 0.25
             }
           }
         ]

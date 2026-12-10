@@ -33,14 +33,15 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 | 2026-12-09 21:20:35 | Current Codex session | 5.4 and 12.1 | The command transport lost the previous cull and local checkpoint process. Pushed `d2c6056`, verified the checkpoint, and restarted both processes. |
 | 2026-12-09 21:40:03 | Current Codex session | 5.4, 6 and 8b | Restored the commands after transport reset. Confirmed worktree and `d2c6056`. Restarted local monitor and assigned the two open variant floors. |
 | 2026-12-09 23:09:39 | Current Codex session | 5.4, 7 and 11 | Restored commands after runtime restart, confirmed cd864f8 and the working repairs, restarted the local heartbeat. |
+| 2026-12-10 01:58:59 | Current Codex session | Deep 11 | Resumed from the forty-golden checkpoint. Preserved continuous Impact and Budget pages alongside the more structured readings. |
 
 ## Now
 
-- 5.4 and 12.1: The twenty-eighth cull keeps 1,688 choices across 206 masters and 20 families after adding four palettes and four font pairs to the gate. Both revised cover crops cleared independent reading. The independent reread of the thirty weakest masters passed each score after seven exact follow-up proofs. The specialist treatment and portrait pages passed independent native reading.
+- 5.4 and 12.1: The current cull keeps 1,715 of 9,582 proposals across 210 masters and 20 families. All masters retain at least five choices. The weakest-thirty review and ten revised decision pages passed each six-line score. The latest browser proof selects continuous or structured Impact and Budget pages from the writing actually supplied.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
-- Deep 3 through 10: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 205 Copy In rules, one-file contributor check, and 40 golden PNGs passed their native proofs. The weakest-page reread is working through ten fresh design briefs.
+- Deep 3 through 10: The portrait and phone editions, still palette, deck checker, 40 palettes, 30 pairs, 20 genres, 212 Copy In rules, one-file contributor check, and 40 golden PNGs passed their native proofs. The next weakest-page review is in progress.
 
 ## Phases
 
@@ -266,11 +267,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-10 01:38 UTC · Deep 10 · The 40 golden PNGs cover all eight sample films and four portrait leads. The Linux Chromium proof matched the 9,773,949 saved bytes on repeat. An isolated five-pixel title shift failed against its baseline and wrote an actual image for comparison. The restored layout passed. [Golden catalogue](reviews/goldens/README.md)
 
+- 2026-12-10 02:03 UTC · Deep 11 · Ten revised decision pages passed independent native reading. The 210 authored masters painted without text, contrast or short final-line findings. The separate plain and complete Impact and Budget browser pastes both export editable supplied writing. The nine-route browser suite, all 162 tests, the 60-deck native matrix and all 40 golden snapshots passed. Full fit measured 3,341,070 boxes and 222,738 in Chromium with zero findings. Four original stills passed their exact aperture review and bring the library to 359 images at 71,777,617 bytes. [Decision pages](reviews/bank/decision-pages.md) · [Picture crops](reviews/pictures/meaningful-gallery-crops.jpg)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `65deba6` at 01:19 UTC. In-account Canva and physical printing are unverified.
+- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `cee0ffe` at 01:59 UTC. In-account Canva and physical printing are unverified.
 
 ## Left over
 

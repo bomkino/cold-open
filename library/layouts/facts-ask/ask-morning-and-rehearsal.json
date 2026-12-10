@@ -1,0 +1,429 @@
+{
+  "id": "ask-morning-and-rehearsal",
+  "family": "facts-ask",
+  "name": "The request and the next action",
+  "beat": "ask",
+  "purpose": "Give the reader the request first and a practical action they can take after responding.",
+  "rationale": {
+    "beat": "The reader can say who or what is needed and picture the next action.",
+    "why_this_composition": "One large field states the request. The lower field holds the next action with its own margins.",
+    "use_when": "Use when the filmmaker has supplied both a concrete request and a separate action they plan to take.",
+    "avoid_when": "Use The next step for a request written as one complete paragraph.",
+    "pairs_with": [
+      "ask-with-room",
+      "contact-last-line"
+    ],
+    "teaches": "Describe the request and the next action in separately supplied words. Let the contact page carry the address.",
+    "precedent": [
+      "original"
+    ]
+  },
+  "deckTypes": [
+    "short",
+    "feature",
+    "series",
+    "limited-series",
+    "documentary",
+    "animation",
+    "lookbook",
+    "festival",
+    "proof-of-concept"
+  ],
+  "modes": [
+    "day",
+    "night"
+  ],
+  "tags": [
+    "facts-ask",
+    "copy-gated"
+  ],
+  "soul": "One uninterrupted morning carries the weight of the request. The separate rehearsal shows what the time is for.",
+  "background": "paper",
+  "layers": [
+    {
+      "type": "shape",
+      "id": "action-field",
+      "shape": "rect",
+      "color": "accent",
+      "box": {
+        "x": 0,
+        "y": 66,
+        "w": 192,
+        "h": 42
+      },
+      "opacity": 1
+    },
+    {
+      "type": "text",
+      "id": "page-heading",
+      "beat": "page-heading",
+      "role": "label",
+      "color": "ink-muted",
+      "box": {
+        "x": 25,
+        "y": 7,
+        "w": 90,
+        "h": 8
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 1,
+        "maxWords": 5,
+        "placeholder": "The ask",
+        "example": "The ask",
+        "caveat": "Use a short heading for the request."
+      }
+    },
+    {
+      "type": "text",
+      "id": "request",
+      "beat": "ask",
+      "role": "quote",
+      "color": "ink",
+      "box": {
+        "x": 25,
+        "y": 23,
+        "w": 125,
+        "h": 37
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 32,
+        "placeholder": "Say what you are asking for.",
+        "example": "We are looking for a short film producer and one pool with an uninterrupted morning of access.",
+        "caveat": "Keep the requested role or resource beside its immediate condition."
+      }
+    },
+    {
+      "type": "text",
+      "id": "next-action",
+      "beat": "ask-next-action",
+      "role": "body",
+      "color": "accent-ink",
+      "box": {
+        "x": 91,
+        "y": 77,
+        "w": 91,
+        "h": 25
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 3,
+        "maxWords": 38,
+        "placeholder": "Say what happens after the reply.",
+        "example": "The next step is a timed rehearsal on the deck with the four performers.",
+        "caveat": "Use the action the team can actually take."
+      }
+    }
+  ],
+  "axes": {
+    "rule": "The two supplied passages keep their sequence. Each arrangement changes how the second line meets the first.",
+    "arrangements": [
+      {
+        "id": "rehearsal-left",
+        "name": "The next action returns to the entry",
+        "why": "Let the request open at the far edge and give the next action the full left reading rail.",
+        "layers": [
+          {
+            "id": "action-field",
+            "box": {
+              "x": 0,
+              "y": 63,
+              "w": 171,
+              "h": 45
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 58,
+              "y": 8,
+              "w": 72,
+              "h": 7
+            }
+          },
+          {
+            "id": "request",
+            "box": {
+              "x": 58,
+              "y": 21,
+              "w": 125,
+              "h": 39
+            }
+          },
+          {
+            "id": "next-action",
+            "box": {
+              "x": 10,
+              "y": 75,
+              "w": 125,
+              "h": 27
+            }
+          }
+        ]
+      },
+      {
+        "id": "rehearsal-near",
+        "name": "The action close to the request",
+        "why": "Place the next action next to the request when the time and the test need one quick read.",
+        "layers": [
+          {
+            "id": "action-field",
+            "box": {
+              "x": 109,
+              "y": 15,
+              "w": 83,
+              "h": 75
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 88,
+              "h": 8
+            }
+          },
+          {
+            "id": "request",
+            "box": {
+              "x": 8,
+              "y": 25,
+              "w": 95,
+              "h": 55
+            }
+          },
+          {
+            "id": "next-action",
+            "box": {
+              "x": 117,
+              "y": 43,
+              "w": 66,
+              "h": 33
+            }
+          }
+        ]
+      },
+      {
+        "id": "one-broad-action",
+        "name": "The action across the foot",
+        "why": "After the complete request, use one broad low field for a longer practical action.",
+        "layers": [
+          {
+            "id": "action-field",
+            "box": {
+              "x": 0,
+              "y": 76,
+              "w": 192,
+              "h": 32
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 9,
+              "y": 8,
+              "w": 88,
+              "h": 7
+            }
+          },
+          {
+            "id": "request",
+            "box": {
+              "x": 9,
+              "y": 25,
+              "w": 163,
+              "h": 44
+            }
+          },
+          {
+            "id": "next-action",
+            "box": {
+              "x": 9,
+              "y": 84,
+              "w": 171,
+              "h": 19
+            }
+          }
+        ]
+      },
+      {
+        "id": "hold-the-morning",
+        "name": "The request on a quiet left edge",
+        "why": "Hold the main request left and the next action low, with a little distance between them.",
+        "layers": [
+          {
+            "id": "action-field",
+            "box": {
+              "x": 92,
+              "y": 67,
+              "w": 100,
+              "h": 41
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 68,
+              "h": 7
+            }
+          },
+          {
+            "id": "request",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 122,
+              "h": 43
+            }
+          },
+          {
+            "id": "next-action",
+            "box": {
+              "x": 103,
+              "y": 77,
+              "w": 79,
+              "h": 24
+            }
+          }
+        ]
+      },
+      {
+        "id": "request-at-the-right",
+        "name": "The request across the near rail",
+        "why": "Bring the next action back below the reader’s entry while the request holds a higher field on the right.",
+        "layers": [
+          {
+            "id": "action-field",
+            "box": {
+              "x": 0,
+              "y": 67,
+              "w": 114,
+              "h": 41
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 76,
+              "y": 8,
+              "w": 103,
+              "h": 7
+            }
+          },
+          {
+            "id": "request",
+            "box": {
+              "x": 72,
+              "y": 22,
+              "w": 116,
+              "h": 44
+            }
+          },
+          {
+            "id": "next-action",
+            "box": {
+              "x": 8,
+              "y": 75,
+              "w": 98,
+              "h": 29
+            }
+          }
+        ]
+      },
+      {
+        "id": "inside-the-margin",
+        "name": "The request and action in one inset",
+        "why": "Put both fields inside an equal outer margin for a printed handoff.",
+        "layers": [
+          {
+            "id": "action-field",
+            "box": {
+              "x": 22,
+              "y": 64,
+              "w": 148,
+              "h": 43
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 22,
+              "y": 7,
+              "w": 75,
+              "h": 9
+            }
+          },
+          {
+            "id": "request",
+            "box": {
+              "x": 22,
+              "y": 23,
+              "w": 148,
+              "h": 35
+            }
+          },
+          {
+            "id": "next-action",
+            "box": {
+              "x": 32,
+              "y": 78,
+              "w": 124,
+              "h": 22
+            }
+          }
+        ]
+      },
+      {
+        "id": "action-in-the-distance",
+        "name": "The next action at the outer edge",
+        "why": "Let a precise action land at the far edge after a long request.",
+        "layers": [
+          {
+            "id": "action-field",
+            "box": {
+              "x": 125,
+              "y": 56,
+              "w": 67,
+              "h": 52
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 8,
+              "w": 75,
+              "h": 9
+            }
+          },
+          {
+            "id": "request",
+            "box": {
+              "x": 8,
+              "y": 26,
+              "w": 110,
+              "h": 49
+            }
+          },
+          {
+            "id": "next-action",
+            "box": {
+              "x": 133,
+              "y": 69,
+              "w": 50,
+              "h": 32
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -6,14 +6,14 @@
   "purpose": "Keep unassigned writing editable and clearly marked for review.",
   "rationale": {
     "beat": "Preserve copy that the picker couldn’t place or the filmmaker wants to revisit.",
-    "why_this_composition": "Keep the original note in a readable column. Put the next action on the same reading step, with a short edit mark that belongs to that action.",
+    "why_this_composition": "Start the original wording at the left margin. An edit instruction, when supplied, reads as a later annotation in the open field on the right.",
     "use_when": "Pasted material still needs a section assignment, or a maker wants to retain a passage for the next draft.",
     "avoid_when": "Give a finished pitch statement a reader-facing page as soon as you know its purpose.",
     "pairs_with": [
       "appendix-with-room",
       "start-here-editing"
     ],
-    "teaches": "Keep the note intact, then say what to move, test, or choose before the next draft.",
+    "teaches": "Keep the note intact. Use a separately supplied instruction for what to move, test, or choose before the next draft.",
     "precedent": [
       "codex/PRECEDENTS.md#structure-and-copy",
       "codex/PRECEDENTS.md#look-and-taste"
@@ -38,7 +38,7 @@
   "tags": [
     "spares"
   ],
-  "soul": "An original thought stays in the maker’s words. The next editorial action sits where a maker can act on it.",
+  "soul": "A first thought stays in the writer’s own voice. The next edit has room to enter later.",
   "background": "paper",
   "layers": [
     {
@@ -48,10 +48,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 17,
-        "y": 11,
-        "w": 164,
-        "h": 16
+        "x": 8,
+        "y": 10,
+        "w": 156,
+        "h": 14
       },
       "align": "left",
       "anchor": "top",
@@ -67,10 +67,10 @@
       "type": "shape",
       "id": "notes-rule",
       "box": {
-        "x": 124,
-        "y": 28,
-        "w": 1,
-        "h": 7
+        "x": 8,
+        "y": 24,
+        "w": 14,
+        "h": 1
       },
       "shape": "rect",
       "color": "accent"
@@ -82,10 +82,10 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 17,
-        "y": 28,
-        "w": 101,
-        "h": 78
+        "x": 8,
+        "y": 29,
+        "w": 106,
+        "h": 71
       },
       "align": "left",
       "anchor": "top",
@@ -104,20 +104,21 @@
       "role": "body",
       "color": "ink",
       "box": {
-        "x": 130,
-        "y": 28,
-        "w": 54,
-        "h": 30
+        "x": 122,
+        "y": 65,
+        "w": 60,
+        "h": 32
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
-        "minWords": 1,
+        "minWords": 0,
         "maxWords": 10,
         "placeholder": "Name the next edit before sending the deck.",
         "example": "Choose which lost-property detail stays before export.",
         "caveat": "Keep this instruction in the working deck."
-      }
+      },
+      "hideWhenEmpty": true
     }
   ],
   "axes": {

@@ -3,17 +3,17 @@
   "family": "story",
   "name": "Synopsis in one movement",
   "beat": "synopsis",
-  "purpose": "The heading and a steady left edge make the synopsis easy to pick up.",
+  "purpose": "Give the complete plot one steady reading column beside a quiet heading.",
   "rationale": {
-    "beat": "Use when the cause and consequence are clearer as continuous prose.",
-    "why_this_composition": "The heading and a steady left edge make the synopsis easy to pick up. The wider center field lets events move without unnecessary breaks.",
-    "use_when": "Use when the cause and consequence are clearer as continuous prose.",
-    "avoid_when": "Avoid when the audience needs a visual change of place to follow the turn.",
+    "beat": "A synopsis carries the setup and final consequence in one stretch of prose.",
+    "why_this_composition": "Put the heading in the outer margin. A single uninterrupted column inside the wide reading field carries the story from its first action to its ending.",
+    "use_when": "Use when the cause and consequence read clearly in one continuous account.",
+    "avoid_when": "Choose a sequence page when the reader needs a change of setting to follow the turn.",
     "pairs_with": [
       "logline-quiet",
       "story-before-dawn"
     ],
-    "teaches": "Include the ending when the reader needs it to assess the story.",
+    "teaches": "Keep the whole sequence together and give the final consequence the same care as the first action.",
     "precedent": [
       "original"
     ]
@@ -37,9 +37,34 @@
   "tags": [
     "story"
   ],
-  "soul": "The text ends in the same open field it entered.",
+  "soul": "A reader can follow the first action through to the ending without looking for the next column.",
   "background": "paper",
   "layers": [
+    {
+      "type": "shape",
+      "id": "reading-field",
+      "shape": "rect",
+      "color": "ink",
+      "box": {
+        "x": 49,
+        "y": 10,
+        "w": 135,
+        "h": 88
+      }
+    },
+    {
+      "type": "shape",
+      "id": "heading-line",
+      "shape": "rect",
+      "color": "rule",
+      "box": {
+        "x": 8,
+        "y": 37,
+        "w": 28,
+        "h": 0.25
+      },
+      "intentionalGridBreak": "Use a printlike hairline under the outer heading."
+    },
     {
       "type": "text",
       "id": "page-heading",
@@ -47,10 +72,10 @@
       "role": "title",
       "color": "ink",
       "box": {
-        "x": 28,
-        "y": 18,
-        "w": 119,
-        "h": 11
+        "x": 8,
+        "y": 17,
+        "w": 39,
+        "h": 17
       },
       "align": "left",
       "anchor": "top",
@@ -67,10 +92,10 @@
       "id": "main-copy",
       "beat": "synopsis",
       "role": "body",
-      "color": "ink",
+      "color": "paper",
       "box": {
-        "x": 28,
-        "y": 31,
+        "x": 57,
+        "y": 18,
         "w": 104,
         "h": 72
       },
@@ -86,159 +111,392 @@
     }
   ],
   "axes": {
-    "densities": [
-      "lean",
-      "standard",
-      "expansive"
-    ],
-    "rule": "Keep the heading near the opening line and use one left-aligned column for the whole plot.",
+    "rule": "Set the complete synopsis in one continuous left-aligned column and let a quiet outer heading show where it begins.",
     "arrangements": [
       {
         "id": "reading-edge",
-        "name": "Shared reading edge",
-        "why": "Match the normal edge across story, synopsis and practical pages.",
+        "name": "The whole reading edge",
+        "why": "Let long plot copy run high and wide in one continuous field.",
         "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 49,
+              "y": 0,
+              "w": 143,
+              "h": 108
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 10,
-              "w": 166,
-              "h": 13
+              "y": 12,
+              "w": 39,
+              "h": 19
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 8,
+              "y": 34,
+              "w": 31,
+              "h": 0.25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 8,
-              "y": 33,
-              "w": 132,
-              "h": 64
+              "x": 57,
+              "y": 12,
+              "w": 112,
+              "h": 88
             }
           }
         ]
       },
       {
         "id": "inset-page",
-        "name": "Inset reading page",
-        "why": "Use a longer inward measure when the chronology needs one continuous read.",
+        "name": "An inset field",
+        "why": "Leave room around a full plot while keeping the heading near its opening line.",
         "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 49,
+              "y": 16,
+              "w": 135,
+              "h": 83
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 26,
-              "y": 15,
-              "w": 148,
-              "h": 13
+              "x": 8,
+              "y": 22,
+              "w": 39,
+              "h": 17
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 26,
+              "h": 0.25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 26,
-              "y": 38,
-              "w": 132,
-              "h": 59
+              "x": 59,
+              "y": 23,
+              "w": 111,
+              "h": 69
             }
           }
         ]
       },
       {
         "id": "heading-rail",
-        "name": "A synopsis near the outer edge",
-        "why": "Keep the title and the synopsis together at a shared start near the outer margin.",
+        "name": "A low outer heading",
+        "why": "Balance the heading against a shorter plot that can sit a little lower in the reading field.",
         "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 49,
+              "y": 9,
+              "w": 135,
+              "h": 87
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 49,
-              "y": 15,
-              "w": 135,
-              "h": 14
+              "x": 8,
+              "y": 40,
+              "w": 39,
+              "h": 16
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 8,
+              "y": 59,
+              "w": 28,
+              "h": 0.25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 49,
-              "y": 31,
-              "w": 135,
-              "h": 70
-            }
+              "x": 58,
+              "y": 16,
+              "w": 104,
+              "h": 74
+            },
+            "anchor": "center"
           }
         ]
       },
       {
         "id": "synopsis-enters-low",
-        "name": "A later start for the synopsis",
-        "why": "Set the heading and the whole passage lower together when the page follows a dense sequence.",
+        "name": "Begin below the margin",
+        "why": "Hold a wider top margin for a synopsis that follows a busy opening sequence.",
         "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 49,
+              "y": 22,
+              "w": 135,
+              "h": 79
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 15,
-              "y": 35,
-              "w": 165,
-              "h": 14
+              "x": 8,
+              "y": 27,
+              "w": 39,
+              "h": 17
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 8,
+              "y": 49,
+              "w": 28,
+              "h": 0.25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 15,
-              "y": 51,
-              "w": 164,
-              "h": 51
+              "x": 57,
+              "y": 28,
+              "w": 111,
+              "h": 67
             }
           }
         ]
       },
       {
         "id": "synopsis-in-a-longer-column",
-        "name": "A tall synopsis column",
-        "why": "Use a narrower measure when a continuous account needs more room down the page.",
+        "name": "A narrower reading measure",
+        "why": "Let longer story sentences wrap at a steady pace through a tall outer field.",
         "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 49,
+              "y": 4,
+              "w": 135,
+              "h": 100
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 9,
-              "y": 12,
-              "w": 113,
-              "h": 14
+              "x": 8,
+              "y": 13,
+              "w": 39,
+              "h": 18
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 8,
+              "y": 35,
+              "w": 29,
+              "h": 0.25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 9,
-              "y": 29,
-              "w": 113,
-              "h": 73
+              "x": 59,
+              "y": 13,
+              "w": 99,
+              "h": 85
             }
           }
         ]
       },
       {
         "id": "synopsis-at-the-center",
-        "name": "A synopsis in a central field",
-        "why": "Keep both the heading and the passage in an inset when the preceding pages use the outer edge.",
+        "name": "The heading meets the center",
+        "why": "Give a compact synopsis more vertical air while keeping one reading edge from top to bottom.",
         "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 49,
+              "y": 14,
+              "w": 135,
+              "h": 85
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 39,
-              "y": 27,
-              "w": 124,
-              "h": 14
+              "x": 8,
+              "y": 29,
+              "w": 39,
+              "h": 17
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 8,
+              "y": 51,
+              "w": 28,
+              "h": 0.25
             }
           },
           {
             "id": "main-copy",
             "box": {
-              "x": 39,
-              "y": 43,
-              "w": 124,
-              "h": 59
+              "x": 64,
+              "y": 27,
+              "w": 104,
+              "h": 68
+            }
+          }
+        ]
+      },
+      {
+        "id": "facing-page",
+        "name": "The heading on the far side",
+        "why": "Use the outside heading as a running title on the second page of a printed or paired spread.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 8,
+              "y": 10,
+              "w": 135,
+              "h": 88
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 146,
+              "y": 17,
+              "w": 38,
+              "h": 17
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 151,
+              "y": 37,
+              "w": 33,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 16,
+              "y": 18,
+              "w": 104,
+              "h": 72
+            }
+          }
+        ]
+      },
+      {
+        "id": "with-a-broad-margin",
+        "name": "A broad outer margin",
+        "why": "Let the story sit against the far edge with a generous outer heading field for a long section title.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 63,
+              "y": 6,
+              "w": 129,
+              "h": 96
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 19,
+              "w": 52,
+              "h": 17
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 34,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 71,
+              "y": 16,
+              "w": 104,
+              "h": 78
+            }
+          }
+        ]
+      },
+      {
+        "id": "low-reading-field",
+        "name": "An open upper margin",
+        "why": "Separate this passage from the previous page with a little more room before the prose begins.",
+        "layers": [
+          {
+            "id": "reading-field",
+            "box": {
+              "x": 49,
+              "y": 25,
+              "w": 135,
+              "h": 78
+            }
+          },
+          {
+            "id": "page-heading",
+            "box": {
+              "x": 8,
+              "y": 27,
+              "w": 39,
+              "h": 17
+            }
+          },
+          {
+            "id": "heading-line",
+            "box": {
+              "x": 8,
+              "y": 48,
+              "w": 33,
+              "h": 0.25
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 57,
+              "y": 30,
+              "w": 114,
+              "h": 67
             }
           }
         ]

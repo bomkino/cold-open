@@ -1,9 +1,9 @@
 {
-  "masters": 206,
-  "proposed": 9587,
-  "kept": 1688,
-  "rejected": 7899,
-  "typesChecked": 2089125,
+  "masters": 210,
+  "proposed": 9582,
+  "kept": 1715,
+  "rejected": 7867,
+  "typesChecked": 2094388,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -2980,6 +2980,10 @@
         {
           "id": "cover-first-thing-the-audience-knows.r0d0",
           "score": 107.23
+        },
+        {
+          "id": "cover-first-thing-the-audience-knows.r1d0",
+          "score": 107.23
         }
       ],
       "rejected": [
@@ -3432,12 +3436,8 @@
           "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r1d0."
         },
         {
-          "id": "cover-first-thing-the-audience-knows.r2f0d0",
-          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r1d0."
-        },
-        {
           "id": "cover-first-thing-the-audience-knows.r2f1d0",
-          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r1d0."
+          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r2f0d0."
         },
         {
           "id": "cover-first-thing-the-audience-knows.f0",
@@ -3477,11 +3477,11 @@
         },
         {
           "id": "cover-first-thing-the-audience-knows.r2f0",
-          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r1d0."
+          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r2f0d0."
         },
         {
           "id": "cover-first-thing-the-audience-knows.r2f1",
-          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r1d0."
+          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r2f0d0."
         },
         {
           "id": "cover-first-thing-the-audience-knows.d2",
@@ -3525,14 +3525,14 @@
         },
         {
           "id": "cover-first-thing-the-audience-knows.r2f0d2",
-          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r1d0."
+          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r2f0d0."
         },
         {
           "id": "cover-first-thing-the-audience-knows.r2f1d2",
-          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r1d0."
+          "reason": "Thumbnail too close to cover-first-thing-the-audience-knows.r2f0d0."
         },
         {
-          "id": "cover-first-thing-the-audience-knows.r1d0",
+          "id": "cover-first-thing-the-audience-knows.r2f0d0",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -6166,6 +6166,10 @@
           "score": 115.85
         },
         {
+          "id": "cover-rule-and-exception.f0e0o-the-rule-ends-at-the-trim",
+          "score": 115.85
+        },
+        {
           "id": "cover-rule-and-exception.e0",
           "score": 113.48
         },
@@ -6662,10 +6666,6 @@
         {
           "id": "cover-rule-and-exception.o-a-column-of-repetition",
           "reason": "Thumbnail too close to cover-rule-and-exception.f0o-a-column-of-repetition."
-        },
-        {
-          "id": "cover-rule-and-exception.f0e0o-the-rule-ends-at-the-trim",
-          "reason": "Thumbnail too close to cover-rule-and-exception.e0o-the-rule-ends-at-the-trim."
         },
         {
           "id": "cover-rule-and-exception.f1e0o-the-rule-ends-at-the-trim",
@@ -7983,124 +7983,44 @@
     },
     {
       "master": "access-at-the-next-stop",
-      "proposed": 29,
+      "proposed": 9,
       "kept": [
         {
-          "id": "access-at-the-next-stop.m1o-check-in-a-narrow-note",
-          "score": 107.13
+          "id": "access-at-the-next-stop.o-both-questions-along-one-line",
+          "score": 105.23
         },
         {
           "id": "access-at-the-next-stop.o-check-in-a-narrow-note",
-          "score": 107.13
-        },
-        {
-          "id": "access-at-the-next-stop.m1o-working-check-at-the-table",
-          "score": 105.27
-        },
-        {
-          "id": "access-at-the-next-stop.o-working-check-at-the-table",
-          "score": 105.27
-        },
-        {
-          "id": "access-at-the-next-stop.m1o-both-questions-along-one-line",
-          "score": 103.28
-        },
-        {
-          "id": "access-at-the-next-stop.o-both-questions-along-one-line",
-          "score": 103.28
-        },
-        {
-          "id": "access-at-the-next-stop.m1o-permission-then-the-walk",
-          "score": 98.66
-        },
-        {
-          "id": "access-at-the-next-stop.o-permission-then-the-walk",
-          "score": 98.66
-        },
-        {
-          "id": "access-at-the-next-stop.m1o-check-at-the-return",
-          "score": 96.49
+          "score": 103.68
         },
         {
           "id": "access-at-the-next-stop.o-check-at-the-return",
-          "score": 96.49
+          "score": 103.09
+        },
+        {
+          "id": "access-at-the-next-stop.o-permission-on-one-side",
+          "score": 102.06
+        },
+        {
+          "id": "access-at-the-next-stop.o-access-on-the-right",
+          "score": 101.38
+        },
+        {
+          "id": "access-at-the-next-stop.o-permission-then-the-walk",
+          "score": 100.54
+        },
+        {
+          "id": "access-at-the-next-stop.o-inset-permission",
+          "score": 99.34
+        },
+        {
+          "id": "access-at-the-next-stop.o-check-after-the-terms",
+          "score": 99.31
         }
       ],
       "rejected": [
         {
-          "id": "access-at-the-next-stop.m0",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-access-on-the-right",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-both-questions-along-one-line",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-check-after-the-terms",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-check-at-the-return",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-check-in-a-narrow-note",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-inset-permission",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-permission-on-one-side",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-permission-then-the-walk",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.m0o-working-check-at-the-table",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "access-at-the-next-stop.o-check-after-the-terms",
-          "reason": "Fit: main-copy/L/public-sans, 19.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "access-at-the-next-stop.o-inset-permission",
-          "reason": "Fit: main-copy/L/work-sans, 49.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "access-at-the-next-stop.o-permission-on-one-side",
-          "reason": "Fit: main-copy/L/public-sans, 8.7 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "access-at-the-next-stop.m1o-check-after-the-terms",
-          "reason": "Fit: main-copy/L/public-sans, 19.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "access-at-the-next-stop.m1o-inset-permission",
-          "reason": "Fit: main-copy/L/work-sans, 49.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "access-at-the-next-stop.m1o-permission-on-one-side",
-          "reason": "Fit: main-copy/L/public-sans, 8.7 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "access-at-the-next-stop.m1",
-          "reason": "Thumbnail too close to access-at-the-next-stop.m1o-check-in-a-narrow-note."
-        },
-        {
-          "id": "access-at-the-next-stop.m1o-access-on-the-right",
-          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
-        },
-        {
-          "id": "access-at-the-next-stop.o-access-on-the-right",
+          "id": "access-at-the-next-stop.o-working-check-at-the-table",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -8610,6 +8530,50 @@
       ]
     },
     {
+      "master": "impact-the-screening-comparison",
+      "proposed": 9,
+      "kept": [
+        {
+          "id": "impact-the-screening-comparison.o-heading-rail",
+          "score": 105.16
+        },
+        {
+          "id": "impact-the-screening-comparison.o-working-note-on-the-right",
+          "score": 104.72
+        },
+        {
+          "id": "impact-the-screening-comparison.o-reading-edge",
+          "score": 103.91
+        },
+        {
+          "id": "impact-the-screening-comparison.o-handoff-at-reading-edge",
+          "score": 102.89
+        },
+        {
+          "id": "impact-the-screening-comparison.o-inset-page",
+          "score": 102.66
+        },
+        {
+          "id": "impact-the-screening-comparison.o-reading-from-the-outer-edge",
+          "score": 101.26
+        },
+        {
+          "id": "impact-the-screening-comparison.o-effect-at-the-entry",
+          "score": 101.02
+        },
+        {
+          "id": "impact-the-screening-comparison.o-proposition-after-the-pause",
+          "score": 100.33
+        }
+      ],
+      "rejected": [
+        {
+          "id": "impact-the-screening-comparison.o-discussion-across-the-field",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
       "master": "outreach-first-room",
       "proposed": 29,
       "kept": [
@@ -8793,6 +8757,42 @@
         },
         {
           "id": "witness-voice-in-frame.o-voice-led",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "ask-morning-and-rehearsal",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "ask-morning-and-rehearsal.o-one-broad-action",
+          "score": 103.42
+        },
+        {
+          "id": "ask-morning-and-rehearsal.o-rehearsal-left",
+          "score": 98.41
+        },
+        {
+          "id": "ask-morning-and-rehearsal.o-inside-the-margin",
+          "score": 98.31
+        },
+        {
+          "id": "ask-morning-and-rehearsal.o-request-at-the-right",
+          "score": 97.44
+        },
+        {
+          "id": "ask-morning-and-rehearsal.o-action-in-the-distance",
+          "score": 97.23
+        },
+        {
+          "id": "ask-morning-and-rehearsal.o-hold-the-morning",
+          "score": 95.83
+        }
+      ],
+      "rejected": [
+        {
+          "id": "ask-morning-and-rehearsal.o-rehearsal-near",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -8993,6 +8993,42 @@
         },
         {
           "id": "asks-two-decisions.d2o-two-asks-on-one-reading-edge",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "audience-first-invitation",
+      "proposed": 7,
+      "kept": [
+        {
+          "id": "audience-first-invitation.o-follow-the-bottom-edge",
+          "score": 101.96
+        },
+        {
+          "id": "audience-first-invitation.o-envelope-at-the-foot",
+          "score": 99.13
+        },
+        {
+          "id": "audience-first-invitation.o-held-in-the-middle",
+          "score": 99.03
+        },
+        {
+          "id": "audience-first-invitation.o-raised-corner",
+          "score": 99.01
+        },
+        {
+          "id": "audience-first-invitation.o-take-the-far-side",
+          "score": 97.5
+        },
+        {
+          "id": "audience-first-invitation.o-return-to-the-left",
+          "score": 96.73
+        }
+      ],
+      "rejected": [
+        {
+          "id": "audience-first-invitation.o-practical-field",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -9233,6 +9269,46 @@
         },
         {
           "id": "budget-decision-threshold.o-wide-assumption",
+          "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
+        }
+      ]
+    },
+    {
+      "master": "budget-the-second-session",
+      "proposed": 8,
+      "kept": [
+        {
+          "id": "budget-the-second-session.o-estimate-in-column",
+          "score": 103.95
+        },
+        {
+          "id": "budget-the-second-session.o-decision-at-right",
+          "score": 103.27
+        },
+        {
+          "id": "budget-the-second-session.o-wide-assumption",
+          "score": 103.04
+        },
+        {
+          "id": "budget-the-second-session.o-cost-driver-low",
+          "score": 102.44
+        },
+        {
+          "id": "budget-the-second-session.o-condition-in-a-deeper-field",
+          "score": 102.14
+        },
+        {
+          "id": "budget-the-second-session.o-driver-in-margin",
+          "score": 98.88
+        },
+        {
+          "id": "budget-the-second-session.o-budget-decision-after-the-heading",
+          "score": 98.29
+        }
+      ],
+      "rejected": [
+        {
+          "id": "budget-the-second-session.o-estimate-corner",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -10374,37 +10450,37 @@
       "proposed": 8,
       "kept": [
         {
-          "id": "grant-what-changes.o-question-and-result",
-          "score": 103.53
+          "id": "grant-what-changes.o-worked-stage-note",
+          "score": 99.22
         },
         {
           "id": "grant-what-changes.o-result-steps-forward",
-          "score": 101.84
-        },
-        {
-          "id": "grant-what-changes.o-close-to-the-ask",
-          "score": 99.99
-        },
-        {
-          "id": "grant-what-changes.o-offset-evidence",
-          "score": 99.02
-        },
-        {
-          "id": "grant-what-changes.o-worked-stage-note",
-          "score": 97.92
+          "score": 98.52
         },
         {
           "id": "grant-what-changes.o-upcoming-work-near-ready-work",
-          "score": 97.78
+          "score": 98.51
         },
         {
-          "id": "grant-what-changes.o-baseline-quiet",
-          "score": 97
+          "id": "grant-what-changes.o-baseline-up-top",
+          "score": 97.83
+        },
+        {
+          "id": "grant-what-changes.o-close-to-the-ask",
+          "score": 97.05
+        },
+        {
+          "id": "grant-what-changes.o-offset-evidence",
+          "score": 94.43
         }
       ],
       "rejected": [
         {
-          "id": "grant-what-changes.o-baseline-up-top",
+          "id": "grant-what-changes.o-question-and-result",
+          "reason": "Thumbnail too close to grant-what-changes.o-upcoming-work-near-ready-work."
+        },
+        {
+          "id": "grant-what-changes.o-baseline-quiet",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -11122,28 +11198,24 @@
       "proposed": 11,
       "kept": [
         {
-          "id": "one-sheet-letter-continuation.o-close-lead",
-          "score": 107.77
-        },
-        {
-          "id": "one-sheet-letter-continuation.o-centered-heading",
-          "score": 103.58
+          "id": "one-sheet-letter-continuation.o-offset-reading",
+          "score": 102.66
         },
         {
           "id": "one-sheet-letter-continuation.o-lower-collection",
-          "score": 102.52
+          "score": 100.94
         },
         {
-          "id": "one-sheet-letter-continuation.o-offset-reading",
-          "score": 100.9
+          "id": "one-sheet-letter-continuation.o-quiet-start",
+          "score": 98.83
         },
         {
-          "id": "one-sheet-letter-continuation.o-far-side-heading",
-          "score": 98.41
+          "id": "one-sheet-letter-continuation.o-open-inner-edge",
+          "score": 98.66
         },
         {
-          "id": "one-sheet-letter-continuation.o-for-a-short-note",
-          "score": 97.47
+          "id": "one-sheet-letter-continuation.o-narrow-measure",
+          "score": 96.09
         }
       ],
       "rejected": [
@@ -11152,19 +11224,23 @@
           "reason": "Thumbnail too close to one-sheet-letter-continuation."
         },
         {
-          "id": "one-sheet-letter-continuation.o-open-inner-edge",
+          "id": "one-sheet-letter-continuation.o-close-lead",
           "reason": "Thumbnail too close to one-sheet-letter-continuation."
         },
         {
-          "id": "one-sheet-letter-continuation.o-quiet-start",
+          "id": "one-sheet-letter-continuation.o-for-a-short-note",
           "reason": "Thumbnail too close to one-sheet-letter-continuation."
         },
         {
-          "id": "one-sheet-letter-continuation.o-narrow-measure",
-          "reason": "Thumbnail too close to one-sheet-letter-continuation."
+          "id": "one-sheet-letter-continuation.o-centered-heading",
+          "reason": "Thumbnail too close to one-sheet-letter-continuation.o-offset-reading."
         },
         {
           "id": "one-sheet-letter-continuation.o-side-heading",
+          "reason": "Thumbnail too close to one-sheet-letter-continuation.o-open-inner-edge."
+        },
+        {
+          "id": "one-sheet-letter-continuation.o-far-side-heading",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]
@@ -16419,31 +16495,39 @@
     },
     {
       "master": "series-engine-different-outcomes",
-      "proposed": 7,
+      "proposed": 9,
       "kept": [
         {
-          "id": "series-engine-different-outcomes.o-a-rule-on-the-long-edge",
-          "score": 106.51
+          "id": "series-engine-different-outcomes.o-return-to-the-rule",
+          "score": 106.23
         },
         {
-          "id": "series-engine-different-outcomes.o-return-to-the-rule",
-          "score": 106.39
+          "id": "series-engine-different-outcomes.o-the-long-rule",
+          "score": 106.03
         },
         {
           "id": "series-engine-different-outcomes.o-examples-as-entries",
-          "score": 106.18
+          "score": 104.39
+        },
+        {
+          "id": "series-engine-different-outcomes.o-a-rule-on-the-long-edge",
+          "score": 104.28
+        },
+        {
+          "id": "series-engine-different-outcomes.o-a-compact-opening",
+          "score": 103.31
         },
         {
           "id": "series-engine-different-outcomes.o-cases-flank-the-premise",
-          "score": 104.91
-        },
-        {
-          "id": "series-engine-different-outcomes.o-pattern-beside-two-separate-returns",
-          "score": 103.13
+          "score": 101.92
         },
         {
           "id": "series-engine-different-outcomes.o-one-case-then-the-rule",
-          "score": 102.55
+          "score": 98.94
+        },
+        {
+          "id": "series-engine-different-outcomes.o-pattern-beside-two-separate-returns",
+          "score": 97.42
         }
       ],
       "rejected": [
@@ -20951,116 +21035,44 @@
     },
     {
       "master": "synopsis-continuous",
-      "proposed": 27,
+      "proposed": 9,
       "kept": [
         {
-          "id": "synopsis-continuous.d2o-reading-edge",
-          "score": 103.6
+          "id": "synopsis-continuous.o-reading-edge",
+          "score": 100.81
         },
         {
-          "id": "synopsis-continuous.d2o-inset-page",
-          "score": 102.13
-        },
-        {
-          "id": "synopsis-continuous.d2o-synopsis-enters-low",
-          "score": 101.78
-        },
-        {
-          "id": "synopsis-continuous.d2o-synopsis-in-a-longer-column",
-          "score": 99.89
+          "id": "synopsis-continuous.o-synopsis-in-a-longer-column",
+          "score": 99.41
         },
         {
           "id": "synopsis-continuous.o-heading-rail",
-          "score": 99.66
+          "score": 98.01
         },
         {
-          "id": "synopsis-continuous.d2o-synopsis-at-the-center",
-          "score": 99.19
+          "id": "synopsis-continuous.o-low-reading-field",
+          "score": 97.47
+        },
+        {
+          "id": "synopsis-continuous.o-inset-page",
+          "score": 97.42
+        },
+        {
+          "id": "synopsis-continuous.o-synopsis-enters-low",
+          "score": 97.42
+        },
+        {
+          "id": "synopsis-continuous.o-with-a-broad-margin",
+          "score": 97.36
         },
         {
           "id": "synopsis-continuous.o-synopsis-at-the-center",
-          "score": 98.76
-        },
-        {
-          "id": "synopsis-continuous.d0o-heading-rail",
-          "score": 97.07
+          "score": 96.44
         }
       ],
       "rejected": [
         {
-          "id": "synopsis-continuous.d1",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "synopsis-continuous.d1o-heading-rail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "synopsis-continuous.d1o-inset-page",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "synopsis-continuous.d1o-reading-edge",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "synopsis-continuous.d1o-synopsis-at-the-center",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "synopsis-continuous.d1o-synopsis-enters-low",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "synopsis-continuous.d1o-synopsis-in-a-longer-column",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "synopsis-continuous.d2o-heading-rail",
-          "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "synopsis-continuous.d0",
-          "reason": "Fit: main-copy/L/public-sans, 17.1 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "synopsis-continuous.d0o-inset-page",
-          "reason": "Fit: main-copy/L/public-sans, 30.6 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "synopsis-continuous.d0o-reading-edge",
-          "reason": "Fit: main-copy/L/libre-baskerville, 38.9 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "synopsis-continuous.d0o-synopsis-at-the-center",
-          "reason": "Fit: main-copy/L/public-sans, 30.6 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "synopsis-continuous.d0o-synopsis-enters-low",
-          "reason": "Fit: main-copy/L/public-sans, 4.2 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "synopsis-continuous.d0o-synopsis-in-a-longer-column",
-          "reason": "Fit: main-copy/L/lora, 7.1 px overflow, 0 missing glyphs."
-        },
-        {
-          "id": "synopsis-continuous.o-synopsis-enters-low",
-          "reason": "Thumbnail too close to synopsis-continuous.d2o-synopsis-enters-low."
-        },
-        {
-          "id": "synopsis-continuous.d2",
-          "reason": "Thumbnail too close to synopsis-continuous."
-        },
-        {
-          "id": "synopsis-continuous.o-inset-page",
-          "reason": "Thumbnail too close to synopsis-continuous.d2o-inset-page."
-        },
-        {
-          "id": "synopsis-continuous.o-reading-edge",
-          "reason": "Thumbnail too close to synopsis-continuous.d2o-reading-edge."
-        },
-        {
-          "id": "synopsis-continuous.o-synopsis-in-a-longer-column",
+          "id": "synopsis-continuous.o-facing-page",
           "reason": "Bottom fifth by space, balance, grid alignment and measured slack."
         }
       ]

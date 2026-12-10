@@ -24,6 +24,8 @@
 
 ## Log
 
+- 2026-12-10 The 210-layout checkpoint verified the actual print folios, both Impact and Budget paste routes, all 40 visual snapshots and 60 editable decks. The next pass is the gallery opening and a documentary artistic approach. The review and continuation receipt are linked in `codex/STATE.md`.
+
 - 2026-12-09 Overnight run checkpoints are in `codex/STATE.md`. The setup, schema, eight sample films, public references and writing pipeline are committed. Browser export and the bank review are in progress.
 
 - 2026-12-09 17:50 `CODEX_BRIEF.md` and `codex/` (state, precedents, review sheet) written for a 12-hour unattended Codex run.

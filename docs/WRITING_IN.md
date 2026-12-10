@@ -10,7 +10,7 @@ The ten recipes in [library/recipes](../library/recipes/) set the order before t
 
 For a long section, the editor tries a roomier layout or continues it on the next page at the same type size. The layouts offered for a page carry the same passages. If part of the writing still needs room, the preview shows it. Move that section or try another type size to restore the download. Choose **Read deck** to read the same writing and pictures in a single column on a phone.
 
-For an A4 or US Letter page, choose **One-sheet** and set **Paper size**. The builder keeps extra writing on continuation pages of the same size. **Print / save PDF** uses the selected paper.
+For an A4 or US Letter page, choose **One-sheet** and set **Paper size**. The builder keeps extra writing on continuation pages of the same size. US Letter continuation pages can carry the supplied title and show their place in the finished deck. **Print / save PDF** uses the selected paper.
 
 Open **Use colors from a still** in Appearance to preview day and night colors drawn from your picture. Choose **Use these colors** to apply them to the deck. The still stays as you supplied it. Select a library palette before generating a share code for page choices.
 
@@ -44,13 +44,17 @@ For audio drama, use **Opening sound**, **Audio script status**, **Speaker and p
 
 For a game pitch, use **Player action**, **Interaction status**, **Immediate response**, and **Later consequence**. Give a branch **Shared situation**, **Branch status**, **Left choice**, **Right choice**, **Rejoin event**, and **Persistent effect**. On a page about a changing place, use **Earlier world state**, **Later world state**, **Evidence status**, **State trigger**, and **Persistence scope**. Describe a change the player can recognize.
 
+Use **Audience** for the people who recognize the story and **First invitation** for the group you would invite. **Ask** can carry the request in one passage. Use **Next action** when you have a separate action for the moment after the reply. **Next edit** sets a supplied working instruction beside **Other notes**.
+
+Use **Budget driver** to name what could change the estimate in up to four words, then explain the condition and its consequence under **Budget**. Use **Impact** for the proposed screening or discussion, and **First impact observation**, **Second impact observation**, and **Third impact observation** for the details the audience would compare.
+
 Choose **Essay Film** to lead with the filmmaker’s position, then read the supplied evidence before the inquiry develops. Choose **Dance Film** to put the camera rule before a movement the reader can follow. Add a rehearsal or sound section when you have it. [Stories We Tell](https://www.nfb.ca/film/stories_we_tell/) · [Pas de deux](https://www.nfb.ca/film/pas_de_deux/)
 
 Copy In also recognizes application headings including **Connection and Point of View**, **Accountability and Community Care**, **Fundraising Strategy**, **Funding Detail**, and **Grant Impact**. Keep proposed, pending, and confirmed work in the wording you supply. [Sundance Documentary Fund proposal checklist](https://live-sundance-org.pantheonsite.io/wp-content/uploads/2026/05/Proposal-Checklist-2027-Sundance-Institute-Documentary-Fund-Application.pdf)
 
 For a comparison with three, four, or six works, use **First comparison** to name the first title and **First comparison reason** to give the specific choice it helps explain. Repeat with **Second comparison**, **Second comparison reason**, and the sections that follow in order. Use **Comparisons** when the references read as one passage.
 
-Each choice and recipe page gives a reason. The current data contains 205 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
+Each choice and recipe page gives a reason. The current data contains 212 Copy In rules, 152 genre decisions, 15 answer and assignment rules, and 175 recipe page and spare decisions. Alternate phrasings of the same section count as one Copy In rule.
 
 ## Paste test
 

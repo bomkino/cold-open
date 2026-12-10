@@ -1,0 +1,26 @@
+{
+  "audience-first-invitation": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "shared-experience": {
+        "text": "For people who learned to swim in a public pool\nand the people who kept it open for them."
+      },
+      "first-invitation": {
+        "text": "Local swimming clubs and public pool staff are the first groups we would invite."
+      }
+    }
+  },
+  "ask-morning-and-rehearsal": {
+    "sample": "the-pool-at-six",
+    "copy": {
+      "request": {
+        "block": "ask",
+        "text": "We are looking for a short film producer and one pool\nwith an uninterrupted morning of access."
+      },
+      "next-action": {
+        "block": "ask",
+        "text": "The next step is a timed rehearsal on the deck with the four performers."
+      }
+    }
+  }
+}

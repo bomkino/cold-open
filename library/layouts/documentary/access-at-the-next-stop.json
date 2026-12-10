@@ -3,17 +3,17 @@
   "family": "documentary",
   "name": "Access before the next field check",
   "beat": "access",
-  "purpose": "Read known access and the remaining terms before reaching one practical field check.",
+  "purpose": "Read provisional operator access and what participants choose, then reach the field check that still needs a walk.",
   "rationale": {
     "beat": "Keep provisional access precise and name the work that still has to happen.",
-    "why_this_composition": "A short mark joins the provisional permission and the next check. The two notes stay close enough to be read as one account of access.",
-    "use_when": "The text already distinguishes a meaningful permission or condition from one concise next check.",
-    "avoid_when": "If a limit needs several clauses or extensive context, give it a full reading field in the permissions boundary.",
+    "why_this_composition": "Give both sets of terms a shared start. Change the paper under the unanswered question so the unfinished field check has a place of its own.",
+    "use_when": "The filmmaker can state provisional access and name one next field check in their own words.",
+    "avoid_when": "Use the permissions boundary when the conditions need a longer reading field.",
     "pairs_with": [
       "access-and-limit",
       "ethics-with-space"
     ],
-    "teaches": "State what has been agreed or is still provisional. Put the remaining terms and field check in the same reading group.",
+    "teaches": "State the operator’s terms and the participant’s choice separately. Keep the next outdoor check visibly open.",
     "precedent": [
       "codex/PRECEDENTS.md#structure-and-copy"
     ]
@@ -38,20 +38,20 @@
     "documentary",
     "copy-gated"
   ],
-  "soul": "The pending cabin agreement stays in view while the reader reaches the question at the next stop.",
+  "soul": "The page changes ground when the crew leaves the cabin terms to ask where a passenger can wait out of the rain.",
   "background": "paper",
   "layers": [
     {
       "type": "shape",
-      "id": "limit-rule",
-      "box": {
-        "x": 117,
-        "y": 31,
-        "w": 1,
-        "h": 23
-      },
+      "id": "open-location-field",
       "shape": "rect",
-      "color": "accent"
+      "color": "ink",
+      "box": {
+        "x": 0,
+        "y": 59,
+        "w": 192,
+        "h": 49
+      }
     },
     {
       "type": "text",
@@ -60,10 +60,10 @@
       "role": "label",
       "color": "ink-muted",
       "box": {
-        "x": 18,
-        "y": 15,
-        "w": 105,
-        "h": 8
+        "x": 8,
+        "y": 10,
+        "w": 110,
+        "h": 9
       },
       "align": "left",
       "anchor": "top",
@@ -76,38 +76,74 @@
       }
     },
     {
+      "type": "shape",
+      "id": "limit-rule",
+      "box": {
+        "x": 8,
+        "y": 22,
+        "w": 176,
+        "h": 0.3
+      },
+      "shape": "rect",
+      "color": "rule",
+      "intentionalGridBreak": "A three-pixel rule keeps the two reading fields aligned without drawing a heavy bar."
+    },
+    {
       "type": "text",
       "id": "main-copy",
       "beat": "access",
       "role": "subtitle",
       "color": "ink",
       "box": {
-        "x": 18,
-        "y": 31,
-        "w": 94,
-        "h": 68
+        "x": 8,
+        "y": 25,
+        "w": 80,
+        "h": 31
       },
       "align": "left",
       "anchor": "top",
       "teaching": {
         "minWords": 1,
-        "maxWords": 67,
-        "placeholder": "Say who can participate, where, and on what terms.",
-        "example": "The operator is provisionally open to filming\nthe crossing, pending cabin layout.\n\nOte, Vela, Ari and Nevin each choose\nwhich parts we can see.",
-        "caveat": "Keep any condition that changes the permission."
+        "maxWords": 18,
+        "placeholder": "State the operator’s terms and what is pending.",
+        "example": "The operator is provisionally open to filming\nthe crossing, pending cabin layout.",
+        "caveat": "Name the specific permission condition or limit before the next sentence."
       }
+    },
+    {
+      "type": "text",
+      "id": "participant-boundary",
+      "beat": "access",
+      "role": "subtitle",
+      "color": "ink",
+      "box": {
+        "x": 104,
+        "y": 25,
+        "w": 80,
+        "h": 31
+      },
+      "align": "left",
+      "anchor": "top",
+      "teaching": {
+        "minWords": 0,
+        "maxWords": 49,
+        "placeholder": "Give the next access term or the participant’s choice.",
+        "example": "Ote, Vela, Ari and Nevin each choose\nwhich parts we can see.",
+        "caveat": "Use a choice or condition the filmmaker supplied. Leave it empty for a one-part access note."
+      },
+      "hideWhenEmpty": true
     },
     {
       "type": "text",
       "id": "access-limit",
       "beat": "access-limits",
-      "role": "body",
-      "color": "ink",
+      "role": "title",
+      "color": "paper",
       "box": {
-        "x": 125,
-        "y": 31,
-        "w": 50,
-        "h": 63
+        "x": 8,
+        "y": 66,
+        "w": 150,
+        "h": 36
       },
       "align": "left",
       "anchor": "top",
@@ -121,450 +157,554 @@
     }
   ],
   "axes": {
-    "mirrors": [
-      false,
-      true
-    ],
-    "rule": "Read both states in the same group. Keep the mark with the start of the field check.",
+    "rule": "Keep operator and participant terms on paper. Give the unanswered field check its own inverse reading area.",
     "arrangements": [
       {
         "id": "check-after-the-terms",
         "name": "Read down to the walk",
-        "why": "Give the terms a readable field, then put the walk check directly below on the same edge.",
+        "why": "Put both terms on one broad edge where the permission needs a longer line.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 0,
+              "y": 62,
+              "w": 192,
+              "h": 46
+            }
+          },
           {
             "id": "page-heading",
             "box": {
               "x": 8,
-              "y": 9,
-              "w": 117,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 8,
-              "y": 21,
-              "w": 106,
-              "h": 39
-            },
-            "align": "left",
-            "anchor": "top"
+              "y": 8,
+              "w": 124,
+              "h": 9
+            }
           },
           {
             "id": "limit-rule",
             "box": {
               "x": 8,
-              "y": 62,
-              "w": 12,
-              "h": 1
+              "y": 20,
+              "w": 110,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 124,
+              "h": 19
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 8,
+              "y": 43,
+              "w": 131,
+              "h": 17
             }
           },
           {
             "id": "access-limit",
             "box": {
               "x": 8,
-              "y": 68,
-              "w": 100,
-              "h": 34
-            },
-            "align": "left",
-            "anchor": "top"
+              "y": 69,
+              "w": 159,
+              "h": 35
+            }
           }
         ]
       },
       {
         "id": "check-in-a-narrow-note",
-        "name": "The walk check beside the terms",
-        "why": "Carry the field check beside the provisional terms on the same top line.",
+        "name": "The operator gets the long line",
+        "why": "Widen the cabin terms and keep a short field check at the lower edge.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 0,
+              "y": 57,
+              "w": 192,
+              "h": 51
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 9,
-              "y": 13,
+              "x": 10,
+              "y": 11,
               "w": 106,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 9,
-              "y": 27,
-              "w": 98,
-              "h": 73
-            },
-            "align": "left",
-            "anchor": "top"
+              "h": 9
+            }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 113,
-              "y": 27,
-              "w": 1,
-              "h": 25
+              "x": 10,
+              "y": 20,
+              "w": 172,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 10,
+              "y": 23,
+              "w": 91,
+              "h": 31
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 109,
+              "y": 23,
+              "w": 73,
+              "h": 32
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 121,
-              "y": 27,
-              "w": 61,
-              "h": 68
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 10,
+              "y": 64,
+              "w": 157,
+              "h": 36
+            }
           }
         ]
       },
       {
         "id": "both-questions-along-one-line",
-        "name": "Two notes at one start",
-        "why": "Set the terms and the next practical question in adjacent reading fields.",
+        "name": "The walk takes half the page",
+        "why": "Lift the terms to leave room for a large and immediate field question.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 0,
+              "y": 49,
+              "w": 192,
+              "h": 59
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 30,
-              "y": 25,
-              "w": 102,
+              "x": 8,
+              "y": 8,
+              "w": 125,
               "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 30,
-              "y": 40,
-              "w": 88,
-              "h": 63
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 123,
-              "y": 40,
-              "w": 1,
+              "x": 8,
+              "y": 17,
+              "w": 176,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 20,
+              "w": 76,
+              "h": 27
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 98,
+              "y": 20,
+              "w": 86,
               "h": 27
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 130,
-              "y": 40,
-              "w": 55,
-              "h": 59
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 8,
+              "y": 56,
+              "w": 166,
+              "h": 44
+            }
           }
         ]
       },
       {
         "id": "inset-permission",
-        "name": "An inset permission note",
-        "why": "Keep both pieces of the access note on an inset reading edge.",
+        "name": "A field question inside the page",
+        "why": "Use a measured inset when the page needs to sit beside other paper-led notes.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 15,
+              "y": 57,
+              "w": 162,
+              "h": 45
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 34,
-              "y": 14,
-              "w": 115,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 34,
-              "y": 26,
-              "w": 113,
-              "h": 36
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 23,
+              "y": 10,
+              "w": 114,
+              "h": 9
+            }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 34,
-              "y": 65,
-              "w": 13,
-              "h": 1
+              "x": 23,
+              "y": 21,
+              "w": 146,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 23,
+              "y": 25,
+              "w": 72,
+              "h": 29
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 102,
+              "y": 25,
+              "w": 67,
+              "h": 30
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 34,
-              "y": 71,
-              "w": 101,
-              "h": 32
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 23,
+              "y": 64,
+              "w": 141,
+              "h": 33
+            }
           }
         ]
       },
       {
         "id": "check-at-the-return",
-        "name": "Check at the next reading line",
-        "why": "Give the question its own line directly under the terms.",
+        "name": "The walk reads at the foot",
+        "why": "Give both access terms their deepest uninterrupted field before the open check.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 0,
+              "y": 67,
+              "w": 192,
+              "h": 41
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 57,
-              "y": 10,
-              "w": 109,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 57,
-              "y": 22,
-              "w": 111,
-              "h": 42
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 8,
+              "y": 16,
+              "w": 110,
+              "h": 9
+            }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 57,
-              "y": 66,
-              "w": 16,
-              "h": 1
+              "x": 8,
+              "y": 29,
+              "w": 176,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "w": 80,
+              "h": 32
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 104,
+              "y": 32,
+              "w": 80,
+              "h": 32
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 57,
-              "y": 72,
-              "w": 98,
+              "x": 8,
+              "y": 74,
+              "w": 169,
               "h": 30
-            },
-            "align": "left",
-            "anchor": "top"
+            }
           }
         ]
       },
       {
         "id": "permission-on-one-side",
-        "name": "Both terms on one side",
-        "why": "Keep the provisional reply and the field question as a single left-hand reading group.",
+        "name": "Across the change in ground",
+        "why": "Keep both statements one above the other and give the question its own tall field beside them.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 100,
+              "y": 0,
+              "w": 92,
+              "h": 108
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 22,
-              "y": 19,
-              "w": 116,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 22,
-              "y": 31,
-              "w": 112,
-              "h": 35
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 8,
+              "y": 12,
+              "w": 83,
+              "h": 9
+            }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 22,
-              "y": 70,
-              "w": 12,
-              "h": 1
+              "x": 8,
+              "y": 26,
+              "w": 83,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 31,
+              "w": 83,
+              "h": 23
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 8,
+              "y": 57,
+              "w": 83,
+              "h": 43
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 22,
-              "y": 76,
-              "w": 106,
-              "h": 28
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 109,
+              "y": 30,
+              "w": 74,
+              "h": 60
+            }
           }
         ]
       },
       {
         "id": "permission-then-the-walk",
-        "name": "The terms before the next stop",
-        "why": "Keep the field check near enough to be read along with the provisional terms.",
+        "name": "The walk steps to the right",
+        "why": "Carry the two terms across one line, then move the unanswered question into the far lower field.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 58,
+              "y": 54,
+              "w": 134,
+              "h": 54
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 10,
-              "y": 35,
-              "w": 107,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 10,
-              "y": 47,
-              "w": 94,
-              "h": 56
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 8,
+              "y": 8,
+              "w": 139,
+              "h": 9
+            }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 109,
-              "y": 48,
-              "w": 1,
-              "h": 22
+              "x": 8,
+              "y": 19,
+              "w": 176,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 23,
+              "w": 80,
+              "h": 28
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 104,
+              "y": 23,
+              "w": 80,
+              "h": 28
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 117,
-              "y": 47,
-              "w": 57,
-              "h": 56
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 67,
+              "y": 62,
+              "w": 116,
+              "h": 37
+            }
           }
         ]
       },
       {
         "id": "access-on-the-right",
-        "name": "An access note at the outside edge",
-        "why": "Use one outer reading edge for the access note and the question it leaves open.",
+        "name": "The check sits beside the terms",
+        "why": "Give the outdoor question the left field and keep both permissions together on the right.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 94,
+              "h": 108
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 80,
-              "y": 13,
-              "w": 104,
-              "h": 8
-            },
-            "align": "right",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 74,
-              "y": 25,
-              "w": 110,
-              "h": 43
-            },
-            "align": "right",
-            "anchor": "top"
+              "x": 105,
+              "y": 12,
+              "w": 78,
+              "h": 9
+            }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 170,
-              "y": 69,
-              "w": 14,
-              "h": 1
+              "x": 105,
+              "y": 26,
+              "w": 78,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 105,
+              "y": 31,
+              "w": 78,
+              "h": 23
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 105,
+              "y": 57,
+              "w": 78,
+              "h": 43
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 77,
-              "y": 74,
-              "w": 107,
-              "h": 29
-            },
-            "align": "right",
-            "anchor": "top"
+              "x": 8,
+              "y": 35,
+              "w": 78,
+              "h": 56
+            }
           }
         ]
       },
       {
         "id": "working-check-at-the-table",
-        "name": "Permission and the field check at the table",
-        "why": "Start both working notes on the same line beneath the section label.",
+        "name": "Terms and check in a low band",
+        "why": "Bring the terms into one low working line and set the shorter check against the right edge.",
         "layers": [
+          {
+            "id": "open-location-field",
+            "box": {
+              "x": 0,
+              "y": 69,
+              "w": 192,
+              "h": 39
+            }
+          },
           {
             "id": "page-heading",
             "box": {
-              "x": 22,
-              "y": 20,
-              "w": 118,
-              "h": 8
-            },
-            "align": "left",
-            "anchor": "top"
-          },
-          {
-            "id": "main-copy",
-            "box": {
-              "x": 22,
-              "y": 34,
-              "w": 92,
-              "h": 66
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 8,
+              "y": 24,
+              "w": 122,
+              "h": 9
+            }
           },
           {
             "id": "limit-rule",
             "box": {
-              "x": 120,
-              "y": 34,
-              "w": 1,
-              "h": 24
+              "x": 8,
+              "y": 38,
+              "w": 176,
+              "h": 0.3
+            }
+          },
+          {
+            "id": "main-copy",
+            "box": {
+              "x": 8,
+              "y": 41,
+              "w": 81,
+              "h": 25
+            }
+          },
+          {
+            "id": "participant-boundary",
+            "box": {
+              "x": 103,
+              "y": 41,
+              "w": 81,
+              "h": 25
             }
           },
           {
             "id": "access-limit",
             "box": {
-              "x": 128,
-              "y": 34,
-              "w": 51,
-              "h": 64
-            },
-            "align": "left",
-            "anchor": "top"
+              "x": 94,
+              "y": 74,
+              "w": 90,
+              "h": 32
+            }
           }
         ]
       }

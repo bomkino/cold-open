@@ -62,6 +62,8 @@ export async function verifyPortraits(browser, newProof, origin, artifact) {
       const slotsByPage = await printPages.evaluateAll((pages) => pages.map((printPage) => ({
         paper: printPage.dataset.paper,
         slots: [...printPage.querySelectorAll('.co-copy')].map((slot) => slot.textContent),
+        runningHead: printPage.querySelector('[data-layer="running-head"]')?.textContent,
+        folio: printPage.querySelector('[data-layer="print-folio"]')?.textContent,
       })));
       assert.equal(slotsByPage.length, await preview.count());
       assert.ok(slotsByPage.length > 2);
@@ -69,6 +71,14 @@ export async function verifyPortraits(browser, newProof, origin, artifact) {
       const before = slotsByPage[0].slots;
       assert.ok(Object.values(fields).every(text => before.some(slot => normalize(slot) === text)));
       assert.ok(slotsByPage.at(-1).slots.some(slot => normalize(slot).endsWith('Mara takes the last bus home.')));
+      if (paper === 'letter') {
+        assert.equal(slotsByPage[0].folio,undefined);
+        for (const [index, printed] of slotsByPage.slice(1).entries()) {
+          assert.equal(normalize(printed.runningHead),fields['film-title']);
+          assert.equal(normalize(printed.folio),`${String(index + 2).padStart(2,'0')} / ${String(slotsByPage.length).padStart(2,'0')}`);
+        }
+        await preview.nth(1).screenshot({path:`${artifact}/one-sheet-letter-continuation.jpg`,type:'jpeg',quality:87,animations:'disabled'});
+      }
 
       await leadSlide.screenshot({path:`${artifact}/one-sheet-${paper}-preview.jpg`,type:'jpeg',quality:87,animations:'disabled'});
       const download = page.waitForEvent('download');
@@ -103,6 +113,12 @@ export async function verifyPortraits(browser, newProof, origin, artifact) {
         assert.doesNotMatch(selected, /Preview my deck|Paste your writing|Download PowerPoint/);
       }
       await page.emulateMedia({ media: 'screen' });
+      if (paper === 'letter') {
+        await page.getByRole('button',{name:'Check deck',exact:true}).press('Enter');
+        const count = slotsByPage.length - 1;
+        await page.getByText(new RegExp(`${count} numeric folios checked\\.`)).waitFor({state:'visible'});
+        assert.equal(await page.locator('#slide-check-issues [data-code="folio"]').count(),0);
+      }
       await page.locator('#source-copy').fill(`${lead}\n\nStory: ${'UnbrokenText'.repeat(450)}`);
       await page.locator('#sort-writing').click();
       await page.locator('#settings-form button[type=submit]').click();

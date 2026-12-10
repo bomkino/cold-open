@@ -247,7 +247,8 @@ function choicesFor(master: MasterChoice): LayoutChoice[] {
   return [...(master.base ? [master.base] : []), ...master.variants];
 }
 
-function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePicture[], next: { index: number; used: Set<string> }, sampleArt: boolean) {
+function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePicture[], next: { index: number; used: Set<string> },
+  sampleArt: boolean, running: { title?: string; number: number; total: number }) {
   if (!page.layout) return undefined;
   const selected = choices.get(page.id);
   const master = page.options.find((option) => option.master.id === selected?.master);
@@ -267,15 +268,27 @@ function slideFor(page: PlannedPage, pictures: SitePicture[], plates: SitePictur
     if (picture.standIn) continue;
     next.index++;
   }
-  const slide = getSlide(layout, copy, activeStyle, attachments, beatName(page.beat));
-  for (const box of slide.boxes) {
-    if (box.type !== 'text') continue;
-    const font = activeMetrics.get(box.fontFile);
-    if (font) {
-      const result = fitPositionedText(box, font);
-      if (!result.missingCodePoints.length) box.lines = result.lines;
+  const metadata: Record<string, { text: string }> = {};
+  for (const layer of layout.layers) {
+    if (layer.type !== 'text' || Object.hasOwn(copy, layer.id)) continue;
+    if (layer.beat === 'deck-running-title' && running.title) metadata[layer.id] = { text: running.title };
+    if (layer.beat === 'deck-folio') {
+      const number = String(running.number).padStart(2, '0');
+      const total = String(running.total).padStart(2, '0');
+      metadata[layer.id] = { text: `${number} / ${total}` };
     }
   }
+  const slide = getSlide(layout, { ...copy, ...metadata }, activeStyle, attachments, beatName(page.beat));
+  slide.boxes = slide.boxes.filter((box) => {
+    if (box.type !== 'text') return true;
+    const derived = Object.hasOwn(metadata, box.id);
+    const font = activeMetrics.get(box.fontFile);
+    if (!font) return !derived;
+    const result = fitPositionedText(box, font);
+    if (derived && !result.fits) return false;
+    if (!result.missingCodePoints.length) box.lines = result.lines;
+    return true;
+  });
   const fixed = Object.entries(slots ?? {});
   const intentionalPictureLayers = new Set(fixed.filter(([slot, src]) => attachments[slot]?.src === src &&
     fixed.some(([other, picture]) => other !== slot && picture === src && attachments[other]?.src === src)).map(([slot]) => slot));
@@ -301,8 +314,11 @@ function drawDeck(refocus?: { index: number; field: number }): void {
   const usingLocal = wantsStills && localPictures.length > 0;
   const pictures = usingLocal ? localPictures.map(({ asset }) => asset) : wantsStills && sampleId ? sampleAssets(catalog, sampleId) : [];
   const next = { index: 0, used: new Set<string>() };
+  const running = { title: currentPlan.blocks.find(({ beat }) => beat === 'cover')?.text,
+    number: 0, total: currentPlan.pages.filter(({ layout }) => layout).length };
   const slideRows = currentPlan.pages.map((page, index) => {
-    const resolved = slideFor(page, pictures, plates, next, Boolean(sampleId) && wantsStills && !usingLocal);
+    if (page.layout) running.number++;
+    const resolved = slideFor(page, pictures, plates, next, Boolean(sampleId) && wantsStills && !usingLocal, running);
     const slide = resolved?.slide;
     const row = make('li', 'deck-page');
     const ui = make('div', 'deck-page-details');

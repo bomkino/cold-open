@@ -357,30 +357,30 @@
     }
   ],
   "prompts": [
-      {
-        "id": "master-one-sheet-a4-evidence-still",
-        "film": "generic",
-        "beat": "one-sheet",
-        "ratio": 1.85,
-        "layout": "one-sheet-a4-evidence",
-        "slot": "evidence-still",
-        "fallbackAsset": "next-pool-last-length-underwater",
-        "use": "master",
-        "prompt": "A horizontal film still near 1.85:1. Show an action and its observer in the same frame. In the fictional municipal pool, Ludo reaches forward below the surface while Mara watches from the deck. Keep the action readable across the frame with neutral tile, blue-green water and no type or logos.",
-        "notes": "Uses an existing reviewed still from The Pool at Six in the gallery."
-      },
-      {
-        "id": "master-one-sheet-letter-evidence-still",
-        "film": "generic",
-        "beat": "one-sheet",
-        "ratio": 0.6686,
-        "layout": "one-sheet-letter-evidence",
-        "slot": "evidence-still",
-        "fallbackAsset": "next-pool-mara-person-in-action",
-        "use": "master",
-        "prompt": "An upright still near 2:3. Show a person in a decisive physical action. In the fictional pool plant room, Mara reaches over the pipe to shut down the pump. Keep both the gesture and the object in frame. Use neutral metal and clean local light with no type or logos.",
-        "notes": "Uses an existing reviewed still from The Pool at Six in the gallery."
-      },
+    {
+      "id": "master-one-sheet-a4-evidence-still",
+      "film": "generic",
+      "beat": "one-sheet",
+      "ratio": 1.85,
+      "layout": "one-sheet-a4-evidence",
+      "slot": "evidence-still",
+      "fallbackAsset": "next-pool-last-length-underwater",
+      "use": "master",
+      "prompt": "A horizontal film still near 1.85:1. Show an action and its observer in the same frame. In the fictional municipal pool, Ludo reaches forward below the surface while Mara watches from the deck. Keep the action readable across the frame with neutral tile, blue-green water and no type or logos.",
+      "notes": "Uses an existing reviewed still from The Pool at Six in the gallery."
+    },
+    {
+      "id": "master-one-sheet-letter-evidence-still",
+      "film": "generic",
+      "beat": "one-sheet",
+      "ratio": 0.6686,
+      "layout": "one-sheet-letter-evidence",
+      "slot": "evidence-still",
+      "fallbackAsset": "next-pool-mara-person-in-action",
+      "use": "master",
+      "prompt": "An upright still near 2:3. Show a person in a decisive physical action. In the fictional pool plant room, Mara reaches over the pipe to shut down the pump. Keep both the gesture and the object in frame. Use neutral metal and clean local light with no type or logos.",
+      "notes": "Uses an existing reviewed still from The Pool at Six in the gallery."
+    },
     {
       "id": "pool-threshold",
       "film": "the-pool-at-six",
@@ -7131,6 +7131,54 @@
       "fallbackAsset": "commission-commercial-latch-upright",
       "prompt": "One original fictional film-treatment studio still from a practical concept test, no lettering. An unbranded charcoal molded hard case with a small matte stainless flip latch rests flat on a well-used neutral brushed-steel service-kitchen workbench. A bolted rectangular gray bench stop is physically flush against the case corner, visible to the right of the latch. One adult's plain pale gray work-shirt cuff enters and a single normal hand starts lifting the latch with the side of their thumb. Photograph the exact instant when the empty case stays seated on the workbench and the catch has just started to rise. The frame clearly contains all three relevant details: the thumb, complete hinge and latch, and the rigid bench stop touching the case. Fifty millimeter lens at bench height, real marks in the steel, one ordinary cool window on the left. Neutral white seam highlights, natural skin, medium cool deep gray shadows. No global yellow, orange or teal color wash. Fine low-contrast texture, nothing dazzling or slick. No second hand, people elsewhere, eyes, tattoo, logo, text, graphic labels, frame border or panel. Native vertical 9:16, at least 1600 pixels tall. The thumb, hinge, and bench stop share a level just below the center of the portrait. Move close enough to emphasize the latch but leave generous room on both sides of the three points, with steel bench below and the ordinary darker corner of the kitchen up top. Hands and props should be convincing at native size.",
       "notes": "A fictional illustrative framing study. Preserve the visible bench stop and whole latch."
+    },
+    {
+      "id": "juniper-contained-wind",
+      "film": "juniper-and-the-weather-wardrobe",
+      "beat": "cover",
+      "ratio": 0.8148148148148148,
+      "layout": "cover-first-thing-the-audience-knows",
+      "slot": "fact-in-the-world",
+      "prompt": "Make a single fresh native 9:16 portrait image, 941 × 1672 pixels or taller, one head-to-toe frame with no borders, for an original invented animated feature. The final poster aperture crops the top and bottom, so place the girl’s face, both hands, sewn edge, bulge in the sheet, and the neighboring hanging laundry entirely in the middle 62 percent of image height. Ordinary courtyard in a small tram town under slate-blue evening, camera nearly waist-high on the yard side of the line. In three-quarter profile a short fictional child with an ink-black cheek-length bob, weathered muted ochre wool coat and blue-gray clothes is in the middle of folding a wet indigo bedsheet. Her near hand brings one corner diagonally over the center while her far hand catches the other part of that same folded hem. A SINGLE hollow rounded air pocket rises tightly from inside the seam between her opposing grips. There should be no visible wind itself. She watches the pocket as if she has just felt it kick against her hands. A cream towel on the neighboring line hangs straight down and a rag on a short courtyard wall lies still. Keep both quiet pieces of fabric next to the bulge, not high above it. The upper extreme may hold a quiet slate roof and pale sky; the lower extreme may hold stone paving and a cropped plain laundry tub. Compose the idea in the central rectangle, with the face upper left and the dark-blue pocket immediately below it, supported by a single clean gray contour on the seam. Build everything from uneven matte torn paper layers, charcoal tooth and translucent blue tissue along the pressure edge; local stitches and fibers with actual worn fabric folds. Quiet cold-gray shadows and neutral cotton, subtle warm mustard on the coat only. Plain material theatricality, one real action and an attentive ordinary face. No type, marks, designer frame, ripples in the sky, glow, magic particle effects, unusual anatomy, branding, borrowed art, allover amber, or yellow color wash.",
+      "use": "master",
+      "fallbackAsset": "juniper-contained-wind",
+      "notes": "An original fictional illustration reviewed at the authored crop."
+    },
+    {
+      "id": "tide-witness-from-the-bench",
+      "film": "the-tide-has-a-timetable",
+      "beat": "quote",
+      "ratio": 2.39,
+      "layout": "witness-voice-in-frame",
+      "slot": "context",
+      "prompt": "Create one original edge-to-edge fictional documentary concept photograph, composed native 2.39:1 widescreen, at least 1600 pixels across. The camera is physically INSIDE a small anonymous covered replacement-bus shelter, at seated passenger eye height, looking obliquely out along a narrow wet road. In the lower left corner show the end of one simple dark bench. On the left foreground margin, a rain-marked glass pane, a scratched pale gray support and a small piece of the plain canopy underside show we are sheltered. Leave an open exit and clear view beside the pane. The road approaches from the center-right and curves visibly left behind a low leafless winter hedge halfway back; place the bend itself well within the middle half of the panoramic frame. Damp grass and a low gray inlet hill beyond the hedge, ordinary rough wet tarmac and no deep water. Neither bus nor person has arrived. This is the unremarkable view a person checks each time they look up. Fixed 35mm at bench height, oyster-gray winter daylight, steel-gray shelter, dark charcoal road, subdued hedge and faint neutral brown stems, fine photographic texture and believable silver rain. Neutral whites and no overall warm, yellow or cyan grade. No readable signs, stop names, plates, human figures, bus, logos, text, identifiers, lighting effects or drawn border. Let the glass and bench give ordinary perspective and the bend be easy to read at thumbnail size.",
+      "use": "master",
+      "fallbackAsset": "tide-witness-from-the-bench",
+      "notes": "An original fictional illustration reviewed at the authored crop."
+    },
+    {
+      "id": "pool-sound-leaves-the-deck",
+      "film": "the-pool-at-six",
+      "beat": "sound",
+      "ratio": 1.85,
+      "layout": "wild-sound-crosses-the-cut",
+      "slot": "sound-first-space",
+      "prompt": "Create one original edge-to-edge photographic staging still for an invented neighborhood pool drama, landscape 1.85:1 and at least 1600 pixels across. Ordinary municipal indoor pool before dawn, worn ivory square tiles, muted marine-teal water, dull stainless rails. The camera is low at deck edge at a believable 35mm distance. One fictional late-middle-aged pool cleaner, sturdy with cropped dark hair graying at her temples, is climbing out by the near ladder in her plain soaked slate-blue work shirt and dark navy work trousers. From a sideways three-quarter angle catch the specific instant she leans over the deck and takes her weight on two metal rails, each hand naturally gripping its own rail and one wet trouser cuff close to the upper step. Her posture is practical and absorbed. On the same edge of the frame, above the little swirls in the water next to the ladder, show a long imperfect off-white tile drain grate with a small physical trickle. Keep both the ladder action and the grate inside the middle 80 percent, with the track of the wet deck opening into the deep end. Cold dawn through high windows; one faint local utility practical at a far jamb, with neutral tile and natural skin outside that spot. Fine ordinary film grain, restrained saturation, gentle highlight rolloff, recognizable wet fabric and believable hands. No dramatic spray, expressive modeling or sharp rim light, no allover amber/yellow or orange-and-teal grade, no other people, lettering, signs, logos, or borders.",
+      "use": "master",
+      "fallbackAsset": "pool-sound-leaves-the-deck",
+      "notes": "An original fictional illustration reviewed at the authored crop."
+    },
+    {
+      "id": "window-room-above-the-rail",
+      "film": "the-window-for-exceptions",
+      "beat": "world",
+      "ratio": 1.66,
+      "layout": "look-hold-upright-room",
+      "slot": "upright-room",
+      "prompt": "Create one original edge-to-edge photographic still for a fictional contemporary municipal office, composed native 1.66:1 landscape with at least 1600 pixels on the long side. Low applicant-side view squared to an old permits window at quiet winter midday, a modest 35mm lens with straight believable verticals. In the lower third, a plain blank cream sheet travels palm-down across a worn oatmeal laminate counter from one applicant’s charcoal cuff to the clerk’s slate-blue cardigan cuff. Only two ordinary hands total, natural fingers and clearly separate sleeves, modest small action well left of the right brass post. Across the middle show one horizontal worn brass rail with two realistic supports attached to the counter. In the upper third keep tall geometrically plain old gray-green frosted-glass panes, a small unlettered low opening, and the room beyond faintly diffused. Keep a little abrasion in the laminate, imperfect old brass without strong shine, and both the paper and upper frosted-glass assembly inside the central 85 percent of the 1.66 frame. Flat neutral-cool overhead and winter side-window light, pale cream stock, subtle gray-green, neutral skin and one local dull brass color, no global warm/yellow grade. Center the counter as a public place with material history. No visible or identifiably reflected faces, names, handwriting, readable signs, logos, decorations, fake film frame or border.",
+      "use": "master",
+      "fallbackAsset": "window-room-above-the-rail",
+      "notes": "An original fictional illustration reviewed at the authored crop."
     }
   ]
 }
