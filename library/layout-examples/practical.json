@@ -130,7 +130,7 @@
     "sample": "the-tide-has-a-timetable",
     "copy": {
       "working-material-source": {
-        "block": "raw-tide-photo-source"
+        "text": "Illustrative ferry view from shore."
       },
       "main-copy": {
         "block": "raw-note",
@@ -138,7 +138,7 @@
       }
     },
     "pictures": {
-      "working-material": "tide-tidal-gap"
+      "working-material": "tide-crossing"
     }
   },
   "ask-with-room": {

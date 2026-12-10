@@ -7179,6 +7179,42 @@
       "use": "master",
       "fallbackAsset": "window-room-above-the-rail",
       "notes": "An original fictional illustration reviewed at the authored crop."
+    },
+    {
+      "id": "carbon-ula-post-window-handoff",
+      "film": "carbon-season",
+      "beat": "story",
+      "ratio": 1.85,
+      "layout": "story-choice-transfer",
+      "slot": "second-choice-frame",
+      "prompt": "Make a single original fictional film still, native 1.85:1 landscape, at least 1700 pixels across (1706 × 922 if possible), edge to edge. July 1977, overcast afternoon in a fictional valley town. We stand outside the small wooden post office beside a recipient picking up a letter at its open public service window. A slight 66-year-old post room keeper with silver curls and a dove-gray knit cardigan leans through the low gray-green milk-painted sash from the darker room on the left. At the center, one natural hand from her sleeve and one hand from the recipient's well-worn dark jacket sleeve at right hold opposite corners of a sealed, unmarked cream envelope suspended just above the ledge, exactly before she releases it. Show the triangular envelope flap and the separate clasp of each hand. On the broad wooden ledge just below the exchange are two separate ledger stacks, overlapping slightly at one corner, visibly held at that common corner by one dark rounded stone. Keep both stacks and the stone fully visible, slightly to the left of the envelope. The old peeling sash, outdoor wall and a couple of ordinary waiting neighbors seen softly at the outer right around the back of the recipient establish a public pickup at a window. One neighbor turns just enough to see what happens, others do not all face camera. No meeting room or chairs. A 50 mm camera at the recipient's standing chest height just off their left shoulder, near enough to read the exchange and low enough to see edges of the registers; retain the whole action in the central 1.85 aperture. Flat, soft silver-gray cloudlight outside, no artificial fill. Chalky cool gray-green paint, unbleached paper, charcoal wool, dry restrained color-negative grain. Natural hands, ordinary work surfaces; no yellow or amber wash, no sepia. No text that can be read, logos, modern technology or identifiable real people.",
+      "use": "sample",
+      "fallbackAsset": "carbon-ula-post-window-handoff",
+      "notes": "Original fictional scene detail reviewed in both modes at the authored Gallery aperture."
+    },
+    {
+      "id": "window-cable-bore-and-lifted-laminate",
+      "film": "the-window-for-exceptions",
+      "beat": "visual",
+      "ratio": 1.85,
+      "layout": "look-hold-open-gate",
+      "slot": "working-frame",
+      "prompt": "Create one original photographic film still, full bleed, native 1.85:1 landscape (at least 1700 pixels across, ideally 1706 × 922 or wider). Present-day public side of a fictional small municipal permits counter on a gray lunch hour. Use a level 35 mm camera at a standing visitor's chest height, almost square to the opening but a half step off center so the jamb has depth. Worn oatmeal laminate and a straight, old, mostly matte brass guard rail divide the image. Under the rail near center, a clerk in a slate-blue knitted cuff is gently passing a single blank cream sheet through the opening to a visitor's hand just coming forward. The wooden lower partition to the right of this opening has an unused round bore the width of a finger and a half, drilled through it years ago for a cable. Put this hole at the middle right near the action, above the brass line, with the pale bevel catching a short stripe of cool side light, darkness behind and no cable. On the broad strip above the exchange and close to the bore, set one small off-white rectangular sign fastened flat to the wood, two of its thin clear laminated corners visibly curling and catching the gray light. The visible surface of the sign has no legible printing. The signs of use make the room particular: scuffs on the laminate edge, subtle verdigris only on the brass, toner-gray intake trays softly beyond old ribbed glass. Keep the paper, both interacting hands, curling corners and cable hole inside the central 1.85 frame, each clearly discernible without a close insert. Flat cool overhead practicals with soft winter daylight from a high side window, clean neutral off-whites, restrained contrast, very fine grain and natural skin, no yellow wash or orange lighting. One believable working counter, no cluttered collage, no logos, no legible typography and no recognizable real people.",
+      "use": "sample",
+      "fallbackAsset": "window-cable-bore-and-lifted-laminate",
+      "notes": "Original fictional scene detail reviewed in both modes at the authored Gallery aperture."
+    },
+    {
+      "id": "night-shift-reflected-doorway",
+      "film": "night-shift-at-the-spare-sky",
+      "beat": "visual",
+      "ratio": 1.66,
+      "layout": "look-lens-blocking",
+      "slot": "position-two",
+      "prompt": "Create one original, realistic, live-action fictional film still for an orbital weather technician story. A single medium close over-the-shoulder camera view from beside the technician at the window of an ordinary, aging orbital station. Frame natively in a landscape near 1.66:1, a long edge of at least 1600 native pixels. Fill every corner with the photographed scene. If the output is wider than 1.66, keep all important details inside the central 80 percent for a 1.66 crop. No diptych, border, type, numbers, logos or recognizable people. The technician is a fictional 34-year-old woman with short dark cropped hair, wearing the high shoulder and sleeve of worn off-white cotton work coveralls. Her slightly forward head and shoulder take only the left quarter, with her gaze toward the glass. At her eye level, a single large deep-blue rectangular observation pane with its brushed steel sill and scuffed fasteners visible along the bottom. Through the pane, a thin cool blue Earth horizon remains low in frame, and distant dark orbital station ribs are barely visible. In the right third of that same pane, clearly inside its metal border, see the entire faint warm reflection of a single open apartment doorway. The reflected apartment is physically behind the camera. Its distinct upright left jamb, upright right jamb, top lintel, and small strip of baseboard and near floor are just bright enough to identify a familiar domestic threshold. The doorway takes about one sixth of the pane width. Leave distinctly blue glass visible to its right. Only the actual reflected door receives warm, localized light from one household tungsten bulb just inside the doorway. Allow a thin blue horizon and cool station detail to show dimly through the reflection to make the glass optics unmistakable. This should look like an in-camera reflection after a small lateral camera shift, with a clean single optical geometry. The doorway has no physical opening through the window, there is no amber lamp out in space, no fantastical portal edge, and no all-over warmth. Use camera height around 135 cm, a natural 35 mm field of view, cool soft working light overhead, uncolored brushed steel, quiet blacks with readable material detail, modest fine-grain film texture, and natural skin at any visible ear. On the left the station feels like real unglamorous machinery, on the right the apartment reflection feels like an everyday place where somebody has just turned the light on. Keep the pane and doorway sharply legible without making the image glossy or stage-lit.",
+      "use": "sample",
+      "fallbackAsset": "night-shift-reflected-doorway",
+      "notes": "An original fictional reflection reviewed at the 1.66 Gallery aperture."
     }
   ]
 }

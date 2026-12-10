@@ -39,7 +39,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 ## Now
 
-- 5.4 and 12.1: The current cull keeps 1,720 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review, ten revised decision pages, and eleven later source and reading pages passed each six-line score. The latest browser proof selects continuous or structured Impact and Budget pages from the writing actually supplied.
+- 5.4 and 12.1: The current cull keeps 1,721 of 9,471 proposals across 212 masters and 20 families. All masters retain at least five choices. The weakest-thirty review, ten revised decision pages, and eleven later source and reading pages passed each six-line score. The latest browser proof selects continuous or structured Impact and Budget pages from the writing actually supplied.
 - 4.6: A repeated Chromium screenshot failure still occurred in an isolated page. The new raster check samples unobstructed photo areas in every capture, tries a compositing repaint when it finds paper, and stops if the photo still fails. It caught a deliberately transparent test, and the exact seven-frame replay now paints both sampled centers.
 - 7 and 11: The final 183-master replay earned the executive pass on all six detail scores. Eleven pasted passages stay whole at 390 and 1920 px. One photo goes on the cover. Character and Tone use the supplied prose. Both PowerPoints are byte-identical, with one embedded JPEG, 18 editable text boxes and no writing prompts.
 - Deep 1 and 2: The work-sample excerpt, shared sound cue, archive disagreement and recurring room have their own pages. Commercial, audio drama, narrative game and music video can all follow the supplied introduction and export native editable pages. Two related commercial stills stay together and occupy the matching wide and upright frames. With fewer uploads the comparison reads as a text plan.
@@ -78,7 +78,7 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **8. Scrim and backgrounds** (Sol xhigh)
   - [x] Scrim engine · [x] overlay pack · [x] background maker (12 looks) · [x] stand-in stills + manifest
 - [x] **8b. Placeholder pictures** (Sol prompter, imagers)
-  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 359/240 · [x] finished sample deck picture review
+  - [x] look bibles (8) · [x] prompts for slots in the growing bank · [x] pictures 362/240 · [x] finished sample deck picture review
 - [x] **9. PPTX writer** (Sol xhigh)
   - [x] writer + zip · [x] text, frames, shapes, notes · [x] verification · [x] docs/pptx.md
 - [x] **10. Canva adapter, code only** (Sol xhigh)
@@ -91,12 +91,12 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
   - [ ] clean clone · [ ] full matrix · [ ] privacy and license · [ ] accessibility · [ ] blind audit answered
 - [ ] **14. Morning report** (Sol)
   - [ ] codex/MORNING.md · [ ] handover · [ ] PR description
-- [ ] **Deep queue** (Section 8): items 1 through 10 complete. The bank reached the 200-master stretch. The variant count and 359 stills are moving toward the other stretch counts. Item 11 repeats independent weakest-page reviews, source checks, and native proofs.
+- [ ] **Deep queue** (Section 8): items 1 through 10 complete. The bank reached the 200-master stretch. The variant count and 362 stills are moving toward the other stretch counts. Item 11 repeats independent weakest-page reviews, source checks, and native proofs.
 
 ## Tracks running
 
-- The second weakest-page review covers the bell, tide comparison, sound, script cover, format, contents, relationship, character, tone, and the maker’s note. All source is staged for a fresh whole-bank check and a second independent reading.
-- The deployed example openings still hold their reviewed first five pages. Current gallery art has 359 original stills under the 80 MB cap. A scout is comparing remaining crop needs with the existing library before any new generation.
+- The third weakest-page review targets attribution, truthful illustrative states, and the title and folio on a loose A4 page. Design work and the independent native reading are in progress.
+- The Gallery contains 362 original stills under the 80 MB cap. Three new scene studies and an existing ferry view passed the native aperture review.
 - The 60-case PowerPoint matrix and nine-route browser suite passed at the last checkpoint. The Canva adapter is checked as source only.
 
 ## Evidence log
@@ -261,11 +261,13 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-10 02:32 UTC · Deep 11 · Eleven source and reading pages passed all independent scores. All 212 native Gallery renders, 166 tests, 60 editable PowerPoint exports, and 40 golden PNGs passed. The roomier relationship heading cleared all font pairs and sizes. Whole-bank fit measured 3,414,690 boxes and 227,646 Chromium boxes with zero findings. The browser downloaded the captioned visual comparison with both differently shaped uploads in supplied order and the same captions. [Source and reading](reviews/bank/source-and-reading.md)
 
+- 2026-12-10 02:50 UTC · 8b, 12.5 and Deep 11 · Carbon’s handoff, Window’s permit counter, and Night Shift’s reflection passed the native crop proof. The Tide maker’s note uses an existing shore view. There are 362 original JPEGs at 72,504,412 bytes. The updated 40 image baselines, all 212 Gallery views, all 166 tests, 60 editable exports, nine routes at four widths, and all 18 extra phone-width and enlarged-text checks passed. The small-screen Scrim file picker fits at 320 px. Full fit checked 3,415,410 metric boxes and 227,694 Chromium boxes without findings. [Actions in the frame](reviews/pictures/actions-in-frame.md)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
 
-- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `c477fd8` after the 02:27 UTC transport recovery. In-account Canva and physical printing are unverified.
+- The hosted recovery schedule is active. Its execution history remains unverified. The independent local monitor confirmed checkpoint `c4e7201` at 02:47 UTC. In-account Canva and physical printing are unverified.
 
 ## Left over
 

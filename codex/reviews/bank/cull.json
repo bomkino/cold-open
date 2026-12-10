@@ -1,9 +1,9 @@
 {
   "masters": 212,
   "proposed": 9471,
-  "kept": 1720,
-  "rejected": 7751,
-  "typesChecked": 2076943,
+  "kept": 1721,
+  "rejected": 7750,
+  "typesChecked": 2077273,
   "audit": [
     {
       "master": "animated-depth-for-a-reason",
@@ -16618,6 +16618,10 @@
           "score": 116.12
         },
         {
+          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
+          "score": 116.12
+        },
+        {
           "id": "series-episode-closed-case.r2m1o-evidence-before-case",
           "score": 116.12
         },
@@ -16722,10 +16726,6 @@
         {
           "id": "series-episode-closed-case.r2m1o-case-ends-at-image",
           "reason": "Identical layer geometry and styling."
-        },
-        {
-          "id": "series-episode-closed-case.r1m1o-evidence-before-case",
-          "reason": "Thumbnail too close to series-episode-closed-case.r0m1o-evidence-before-case."
         },
         {
           "id": "series-episode-closed-case.r1o-evidence-before-case",

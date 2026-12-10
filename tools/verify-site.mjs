@@ -302,6 +302,12 @@ try {
   assert.ok(strengthBounds.y + strengthBounds.height < screenSizes[0].height, 'The strength control should be in the same viewport as the result.');
   await scrim.screenshot({path:`${artifact}/scrim-mobile-adjustment.jpg`,type:'jpeg',quality:86,animations:'disabled'});
   observations.push({journey:'Phone Scrim preview stays visible and responds to strength',toolBounds,strengthBounds});
+  await scrim.setViewportSize({width:320,height:740});
+  assert.equal(await scrim.evaluate(() => document.documentElement.scrollWidth), 320);
+  await scrim.setViewportSize({width:390,height:844});
+  await scrim.addStyleTag({content:'html {font-size:20px !important}'});
+  assert.equal(await scrim.evaluate(() => document.documentElement.scrollWidth), 390);
+  observations.push({journey:'Scrim and its file picker fit a 320 px phone and 125% text on a 390 px phone'});
   await scrim.close();
   await context.close();
 
