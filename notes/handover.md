@@ -13,12 +13,12 @@
 
 ## Where things stand
 
-- Overnight work is on `codex/overnight-1`. The current task and evidence live in `codex/STATE.md`.
+- Overnight work is on `codex/overnight-1`. Kay closed the run with a clean checkout and the privacy and license audit. Start with [the morning report](../codex/MORNING.md) and [the checkpoint history](../codex/STATE.md).
 - Paste, beat assignment, fit, editable PowerPoint and PDF all run in the browser. The site build is in `public/`; the current public Pages placeholder stays on `main`.
 - One-sheet includes A4 and US Letter with editable copies and same-paper continuation. Each loose page carries the project title and each continuation has its final folio. Read deck stacks the built writing and pictures on a phone. To use colors from a still with a share code, choose a built-in palette before sharing your page choices.
 - Check deck reports fit, draft prompts, repeated stills and sampled contrast. The saved PDF picker measures the actual file on the device. Essay Film and Dance Film add two distinct opening plans. The contributor guide includes a check for a single layout file.
-- Verified during the run: a full 60-case native PowerPoint QA matrix, all nine site routes at four widths, and full master fit across all 30 pairs and three sizes. Refresh these after bank and art changes.
-- Current proofs cover eight first-five opening sequences, 362 reviewed original stills at 72.50 MB, and 212 authored masters with 1,717 retained alternatives. The samples bind authored geometry and source-specific pictures in `library/images/deck-art.json`. The Night Shift opening uses one visible handle and window edge to establish what changes. The weakest-thirty reread, specialist treatments, six portrait studies, and later source and reading rounds passed independent reading. Supplied status, quotation attribution, and a season’s unfinished work remain editable. Artistic Approach continues across editable pages. The gallery opens with eight different films. Captioned still comparisons retain the supplied upload order through editable export.
+- Final product checkpoint `245e510` passed a fresh `npm ci`, all 169 tests in `npm run check`, an unchanged `npm run site` rebuild, privacy, and exact asset license and hash coverage. Its Gallery step also verified 40 golden images, 60 editable decks, all nine routes at four widths, and full fit across all 30 pairs and three sizes.
+- Current proofs cover eight first-five opening sequences, 362 reviewed original stills at 72.50 MB, and 212 authored masters with 1,719 retained alternatives. The samples bind authored geometry and source-specific pictures in `library/images/deck-art.json`. The Night Shift opening uses one visible handle and window edge to establish what changes. The one-sheet gives the request more reading weight than its facts and reply. Supplied status, quotation attribution, and a season’s unfinished work remain editable. Artistic Approach continues across editable pages. Captioned still comparisons retain the supplied upload order through editable export.
 
 ## Rules that must survive
 
@@ -34,6 +34,7 @@
 
 - Kay: the brief, the name, and when it goes public.
 - Each template in a free Canva account, by hand.
+- Physical print and phone reading. The generated palette swatches' accessible name remains flagged for manual review.
 
 ## Read next
 

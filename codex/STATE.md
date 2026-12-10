@@ -2,16 +2,13 @@
 
 *Codex's progress file. Read it first on every start, resume, restart or compaction (`CODEX_BRIEF.md`, Section 0). Update it after every task and commit it with the work. Tick a task only with one line of evidence. Times in UTC, from `date -u`.*
 
-**Resume line (for Kay, if the task stopped early: reply in the same Codex task):**
-
-```
-continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unchecked task until 12 hours from RUN_START. Never ask, never stop early.
-```
+**Closeout.** Kay shortened the run. Read [the morning report](MORNING.md) and [handover](../notes/handover.md) for the delivered branch and verified scope.
 
 ## Run
 
 - RUN_START: 2026-12-09 18:04:02 UTC
 - Kay shortened the run on 2026-12-10. Finish the current Gallery step, run the clean clone and privacy and license checks, write the report, then stop by 04:00 UTC (09:30 IST).
+- Closing audit and report checkpoint: 2026-12-10 around 03:43 UTC (09:13 IST).
 - The hourly recovery heartbeat was paused after Kay shortened the run. The provider recorded no executions before the pause.
 - The independent local checkpoint monitor recorded branch hashes and state age every five minutes. It confirmed `beea32e` at 03:32 UTC.
 - Push target (only if pushing works): `codex/overnight-1`; never `main`
@@ -85,16 +82,16 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 - [x] **11. Site** (Sol xhigh)
   - [x] home · [x] picker · [x] layouts · [x] palettes and type · [x] Scrim · [x] backgrounds · [x] learn · [x] about and license · [x] 4 widths reviewed · [x] linkcheck
 - **12. Formal polish** was skipped at Kay’s direction. Earlier design, reading, and fit reviews are recorded with their checkpoints.
-- [ ] **13. Closing audit**
-  - [ ] 13.1 clean clone · [ ] 13.3 privacy and license. Kay limited the closing audit to these two checks.
-- [ ] **14. Morning report**
-  - [ ] codex/MORNING.md · [ ] current state · [ ] handover
+- [x] **13. Closing audit**
+  - [x] 13.1 clean clone · [x] 13.3 privacy and license. Kay limited the closing audit to these two checks.
+- [x] **14. Morning report**
+  - [x] codex/MORNING.md · [x] current state · [x] handover
 - [ ] **Deep queue** (Section 8): items 1 through 10 complete. The bank reached the 200-master stretch. The variant count and 362 stills are moving toward the other stretch counts. Item 11 repeats independent weakest-page reviews, source checks, and native proofs.
 
-## Tracks running
+## Delivered
 
 - The current Gallery step is complete. The one-sheet puts the request first in its rail, Kett stands in the actual open lift, and the teaching caption names the visible tissue edge. The Gallery and its goldens use the Night Shift sample's own paper and type.
-- The closing audit will run the clean checkout and the privacy and license checks on the pushed checkpoint.
+- The closing audit passed on the verified pushed product checkpoint `245e510`.
 - The Gallery contains 362 original stills under the 80 MB cap. Three new scene studies and an existing ferry view passed the native aperture review.
 - The 60-case PowerPoint matrix and nine-route browser suite passed at the last checkpoint. The Canva adapter is checked as source only.
 
@@ -270,6 +267,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 
 - 2026-12-10 03:40 UTC · Current Gallery step · Four native examples passed an independent reading. The delivered cover's browser capture is pixel-identical to its previous approved proof. The three reading changes passed 5,040 scoped combinations. All 212 Gallery renders, 169 tests, 40 goldens, 60 native exports, 36 route-and-width pairs, and 195 links passed. Full fit measured 3,512,880 boxes and 234,192 in Chromium without findings. [Practical reading](reviews/bank/practical-reading.md)
 
+- 2026-12-10 03:41 UTC · 13.1 and 13.3 · Fresh clone at `245e510` passed `npm ci`, `npm run check`, and `npm run site`. Rebuilding left a clean worktree. Privacy checked 1,805 files and 38 commit messages, including every overnight product commit. License and SHA-256 coverage matched 65 font and license paths, 362 original stills and public copies, and 48 plates and overlays. [Morning report](MORNING.md)
+
 ## Blocked
 
 *What, what you tried, what would unblock it.*
@@ -279,6 +278,8 @@ continue: read CODEX_BRIEF.md and codex/STATE.md and carry on from the next unch
 ## Left over
 
 *Work cut short by the time rules, to pick up later.*
+
+- The closing scope was complete when the run ended. The stretch counts, accessibility follow-up on the still palette's accessible name, and the in-account and physical checks remain open.
 
 ## Decisions to show Kay
 
