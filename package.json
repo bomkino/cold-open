@@ -20,7 +20,8 @@
     "contacts": "node tools/contact-sheet.mjs",
     "specimens": "node tools/review-specimens.mjs",
     "fit": "node tools/fit.mjs",
-    "verify-site": "node tools/verify-site.mjs"
+    "verify-site": "node tools/verify-site.mjs",
+    "verify:goldens": "node tools/verify-goldens.mjs"
   },
   "devDependencies": {
     "@canva/asset": "2.4.0",

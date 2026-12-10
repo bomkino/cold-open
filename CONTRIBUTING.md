@@ -19,3 +19,5 @@ For native PNG proofs, run `npx playwright install chromium` once and add `--pro
 ## Before opening a pull request
 
 Run `npm run check`. For a change to the site or deck export, open the affected page or file and try the changed behavior. For a layout change, share the beat, the sample used, and a proof showing the page at its intended size. Keep any known follow-up visible in the pull request. [Project verification](AGENTS.md#verify)
+
+Run `npm run verify:goldens` when a change affects gallery rendering. Review each changed PNG before updating its approved image. [Golden snapshot catalogue](codex/reviews/goldens/README.md)
